@@ -45,7 +45,8 @@ def check_lesson(path, errors):
     for lang in ("ar", "es", "pt"):
         body = data.get(lang)
         if not isinstance(body, dict):
-            errors.append(f"{name}: falta el idioma {lang}")
+            if lang in ("ar", "es"):
+                errors.append(f"{name}: falta el idioma {lang}")
             continue
         sections = body.get("sections") or []
         if len(sections) != 7:

@@ -96,6 +96,8 @@ def main():
         seen.add(number)
         obj = {"n": number}
         for lang in ("ar", "es", "pt"):
+            if lang not in lesson:
+                continue
             body = lesson[lang]
             obj[lang] = {
                 "title": body["title"],
@@ -127,7 +129,7 @@ def rebuild_index(out_dir, section):
             "n": number,
             "ar": data["ar"]["title"],
             "es": data["es"]["title"],
-            "pt": data["pt"]["title"],
+            "pt": (data.get("pt") or {}).get("title", data["es"]["title"]),
         })
     lessons.sort(key=lambda item: item["n"])
     index = {

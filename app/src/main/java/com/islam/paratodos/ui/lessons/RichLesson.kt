@@ -228,7 +228,12 @@ object RichLessonRepository {
                     val item = array.getJSONObject(i)
                     val number = item.optInt("n", -1)
                     if (number in numbers) {
-                        add(LessonTitle(number, item.optString(lang.code)))
+                        add(
+                        LessonTitle(
+                            number,
+                            item.optString(lang.code).ifBlank { item.optString("es") },
+                        ),
+                    )
                     }
                 }
             }
@@ -258,7 +263,14 @@ object RichLessonRepository {
                 .open("${dirFor(sectionIndex)}/${number.toString().padStart(3, '0')}.json")
                 .bufferedReader()
                 .use { it.readText() }
-            val lesson = parse(raw, number, lang)
+            // Las lecciones nuevas solo traen ar/es: si falta el idioma pedido, se usa español.
+            val root = JSONObject(raw)
+            val effectiveLang = if (lang == LessonLang.PT && !root.has("pt")) {
+                LessonLang.ES
+            } else {
+                lang
+            }
+            val lesson = parse(raw, number, effectiveLang)
             cache[key] = lesson
             lesson
         } catch (_: Exception) {
