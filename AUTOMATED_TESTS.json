@@ -1,0 +1,38 @@
+{
+  "quran_reference_tests": {
+    "description": "Verify all Quranic quotations have proper [Surah: Verse] references",
+    "test_type": "reference_validation",
+    "pass_condition": "Every 'قالmete' block has valid [Surah: Verse] reference",
+    "severity": "critical"
+  },
+  "hadith_reference_tests": {
+    "description": "Verify all hadith references have proper source citations",
+    "test_type": "hadith_validation",
+    "pass_condition": "Every hadith attribution has 'رواه' with collection and number",
+    "severity": "critical"
+  },
+  "linguistic_cleanliness_tests": {
+    "description": "Check for foreign characters in Arabic, Arabic in Spanish/Portuguese",
+    "test_type": "linguistic_validation",
+    "pass_condition": "No foreign chars in Arabic, no Arabic in=es/pt",
+    "severity": "high"
+  },
+  "structural_integrity_tests": {
+    "description": "Verify lesson structure: 7 sections, example heading, QA>=3",
+    "test_type": "structural_validation",
+    "pass_condition": "7 sections, last is 'مثال عملي', QA>=3",
+    "severity": "high"
+  },
+  "duplicate_detection_tests": {
+    "description": "Detect duplicate headings, paragraphs, and lessons",
+    "test_type": "duplicate_detection",
+    "pass_condition": "No duplicate headings/paragraphs/lessons within same section",
+    "severity": "medium"
+  },
+  "placeholder_detection_tests": {
+    "description": "Detect placeholder content like 'قسم إضافي', 'نص إضافي'",
+    "test_type": "placeholder_validation",
+    "pass_condition": "No placeholder content in any lesson",
+    "severity": "high"
+  }
+}

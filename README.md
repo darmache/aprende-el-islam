@@ -1,0 +1,117 @@
+# Islam Para Todos
+
+**Islam Para Todos** is a native Android educational application (Kotlin + Jetpack Compose + Material 3) that aims to introduce Islam to people and teach Muslims — especially new Muslims — the essentials of their religion in a simple and clear way.
+
+The interface and content are available in **Spanish, Arabic, and Portuguese**. The app works offline for lessons and Quran text; the Internet permission is used only for the optional surah-audio feature inside the Quran reader.
+
+## About the app
+
+> An Islamic educational app that aims to introduce people to Islam and teach Muslims the affairs of their religion in an easy, clear way — especially new Muslims.
+
+**Our mission:** spreading beneficial knowledge and introducing Islam through the Holy Quran and the authentic Prophetic Sunnah.
+
+**What the app offers**
+
+- The pillars of Islam and of faith
+- Tawhid and Islamic creed (ʿaqīdah)
+- Ablution (wuḍūʾ) and prayer (ṣalāh)
+- Authentic supplications (duʿāʾ) and remembrances (adhkār)
+- Explanation of the meanings of the Holy Quran
+- Islamic morals and manners
+- The biography of the Prophet Muhammad ﷺ
+- Answers to questions about Islam
+
+**Content sources:** the Holy Quran and the authentic Prophetic Sunnah, with documented evidence and reviewed content and translations.
+
+**Our goal:** making learning Islam easier for everyone, whatever their language or level of knowledge.
+
+## Features
+
+- **Fully offline lessons** generated into `app/src/main/assets/lessons/` by the Python builders in `scripts/` (strict quality checks: verified Quran verses and hadith references, seven sections per lesson including a practical example, three languages with no mixing).
+- **Quran reader** with the complete Mushaf text bundled in `app/src/main/assets/quran/quran.json`, plus optional surah audio.
+- **Full settings screen**: light/dark appearance, five beautiful color themes with live preview, independent icon colors (primary, secondary, or one color for all icons), and app language (Spanish / Arabic / Portuguese) — all persisted locally.
+- **Modern Islamic launcher icon**: adaptive icon with a golden crescent, eight-pointed star, and dome on a deep-navy gradient; the launcher label is always “Islam Para Todos” in Spanish.
+- **About screen** with the app presentation, and developer contact via WhatsApp.
+- No ads, no accounts, no analytics.
+
+## Tech stack
+
+| Area | Technology |
+| --- | --- |
+| Language | Kotlin (JVM 17) |
+| UI | Jetpack Compose, Material 3 |
+| Navigation | Navigation Compose |
+| Database | Room (local progress & favorites, SharedPreferences) |
+| Min / Target / Compile SDK | 26 / 35 / 35 |
+| Build | Gradle wrapper 9.9.3, Android Gradle Plugin via version catalog |
+
+## Project structure
+
+```
+app/src/main/
+├── java/com/islam/paratodos/
+│   ├── MainActivity.kt          # Theme, language and icon-color state (persisted)
+│   ├── ui/
+│   │   ├── AppNav.kt            # Navigation host, bottom bar, drawer
+│   │   ├── theme/               # Color.kt, Theme.kt (themes & icon colors)
+│   │   ├── screens/             # Home, Settings, About, lessons, Quran reader…
+│   │   ├── components/          # Islamic art, badges, icons
+│   │   └── lessons/             # Lesson models and repository
+│   └── data/                    # Room database
+├── assets/
+│   ├── lessons/                 # Generated lesson JSON (ar/es/pt)
+│   └── quran/quran.json         # Complete Mushaf text (114 surahs)
+└── res/                         # Launcher icons, drawables, values (es/ar/pt)
+scripts/                         # Lesson builders & validators (Python)
+.github/workflows/android.yml    # CI: builds APK + AAB artifacts
+```
+
+## Build
+
+Requirements: JDK 17 and the Android SDK (API 35).
+
+```bash
+# Debug APK
+./gradlew :app:assembleDebug
+# → app/build/outputs/apk/debug/app-debug.apk
+
+# Release AAB (unsigned without a signing config)
+./gradlew :app:bundleRelease
+# → app/build/outputs/bundle/release/app-release.aab
+```
+
+Using the exact toolchain installed on the development device:
+
+```bash
+$HOME/tools/gradle-8.9/bin/gradle assembleDebug
+```
+
+## Continuous integration
+
+GitHub Actions (`.github/workflows/android.yml`) builds the Debug APK and the Release AAB on every push/pull request to `main` and uploads them as workflow artifacts.
+
+## Privacy & security
+
+- No signing keystores, API keys, or credentials live in this repository (see `.gitignore`).
+- Progress, favorites, theme, icon colors, and language are stored only on the device.
+- The WhatsApp contact button simply opens `https://wa.me/213770339835`.
+
+## Image credits (CC BY-SA)
+
+The following Wikimedia Commons images are used under **Creative Commons Attribution-ShareAlike** and have been cropped/adapted for the app:
+
+- `welcome_bg.jpg` — *Silhouette of Badshahi Mosque at sunset* by **Siraj Ul Hassan** (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Silhouette_of_Badshahi_Mosque_at_sunset.jpg
+- `kaaba_header.jpg` — *Kaaba, Makkah3* by **Moataz Egbaria (معتز اغبارية)** (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Kaaba,_Makkah3.jpg
+- `islamic_header.jpg` — *Jameh Mosque of Yazd, dome interior* by **Diego Delso / 1375 work** (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Jameh_Mosque_of_Yazd_dome_interior.jpg
+- `creencia_header.jpg` — *2020 Suleymaniye mosque, prayer hall interior dome* (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:2020_Suleymaniye_mosque,_prayer_hall_interior_dome.jpg
+- `tawhid_header.jpg` — *Names of Allah calligraphy in mihrab of a mosque* (CC0 / public domain) — https://commons.wikimedia.org/wiki/File:Names_of_Allah_calligraphy_in_mihrab_of_a_mosque.jpg
+
+Attribution is also shown inside the app (Menu → About).
+
+## Developer
+
+**Darmache fatah 🇩🇿** — WhatsApp: [+213770339835](https://wa.me/213770339835)
+
+---
+
+*We ask Allah to make this work beneficial and sincere for His noble Face.*

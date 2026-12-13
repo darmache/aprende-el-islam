@@ -1,0 +1,29 @@
+{
+  "format": "Collection (Number) - e.g., Muslim (2588)",
+  "approved_collections": [
+    "Sahih al-Bukhari",
+    "Sahih Muslim",
+    "Sunan Abi Dawud",
+    "Jami' al-Tirmidhi",
+    "Sunan al-Nasa'i",
+    "Sunah Ibn Majah",
+    "Musnad Ahmad",
+    "Muwatta Malik"
+  ],
+  "hadith_statuses": [
+    "SAHIH",
+    "HASAN",
+    "DA'IF",
+    "FABRICATED",
+    "UNVERIFIED"
+  ],
+  "verification_requirements": {
+    "original_arabic": true,
+    "narrator": true,
+    "collection": true,
+    "reference_number": true,
+    "authenticity_classification": true,
+    "accuracy_verified": false
+  },
+  "notes": "Only Sahih and Hasan hadiths permitted. Weak/da'if must be marked accordingly."
+}

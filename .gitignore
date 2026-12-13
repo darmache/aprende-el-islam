@@ -1,0 +1,49 @@
+# --- Build outputs & Gradle ---
+*.apk
+*.aab
+*.ap_
+build/
+app/build/
+.gradle/
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# --- IDE ---
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+.DS_Store
+Thumbs.db
+
+# --- Signing & secrets (NEVER commit) ---
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+secrets.properties
+google-services.json
+.env
+.env.*
+!.env.example
+*credentials*
+*secret*
+
+# --- Python (scripts) ---
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# --- Logs & misc ---
+*.log
+*.bak
+*~ 

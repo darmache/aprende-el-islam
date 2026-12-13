@@ -1,0 +1,1887 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Islam Para Todos — Etapas de construcción</title>
+<style>
+  :root{
+    --navy:#081F45; --navy2:#123057; --rose:#EC4899; --white:#fff;
+    --pink-card:#FDE9F3; --blue-card:#E8F0FB; --muted:#9FB2CE;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:linear-gradient(180deg,#050F26 0%,var(--navy) 35%,#0B2A57 100%);
+    color:var(--white); min-height:100vh; padding:28px 16px 60px;
+  }
+  .wrap{max-width:1180px;margin:0 auto}
+  header{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .logo{width:52px;height:52px;flex:none}
+  h1{font-family:Georgia,"Times New Roman",serif;font-size:30px;letter-spacing:.5px}
+  h1 span{color:var(--rose)}
+  .sub{color:var(--muted);font-size:14px;margin-top:4px}
+  .bar{height:10px;background:#0E2650;border-radius:20px;margin:22px 0 8px;overflow:hidden}
+  .bar>i{display:block;height:100%;width:10%;background:linear-gradient(90deg,var(--rose),#F9A8D4);border-radius:20px}
+  .bar-label{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;margin-bottom:26px}
+  h2{font-size:17px;margin:34px 0 14px;letter-spacing:.4px;color:#F9A8D4}
+  h2 small{display:block;font-weight:400;color:var(--muted);font-size:13px;margin-top:3px}
+
+  .phases{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+  .phase{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);
+    border-radius:16px;padding:14px 16px}
+  .phase .n{font-size:12px;color:var(--muted);letter-spacing:1.5px}
+  .phase .t{font-size:15px;font-weight:600;margin:6px 0 10px;line-height:1.35}
+  .phase .t i{display:block;font-style:normal;font-size:13px;color:var(--muted);font-weight:400}
+  .chip{font-size:12px;font-weight:700;padding:4px 10px;border-radius:20px}
+  .ok{background:rgba(236,72,153,.20);color:#F9A8D4;border:1px solid rgba(236,72,153,.5)}
+  .wait{background:rgba(255,255,255,.08);color:var(--muted);border:1px solid rgba(255,255,255,.16)}
+  .phase.done{border-color:rgba(236,72,153,.45);background:rgba(236,72,153,.10)}
+
+  .phones{display:flex;gap:34px;flex-wrap:wrap;justify-content:center;margin-top:8px}
+  .phoneBox{text-align:center}
+  .caption{margin-top:12px;color:var(--muted);font-size:13px}
+  .phone{width:300px;height:600px;border-radius:38px;border:9px solid #16181D;
+    overflow:hidden;position:relative;box-shadow:0 24px 50px rgba(0,0,0,.55);background:#000}
+
+  /* ---- Bienvenida ---- */
+  .w-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .w-veil{position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(8,31,69,.62) 0%,rgba(8,31,69,.08) 22%,
+      rgba(8,31,69,.34) 48%,rgba(8,31,69,.80) 74%,rgba(8,31,69,.97) 100%)}
+  .w-arch{position:absolute;top:0;left:0;width:100%;height:47%}
+  .w-logo{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:66px;height:66px}
+  .w-title{position:absolute;top:50%;left:0;right:0;transform:translateY(-40%);text-align:center;
+    font-family:Georgia,serif;font-weight:700;font-size:33px;line-height:1.06;letter-spacing:.5px}
+  .w-title b{display:block;color:#fff}
+  .w-title b+p{color:var(--rose)}
+  .w-orn{position:absolute;top:64.5%;left:50%;transform:translateX(-50%);
+    display:flex;align-items:center;gap:6px;opacity:.9}
+  .w-orn i{display:block;width:56px;height:2px;background:rgba(255,255,255,.85)}
+  .w-orn s{display:block;width:7px;height:7px;background:#fff;transform:rotate(45deg);text-decoration:none}
+  .w-orn s.big{width:10px;height:10px}
+  .w-sub{position:absolute;top:68%;left:8%;right:8%;text-align:center;color:rgba(255,255,255,.95);
+    font-size:15px;line-height:1.5;font-weight:500}
+  .w-btn{position:absolute;left:50%;bottom:9%;transform:translateX(-50%);
+    background:var(--rose);color:#fff;font-weight:700;font-size:17px;
+    padding:13px 44px;border-radius:40px;border:1px solid rgba(255,255,255,.45);
+    box-shadow:0 10px 22px rgba(236,72,153,.45)}
+
+  /* ---- Principal ---- */
+  .h-root{position:absolute;inset:0;background:#fff;display:flex;flex-direction:column}
+  .h-top{display:flex;align-items:center;padding:14px 8px 6px;gap:4px}
+  .h-top .ico{width:34px;height:34px;display:grid;place-items:center;color:var(--navy);font-size:19px}
+  .h-name{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;
+    color:var(--navy);font-family:Georgia,serif;font-weight:700;font-size:15px}
+  .h-name svg{width:22px;height:22px}
+  .h-grid{flex:1;overflow:hidden;padding:6px 14px 0;display:grid;
+    grid-template-columns:1fr 1fr;grid-auto-rows:min-content;gap:11px;align-content:start}
+  .h-img{grid-column:1/3;height:96px;border-radius:16px;overflow:hidden;position:relative}
+  .h-img img{width:100%;height:100%;object-fit:cover}
+  .card{border-radius:16px;padding:12px 8px;text-align:center;color:var(--navy)}
+  .card.pink{background:var(--pink-card)} .card.blue{background:var(--blue-card)}
+  .card .e{font-size:24px;display:block;margin-bottom:5px}
+  .card b{font-size:12.5px;line-height:1.25;display:block;font-weight:600}
+  .h-nav{display:flex;border-top:1px solid #E7ECF3;padding:8px 2px 10px;background:#fff}
+  .h-nav div{flex:1;text-align:center;font-size:10px;color:#7A869A}
+  .h-nav div span{display:block;font-size:17px;margin-bottom:2px}
+  .h-nav div.on{color:var(--rose);font-weight:700}
+
+  /* ---- Sección 03 · Lecciones ---- */
+  .s3-root{position:absolute;inset:0;background:#fff;display:flex;flex-direction:column}
+  .s3-top{display:flex;align-items:center;gap:6px;padding:14px 10px 4px}
+  .s3-top .bk{font-size:19px;color:var(--navy)}
+  .s3-top b{font-size:14.5px;color:var(--navy);font-family:Georgia,serif}
+  .s3-body{flex:1;overflow:hidden;padding:4px 14px 0}
+  .s3-hero{height:92px;border-radius:16px;overflow:hidden;position:relative}
+  .s3-hero img{width:100%;height:100%;object-fit:cover}
+  .s3-prog{margin-top:11px;background:var(--pink-card);border-radius:16px;padding:11px 13px}
+  .s3-prog .r{display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:var(--navy)}
+  .s3-prog .r i{color:var(--rose);font-style:normal}
+  .s3-prog .tr{height:7px;background:#F9C6DF;border-radius:8px;margin-top:7px;overflow:hidden}
+  .s3-prog .tr s{display:block;height:100%;width:20%;background:var(--rose);border-radius:8px}
+  .s3-prog small{display:block;margin-top:6px;font-size:10.5px;color:#7A869A}
+  .s3-list{margin-top:11px;display:flex;flex-direction:column;gap:9px}
+  .s3-item{display:flex;align-items:center;gap:9px;border-radius:16px;padding:9px 11px}
+  .s3-item.pink{background:var(--pink-card)} .s3-item.blue{background:var(--blue-card)}
+  .s3-badge{width:34px;height:34px;border-radius:10px;flex:none;display:grid;place-items:center;
+    font-size:16px;color:#fff;box-shadow:0 3px 6px rgba(0,0,0,.22)}
+  .s3-badge.p{background:linear-gradient(180deg,#F9A8D4,#EC4899)}
+  .s3-badge.b{background:linear-gradient(180deg,#93C5FD,#2563EB)}
+  .s3-item .tx{flex:1;min-width:0}
+  .s3-item .tx u{display:block;text-decoration:none;font-size:8.5px;letter-spacing:.8px;
+    font-weight:700;color:var(--rose)}
+  .s3-item .tx b{display:block;font-size:11.5px;color:var(--navy);line-height:1.25;font-weight:600}
+  .s3-item .ck{color:#10B981;font-size:15px}
+  .s3-item .ar{color:#9AA6B8;font-size:15px}
+
+  .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+  a.btn{background:var(--rose);color:#fff;text-decoration:none;font-weight:700;
+    padding:13px 26px;border-radius:32px;font-size:15px;box-shadow:0 10px 22px rgba(236,72,153,.4)}
+  a.btn.ghost{background:transparent;border:1.5px solid rgba(255,255,255,.35);box-shadow:none}
+  footer{margin-top:44px;color:var(--muted);font-size:12.5px;line-height:1.7;
+    border-top:1px solid rgba(255,255,255,.12);padding-top:16px}
+  footer a{color:#F9A8D4}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <svg class="logo" viewBox="0 0 108 108">
+      <path d="M54,26 A28,28 0 1,0 54,82 A34,34 0 0,1 54,26 Z" fill="#fff"/>
+      <path d="M67,45 L69.02,51.22 L75.56,51.22 L70.27,55.06 L72.29,61.28 L67,57.44 L61.71,61.28 L63.73,55.06 L58.44,51.22 L64.98,51.22 Z" fill="#fff"/>
+    </svg>
+    <div>
+      <h1>Islam <span>Para Todos</span></h1>
+      <div class="sub">Etapas de construcción de la aplicación · مراحل بناء التطبيق</div>
+    </div>
+  </header>
+
+  <div class="bar"><i></i></div>
+  <div class="bar-label"><span>Progreso: 4 de 20 etapas</span><span>20%</span></div>
+
+  <h2>Etapas <small>بناء التطبيق خطوة بخطوة</small></h2>
+  <div class="phases">
+    <div class="phase done"><div class="n">ETAPA 01</div><div class="t">Pantalla de bienvenida<i>شاشة الترحيب</i></div><span class="chip ok">✅ Hecha</span></div>
+    <div class="phase done"><div class="n">ETAPA 02</div><div class="t">Interfaz principal<i>الواجهة الرئيسية</i></div><span class="chip ok">✅ Hecha</span></div>
+    <div class="phase done"><div class="n">ETAPA 03</div><div class="t">¿Qué es el Islam?<i>ما هو الإسلام؟</i></div><span class="chip ok">✅ 150 / 150</span></div>
+    <div class="phase"><div class="n">ETAPA 04</div><div class="t">La creencia<i>العقيدة</i></div><span class="chip ok">✅ 150 / 150 lecciones listas</span></div>
+    <div class="phase done"><div class="n">ETAPA 05</div><div class="t">El Tawhid<i>التوحيد</i></div><span class="chip ok">✅ 150 / 150</span></div>
+    <div class="phase"><div class="n">ETAPA 06</div><div class="t">Los pilares del Islam<i>أركان الإسلام</i></div><span class="chip wait">⏳ Pendiente</span></div>
+    <div class="phase"><div class="n">ETAPA 07</div><div class="t">La oración<i>الصلاة</i></div><span class="chip wait">⏳ Pendiente</span></div>
+    <div class="phase"><div class="n">ETAPA 08</div><div class="t">El Corán<i>القرآن الكريم</i></div><span class="chip ok">✅ 150 / 150 + mushaf completo</span></div>
+    <div class="phase"><div class="n">ETAPA 09</div><div class="t">El profeta Muhammad ﷺ<i>النبي محمد ﷺ</i></div><span class="chip wait">⏳ Pendiente</span></div>
+    <div class="phase"><div class="n">ETAPA 10</div><div class="t">Historias de los profetas<i>قصص الأنبياء</i></div><span class="chip wait">⏳ Pendiente</span></div>
+    <div class="phase"><div class="n">ETAPA 11</div><div class="t">La mujer en el Islam<i>المرأة في الإسلام</i></div><span class="chip wait">⏳ Pendiente</span></div>
+    <div class="phase"><div class="n">ETAPA 12</div><div class="t">Preguntas frecuentes<i>الأسئلة الشائعة</i></div><span class="chip wait">⏳ Pendiente</span></div>
+    <div class="phase"><div class="n">ETAPA 13</div><div class="t">Nuevos musulmanes<i>المسلمون الجدد</i></div><span class="chip wait">⏳ Pendiente</span></div>
+    <div class="phase"><div class="n">ETAPA 14</div><div class="t">Súplicas y recuerdos<i>الأدعية والأذكار</i></div><span class="chip wait">⏳ Pendiente</span></div>
+    <div class="phase"><div class="n">ETAPA 15</div><div class="t">Favoritos<i>المفضلة</i></div><span class="chip wait">⏳ Pendiente</span></div>
+    <div class="phase"><div class="n">ETAPA 16</div><div class="t">Buscar<i>البحث</i></div><span class="chip wait">⏳ Pendiente</span></div>
+    <div class="phase"><div class="n">ETAPA 17</div><div class="t">Ajustes<i>الإعدادات</i></div><span class="chip wait">⏳ Pendiente</span></div>
+    <div class="phase"><div class="n">ETAPA 18</div><div class="t">Comunicación por WhatsApp<i>التواصل عبر واتساب</i></div><span class="chip wait">⏳ Pendiente</span></div>
+    <div class="phase"><div class="n">ETAPA 19</div><div class="t">Revisión y corrección<i>مراجعة وتصحيح التطبيق</i></div><span class="chip wait">⏳ Pendiente</span></div>
+    <div class="phase"><div class="n">ETAPA 20</div><div class="t">Preparación para Google Play<i>التجهيز للنشر</i></div><span class="chip wait">⏳ Pendiente</span></div>
+  </div>
+
+  <h2>Pantallas construidas <small>الشاشات المنفذة حتى الآن</small></h2>
+  <div class="phones">
+
+    <!-- ============ 01 · Bienvenida ============ -->
+    <div class="phoneBox">
+      <div class="phone">
+        <img class="w-bg" src="../app/src/main/res/drawable-nodpi/welcome_bg.jpg" alt="">
+        <div class="w-veil"></div>
+        <svg class="w-arch" viewBox="0 0 300 280" preserveAspectRatio="none">
+          <path d="M22,280 L22,174 C22,124 74,96 150,28 C226,96 278,124 278,174 L278,280"
+                fill="none" stroke="#EC4899" stroke-width="3.4" stroke-linecap="round"/>
+          <path d="M34,280 L34,182 C34,140 82,114 150,54 C218,114 266,140 266,182 L266,280"
+                fill="none" stroke="#EC4899" stroke-width="1.6" opacity=".6" stroke-linecap="round"/>
+          <path d="M150,14 l6,6 l-6,6 l-6,-6 Z" fill="#EC4899"/>
+        </svg>
+        <svg class="w-logo" viewBox="0 0 108 108">
+          <circle cx="54" cy="54" r="47" fill="none" stroke="#EC4899" stroke-width="4"
+                  stroke-dasharray="70 22" stroke-linecap="round" opacity=".85"/>
+          <path d="M54,26 A28,28 0 1,0 54,82 A34,34 0 0,1 54,26 Z" fill="#fff"/>
+          <path d="M67,45 L69.02,51.22 L75.56,51.22 L70.27,55.06 L72.29,61.28 L67,57.44 L61.71,61.28 L63.73,55.06 L58.44,51.22 L64.98,51.22 Z" fill="#fff"/>
+        </svg>
+        <div class="w-title"><b>Islam</b><p>Para Todos</p></div>
+        <div class="w-orn"><i></i><s></s><s class="big"></s><s></s><i></i></div>
+        <div class="w-sub">Conoce el Islam de manera clara, sencilla y en español</div>
+        <div class="w-btn">Comenzar&nbsp;&nbsp;→</div>
+      </div>
+      <div class="caption">01 · Pantalla de bienvenida</div>
+    </div>
+
+    <!-- ============ 02 · Interfaz principal ============ -->
+    <div class="phoneBox">
+      <div class="phone">
+        <div class="h-root">
+          <div class="h-top">
+            <div class="ico">☰</div>
+            <div class="h-name">
+              <svg viewBox="0 0 108 108">
+                <path d="M54,26 A28,28 0 1,0 54,82 A34,34 0 0,1 54,26 Z" fill="#EC4899"/>
+                <path d="M67,45 L69.02,51.22 L75.56,51.22 L70.27,55.06 L72.29,61.28 L67,57.44 L61.71,61.28 L63.73,55.06 L58.44,51.22 L64.98,51.22 Z" fill="#EC4899"/>
+              </svg>
+              Islam Para Todos
+            </div>
+            <div class="ico">☾</div>
+          </div>
+
+          <div class="h-grid">
+            <div class="h-img"><img src="../app/src/main/res/drawable-nodpi/kaaba_header.jpg" alt=""></div>
+            <div class="card pink"><span class="e">📖</span><b>¿Qué es el Islam?</b></div>
+            <div class="card blue"><span class="e">🌙</span><b>La creencia</b></div>
+            <div class="card pink"><span class="e">🕌</span><b>Los pilares del Islam</b></div>
+            <div class="card blue"><span class="e">🙇</span><b>La oración (Saláh)</b></div>
+            <div class="card pink"><span class="e">📕</span><b>El Corán</b></div>
+            <div class="card blue"><span class="e">👤</span><b>El profeta Muhammad ﷺ</b></div>
+            <div class="card pink"><span class="e">📜</span><b>Historias de los profetas</b></div>
+            <div class="card blue"><span class="e">❓</span><b>Preguntas frecuentes</b></div>
+            <div class="card pink"><span class="e">📚</span><b>El Tawhid</b></div>
+          </div>
+
+          <div class="h-nav">
+            <div class="on"><span>🏠</span>Inicio</div>
+            <div><span>📖</span>Lecciones</div>
+            <div><span>🔍</span>Buscar</div>
+            <div><span>❤</span>Favoritos</div>
+            <div><span>⚙</span>Ajustes</div>
+          </div>
+        </div>
+      </div>
+      <div class="caption">02 · Interfaz principal</div>
+    </div>
+
+    <!-- ============ 03 · ¿Qué es el Islam? ============ -->
+    <div class="phoneBox">
+      <div class="phone">
+        <div class="s3-root">
+          <div class="s3-top"><span class="bk">←</span><b>¿Qué es el Islam?</b></div>
+          <div class="s3-body">
+            <div class="s3-hero"><img src="../app/src/main/res/drawable-nodpi/islamic_header.jpg" alt=""></div>
+
+            <div class="s3-prog">
+              <div class="r"><span>Tu progreso</span><i>20%</i></div>
+              <div class="tr"><s></s></div>
+              <small>Lecciones completadas: 2 de 10</small>
+            </div>
+
+            <div class="s3-list">
+              <div class="s3-item pink">
+                <div class="s3-badge p">💡</div>
+                <div class="tx"><u>LECCIÓN 1</u><b>¿Qué es el Islam?</b></div>
+                <span class="ck">✔</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🌙</div>
+                <div class="tx"><u>LECCIÓN 2</u><b>¿Quién es Allah?</b></div>
+                <span class="ck">✔</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🧭</div>
+                <div class="tx"><u>LECCIÓN 3</u><b>¿Cuál es el propósito de la vida?</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">👤</div>
+                <div class="tx"><u>LECCIÓN 4</u><b>¿Qué significa ser musulmán?</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🗣</div>
+                <div class="tx"><u>LECCIÓN 5</u><b>¿Qué es la Shahada?</b></div>
+                <span class="ar">›</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="caption">03 · Sección «¿Qué es el Islam?»</div>
+    </div>
+
+    <!-- ============ 04 · La creencia ============ -->
+    <div class="phoneBox">
+      <div class="phone">
+        <div class="s3-root">
+          <div class="s3-top"><span class="bk">←</span><b>La creencia</b></div>
+          <div class="s3-body">
+            <div class="s3-hero"><img src="../app/src/main/res/drawable-nodpi/creencia_header.jpg" alt=""></div>
+
+            <div class="s3-prog">
+              <div class="r"><span>Tu progreso</span><i>100%</i></div>
+              <div class="tr"><s style="width:100%"></s></div>
+              <small>Lecciones completadas: 150 de 150</small>
+            </div>
+
+            <div class="s3-list">
+              <div class="s3-item pink">
+                <div class="s3-badge p">🕌</div>
+                <div class="tx"><u>LECCIÓN 1</u><b>¿Qué es la creencia (aqeedah)?</b></div>
+                <span class="ck">✔</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🧠</div>
+                <div class="tx"><u>LECCIÓN 2</u><b>Las fuentes de la creencia</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">✨</div>
+                <div class="tx"><u>LECCIÓN 3</u><b>El camino de los salaf</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">⭐</div>
+                <div class="tx"><u>LECCIÓN 4</u><b>El más allá revelado</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">📚</div>
+                <div class="tx"><u>LECCIÓN 5</u><b>El decreto divino</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🕋</div>
+                <div class="tx"><u>LECCIÓN 6</u><b>Nombres y atributos de Allah</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🌅</div>
+                <div class="tx"><u>LECCIÓN 7</u><b>La vida después de la muerte</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">📖</div>
+                <div class="tx"><u>LECCIÓN 8</u><b>Los mensajeros y los libros</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🌿</div>
+                <div class="tx"><u>LECCIÓN 9</u><b>El Paraíso y el Infierno</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">⚠️</div>
+                <div class="tx"><u>LECCIÓN 10</u><b>El peligro de la innovación</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">👼</div>
+                <div class="tx"><u>LECCIÓN 11</u><b>Los ángeles</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">📜</div>
+                <div class="tx"><u>LECCIÓN 12</u><b>Los libros revelados</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">⏳</div>
+                <div class="tx"><u>LECCIÓN 13</u><b>Señales menores de la Hora</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🌋</div>
+                <div class="tx"><u>LECCIÓN 14</u><b>Señales mayores de la Hora</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🕯️</div>
+                <div class="tx"><u>LECCIÓN 15</u><b>El barzaj</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">⚖️</div>
+                <div class="tx"><u>LECCIÓN 16</u><b>La balanza y el puente</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🤲</div>
+                <div class="tx"><u>LECCIÓN 17</u><b>La intercesión</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🕌</div>
+                <div class="tx"><u>LECCIÓN 18</u><b>Los compañeros y la familia</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🧭</div>
+                <div class="tx"><u>LECCIÓN 19</u><b>La unidad y las sectas</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🌱</div>
+                <div class="tx"><u>LECCIÓN 20</u><b>El efecto de la creencia</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🧱</div>
+                <div class="tx"><u>LECCIÓN 21</u><b>Los seis pilares de la fe</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🌌</div>
+                <div class="tx"><u>LECCIÓN 22</u><b>La fe en lo invisible</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🗝️</div>
+                <div class="tx"><u>LECCIÓN 23</u><b>Los niveles del decreto</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">❤️</div>
+                <div class="tx"><u>LECCIÓN 24</u><b>El amor a Allah y a Su Mensajero</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">⚖️</div>
+                <div class="tx"><u>LECCIÓN 25</u><b>Temor, esperanza y confianza</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🕊️</div>
+                <div class="tx"><u>LECCIÓN 26</u><b>La moderación en la creencia</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🛡️</div>
+                <div class="tx"><u>LECCIÓN 27</u><b>La firmeza ante las pruebas</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">📚</div>
+                <div class="tx"><u>LECCIÓN 28</u><b>El conocimiento</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🧩</div>
+                <div class="tx"><u>LECCIÓN 29</u><b>Las dudas contemporáneas</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🌿</div>
+                <div class="tx"><u>LECCIÓN 30</u><b>Conclusión: el fruto de la creencia</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">📐</div>
+                <div class="tx"><u>LECCIÓN 31</u><b>Reglas de los nombres y atributos</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">👁️</div>
+                <div class="tx"><u>LECCIÓN 32</u><b>La visión de Allah</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🔥</div>
+                <div class="tx"><u>LECCIÓN 33</u><b>El mundo de los yinn</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🧿</div>
+                <div class="tx"><u>LECCIÓN 34</u><b>Magia, envidia y mal de ojo</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🌿</div>
+                <div class="tx"><u>LECCIÓN 35</u><b>La ruqya legítima</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">⚖️</div>
+                <div class="tx"><u>LECCIÓN 36</u><b>Las reglas del takfir</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">⚖️</div>
+                <div class="tx"><u>LECCIÓN 37</u><b>Exceso y negligencia en la fe</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">📜</div>
+                <div class="tx"><u>LECCIÓN 38</u><b>La resurrección y el juicio</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🌙</div>
+                <div class="tx"><u>LECCIÓN 39</u><b>El viaje nocturno y la ascensión</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">📖</div>
+                <div class="tx"><u>LECCIÓN 41</u><b>El lugar de la Sunna</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🤝</div>
+                <div class="tx"><u>LECCIÓN 42</u><b>La comunidad y los gobernantes</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">💬</div>
+                <div class="tx"><u>LECCIÓN 43</u><b>El consejo sincero (nasiha)</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">💎</div>
+                <div class="tx"><u>LECCIÓN 44</u><b>La sinceridad (ijlas)</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🌅</div>
+                <div class="tx"><u>LECCIÓN 45</u><b>La puerta del arrepentimiento</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🙏</div>
+                <div class="tx"><u>LECCIÓN 46</u><b>La gratitud (shukr)</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🛡️</div>
+                <div class="tx"><u>LECCIÓN 47</u><b>La confianza en Allah (tawakkul)</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">📿</div>
+                <div class="tx"><u>LECCIÓN 48</u><b>El recuerdo de Allah (dhikr)</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🎭</div>
+                <div class="tx"><u>LECCIÓN 49</u><b>La hipocresía (nifaq)</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🌟</div>
+                <div class="tx"><u>LECCIÓN 50</u><b>El buen carácter</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 51</u><b>La grandeza de Allah</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 52</u><b>La envidia</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 53</u><b>El orgullo</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 54</u><b>La ira y el rencor</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 55</u><b>El amor al mundo</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 56</u><b>Los susurros (waswas)</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 57</u><b>La certeza (yaqin)</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 58</u><b>El conocimiento útil</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 59</u><b>La paciencia en la calamidad</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 60</u><b>La cautela (wara)</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 61</u><b>La veracidad y la confianza</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 62</u><b>La bondad con los padres</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 63</u><b>Encubrir los defectos ajenos</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 64</u><b>La etiqueta de la discrepancia</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 65</u><b>El examen de conciencia</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 66</u><b>El celo legítimo</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 67</u><b>Verificar las noticias</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 68</u><b>Tener buena opinión de Allah</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 69</u><b>Recordar la muerte</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 70</u><b>Método de estudio de la creencia</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 71</u><b>Unir los lazos familiares</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 72</u><b>Cooperar en el bien</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 73</u><b>Educar a los hijos en la fe</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 74</u><b>El altruismo y la generosidad</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 75</u><b>El equilibrio vida/más allá</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 76</u><b>Los defectos de la lengua</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 77</u><b>Suplicar por el hermano</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 78</u><b>Reconciliar entre hermanos</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 79</u><b>Misericordia con los animales</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 80</u><b>Repaso de los fundamentos</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 81</u><b>La caridad oculta</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 82</u><b>Comer de lo lícito y bueno</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 83</u><b>Buena opinión de los creyentes</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 84</u><b>Justicia con el oponente</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 85</u><b>Las tres clases de paciencia</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 86</u><b>El amor por Allah</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 87</u><b>Visitar al enfermo</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 88</u><b>Los derechos del vecino</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 89</u><b>Disculparse y perdonar</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 90</u><b>Causas de la firmeza</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 91</u><b>La oración diaria</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 92</u><b>El ayuno, escuela de piedad</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 93</u><b>El ihsan</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 94</u><b>Meditar el Corán</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 95</u><b>El mal final y su prevención</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 96</u><b>La Noche del Decreto</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 97</u><b>El zakat</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 98</u><b>Acoger al huérfano</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 99</u><b>El programa diario</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 100</u><b>Repaso de las cien lecciones</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 101</u><b>La aspiración elevada</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 102</u><b>El temor reverente</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 103</u><b>Honor al trabajador</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 104</u><b>Decir la verdad con valor</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 105</u><b>Señales de una fe viva</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 106</u><b>El desapego verdadero</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 107</u><b>La concordia entre esposos</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 108</u><b>Honrar a los mayores</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 109</u><b>La sonrisa y la palabra amable</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 110</u><b>Fe en tiempos de distracción</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 111</u><b>El pudor (haya)</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 112</u><b>Justicia con los no musulmanes</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 113</u><b>Bajar la mirada y castidad</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 114</u><b>Dejar lo que no importa</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 115</u><b>Continuar tras la obediencia</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 116</u><b>La humildad</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 117</u><b>Escuchar y conversar</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 118</u><b>La oración nocturna</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 119</u><b>La pureza diaria</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 120</u><b>Examen completo del corazón</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 121</u><b>Aprovechar la vida</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 122</u><b>La broma legítima</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 123</u><b>Bendecir al Profeta ﷺ</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 124</u><b>Prepararse para Ramadán</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 125</u><b>La verdadera felicidad</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 126</u><b>Suplicar por los difuntos</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 127</u><b>Educar dialogando</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 128</u><b>La consulta mutua</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 129</u><b>Prohibición del soborno</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 130</u><b>Repaso de estación</b></div>
+<!-- Lecciones 131-150 -->
+<div class="s3-item pink">
+    <div class="s3-badge p">🆕</div>
+    <div class="tx"><u>LECCIÓN 131</u><b>Al-Ahzab: la taqwa y el ejemplo</b></div>
+    <span class="ar">›</span>
+</div>
+<div class="s3-item blue">
+    <div class="s3-badge b">🆕</div>
+    <div class="tx"><u>LECCIÓN 132</u><b>At-Tawba: el arrepentimiento y la mezquita</b></div>
+    <span class="ar">›</span>
+</div>
+<div class="s3-item green">
+    <div class="s3-badge g">🆕</div>
+    <div class="tx"><u>LECCIÓN 133</u><b>Ar-Ra'd: el trueno y la espuma</b></div>
+    <span class="ar">›</span>
+</div>
+<div class="s3-item pink">
+    <div class="s3-badge p">🆕</div>
+    <div class="tx"><u>LECCIÓN 134</u><b>Al-Ahzab: la comisionada</b></div>
+    <span class="ar">›</span>
+</div>
+<div class="s3-item blue">
+    <div class="s3-badge b">🆕</div>
+    <div class="tx"><u>LECCIÓN 135</u><b>Al-Faatir: el originador</b></div>
+    <span class="ar">›</span>
+</div>
+<div class="s3-item pink">
+    <div class="s3-badge p">🆕</div>
+    <div class="tx"><u>LECCIÓN 136</u><b>Al-Hijr: el mensaje para todos</b></div>
+    <span class="ar">›</span>
+</div>
+<div class="s3-item green">
+    <div class="s3-badge g">🆕</div>
+    <div class="tx"><u>LECCIÓN 137</u><b>Al-An'am: el ganado</b></div>
+    <span class="ar">›</span>
+</div>
+<div class="s3-item pink">
+    <div class="s3-badge p">🆕</div>
+    <div class="tx"><u>LECCIÓN 138</u><b>Ad-Duhan: el humo y la noche</b></div>
+    <span class="ar">›</span>
+</div>
+<div class="s3-item blue">
+    <div class="s3-badge b">🆕</div>
+    <div class="tx"><u>LECCIÓN 139</u><b>Al-Qamar: la luna partida</b></div>
+    <span class="ar">›</span>
+</div>
+<div class="s3-item green">
+    <div class="s3-badge g">🆕</div>
+    <div class="tx"><u>LECCIÓN 140</u><b>Al-Mursalat: los enviados</b></div>
+    <span class="ar">›</span>
+</div>
+<div class="s3-item pink">
+    <div class="s3-badge p">🆕</div>
+    <div class="tx"><u>LECCIÓN 141</u><b>Al-Inshiqaq: el cielo hendido</b></div>
+    <span class="ar">›</span>
+</div>
+<div class="s3-item green">
+    <div class="s3-badge g">🆕</div>
+    <div class="tx"><u>LECCIÓN 142</u><b>Al-Buruj: المعينون</b></div>
+    <span class="ar">›</span>
+</div>
+<div class="s3-item blue">
+    <div class="s3-badge b">🆕</div>
+    <div class="tx"><u>LECCIÓN 143</u><b>Al-Kahf: أصحاب الكهف</b></div>
+    <span class="ar">›</span>
+</div>
+<div class="s3-item pink">
+    <div class="s3-badge p">🆕</div>
+    <div class="tx"><u>LECCIÓN 144</u><b>Maryam: مريم</b></div>
+    <span class="ar">›</span>
+</div>
+<div class="s3-item green">
+    <div class="s3-badge g">🆕</div>
+    <div class="tx"><u>LECCIÓN 145</u><b>Taa-Haa: طه</b></div>
+    <span class="ar">›</span>
+</div>
+<div class="s3-item pink">
+    <div class="s3-badge p">🆕</div>
+    <div class="tx"><u>LECCIÓN 146</u><b>Al-An'am: الأنعام</b></div>
+    <span class="ar">›</span>
+</div>
+<div class="s3-item blue">
+    <div class="s3-badge b">🆕</div>
+    <div class="tx"><u>LECCIÓN 147</u><b>Al-Hijr: الحجر</b></div>
+    <span class="ar">›</span>
+</div>
+<div class="s3-item green">
+    <div class="s3-badge g">🆕</div>
+    <div class="tx"><u>LECCIÓN 148</u><b>Qaf: قاف</b></div>
+    <span class="ar">›</span>
+</div>
+<div class="s3-item pink">
+    <div class="s3-badge p">🆕</div>
+    <div class="tx"><u>LECCIÓN 149</u><b>Al-Mulk: الملك</b></div>
+    <span class="ar">›</span>
+</div>
+<div class="s3-item blue">
+    <div class="s3-badge b">🆕</div>
+    <div class="tx"><u>LECCIÓN 150</u><b>Al-Qadr: القدر</b></div>
+    <span class="ar">›</span>
+</div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 131</u><b>Cumplir el pacto y la promesa</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 132</u><b>La invitación con el ejemplo</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 133</u><b>Pedir permiso en las visitas</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 134</u><b>Recuerdos antes de dormir</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 135</u><b>Repaso de estación</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 136</u><b>La intención en lo cotidiano</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 137</u><b>Moderación en el gasto</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 138</u><b>Sinceridad en lo oculto</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 139</u><b>Solidaridad organizada</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 140</u><b>Glorificar lo sagrado</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 141</u><b>Apoyar al estudiante</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 142</u><b>Aceptar la verdad siempre</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 143</u><b>Contentamiento con lo poco</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 144</u><b>Enseñar sin ostentar</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 145</u><b>Repaso de estación</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 146</u><b>Unir conocimiento y práctica</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 147</u><b>El testamento y los derechos</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 148</u><b>Recuerdos tras la oración</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 149</u><b>Repaso final de fundamentos</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🏁</div>
+                <div class="tx"><u>LECCIÓN 150</u><b>Cierre de la sección</b></div>
+                <span class="ar">›</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="caption">04 · Sección «La creencia» (150 lecciones)</div>
+    </div>
+
+    <!-- ============ 05 · El Tawhid ============ -->
+    <div class="phoneBox">
+      <div class="phone">
+        <div class="s3-root">
+          <div class="s3-top"><span class="bk">←</span><b>El Tawhid</b></div>
+          <div class="s3-body">
+            <div class="s3-hero"><img src="../app/src/main/res/drawable-nodpi/tawhid_header.jpg" alt=""></div>
+
+            <div class="s3-prog">
+              <div class="r"><span>Tu progreso</span><i>3%</i></div>
+              <div class="tr"><s style="width:3%"></s></div>
+              <small>Lecciones incluidas: 150 de 150</small>
+            </div>
+
+            <div class="s3-list">
+              <div class="s3-item pink">
+                <div class="s3-badge p">🕌</div>
+                <div class="tx"><u>LECCIÓN 1</u><b>Definición del Tawhid: lengua y ley</b></div>
+                <span class="ck">✔</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">⭐</div>
+                <div class="tx"><u>LECCIÓN 2</u><b>La importancia del Tawhid en el Islam</b></div>
+                <span class="ck">✔</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">📖</div>
+                <div class="tx"><u>LECCIÓN 3</u><b>El Tawhid: primera obligación del responsable</b></div>
+                <span class="ck">✔</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🌍</div>
+                <div class="tx"><u>LECCIÓN 4</u><b>El Tawhid y el propósito de la creación</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🕋</div>
+                <div class="tx"><u>LECCIÓN 5</u><b>El Tawhid: base de la llamada de los profetas</b></div>
+                <span class="ar">›</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="caption">05 · Sección «El Tawhid» · 5 lecciones ricas en ES / PT / AR · copiar, favorito y progreso</div>
+    </div>
+
+    <!-- ============ 08 · El Corán ============ -->
+    <div class="phoneBox">
+      <div class="phone">
+        <div class="s3-root">
+          <div class="s3-top"><span class="bk">←</span><b>El Corán</b></div>
+          <div class="s3-body">
+            <div class="s3-hero"><img src="../app/src/main/res/drawable-nodpi/islamic_header.jpg" alt=""></div>
+
+            <div class="s3-prog">
+              <div class="r"><span>Tu progreso</span><i>3%</i></div>
+              <div class="tr"><s style="width:3%"></s></div>
+              <small>Lecciones incluidas: 150 de 150</small>
+            </div>
+
+            <div class="s3-list">
+              <div class="s3-item pink">
+                <div class="s3-badge p">📖</div>
+                <div class="tx"><u>LECCIÓN 1</u><b>¿Qué es el Corán?</b></div>
+                <span class="ck">✔</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🌙</div>
+                <div class="tx"><u>LECCIÓN 2</u><b>El descenso del Corán</b></div>
+                <span class="ck">✔</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">⭐</div>
+                <div class="tx"><u>LECCIÓN 3</u><b>La excelencia del Corán</b></div>
+                <span class="ck">✔</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">📕</div>
+                <div class="tx"><u>LECCIÓN 4</u><b>Los nombres del Corán</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🕋</div>
+                <div class="tx"><u>LECCIÓN 5</u><b>La recitación correcta</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 6</u><b>Meditar y obrar el Corán</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 7</u><b>Memorizar el Corán</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 8</u><b>Suras y aleyas excelentes</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 9</u><b>La etiqueta del mushaf</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 10</u><b>El wird diario</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 11</u><b>Las historias del Corán</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 12</u><b>Los ejemplos del Corán</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 13</u><b>El milagro lingüístico</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 14</u><b>Lo claro y lo ambiguo</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 15</u><b>La abrogación</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 16</u><b>Las aleyas de las normas</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 17</u><b>Relatos y lo invisible</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 18</u><b>Súplicas del Corán</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 19</u><b>Misericordia y advertencia</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 20</u><b>Repaso de estación</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 21</u><b>La Fatiha verso a verso</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 22</u><b>La sura de la Vaca</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 23</u><b>La sura de Yusuf</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 24</u><b>La sura de la Cueva</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 25</u><b>Ya Sin</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 26</u><b>La sura del Reino</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 27</u><b>Maryam e Isa</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 28</u><b>Musa en el Corán</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 29</u><b>Ibrahim, amigo de Allah</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 30</u><b>Ar-Rahman</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 31</u><b>Al-Waqia</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 32</u><b>Al-Hashr</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 33</u><b>Categorías de suras</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 34</u><b>Mecanas y medinenses</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 35</u><b>Repaso de estación</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 36</u><b>Al-Ikhlas</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 37</u><b>Las dos del refugio</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 38</u><b>Ad-Duha</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 39</u><b>Ash-Sharh</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 40</u><b>La Noche del Decreto</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 41</u><b>Al-Asr</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 42</u><b>An-Nasr</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 43</u><b>La primera revelación</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 44</u><b>Al-Fil</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 45</u><b>Nuh y el arca</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 46</u><b>Yunus y el pez</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 47</u><b>Ayyub paciente</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 48</u><b>At-Takathur</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 49</u><b>Hud y Ad</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 50</u><b>Repaso de estación</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 51</u><b>La sura del Viernes</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 52</u><b>Los hipócritas</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 53</u><b>Al-Hujurat</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 54</u><b>Luqman</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 55</u><b>Ar-Rum</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 56</u><b>Sulaymán</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 57</u><b>Dawud</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 58</u><b>Qarun</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 59</u><b>Zakariyya y Yahya</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 60</u><b>Al-Hadid</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 61</u><b>Al-Muzzammil</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 62</u><b>Al-Qiyamah</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 63</u><b>Al-Insan</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 64</u><b>An-Naba</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 65</u><b>Al-Qalam</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 66</u><b>Al-Maarij</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 67</u><b>Al-Yinn</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 68</u><b>Los creyentes triunfan</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 69</u><b>Al-Muddaththir</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 70</u><b>Repaso de estación</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 71</u><b>Al-Anam</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 72</u><b>Al-Araf</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 73</u><b>Yunus</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 74</u><b>Ibrahim</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 75</u><b>Al-Hiyr</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 76</u><b>An-Nahl</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 77</u><b>Al-Isra</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 78</u><b>Ta-Ha</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 79</u><b>Al-Hayy</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 80</u><b>An-Nur</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 81</u><b>Ash-Shuara</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 82</u><b>Az-Zumar</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 83</u><b>Ghafir</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 84</u><b>Fussilat</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 85</u><b>Ash-Shura</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 86</u><b>Ad-Duhan</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 87</u><b>Al-Yathiyah</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 88</u><b>Al-Ahqaf</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 89</u><b>Al-Fath</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 90</u><b>Repaso de estación</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 91</u><b>Qaf</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 92</u><b>Adh-Dhariyat</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 93</u><b>At-Tur</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 94</u><b>An-Najm</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 95</u><b>Al-Qamar</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 96</u><b>Al-Muyadila</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 97</u><b>Al-Mumtahana</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 98</u><b>As-Saff</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 99</u><b>At-Taghabun</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 100</u><b>At-Talaq</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 101</u><b>At-Tahrim</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 102</u><b>Al-Haqqa</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 103</u><b>Al-Mursalat</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 104</u><b>An-Naziat</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 105</u><b>Abasa</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 106</u><b>At-Takwir</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 107</u><b>Al-Infitar</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 108</u><b>Al-Mutaffifin</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 109</u><b>Al-Inshiqaq</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 110</u><b>Repaso de estación</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 111</u><b>Al-Buruy</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 112</u><b>At-Tariq</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 113</u><b>Al-Ala</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 114</u><b>Al-Ghashiyah</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 115</u><b>Al-Fayr</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 116</u><b>Al-Balad</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 117</u><b>Ash-Shams</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 118</u><b>Al-Layl</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 119</u><b>At-Tin</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 120</u><b>Al-Bayyina</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 121</u><b>Az-Zalzalah</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 122</u><b>Al-Adiyat</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 123</u><b>Al-Qaria</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 124</u><b>Al-Kawthar</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 125</u><b>Al-Kafirun</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 126</u><b>Al-Masad</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 127</u><b>Quraysh</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item green">
+                <div class="s3-badge g">🆕</div>
+                <div class="tx"><u>LECCIÓN 128</u><b>Al-Maun</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item pink">
+                <div class="s3-badge p">🆕</div>
+                <div class="tx"><u>LECCIÓN 129</u><b>Al-Humazah</b></div>
+                <span class="ar">›</span>
+              </div>
+              <div class="s3-item blue">
+                <div class="s3-badge b">🆕</div>
+                <div class="tx"><u>LECCIÓN 130</u><b>Repaso de estación</b></div>
+                <span class="ar">›</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="caption">08 · Sección «El Corán» · 150 lecciones ricas + mushaf completo (114 suras) con audio por verso/sura, repetición, descarga MP3, traducción ES/PT y transliteración</div>
+    </div>
+  </div>
+
+  <div class="actions">
+    <a class="btn" href="../app/build/outputs/apk/debug/app-debug.apk" download>⬇ Descargar APK (debug)</a>
+    <a class="btn ghost" href="../README.md">Ver README</a>
+  </div>
+
+  <footer>
+    <b>Idiomas:</b> español (por defecto) y árabe — el sistema del teléfono elige el idioma automáticamente.<br>
+    <b>Sin</b> anuncios, <b>sin</b> registro y <b>sin</b> permisos de internet: la aplicación funciona sin conexión.
+    Las imágenes se guardan localmente en <code>res/drawable-nodpi/</code>.<br>
+    Esta página se actualiza en cada etapa. Créditos de imágenes: <a href="https://commons.wikimedia.org/wiki/File:Silhouette_of_Badshahi_Mosque_at_sunset.jpg">Siraj Ul Hassan</a> y
+    <a href="https://commons.wikimedia.org/wiki/File:Kaaba,_Makkah3.jpg">Moataz Egbaria</a> (CC BY-SA 3.0).
+  </footer>
+</div>
+</body>
+</html>

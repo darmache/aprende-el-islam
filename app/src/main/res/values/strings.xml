@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Islam Para Todos</string>
+    <string name="app_name_launcher">Islam Para Todos</string>
+
+    <!-- Pantalla de bienvenida -->
+    <string name="welcome_title_part1">Islam</string>
+    <string name="welcome_title_part2">Para Todos</string>
+    <string name="welcome_subtitle">Conoce el Islam de manera clara, sencilla y en español</string>
+    <string name="action_start">Comenzar</string>
+
+    <!-- Interfaz principal -->
+    <string name="home_menu">Abrir menú</string>
+    <string name="home_toggle_theme">Cambiar entre modo oscuro y claro</string>
+
+    <!-- Navegación inferior -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_lessons">Lecciones</string>
+    <string name="nav_search">Buscar</string>
+    <string name="nav_favorites">Favoritos</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Secciones -->
+    <string name="section_what_is_islam">¿Qué es el Islam?</string>
+    <string name="section_belief">La creencia</string>
+    <string name="section_belief_full">La creencia islámica</string>
+    <string name="section_tawhid">El Tawhid</string>
+    <string name="section_pillars">Los pilares del Islam</string>
+    <string name="section_prayer">La oración (Saláh)</string>
+    <string name="section_quran">El Corán</string>
+    <string name="section_prophet">El profeta Muhammad ﷺ</string>
+    <string name="section_prophets_stories">Historias de los profetas</string>
+    <string name="section_faq">Preguntas frecuentes</string>
+
+    <!-- Páginas temporales -->
+    <string name="placeholder_message">Esta sección estará disponible muy pronto.</string>
+    <string name="action_back">Volver</string>
+
+    <!-- Menú lateral -->
+    <string name="drawer_title">Menú</string>
+    <string name="drawer_about">Acerca de</string>
+
+    <!-- Sección 03 · ¿Qué es el Islam? -->
+    <string name="lesson_number">LECCIÓN %1$d</string>
+    <string name="section_progress">Tu progreso</string>
+    <string name="lessons_progress">Lecciones completadas: %1$d de %2$d</string>
+    <string name="lesson_language">Idioma</string>
+    <string name="lessons_plan">%1$d de %2$d lecciones disponibles · se añaden 5 en cada entrega</string>
+    <string name="lesson_explanation">Explicación</string>
+    <string name="lesson_evidence">Evidencia</string>
+    <string name="lesson_evidence_quran">Corán</string>
+    <string name="lesson_evidence_hadith">Hadiz auténtico</string>
+    <string name="lesson_example">Ejemplo práctico</string>
+    <string name="lesson_summary">Resumen</string>
+    <string name="action_add_favorite">Añadir a favoritos</string>
+    <string name="action_remove_favorite">Quitar de favoritos</string>
+    <string name="action_mark_completed">Marcar como completada</string>
+    <string name="action_completed">Completada</string>
+    <string name="action_mark_pending">Marcar como pendiente</string>
+    <string name="action_next_lesson">Siguiente lección</string>
+    <string name="action_finish_section">Volver al inicio</string>
+    <string name="lesson_completed_toast">Lección completada. ¡Así se avanza!</string>
+
+    <!-- Repaso de lecciones -->
+    <string name="quiz_title">Repaso</string>
+    <string name="quiz_count">%1$d preguntas para revisar</string>
+    <string name="quiz_question">Pregunta %1$d</string>
+    <string name="quiz_score">Aciertos: %1$d de %2$d</string>
+    <string name="quiz_correct">¡Correcto!</string>
+    <string name="quiz_wrong">Respuesta correcta:</string>
+    <string name="quiz_pending">Elige una respuesta</string>
+
+    <!-- Sección 06 · Los cinco pilares del Islam -->
+    <string name="pillars_title">Los cinco pilares del Islam</string>
+    <string name="pillar_shahada">La Shahada</string>
+    <string name="pillar_salah">La oración</string>
+    <string name="pillar_zakat">El Zakat</string>
+    <string name="pillar_sawm">El ayuno</string>
+    <string name="pillar_hajj">El Hajj</string>
+    <string name="pillar_lessons">%1$d/%2$d lecciones</string>
+
+    <!-- sección 09 · La mujer en el Islam -->
+    <string name="section_women">La mujer en el Islam</string>
+
+    <!-- sección 11 · Nuevos musulmanes -->
+    <string name="section_new_muslims">Nuevos musulmanes</string>
+
+    <!-- sección 12 · Súplicas y recuerdos -->
+    <string name="section_duas">Súplicas y recuerdos</string>
+
+    <!-- sección 13 · WhatsApp -->
+    <string name="section_whatsapp">Comunicación por WhatsApp</string>
+    <!-- Ajustes -->
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_appearance">Apariencia</string>
+    <string name="settings_light">Modo claro</string>
+    <string name="settings_dark">Modo oscuro</string>
+    <string name="settings_theme_color">Color del tema</string>
+    <string name="settings_preview">Vista previa</string>
+    <string name="theme_rose">Rosa</string>
+    <string name="theme_emerald">Esmeralda</string>
+    <string name="theme_azure">Azul</string>
+    <string name="theme_violet">Violeta</string>
+    <string name="theme_gold">Dorado</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_developer">Desarrollador: Darmache fatah 🇩🇿</string>
+    <string name="settings_contact">Escríbenos por WhatsApp</string>
+    <string name="settings_whatsapp_missing">WhatsApp no está instalado</string>
+    <!-- Acerca de la aplicación -->
+    <string name="about_intro">Una aplicación educativa islámica que busca dar a conocer el Islam y enseñar a los musulmanes y musulmanas los asuntos de su religión de forma sencilla y clara, especialmente a los nuevos musulmanes.</string>
+    <string name="about_mission_title">Nuestra misión</string>
+    <string name="about_mission">Difundir el conocimiento útil y dar a conocer el Islam a través del Corán y la Sunnah profética auténtica.</string>
+    <string name="about_features_title">¿Qué ofrece la aplicación?</string>
+    <string name="about_feature_1">Enseña los pilares del Islam y la fe.</string>
+    <string name="about_feature_2">Enseña el Tawhid y la creencia islámica.</string>
+    <string name="about_feature_3">Enseña la ablución y la oración.</string>
+    <string name="about_feature_4">Las súplicas y los recuerdos auténticos.</string>
+    <string name="about_feature_5">Explica los significados del Corán.</string>
+    <string name="about_feature_6">Enseña la moral y los modales islámicos.</string>
+    <string name="about_feature_7">Presenta la biografía del profeta Muhammad ﷺ.</string>
+    <string name="about_feature_8">Responde preguntas sobre el Islam.</string>
+    <string name="about_sources_title">Fuentes del contenido</string>
+    <string name="about_sources">El Corán y la Sunnah profética auténtica, con documentación de las evidencias y revisión del contenido y las traducciones.</string>
+    <string name="about_goal_title">Nuestro objetivo</string>
+    <string name="about_goal">Facilitar el aprendizaje del Islam a todas las personas, sea cual sea su idioma o nivel de conocimiento.</string>
+    <string name="about_closing">Pedimos a Allah que haga de esta obra una obra útil y sincera por Su noble rostro.</string>
+    <!-- Colores de iconos -->
+    <string name="settings_icon_colors">Colores de los iconos</string>
+    <string name="settings_icon_one_color">Un mismo color para todos los iconos</string>
+    <string name="settings_icon_primary">Iconos principales</string>
+    <string name="settings_icon_secondary">Iconos secundarios</string>
+    <string name="settings_icon_theme">Tema</string>
+    <string name="settings_icon_reset">Restablecer</string>
+</resources>

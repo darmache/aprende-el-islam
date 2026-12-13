@@ -1,0 +1,670 @@
+package com.islam.paratodos.ui.screens
+
+import android.content.ActivityNotFoundException
+import android.content.Intent
+import android.net.Uri
+import android.widget.Toast
+import androidx.annotation.StringRes
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.Check
+import androidx.compose.material.icons.rounded.ColorLens
+import androidx.compose.material.icons.rounded.DarkMode
+import androidx.compose.material.icons.rounded.Language
+import androidx.compose.material.icons.rounded.LightMode
+import androidx.compose.material.icons.rounded.Palette
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.islam.paratodos.R
+import com.islam.paratodos.ui.lessons.LessonLang
+import com.islam.paratodos.ui.theme.AppAccent
+
+private const val WHATSAPP_NUMBER = "+213770339835"
+private const val WHATSAPP_LINK = "https://wa.me/213770339835"
+private val WhatsAppGreen = Color(0xFF25D366)
+
+@StringRes
+private fun AppAccent.labelRes(): Int = when (this) {
+    AppAccent.ROSE -> R.string.theme_rose
+    AppAccent.EMERALD -> R.string.theme_emerald
+    AppAccent.AZURE -> R.string.theme_azure
+    AppAccent.VIOLET -> R.string.theme_violet
+    AppAccent.GOLD -> R.string.theme_gold
+}
+
+/**
+ * Pantalla de ajustes: modo claro/oscuro, color del tema con vista previa,
+ * idioma de la interfaz (español, árabe, portugués) y pie con el desarrollador.
+ */
+@Composable
+fun SettingsScreen(
+    darkMode: Boolean,
+    accent: AppAccent,
+    uiLanguage: LessonLang,
+    iconPrimary: Color?,
+    iconSecondary: Color?,
+    iconOneColor: Boolean,
+    onSetDarkMode: (Boolean) -> Unit,
+    onAccentChange: (AppAccent) -> Unit,
+    onSelectLanguage: (LessonLang) -> Unit,
+    onIconPrimaryChange: (Color?) -> Unit,
+    onIconSecondaryChange: (Color?) -> Unit,
+    onIconOneColorChange: (Boolean) -> Unit,
+    onResetIconColors: () -> Unit,
+) {
+    val scheme = MaterialTheme.colorScheme
+    val context = LocalContext.current
+
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .background(scheme.background),
+    ) {
+        Column(
+            modifier = Modifier
+                .weight(1f)
+                .verticalScroll(rememberScrollState())
+                .padding(horizontal = 20.dp),
+            verticalArrangement = Arrangement.spacedBy(14.dp),
+        ) {
+            Spacer(modifier = Modifier.height(14.dp))
+
+            Text(
+                text = stringResource(R.string.settings_title),
+                fontSize = 28.sp,
+                fontWeight = FontWeight.Bold,
+                fontFamily = FontFamily.Serif,
+                color = scheme.onBackground,
+            )
+
+            // ---------- Apariencia: claro / oscuro ----------
+            SettingsSectionLabel(
+                text = stringResource(R.string.settings_appearance),
+                icon = if (darkMode) Icons.Rounded.DarkMode else Icons.Rounded.LightMode,
+            )
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                AppearanceOption(
+                    label = stringResource(R.string.settings_light),
+                    icon = Icons.Rounded.LightMode,
+                    selected = !darkMode,
+                    modifier = Modifier.weight(1f),
+                    onClick = { onSetDarkMode(false) },
+                )
+                AppearanceOption(
+                    label = stringResource(R.string.settings_dark),
+                    icon = Icons.Rounded.DarkMode,
+                    selected = darkMode,
+                    modifier = Modifier.weight(1f),
+                    onClick = { onSetDarkMode(true) },
+                )
+            }
+
+            Spacer(modifier = Modifier.height(4.dp))
+
+            // ---------- Color del tema ----------
+            SettingsSectionLabel(
+                text = stringResource(R.string.settings_theme_color),
+                icon = Icons.Rounded.Palette,
+            )
+            AppAccent.entries.chunked(2).forEach { rowAccents ->
+                Row(
+                    horizontalArrangement = Arrangement.spacedBy(12.dp),
+                    modifier = Modifier.fillMaxWidth(),
+                ) {
+                    rowAccents.forEach { option ->
+                        AccentOption(
+                            accentOption = option,
+                            selected = option == accent,
+                            modifier = Modifier.weight(1f),
+                            onClick = { onAccentChange(option) },
+                        )
+                    }
+                    if (rowAccents.size == 1) {
+                        Spacer(modifier = Modifier.weight(1f))
+                    }
+                }
+            }
+
+            ThemePreview(accent = accent, dark = darkMode)
+
+            Spacer(modifier = Modifier.height(4.dp))
+
+            // ---------- Colores de iconos ----------
+            SettingsSectionLabel(
+                text = stringResource(R.string.settings_icon_colors),
+                icon = Icons.Rounded.ColorLens,
+            )
+
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(RoundedCornerShape(18.dp))
+                    .background(scheme.surface)
+                    .border(1.dp, scheme.outlineVariant, RoundedCornerShape(18.dp))
+                    .padding(horizontal = 16.dp, vertical = 10.dp),
+            ) {
+                Text(
+                    text = stringResource(R.string.settings_icon_one_color),
+                    fontSize = 15.sp,
+                    fontWeight = FontWeight.Medium,
+                    color = scheme.onSurface,
+                    modifier = Modifier.weight(1f),
+                )
+                Switch(
+                    checked = iconOneColor,
+                    onCheckedChange = onIconOneColorChange,
+                )
+            }
+
+            IconColorSwatches(
+                label = stringResource(R.string.settings_icon_primary),
+                themeColor = scheme.primary,
+                selected = iconPrimary,
+                onSelect = onIconPrimaryChange,
+            )
+
+            if (!iconOneColor) {
+                IconColorSwatches(
+                    label = stringResource(R.string.settings_icon_secondary),
+                    themeColor = scheme.secondary,
+                    selected = iconSecondary,
+                    onSelect = onIconSecondaryChange,
+                )
+            }
+
+            Row(
+                horizontalArrangement = Arrangement.End,
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                TextButton(onClick = onResetIconColors) {
+                    Text(
+                        text = stringResource(R.string.settings_icon_reset),
+                        fontSize = 14.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = scheme.primary,
+                    )
+                }
+            }
+
+            Spacer(modifier = Modifier.height(4.dp))
+
+            // ---------- Idioma ----------
+            SettingsSectionLabel(
+                text = stringResource(R.string.settings_language),
+                icon = Icons.Rounded.Language,
+            )
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                LanguageOption(
+                    lang = LessonLang.ES,
+                    nativeName = "Español",
+                    selected = uiLanguage == LessonLang.ES,
+                    onClick = { onSelectLanguage(LessonLang.ES) },
+                )
+                LanguageOption(
+                    lang = LessonLang.AR,
+                    nativeName = "العربية",
+                    selected = uiLanguage == LessonLang.AR,
+                    onClick = { onSelectLanguage(LessonLang.AR) },
+                )
+                LanguageOption(
+                    lang = LessonLang.PT,
+                    nativeName = "Português",
+                    selected = uiLanguage == LessonLang.PT,
+                    onClick = { onSelectLanguage(LessonLang.PT) },
+                )
+            }
+
+            Spacer(modifier = Modifier.height(10.dp))
+        }
+
+        // ---------- Pie: desarrollador + WhatsApp ----------
+        Column(
+            horizontalAlignment = Alignment.CenterHorizontally,
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(start = 20.dp, end = 20.dp, bottom = 22.dp),
+        ) {
+            Text(
+                text = stringResource(R.string.settings_developer),
+                fontSize = 15.sp,
+                fontWeight = FontWeight.SemiBold,
+                color = scheme.onBackground.copy(alpha = 0.75f),
+            )
+            Spacer(modifier = Modifier.height(10.dp))
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.Center,
+                modifier = Modifier
+                    .clip(RoundedCornerShape(percent = 50))
+                    .background(WhatsAppGreen)
+                    .clickable {
+                        try {
+                            context.startActivity(
+                                Intent(Intent.ACTION_VIEW, Uri.parse(WHATSAPP_LINK)),
+                            )
+                        } catch (_: ActivityNotFoundException) {
+                            Toast.makeText(
+                                context,
+                                context.getString(R.string.settings_whatsapp_missing),
+                                Toast.LENGTH_SHORT,
+                            ).show()
+                        }
+                    }
+                    .padding(horizontal = 20.dp, vertical = 12.dp),
+            ) {
+                Icon(
+                    painter = painterResource(R.drawable.ic_whatsapp),
+                    contentDescription = stringResource(R.string.settings_contact),
+                    tint = Color.White,
+                    modifier = Modifier.size(26.dp),
+                )
+                Spacer(modifier = Modifier.width(10.dp))
+                Text(
+                    text = WHATSAPP_NUMBER,
+                    fontSize = 16.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = Color.White,
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun SettingsSectionLabel(text: String, icon: ImageVector) {
+    val scheme = MaterialTheme.colorScheme
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        Icon(
+            imageVector = icon,
+            contentDescription = null,
+            tint = scheme.primary,
+            modifier = Modifier.size(20.dp),
+        )
+        Spacer(modifier = Modifier.width(8.dp))
+        Text(
+            text = text,
+            fontSize = 17.sp,
+            fontWeight = FontWeight.Bold,
+            color = scheme.onBackground,
+        )
+    }
+}
+
+@Composable
+private fun AppearanceOption(
+    label: String,
+    icon: ImageVector,
+    selected: Boolean,
+    modifier: Modifier = Modifier,
+    onClick: () -> Unit,
+) {
+    val scheme = MaterialTheme.colorScheme
+    Column(
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.Center,
+        modifier = modifier
+            .height(84.dp)
+            .clip(RoundedCornerShape(20.dp))
+            .background(if (selected) scheme.primary.copy(alpha = 0.14f) else scheme.surface)
+            .border(
+                width = if (selected) 2.dp else 1.dp,
+                color = if (selected) scheme.primary else scheme.outlineVariant,
+                shape = RoundedCornerShape(20.dp),
+            )
+            .clickable(onClick = onClick)
+            .padding(12.dp),
+    ) {
+        Icon(
+            imageVector = icon,
+            contentDescription = null,
+            tint = if (selected) scheme.primary else scheme.onSurface.copy(alpha = 0.6f),
+            modifier = Modifier.size(28.dp),
+        )
+        Spacer(modifier = Modifier.height(6.dp))
+        Text(
+            text = label,
+            fontSize = 14.sp,
+            fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
+            color = scheme.onSurface,
+        )
+    }
+}
+
+@Composable
+private fun AccentOption(
+    accentOption: AppAccent,
+    selected: Boolean,
+    modifier: Modifier = Modifier,
+    onClick: () -> Unit,
+) {
+    val scheme = MaterialTheme.colorScheme
+    Box(
+        modifier = modifier
+            .height(96.dp)
+            .clip(RoundedCornerShape(20.dp))
+            .background(scheme.surface)
+            .border(
+                width = if (selected) 2.dp else 1.dp,
+                color = if (selected) accentOption.primary else scheme.outlineVariant,
+                shape = RoundedCornerShape(20.dp),
+            )
+            .clickable(onClick = onClick)
+            .padding(14.dp),
+    ) {
+        Column(
+            verticalArrangement = Arrangement.spacedBy(10.dp),
+            modifier = Modifier.align(Alignment.CenterStart),
+        ) {
+            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                ColorDot(color = accentOption.primary, size = 26.dp)
+                ColorDot(color = accentOption.soft, size = 20.dp)
+                Box(
+                    modifier = Modifier
+                        .size(16.dp)
+                        .clip(CircleShape)
+                        .background(accentOption.lightBackground)
+                        .border(1.dp, scheme.outlineVariant, CircleShape),
+                )
+            }
+            Text(
+                text = stringResource(accentOption.labelRes()),
+                fontSize = 15.sp,
+                fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
+                color = scheme.onSurface,
+            )
+        }
+        if (selected) {
+            Box(
+                contentAlignment = Alignment.Center,
+                modifier = Modifier
+                    .align(Alignment.TopEnd)
+                    .size(24.dp)
+                    .clip(CircleShape)
+                    .background(accentOption.primary),
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.Check,
+                    contentDescription = null,
+                    tint = Color.White,
+                    modifier = Modifier.size(15.dp),
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun ColorDot(color: Color, size: androidx.compose.ui.unit.Dp) {
+    Box(
+        modifier = Modifier
+            .size(size)
+            .clip(CircleShape)
+            .background(color),
+    )
+}
+
+@Composable
+private fun ThemePreview(accent: AppAccent, dark: Boolean) {
+    val scheme = MaterialTheme.colorScheme
+    val previewBg = if (dark) accent.darkBackground else accent.lightBackground
+    val previewCard = if (dark) accent.darkSurface else Color.White
+    val previewText = if (dark) Color.White else Color(0xFF081F45)
+
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text(
+            text = stringResource(R.string.settings_preview),
+            fontSize = 13.sp,
+            fontWeight = FontWeight.SemiBold,
+            color = scheme.onBackground.copy(alpha = 0.6f),
+        )
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(128.dp)
+                .clip(RoundedCornerShape(22.dp))
+                .background(previewBg)
+                .border(1.dp, scheme.outlineVariant, RoundedCornerShape(22.dp))
+                .padding(14.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp),
+        ) {
+            // Barra superior de la vista previa
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(30.dp)
+                    .clip(RoundedCornerShape(12.dp))
+                    .background(accent.primary)
+                    .padding(horizontal = 12.dp),
+                contentAlignment = Alignment.CenterStart,
+            ) {
+                Box(
+                    modifier = Modifier
+                        .width(72.dp)
+                        .height(7.dp)
+                        .clip(RoundedCornerShape(percent = 50))
+                        .background(Color.White.copy(alpha = 0.85f)),
+                )
+            }
+            Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                Box(
+                    modifier = Modifier
+                        .weight(1f)
+                        .height(52.dp)
+                        .clip(RoundedCornerShape(14.dp))
+                        .background(previewCard)
+                        .padding(10.dp),
+                ) {
+                    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Box(
+                            modifier = Modifier
+                                .width(56.dp)
+                                .height(7.dp)
+                                .clip(RoundedCornerShape(percent = 50))
+                                .background(accent.primary.copy(alpha = 0.75f)),
+                        )
+                        Box(
+                            modifier = Modifier
+                                .width(38.dp)
+                                .height(7.dp)
+                                .clip(RoundedCornerShape(percent = 50))
+                                .background(previewText.copy(alpha = 0.35f)),
+                        )
+                    }
+                }
+                Box(
+                    modifier = Modifier
+                        .size(52.dp)
+                        .clip(CircleShape)
+                        .background(accent.soft),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Box(
+                        modifier = Modifier
+                            .size(20.dp)
+                            .clip(CircleShape)
+                            .background(accent.primary),
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun LanguageOption(
+    lang: LessonLang,
+    nativeName: String,
+    selected: Boolean,
+    onClick: () -> Unit,
+) {
+    val scheme = MaterialTheme.colorScheme
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(18.dp))
+            .background(if (selected) scheme.primary.copy(alpha = 0.14f) else scheme.surface)
+            .border(
+                width = if (selected) 2.dp else 1.dp,
+                color = if (selected) scheme.primary else scheme.outlineVariant,
+                shape = RoundedCornerShape(18.dp),
+            )
+            .clickable(onClick = onClick)
+            .padding(horizontal = 16.dp, vertical = 14.dp),
+    ) {
+        Box(
+            contentAlignment = Alignment.Center,
+            modifier = Modifier
+                .size(40.dp)
+                .clip(CircleShape)
+                .background(scheme.primary.copy(alpha = 0.16f)),
+        ) {
+            Text(
+                text = lang.chip,
+                fontSize = 13.sp,
+                fontWeight = FontWeight.Bold,
+                color = scheme.primary,
+            )
+        }
+        Spacer(modifier = Modifier.width(14.dp))
+        Text(
+            text = nativeName,
+            fontSize = 17.sp,
+            fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
+            color = scheme.onSurface,
+            modifier = Modifier.weight(1f),
+        )
+        if (selected) {
+            Icon(
+                imageVector = Icons.Rounded.Check,
+                contentDescription = null,
+                tint = scheme.primary,
+                modifier = Modifier.size(22.dp),
+            )
+        }
+    }
+}
+
+private val IconPalette: List<Color> = listOf(
+    Color(0xFFE11D48),
+    Color(0xFFF97316),
+    Color(0xFFD97706),
+    Color(0xFF059669),
+    Color(0xFF0D9488),
+    Color(0xFF2563EB),
+    Color(0xFF7C3AED),
+    Color(0xFFDB2777),
+)
+
+@Composable
+private fun IconColorSwatches(
+    label: String,
+    themeColor: Color,
+    selected: Color?,
+    onSelect: (Color?) -> Unit,
+) {
+    val scheme = MaterialTheme.colorScheme
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text(
+            text = label,
+            fontSize = 14.sp,
+            fontWeight = FontWeight.SemiBold,
+            color = scheme.onSurface.copy(alpha = 0.85f),
+        )
+        Row(
+            horizontalArrangement = Arrangement.spacedBy(10.dp),
+            modifier = Modifier
+                .fillMaxWidth()
+                .horizontalScroll(rememberScrollState())
+                .padding(vertical = 2.dp),
+        ) {
+            IconSwatch(
+                color = themeColor,
+                selected = selected == null,
+                onClick = { onSelect(null) },
+            )
+            IconPalette.forEach { color ->
+                IconSwatch(
+                    color = color,
+                    selected = selected == color,
+                    onClick = { onSelect(color) },
+                )
+            }
+        }
+        Text(
+            text = stringResource(R.string.settings_icon_theme),
+            fontSize = 11.sp,
+            color = scheme.onSurface.copy(alpha = 0.55f),
+        )
+    }
+}
+
+@Composable
+private fun IconSwatch(
+    color: Color,
+    selected: Boolean,
+    onClick: () -> Unit,
+) {
+    val scheme = MaterialTheme.colorScheme
+    Box(
+        contentAlignment = Alignment.Center,
+        modifier = Modifier
+            .size(42.dp)
+            .clip(CircleShape)
+            .background(color)
+            .border(
+                width = if (selected) 3.dp else 1.dp,
+                color = if (selected) scheme.onBackground else scheme.outlineVariant,
+                shape = CircleShape,
+            )
+            .clickable(onClick = onClick),
+    ) {
+        if (selected) {
+            Icon(
+                imageVector = Icons.Rounded.Check,
+                contentDescription = null,
+                tint = if (color.luminance() > 0.55f) Color(0xFF111827) else Color.White,
+                modifier = Modifier.size(20.dp),
+            )
+        }
+    }
+}

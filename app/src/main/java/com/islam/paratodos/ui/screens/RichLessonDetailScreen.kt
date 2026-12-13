@@ -1,0 +1,799 @@
+package com.islam.paratodos.ui.screens
+
+import android.content.ClipData
+import android.content.ClipboardManager
+import android.content.Context
+import android.widget.Toast
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.ArrowBack
+import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material.icons.rounded.ContentCopy
+import androidx.compose.material.icons.rounded.Favorite
+import androidx.compose.material.icons.rounded.FavoriteBorder
+import androidx.compose.material.icons.rounded.School
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.LayoutDirection
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.islam.paratodos.R
+import com.islam.paratodos.ui.CardTone
+import com.islam.paratodos.ui.LessonStore
+import com.islam.paratodos.ui.components.IconBadge3D
+import com.islam.paratodos.ui.lessons.BlockType
+import com.islam.paratodos.ui.lessons.LessonBlock
+import com.islam.paratodos.ui.lessons.LessonLang
+import com.islam.paratodos.ui.lessons.LessonSection
+import com.islam.paratodos.ui.lessons.RichLesson
+import com.islam.paratodos.ui.lessons.RichLessonRepository
+import com.islam.paratodos.ui.theme.Rose
+import com.islam.paratodos.ui.theme.currentIconPrimary
+import com.islam.paratodos.ui.theme.currentIconSecondary
+
+/**
+ * Detalle de una lección extensa: introducción, secciones con subtítulos,
+ * evidencias del Corán y de la Sunna auténtica, ejemplo, preguntas y
+ * respuestas, resumen y botón para copiar la lección completa.
+ *
+ * Conserva el diseño de la sección: tarjetas rosa y azul, tipografía
+ * serif en los títulos y acentos en rosa.
+ */
+@Composable
+fun RichLessonDetailScreen(
+    sectionIndex: Int,
+    lessonNumber: Int,
+    icons: List<ImageVector>,
+    onBack: () -> Unit,
+    onOpenLesson: (Int) -> Unit,
+) {
+    val context = LocalContext.current
+    val scheme = MaterialTheme.colorScheme
+    val isDark = scheme.background.luminance() < 0.5f
+
+    var lang by remember { mutableStateOf(LessonStore.lessonLanguage(context)) }
+    val lesson: RichLesson? = remember(lessonNumber, lang, sectionIndex) {
+        RichLessonRepository.load(context, lessonNumber, lang, sectionIndex)
+    }
+
+    if (lesson == null) {
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .background(scheme.background),
+        ) {
+            RichTopBar(
+                lessonNumber = lessonNumber,
+                lang = lang,
+                isDark = isDark,
+                onBack = onBack,
+                onCopy = null,
+            )
+            Text(
+                text = "…",
+                modifier = Modifier.padding(24.dp),
+                color = scheme.onBackground,
+            )
+        }
+        return
+    }
+
+    val lessonIndex = lessonNumber - 1
+    val available = RichLessonRepository.availableCount(context, sectionIndex)
+    val hasNext = lessonIndex < available - 1
+
+    var isFavorite by remember(lessonNumber) {
+        mutableStateOf(LessonStore.isFavorite(context, sectionIndex, lessonIndex))
+    }
+    var isCompleted by remember(lessonNumber) {
+        mutableStateOf(LessonStore.isCompleted(context, sectionIndex, lessonIndex))
+    }
+
+    fun copyLesson() {
+        val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
+        clipboard.setPrimaryClip(ClipData.newPlainText("lesson", lesson.asPlainText()))
+        Toast.makeText(context, lesson.lang.copiedLabel, Toast.LENGTH_SHORT).show()
+    }
+
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .background(scheme.background),
+    ) {
+        RichTopBar(
+            lessonNumber = lessonNumber,
+            lang = lang,
+            isDark = isDark,
+            onBack = onBack,
+            onCopy = { copyLesson() },
+        )
+
+        CompositionLocalProvider(
+            LocalLayoutDirection provides if (lesson.lang.rtl) LayoutDirection.Rtl else LayoutDirection.Ltr,
+        ) {
+            LazyColumn(
+                modifier = Modifier.fillMaxSize(),
+                contentPadding = PaddingValues(
+                    start = 16.dp,
+                    end = 16.dp,
+                    top = 4.dp,
+                    bottom = 28.dp,
+                ),
+                verticalArrangement = Arrangement.spacedBy(12.dp),
+            ) {
+                item(key = "title") {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        IconBadge3D(
+                            icon = icons.getOrElse(lessonIndex) { icons.first() },
+                            tone = if (lessonIndex % 2 == 0) CardTone.Pink else CardTone.Blue,
+                            size = Dp(56f),
+                        )
+                        Spacer(modifier = Modifier.width(14.dp))
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = "${lesson.lang.lessonWord} " +
+                                    lessonNumber.toString().padStart(3, '0'),
+                                fontSize = 11.5.sp,
+                                letterSpacing = 1.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = currentIconPrimary(),
+                                textAlign = if (lesson.lang.rtl) TextAlign.End else TextAlign.Start,
+                                modifier = Modifier.fillMaxWidth(),
+                            )
+                            Spacer(modifier = Modifier.height(4.dp))
+                            Text(
+                                text = lesson.title,
+                                fontSize = 23.sp,
+                                lineHeight = 29.sp,
+                                fontFamily = FontFamily.Serif,
+                                fontWeight = FontWeight.Bold,
+                                color = scheme.onBackground,
+                                textAlign = if (lesson.lang.rtl) TextAlign.End else TextAlign.Start,
+                                modifier = Modifier.fillMaxWidth(),
+                            )
+                        }
+                    }
+                }
+
+                item(key = "language") {
+                    RichLanguageSelector(
+                        selected = lang,
+                        isDark = isDark,
+                        onSelect = { chosen ->
+                            if (chosen != lang) {
+                                lang = chosen
+                                LessonStore.setLessonLanguage(context, chosen)
+                            }
+                        },
+                    )
+                }
+
+                item(key = "intro") {
+                    RichContentCard(
+                        label = lesson.lang.introLabel,
+                        container = if (isDark) Color(0xFF16345E) else Color(0xFFE8F0FB),
+                        isDark = isDark,
+                    ) {
+                        Text(
+                            text = lesson.intro,
+                            fontSize = 15.5.sp,
+                            lineHeight = 25.sp,
+                            color = scheme.onBackground,
+                            textAlign = if (lesson.lang.rtl) TextAlign.End else TextAlign.Start,
+                        )
+                    }
+                }
+
+                lesson.sections.forEachIndexed { sectionIndexInLesson, section ->
+                    item(key = "section-$sectionIndexInLesson") {
+                        RichSectionBlock(
+                            index = sectionIndexInLesson,
+                            section = section,
+                            lang = lesson.lang,
+                            isDark = isDark,
+                        )
+                    }
+                }
+
+                item(key = "example") {
+                    RichContentCard(
+                        label = lesson.lang.exampleLabel,
+                        container = if (isDark) currentIconPrimary().copy(alpha = 0.16f) else Color(0xFFFDE9F3),
+                        isDark = isDark,
+                    ) {
+                        Text(
+                            text = lesson.example,
+                            fontSize = 15.5.sp,
+                            lineHeight = 25.sp,
+                            color = scheme.onBackground,
+                            textAlign = if (lesson.lang.rtl) TextAlign.End else TextAlign.Start,
+                        )
+                    }
+                }
+
+                if (lesson.qa.isNotEmpty()) {
+                    item(key = "qa") {
+                        RichQaCard(lesson = lesson, isDark = isDark)
+                    }
+                }
+
+                item(key = "summary") {
+                    RichContentCard(
+                        label = lesson.lang.summaryLabel,
+                        container = if (isDark) Color(0xFF123A2B) else Color(0xFFE7F7F0),
+                        isDark = isDark,
+                    ) {
+                        Text(
+                            text = lesson.summary,
+                            fontSize = 15.5.sp,
+                            lineHeight = 25.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            color = scheme.onBackground,
+                            textAlign = if (lesson.lang.rtl) TextAlign.End else TextAlign.Start,
+                        )
+                    }
+                }
+
+                item(key = "copy") {
+                    OutlinedButton(
+                        onClick = { copyLesson() },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(52.dp),
+                        shape = RoundedCornerShape(26.dp),
+                        border = androidx.compose.foundation.BorderStroke(1.5.dp, currentIconPrimary()),
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.ContentCopy,
+                            contentDescription = null,
+                            modifier = Modifier.size(19.dp),
+                            tint = currentIconPrimary(),
+                        )
+                        Spacer(modifier = Modifier.width(8.dp))
+                        Text(
+                            text = lesson.lang.copyLabel,
+                            fontSize = 14.5.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = currentIconPrimary(),
+                        )
+                    }
+                }
+
+                item(key = "actions") {
+                    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(10.dp),
+                        ) {
+                            OutlinedButton(
+                                onClick = {
+                                    isFavorite = LessonStore.toggleFavorite(
+                                        context, sectionIndex, lessonIndex,
+                                    )
+                                },
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .height(50.dp),
+                                shape = RoundedCornerShape(25.dp),
+                                border = androidx.compose.foundation.BorderStroke(
+                                    width = 1.5.dp,
+                                    color = if (isFavorite) currentIconPrimary() else scheme.outline.copy(alpha = 0.5f),
+                                ),
+                            ) {
+                                Icon(
+                                    imageVector = if (isFavorite) {
+                                        Icons.Rounded.Favorite
+                                    } else {
+                                        Icons.Rounded.FavoriteBorder
+                                    },
+                                    contentDescription = null,
+                                    modifier = Modifier.size(19.dp),
+                                    tint = if (isFavorite) currentIconPrimary() else scheme.onBackground.copy(alpha = 0.7f),
+                                )
+                                Spacer(modifier = Modifier.width(7.dp))
+                                Text(
+                                    text = stringResource(
+                                        if (isFavorite) {
+                                            R.string.action_remove_favorite
+                                        } else {
+                                            R.string.action_add_favorite
+                                        },
+                                    ),
+                                    fontSize = 13.sp,
+                                    fontWeight = FontWeight.SemiBold,
+                                    color = if (isFavorite) currentIconPrimary() else scheme.onBackground.copy(alpha = 0.85f),
+                                    maxLines = 1,
+                                )
+                            }
+
+                            OutlinedButton(
+                                onClick = {
+                                    val newValue = !isCompleted
+                                    LessonStore.setCompleted(
+                                        context, sectionIndex, lessonIndex, newValue,
+                                    )
+                                    isCompleted = newValue
+                                    if (newValue) {
+                                        Toast.makeText(
+                                            context,
+                                            context.getString(R.string.lesson_completed_toast),
+                                            Toast.LENGTH_SHORT,
+                                        ).show()
+                                    }
+                                },
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .height(50.dp),
+                                shape = RoundedCornerShape(25.dp),
+                                border = androidx.compose.foundation.BorderStroke(
+                                    width = 1.5.dp,
+                                    color = if (isCompleted) {
+                                        Color(0xFF10B981)
+                                    } else {
+                                        scheme.outline.copy(alpha = 0.5f)
+                                    },
+                                ),
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Rounded.CheckCircle,
+                                    contentDescription = null,
+                                    modifier = Modifier.size(19.dp),
+                                    tint = if (isCompleted) {
+                                        Color(0xFF10B981)
+                                    } else {
+                                        scheme.onBackground.copy(alpha = 0.7f)
+                                    },
+                                )
+                                Spacer(modifier = Modifier.width(7.dp))
+                                Text(
+                                    text = stringResource(
+                                        if (isCompleted) {
+                                            R.string.action_mark_pending
+                                        } else {
+                                            R.string.action_mark_completed
+                                        },
+                                    ),
+                                    fontSize = 13.sp,
+                                    fontWeight = FontWeight.SemiBold,
+                                    color = if (isCompleted) {
+                                        Color(0xFF10B981)
+                                    } else {
+                                        scheme.onBackground.copy(alpha = 0.85f)
+                                    },
+                                    maxLines = 1,
+                                )
+                            }
+                        }
+
+                        Button(
+                            onClick = {
+                                if (hasNext) {
+                                    onOpenLesson(lessonIndex + 1)
+                                } else {
+                                    onBack()
+                                }
+                            },
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(52.dp),
+                            shape = RoundedCornerShape(26.dp),
+                            colors = ButtonDefaults.buttonColors(
+                                containerColor = currentIconPrimary(),
+                                contentColor = Color.White,
+                            ),
+                            elevation = ButtonDefaults.buttonElevation(
+                                defaultElevation = 6.dp,
+                                pressedElevation = 2.dp,
+                            ),
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.School,
+                                contentDescription = null,
+                                modifier = Modifier.size(20.dp),
+                            )
+                            Spacer(modifier = Modifier.width(9.dp))
+                            Text(
+                                text = stringResource(
+                                    if (hasNext) {
+                                        R.string.action_next_lesson
+                                    } else {
+                                        R.string.action_finish_section
+                                    },
+                                ),
+                                fontSize = 15.5.sp,
+                                fontWeight = FontWeight.Bold,
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun RichTopBar(
+    lessonNumber: Int,
+    lang: LessonLang,
+    isDark: Boolean,
+    onBack: () -> Unit,
+    onCopy: (() -> Unit)?,
+) {
+    val scheme = MaterialTheme.colorScheme
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .statusBarsPadding()
+            .padding(horizontal = 8.dp, vertical = 6.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        IconButton(onClick = onBack) {
+            Icon(
+                imageVector = Icons.Rounded.ArrowBack,
+                contentDescription = stringResource(R.string.action_back),
+                tint = scheme.onBackground,
+            )
+        }
+        Spacer(modifier = Modifier.width(4.dp))
+        Text(
+            text = "${lang.lessonWord} ${lessonNumber.toString().padStart(3, '0')}",
+            fontSize = 13.sp,
+            letterSpacing = 1.sp,
+            fontWeight = FontWeight.SemiBold,
+            color = currentIconPrimary(),
+        )
+        Spacer(modifier = Modifier.weight(1f))
+        if (onCopy != null) {
+            IconButton(onClick = onCopy) {
+                Icon(
+                    imageVector = Icons.Rounded.ContentCopy,
+                    contentDescription = lang.copyLabel,
+                    tint = if (isDark) currentIconSecondary() else currentIconPrimary(),
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun RichLanguageSelector(
+    selected: LessonLang,
+    isDark: Boolean,
+    onSelect: (LessonLang) -> Unit,
+) {
+    val scheme = MaterialTheme.colorScheme
+    Row(
+        modifier = Modifier.fillMaxWidth(),
+        horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        LessonLang.entries.forEach { lang ->
+            val active = lang == selected
+            Box(
+                modifier = Modifier
+                    .clip(RoundedCornerShape(50))
+                    .background(if (active) currentIconPrimary() else Color.Transparent)
+                    .border(
+                        width = 1.2.dp,
+                        color = if (active) currentIconPrimary() else scheme.outline.copy(alpha = 0.45f),
+                        shape = RoundedCornerShape(50),
+                    )
+                    .clickable { onSelect(lang) }
+                    .padding(horizontal = 18.dp, vertical = 7.dp),
+            ) {
+                Text(
+                    text = lang.chip,
+                    fontSize = 12.5.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = if (active) Color.White else scheme.onBackground.copy(alpha = 0.75f),
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun RichContentCard(
+    label: String,
+    container: Color,
+    isDark: Boolean,
+    content: @Composable () -> Unit,
+) {
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(20.dp))
+            .background(container)
+            .padding(16.dp),
+    ) {
+        Text(
+            text = label.uppercase(),
+            fontSize = 11.5.sp,
+            letterSpacing = 1.2.sp,
+            fontWeight = FontWeight.Bold,
+            color = if (isDark) currentIconSecondary() else currentIconPrimary(),
+        )
+        Spacer(modifier = Modifier.height(8.dp))
+        content()
+    }
+}
+
+@Composable
+private fun RichSectionBlock(
+    index: Int,
+    section: LessonSection,
+    lang: LessonLang,
+    isDark: Boolean,
+) {
+    val scheme = MaterialTheme.colorScheme
+    val labelColor = if (isDark) {
+        currentIconSecondary()
+    } else {
+        if (index % 2 == 0) currentIconPrimary() else Color(0xFF2563EB)
+    }
+    val container = if (index % 2 == 0) {
+        if (isDark) currentIconPrimary().copy(alpha = 0.12f) else Color(0xFFFDE9F3)
+    } else {
+        if (isDark) Color(0xFF16345E) else Color(0xFFE8F0FB)
+    }
+
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(20.dp))
+            .background(container)
+            .padding(16.dp),
+    ) {
+        Text(
+            text = "${lang.partLabel} ${(index + 1).toString().padStart(2, '0')}",
+            fontSize = 11.sp,
+            letterSpacing = 1.1.sp,
+            fontWeight = FontWeight.Bold,
+            color = labelColor,
+            textAlign = if (lang.rtl) TextAlign.End else TextAlign.Start,
+            modifier = Modifier.fillMaxWidth(),
+        )
+        Spacer(modifier = Modifier.height(6.dp))
+        Text(
+            text = section.heading,
+            fontSize = 18.sp,
+            lineHeight = 24.sp,
+            fontFamily = FontFamily.Serif,
+            fontWeight = FontWeight.Bold,
+            color = scheme.onBackground,
+            textAlign = if (lang.rtl) TextAlign.End else TextAlign.Start,
+            modifier = Modifier.fillMaxWidth(),
+        )
+        Spacer(modifier = Modifier.height(10.dp))
+
+        section.blocks.forEach { block ->
+            RichBlock(block = block, lang = lang, isDark = isDark, accent = labelColor)
+            Spacer(modifier = Modifier.height(10.dp))
+        }
+    }
+}
+
+@Composable
+private fun RichBlock(
+    block: LessonBlock,
+    lang: LessonLang,
+    isDark: Boolean,
+    accent: Color,
+) {
+    val scheme = MaterialTheme.colorScheme
+    val align = if (lang.rtl) TextAlign.End else TextAlign.Start
+    when (block.type) {
+        BlockType.SUBHEADING -> {
+            Text(
+                text = block.text,
+                fontSize = 15.8.sp,
+                lineHeight = 23.sp,
+                fontWeight = FontWeight.Bold,
+                color = scheme.onBackground,
+                textAlign = align,
+                modifier = Modifier.fillMaxWidth(),
+            )
+        }
+
+        BlockType.PARAGRAPH -> {
+            Text(
+                text = block.text,
+                fontSize = 15.2.sp,
+                lineHeight = 25.sp,
+                color = scheme.onBackground.copy(alpha = 0.92f),
+                textAlign = align,
+                modifier = Modifier.fillMaxWidth(),
+            )
+        }
+
+        BlockType.LIST -> {
+            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                block.items.forEach { item ->
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.Top,
+                    ) {
+                        Box(
+                            modifier = Modifier
+                                .padding(top = 8.dp)
+                                .size(6.dp)
+                                .background(accent, CircleShape),
+                        )
+                        Spacer(modifier = Modifier.width(9.dp))
+                        Text(
+                            text = item,
+                            fontSize = 15.sp,
+                            lineHeight = 23.sp,
+                            color = scheme.onBackground.copy(alpha = 0.92f),
+                            textAlign = align,
+                            modifier = Modifier.weight(1f),
+                        )
+                    }
+                }
+            }
+        }
+
+        BlockType.QURAN, BlockType.HADITH -> {
+            val isQuran = block.type == BlockType.QURAN
+            val quoteBg = when {
+                isQuran && isDark -> currentIconPrimary().copy(alpha = 0.18f)
+                isQuran -> Color(0xFFFFFFFF).copy(alpha = 0.72f)
+                isDark -> Color(0xFF1C4272)
+                else -> Color(0xFFFFFFFF).copy(alpha = 0.75f)
+            }
+            val badge = when {
+                isQuran -> currentIconPrimary()
+                else -> Color(0xFF2563EB)
+            }
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(RoundedCornerShape(14.dp))
+                    .background(quoteBg)
+                    .padding(12.dp),
+            ) {
+                Text(
+                    text = "«${block.text}»",
+                    fontSize = 15.2.sp,
+                    lineHeight = 25.sp,
+                    fontFamily = FontFamily.Serif,
+                    fontStyle = FontStyle.Italic,
+                    color = scheme.onBackground,
+                    textAlign = align,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                Spacer(modifier = Modifier.height(8.dp))
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Box(
+                        modifier = Modifier
+                            .clip(RoundedCornerShape(10.dp))
+                            .background(badge)
+                            .padding(horizontal = 9.dp, vertical = 3.dp),
+                    ) {
+                        Text(
+                            text = if (isQuran) {
+                                quranLabel(lang)
+                            } else {
+                                hadithLabel(lang)
+                            },
+                            fontSize = 10.5.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = Color.White,
+                        )
+                    }
+                    Spacer(modifier = Modifier.width(8.dp))
+                    Text(
+                        text = block.reference,
+                        fontSize = 12.5.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        color = scheme.onBackground.copy(alpha = 0.75f),
+                        textAlign = align,
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun RichQaCard(lesson: RichLesson, isDark: Boolean) {
+    val scheme = MaterialTheme.colorScheme
+    RichContentCard(
+        label = lesson.lang.qaLabel,
+        container = if (isDark) Color(0xFF16345E) else Color(0xFFE8F0FB),
+        isDark = isDark,
+    ) {
+        Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+            lesson.qa.forEachIndexed { index, item ->
+                Column(modifier = Modifier.fillMaxWidth()) {
+                    Text(
+                        text = "${lesson.lang.questionWord} ${index + 1}",
+                        fontSize = 11.5.sp,
+                        letterSpacing = 0.8.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = currentIconSecondary(),
+                        textAlign = if (lesson.lang.rtl) TextAlign.End else TextAlign.Start,
+                        modifier = Modifier.fillMaxWidth(),
+                    )
+                    Spacer(modifier = Modifier.height(3.dp))
+                    Text(
+                        text = item.question,
+                        fontSize = 15.2.sp,
+                        lineHeight = 23.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        color = scheme.onBackground,
+                        textAlign = if (lesson.lang.rtl) TextAlign.End else TextAlign.Start,
+                        modifier = Modifier.fillMaxWidth(),
+                    )
+                    Spacer(modifier = Modifier.height(4.dp))
+                    Text(
+                        text = item.answer,
+                        fontSize = 14.8.sp,
+                        lineHeight = 23.sp,
+                        color = scheme.onBackground.copy(alpha = 0.86f),
+                        textAlign = if (lesson.lang.rtl) TextAlign.End else TextAlign.Start,
+                        modifier = Modifier.fillMaxWidth(),
+                    )
+                }
+            }
+        }
+    }
+}
+
+private fun quranLabel(lang: LessonLang): String = when (lang) {
+    LessonLang.ES -> "Corán"
+    LessonLang.PT -> "Corão"
+    LessonLang.AR -> "القرآن"
+}
+
+private fun hadithLabel(lang: LessonLang): String = when (lang) {
+    LessonLang.ES -> "Hadiz auténtico"
+    LessonLang.PT -> "Hadith autêntico"
+    LessonLang.AR -> "حديث صحيح"
+}

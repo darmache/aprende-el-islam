@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">إسلام للجميع</string>
+    <string name="app_name_launcher">Islam Para Todos</string>
+
+    <!-- شاشة الترحيب -->
+    <string name="welcome_title_part1">الإسلام</string>
+    <string name="welcome_title_part2">للجميع</string>
+    <string name="welcome_subtitle">تعرّف على الإسلام بوضوح وبساطة وباللغة العربية</string>
+    <string name="action_start">ابدأ</string>
+
+    <!-- الواجهة الرئيسية -->
+    <string name="home_menu">فتح القائمة</string>
+    <string name="home_toggle_theme">التبديل بين الوضع الليلي والنهاري</string>
+
+    <!-- التنقل السفلي -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_lessons">الدروس</string>
+    <string name="nav_search">البحث</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- الأقسام -->
+    <string name="section_what_is_islam">ما هو الإسلام؟</string>
+    <string name="section_belief">العقيدة</string>
+    <string name="section_belief_full">العقيدة الإسلامية</string>
+    <string name="section_tawhid">التوحيد</string>
+    <string name="section_pillars">أركان الإسلام</string>
+    <string name="section_prayer">الصلاة</string>
+    <string name="section_quran">القرآن الكريم</string>
+    <string name="section_prophet">النبي محمد ﷺ</string>
+    <string name="section_prophets_stories">قصص الأنبياء</string>
+    <string name="section_faq">الأسئلة الشائعة</string>
+
+    <!-- الصفحات المؤقتة -->
+    <string name="placeholder_message">هذا القسم سيكون متاحًا قريبًا.</string>
+    <string name="action_back">رجوع</string>
+
+    <!-- القائمة الجانبية -->
+    <string name="drawer_title">القائمة</string>
+    <string name="drawer_about">حول التطبيق</string>
+
+    <!-- القسم 03 · ما هو الإسلام؟ -->
+    <string name="lesson_number">الدرس %1$d</string>
+    <string name="section_progress">تقدمك</string>
+    <string name="lessons_progress">الدروس المكتملة: %1$d من %2$d</string>
+    <string name="lesson_language">اللغة</string>
+    <string name="lessons_plan">%1$d من %2$d درسًا متاحًا · تُضاف 5 دروس في كل دفعة</string>
+    <string name="lesson_explanation">الشرح</string>
+    <string name="lesson_evidence">الدليل</string>
+    <string name="lesson_evidence_quran">القرآن</string>
+    <string name="lesson_evidence_hadith">حديث صحيح</string>
+    <string name="lesson_example">مثال عملي</string>
+    <string name="lesson_summary">الخلاصة</string>
+    <string name="action_add_favorite">أضف إلى المفضلة</string>
+    <string name="action_remove_favorite">إزالة من المفضلة</string>
+    <string name="action_mark_completed">وضع علامة مكتمل</string>
+    <string name="action_completed">مكتمل</string>
+    <string name="action_mark_pending">وضع علامة غير مكتمل</string>
+    <string name="action_next_lesson">الدرس التالي</string>
+    <string name="action_finish_section">العودة إلى الرئيسية</string>
+    <string name="lesson_completed_toast">أكملت الدرس. هكذا يتقدم المرء!</string>
+
+    <!-- مراجعة الدروس -->
+    <string name="quiz_title">المراجعة</string>
+    <string name="quiz_count">%1$d أسئلة للمراجعة</string>
+    <string name="quiz_question">السؤال %1$d</string>
+    <string name="quiz_score">الصحيحة: %1$d من %2$d</string>
+    <string name="quiz_correct">إجابة صحيحة!</string>
+    <string name="quiz_wrong">الإجابة الصحيحة:</string>
+    <string name="quiz_pending">اختر إجابة</string>
+
+    <!-- القسم 06 · أركان الإسلام الخمسة -->
+    <string name="pillars_title">أركان الإسلام الخمسة</string>
+    <string name="pillar_shahada">الشهادتان</string>
+    <string name="pillar_salah">الصلاة</string>
+    <string name="pillar_zakat">الزكاة</string>
+    <string name="pillar_sawm">الصيام</string>
+    <string name="pillar_hajj">الحج</string>
+    <string name="pillar_lessons">%1$d/%2$d درس</string>
+
+    <!-- القسم 09 · المرأة في الإسلام -->
+    <string name="section_women">المرأة في الإسلام</string>
+
+    <!-- القسم 11 · المسلمون الجدد -->
+    <string name="section_new_muslims">المسلمون الجدد</string>
+
+    <!-- القسم 12 · الأدعية والأذكار -->
+    <string name="section_duas">الأدعية والأذكار</string>
+
+    <!-- القسم 13 · التواصل عبر واتساب -->
+    <string name="section_whatsapp">التواصل عبر واتساب</string>
+    <!-- الإعدادات -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_appearance">المظهر</string>
+    <string name="settings_light">الوضع النهاري</string>
+    <string name="settings_dark">الوضع الليلي</string>
+    <string name="settings_theme_color">لون الثيم</string>
+    <string name="settings_preview">معاينة</string>
+    <string name="theme_rose">وردي</string>
+    <string name="theme_emerald">زمردي</string>
+    <string name="theme_azure">أزرق</string>
+    <string name="theme_violet">بنفسجي</string>
+    <string name="theme_gold">ذهبي</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_developer">المطور: Darmache fatah 🇩🇿</string>
+    <string name="settings_contact">تواصل معنا عبر واتساب</string>
+    <string name="settings_whatsapp_missing">واتساب غير مثبت على الجهاز</string>
+    <!-- حول التطبيق -->
+    <string name="about_intro">تطبيق تعليمي إسلامي يهدف إلى تعريف الناس بالإسلام وتعليم المسلمين والمسلمات أمور دينهم بأسلوب سهل وواضح، وخاصة المسلمين الجدد.</string>
+    <string name="about_mission_title">رسالتنا</string>
+    <string name="about_mission">نشر العلم النافع والتعريف بالإسلام من خلال القرآن الكريم والسنة النبوية الصحيحة.</string>
+    <string name="about_features_title">ماذا يقدم التطبيق؟</string>
+    <string name="about_feature_1">تعليم أركان الإسلام والإيمان.</string>
+    <string name="about_feature_2">تعليم التوحيد والعقيدة الإسلامية.</string>
+    <string name="about_feature_3">تعليم الوضوء والصلاة.</string>
+    <string name="about_feature_4">الأدعية والأذكار الصحيحة.</string>
+    <string name="about_feature_5">شرح معاني القرآن الكريم.</string>
+    <string name="about_feature_6">تعليم الأخلاق والآداب الإسلامية.</string>
+    <string name="about_feature_7">التعريف بسيرة النبي محمد ﷺ.</string>
+    <string name="about_feature_8">الإجابة عن الأسئلة المتعلقة بالإسلام.</string>
+    <string name="about_sources_title">مصادر المحتوى</string>
+    <string name="about_sources">القرآن الكريم والسنة النبوية الصحيحة، مع توثيق الأدلة ومراجعة المحتوى والترجمات.</string>
+    <string name="about_goal_title">هدفنا</string>
+    <string name="about_goal">تسهيل تعلم الإسلام لجميع الناس، مهما كانت لغتهم أو مستواهم المعرفي.</string>
+    <string name="about_closing">نسأل الله أن يجعل هذا العمل نافعًا وخالصًا لوجهه الكريم.</string>
+    <!-- ألوان الأيقونات -->
+    <string name="settings_icon_colors">ألوان الأيقونات</string>
+    <string name="settings_icon_one_color">لون واحد لكل الأيقونات</string>
+    <string name="settings_icon_primary">الأيقونات الأساسية</string>
+    <string name="settings_icon_secondary">الأيقونات الثانوية</string>
+    <string name="settings_icon_theme">الثيم</string>
+    <string name="settings_icon_reset">إعادة التعيين</string>
+</resources>

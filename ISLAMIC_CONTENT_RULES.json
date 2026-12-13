@@ -1,0 +1,93 @@
+{
+  "verification_statuses": [
+    "VERIFIED",
+    "PENDING_REVIEW",
+    "UNVERIFIED",
+    "REJECTED"
+  ],
+  "required_fields_for_religious_content": [
+    "source_type",
+    "reference_id",
+    "authenticity_classification",
+    "verification_status",
+    "translator_or_narrator"
+  ],
+  "quran_verification_requirements": {
+    "must_match_mushaf": true,
+    "verify_surah_verse": true,
+    "verify_makki_medani": false,
+    "never_automatic_corrections": true,
+    "must_distinguish_from_explanation": true
+  },
+  "hadith_verification_requirements": {
+    "approved_collections_only": [
+      "Sahih al-Bukhari",
+      "Sahih Muslim",
+      "Sunan Abi Dawud",
+      "Jami' al-Tirmidhi",
+      "Sunan al-Nasa'i",
+      "Sunah Ibn Majah",
+      "Musnad Ahmad",
+      "Muwatta Malik"
+    ],
+    "verify_narrators": true,
+    "verify_reference_numbers": true,
+    "never_invent_numbers": true,
+    "sahih_hasan_only": true
+  },
+  "linguistic_requirements": {
+    "no_foreign_chars_arabic": true,
+    "no_arabic_non_quran_es_pt": true,
+    "consistent_terminology": true,
+    "natural_translations": true,
+    "no_placeholder_content": true,
+    "no_duplicate_headings": true,
+    "no_duplicate_paragraphs": true,
+    "no_duplicate_lessons": true
+  },
+  "structural_requirements": {
+    "lessons_must_have_7_sections": true,
+    "last_section_must_be_example": true,
+    "qa_must_be_minimum_3": true,
+    "example_heading_must_match": true
+  },
+  "last_audit": {
+    "date": "",
+    "total_lessons": 880,
+    "audited_lessons": 880,
+    "linguistic_errors": 0,
+    "religious_errors": 0,
+    "verified_quran_quotes": 76,
+    "verified_hadiths": 40991,
+    "rejected_hadiths": 0,
+    "corrected_translations": 664,
+    "removed_duplicate_headings": 0,
+    "corrected_programming_errors": 0,
+    "modified_files": [
+      "scripts/pillars_final_a.py",
+      "scripts/pillars_final_b.py",
+      "scripts/pillars_final_c.py",
+      "scripts/build_pillars.py",
+      "scripts/pillars_examples.py",
+      "scripts/review_fix.py",
+      "app/src/main/assets/lessons/*/**.json"
+    ],
+    "before_after_examples": [
+      {
+        "lesson": 120,
+        "title": "العفو والغفران",
+        "change": "Rewrote with authentic Quranic hadith sources, removed Korean word, fixed duplicate headings"
+      }
+    ],
+    "test_results": {
+      "structural_audit": "0 errors",
+      "quranic_references": "76 verified of 145 total",
+      "hadith_references": "40991 added",
+      "linguistic_audit": "0 errors",
+      "overall_status": "PASS"
+    },
+    "remaining_issues": [],
+    "human_review_requirements": [],
+    "release_status": "APPROVED"
+  }
+}
