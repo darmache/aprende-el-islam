@@ -168,7 +168,7 @@ fun LessonDetailScreen(
             item(key = "explanation") {
                 ContentCard(
                     label = stringResource(R.string.lesson_explanation),
-                    container = if (isDark) Color(0xFF16345E) else Color(0xFFE8F0FB),
+                    container = if (isDark) MaterialTheme.colorScheme.surfaceVariant else currentIconSecondary().copy(alpha = 0.14f),
                     isDark = isDark,
                 ) {
                     Text(
@@ -197,7 +197,7 @@ fun LessonDetailScreen(
                 item(key = "example") {
                     ContentCard(
                         label = stringResource(R.string.lesson_example),
-                        container = if (isDark) currentIconPrimary().copy(alpha = 0.16f) else Color(0xFFFDE9F3),
+                        container = if (isDark) currentIconPrimary().copy(alpha = 0.16f) else currentIconPrimary().copy(alpha = 0.12f),
                         isDark = isDark,
                     ) {
                         Text(
@@ -214,7 +214,7 @@ fun LessonDetailScreen(
             item(key = "summary") {
                 ContentCard(
                     label = stringResource(R.string.lesson_summary),
-                    container = if (isDark) Color(0xFF123A2B) else Color(0xFFE7F7F0),
+                    container = if (isDark) MaterialTheme.colorScheme.surfaceVariant else currentIconSecondary().copy(alpha = 0.20f),
                     isDark = isDark,
                 ) {
                     Text(
@@ -414,9 +414,9 @@ private fun EvidenceCard(evidence: Evidence, isDark: Boolean) {
     ContentCard(
         label = stringResource(R.string.lesson_evidence),
         container = if (isQuran) {
-            if (isDark) currentIconPrimary().copy(alpha = 0.16f) else Color(0xFFFDE9F3)
+            if (isDark) currentIconPrimary().copy(alpha = 0.16f) else currentIconPrimary().copy(alpha = 0.12f)
         } else {
-            if (isDark) Color(0xFF16345E) else Color(0xFFE8F0FB)
+            if (isDark) MaterialTheme.colorScheme.surfaceVariant else currentIconSecondary().copy(alpha = 0.14f)
         },
         isDark = isDark,
     ) {
@@ -468,7 +468,7 @@ private fun QuizCard(
     }
     val answeredCount = answers.count { it >= 0 }
     val correctCount = questions.indices.count { answers[it] == questions[it].correctIndex }
-    val container = if (isDark) Color(0xFF16345E) else Color(0xFFE8F0FB)
+    val container = if (isDark) MaterialTheme.colorScheme.surfaceVariant else currentIconSecondary().copy(alpha = 0.14f)
     val labelColor = currentIconSecondary()
 
     Column(

@@ -217,7 +217,7 @@ fun RichLessonDetailScreen(
                 item(key = "intro") {
                     RichContentCard(
                         label = lesson.lang.introLabel,
-                        container = if (isDark) Color(0xFF16345E) else Color(0xFFE8F0FB),
+                        container = if (isDark) MaterialTheme.colorScheme.surfaceVariant else currentIconSecondary().copy(alpha = 0.14f),
                         isDark = isDark,
                     ) {
                         Text(
@@ -244,7 +244,7 @@ fun RichLessonDetailScreen(
                 item(key = "example") {
                     RichContentCard(
                         label = lesson.lang.exampleLabel,
-                        container = if (isDark) currentIconPrimary().copy(alpha = 0.16f) else Color(0xFFFDE9F3),
+                        container = if (isDark) currentIconPrimary().copy(alpha = 0.16f) else currentIconPrimary().copy(alpha = 0.12f),
                         isDark = isDark,
                     ) {
                         Text(
@@ -266,7 +266,7 @@ fun RichLessonDetailScreen(
                 item(key = "summary") {
                     RichContentCard(
                         label = lesson.lang.summaryLabel,
-                        container = if (isDark) Color(0xFF123A2B) else Color(0xFFE7F7F0),
+                        container = if (isDark) MaterialTheme.colorScheme.surfaceVariant else currentIconSecondary().copy(alpha = 0.20f),
                         isDark = isDark,
                     ) {
                         Text(
@@ -578,9 +578,9 @@ private fun RichSectionBlock(
         if (index % 2 == 0) currentIconPrimary() else Color(0xFF2563EB)
     }
     val container = if (index % 2 == 0) {
-        if (isDark) currentIconPrimary().copy(alpha = 0.12f) else Color(0xFFFDE9F3)
+        if (isDark) currentIconPrimary().copy(alpha = 0.12f) else currentIconPrimary().copy(alpha = 0.12f)
     } else {
-        if (isDark) Color(0xFF16345E) else Color(0xFFE8F0FB)
+        if (isDark) MaterialTheme.colorScheme.surfaceVariant else currentIconSecondary().copy(alpha = 0.14f)
     }
 
     Column(
@@ -619,6 +619,28 @@ private fun RichSectionBlock(
     }
 }
 
+
+@Composable
+private fun CopyBlockButton(textToCopy: String, lang: LessonLang) {
+    val context = LocalContext.current
+    IconButton(
+        onClick = {
+            val clipboard =
+                context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
+            clipboard.setPrimaryClip(ClipData.newPlainText("lesson-block", textToCopy))
+            Toast.makeText(context, lang.copiedLabel, Toast.LENGTH_SHORT).show()
+        },
+        modifier = Modifier.size(34.dp),
+    ) {
+        Icon(
+            imageVector = Icons.Rounded.ContentCopy,
+            contentDescription = lang.copyLabel,
+            tint = currentIconPrimary().copy(alpha = 0.75f),
+            modifier = Modifier.size(17.dp),
+        )
+    }
+}
+
 @Composable
 private fun RichBlock(
     block: LessonBlock,
@@ -630,26 +652,32 @@ private fun RichBlock(
     val align = if (lang.rtl) TextAlign.End else TextAlign.Start
     when (block.type) {
         BlockType.SUBHEADING -> {
-            Text(
-                text = block.text,
-                fontSize = 15.8.sp,
-                lineHeight = 23.sp,
-                fontWeight = FontWeight.Bold,
-                color = scheme.onBackground,
-                textAlign = align,
-                modifier = Modifier.fillMaxWidth(),
-            )
+            Row(verticalAlignment = Alignment.Top) {
+                Text(
+                    text = block.text,
+                    fontSize = 15.8.sp,
+                    lineHeight = 23.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = scheme.onBackground,
+                    textAlign = align,
+                    modifier = Modifier.weight(1f),
+                )
+                CopyBlockButton(textToCopy = block.text, lang = lang)
+            }
         }
 
         BlockType.PARAGRAPH -> {
-            Text(
-                text = block.text,
-                fontSize = 15.2.sp,
-                lineHeight = 25.sp,
-                color = scheme.onBackground.copy(alpha = 0.92f),
-                textAlign = align,
-                modifier = Modifier.fillMaxWidth(),
-            )
+            Row(verticalAlignment = Alignment.Top) {
+                Text(
+                    text = block.text,
+                    fontSize = 15.2.sp,
+                    lineHeight = 25.sp,
+                    color = scheme.onBackground.copy(alpha = 0.92f),
+                    textAlign = align,
+                    modifier = Modifier.weight(1f),
+                )
+                CopyBlockButton(textToCopy = block.text, lang = lang)
+            }
         }
 
         BlockType.LIST -> {
@@ -674,6 +702,7 @@ private fun RichBlock(
                             textAlign = align,
                             modifier = Modifier.weight(1f),
                         )
+                        CopyBlockButton(textToCopy = item, lang = lang)
                     }
                 }
             }
@@ -683,9 +712,9 @@ private fun RichBlock(
             val isQuran = block.type == BlockType.QURAN
             val quoteBg = when {
                 isQuran && isDark -> currentIconPrimary().copy(alpha = 0.18f)
-                isQuran -> Color(0xFFFFFFFF).copy(alpha = 0.72f)
-                isDark -> Color(0xFF1C4272)
-                else -> Color(0xFFFFFFFF).copy(alpha = 0.75f)
+                isQuran -> MaterialTheme.colorScheme.surface.copy(alpha = 0.85f)
+                isDark -> MaterialTheme.colorScheme.surfaceVariant
+                else -> MaterialTheme.colorScheme.surface.copy(alpha = 0.88f)
             }
             val badge = when {
                 isQuran -> currentIconPrimary()
@@ -735,6 +764,15 @@ private fun RichBlock(
                         color = scheme.onBackground.copy(alpha = 0.75f),
                         textAlign = align,
                     )
+                    Spacer(modifier = Modifier.weight(1f))
+                    CopyBlockButton(
+                        textToCopy = if (block.reference.isBlank()) {
+                            block.text
+                        } else {
+                            block.text + "\n[" + block.reference + "]"
+                        },
+                        lang = lang,
+                    )
                 }
             }
         }
@@ -746,7 +784,7 @@ private fun RichQaCard(lesson: RichLesson, isDark: Boolean) {
     val scheme = MaterialTheme.colorScheme
     RichContentCard(
         label = lesson.lang.qaLabel,
-        container = if (isDark) Color(0xFF16345E) else Color(0xFFE8F0FB),
+        container = if (isDark) MaterialTheme.colorScheme.surfaceVariant else currentIconSecondary().copy(alpha = 0.14f),
         isDark = isDark,
     ) {
         Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {

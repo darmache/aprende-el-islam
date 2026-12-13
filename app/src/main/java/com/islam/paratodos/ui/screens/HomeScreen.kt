@@ -214,8 +214,8 @@ private fun SectionCard(
     )
 
     val container = when (section.tone) {
-        CardTone.Pink -> if (darkMode) currentIconPrimary().copy(alpha = 0.18f) else Color(0xFFFDE9F3)
-        CardTone.Blue -> if (darkMode) Color(0xFF16345E) else Color(0xFFE8F0FB)
+        CardTone.Pink -> if (darkMode) currentIconPrimary().copy(alpha = 0.18f) else currentIconPrimary().copy(alpha = 0.12f)
+        CardTone.Blue -> if (darkMode) MaterialTheme.colorScheme.surfaceVariant else currentIconSecondary().copy(alpha = 0.14f)
     }
     val iconColor = when (section.tone) {
         CardTone.Pink -> currentIconPrimary()

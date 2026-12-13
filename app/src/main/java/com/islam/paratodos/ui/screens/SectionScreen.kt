@@ -208,7 +208,7 @@ private fun SectionHeaderImage(@DrawableRes headerImage: Int) {
 private fun ProgressCard(progress: Float, done: Int, total: Int) {
     val scheme = MaterialTheme.colorScheme
     val isDark = scheme.background.luminance() < 0.5f
-    val container = if (isDark) currentIconPrimary().copy(alpha = 0.16f) else Color(0xFFFDE9F3)
+    val container = if (isDark) currentIconPrimary().copy(alpha = 0.16f) else currentIconPrimary().copy(alpha = 0.12f)
 
     Box(
         modifier = Modifier
@@ -265,8 +265,8 @@ private fun LessonRow(
     val isDark = scheme.background.luminance() < 0.5f
     val tone = if (index % 2 == 0) CardTone.Pink else CardTone.Blue
     val container = when (tone) {
-        CardTone.Pink -> if (isDark) currentIconPrimary().copy(alpha = 0.16f) else Color(0xFFFDE9F3)
-        CardTone.Blue -> if (isDark) Color(0xFF16345E) else Color(0xFFE8F0FB)
+        CardTone.Pink -> if (isDark) currentIconPrimary().copy(alpha = 0.16f) else currentIconPrimary().copy(alpha = 0.12f)
+        CardTone.Blue -> if (isDark) MaterialTheme.colorScheme.surfaceVariant else currentIconSecondary().copy(alpha = 0.14f)
     }
 
     val interaction = remember { MutableInteractionSource() }
