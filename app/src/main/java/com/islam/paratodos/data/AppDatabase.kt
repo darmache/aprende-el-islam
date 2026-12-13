@@ -115,7 +115,7 @@ class AppDatabase(context: Context) : SQLiteOpenHelper(
             Triple("el-profeta", "El profeta Muhammad ﷺ", "النبي محمد ﷺ"),
             Triple("historias-profetas", "Historias de los profetas", "قصص الأنبياء"),
             Triple("la-mujer", "La mujer en el Islam", "المرأة في الإسلام"),
-            Triple("preguntas-frecuentes", "Preguntas frecuentes", "الأسئلة الشائعة"),
+            Triple("el-wudu", "La ablución (Wudu)", "الوضوء"),
             Triple("nuevos-musulmanes", "Nuevos musulmanes", "المسلمون الجدد"),
             Triple("duas-recuerdos", "Súplicas y recuerdos", "الأدعية والأذكار"),
             Triple("whatsapp", "Comunicación por WhatsApp", "التواصل عبر واتساب"),

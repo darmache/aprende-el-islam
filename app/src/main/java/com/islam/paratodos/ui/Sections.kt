@@ -17,9 +17,9 @@ import androidx.compose.material.icons.rounded.Mosque
 import androidx.compose.material.icons.rounded.NightsStay
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.PersonAdd
-import androidx.compose.material.icons.rounded.Quiz
 import androidx.compose.material.icons.rounded.RecordVoiceOver
 import androidx.compose.material.icons.rounded.VolunteerActivism
+import androidx.compose.material.icons.rounded.WaterDrop
 import androidx.compose.material.icons.rounded.Woman
 import androidx.compose.ui.graphics.vector.ImageVector
 import com.islam.paratodos.R
@@ -50,7 +50,7 @@ val homeSections: List<SectionDef> = listOf(
     SectionDef(R.string.section_prophet, Icons.Rounded.Person, CardTone.Pink),
     SectionDef(R.string.section_prophets_stories, Icons.Rounded.AutoStories, CardTone.Blue),
     SectionDef(R.string.section_women, Icons.Rounded.Woman, CardTone.Pink),
-    SectionDef(R.string.section_faq, Icons.Rounded.Quiz, CardTone.Blue),
+    SectionDef(R.string.section_wudu, Icons.Rounded.WaterDrop, CardTone.Blue),
     SectionDef(R.string.section_new_muslims, Icons.Rounded.PersonAdd, CardTone.Pink),
     SectionDef(R.string.section_duas, Icons.Rounded.RecordVoiceOver, CardTone.Blue),
     SectionDef(R.string.section_whatsapp, Icons.Rounded.Message, CardTone.Pink),
