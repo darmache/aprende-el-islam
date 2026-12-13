@@ -4,6 +4,7 @@ import android.content.Context
 import android.content.res.Configuration
 import android.graphics.Color
 import android.os.Bundle
+import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
@@ -73,6 +74,12 @@ class MainActivity : ComponentActivity() {
             // El icono exterior sigue al tema elegido.
             LaunchedEffect(accent) {
                 LauncherIcons.apply(this@MainActivity, accent)
+                // Notifica sin cerrar la aplicación ni reiniciarla.
+                Toast.makeText(
+                    this@MainActivity,
+                    getString(R.string.settings_icon_applied),
+                    Toast.LENGTH_SHORT,
+                ).show()
             }
 
             var fontChoice by remember {
