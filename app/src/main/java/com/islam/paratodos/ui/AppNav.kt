@@ -1,6 +1,5 @@
 package com.islam.paratodos.ui
 
-import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.tween
@@ -61,52 +60,21 @@ import com.islam.paratodos.R
 import com.islam.paratodos.ui.components.IslamicLogo
 import com.islam.paratodos.ui.screens.AboutScreen
 import com.islam.paratodos.ui.screens.HomeScreen
-import com.islam.paratodos.ui.screens.LessonDetailScreen
 import com.islam.paratodos.ui.screens.PlaceholderScreen
+import com.islam.paratodos.ui.screens.FavoritesScreen
+import com.islam.paratodos.ui.screens.LessonsScreen
 import com.islam.paratodos.ui.screens.SearchScreen
 import com.islam.paratodos.ui.screens.QuranReaderScreen
 import com.islam.paratodos.ui.screens.RichLessonDetailScreen
 import com.islam.paratodos.ui.screens.RichSectionScreen
-import com.islam.paratodos.ui.screens.SectionScreen
 import com.islam.paratodos.ui.screens.SettingsScreen
 import com.islam.paratodos.ui.screens.WelcomeScreen
-import com.islam.paratodos.ui.islamLessons
 import com.islam.paratodos.ui.lessons.LessonLang
 import com.islam.paratodos.ui.theme.AppAccent
 import com.islam.paratodos.ui.theme.AppFont
 import com.islam.paratodos.ui.theme.Rose
 import kotlinx.coroutines.launch
 import com.islam.paratodos.ui.theme.currentIconPrimary
-
-/** Contenido real de una sección que ya tiene lecciones. */
-private data class SectionLessons(
-    @StringRes val titleRes: Int,
-    @DrawableRes val headerImage: Int,
-    val lessons: List<LessonDef>,
-    val icons: List<ImageVector>,
-)
-
-private fun sectionLessonsFor(index: Int): SectionLessons? = when (index) {
-    0 -> SectionLessons(
-        titleRes = homeSections[0].titleRes,
-        headerImage = R.drawable.islamic_header,
-        lessons = islamLessons,
-        icons = lessonIcons,
-    )
-    1 -> SectionLessons(
-        titleRes = R.string.section_belief_full,
-        headerImage = R.drawable.creencia_header,
-        lessons = beliefLessons,
-        icons = beliefLessonIcons,
-    )
-    2 -> SectionLessons(
-        titleRes = R.string.section_tawhid,
-        headerImage = R.drawable.tawhid_header,
-        lessons = tawhidLessons,
-        icons = tawhidLessonIcons,
-    )
-    else -> null
-}
 
 /** Rutas de navegación de la aplicación. */
 object Routes {
@@ -292,8 +260,20 @@ fun AppNav(
                                     onFontChange = onFontChange,
                                     onFontScaleChange = onFontScaleChange,
                                 )
+                            } else if (tab.route == Routes.LECCIONES) {
+                                LessonsScreen(
+                                    onOpenSection = { index ->
+                                        navController.navigate(Routes.seccion(index))
+                                    },
+                                )
                             } else if (tab.route == Routes.BUSCAR) {
                                 SearchScreen(
+                                    onOpenLesson = { section, lesson ->
+                                        navController.navigate(Routes.leccion(section, lesson))
+                                    },
+                                )
+                            } else if (tab.route == Routes.FAVORITOS) {
+                                FavoritesScreen(
                                     onOpenLesson = { section, lesson ->
                                         navController.navigate(Routes.leccion(section, lesson))
                                     },
@@ -324,58 +304,27 @@ fun AppNav(
                 ) { entry ->
                     val index = (entry.arguments?.getInt("index") ?: 0)
                         .coerceIn(0, homeSections.lastIndex)
-                    val richSection = index == 0 || index == 1 || index == 2 ||
-                        index == 3 || index == 5 || index == 8 || index == 9 ||
-                        com.islam.paratodos.content.LessonCatalog.hasContent(
-                            appContext, index,
-                        )
-                    if (richSection) {
-                        // Secciones con lecciones extensas en español y árabe:
-                        // 03 · ¿Qué es el Islam?, 04 · La creencia (aqeedah), 05 · El Tawhid y 08 · El Corán.
-                        val richHeader = if (index == 2) {
-                            R.drawable.tawhid_header
-                        } else {
-                            R.drawable.islamic_header
-                        }
-                        val richIcons = if (index == 2) tawhidLessonIcons else lessonIcons
-                        RichSectionScreen(
-                            sectionIndex = index,
-                            title = stringResource(homeSections[index].titleRes),
-                            headerImage = richHeader,
-                            icons = richIcons,
-                            onBack = { navController.popBackStack() },
-                            onOpenLesson = { lesson ->
-                                navController.navigate(Routes.leccion(index, lesson))
-                            },
-                            onOpenQuranReader = {
-                                navController.navigate(Routes.QURAN_READER)
-                            },
-                        )
+                    // Las quince ventanas comparten el mismo lector de contenido:
+                    // índice local, validación, idioma, progreso y lecciones.
+                    val richHeader = if (index == 2) {
+                        R.drawable.tawhid_header
                     } else {
-                        val content = sectionLessonsFor(index)
-                        if (content != null) {
-                            // Secciones con lecciones reales (04 · La creencia, 05 · El Tawhid).
-                            SectionScreen(
-                                sectionIndex = index,
-                                title = stringResource(content.titleRes),
-                                headerImage = content.headerImage,
-                                lessons = content.lessons,
-                                icons = content.icons,
-                                onBack = { navController.popBackStack() },
-                                onOpenLesson = { lesson ->
-                                    navController.navigate(Routes.leccion(index, lesson))
-                                },
-                            )
-                        } else {
-                            // El resto de secciones siguen siendo páginas temporales.
-                            PlaceholderScreen(
-                                title = stringResource(homeSections[index].titleRes),
-                                icon = homeSections[index].icon,
-                                showBack = true,
-                                onBack = { navController.popBackStack() },
-                            )
-                        }
+                        R.drawable.islamic_header
                     }
+                    val richIcons = if (index == 2) tawhidLessonIcons else lessonIcons
+                    RichSectionScreen(
+                        sectionIndex = index,
+                        title = stringResource(homeSections[index].titleRes),
+                        headerImage = richHeader,
+                        icons = richIcons,
+                        onBack = { navController.popBackStack() },
+                        onOpenLesson = { lesson ->
+                            navController.navigate(Routes.leccion(index, lesson))
+                        },
+                        onOpenQuranReader = {
+                            navController.navigate(Routes.QURAN_READER)
+                        },
+                    )
                 }
 
                 composable(
@@ -387,49 +336,24 @@ fun AppNav(
                 ) { entry ->
                     val section = (entry.arguments?.getInt("section") ?: 0)
                         .coerceIn(0, homeSections.lastIndex)
-                    val richLesson = section == 0 || section == 1 || section == 2 ||
-                        section == 3 || section == 5 || section == 8 || section == 9 ||
-                        com.islam.paratodos.content.LessonCatalog.hasContent(
-                            appContext, section,
-                        )
-                    if (richLesson) {
-                        val available = com.islam.paratodos.content.LessonCatalog
-                            .availableCount(appContext, section)
-                            .coerceAtLeast(1)
-                        val lesson = (entry.arguments?.getInt("lesson") ?: 0)
-                            .coerceIn(0, available - 1)
-                        val richIcons = if (section == 2) tawhidLessonIcons else lessonIcons
-                        RichLessonDetailScreen(
-                            sectionIndex = section,
-                            lessonNumber = lesson + 1,
-                            icons = richIcons,
-                            onBack = { navController.popBackStack() },
-                            onOpenLesson = { next ->
-                                navController.navigate(Routes.leccion(section, next)) {
-                                    popUpTo(Routes.seccion(section)) { inclusive = false }
-                                    launchSingleTop = true
-                                }
-                            },
-                        )
-                    } else {
-                        val content = sectionLessonsFor(section) ?: sectionLessonsFor(1)!!
-                        val lessons = content.lessons
-                        val lesson = (entry.arguments?.getInt("lesson") ?: 0)
-                            .coerceIn(0, lessons.lastIndex)
-                        LessonDetailScreen(
-                            sectionIndex = section,
-                            lessonIndex = lesson,
-                            lessons = lessons,
-                            icons = content.icons,
-                            onBack = { navController.popBackStack() },
-                            onOpenLesson = { next ->
-                                navController.navigate(Routes.leccion(section, next)) {
-                                    popUpTo(Routes.seccion(section)) { inclusive = false }
-                                    launchSingleTop = true
-                                }
-                            },
-                        )
-                    }
+                    val available = com.islam.paratodos.content.LessonCatalog
+                        .availableCount(appContext, section)
+                        .coerceAtLeast(1)
+                    val lesson = (entry.arguments?.getInt("lesson") ?: 0)
+                        .coerceIn(0, available - 1)
+                    val richIcons = if (section == 2) tawhidLessonIcons else lessonIcons
+                    RichLessonDetailScreen(
+                        sectionIndex = section,
+                        lessonNumber = lesson + 1,
+                        icons = richIcons,
+                        onBack = { navController.popBackStack() },
+                        onOpenLesson = { next ->
+                            navController.navigate(Routes.leccion(section, next)) {
+                                popUpTo(Routes.seccion(section)) { inclusive = false }
+                                launchSingleTop = true
+                            }
+                        },
+                    )
                 }
             }
         }

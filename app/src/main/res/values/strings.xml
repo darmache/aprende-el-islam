@@ -148,4 +148,11 @@
     <string name="search_hint">Buscar en las lecciones…</string>
     <string name="search_prompt">Escribe una palabra en español o en árabe para buscar en las lecciones.</string>
     <string name="search_no_results">No se han encontrado lecciones con esa palabra.</string>
+    <string name="lessons_windows_subtitle">%1$d ventanas · %2$d lecciones previstas
+%3$d disponibles sin conexión</string>
+    <string name="lessons_window_empty">Ventana preparada · pendiente de contenido</string>
+    <string name="favorites_empty">Todavía no hay lecciones favoritas. Abre una lección y pulsa el corazón.</string>
+    <string name="favorites_count">%1$d lecciones guardadas</string>
+    <string name="favorites_remove">Quitar de favoritos</string>
+    <string name="favorite_lesson_number">Lección %1$d</string>
 </resources>

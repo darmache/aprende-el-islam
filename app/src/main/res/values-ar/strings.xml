@@ -148,4 +148,11 @@
     <string name="search_hint">ابحث في الدروس…</string>
     <string name="search_prompt">اكتب كلمة بالعربية أو بالإسبانية للبحث في الدروس.</string>
     <string name="search_no_results">لم يتم العثور على دروس بهذه الكلمة.</string>
+    <string name="lessons_windows_subtitle">%1$d نافذة · %2$d درسًا مخططًا
+%3$d متاحة دون إنترنت</string>
+    <string name="lessons_window_empty">النافذة جاهزة · بانتظار المحتوى</string>
+    <string name="favorites_empty">لا توجد دروس مفضلة بعد. افتح درسًا واضغط على القلب.</string>
+    <string name="favorites_count">%1$d درسًا محفوظًا</string>
+    <string name="favorites_remove">إزالة من المفضلة</string>
+    <string name="favorite_lesson_number">الدرس %1$d</string>
 </resources>

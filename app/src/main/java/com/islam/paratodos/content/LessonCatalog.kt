@@ -82,6 +82,43 @@ object LessonCatalog {
         )
     }
 
+    /** Lecciones favoritas en orden de ventana y número, solo contenido publicado. */
+    fun favorites(context: Context, lang: LessonLang): List<SavedLesson> {
+        val ids = ContentProgressStore.favoriteIds(context)
+        if (ids.isEmpty()) return emptyList()
+        val contentLang = lang.toContentLang()
+        val result = mutableListOf<SavedLesson>()
+        ContentRepository.windows(context).forEach { window ->
+            ContentRepository.published(context, window.id).forEachIndexed { index, summary ->
+                if (summary.id in ids) {
+                    result.add(
+                        SavedLesson(
+                            id = summary.id,
+                            windowId = window.id,
+                            windowTitle = window.title(contentLang),
+                            sectionIndex = window.sectionIndex,
+                            position = index + 1,
+                            number = summary.number,
+                            title = summary.title(contentLang),
+                        ),
+                    )
+                }
+            }
+        }
+        return result
+    }
+
     private fun LessonLang.toContentLang(): ContentLang =
         if (this == LessonLang.AR) ContentLang.AR else ContentLang.ES
 }
+
+/** Lección guardada como favorita, con su ubicación real. */
+data class SavedLesson(
+    val id: String,
+    val windowId: String,
+    val windowTitle: String,
+    val sectionIndex: Int?,
+    val position: Int,
+    val number: Int,
+    val title: String,
+)
