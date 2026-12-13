@@ -10,6 +10,8 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.luminance
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.unit.Density
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
@@ -138,33 +140,44 @@ private fun accentScheme(accent: AppAccent, dark: Boolean) = if (dark) {
     )
 }
 
-private val IslamTypography = Typography(
+/** خط الواجهة المختار من الإعدادات. */
+enum class AppFont(val family: FontFamily) {
+    SANS(FontFamily.SansSerif),
+    SERIF(FontFamily.Serif),
+    MONO(FontFamily.Monospace),
+}
+
+private fun islamTypography(family: FontFamily) = Typography(
     headlineLarge = TextStyle(
-        fontFamily = FontFamily.Serif,
+        fontFamily = family,
         fontWeight = FontWeight.Bold,
         fontSize = 44.sp,
         lineHeight = 50.sp,
     ),
     headlineMedium = TextStyle(
-        fontFamily = FontFamily.Serif,
+        fontFamily = family,
         fontWeight = FontWeight.Bold,
         fontSize = 30.sp,
         lineHeight = 36.sp,
     ),
     titleLarge = TextStyle(
+        fontFamily = family,
         fontWeight = FontWeight.SemiBold,
         fontSize = 20.sp,
         lineHeight = 26.sp,
     ),
     bodyLarge = TextStyle(
+        fontFamily = family,
         fontSize = 18.sp,
         lineHeight = 26.sp,
     ),
     bodyMedium = TextStyle(
+        fontFamily = family,
         fontSize = 15.sp,
         lineHeight = 22.sp,
     ),
     labelLarge = TextStyle(
+        fontFamily = family,
         fontWeight = FontWeight.Bold,
         fontSize = 18.sp,
         letterSpacing = 0.4.sp,
@@ -176,12 +189,18 @@ fun IslamParaTodosTheme(
     accent: AppAccent = AppAccent.ROSE,
     darkTheme: Boolean = isSystemInDarkTheme(),
     iconColors: IconColors = IconColors(),
+    font: AppFont = AppFont.SANS,
+    fontScale: Float = 1f,
     content: @Composable () -> Unit,
 ) {
-    CompositionLocalProvider(LocalIconColors provides iconColors) {
+    val density = LocalDensity.current
+    CompositionLocalProvider(
+        LocalIconColors provides iconColors,
+        LocalDensity provides Density(density.density, fontScale),
+    ) {
         MaterialTheme(
             colorScheme = accentScheme(accent, darkTheme),
-            typography = IslamTypography,
+            typography = islamTypography(font.family),
             content = content,
         )
     }

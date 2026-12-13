@@ -72,6 +72,7 @@ import com.islam.paratodos.ui.screens.WelcomeScreen
 import com.islam.paratodos.ui.islamLessons
 import com.islam.paratodos.ui.lessons.LessonLang
 import com.islam.paratodos.ui.theme.AppAccent
+import com.islam.paratodos.ui.theme.AppFont
 import com.islam.paratodos.ui.theme.Rose
 import kotlinx.coroutines.launch
 import com.islam.paratodos.ui.theme.currentIconPrimary
@@ -155,6 +156,10 @@ fun AppNav(
     iconPrimary: Color?,
     iconSecondary: Color?,
     iconOneColor: Boolean,
+    font: AppFont,
+    fontPercent: Int,
+    onFontChange: (AppFont) -> Unit,
+    onFontScaleChange: (Int) -> Unit,
     onToggleDark: () -> Unit,
     onSetDarkMode: (Boolean) -> Unit,
     onAccentChange: (AppAccent) -> Unit,
@@ -281,6 +286,10 @@ fun AppNav(
                                     onIconSecondaryChange = onIconSecondaryChange,
                                     onIconOneColorChange = onIconOneColorChange,
                                     onResetIconColors = onResetIconColors,
+                                    font = font,
+                                    fontPercent = fontPercent,
+                                    onFontChange = onFontChange,
+                                    onFontScaleChange = onFontScaleChange,
                                 )
                             } else {
                                 PlaceholderScreen(

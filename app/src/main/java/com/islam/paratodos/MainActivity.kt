@@ -19,6 +19,7 @@ import com.islam.paratodos.ui.AppNav
 import com.islam.paratodos.ui.LessonStore
 import com.islam.paratodos.ui.lessons.LessonLang
 import com.islam.paratodos.ui.theme.AppAccent
+import com.islam.paratodos.ui.theme.AppFont
 import com.islam.paratodos.ui.theme.IconColors
 import com.islam.paratodos.ui.theme.IslamParaTodosTheme
 import com.islam.paratodos.ui.theme.LauncherIcons
@@ -34,6 +35,8 @@ class MainActivity : ComponentActivity() {
         private const val KEY_ICON_PRIMARY = "icon_primary"
         private const val KEY_ICON_SECONDARY = "icon_secondary"
         private const val KEY_ICON_ONE_COLOR = "icon_one_color"
+        private const val KEY_FONT = "font_choice"
+        private const val KEY_FONT_SCALE = "font_scale"
     }
 
     override fun attachBaseContext(newBase: Context) {
@@ -70,6 +73,15 @@ class MainActivity : ComponentActivity() {
             // El icono exterior sigue al tema elegido.
             LaunchedEffect(accent) {
                 LauncherIcons.apply(this@MainActivity, accent)
+            }
+
+            var fontChoice by remember {
+                mutableStateOf(
+                    AppFont.entries.getOrElse(prefs.getInt(KEY_FONT, 0)) { AppFont.SANS },
+                )
+            }
+            var fontPercent by remember {
+                mutableIntStateOf(prefs.getInt(KEY_FONT_SCALE, 100))
             }
 
             var uiLanguage by remember {
@@ -124,6 +136,8 @@ class MainActivity : ComponentActivity() {
             IslamParaTodosTheme(
                 accent = accent,
                 darkTheme = darkMode,
+                font = fontChoice,
+                fontScale = fontPercent / 100f,
                 iconColors = IconColors(
                     primary = iconPrimary ?: ComposeColor.Unspecified,
                     secondary = if (iconOneColor) {
@@ -143,6 +157,16 @@ class MainActivity : ComponentActivity() {
                     onToggleDark = { darkMode = !darkMode },
                     onSetDarkMode = { darkMode = it },
                     onAccentChange = { chosen -> accentIndex = chosen.ordinal },
+                    font = fontChoice,
+                    fontPercent = fontPercent,
+                    onFontChange = { chosen ->
+                        fontChoice = chosen
+                        prefs.edit().putInt(KEY_FONT, chosen.ordinal).apply()
+                    },
+                    onFontScaleChange = { percent ->
+                        fontPercent = percent
+                        prefs.edit().putInt(KEY_FONT_SCALE, percent).apply()
+                    },
                     onIconPrimaryChange = { color ->
                         iconPrimary = color
                         prefs.edit()

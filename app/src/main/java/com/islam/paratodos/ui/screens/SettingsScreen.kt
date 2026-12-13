@@ -31,6 +31,7 @@ import androidx.compose.material.icons.rounded.DarkMode
 import androidx.compose.material.icons.rounded.Language
 import androidx.compose.material.icons.rounded.LightMode
 import androidx.compose.material.icons.rounded.Palette
+import androidx.compose.material.icons.rounded.TextFields
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Switch
@@ -53,6 +54,7 @@ import androidx.compose.ui.unit.sp
 import com.islam.paratodos.R
 import com.islam.paratodos.ui.lessons.LessonLang
 import com.islam.paratodos.ui.theme.AppAccent
+import com.islam.paratodos.ui.theme.AppFont
 
 private const val WHATSAPP_NUMBER = "+213770339835"
 private const val WHATSAPP_LINK = "https://wa.me/213770339835"
@@ -82,6 +84,10 @@ fun SettingsScreen(
     onSetDarkMode: (Boolean) -> Unit,
     onAccentChange: (AppAccent) -> Unit,
     onSelectLanguage: (LessonLang) -> Unit,
+    font: AppFont,
+    fontPercent: Int,
+    onFontChange: (AppFont) -> Unit,
+    onFontScaleChange: (Int) -> Unit,
     onIconPrimaryChange: (Color?) -> Unit,
     onIconSecondaryChange: (Color?) -> Unit,
     onIconOneColorChange: (Boolean) -> Unit,
@@ -134,6 +140,93 @@ fun SettingsScreen(
                     selected = darkMode,
                     modifier = Modifier.weight(1f),
                     onClick = { onSetDarkMode(true) },
+                )
+            }
+
+            // ---------- Fuente: tipo y tamaño ----------
+            SettingsSectionLabel(
+                text = stringResource(R.string.settings_font),
+                icon = Icons.Rounded.TextFields,
+            )
+            Text(
+                text = stringResource(R.string.settings_font_family),
+                fontSize = 13.sp,
+                fontWeight = FontWeight.SemiBold,
+                color = scheme.onBackground.copy(alpha = 0.65f),
+            )
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                FontFamilyOption(
+                    label = stringResource(R.string.settings_font_sans),
+                    option = AppFont.SANS,
+                    selected = font == AppFont.SANS,
+                    onClick = { onFontChange(AppFont.SANS) },
+                )
+                FontFamilyOption(
+                    label = stringResource(R.string.settings_font_serif),
+                    option = AppFont.SERIF,
+                    selected = font == AppFont.SERIF,
+                    onClick = { onFontChange(AppFont.SERIF) },
+                )
+                FontFamilyOption(
+                    label = stringResource(R.string.settings_font_mono),
+                    option = AppFont.MONO,
+                    selected = font == AppFont.MONO,
+                    onClick = { onFontChange(AppFont.MONO) },
+                )
+            }
+            Text(
+                text = stringResource(R.string.settings_font_size),
+                fontSize = 13.sp,
+                fontWeight = FontWeight.SemiBold,
+                color = scheme.onBackground.copy(alpha = 0.65f),
+            )
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                FontSizeChip(
+                    label = stringResource(R.string.settings_font_small),
+                    percent = 85,
+                    selected = fontPercent == 85,
+                    modifier = Modifier.weight(1f),
+                    onClick = { onFontScaleChange(85) },
+                )
+                FontSizeChip(
+                    label = stringResource(R.string.settings_font_normal),
+                    percent = 100,
+                    selected = fontPercent == 100,
+                    modifier = Modifier.weight(1f),
+                    onClick = { onFontScaleChange(100) },
+                )
+                FontSizeChip(
+                    label = stringResource(R.string.settings_font_large),
+                    percent = 115,
+                    selected = fontPercent == 115,
+                    modifier = Modifier.weight(1f),
+                    onClick = { onFontScaleChange(115) },
+                )
+                FontSizeChip(
+                    label = stringResource(R.string.settings_font_xlarge),
+                    percent = 130,
+                    selected = fontPercent == 130,
+                    modifier = Modifier.weight(1f),
+                    onClick = { onFontScaleChange(130) },
+                )
+            }
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(RoundedCornerShape(16.dp))
+                    .background(scheme.surface)
+                    .border(1.dp, scheme.outlineVariant, RoundedCornerShape(16.dp))
+                    .padding(horizontal = 16.dp, vertical = 12.dp),
+            ) {
+                Text(
+                    text = "السلام عليكم ورحمة الله · AaBbCc 123",
+                    fontFamily = font.family,
+                    fontSize = (15f * fontPercent / 100f).sp,
+                    lineHeight = (23f * fontPercent / 100f).sp,
+                    color = scheme.onSurface,
                 )
             }
 
@@ -660,5 +753,85 @@ private fun IconSwatch(
                 modifier = Modifier.size(20.dp),
             )
         }
+    }
+}
+
+@Composable
+private fun FontFamilyOption(
+    label: String,
+    option: AppFont,
+    selected: Boolean,
+    onClick: () -> Unit,
+) {
+    val scheme = MaterialTheme.colorScheme
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(16.dp))
+            .background(if (selected) scheme.primary.copy(alpha = 0.14f) else scheme.surface)
+            .border(
+                width = if (selected) 2.dp else 1.dp,
+                color = if (selected) scheme.primary else scheme.outlineVariant,
+                shape = RoundedCornerShape(16.dp),
+            )
+            .clickable(onClick = onClick)
+            .padding(horizontal = 16.dp, vertical = 12.dp),
+    ) {
+        Text(
+            text = "السلام عليكم Aa",
+            fontFamily = option.family,
+            fontSize = 17.sp,
+            fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
+            color = scheme.onSurface,
+            modifier = Modifier.weight(1f),
+        )
+        Text(
+            text = label,
+            fontSize = 13.sp,
+            fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
+            color = if (selected) scheme.primary else scheme.onSurface.copy(alpha = 0.65f),
+        )
+        if (selected) {
+            Spacer(modifier = Modifier.width(8.dp))
+            Icon(
+                imageVector = Icons.Rounded.Check,
+                contentDescription = null,
+                tint = scheme.primary,
+                modifier = Modifier.size(20.dp),
+            )
+        }
+    }
+}
+
+@Composable
+private fun FontSizeChip(
+    label: String,
+    percent: Int,
+    selected: Boolean,
+    modifier: Modifier = Modifier,
+    onClick: () -> Unit,
+) {
+    val scheme = MaterialTheme.colorScheme
+    Box(
+        contentAlignment = Alignment.Center,
+        modifier = modifier
+            .clip(RoundedCornerShape(50))
+            .background(if (selected) scheme.primary else scheme.surface)
+            .border(
+                width = 1.dp,
+                color = if (selected) scheme.primary else scheme.outlineVariant,
+                shape = RoundedCornerShape(50),
+            )
+            .clickable(onClick = onClick)
+            .padding(vertical = 9.dp, horizontal = 4.dp),
+    ) {
+        Text(
+            text = label,
+            fontSize = 13.sp,
+            fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
+            color = if (selected) Color.White else scheme.onSurface,
+            maxLines = 1,
+        )
     }
 }
