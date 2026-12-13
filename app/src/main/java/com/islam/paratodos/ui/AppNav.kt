@@ -317,7 +317,7 @@ fun AppNav(
                 ) { entry ->
                     val index = (entry.arguments?.getInt("index") ?: 0)
                         .coerceIn(0, homeSections.lastIndex)
-                    if (index == 0 || index == 1 || index == 2 || index == 3 || index == 5 || index == 8) {
+                    if (index == 0 || index == 1 || index == 2 || index == 3 || index == 5 || index == 8 || index == 9) {
                         // Secciones con lecciones extensas en español, portugués y árabe:
                         // 03 · ¿Qué es el Islam?, 04 · La creencia (aqeedah), 05 · El Tawhid y 08 · El Corán.
                         val richHeader = if (index == 2) {
@@ -375,7 +375,7 @@ fun AppNav(
                 ) { entry ->
                     val section = (entry.arguments?.getInt("section") ?: 0)
                         .coerceIn(0, homeSections.lastIndex)
-                    if (section == 0 || section == 1 || section == 2 || section == 3 || section == 5 || section == 8) {
+                    if (section == 0 || section == 1 || section == 2 || section == 3 || section == 5 || section == 8 || section == 9) {
                         val available = com.islam.paratodos.ui.lessons.RichLessonRepository
                             .availableCount(appContext, section)
                             .coerceAtLeast(1)
