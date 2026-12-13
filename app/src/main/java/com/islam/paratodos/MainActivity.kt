@@ -21,6 +21,7 @@ import com.islam.paratodos.ui.lessons.LessonLang
 import com.islam.paratodos.ui.theme.AppAccent
 import com.islam.paratodos.ui.theme.IconColors
 import com.islam.paratodos.ui.theme.IslamParaTodosTheme
+import com.islam.paratodos.ui.theme.LauncherIcons
 import java.util.Locale
 
 class MainActivity : ComponentActivity() {
@@ -65,6 +66,11 @@ class MainActivity : ComponentActivity() {
                 mutableIntStateOf(prefs.getInt(KEY_ACCENT, 0))
             }
             val accent = AppAccent.entries.getOrElse(accentIndex) { AppAccent.ROSE }
+
+            // El icono exterior sigue al tema elegido.
+            LaunchedEffect(accent) {
+                LauncherIcons.apply(this@MainActivity, accent)
+            }
 
             var uiLanguage by remember {
                 mutableStateOf(

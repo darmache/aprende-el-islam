@@ -243,6 +243,7 @@ fun RichLessonDetailScreen(
                     }
                 }
 
+                if (lesson.example.isNotBlank()) {
                 item(key = "example") {
                     RichContentCard(
                         label = lesson.lang.exampleLabel,
@@ -259,6 +260,7 @@ fun RichLessonDetailScreen(
                             textAlign = if (lesson.lang.rtl) TextAlign.End else TextAlign.Start,
                         )
                     }
+                }
                 }
 
                 if (lesson.qa.isNotEmpty()) {
