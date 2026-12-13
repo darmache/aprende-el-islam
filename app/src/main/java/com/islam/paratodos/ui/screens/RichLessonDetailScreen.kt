@@ -217,6 +217,8 @@ fun RichLessonDetailScreen(
                 item(key = "intro") {
                     RichContentCard(
                         label = lesson.lang.introLabel,
+                        copyText = lesson.intro,
+                        lang = lesson.lang,
                         container = if (isDark) MaterialTheme.colorScheme.surfaceVariant else currentIconSecondary().copy(alpha = 0.14f),
                         isDark = isDark,
                     ) {
@@ -244,6 +246,8 @@ fun RichLessonDetailScreen(
                 item(key = "example") {
                     RichContentCard(
                         label = lesson.lang.exampleLabel,
+                        copyText = lesson.example,
+                        lang = lesson.lang,
                         container = if (isDark) currentIconPrimary().copy(alpha = 0.16f) else currentIconPrimary().copy(alpha = 0.12f),
                         isDark = isDark,
                     ) {
@@ -266,6 +270,8 @@ fun RichLessonDetailScreen(
                 item(key = "summary") {
                     RichContentCard(
                         label = lesson.lang.summaryLabel,
+                        copyText = lesson.summary,
+                        lang = lesson.lang,
                         container = if (isDark) MaterialTheme.colorScheme.surfaceVariant else currentIconSecondary().copy(alpha = 0.20f),
                         isDark = isDark,
                     ) {
@@ -543,6 +549,8 @@ private fun RichContentCard(
     label: String,
     container: Color,
     isDark: Boolean,
+    copyText: String? = null,
+    lang: LessonLang? = null,
     content: @Composable () -> Unit,
 ) {
     Column(
@@ -552,13 +560,19 @@ private fun RichContentCard(
             .background(container)
             .padding(16.dp),
     ) {
-        Text(
-            text = label.uppercase(),
-            fontSize = 11.5.sp,
-            letterSpacing = 1.2.sp,
-            fontWeight = FontWeight.Bold,
-            color = if (isDark) currentIconSecondary() else currentIconPrimary(),
-        )
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                text = label.uppercase(),
+                fontSize = 11.5.sp,
+                letterSpacing = 1.2.sp,
+                fontWeight = FontWeight.Bold,
+                color = if (isDark) currentIconSecondary() else currentIconPrimary(),
+                modifier = Modifier.weight(1f),
+            )
+            if (copyText != null && lang != null) {
+                CopyBlockButton(textToCopy = copyText, lang = lang)
+            }
+        }
         Spacer(modifier = Modifier.height(8.dp))
         content()
     }
@@ -590,15 +604,33 @@ private fun RichSectionBlock(
             .background(container)
             .padding(16.dp),
     ) {
-        Text(
-            text = "${lang.partLabel} ${(index + 1).toString().padStart(2, '0')}",
-            fontSize = 11.sp,
-            letterSpacing = 1.1.sp,
-            fontWeight = FontWeight.Bold,
-            color = labelColor,
-            textAlign = if (lang.rtl) TextAlign.End else TextAlign.Start,
-            modifier = Modifier.fillMaxWidth(),
-        )
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                text = "${lang.partLabel} ${(index + 1).toString().padStart(2, '0')}",
+                fontSize = 11.sp,
+                letterSpacing = 1.1.sp,
+                fontWeight = FontWeight.Bold,
+                color = labelColor,
+                textAlign = if (lang.rtl) TextAlign.End else TextAlign.Start,
+                modifier = Modifier.weight(1f),
+            )
+            CopyBlockButton(
+                textToCopy = buildString {
+                    append(section.heading)
+                    section.blocks.forEach { block ->
+                        append("\n\n")
+                        if (block.text.isNotBlank()) append(block.text)
+                        if (block.reference.isNotBlank()) {
+                            append("\n[").append(block.reference).append("]")
+                        }
+                        block.items.forEach { item ->
+                            append("\n\u2022 ").append(item)
+                        }
+                    }
+                },
+                lang = lang,
+            )
+        }
         Spacer(modifier = Modifier.height(6.dp))
         Text(
             text = section.heading,
@@ -786,19 +818,34 @@ private fun RichQaCard(lesson: RichLesson, isDark: Boolean) {
         label = lesson.lang.qaLabel,
         container = if (isDark) MaterialTheme.colorScheme.surfaceVariant else currentIconSecondary().copy(alpha = 0.14f),
         isDark = isDark,
+        copyText = buildString {
+            lesson.qa.forEachIndexed { qaIndex, qaItem ->
+                if (qaIndex > 0) append("\n\n")
+                append(lesson.lang.questionWord).append(' ').append(qaIndex + 1)
+                append("\n").append(qaItem.question)
+                append("\n").append(qaItem.answer)
+            }
+        },
+        lang = lesson.lang,
     ) {
         Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
             lesson.qa.forEachIndexed { index, item ->
                 Column(modifier = Modifier.fillMaxWidth()) {
-                    Text(
-                        text = "${lesson.lang.questionWord} ${index + 1}",
-                        fontSize = 11.5.sp,
-                        letterSpacing = 0.8.sp,
-                        fontWeight = FontWeight.Bold,
-                        color = currentIconSecondary(),
-                        textAlign = if (lesson.lang.rtl) TextAlign.End else TextAlign.Start,
-                        modifier = Modifier.fillMaxWidth(),
-                    )
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(
+                            text = "${lesson.lang.questionWord} ${index + 1}",
+                            fontSize = 11.5.sp,
+                            letterSpacing = 0.8.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = currentIconSecondary(),
+                            textAlign = if (lesson.lang.rtl) TextAlign.End else TextAlign.Start,
+                            modifier = Modifier.weight(1f),
+                        )
+                        CopyBlockButton(
+                            textToCopy = item.question + "\n" + item.answer,
+                            lang = lesson.lang,
+                        )
+                    }
                     Spacer(modifier = Modifier.height(3.dp))
                     Text(
                         text = item.question,
