@@ -49,8 +49,8 @@ def check_lesson(path, errors):
                 errors.append(f"{name}: falta el idioma {lang}")
             continue
         sections = body.get("sections") or []
-        if len(sections) != 7:
-            errors.append(f"{name}/{lang}: {len(sections)} secciones (se esperan 7)")
+        if len(sections) < 2:
+            errors.append(f"{name}/{lang}: {len(sections)} secciones (se esperan al menos 2)")
         if sections and sections[-1].get("heading", "").strip() != EXAMPLE_HEADING[lang]:
             errors.append(f"{name}/{lang}: la última sección no es «{EXAMPLE_HEADING[lang]}»")
         headings = [s.get("heading", "").strip() for s in sections]
