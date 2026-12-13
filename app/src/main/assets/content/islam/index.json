@@ -1,6 +1,16 @@
 {
   "schemaVersion": 1,
   "windowId": "islam",
-  "count": 0,
-  "lessons": []
+  "count": 1,
+  "lessons": [
+    {
+      "id": "islam-0001",
+      "number": 1,
+      "status": "draft",
+      "titles": {
+        "ar": "ما هو الإسلام؟",
+        "es": "¿Qué es el Islam?"
+      }
+    }
+  ]
 }
