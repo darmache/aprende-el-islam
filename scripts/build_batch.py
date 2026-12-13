@@ -129,12 +129,11 @@ def rebuild_index(out_dir, section):
             "n": number,
             "ar": data["ar"]["title"],
             "es": data["es"]["title"],
-            "pt": (data.get("pt") or {}).get("title", data["es"]["title"]),
         })
     lessons.sort(key=lambda item: item["n"])
     index = {
         "section": section,
-        "lang": ["ar", "es", "pt"],
+        "lang": ["ar", "es"],
         "count": len(lessons),
         "lessons": lessons,
     }

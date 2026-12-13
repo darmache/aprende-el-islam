@@ -2,28 +2,29 @@
   "section": "islam",
   "lang": [
     "ar",
-    "es",
-    "pt"
+    "es"
   ],
-  "count": 3,
+  "count": 4,
   "lessons": [
     {
       "n": 1,
       "ar": "ما هو الإسلام؟",
-      "es": "¿Qué es el Islam?",
-      "pt": "¿Qué es el Islam?"
+      "es": "¿Qué es el Islam?"
     },
     {
       "n": 2,
       "ar": "من هو الله؟ وكيف نتعرف على خالقنا؟",
-      "es": "¿Quién es Allah? ¿Y cómo conocemos a nuestro Creador?",
-      "pt": "¿Quién es Allah? ¿Y cómo conocemos a nuestro Creador?"
+      "es": "¿Quién es Allah? ¿Y cómo conocemos a nuestro Creador?"
     },
     {
       "n": 3,
       "ar": "لماذا خلقنا الله؟ وما الغاية من حياتنا؟",
-      "es": "¿Por qué nos creó Allah? ¿Cuál es el propósito de nuestra vida?",
-      "pt": "¿Por qué nos creó Allah? ¿Cuál es el propósito de nuestra vida?"
+      "es": "¿Por qué nos creó Allah? ¿Cuál es el propósito de nuestra vida?"
+    },
+    {
+      "n": 4,
+      "ar": "ماذا تعني عبادة الله؟ وكيف نعبده بطريقة صحيحة؟",
+      "es": "¿Qué significa adorar a Allah? ¿Y cómo lo adoramos correctamente?"
     }
   ]
 }
