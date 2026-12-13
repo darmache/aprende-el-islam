@@ -7,7 +7,7 @@ Uso:
     python3 scripts/build_preview.py pillars    # solo una sección
 
 Salida (en la raíz del proyecto, servida por http.server):
-    preview-<seccion>.html   visor de lecciones (AR / ES / PT)
+    preview-<seccion>.html   visor de lecciones (AR / ES)
     preview.html             índice de secciones
 """
 import json
@@ -18,12 +18,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ASSETS = os.path.join(ROOT, "app", "src", "main", "assets", "lessons")
 
 SECTIONS = [
-    ("islam", "¿Qué es el Islam?", "أركان الإسلام والإسلام", "O que é o Islã?"),
-    ("aqeedah", "La creencia", "أركان الإيمان", "A crença"),
-    ("tawhid", "El Tawhid", "التوحيد", "O Tawhid"),
-    ("pillars", "Los cinco pilares", "أركان الإسلام", "Os cinco pilares"),
-    ("quran", "El Corán", "القرآن الكريم", "O Corão"),
-    ("women", "La mujer en el Islam", "المرأة في الإسلام", "A mulher no Islã"),
+    ("islam", "¿Qué es el Islam?", "أركان الإسلام والإسلام"),
+    ("aqeedah", "La creencia", "أركان الإيمان"),
+    ("tawhid", "El Tawhid", "التوحيد"),
+    ("pillars", "Los cinco pilares", "أركان الإسلام"),
+    ("quran", "El Corán", "القرآن الكريم"),
+    ("women", "La mujer en el Islam", "المرأة في الإسلام"),
 ]
 
 LABELS = {
@@ -53,19 +53,6 @@ LABELS = {
         "empty": "Pronto se añadirán nuevas lecciones",
         "back": "Todas las secciones",
     },
-    "pt": {
-        "intro": "Introdução",
-        "example": "Exemplo prático",
-        "qa": "Perguntas e respostas",
-        "summary": "Resumo",
-        "copy": "Copiar lição",
-        "copied": "Copiado",
-        "lesson": "Lição",
-        "question": "Pergunta",
-        "answer": "Resposta",
-        "empty": "Em breve serão adicionadas novas lições",
-        "back": "Todas as seções",
-    },
 }
 
 
@@ -87,7 +74,7 @@ def load_section(slug):
         if not isinstance(number, int):
             continue
         item = {"n": number}
-        for lang in ("ar", "es", "pt"):
+        for lang in ("ar", "es"):
             body = data.get(lang)
             if not isinstance(body, dict):
                 continue
@@ -109,7 +96,7 @@ def safe_json(value):
     return json.dumps(value, ensure_ascii=False).replace("</", "<\\/")
 
 
-def viewer(slug, title_es, title_ar, title_pt, lessons):
+def viewer(slug, title_es, title_ar, lessons):
     data = safe_json(lessons)
     labels = safe_json(LABELS)
     empty = LABELS["ar"]["empty"]
@@ -348,13 +335,13 @@ renderDoc();
 
 def index_page(counts):
     rows = []
-    for slug, es, ar, pt in SECTIONS:
+    for slug, es, ar in SECTIONS:
         count = counts.get(slug, 0)
         state = f"{count} lecciones" if count else "vacío · فارغ"
         rows.append(
             f'<a class="row" href="preview-{slug}.html">'
             f'<span class="t">{ar}</span>'
-            f'<span class="d">{es} · {pt}</span>'
+            f'<span class="d">{es}</span>'
             f'<span class="c">{state}</span></a>'
         )
     return """<!DOCTYPE html>
@@ -381,7 +368,7 @@ p.sub { color:#9db9c0; font-size:13px; margin:0 0 22px; }
 <body>
 <div class="wrap">
   <h1>Islam Para Todos · vista previa del contenido</h1>
-  <p class="sub">Ver y copiar las lecciones en árabe, español y portugués · عرض ونسخ الدروس</p>
+  <p class="sub">Ver y copiar las lecciones en árabe y español · عرض ونسخ الدروس</p>
   """ + "\n  ".join(rows) + """
 </div>
 </body>
@@ -392,14 +379,14 @@ p.sub { color:#9db9c0; font-size:13px; margin:0 0 22px; }
 def main():
     wanted = sys.argv[1:] or [slug for slug, *_ in SECTIONS]
     counts = {}
-    for slug, es, ar, pt in SECTIONS:
+    for slug, es, ar in SECTIONS:
         lessons = load_section(slug)
         counts[slug] = len(lessons)
         if slug not in wanted and len(wanted) != len(SECTIONS):
             continue
         output = os.path.join(ROOT, f"preview-{slug}.html")
         with open(output, "w", encoding="utf-8") as handle:
-            handle.write(viewer(slug, es, ar, pt, lessons))
+            handle.write(viewer(slug, es, ar, lessons))
         print(f"{slug}: {len(lessons)} lecciones -> {os.path.basename(output)}")
     with open(os.path.join(ROOT, "preview.html"), "w", encoding="utf-8") as handle:
         handle.write(index_page(counts))
