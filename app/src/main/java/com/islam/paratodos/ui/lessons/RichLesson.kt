@@ -63,7 +63,7 @@ enum class LessonLang(
     }
 }
 
-enum class BlockType { PARAGRAPH, SUBHEADING, QURAN, HADITH, LIST }
+enum class BlockType { PARAGRAPH, SUBHEADING, QURAN, HADITH, LIST, IMAGE }
 
 /** Bloque de contenido dentro de una sección. */
 data class LessonBlock(
@@ -124,6 +124,12 @@ data class RichLesson(
                         appendLine("(${block.reference})")
                         appendLine()
                     }
+                    BlockType.IMAGE -> {
+                        if (block.reference.isNotBlank()) {
+                            appendLine("[imagen] ${block.reference}")
+                            appendLine()
+                        }
+                    }
                 }
             }
             appendLine()
@@ -172,6 +178,7 @@ object RichLessonRepository {
         SECTION_PILLARS to "lessons/pillars",
         SECTION_QURAN to "lessons/quran",
         SECTION_WOMEN to "lessons/women",
+        9 to "lessons/wudu",
     )
 
     private fun dirFor(sectionIndex: Int): String =
@@ -274,6 +281,7 @@ object RichLessonRepository {
                             "q" -> BlockType.QURAN
                             "h" -> BlockType.HADITH
                             "list" -> BlockType.LIST
+                            "img" -> BlockType.IMAGE
                             else -> BlockType.PARAGRAPH
                         }
                         val items = mutableListOf<String>()

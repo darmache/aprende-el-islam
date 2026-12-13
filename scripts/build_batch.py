@@ -64,6 +64,12 @@ def build_sections(secs, example, lang):
                 if len(ev) == 2 and ev[0] == "q":
                     ref, text = quran_verse(ev[1], lang)
                     blocks.append({"t": "q", "ref": ref, "x": text})
+                elif ev[0] == "img":
+                    blocks.append({
+                        "t": "img",
+                        "x": ev[1],
+                        "ref": ev[2] if len(ev) > 2 else "",
+                    })
                 else:
                     kind, ref, text = ev
                     blocks.append({"t": kind, "ref": ref, "x": text})

@@ -3,10 +3,12 @@ package com.islam.paratodos.ui.screens
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
+import android.graphics.BitmapFactory
 import android.widget.Toast
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -47,8 +49,10 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.stringResource
@@ -737,6 +741,36 @@ private fun RichBlock(
                             modifier = Modifier.weight(1f),
                         )
                         CopyBlockButton(textToCopy = item, lang = lang)
+                    }
+                }
+            }
+        }
+
+        BlockType.IMAGE -> {
+            val context = LocalContext.current
+            val bitmap = remember(block.text) {
+                runCatching {
+                    context.assets.open(block.text).use { BitmapFactory.decodeStream(it) }
+                }.getOrNull()
+            }
+            if (bitmap != null) {
+                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Image(
+                        bitmap = bitmap.asImageBitmap(),
+                        contentDescription = block.reference.ifBlank { null },
+                        contentScale = ContentScale.FillWidth,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clip(RoundedCornerShape(16.dp)),
+                    )
+                    if (block.reference.isNotBlank()) {
+                        Text(
+                            text = block.reference,
+                            fontSize = 12.5.sp,
+                            color = scheme.onBackground.copy(alpha = 0.6f),
+                            textAlign = align,
+                            modifier = Modifier.fillMaxWidth(),
+                        )
                     }
                 }
             }
