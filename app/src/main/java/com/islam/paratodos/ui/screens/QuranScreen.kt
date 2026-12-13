@@ -67,7 +67,7 @@ import java.net.HttpURLConnection
 import java.net.URL
 import com.islam.paratodos.ui.theme.currentIconPrimary
 
-data class QuranAyah(val n: Int, val g: Int = 0, val ar: String, val tr: String, val es: String, val pt: String)
+data class QuranAyah(val n: Int, val g: Int = 0, val ar: String, val tr: String, val es: String)
 data class QuranSurah(
     val n: Int,
     val nameAr: String,
@@ -100,7 +100,6 @@ object QuranRepository {
                             ar = a.optString("ar"),
                             tr = a.optString("tr"),
                             es = a.optString("es"),
-                            pt = a.optString("pt"),
                         )
                     )
                 }
@@ -333,7 +332,7 @@ fun QuranReaderScreen(onBack: () -> Unit) {
         ) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(5.dp)) {
                 Text("Traducción:", fontSize = 11.sp, fontWeight = FontWeight.Bold, color = scheme.onBackground)
-                listOf("es" to "Español", "pt" to "Português", "none" to "—").forEach { (code, label) ->
+                listOf("es" to "Español", "none" to "—").forEach { (code, label) ->
                     val active = transMode == code
                     Box(
                         Modifier.clip(RoundedCornerShape(50))
@@ -496,7 +495,6 @@ fun QuranReaderScreen(onBack: () -> Unit) {
                     }
                     val trans = when (transMode) {
                         "es" -> ayah.es
-                        "pt" -> ayah.pt
                         else -> ""
                     }
                     if (trans.isNotBlank()) {

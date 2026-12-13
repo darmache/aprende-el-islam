@@ -40,21 +40,6 @@ enum class LessonLang(
         questionWord = "Pregunta",
         answerWord = "Respuesta",
     ),
-    PT(
-        code = "pt",
-        chip = "PT",
-        introLabel = "Introdução",
-        evidenceLabel = "Evidência",
-        exampleLabel = "Exemplo prático",
-        qaLabel = "Perguntas e respostas",
-        summaryLabel = "Resumo",
-        copyLabel = "Copiar lição",
-        copiedLabel = "Lição copiada para a área de transferência",
-        lessonWord = "Lição",
-        partLabel = "Parte",
-        questionWord = "Pergunta",
-        answerWord = "Resposta",
-    ),
     AR(
         code = "ar",
         chip = "AR",
@@ -263,14 +248,7 @@ object RichLessonRepository {
                 .open("${dirFor(sectionIndex)}/${number.toString().padStart(3, '0')}.json")
                 .bufferedReader()
                 .use { it.readText() }
-            // Las lecciones nuevas solo traen ar/es: si falta el idioma pedido, se usa español.
-            val root = JSONObject(raw)
-            val effectiveLang = if (lang == LessonLang.PT && !root.has("pt")) {
-                LessonLang.ES
-            } else {
-                lang
-            }
-            val lesson = parse(raw, number, effectiveLang)
+            val lesson = parse(raw, number, lang)
             cache[key] = lesson
             lesson
         } catch (_: Exception) {

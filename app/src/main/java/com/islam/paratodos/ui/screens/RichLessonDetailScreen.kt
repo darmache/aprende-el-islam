@@ -788,12 +788,10 @@ private fun RichQaCard(lesson: RichLesson, isDark: Boolean) {
 
 private fun quranLabel(lang: LessonLang): String = when (lang) {
     LessonLang.ES -> "Corán"
-    LessonLang.PT -> "Corão"
     LessonLang.AR -> "القرآن"
 }
 
 private fun hadithLabel(lang: LessonLang): String = when (lang) {
     LessonLang.ES -> "Hadiz auténtico"
-    LessonLang.PT -> "Hadith autêntico"
     LessonLang.AR -> "حديث صحيح"
 }

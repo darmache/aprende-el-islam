@@ -2,7 +2,7 @@
 
 **Islam Para Todos** is a native Android educational application (Kotlin + Jetpack Compose + Material 3) that aims to introduce Islam to people and teach Muslims — especially new Muslims — the essentials of their religion in a simple and clear way.
 
-The interface and content are available in **Spanish, Arabic, and Portuguese**. The app works offline for lessons and Quran text; the Internet permission is used only for the optional surah-audio feature inside the Quran reader.
+The interface and content are available in **Spanish and Arabic**. The app works offline for lessons and Quran text; the Internet permission is used only for the optional surah-audio feature inside the Quran reader.
 
 ## About the app
 
@@ -29,7 +29,7 @@ The interface and content are available in **Spanish, Arabic, and Portuguese**. 
 
 - **Fully offline lessons** generated into `app/src/main/assets/lessons/` by the Python builders in `scripts/` (strict quality checks: verified Quran verses and hadith references, seven sections per lesson including a practical example, three languages with no mixing).
 - **Quran reader** with the complete Mushaf text bundled in `app/src/main/assets/quran/quran.json`, plus optional surah audio.
-- **Full settings screen**: light/dark appearance, five beautiful color themes with live preview, independent icon colors (primary, secondary, or one color for all icons), and app language (Spanish / Arabic / Portuguese) — all persisted locally.
+- **Full settings screen**: light/dark appearance, five beautiful color themes with live preview, independent icon colors (primary, secondary, or one color for all icons), and app language (Spanish / Arabic) — all persisted locally.
 - **Modern Islamic launcher icon**: adaptive icon with a golden crescent, eight-pointed star, and dome on a deep-navy gradient; the launcher label is always “Islam Para Todos” in Spanish.
 - **About screen** with the app presentation, and developer contact via WhatsApp.
 - No ads, no accounts, no analytics.
@@ -59,9 +59,9 @@ app/src/main/
 │   │   └── lessons/             # Lesson models and repository
 │   └── data/                    # Room database
 ├── assets/
-│   ├── lessons/                 # Generated lesson JSON (ar/es/pt)
+│   ├── lessons/                 # Generated lesson JSON (ar/es)
 │   └── quran/quran.json         # Complete Mushaf text (114 surahs)
-└── res/                         # Launcher icons, drawables, values (es/ar/pt)
+└── res/                         # Launcher icons, drawables, values (es/ar)
 scripts/                         # Lesson builders & validators (Python)
 .github/workflows/android.yml    # CI: builds APK + AAB artifacts
 ```

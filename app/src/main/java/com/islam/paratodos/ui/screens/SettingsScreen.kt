@@ -245,12 +245,6 @@ fun SettingsScreen(
                     selected = uiLanguage == LessonLang.AR,
                     onClick = { onSelectLanguage(LessonLang.AR) },
                 )
-                LanguageOption(
-                    lang = LessonLang.PT,
-                    nativeName = "Português",
-                    selected = uiLanguage == LessonLang.PT,
-                    onClick = { onSelectLanguage(LessonLang.PT) },
-                )
             }
 
             Spacer(modifier = Modifier.height(10.dp))

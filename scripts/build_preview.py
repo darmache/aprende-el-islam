@@ -99,7 +99,7 @@ def load_section(slug):
                 "qa": body.get("qa", []),
                 "summary": body.get("summary", ""),
             }
-        if all(lang in item for lang in ("ar", "es", "pt")):
+        if all(lang in item for lang in ("ar", "es")):
             lessons.append(item)
     lessons.sort(key=lambda lesson: lesson["n"])
     return lessons
@@ -170,13 +170,12 @@ header .sub {{ color:var(--dim); font-size:13px; }}
 <body>
 <header>
   <h1>{title_ar} · vista previa / previsualização</h1>
-  <div class="sub">{title_es} · {title_pt} — <a href="preview.html">índice</a></div>
+  <div class="sub">{title_es} · {title_ar} — <a href="preview.html">índice</a></div>
 </header>
 <div class="wrap">
   <div class="toolbar">
     <button class="chip" data-lang="ar">العربية</button>
     <button class="chip" data-lang="es">Español</button>
-    <button class="chip" data-lang="pt">Português</button>
     <span class="count" id="count"></span>
   </div>
   <div class="layout">
