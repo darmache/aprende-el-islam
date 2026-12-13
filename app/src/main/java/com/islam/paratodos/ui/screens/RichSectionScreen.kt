@@ -63,12 +63,14 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import com.islam.paratodos.R
+import com.islam.paratodos.content.ContentDefaults
+import com.islam.paratodos.content.ContentProgressStore
+import com.islam.paratodos.content.LessonCatalog
 import com.islam.paratodos.ui.CardTone
 import com.islam.paratodos.ui.LessonStore
 import com.islam.paratodos.ui.components.IconBadge3D
 import com.islam.paratodos.ui.lessons.LessonLang
 import com.islam.paratodos.ui.lessons.LessonTitle
-import com.islam.paratodos.ui.lessons.RichLessonRepository
 import com.islam.paratodos.ui.theme.Rose
 import com.islam.paratodos.ui.theme.currentIconPrimary
 import com.islam.paratodos.ui.theme.currentIconSecondary
@@ -76,7 +78,7 @@ import com.islam.paratodos.ui.theme.currentIconSecondary
 /**
  * Listado de la sección «¿Qué es el Islam?» con las 150 lecciones
  * extensas. Mantiene el diseño de tarjetas rosa/azul y añade un
- * selector de idioma (español, portugués, árabe) para el contenido.
+ * selector de idioma (español o árabe) para el contenido.
  */
 @Composable
 fun RichSectionScreen(
@@ -94,25 +96,41 @@ fun RichSectionScreen(
 
     var lang by remember { mutableStateOf(LessonStore.lessonLanguage(context)) }
     val titles: List<LessonTitle> = remember(lang, sectionIndex) {
-        RichLessonRepository.titles(context, lang, sectionIndex)
+        LessonCatalog.titles(context, lang, sectionIndex)
     }
+    val newIds = remember(sectionIndex) { LessonCatalog.ids(context, sectionIndex).toSet() }
 
     var completedIds by remember {
         mutableStateOf(LessonStore.completed(context, sectionIndex))
+    }
+    var contentCompleted by remember {
+        mutableStateOf(ContentProgressStore.completedIds(context))
     }
     val lifecycleOwner = LocalLifecycleOwner.current
     DisposableEffect(lifecycleOwner) {
         val observer = LifecycleEventObserver { _, event ->
             if (event == Lifecycle.Event.ON_RESUME) {
                 completedIds = LessonStore.completed(context, sectionIndex)
+                contentCompleted = ContentProgressStore.completedIds(context)
             }
         }
         lifecycleOwner.lifecycle.addObserver(observer)
         onDispose { lifecycleOwner.lifecycle.removeObserver(observer) }
     }
 
+    // Retira el progreso de lecciones que ya no existen en esta ventana.
+    LaunchedEffect(sectionIndex) {
+        if (newIds.isNotEmpty()) LessonCatalog.pruneProgress(context, sectionIndex)
+    }
+
     val total = titles.size
-    val done = titles.count { LessonStore.lessonId(sectionIndex, it.number - 1) in completedIds }
+    val done = titles.count { item ->
+        if (item.id.isNotBlank()) {
+            item.id in contentCompleted
+        } else {
+            LessonStore.lessonId(sectionIndex, item.number - 1) in completedIds
+        }
+    }
     val progress = if (total == 0) 0f else done.toFloat() / total
 
     // Si la sección se ha vaciado, se borran los favoritos y el progreso que
@@ -242,7 +260,11 @@ fun RichSectionScreen(
                     title = item.title,
                     lang = lang,
                     icon = icons.getOrElse((item.number - 1) % icons.size) { icons.first() },
-                    completed = LessonStore.lessonId(sectionIndex, item.number - 1) in completedIds,
+                    completed = if (item.id.isNotBlank()) {
+                        item.id in contentCompleted
+                    } else {
+                        LessonStore.lessonId(sectionIndex, item.number - 1) in completedIds
+                    },
                     isDark = isDark,
                     onClick = { onOpenLesson(item.number - 1) },
                 )
@@ -372,7 +394,7 @@ private fun RichProgressCard(
         if (available > 0) {
             Spacer(modifier = Modifier.height(3.dp))
             Text(
-                text = stringResource(R.string.lessons_plan, available, RichLessonRepository.TOTAL_PLANNED),
+                text = stringResource(R.string.lessons_plan, available, ContentDefaults.MAX_LESSONS_PER_WINDOW),
                 fontSize = 12.sp,
                 color = scheme.onBackground.copy(alpha = 0.60f),
             )

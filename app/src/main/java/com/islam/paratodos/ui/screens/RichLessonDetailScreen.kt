@@ -44,6 +44,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -68,6 +69,8 @@ import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.islam.paratodos.R
+import com.islam.paratodos.content.ContentProgressStore
+import com.islam.paratodos.content.LessonCatalog
 import com.islam.paratodos.ui.CardTone
 import com.islam.paratodos.ui.LessonStore
 import com.islam.paratodos.ui.components.IconBadge3D
@@ -76,7 +79,6 @@ import com.islam.paratodos.ui.lessons.LessonBlock
 import com.islam.paratodos.ui.lessons.LessonLang
 import com.islam.paratodos.ui.lessons.LessonSection
 import com.islam.paratodos.ui.lessons.RichLesson
-import com.islam.paratodos.ui.lessons.RichLessonRepository
 import com.islam.paratodos.ui.theme.Rose
 import com.islam.paratodos.ui.theme.currentIconPrimary
 import com.islam.paratodos.ui.theme.currentIconSecondary
@@ -105,7 +107,7 @@ fun RichLessonDetailScreen(
 
     var lang by remember { mutableStateOf(LessonStore.lessonLanguage(context)) }
     val lesson: RichLesson? = remember(lessonNumber, lang, sectionIndex) {
-        RichLessonRepository.load(context, lessonNumber, lang, sectionIndex)
+        LessonCatalog.load(context, lessonNumber, lang, sectionIndex)
     }
 
     if (lesson == null) {
@@ -131,14 +133,30 @@ fun RichLessonDetailScreen(
     }
 
     val lessonIndex = lessonNumber - 1
-    val available = RichLessonRepository.availableCount(context, sectionIndex)
+    val available = LessonCatalog.availableCount(context, sectionIndex)
     val hasNext = lessonIndex < available - 1
 
-    var isFavorite by remember(lessonNumber) {
-        mutableStateOf(LessonStore.isFavorite(context, sectionIndex, lessonIndex))
+    LaunchedEffect(lesson.id) {
+        if (lesson.id.isNotBlank()) ContentProgressStore.markOpened(context, lesson.id)
     }
-    var isCompleted by remember(lessonNumber) {
-        mutableStateOf(LessonStore.isCompleted(context, sectionIndex, lessonIndex))
+
+    var isFavorite by remember(lessonNumber, lesson.id) {
+        mutableStateOf(
+            if (lesson.id.isNotBlank()) {
+                ContentProgressStore.isFavorite(context, lesson.id)
+            } else {
+                LessonStore.isFavorite(context, sectionIndex, lessonIndex)
+            },
+        )
+    }
+    var isCompleted by remember(lessonNumber, lesson.id) {
+        mutableStateOf(
+            if (lesson.id.isNotBlank()) {
+                ContentProgressStore.isCompleted(context, lesson.id)
+            } else {
+                LessonStore.isCompleted(context, sectionIndex, lessonIndex)
+            },
+        )
     }
 
     fun copyLesson() {
@@ -223,21 +241,23 @@ fun RichLessonDetailScreen(
                     )
                 }
 
-                item(key = "intro") {
-                    RichContentCard(
-                        label = lesson.lang.introLabel,
-                        copyText = lesson.intro,
-                        lang = lesson.lang,
-                        container = if (isDark) MaterialTheme.colorScheme.surfaceVariant else currentIconSecondary().copy(alpha = 0.14f),
-                        isDark = isDark,
-                    ) {
-                        Text(
-                            text = lesson.intro,
-                            fontSize = 15.5.sp,
-                            lineHeight = 25.sp,
-                            color = scheme.onBackground,
-                            textAlign = if (lesson.lang.rtl) TextAlign.End else TextAlign.Start,
-                        )
+                if (lesson.intro.isNotBlank()) {
+                    item(key = "intro") {
+                        RichContentCard(
+                            label = lesson.lang.introLabel,
+                            copyText = lesson.intro,
+                            lang = lesson.lang,
+                            container = if (isDark) MaterialTheme.colorScheme.surfaceVariant else currentIconSecondary().copy(alpha = 0.14f),
+                            isDark = isDark,
+                        ) {
+                            Text(
+                                text = lesson.intro,
+                                fontSize = 15.5.sp,
+                                lineHeight = 25.sp,
+                                color = scheme.onBackground,
+                                textAlign = if (lesson.lang.rtl) TextAlign.End else TextAlign.Start,
+                            )
+                        }
                     }
                 }
 
@@ -279,22 +299,24 @@ fun RichLessonDetailScreen(
                     }
                 }
 
-                item(key = "summary") {
-                    RichContentCard(
-                        label = lesson.lang.summaryLabel,
-                        copyText = lesson.summary,
-                        lang = lesson.lang,
-                        container = if (isDark) MaterialTheme.colorScheme.surfaceVariant else currentIconSecondary().copy(alpha = 0.20f),
-                        isDark = isDark,
-                    ) {
-                        Text(
-                            text = lesson.summary,
-                            fontSize = 15.5.sp,
-                            lineHeight = 25.sp,
-                            fontWeight = FontWeight.SemiBold,
-                            color = scheme.onBackground,
-                            textAlign = if (lesson.lang.rtl) TextAlign.End else TextAlign.Start,
-                        )
+                if (lesson.summary.isNotBlank()) {
+                    item(key = "summary") {
+                        RichContentCard(
+                            label = lesson.lang.summaryLabel,
+                            copyText = lesson.summary,
+                            lang = lesson.lang,
+                            container = if (isDark) MaterialTheme.colorScheme.surfaceVariant else currentIconSecondary().copy(alpha = 0.20f),
+                            isDark = isDark,
+                        ) {
+                            Text(
+                                text = lesson.summary,
+                                fontSize = 15.5.sp,
+                                lineHeight = 25.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                color = scheme.onBackground,
+                                textAlign = if (lesson.lang.rtl) TextAlign.End else TextAlign.Start,
+                            )
+                        }
                     }
                 }
 
@@ -331,9 +353,13 @@ fun RichLessonDetailScreen(
                         ) {
                             OutlinedButton(
                                 onClick = {
-                                    isFavorite = LessonStore.toggleFavorite(
-                                        context, sectionIndex, lessonIndex,
-                                    )
+                                    isFavorite = if (lesson.id.isNotBlank()) {
+                                        ContentProgressStore.toggleFavorite(context, lesson.id)
+                                    } else {
+                                        LessonStore.toggleFavorite(
+                                            context, sectionIndex, lessonIndex,
+                                        )
+                                    }
                                 },
                                 modifier = Modifier
                                     .weight(1f)
@@ -373,9 +399,15 @@ fun RichLessonDetailScreen(
                             OutlinedButton(
                                 onClick = {
                                     val newValue = !isCompleted
-                                    LessonStore.setCompleted(
-                                        context, sectionIndex, lessonIndex, newValue,
-                                    )
+                                    if (lesson.id.isNotBlank()) {
+                                        ContentProgressStore.setCompleted(
+                                            context, lesson.id, newValue,
+                                        )
+                                    } else {
+                                        LessonStore.setCompleted(
+                                            context, sectionIndex, lessonIndex, newValue,
+                                        )
+                                    }
                                     isCompleted = newValue
                                     if (newValue) {
                                         Toast.makeText(

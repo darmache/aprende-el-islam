@@ -63,6 +63,7 @@ import com.islam.paratodos.ui.screens.AboutScreen
 import com.islam.paratodos.ui.screens.HomeScreen
 import com.islam.paratodos.ui.screens.LessonDetailScreen
 import com.islam.paratodos.ui.screens.PlaceholderScreen
+import com.islam.paratodos.ui.screens.SearchScreen
 import com.islam.paratodos.ui.screens.QuranReaderScreen
 import com.islam.paratodos.ui.screens.RichLessonDetailScreen
 import com.islam.paratodos.ui.screens.RichSectionScreen
@@ -291,6 +292,12 @@ fun AppNav(
                                     onFontChange = onFontChange,
                                     onFontScaleChange = onFontScaleChange,
                                 )
+                            } else if (tab.route == Routes.BUSCAR) {
+                                SearchScreen(
+                                    onOpenLesson = { section, lesson ->
+                                        navController.navigate(Routes.leccion(section, lesson))
+                                    },
+                                )
                             } else {
                                 PlaceholderScreen(
                                     title = stringResource(tab.labelRes),
@@ -317,8 +324,13 @@ fun AppNav(
                 ) { entry ->
                     val index = (entry.arguments?.getInt("index") ?: 0)
                         .coerceIn(0, homeSections.lastIndex)
-                    if (index == 0 || index == 1 || index == 2 || index == 3 || index == 5 || index == 8 || index == 9) {
-                        // Secciones con lecciones extensas en español, portugués y árabe:
+                    val richSection = index == 0 || index == 1 || index == 2 ||
+                        index == 3 || index == 5 || index == 8 || index == 9 ||
+                        com.islam.paratodos.content.LessonCatalog.hasContent(
+                            appContext, index,
+                        )
+                    if (richSection) {
+                        // Secciones con lecciones extensas en español y árabe:
                         // 03 · ¿Qué es el Islam?, 04 · La creencia (aqeedah), 05 · El Tawhid y 08 · El Corán.
                         val richHeader = if (index == 2) {
                             R.drawable.tawhid_header
@@ -375,8 +387,13 @@ fun AppNav(
                 ) { entry ->
                     val section = (entry.arguments?.getInt("section") ?: 0)
                         .coerceIn(0, homeSections.lastIndex)
-                    if (section == 0 || section == 1 || section == 2 || section == 3 || section == 5 || section == 8 || section == 9) {
-                        val available = com.islam.paratodos.ui.lessons.RichLessonRepository
+                    val richLesson = section == 0 || section == 1 || section == 2 ||
+                        section == 3 || section == 5 || section == 8 || section == 9 ||
+                        com.islam.paratodos.content.LessonCatalog.hasContent(
+                            appContext, section,
+                        )
+                    if (richLesson) {
+                        val available = com.islam.paratodos.content.LessonCatalog
                             .availableCount(appContext, section)
                             .coerceAtLeast(1)
                         val lesson = (entry.arguments?.getInt("lesson") ?: 0)

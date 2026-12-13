@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "limits": {
+    "maxWindows": 15,
+    "maxLessonsPerWindow": 120,
+    "maxLessons": 1800
+  },
+  "windows": [
+    {
+      "id": "islam",
+      "order": 1,
+      "sectionIndex": 0,
+      "titles": {
+        "ar": "ما هو الإسلام؟",
+        "es": "¿Qué es el Islam?"
+      }
+    },
+    {
+      "id": "aqeedah",
+      "order": 2,
+      "sectionIndex": 1,
+      "titles": {
+        "ar": "العقيدة الإسلامية",
+        "es": "La creencia islámica"
+      }
+    },
+    {
+      "id": "tawhid",
+      "order": 3,
+      "sectionIndex": 2,
+      "titles": {
+        "ar": "التوحيد",
+        "es": "El Tawhid"
+      }
+    },
+    {
+      "id": "pillars",
+      "order": 4,
+      "sectionIndex": 3,
+      "titles": {
+        "ar": "أركان الإسلام",
+        "es": "Los pilares del Islam"
+      }
+    },
+    {
+      "id": "prayer",
+      "order": 5,
+      "sectionIndex": 4,
+      "titles": {
+        "ar": "الصلاة",
+        "es": "La oración (Saláh)"
+      }
+    },
+    {
+      "id": "quran",
+      "order": 6,
+      "sectionIndex": 5,
+      "titles": {
+        "ar": "القرآن الكريم",
+        "es": "El Corán"
+      }
+    },
+    {
+      "id": "prophet",
+      "order": 7,
+      "sectionIndex": 6,
+      "titles": {
+        "ar": "النبي محمد ﷺ",
+        "es": "El profeta Muhammad ﷺ"
+      }
+    },
+    {
+      "id": "prophets_stories",
+      "order": 8,
+      "sectionIndex": 7,
+      "titles": {
+        "ar": "قصص الأنبياء",
+        "es": "Historias de los profetas"
+      }
+    },
+    {
+      "id": "women",
+      "order": 9,
+      "sectionIndex": 8,
+      "titles": {
+        "ar": "المرأة في الإسلام",
+        "es": "La mujer en el Islam"
+      }
+    },
+    {
+      "id": "wudu",
+      "order": 10,
+      "sectionIndex": 9,
+      "titles": {
+        "ar": "الوضوء",
+        "es": "La ablución (Wudu)"
+      }
+    },
+    {
+      "id": "new_muslims",
+      "order": 11,
+      "sectionIndex": 10,
+      "titles": {
+        "ar": "المسلمون الجدد",
+        "es": "Nuevos musulmanes"
+      }
+    },
+    {
+      "id": "duas",
+      "order": 12,
+      "sectionIndex": 11,
+      "titles": {
+        "ar": "الأدعية والأذكار",
+        "es": "Súplicas y recuerdos"
+      }
+    },
+    {
+      "id": "whatsapp",
+      "order": 13,
+      "sectionIndex": 12,
+      "titles": {
+        "ar": "التواصل عبر واتساب",
+        "es": "Comunicación por WhatsApp"
+      }
+    },
+    {
+      "id": "hadith",
+      "order": 14,
+      "sectionIndex": 13,
+      "titles": {
+        "ar": "الحديث",
+        "es": "El hadiz"
+      }
+    },
+    {
+      "id": "fiqh",
+      "order": 15,
+      "sectionIndex": 14,
+      "titles": {
+        "ar": "الفقه",
+        "es": "La jurisprudencia"
+      }
+    }
+  ]
+}

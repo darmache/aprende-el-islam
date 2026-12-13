@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "islam-0001",
+  "windowId": "islam",
+  "number": 1,
+  "status": "draft",
+  "titles": {
+    "ar": "عنوان الدرس التجريبي",
+    "es": "Título de la lección de ejemplo"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        { "t": "p", "x": "نص تجريبي للدرس. يُستبدل هذا النص بمحتوى الدرس الحقيقي عند إرساله." },
+        { "t": "h2", "x": "عنوان فرعي تجريبي" },
+        { "t": "list", "items": ["العنصر الأول", "العنصر الثاني", "العنصر الثالث"] }
+      ],
+      "es": [
+        { "t": "p", "x": "Texto de ejemplo de la lección. Se sustituye por el contenido real cuando se envíe." },
+        { "t": "h2", "x": "Subtítulo de ejemplo" },
+        { "t": "list", "items": ["Primer elemento", "Segundo elemento", "Tercer elemento"] }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        { "t": "p", "x": "نص تجريبي للشرح المفصل، مع إمكانية إضافة آية وحديث." },
+        { "t": "q", "x": "نص الآية التجريبي", "ref": "1:1" },
+        { "t": "h", "x": "نص الحديث التجريبي", "ref": "صحيح البخاري 1" }
+      ],
+      "es": [
+        { "t": "p", "x": "Texto de ejemplo de la explicación detallada, con un versículo y un hadiz." },
+        { "t": "q", "x": "Texto de ejemplo del versículo", "ref": "1:1" },
+        { "t": "h", "x": "Texto de ejemplo del hadiz", "ref": "Sahih al-Bujari 1" }
+      ]
+    },
+    "summary": {
+      "ar": [
+        { "t": "p", "x": "خلاصة تجريبية للدرس في سطرين أو ثلاثة، دون اختصار النص الأصلي." }
+      ],
+      "es": [
+        { "t": "p", "x": "Resumen de ejemplo de la lección en dos o tres líneas, sin recortar el texto original." }
+      ]
+    }
+  }
+}

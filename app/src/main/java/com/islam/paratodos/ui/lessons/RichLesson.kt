@@ -7,7 +7,7 @@ import org.json.JSONObject
 /**
  * Idiomas disponibles para el contenido de las lecciones.
  * La interfaz sigue en español, pero el texto de cada lección se puede
- * leer en español, portugués o árabe sin conexión.
+ * leer en español o árabe sin conexión.
  */
 enum class LessonLang(
     val code: String,
@@ -104,14 +104,18 @@ data class RichLesson(
     val example: String,
     val qa: List<LessonQA>,
     val summary: String,
+    /** Id único del sistema de contenido; vacío en las lecciones antiguas. */
+    val id: String = "",
 ) {
     /** Texto plano completo, listo para copiar y compartir. */
     fun asPlainText(): String = buildString {
         appendLine("${lang.lessonWord} ${number.toString().padStart(3, '0')} — $title")
         appendLine()
-        appendLine("${lang.introLabel}:")
-        appendLine(intro)
-        appendLine()
+        if (intro.isNotBlank()) {
+            appendLine("${lang.introLabel}:")
+            appendLine(intro)
+            appendLine()
+        }
         sections.forEachIndexed { index, section ->
             appendLine("${index + 1}. ${section.heading}")
             section.blocks.forEach { block ->
@@ -143,9 +147,11 @@ data class RichLesson(
             }
             appendLine()
         }
-        appendLine("${lang.exampleLabel}:")
-        appendLine(example)
-        appendLine()
+        if (example.isNotBlank()) {
+            appendLine("${lang.exampleLabel}:")
+            appendLine(example)
+            appendLine()
+        }
         if (qa.isNotEmpty()) {
             appendLine("${lang.qaLabel}:")
             qa.forEachIndexed { index, item ->
@@ -154,8 +160,10 @@ data class RichLesson(
                 appendLine()
             }
         }
-        appendLine("${lang.summaryLabel}:")
-        appendLine(summary)
+        if (summary.isNotBlank()) {
+            appendLine("${lang.summaryLabel}:")
+            appendLine(summary)
+        }
     }.trim()
 }
 
@@ -163,6 +171,8 @@ data class RichLesson(
 data class LessonTitle(
     val number: Int,
     val title: String,
+    /** Id único del sistema de contenido; vacío en las lecciones antiguas. */
+    val id: String = "",
 )
 
 /**

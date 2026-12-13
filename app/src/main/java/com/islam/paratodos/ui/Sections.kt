@@ -36,9 +36,9 @@ data class SectionDef(
 )
 
 /**
- * Las trece secciones de la pantalla principal, en el orden establecido.
- * Cada sección albergará hasta 100 lecciones (1300 en total) en la base
- * de datos local; en esta fase solo se prepara la estructura.
+ * Las quince ventanas educativas de la pantalla principal, en el orden
+ * establecido. Cada ventana albergará hasta 120 lecciones (1800 en total)
+ * en el almacenamiento local; en esta fase solo se prepara la estructura.
  */
 val homeSections: List<SectionDef> = listOf(
     SectionDef(R.string.section_what_is_islam, Icons.Rounded.MenuBook, CardTone.Pink),
@@ -54,6 +54,8 @@ val homeSections: List<SectionDef> = listOf(
     SectionDef(R.string.section_new_muslims, Icons.Rounded.PersonAdd, CardTone.Pink),
     SectionDef(R.string.section_duas, Icons.Rounded.RecordVoiceOver, CardTone.Blue),
     SectionDef(R.string.section_whatsapp, Icons.Rounded.Message, CardTone.Pink),
+    SectionDef(R.string.section_hadith, Icons.Rounded.AutoStories, CardTone.Blue),
+    SectionDef(R.string.section_fiqh, Icons.Rounded.Gavel, CardTone.Pink),
 )
 
 /**
