@@ -28,6 +28,7 @@ LESSONS = [
                         "ابدأ بغسل كفّيك ثلاث مرات قبل أن تغمسهما في الماء، وخلّل بين أصابعك، وابدأ باليد اليمنى.",
                         "غسل الكفين في أول الوضوء سنة، وهو من تمام النظافة قبل استعمال الماء.",
                     ],
+                    [("img", "lessons/wudu/images/step_hands.png", "غسل الكفين ثلاث مرات (صورة توضيحية)")],
                 ),
                 (
                     "ثالثاً: المضمضة ثلاث مرات",
@@ -35,6 +36,7 @@ LESSONS = [
                         "خذ ماءً في فمك، وحرّكه في جميع الفم ثم أخرجه، وافعل ذلك ثلاث مرات.",
                         "المضمضة تنظّف الفم، والمرة الواحدة تكفي، والثلاث أكمل.",
                     ],
+                    [("img", "lessons/wudu/images/step_mouth.png", "المضمضة ثلاث مرات (صورة توضيحية)")],
                 ),
                 (
                     "رابعاً: الاستنشاق ثلاث مرات",
@@ -42,6 +44,7 @@ LESSONS = [
                         "اسحب الماء بأنفك بلطف ثم أخرجه، ثلاث مرات، من غير مبالغة.",
                         "الاستنشاق ينظّف الأنف، ويُستحب أن يكون مع المضمضة.",
                     ],
+                    [("img", "lessons/wudu/images/step_nose.png", "الاستنشاق ثلاث مرات (صورة توضيحية)")],
                 ),
                 (
                     "خامساً: غسل الوجه ثلاث مرات",
@@ -49,6 +52,7 @@ LESSONS = [
                         "اغسل وجهك كاملاً من منبت شعر الرأس إلى أسفل الذقن، ومن شحمة الأذن إلى شحمة الأذن الأخرى، ثلاث مرات.",
                         "غسل الوجه ركن من أركان الوضوء، لا يصح الوضوء بدونه.",
                     ],
+                    [("img", "lessons/wudu/images/step_face.png", "غسل الوجه ثلاث مرات (صورة توضيحية)")],
                 ),
                 (
                     "سادساً: غسل الذراعين إلى المرفقين",
@@ -56,6 +60,7 @@ LESSONS = [
                         "اغسل ذراعك اليمنى من أطراف الأصابع إلى المرفق مع الكف، ثلاث مرات، ثم اليسرى مثل ذلك.",
                         "غسل اليدين إلى المرفقين ركن من أركان الوضوء.",
                     ],
+                    [("img", "lessons/wudu/images/step_arms.png", "غسل الذراعين إلى المرفقين (صورة توضيحية)")],
                 ),
                 (
                     "سابعاً: مسح الرأس",
@@ -63,12 +68,14 @@ LESSONS = [
                         "امسح رأسك بيديك المبلّلتين مرة واحدة، تبدأ من مقدمة الرأس إلى مؤخره، ثم تعود بيديك إلى المقدمة.",
                         "مسح الرأس ركن من أركان الوضوء، ويكون بيدين مبلّلتين.",
                     ],
+                    [("img", "lessons/wudu/images/step_head.png", "مسح الرأس بيدين مبلّلتين (صورة توضيحية)")],
                 ),
                 (
                     "ثامناً: مسح الأذنين",
                     [
                         "امسح أذنيك بعد الرأس بيديك المبلّلتين، مرة واحدة: ظاهرهما بالإبهامين، وباطنهما بالسبّابتين.",
                     ],
+                    [("img", "lessons/wudu/images/step_ears.png", "مسح الأذنين (صورة توضيحية)")],
                 ),
                 (
                     "تاسعاً: غسل القدمين إلى الكعبين",
@@ -76,6 +83,7 @@ LESSONS = [
                         "اغسل قدمك اليمنى إلى الكعبين ثلاث مرات مع تخليل أصابع القدم، ثم اليسرى مثل ذلك.",
                         "غسل القدمين إلى الكعبين ركن من أركان الوضوء.",
                     ],
+                    [("img", "lessons/wudu/images/step_feet.png", "غسل القدمين إلى الكعبين (صورة توضيحية)")],
                 ),
                 (
                     "عاشراً: الشهادة بعد الوضوء",
@@ -83,7 +91,10 @@ LESSONS = [
                         "بعد الفراغ من الوضوء، قل هذه الشهادة:",
                         "وهي من أعظم ما يُقال بعد الوضوء، وقد وعد النبي ﷺ من قالها بفتح أبواب الجنة الثمانية.",
                     ],
-                    ("h", "صحيح مسلم: 234", "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ"),
+                    [
+                        ("img", "lessons/wudu/images/step_shahada.png", "الشهادة بعد الوضوء (صورة توضيحية)"),
+                        ("h", "صحيح مسلم: 234", "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ"),
+                    ],
                 ),
                 (
                     "بين الفرض والسنة",
@@ -91,7 +102,7 @@ LESSONS = [
                         "الواجب في الوضوء أربعة أعضاء: غسل الوجه، وغسل اليدين إلى المرفقين، ومسح الرأس، وغسل الرجلين إلى الكعبين، مرة واحدة.",
                         "أما التثليث فسنة، والمرة الواحدة تُجزئ.",
                     ],
-                    ("q", "5:6"),
+                    [("q", "5:6")],
                 ),
             ],
             "example": "توضّأ مرة واحدة وأنت تعدّ الأعضاء في نفسك: الكفان، والمضمضة، والاستنشاق، والوجه، والذراعان، والرأس، والأذنان، والقدمان، ثم قل الشهادة. وابدأ باليمين في اليدين والقدمين.",
@@ -119,6 +130,7 @@ LESSONS = [
                         "Empieza lavándote las manos tres veces antes de mojarlas en el agua, pasando los dedos entre ellos y comenzando por la mano derecha.",
                         "Lavarse las manos al inicio es una sunna del wudu y forma parte de la limpieza antes de usar el agua.",
                     ],
+                    [("img", "lessons/wudu/images/step_hands.png", "Lavarse las manos tres veces (imagen ilustrativa)")],
                 ),
                 (
                     "Tercero: enjuagarse la boca tres veces",
@@ -126,6 +138,7 @@ LESSONS = [
                         "Toma agua en la boca, muévela por toda la boca y expúlsala; hazlo tres veces.",
                         "El enjuague limpia la boca; una vez es suficiente y tres es más completo.",
                     ],
+                    [("img", "lessons/wudu/images/step_mouth.png", "Enjuagarse la boca tres veces (imagen ilustrativa)")],
                 ),
                 (
                     "Cuarto: aspirar agua por la nariz tres veces",
@@ -133,6 +146,7 @@ LESSONS = [
                         "Atrae el agua suavemente hacia la nariz y luego expúlsala, tres veces, sin exagerar.",
                         "La aspiración limpia la nariz y se hace junto con el enjuague de la boca.",
                     ],
+                    [("img", "lessons/wudu/images/step_nose.png", "Aspirar agua por la nariz tres veces (imagen ilustrativa)")],
                 ),
                 (
                     "Quinto: lavarse la cara tres veces",
@@ -140,6 +154,7 @@ LESSONS = [
                         "Lava toda la cara, desde el nacimiento del cabello hasta la parte inferior de la barbilla, y de una oreja a la otra, tres veces.",
                         "Lavarse la cara es uno de los actos obligatorios del wudu; sin él no es válido.",
                     ],
+                    [("img", "lessons/wudu/images/step_face.png", "Lavarse la cara tres veces (imagen ilustrativa)")],
                 ),
                 (
                     "Sexto: lavarse los brazos hasta los codos",
@@ -147,6 +162,7 @@ LESSONS = [
                         "Lava tu brazo derecho desde la punta de los dedos hasta el codo, incluida la mano, tres veces; luego el izquierdo de la misma manera.",
                         "Lavarse los brazos hasta los codos es obligatorio.",
                     ],
+                    [("img", "lessons/wudu/images/step_arms.png", "Lavarse los brazos hasta los codos (imagen ilustrativa)")],
                 ),
                 (
                     "Séptimo: pasar las manos húmedas por la cabeza",
@@ -154,12 +170,14 @@ LESSONS = [
                         "Pasa las manos mojadas por la cabeza una sola vez, desde la frente hasta la nuca y de vuelta a la frente.",
                         "Pasar las manos por la cabeza es obligatorio y se hace con las manos húmedas.",
                     ],
+                    [("img", "lessons/wudu/images/step_head.png", "Pasar las manos húmedas por la cabeza (imagen ilustrativa)")],
                 ),
                 (
                     "Octavo: limpiar las orejas",
                     [
                         "Limpia tus orejas después de la cabeza con las manos húmedas, una sola vez: la parte exterior con los pulgares y la interior con los índices.",
                     ],
+                    [("img", "lessons/wudu/images/step_ears.png", "Limpiar las orejas (imagen ilustrativa)")],
                 ),
                 (
                     "Noveno: lavarse los pies hasta los tobillos",
@@ -167,6 +185,7 @@ LESSONS = [
                         "Lava tu pie derecho hasta los tobillos tres veces, pasando los dedos entre ellos; luego el izquierdo de la misma manera.",
                         "Lavarse los pies hasta los tobillos es obligatorio.",
                     ],
+                    [("img", "lessons/wudu/images/step_feet.png", "Lavarse los pies hasta los tobillos (imagen ilustrativa)")],
                 ),
                 (
                     "Décimo: la shahada después del wudu",
@@ -174,7 +193,10 @@ LESSONS = [
                         "Al terminar el wudu, di esta shahada:",
                         "Es uno de los mejores recuerdos después del wudu; el Profeta ﷺ prometió a quien la diga que se le abrirán las ocho puertas del Paraíso.",
                     ],
-                    ("h", "Sahih Muslim: 234", "Atestiguo que no hay dios sino Allah, Único, sin asociado, y atestiguo que Muhammad es Su siervo y Su Mensajero"),
+                    [
+                        ("img", "lessons/wudu/images/step_shahada.png", "La shahada después del wudu (imagen ilustrativa)"),
+                        ("h", "Sahih Muslim: 234", "Atestiguo que no hay dios sino Allah, Único, sin asociado, y atestiguo que Muhammad es Su siervo y Su Mensajero"),
+                    ],
                 ),
                 (
                     "Entre lo obligatorio y la sunna",

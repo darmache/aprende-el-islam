@@ -44,6 +44,11 @@
           {
             "t": "p",
             "x": "غسل الكفين في أول الوضوء سنة، وهو من تمام النظافة قبل استعمال الماء."
+          },
+          {
+            "t": "img",
+            "x": "lessons/wudu/images/step_hands.png",
+            "ref": "غسل الكفين ثلاث مرات (صورة توضيحية)"
           }
         ]
       },
@@ -57,6 +62,11 @@
           {
             "t": "p",
             "x": "المضمضة تنظّف الفم، والمرة الواحدة تكفي، والثلاث أكمل."
+          },
+          {
+            "t": "img",
+            "x": "lessons/wudu/images/step_mouth.png",
+            "ref": "المضمضة ثلاث مرات (صورة توضيحية)"
           }
         ]
       },
@@ -70,6 +80,11 @@
           {
             "t": "p",
             "x": "الاستنشاق ينظّف الأنف، ويُستحب أن يكون مع المضمضة."
+          },
+          {
+            "t": "img",
+            "x": "lessons/wudu/images/step_nose.png",
+            "ref": "الاستنشاق ثلاث مرات (صورة توضيحية)"
           }
         ]
       },
@@ -83,6 +98,11 @@
           {
             "t": "p",
             "x": "غسل الوجه ركن من أركان الوضوء، لا يصح الوضوء بدونه."
+          },
+          {
+            "t": "img",
+            "x": "lessons/wudu/images/step_face.png",
+            "ref": "غسل الوجه ثلاث مرات (صورة توضيحية)"
           }
         ]
       },
@@ -96,6 +116,11 @@
           {
             "t": "p",
             "x": "غسل اليدين إلى المرفقين ركن من أركان الوضوء."
+          },
+          {
+            "t": "img",
+            "x": "lessons/wudu/images/step_arms.png",
+            "ref": "غسل الذراعين إلى المرفقين (صورة توضيحية)"
           }
         ]
       },
@@ -109,6 +134,11 @@
           {
             "t": "p",
             "x": "مسح الرأس ركن من أركان الوضوء، ويكون بيدين مبلّلتين."
+          },
+          {
+            "t": "img",
+            "x": "lessons/wudu/images/step_head.png",
+            "ref": "مسح الرأس بيدين مبلّلتين (صورة توضيحية)"
           }
         ]
       },
@@ -118,6 +148,11 @@
           {
             "t": "p",
             "x": "امسح أذنيك بعد الرأس بيديك المبلّلتين، مرة واحدة: ظاهرهما بالإبهامين، وباطنهما بالسبّابتين."
+          },
+          {
+            "t": "img",
+            "x": "lessons/wudu/images/step_ears.png",
+            "ref": "مسح الأذنين (صورة توضيحية)"
           }
         ]
       },
@@ -131,6 +166,11 @@
           {
             "t": "p",
             "x": "غسل القدمين إلى الكعبين ركن من أركان الوضوء."
+          },
+          {
+            "t": "img",
+            "x": "lessons/wudu/images/step_feet.png",
+            "ref": "غسل القدمين إلى الكعبين (صورة توضيحية)"
           }
         ]
       },
@@ -144,6 +184,11 @@
           {
             "t": "p",
             "x": "وهي من أعظم ما يُقال بعد الوضوء، وقد وعد النبي ﷺ من قالها بفتح أبواب الجنة الثمانية."
+          },
+          {
+            "t": "img",
+            "x": "lessons/wudu/images/step_shahada.png",
+            "ref": "الشهادة بعد الوضوء (صورة توضيحية)"
           },
           {
             "t": "h",
@@ -227,6 +272,11 @@
           {
             "t": "p",
             "x": "Lavarse las manos al inicio es una sunna del wudu y forma parte de la limpieza antes de usar el agua."
+          },
+          {
+            "t": "img",
+            "x": "lessons/wudu/images/step_hands.png",
+            "ref": "Lavarse las manos tres veces (imagen ilustrativa)"
           }
         ]
       },
@@ -240,6 +290,11 @@
           {
             "t": "p",
             "x": "El enjuague limpia la boca; una vez es suficiente y tres es más completo."
+          },
+          {
+            "t": "img",
+            "x": "lessons/wudu/images/step_mouth.png",
+            "ref": "Enjuagarse la boca tres veces (imagen ilustrativa)"
           }
         ]
       },
@@ -253,6 +308,11 @@
           {
             "t": "p",
             "x": "La aspiración limpia la nariz y se hace junto con el enjuague de la boca."
+          },
+          {
+            "t": "img",
+            "x": "lessons/wudu/images/step_nose.png",
+            "ref": "Aspirar agua por la nariz tres veces (imagen ilustrativa)"
           }
         ]
       },
@@ -266,6 +326,11 @@
           {
             "t": "p",
             "x": "Lavarse la cara es uno de los actos obligatorios del wudu; sin él no es válido."
+          },
+          {
+            "t": "img",
+            "x": "lessons/wudu/images/step_face.png",
+            "ref": "Lavarse la cara tres veces (imagen ilustrativa)"
           }
         ]
       },
@@ -279,6 +344,11 @@
           {
             "t": "p",
             "x": "Lavarse los brazos hasta los codos es obligatorio."
+          },
+          {
+            "t": "img",
+            "x": "lessons/wudu/images/step_arms.png",
+            "ref": "Lavarse los brazos hasta los codos (imagen ilustrativa)"
           }
         ]
       },
@@ -292,6 +362,11 @@
           {
             "t": "p",
             "x": "Pasar las manos por la cabeza es obligatorio y se hace con las manos húmedas."
+          },
+          {
+            "t": "img",
+            "x": "lessons/wudu/images/step_head.png",
+            "ref": "Pasar las manos húmedas por la cabeza (imagen ilustrativa)"
           }
         ]
       },
@@ -301,6 +376,11 @@
           {
             "t": "p",
             "x": "Limpia tus orejas después de la cabeza con las manos húmedas, una sola vez: la parte exterior con los pulgares y la interior con los índices."
+          },
+          {
+            "t": "img",
+            "x": "lessons/wudu/images/step_ears.png",
+            "ref": "Limpiar las orejas (imagen ilustrativa)"
           }
         ]
       },
@@ -314,6 +394,11 @@
           {
             "t": "p",
             "x": "Lavarse los pies hasta los tobillos es obligatorio."
+          },
+          {
+            "t": "img",
+            "x": "lessons/wudu/images/step_feet.png",
+            "ref": "Lavarse los pies hasta los tobillos (imagen ilustrativa)"
           }
         ]
       },
@@ -327,6 +412,11 @@
           {
             "t": "p",
             "x": "Es uno de los mejores recuerdos después del wudu; el Profeta ﷺ prometió a quien la diga que se le abrirán las ocho puertas del Paraíso."
+          },
+          {
+            "t": "img",
+            "x": "lessons/wudu/images/step_shahada.png",
+            "ref": "La shahada después del wudu (imagen ilustrativa)"
           },
           {
             "t": "h",
