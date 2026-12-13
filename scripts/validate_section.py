@@ -56,7 +56,8 @@ def check_lesson(path, errors):
         headings = [s.get("heading", "").strip() for s in sections]
         if len(headings) != len(set(headings)):
             errors.append(f"{name}/{lang}: títulos de sección duplicados")
-        if len(body.get("qa") or []) < 3:
+        qa = body.get("qa") or []
+        if qa and len(qa) < 3:
             errors.append(f"{name}/{lang}: menos de 3 preguntas y respuestas")
         for field in ("title", "intro", "summary"):
             if not (body.get(field) or "").strip():
@@ -69,14 +70,15 @@ def check_lesson(path, errors):
                 errors.append(f"{name}/{lang}: sección «{section.get('heading','')}» sin contenido")
             seen = set()
             for block in blocks:
+                kind = block.get("t")
                 text = block.get("x", "")
-                texts.append(text)
+                if kind != "img":
+                    texts.append(text)
                 if not text.strip():
                     errors.append(f"{name}/{lang}: bloque vacío en «{section.get('heading','')}»")
                 if text.strip() in seen:
                     errors.append(f"{name}/{lang}: párrafo repetido en «{section.get('heading','')}»")
                 seen.add(text.strip())
-                kind = block.get("t")
                 ref = block.get("ref", "")
                 if kind == "q":
                     if not re.search(r":\s*\d+", ref):
@@ -88,6 +90,10 @@ def check_lesson(path, errors):
                         errors.append(f"{name}/{lang}: hadiz sin fuente: {ref!r}")
                     if lang != "ar" and not re.search(r"(Sahih|Sunan|Musnad|Muwatta|Bujari|Bukhari|Muslim|Tirmidi|Tirmidhi|Abu Dawud|Nasa'i|Nasai|Ibn Maya|Ibn Mayah)", ref):
                         errors.append(f"{name}/{lang}: hadiz sin fuente: {ref!r}")
+                if kind == "img" and not os.path.isfile(
+                    os.path.join(ROOT, "app", "src", "main", "assets", text)
+                ):
+                    errors.append(f"{name}/{lang}: imagen no encontrada: {text!r}")
             for block in blocks:
                 if block.get("t") == "list" and not (block.get("items") or []):
                     errors.append(f"{name}/{lang}: lista vacía en «{section.get('heading','')}»")

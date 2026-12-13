@@ -4,6 +4,7 @@ import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
 import android.graphics.BitmapFactory
+import android.speech.tts.TextToSpeech
 import android.widget.Toast
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -32,6 +33,7 @@ import androidx.compose.material.icons.rounded.ContentCopy
 import androidx.compose.material.icons.rounded.Favorite
 import androidx.compose.material.icons.rounded.FavoriteBorder
 import androidx.compose.material.icons.rounded.School
+import androidx.compose.material.icons.rounded.VolumeUp
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Icon
@@ -41,6 +43,7 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -77,6 +80,7 @@ import com.islam.paratodos.ui.lessons.RichLessonRepository
 import com.islam.paratodos.ui.theme.Rose
 import com.islam.paratodos.ui.theme.currentIconPrimary
 import com.islam.paratodos.ui.theme.currentIconSecondary
+import java.util.Locale
 
 /**
  * Detalle de una lección extensa: introducción, secciones con subtítulos,
@@ -97,6 +101,7 @@ fun RichLessonDetailScreen(
     val context = LocalContext.current
     val scheme = MaterialTheme.colorScheme
     val isDark = scheme.background.luminance() < 0.5f
+    val tts = rememberLessonTts()
 
     var lang by remember { mutableStateOf(LessonStore.lessonLanguage(context)) }
     val lesson: RichLesson? = remember(lessonNumber, lang, sectionIndex) {
@@ -243,6 +248,7 @@ fun RichLessonDetailScreen(
                             section = section,
                             lang = lesson.lang,
                             isDark = isDark,
+                            onSpeak = { speakWithTts(context, tts, it, lesson.lang) },
                         )
                     }
                 }
@@ -590,6 +596,7 @@ private fun RichSectionBlock(
     section: LessonSection,
     lang: LessonLang,
     isDark: Boolean,
+    onSpeak: (String) -> Unit,
 ) {
     val scheme = MaterialTheme.colorScheme
     val labelColor = if (isDark) {
@@ -651,7 +658,13 @@ private fun RichSectionBlock(
         Spacer(modifier = Modifier.height(10.dp))
 
         section.blocks.forEach { block ->
-            RichBlock(block = block, lang = lang, isDark = isDark, accent = labelColor)
+            RichBlock(
+                block = block,
+                lang = lang,
+                isDark = isDark,
+                accent = labelColor,
+                onSpeak = onSpeak,
+            )
             Spacer(modifier = Modifier.height(10.dp))
         }
     }
@@ -659,8 +672,7 @@ private fun RichSectionBlock(
 
 
 @Composable
-private fun CopyBlockButton(textToCopy: String, lang: LessonLang) {
-    val context = LocalContext.current
+private fun CopyBlockButton(textToCopy: String, lang: LessonLang) {    val context = LocalContext.current
     IconButton(
         onClick = {
             val clipboard =
@@ -685,6 +697,7 @@ private fun RichBlock(
     lang: LessonLang,
     isDark: Boolean,
     accent: Color,
+    onSpeak: (String) -> Unit,
 ) {
     val scheme = MaterialTheme.colorScheme
     val align = if (lang.rtl) TextAlign.End else TextAlign.Start
@@ -833,6 +846,17 @@ private fun RichBlock(
                         textAlign = align,
                     )
                     Spacer(modifier = Modifier.weight(1f))
+                    IconButton(
+                        onClick = { onSpeak(block.text) },
+                        modifier = Modifier.size(34.dp),
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.VolumeUp,
+                            contentDescription = lang.listenLabel,
+                            tint = currentIconPrimary(),
+                            modifier = Modifier.size(18.dp),
+                        )
+                    }
                     CopyBlockButton(
                         textToCopy = if (block.reference.isBlank()) {
                             block.text
@@ -915,4 +939,42 @@ private fun quranLabel(lang: LessonLang): String = when (lang) {
 private fun hadithLabel(lang: LessonLang): String = when (lang) {
     LessonLang.ES -> "Hadiz auténtico"
     LessonLang.AR -> "حديث صحيح"
+}
+
+/** Motor de voz compartido por la pantalla; se libera al salir. */
+@Composable
+private fun rememberLessonTts(): TextToSpeech? {
+    val context = LocalContext.current
+    var engine by remember { mutableStateOf<TextToSpeech?>(null) }
+    DisposableEffect(context) {
+        var created: TextToSpeech? = null
+        created = TextToSpeech(context.applicationContext) { status ->
+            if (status == TextToSpeech.SUCCESS) engine = created
+        }
+        onDispose {
+            created?.stop()
+            created?.shutdown()
+            engine = null
+        }
+    }
+    return engine
+}
+
+private fun speakWithTts(
+    context: Context,
+    engine: TextToSpeech?,
+    text: String,
+    lang: LessonLang,
+) {
+    if (engine == null) {
+        Toast.makeText(context, lang.voicePreparing, Toast.LENGTH_SHORT).show()
+        return
+    }
+    val locale = if (lang.rtl) Locale("ar") else Locale("es", "ES")
+    val result = engine.setLanguage(locale)
+    if (result == TextToSpeech.LANG_MISSING_DATA || result == TextToSpeech.LANG_NOT_SUPPORTED) {
+        Toast.makeText(context, lang.voiceUnavailable, Toast.LENGTH_LONG).show()
+        return
+    }
+    engine.speak(text, TextToSpeech.QUEUE_FLUSH, null, "rich-lesson-block")
 }

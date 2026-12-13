@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الوضوء · vista previa</title>
+<style>
+:root {
+  --bg:#0f1c24; --card:#162b35; --card2:#1d3743; --line:#29505d;
+  --txt:#eaf6f7; --dim:#9db9c0; --rose:#e8628a; --gold:#e8c86a; --green:#7fd6b0;
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--txt);
+  font-family:"Segoe UI",Roboto,"Noto Naskh Arabic",Arial,sans-serif; }
+a { color:var(--gold); }
+header { padding:18px 16px 10px; border-bottom:1px solid var(--line); }
+header h1 { margin:0 0 4px; font-size:20px; }
+header .sub { color:var(--dim); font-size:13px; }
+.wrap { max-width:1180px; margin:0 auto; padding:14px 16px 60px; }
+.toolbar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:10px 0 16px; }
+.chip { border:1px solid var(--line); background:var(--card); color:var(--txt);
+  padding:7px 14px; border-radius:20px; cursor:pointer; font-size:14px; }
+.chip.on { background:var(--rose); border-color:var(--rose); color:#fff; font-weight:700; }
+.count { margin-inline-start:auto; color:var(--dim); font-size:13px; }
+.layout { display:grid; grid-template-columns:290px 1fr; gap:16px; }
+@media (max-width:820px) { .layout { grid-template-columns:1fr; } }
+.list { background:var(--card); border-radius:16px; padding:8px; max-height:76vh; overflow:auto; }
+@media (max-width:820px) { .list { max-height:240px; } }
+.item { display:flex; gap:10px; padding:10px; border-radius:10px; cursor:pointer; font-size:14px; }
+.item:hover { background:var(--card2); }
+.item.on { background:var(--rose); color:#fff; }
+.num { color:var(--gold); font-weight:700; min-width:34px; }
+.item.on .num { color:#fff; }
+.doc { background:var(--card); border-radius:16px; padding:20px; }
+.doc[dir="rtl"] { text-align:right; }
+.doc h2 { font-size:22px; margin:2px 0 10px; }
+.doc h3 { font-size:18px; margin:26px 0 10px; color:var(--gold); }
+.doc p { line-height:1.95; margin:0 0 12px; font-size:16px; }
+.doc .label { display:inline-block; background:var(--card2); border:1px solid var(--line);
+  color:var(--green); font-size:12px; padding:3px 10px; border-radius:14px; margin:18px 0 8px; }
+.doc blockquote { margin:14px 0; padding:12px 16px; border-inline-start:4px solid var(--green);
+  background:var(--card2); border-radius:10px; line-height:1.9; font-size:16px; }
+.doc .ref { display:block; margin-top:6px; color:var(--gold); font-size:13px; }
+.doc .hadith { border-inline-start-color:var(--gold); }
+.doc ul { line-height:1.9; padding-inline-start:22px; }
+.actions { display:flex; gap:10px; flex-wrap:wrap; margin-top:22px; padding-top:16px; border-top:1px solid var(--line); }
+.btn { background:var(--rose); color:#fff; border:0; padding:10px 18px; border-radius:10px;
+  font-size:14px; cursor:pointer; text-decoration:none; display:inline-block; }
+.btn.g { background:transparent; border:1px solid var(--line); color:var(--txt); }
+.empty { padding:60px 10px; text-align:center; color:var(--dim); font-size:17px; }
+.qa { background:var(--card2); border-radius:12px; padding:12px 16px; margin:8px 0; }
+.qa b { color:var(--gold); }
+.doc .lesson-img { display:block; width:100%; max-width:640px; border-radius:16px;
+  margin:10px auto; border:1px solid var(--line); }
+</style>
+</head>
+<body>
+<header>
+  <h1>الوضوء · vista previa / previsualização</h1>
+  <div class="sub">La ablución · الوضوء — <a href="preview.html">índice</a></div>
+</header>
+<div class="wrap">
+  <div class="toolbar">
+    <button class="chip" data-lang="ar">العربية</button>
+    <button class="chip" data-lang="es">Español</button>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="layout">
+    <div class="list" id="list"></div>
+    <div class="doc" id="doc"><div class="empty">قريبًا، سيتم إضافة دروس جديدة</div></div>
+  </div>
+</div>
+<script>
+const DATA = [{"n": 1, "ar": {"title": "طريقة الوضوء خطوة بخطوة", "intro": "الوضوء طهارة يستعد بها المسلم للصلاة. بيّن الله أعضاءه في كتابه، وبيّن النبي ﷺ كيفيته، وهذه خطواته مرتبة من النية إلى الشهادة بعد الفراغ منه.", "sections": [{"heading": "أولاً: النية والتسمية", "blocks": [{"t": "p", "x": "اجعل نية أداء الوضوء."}, {"t": "p", "x": "النية هي المفهوم الإسلامي لإتيان العمل ابتغاء مرضاة الله."}, {"t": "p", "x": "لأداء الوضوء حقيقةً، ينبغي أن تركز، وتهدأ أفكارك، وتستحضر بجدية ما تفعله."}, {"t": "p", "x": "لا تقتضي النية بالضرورة النطق بصوت مسموع، لكن التركيز على قول «بسم الله» (باسم الله) طريقة جيدة للبقاء مركّزًا. قل «بسم الله» بصوت مسموع أو في نفسك، كما تشعر أنك أكثر راحة."}, {"t": "p", "x": "وبعبارة أخرى: النية محلها القلب، ولا تُنطق بالشفتين."}, {"t": "img", "x": "lessons/wudu/images/niyyah.jpg", "ref": "رفع اليدين إلى الأذنين عند النية (صورة توضيحية)"}]}, {"heading": "ثانياً: غسل الكفين ثلاث مرات", "blocks": [{"t": "p", "x": "ابدأ بغسل كفّيك ثلاث مرات قبل أن تغمسهما في الماء، وخلّل بين أصابعك، وابدأ باليد اليمنى."}, {"t": "p", "x": "غسل الكفين في أول الوضوء سنة، وهو من تمام النظافة قبل استعمال الماء."}]}, {"heading": "ثالثاً: المضمضة ثلاث مرات", "blocks": [{"t": "p", "x": "خذ ماءً في فمك، وحرّكه في جميع الفم ثم أخرجه، وافعل ذلك ثلاث مرات."}, {"t": "p", "x": "المضمضة تنظّف الفم، والمرة الواحدة تكفي، والثلاث أكمل."}]}, {"heading": "رابعاً: الاستنشاق ثلاث مرات", "blocks": [{"t": "p", "x": "اسحب الماء بأنفك بلطف ثم أخرجه، ثلاث مرات، من غير مبالغة."}, {"t": "p", "x": "الاستنشاق ينظّف الأنف، ويُستحب أن يكون مع المضمضة."}]}, {"heading": "خامساً: غسل الوجه ثلاث مرات", "blocks": [{"t": "p", "x": "اغسل وجهك كاملاً من منبت شعر الرأس إلى أسفل الذقن، ومن شحمة الأذن إلى شحمة الأذن الأخرى، ثلاث مرات."}, {"t": "p", "x": "غسل الوجه ركن من أركان الوضوء، لا يصح الوضوء بدونه."}]}, {"heading": "سادساً: غسل الذراعين إلى المرفقين", "blocks": [{"t": "p", "x": "اغسل ذراعك اليمنى من أطراف الأصابع إلى المرفق مع الكف، ثلاث مرات، ثم اليسرى مثل ذلك."}, {"t": "p", "x": "غسل اليدين إلى المرفقين ركن من أركان الوضوء."}]}, {"heading": "سابعاً: مسح الرأس", "blocks": [{"t": "p", "x": "امسح رأسك بيديك المبلّلتين مرة واحدة، تبدأ من مقدمة الرأس إلى مؤخره، ثم تعود بيديك إلى المقدمة."}, {"t": "p", "x": "مسح الرأس ركن من أركان الوضوء، ويكون بيدين مبلّلتين."}]}, {"heading": "ثامناً: مسح الأذنين", "blocks": [{"t": "p", "x": "امسح أذنيك بعد الرأس بيديك المبلّلتين، مرة واحدة: ظاهرهما بالإبهامين، وباطنهما بالسبّابتين."}]}, {"heading": "تاسعاً: غسل القدمين إلى الكعبين", "blocks": [{"t": "p", "x": "اغسل قدمك اليمنى إلى الكعبين ثلاث مرات مع تخليل أصابع القدم، ثم اليسرى مثل ذلك."}, {"t": "p", "x": "غسل القدمين إلى الكعبين ركن من أركان الوضوء."}]}, {"heading": "عاشراً: الشهادة بعد الوضوء", "blocks": [{"t": "p", "x": "بعد الفراغ من الوضوء، قل هذه الشهادة:"}, {"t": "p", "x": "وهي من أعظم ما يُقال بعد الوضوء، وقد وعد النبي ﷺ من قالها بفتح أبواب الجنة الثمانية."}, {"t": "h", "ref": "صحيح مسلم: 234", "x": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ"}]}, {"heading": "بين الفرض والسنة", "blocks": [{"t": "p", "x": "الواجب في الوضوء أربعة أعضاء: غسل الوجه، وغسل اليدين إلى المرفقين، ومسح الرأس، وغسل الرجلين إلى الكعبين، مرة واحدة."}, {"t": "p", "x": "أما التثليث فسنة، والمرة الواحدة تُجزئ."}, {"t": "q", "ref": "المَائـِدَةِ: 6", "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا قُمْتُمْ إِلَى ٱلصَّلَوٰةِ فَٱغْسِلُوا۟ وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى ٱلْمَرَافِقِ وَٱمْسَحُوا۟ بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى ٱلْكَعْبَيْنِ ۚ وَإِن كُنتُمْ جُنُبًۭا فَٱطَّهَّرُوا۟ ۚ وَإِن كُنتُم مَّرْضَىٰٓ أَوْ عَلَىٰ سَفَرٍ أَوْ جَآءَ أَحَدٌۭ مِّنكُم مِّنَ ٱلْغَآئِطِ أَوْ لَٰمَسْتُمُ ٱلنِّسَآءَ فَلَمْ تَجِدُوا۟ مَآءًۭ فَتَيَمَّمُوا۟ صَعِيدًۭا طَيِّبًۭا فَٱمْسَحُوا۟ بِوُجُوهِكُمْ وَأَيْدِيكُم مِّنْهُ ۚ مَا يُرِيدُ ٱللَّهُ لِيَجْعَلَ عَلَيْكُم مِّنْ حَرَجٍۢ وَلَٰكِن يُرِيدُ لِيُطَهِّرَكُمْ وَلِيُتِمَّ نِعْمَتَهُۥ عَلَيْكُمْ لَعَلَّكُمْ تَشْكُرُونَ"}]}, {"heading": "مثال عملي", "blocks": [{"t": "p", "x": "توضّأ مرة واحدة وأنت تعدّ الأعضاء في نفسك: الكفان، والمضمضة، والاستنشاق، والوجه، والذراعان، والرأس، والأذنان، والقدمان، ثم قل الشهادة. وابدأ باليمين في اليدين والقدمين."}]}], "example": "", "qa": [], "summary": "الوضوء: نية وتسمية، ثم غسل الكفين والمضمضة والاستنشاق، ثم الوجه والذراعان، ثم مسح الرأس والأذنين، ثم غسل القدمين، ثم الشهادة. المرة الواحدة فرض، والثلاث سنة."}, "es": {"title": "Método del wudu paso a paso", "intro": "El wudu es la purificación con la que el musulmán se prepara para la oración. Allah mencionó sus partes en Su Libro y el Profeta ﷺ explicó cómo realizarlo. Estos son sus pasos ordenados, desde la intención hasta la shahada final.", "sections": [{"heading": "Primero: la intención y el nombre de Allah", "blocks": [{"t": "p", "x": "Haz un niyyah (intención) de realizar el lavado."}, {"t": "p", "x": "Niyyah es el concepto islámico de realizar un acto por el bien de Alá."}, {"t": "p", "x": "Para realizar realmente el Wudu, debes centrarte, calmar tus pensamientos y concentrarte seriamente en lo que haces."}, {"t": "p", "x": "Niyyah no implica necesariamente decir cosas en voz alta, pero concentrarte en la frase “Bismillah” (en el nombre de Alá) es una buena manera de lograr mantenerte centrado. Dilo en voz alta o en silencio para ti mismo, como te sientas más cómodo."}, {"t": "p", "x": "En otras palabras, Niyyah se realiza en el corazón y no se pronuncia con los labios."}, {"t": "img", "x": "lessons/wudu/images/niyyah.jpg", "ref": "Levantar las manos a la altura de las orejas al hacer la intención (imagen ilustrativa)"}]}, {"heading": "Segundo: lavarse las manos tres veces", "blocks": [{"t": "p", "x": "Empieza lavándote las manos tres veces antes de mojarlas en el agua, pasando los dedos entre ellos y comenzando por la mano derecha."}, {"t": "p", "x": "Lavarse las manos al inicio es una sunna del wudu y forma parte de la limpieza antes de usar el agua."}]}, {"heading": "Tercero: enjuagarse la boca tres veces", "blocks": [{"t": "p", "x": "Toma agua en la boca, muévela por toda la boca y expúlsala; hazlo tres veces."}, {"t": "p", "x": "El enjuague limpia la boca; una vez es suficiente y tres es más completo."}]}, {"heading": "Cuarto: aspirar agua por la nariz tres veces", "blocks": [{"t": "p", "x": "Atrae el agua suavemente hacia la nariz y luego expúlsala, tres veces, sin exagerar."}, {"t": "p", "x": "La aspiración limpia la nariz y se hace junto con el enjuague de la boca."}]}, {"heading": "Quinto: lavarse la cara tres veces", "blocks": [{"t": "p", "x": "Lava toda la cara, desde el nacimiento del cabello hasta la parte inferior de la barbilla, y de una oreja a la otra, tres veces."}, {"t": "p", "x": "Lavarse la cara es uno de los actos obligatorios del wudu; sin él no es válido."}]}, {"heading": "Sexto: lavarse los brazos hasta los codos", "blocks": [{"t": "p", "x": "Lava tu brazo derecho desde la punta de los dedos hasta el codo, incluida la mano, tres veces; luego el izquierdo de la misma manera."}, {"t": "p", "x": "Lavarse los brazos hasta los codos es obligatorio."}]}, {"heading": "Séptimo: pasar las manos húmedas por la cabeza", "blocks": [{"t": "p", "x": "Pasa las manos mojadas por la cabeza una sola vez, desde la frente hasta la nuca y de vuelta a la frente."}, {"t": "p", "x": "Pasar las manos por la cabeza es obligatorio y se hace con las manos húmedas."}]}, {"heading": "Octavo: limpiar las orejas", "blocks": [{"t": "p", "x": "Limpia tus orejas después de la cabeza con las manos húmedas, una sola vez: la parte exterior con los pulgares y la interior con los índices."}]}, {"heading": "Noveno: lavarse los pies hasta los tobillos", "blocks": [{"t": "p", "x": "Lava tu pie derecho hasta los tobillos tres veces, pasando los dedos entre ellos; luego el izquierdo de la misma manera."}, {"t": "p", "x": "Lavarse los pies hasta los tobillos es obligatorio."}]}, {"heading": "Décimo: la shahada después del wudu", "blocks": [{"t": "p", "x": "Al terminar el wudu, di esta shahada:"}, {"t": "p", "x": "Es uno de los mejores recuerdos después del wudu; el Profeta ﷺ prometió a quien la diga que se le abrirán las ocho puertas del Paraíso."}, {"t": "h", "ref": "Sahih Muslim: 234", "x": "Atestiguo que no hay dios sino Allah, Único, sin asociado, y atestiguo que Muhammad es Su siervo y Su Mensajero"}]}, {"heading": "Entre lo obligatorio y la sunna", "blocks": [{"t": "p", "x": "En el wudu son obligatorios cuatro miembros: lavar la cara, lavar los brazos hasta los codos, pasar las manos por la cabeza y lavar los pies hasta los tobillos, una vez cada uno."}, {"t": "p", "x": "Repetir tres veces es sunna; una sola vez es válido."}, {"t": "q", "ref": "Corán 5:6", "x": "¡OH VOSOTROS que habéis llegado a creer! Cuando os dispongáis a rezar, lavaos la cara, las manos y los brazos hasta los codos, y pasaos las manos [mojadas] ligeramente por la cabeza, y [lavaos] los pies hasta los tobillos. Y si estáis en un estado que requiera la ablución mayor, purificaos. Pero si estáis enfermos o de viaje, o acabáis de hacer vuestras necesidades, o habéis cohabitado con una mujer y no encontráis agua, recurrid a tierra limpia y pasáosla ligeramente por el rostro y las manos. Dios no quiere imponeros la dificultad, sino que quiere purificaros y concederos la medida completa de Sus bendiciones, para que esto os mueva a ser agradecidos."}]}, {"heading": "Ejemplo práctico", "blocks": [{"t": "p", "x": "Haz el wudu una vez repasando en tu mente cada parte: las manos, la boca, la nariz, la cara, los brazos, la cabeza, las orejas y los pies; luego di la shahada. Empieza por la derecha en las manos y en los pies."}]}], "example": "", "qa": [], "summary": "El wudu: intención y «Bismillah», luego manos, boca, nariz, cara, brazos, cabeza, orejas y pies; al final la shahada. Una vez es obligatorio y tres es sunna."}}];
+const L = {"ar": {"intro": "مقدمة", "example": "مثال عملي", "qa": "أسئلة وأجوبة", "summary": "الخلاصة", "copy": "نسخ الدرس", "copied": "تم النسخ", "lesson": "الدرس", "question": "سؤال", "answer": "جواب", "empty": "قريبًا، سيتم إضافة دروس جديدة", "back": "كل الأقسام"}, "es": {"intro": "Introducción", "example": "Ejemplo práctico", "qa": "Preguntas y respuestas", "summary": "Resumen", "copy": "Copiar lección", "copied": "Copiado", "lesson": "Lección", "question": "Pregunta", "answer": "Respuesta", "empty": "Pronto se añadirán nuevas lecciones", "back": "Todas las secciones"}};
+let lang = "ar";
+let current = DATA.length ? DATA[0].n : null;
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s == null ? "" : s);
+const pad = (n) => String(n).padStart(3, "0");
+
+function titles() {
+  return DATA.map((lesson) => ({
+    n: lesson.n,
+    title: (lesson[lang] && lesson[lang].title) || ("Lección " + pad(lesson.n)),
+  }));
+}
+
+function renderList() {
+  const box = $("list");
+  box.innerHTML = "";
+  if (!DATA.length) return;
+  titles().forEach((item) => {
+    const row = document.createElement("div");
+    row.className = "item" + (item.n === current ? " on" : "");
+    row.innerHTML = '<span class="num">' + pad(item.n) + '</span><span>' + esc(item.title) + '</span>';
+    row.onclick = () => { current = item.n; renderList(); renderDoc(); };
+    box.appendChild(row);
+  });
+}
+
+function renderDoc() {
+  const lesson = DATA.find((x) => x.n === current);
+  const doc = $("doc");
+  doc.setAttribute("dir", lang === "ar" ? "rtl" : "ltr");
+  doc.setAttribute("lang", lang);
+  if (!lesson) {
+    doc.innerHTML = '<div class="empty">' + L[lang].empty + '</div>';
+    return;
+  }
+  const body = lesson[lang];
+  if (!body) {
+    doc.innerHTML = '<div class="empty">' + L[lang].empty + '</div>';
+    return;
+  }
+  const t = L[lang];
+  let html = '<h2>' + pad(lesson.n) + " — " + esc(body.title) + '</h2>';
+  html += '<div class="label">' + t.intro + '</div><p>' + esc(body.intro) + '</p>';
+  (body.sections || []).forEach((section) => {
+    if (!section) return;
+    if (section.heading && section.heading !== t.example) {
+      html += '<h2 style="font-size:19px;margin-top:26px">' + esc(section.heading) + '</h2>';
+    }
+    (section.blocks || []).forEach((b) => {
+      const x = esc(b.x);
+      if (b.t === "h2") { html += '<h3>' + x + '</h3>'; }
+      else if (b.t === "q") {
+        html += '<blockquote>﴿' + x + '﴾' + (b.ref ? '<span class="ref">[' + esc(b.ref) + ']</span>' : '') + '</blockquote>';
+      }
+      else if (b.t === "h") {
+        html += '<blockquote class="hadith">«' + x + '»' + (b.ref ? '<span class="ref">' + esc(b.ref) + '</span>' : '') + '</blockquote>';
+      }
+      else if (b.t === "list") {
+        html += '<ul>' + (b.items || []).map((it) => '<li>' + esc(it) + '</li>').join("") + '</ul>';
+      }
+      else if (b.t === "img") {
+        html += '<img class="lesson-img" src="app/src/main/assets/' + esc(b.x) + '" alt="' + esc(b.ref || "") + '">'
+          + (b.ref ? '<div class="ref" style="text-align:center">' + esc(b.ref) + '</div>' : '');
+      }
+      else if (x) { html += '<p>' + x + '</p>'; }
+    });
+  });
+  if (body.example) {
+    html += '<div class="label">' + t.example + '</div><p>' + esc(body.example) + '</p>';
+  }
+  if ((body.qa || []).length) {
+    html += '<div class="label">' + t.qa + '</div>';
+    body.qa.forEach((qa, i) => {
+      html += '<div class="qa"><b>' + (i + 1) + '. ' + esc(qa.q) + '</b><br>' + esc(qa.a) + '</div>';
+    });
+  }
+  if (body.summary) {
+    html += '<div class="label">' + t.summary + '</div><p>' + esc(body.summary) + '</p>';
+  }
+  html += '<div class="actions">'
+    + '<button class="btn" id="copy">' + t.copy + '</button>'
+    + '<a class="btn g" href="preview.html">' + t.back + '</a>'
+    + '</div>';
+  doc.innerHTML = html;
+  const btn = $("copy");
+  if (btn) btn.onclick = () => copyLesson(lesson, body, t, btn);
+}
+
+function plain(lesson, body, t) {
+  const lines = [];
+  lines.push(t.lesson + " " + pad(lesson.n) + " — " + body.title);
+  lines.push("");
+  lines.push(t.intro + ":");
+  lines.push(body.intro);
+  lines.push("");
+  (body.sections || []).forEach((section) => {
+    if (!section) return;
+    if (section.heading) { lines.push(section.heading); lines.push(""); }
+    (section.blocks || []).forEach((b) => {
+      if (b.t === "h2") { lines.push("— " + b.x); }
+      else if (b.t === "q") { lines.push("﴿" + b.x + "﴾" + (b.ref ? " [" + b.ref + "]" : "")); }
+      else if (b.t === "h") { lines.push("«" + b.x + "»" + (b.ref ? " " + b.ref : "")); }
+      else if (b.t === "list") { (b.items || []).forEach((it) => lines.push("- " + it)); }
+      else if (b.t === "img") { if (b.ref) lines.push("[imagen] " + b.ref); }
+      else if (b.x) { lines.push(b.x); }
+    });
+    lines.push("");
+  });
+  if (body.example) { lines.push(t.example + ":"); lines.push(body.example); lines.push(""); }
+  if ((body.qa || []).length) {
+    lines.push(t.qa + ":");
+    body.qa.forEach((qa, i) => {
+      lines.push((i + 1) + ". " + qa.q);
+      lines.push("   " + qa.a);
+    });
+    lines.push("");
+  }
+  if (body.summary) { lines.push(t.summary + ":"); lines.push(body.summary); }
+  return lines.join("\n").trim();
+}
+
+function copyLesson(lesson, body, t, btn) {
+  const text = plain(lesson, body, t);
+  const done = () => {
+    const old = btn.textContent;
+    btn.textContent = "✓ " + t.copied;
+    setTimeout(() => { btn.textContent = old; }, 1600);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done).catch(() => fallback(text, done));
+  } else { fallback(text, done); }
+}
+
+function fallback(text, done) {
+  const area = document.createElement("textarea");
+  area.value = text;
+  area.style.position = "fixed";
+  area.style.opacity = "0";
+  document.body.appendChild(area);
+  area.select();
+  try { document.execCommand("copy"); done(); } catch (e) {}
+  document.body.removeChild(area);
+}
+
+document.querySelectorAll("[data-lang]").forEach((chip) => {
+  chip.onclick = () => {
+    lang = chip.dataset.lang;
+    document.querySelectorAll("[data-lang]").forEach((c) => c.classList.toggle("on", c === chip));
+    renderList();
+    renderDoc();
+  };
+});
+
+const initial = document.querySelector('[data-lang="ar"]');
+if (initial) initial.classList.add("on");
+$("count").textContent = DATA.length + " · " + L.ar.lesson;
+renderList();
+renderDoc();
+</script>
+</body>
+</html>

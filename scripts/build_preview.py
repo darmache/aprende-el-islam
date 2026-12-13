@@ -24,6 +24,7 @@ SECTIONS = [
     ("pillars", "Los cinco pilares", "أركان الإسلام"),
     ("quran", "El Corán", "القرآن الكريم"),
     ("women", "La mujer en el Islam", "المرأة في الإسلام"),
+    ("wudu", "La ablución", "الوضوء"),
 ]
 
 LABELS = {
@@ -152,6 +153,8 @@ header .sub {{ color:var(--dim); font-size:13px; }}
 .empty {{ padding:60px 10px; text-align:center; color:var(--dim); font-size:17px; }}
 .qa {{ background:var(--card2); border-radius:12px; padding:12px 16px; margin:8px 0; }}
 .qa b {{ color:var(--gold); }}
+.doc .lesson-img {{ display:block; width:100%; max-width:640px; border-radius:16px;
+  margin:10px auto; border:1px solid var(--line); }}
 </style>
 </head>
 <body>
@@ -234,6 +237,10 @@ function renderDoc() {{
       else if (b.t === "list") {{
         html += '<ul>' + (b.items || []).map((it) => '<li>' + esc(it) + '</li>').join("") + '</ul>';
       }}
+      else if (b.t === "img") {{
+        html += '<img class="lesson-img" src="app/src/main/assets/' + esc(b.x) + '" alt="' + esc(b.ref || "") + '">'
+          + (b.ref ? '<div class="ref" style="text-align:center">' + esc(b.ref) + '</div>' : '');
+      }}
       else if (x) {{ html += '<p>' + x + '</p>'; }}
     }});
   }});
@@ -273,6 +280,7 @@ function plain(lesson, body, t) {{
       else if (b.t === "q") {{ lines.push("﴿" + b.x + "﴾" + (b.ref ? " [" + b.ref + "]" : "")); }}
       else if (b.t === "h") {{ lines.push("«" + b.x + "»" + (b.ref ? " " + b.ref : "")); }}
       else if (b.t === "list") {{ (b.items || []).forEach((it) => lines.push("- " + it)); }}
+      else if (b.t === "img") {{ if (b.ref) lines.push("[imagen] " + b.ref); }}
       else if (b.x) {{ lines.push(b.x); }}
     }});
     lines.push("");

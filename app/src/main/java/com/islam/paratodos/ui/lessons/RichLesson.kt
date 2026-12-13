@@ -24,6 +24,9 @@ enum class LessonLang(
     val partLabel: String = "",
     val questionWord: String = "",
     val answerWord: String = "",
+    val listenLabel: String = "",
+    val voicePreparing: String = "",
+    val voiceUnavailable: String = "",
 ) {
     ES(
         code = "es",
@@ -39,6 +42,9 @@ enum class LessonLang(
         partLabel = "Parte",
         questionWord = "Pregunta",
         answerWord = "Respuesta",
+        listenLabel = "Escuchar",
+        voicePreparing = "Preparando la voz…",
+        voiceUnavailable = "La voz no está disponible en este dispositivo",
     ),
     AR(
         code = "ar",
@@ -55,6 +61,9 @@ enum class LessonLang(
         partLabel = "المحور",
         questionWord = "سؤال",
         answerWord = "جواب",
+        listenLabel = "استماع",
+        voicePreparing = "جارٍ تجهيز الصوت…",
+        voiceUnavailable = "الصوت غير متوفر على هذا الجهاز",
     );
 
     companion object {
