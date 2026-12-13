@@ -21,11 +21,7 @@ LESSONS = [
                 ),
             ],
             "example": "قبل أن تبدأ الوضوء، قف أمام الماء، واستحضر في قلبك أنك تتطهر استعدادًا للصلاة، وقل «بسم الله» بهدوء، ثم ابدأ بغسل يديك.",
-            "qa": [
-                {"q": "ما هي النية؟", "a": "هي قصد القلب إتيان العمل ابتغاء مرضاة الله، ومحلها القلب لا اللسان."},
-                {"q": "هل يجب أن أنطق النية بصوت مسموع؟", "a": "لا، النية محلها القلب. ويستحب ذكر «بسم الله» قبل الوضوء، سرًّا أو جهرًا."},
-                {"q": "لماذا أستحضر النية قبل الوضوء؟", "a": "لأنها تجعل الوضوء عبادة لله، وتميزه عن مجرد غسل الأعضاء بالماء."},
-            ],
+            "qa": [],
             "summary": "الوضوء عبادة، والنية تجعلها خالصة لله. استحضر في قلبك أنك تتطهر للصلاة، وقل «بسم الله»، ثم ابدأ بغسل يديك.",
         },
         "es": {
@@ -43,11 +39,7 @@ LESSONS = [
                 ),
             ],
             "example": "Antes de empezar el wudu, quédate frente al agua, ten presente en tu corazón que te purificas para prepararte a la oración, di «Bismillah» con calma y luego comienza lavándote las manos.",
-            "qa": [
-                {"q": "¿Qué es la niyyah?", "a": "Es la intención del corazón de realizar un acto por el bien de Alá; su lugar es el corazón y no la lengua."},
-                {"q": "¿Debo decir la intención en voz alta?", "a": "No, la intención está en el corazón. Es recomendable decir «Bismillah» antes del wudu, en voz baja o alta."},
-                {"q": "¿Por qué tomo la intención antes del wudu?", "a": "Porque hace del wudu una adoración a Allah y lo distingue de un simple lavado de los miembros con agua."},
-            ],
+            "qa": [],
             "summary": "El wudu es una adoración, y la intención la hace sincera para Allah. Ten presente en tu corazón que te purificas para la oración, di «Bismillah» y comienza lavándote las manos.",
         },
     },
