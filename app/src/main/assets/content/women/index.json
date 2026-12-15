@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 65,
+  "count": 70,
   "lessons": [
     {
       "id": "women-0001",
@@ -586,6 +586,51 @@
       "titles": {
         "ar": "الصلح في النزاعات المالية بين الأقارب وحفظ الذمم",
         "es": "La reconciliación en disputas económicas entre parientes y la protección de los derechos"
+      }
+    },
+    {
+      "id": "women-0066",
+      "number": 66,
+      "status": "published",
+      "titles": {
+        "ar": "الصدقة السرية وإخلاص عمل المرأة",
+        "es": "La caridad oculta y la sinceridad de la obra de la mujer"
+      }
+    },
+    {
+      "id": "women-0067",
+      "number": 67,
+      "status": "published",
+      "titles": {
+        "ar": "سفر المرأة للعمل أو الدراسة وضوابطه",
+        "es": "El viaje de la mujer por trabajo o estudio y sus normas"
+      }
+    },
+    {
+      "id": "women-0068",
+      "number": 68,
+      "status": "published",
+      "titles": {
+        "ar": "الرفق بالحيوان ورعاية الحيوان عند المرأة",
+        "es": "La bondad con los animales y el cuidado de los animales por la mujer"
+      }
+    },
+    {
+      "id": "women-0069",
+      "number": 69,
+      "status": "published",
+      "titles": {
+        "ar": "إدارة المرأة للخلاف بين الأبناء والتربية العادلة",
+        "es": "La gestión de los conflictos entre hijos y la educación justa"
+      }
+    },
+    {
+      "id": "women-0070",
+      "number": 70,
+      "status": "published",
+      "titles": {
+        "ar": "اختيار الصديقات والصحبة الصالحة للمرأة",
+        "es": "La elección de amigas y la buena compañía para la mujer"
       }
     }
   ]
