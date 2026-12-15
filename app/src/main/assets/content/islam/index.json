@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "islam",
-  "count": 92,
+  "count": 97,
   "lessons": [
     {
       "id": "islam-0001",
@@ -829,6 +829,51 @@
       "titles": {
         "ar": "الدعاء بإخلاص ويقين",
         "es": "La súplica con sinceridad y certeza"
+      }
+    },
+    {
+      "id": "islam-0093",
+      "number": 93,
+      "status": "published",
+      "titles": {
+        "ar": "الخوف والرجاء وحسن الظن بالله",
+        "es": "El temor, la esperanza y la buena opinión de Alá"
+      }
+    },
+    {
+      "id": "islam-0094",
+      "number": 94,
+      "status": "published",
+      "titles": {
+        "ar": "التوبة النصوحة وصدق الرجوع إلى الله",
+        "es": "El arrepentimiento sincero y el verdadero retorno a Alá"
+      }
+    },
+    {
+      "id": "islam-0095",
+      "number": 95,
+      "status": "published",
+      "titles": {
+        "ar": "عدم الإصرار بعد الزلل والاستقامة بعد التوبة",
+        "es": "No insistir tras el desliz y la rectitud tras el arrepentimiento"
+      }
+    },
+    {
+      "id": "islam-0096",
+      "number": 96,
+      "status": "published",
+      "titles": {
+        "ar": "الصدق مع الله في السر والعلن",
+        "es": "La sinceridad con Alá en lo secreto y lo público"
+      }
+    },
+    {
+      "id": "islam-0097",
+      "number": 97,
+      "status": "published",
+      "titles": {
+        "ar": "الإخلاص وترك الرياء وحب الشهرة",
+        "es": "La sinceridad pura y dejar la ostentación y el amor a la fama"
       }
     }
   ]
