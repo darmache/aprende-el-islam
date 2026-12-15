@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 70,
+  "count": 75,
   "lessons": [
     {
       "id": "women-0001",
@@ -631,6 +631,51 @@
       "titles": {
         "ar": "اختيار الصديقات والصحبة الصالحة للمرأة",
         "es": "La elección de amigas y la buena compañía para la mujer"
+      }
+    },
+    {
+      "id": "women-0071",
+      "number": 71,
+      "status": "published",
+      "titles": {
+        "ar": "توبة المرأة واعتذارها ورد الحقوق",
+        "es": "El arrepentimiento de la mujer, su disculpa y la devolución de derechos"
+      }
+    },
+    {
+      "id": "women-0072",
+      "number": 72,
+      "status": "published",
+      "titles": {
+        "ar": "صلة المرأة رحمها بعد الزواج وحفظ التوازن",
+        "es": "Los lazos familiares de la mujer después del matrimonio y el equilibrio"
+      }
+    },
+    {
+      "id": "women-0073",
+      "number": 73,
+      "status": "published",
+      "titles": {
+        "ar": "إغاثة المرأة للمنكوبات في الكوارث",
+        "es": "El auxilio de la mujer a las afectadas por desastres"
+      }
+    },
+    {
+      "id": "women-0074",
+      "number": 74,
+      "status": "published",
+      "titles": {
+        "ar": "رعاية المرأة لذوي الإعاقة في الأسرة",
+        "es": "El cuidado de la mujer a las personas con discapacidad en la familia"
+      }
+    },
+    {
+      "id": "women-0075",
+      "number": 75,
+      "status": "published",
+      "titles": {
+        "ar": "إدارة الديون والمال المشترك بين الزوجين",
+        "es": "La administración de deudas y bienes compartidos entre esposos"
       }
     }
   ]
