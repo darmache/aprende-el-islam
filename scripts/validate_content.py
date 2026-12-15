@@ -35,6 +35,11 @@ WINDOW_ID = re.compile(r"^[a-z0-9_]{2,32}$")
 LESSON_ID = re.compile(r"^[a-z0-9_]{2,32}-\d{4}$")
 QURAN_REF = re.compile(r"[\w\u0600-\u06FF][\w\u0600-\u06FF\s'’._-]*[:：]?\s*\d+")
 
+# Controles de guion: el texto debe ser árabe puro o español puro.
+CJK_TEXT = re.compile(r"[\u3000-\u9FFF\uF900-\uFAFF]")
+LATIN_TEXT = re.compile(r"[A-Za-zÀ-ÖØ-öø-ÿ]")
+ARABIC_TEXT = re.compile(r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]")  # letras árabes reales; la ligadura ﷺ se permite
+
 AR_SOURCES = (
     "صحيح", "سنن", "رواه", "مسند", "موطأ", "البخاري", "مسلم",
     "الترمذي", "أبو داود", "النسائي", "ابن ماجه",
@@ -76,6 +81,21 @@ def validate_block(block, where: str, lang: str, errors: list[str]) -> None:
         return
     text = block.get("x", "")
     ref = block.get("ref", "")
+
+    # El texto debe estar íntegramente en el idioma del bloque: nada de
+    # palabras latinas sueltas en árabe, ni árabes sueltas en español,
+    # ni caracteres de otros alfabetos (chino, japonés, coreano...).
+    if kind != "img":
+        samples = [text, ref] + list(block.get("items") or [])
+        for sample in samples:
+            if not isinstance(sample, str):
+                continue
+            if CJK_TEXT.search(sample):
+                errors.append(f"{where}: caracteres de otro alfabeto no permitidos")
+            if lang == "ar" and LATIN_TEXT.search(sample):
+                errors.append(f"{where}: hay palabras en otro idioma dentro del texto árabe")
+            if lang == "es" and ARABIC_TEXT.search(sample):
+                errors.append(f"{where}: hay palabras en otro idioma dentro del texto español")
     if kind == "p" or kind == "h2":
         if not isinstance(text, str) or not text.strip():
             errors.append(f"{where}: texto vacío")

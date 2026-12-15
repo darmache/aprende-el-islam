@@ -83,6 +83,15 @@ object ContentValidator {
         return errors
     }
 
+    private val LATIN_TEXT = Regex("[A-Za-zÀ-ÖØ-öø-ÿ]")
+    private val ARABIC_TEXT =
+        Regex("[\\u0600-\\u06FF\\u0750-\\u077F\\u08A0-\\u08FF]")
+    private val CJK_TEXT = Regex("[\\u3000-\\u9FFF\\uF900-\\uFAFF]")
+
+    private fun hasLatin(s: String) = LATIN_TEXT.containsMatchIn(s)
+    private fun hasArabic(s: String) = ARABIC_TEXT.containsMatchIn(s)
+    private fun hasOtherScript(s: String) = CJK_TEXT.containsMatchIn(s)
+
     private fun validatePart(
         lessonId: String,
         partName: String,
@@ -128,6 +137,22 @@ object ContentValidator {
                         errors.add("$lessonId/$partName/${lang.code}/bloque ${index + 1}: hadiz sin fuente")
                     } else if (!hasKnownSource(block.reference, lang)) {
                         errors.add("$lessonId/$partName/${lang.code}/bloque ${index + 1}: fuente de hadiz no reconocida")
+                    }
+                }
+            }
+            // El texto debe ser íntegramente del idioma del bloque: nada de
+            // palabras latinas sueltas en árabe ni de árabes sueltas en español.
+            if (block.type != ContentBlockType.IMAGE) {
+                val samples = listOf(block.text, block.reference) + block.items
+                for (sample in samples) {
+                    if (hasOtherScript(sample)) {
+                        errors.add("$lessonId/$partName/${lang.code}/bloque ${index + 1}: caracteres de otro alfabeto")
+                    }
+                    if (lang == ContentLang.AR && hasLatin(sample)) {
+                        errors.add("$lessonId/$partName/${lang.code}/bloque ${index + 1}: palabras en otro idioma en el texto árabe")
+                    }
+                    if (lang == ContentLang.ES && hasArabic(sample)) {
+                        errors.add("$lessonId/$partName/${lang.code}/bloque ${index + 1}: palabras en otro idioma en el texto español")
                     }
                 }
             }

@@ -96,7 +96,7 @@ class RealLessonContentTest {
         val published = lesson(LessonStatus.PUBLISHED)
         assertTrue(ContentText.matches(published.plainText(ContentLang.AR), "الإسلام", ContentLang.AR))
         assertTrue(ContentText.matches(published.plainText(ContentLang.ES), "islam", ContentLang.ES))
-        assertFalse(ContentText.matches(published.plainText(ContentLang.ES), "ayuno", ContentLang.ES))
+        assertFalse(ContentText.matches(published.plainText(ContentLang.ES), "burbuja", ContentLang.ES))
     }
 
     @Test
@@ -107,6 +107,8 @@ class RealLessonContentTest {
         val expected = root["parts"].asJsonObject["summary"].asJsonObject["es"]
             .asJsonArray[0].asJsonObject["x"].asString
         assertEquals(expected, summaryEs)
+        assertTrue(published.summary.blocks(ContentLang.AR).isNotEmpty())
+        assertTrue(summaryEs.trim().isNotEmpty())
     }
 }
 
