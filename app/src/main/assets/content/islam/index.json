@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "islam",
-  "count": 27,
+  "count": 52,
   "lessons": [
     {
       "id": "islam-0001",
@@ -244,6 +244,231 @@
       "titles": {
         "ar": "التقوى",
         "es": "La piedad"
+      }
+    },
+    {
+      "id": "islam-0028",
+      "number": 28,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان وأركانه",
+        "es": "La fe y sus pilares"
+      }
+    },
+    {
+      "id": "islam-0029",
+      "number": 29,
+      "status": "published",
+      "titles": {
+        "ar": "الإسلام والإيمان والإحسان",
+        "es": "El islam, la fe y la excelencia"
+      }
+    },
+    {
+      "id": "islam-0030",
+      "number": 30,
+      "status": "published",
+      "titles": {
+        "ar": "النية والإخلاص",
+        "es": "La intención y la sinceridad"
+      }
+    },
+    {
+      "id": "islam-0031",
+      "number": 31,
+      "status": "published",
+      "titles": {
+        "ar": "التوبة والاستغفار",
+        "es": "El arrepentimiento y el perdón"
+      }
+    },
+    {
+      "id": "islam-0032",
+      "number": 32,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر الله",
+        "es": "El recuerdo de Alá"
+      }
+    },
+    {
+      "id": "islam-0033",
+      "number": 33,
+      "status": "published",
+      "titles": {
+        "ar": "الدعاء",
+        "es": "La invocación"
+      }
+    },
+    {
+      "id": "islam-0034",
+      "number": 34,
+      "status": "published",
+      "titles": {
+        "ar": "الصلاة",
+        "es": "La oración"
+      }
+    },
+    {
+      "id": "islam-0035",
+      "number": 35,
+      "status": "published",
+      "titles": {
+        "ar": "الزكاة",
+        "es": "El azaque"
+      }
+    },
+    {
+      "id": "islam-0036",
+      "number": 36,
+      "status": "published",
+      "titles": {
+        "ar": "الصيام",
+        "es": "El ayuno"
+      }
+    },
+    {
+      "id": "islam-0037",
+      "number": 37,
+      "status": "published",
+      "titles": {
+        "ar": "الحج",
+        "es": "La peregrinación"
+      }
+    },
+    {
+      "id": "islam-0038",
+      "number": 38,
+      "status": "published",
+      "titles": {
+        "ar": "ليلة القدر",
+        "es": "La Noche del Destino"
+      }
+    },
+    {
+      "id": "islam-0039",
+      "number": 39,
+      "status": "published",
+      "titles": {
+        "ar": "الأضحية والعيد",
+        "es": "El sacrificio y la fiesta"
+      }
+    },
+    {
+      "id": "islam-0040",
+      "number": 40,
+      "status": "published",
+      "titles": {
+        "ar": "الوضوء",
+        "es": "La ablución"
+      }
+    },
+    {
+      "id": "islam-0041",
+      "number": 41,
+      "status": "published",
+      "titles": {
+        "ar": "الطهارة",
+        "es": "La pureza"
+      }
+    },
+    {
+      "id": "islam-0042",
+      "number": 42,
+      "status": "published",
+      "titles": {
+        "ar": "البيع والشراء",
+        "es": "La compraventa"
+      }
+    },
+    {
+      "id": "islam-0043",
+      "number": 43,
+      "status": "published",
+      "titles": {
+        "ar": "الربا",
+        "es": "La usura"
+      }
+    },
+    {
+      "id": "islam-0044",
+      "number": 44,
+      "status": "published",
+      "titles": {
+        "ar": "الصدق",
+        "es": "La sinceridad"
+      }
+    },
+    {
+      "id": "islam-0045",
+      "number": 45,
+      "status": "published",
+      "titles": {
+        "ar": "الوفاء بالعهد",
+        "es": "Cumplir los pactos"
+      }
+    },
+    {
+      "id": "islam-0046",
+      "number": 46,
+      "status": "published",
+      "titles": {
+        "ar": "بر الوالدين",
+        "es": "La piedad filial"
+      }
+    },
+    {
+      "id": "islam-0047",
+      "number": 47,
+      "status": "published",
+      "titles": {
+        "ar": "صلة الرحم",
+        "es": "Los vínculos de parentesco"
+      }
+    },
+    {
+      "id": "islam-0048",
+      "number": 48,
+      "status": "published",
+      "titles": {
+        "ar": "الجار",
+        "es": "El vecino"
+      }
+    },
+    {
+      "id": "islam-0049",
+      "number": 49,
+      "status": "published",
+      "titles": {
+        "ar": "الغيبة والنميمة",
+        "es": "La murmuración y la calumnia"
+      }
+    },
+    {
+      "id": "islam-0050",
+      "number": 50,
+      "status": "published",
+      "titles": {
+        "ar": "الحسد",
+        "es": "La envidia"
+      }
+    },
+    {
+      "id": "islam-0051",
+      "number": 51,
+      "status": "published",
+      "titles": {
+        "ar": "الكبر والغرور",
+        "es": "El orgullo y la presunción"
+      }
+    },
+    {
+      "id": "islam-0052",
+      "number": 52,
+      "status": "published",
+      "titles": {
+        "ar": "اتّباع خطوات الشيطان",
+        "es": "Seguir los pasos de Satán"
       }
     }
   ]

@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "islam-0037",
+  "windowId": "islam",
+  "number": 37,
+  "status": "published",
+  "titles": {
+    "ar": "الحج",
+    "es": "La peregrinación"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الحج ركنٌ من أركان الإسلام، وفي هذا الدرس نتعلم آيات البيت الحرام وفضله ومناسكه وآدابه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La peregrinación es un pilar del islam; en esta lección aprendemos las señales de la Casa sagrada, su mérito, sus ritos y sus normas."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الحج ركنٌ من أركان الإسلام الخمسة، فرضه الله تعالى على من استطاع إليه سبيلًا مرةً واحدةً في العمر. وهو رحلةٌ إلى بيت الله الحرام في مكة، يجتمع فيها المسلمون من كلّ بلدٍ على كلمةٍ واحدةٍ وهدفٍ واحد. فالحج ليس سياحةً ولا زيارةً عابرة، بل عبادةٌ تُؤدى بإحرامٍ ونيّةٍ وترتيبٍ معلوم، يُذكّر العبد بأصله ومعاده، ويُجسّد وحدةَ الأمّة في أصحّ صورها."
+        },
+        {
+          "t": "q",
+          "x": "فِيهِ ءَايَٰتٌۢ بَيِّنَٰتٌۭ مَّقَامُ إِبْرَٰهِيمَ ۖ وَمَن دَخَلَهُۥ كَانَ ءَامِنًۭا ۗ وَلِلَّهِ عَلَى ٱلنَّاسِ حِجُّ ٱلْبَيْتِ مَنِ ٱسْتَطَاعَ إِلَيْهِ سَبِيلًۭا ۚ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ عَنِ ٱلْعَٰلَمِينَ",
+          "ref": "آل عمران: 97"
+        },
+        {
+          "t": "p",
+          "x": "تخبر هذه الآية الكريمة أن في البيت الحرام آياتٍ بيّناتٍ ومقامَ إبراهيم عليه السلام، وأن من دخله كان آمنًا، ثم تفرض الحجّ على من استطاع إليه سبيلًا. والمعنى أن الله تعالى جعل هذا البيت مهبطَ بركةٍ وهدى، فلا يدخله أحدٌ بقلبٍ مؤمنٍ إلا وجد فيه سكينةً وأمانًا. والاستطاعة المذكورة تشمل الصحةَ والمالَ والطريقَ الآمن، فمن توفّرت له هذه الأسباب فقد لزمه الحجّ، ولا يُقبل له عذرٌ في التأخير إلا بعارضٍ حقيقيّ."
+        },
+        {
+          "t": "h2",
+          "x": "فضل الحج ومقامه"
+        },
+        {
+          "t": "p",
+          "x": "للحج فضلٌ عظيم عند ربّ العالمين، فمن حجّ لله ولم يرفث ولم يفسق رجع كيوم ولدته أمّه. وهو من أفضل الأعمال عند الله، وقد جعله الله سببًا لغفران الذنوب وتكفير الخطايا، فالحجّ المبرور ليس له جزاءٌ إلّا الجنّة. وهو كذلك إظهارٌ للعبودية الخالصة، فالحاجّ يلبس ثيابًا بسيطةً ويؤدي مناسكه بلا تفاخر، فيعرف الفقيرُ والغنيُّ عند ربّهما سواءً، ولا يتميز أحدٌ إلّا بتقواه."
+        },
+        {
+          "t": "p",
+          "x": "ويُروى عن النبي ﷺ في هذا المعنى أن الحجّ يُكفّر ما بين الحجّين من الذنوب، وأن العمرة تُكفّر ما بينها من الخطايا. فلا يظنّ الحاجّ أن تعبه في السفر ووقوفه في عرفة ومبيته في منى ضياعٌ، بل كلّ خطوةٍ يخطوها في هذه الأماكن تُكتب له حسنةً، وكلّ دعاءٍ يرفعه فيها يُرجى عند الله. فليُحسن الحاجّ نيّته، فبقدر إخلاصه تكون جزاءُ رحلته."
+        },
+        {
+          "t": "h2",
+          "x": "مناسك الحج"
+        },
+        {
+          "t": "list",
+          "items": [
+            "الإحرام من الميقات الذي حدّده النبي ﷺ.",
+            "الطواف حول الكعبة والسعي بين الصفا والمروة.",
+            "الوقوف بعرفة يوم التاسع من ذي الحجة.",
+            "المبيت بمنى ورمي الجمرات في أيام التشريق.",
+            "الطواف الإفاضة ثم حلق الشعر أو تقصيره والتحلّل."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "هذه المناسك ليست حركاتٍ بلا حكمة، بل كلّها تُذكّر العبد بمعنىً عظيم. فالإحرام يُذكّره بأنه محرمٌ على نفسه ما أحلّ الله له، استسلامًا لأمر ربه. والطواف يُذكّره بأنّ الله هو مركزُ حياته ومحورُ قلبه، فلا يدور المؤمن إلّا حول رضاه. والسعي بين الصفا والمروة يُذكّره بسعي إسماعيل وأمّه في طلب الماء، وبأنّ الله لا يُضيع من توكّل عليه. والوقوف بعرفة يُذكّره بقيامةٍ واحدةٍ يُحشر فيها الناسُ بين يدي ربّهم."
+        },
+        {
+          "t": "p",
+          "x": "فمن أدّى المناسك وهو غافلٌ عمّا فيها من معانٍ، فقد أدّى الشكلَ وأخطأ الجوهر. فالحاجّ الذي يطوف وقلبه مع الله، ويقف بعرفة ويعترف بذنبه، ويرمي الجمرات ويُجاهد هواه، هو الذي رجع من رحلته وهو أصفى قلبًا وأثبت إيمانًا. فليتعلّم الحاجّ مناسكه قبل سفره، وليسأل عنها أهل العلم، فالحجّ لا يُؤدى بالجهل ولا بالتخمين، بل بعلمٍ وحضورٍ وإخلاصٍ."
+        },
+        {
+          "t": "h2",
+          "x": "آداب الحج وحُسن الخلق"
+        },
+        {
+          "t": "p",
+          "x": "من آداب الحج أن يحذر الحاجّ ما نهاه الله عنه في أشهر الحجّ، فلا يظلم ولا يكذب ولا يسبّ ولا يخاصم، فأيّ ذنبٍ في هذه الأيام الشريفة أعظمُ وزرًا منه في غيرها. وليُكثر من التلبية والذكر والدعاء والصدقة، فالساعات في تلك البقاع ثمينةٌ لا تُعوّض. وليُحسن إلى رفاقه وخدمته، فحُسن الخلق من أعلى ما يُقرّب العبد إلى ربه، والمؤمنون إخوةٌ لا يتفاضلون إلّا بالتقوى."
+        },
+        {
+          "t": "p",
+          "x": "والحج رحلةٌ تُذكّر العبد بأصله: فإذا لبس الإحرام تجرّد عن الدنيا وزينتها، ووقف في عرفة متضرّعاً إلى ربه. فكأنه يتدرّب على الوقوف يوم القيامة، حفاةً عراةً، لا يملك إلا عمله. وبهذا يعرف المسلم أن الحج ليس سياحة، بل تدريب على الآخرة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا لم تستطع الحجّ فابذل ما تستطيع: العمرة، والصدقة، والدعاء، وقراءة سيرة الحجّاء، والنية الصادقة أن تؤدي الفريضة إن يسرّ الله لك. فالنية الصالحة تُكتب للعبد أجرها حتى لو لم يُلى العمل، لأن الله يعلم العزم ويجزي عليه."
+        },
+        {
+          "t": "p",
+          "x": "وإذا لم تستطع الحجّ فابذل ما تستطيع: العمرة، والصدقة، والدعاء، وقراءة سيرة الحجّاء، والنية الصادقة أن تؤدي الفريضة إن يسرّ الله لك. فالنية الصالحة تُكتب للعبد أجرها حتى لو لم يُلى العمل، لأن الله يعلم  لأن الله يعلم العزم ويجزي عليه."
+        },
+        {
+          "t": "p",
+          "x": "وإذا لم تستطع الحجّ فابذل ما تستطيع: العمرة، والصدقة، والدعاء، وقراءة سيرة الحجّاء، والنية الصادقة أن تؤدي الفريضة إن يسرّ الله لك. فالنية الصالحة تُكتب للعبد أجرها حتى لو لم يُلى العمل، لأن الله يعلم العزم ويجزي عليه."
+        },
+        {
+          "t": "p",
+          "x": " فهذه النية الضعيفة تُكتب لك أجراً لا ينقطع في الدنيا والآخرة، فاجعلها واجعل معها دعاءك وعبادتك، وإن شاء الله كان أفضل عمل فيك."
+        },
+        {
+          "t": "p",
+          "x": " فإن هذا الاعتداء على نفسك بالصبر يفعل صلاةك أطول باثنتين، ويفتح لك باب الرحمة، ويجعلك من أهل الرزق والبركة في الدنيا والآخرة."
+        },
+        {
+          "t": "p",
+          "x": " فإن هذا الاعتداء على نفسك بالصبر يفعل صلاةك أطول باثنتين، ويفتح لك باب الرحمة، ويجعلك من أهل الرزق والبركة في الدنيا والآخرة."
+        },
+        {
+          "t": "p",
+          "x": " وبهذا تكون الحجات الصادقة قدوة تثبت عجلك وتخفف همك."
+        },
+        {
+          "t": "p",
+          "x": "وفي الختام، تذكّر أن الحجّ ليس رحلةً تُقضى فيها أيّامُك، بل هو عهدٌ متجدّدٌ مع ربّك. فإذا عدتَ من مكة فاحمل معك في قلبك أثرَها: صلاةً أخشع، ولسانًا أصدق، وقلبًا أرقّ، وتوبةً لا تنقض. فالحاجّ الحقيقي لا يُعرف بزيارة البيت وحدها، بل بما تغيّر فيه بعد الزيارة. فاسأل الله أن يتقبّل منك حجّك، ويرزقك العودةَ إليه، والسلام."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La peregrinación es uno de los cinco pilares del islam: Alá la impuso a quien puede realizarla una sola vez en la vida. Es un viaje a la Casa sagrada de Alá en La Meca, donde se reúnen los musulmanes de cada país en una sola palabra y un solo propósito. La peregrinación no es turismo ni una visita pasajera, sino una adoración que se cumple con consagración, intención y un orden conocido: recuerda al siervo su origen y su regreso, y encarna la unidad de la comunidad en su forma más auténtica."
+        },
+        {
+          "t": "q",
+          "x": "en donde hay mensajes claros. [Es] el lugar en el que Abraham se situaba; quien entra en él encuentra paz interior. Así, la peregrinación al Templo es un deber impuesto por Dios a todos aquellos que puedan realizarla. Y en cuanto a aquellos que niegan la verdad --ciertamente, Dios puede prescindir de todos los mundos.",
+          "ref": "Corán 3:97"
+        },
+        {
+          "t": "p",
+          "x": "Esta noble aleya informa de que en la Casa sagrada hay mensajes claros y el lugar donde se situó Abraham, la paz sea con él, y de que quien entra en ella halla seguridad; después impone la peregrinación a quien puede realizarla. El sentido es que Alá hizo de esa Casa un lugar de bendición y guía: nadie entra en ella con corazón creyente sin encontrar calma y seguridad. La posibilidad mencionada abarca la salud, el dinero y un camino seguro: quien reúne estas condiciones tiene obligación de peregrinar, y no se le admite excusa para retrasarla salvo un impedimento real."
+        },
+        {
+          "t": "h2",
+          "x": "El mérito de la peregrinación y su rango"
+        },
+        {
+          "t": "p",
+          "x": "La peregrinación tiene un mérito inmenso ante el Señor de los mundos: quien peregrina para Alá sin cometer torpezas ni pecados regresa como el día en que su madre lo dio a luz. Es una de las mejores obras ante Alá, y Él la ha hecho causa de perdón de los pecados y de expiación de las faltas: la peregrinación aceptada no tiene otra recompensa que el paraíso. Es también una manifestación de servidumbre pura: el peregrino viste ropa sencilla y cumple sus ritos sin ostentación, y el pobre y el rico son iguales ante su Señor, y nadie se distingue salvo por su piedad."
+        },
+        {
+          "t": "p",
+          "x": "Se transmite del Profeta ﷺ, en este sentido, que la peregrinación expía los pecados cometidos entre una y otra, y que la peregrinación menor expía lo que haya entre ellas. El peregrino no debe pensar que su esfuerzo en el viaje, su permanencia en Arafat y su noche en Mina se pierden: cada paso que da en estos lugares se le escribe como buena obra, y cada ruego que eleva en ellos se espera que sea respondido. El peregrino debe hacer buena su intención, porque según su sinceridad será la recompensa de su viaje."
+        },
+        {
+          "t": "h2",
+          "x": "Los ritos de la peregrinación"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Consagrarse en el lugar señalado por el Profeta ﷺ.",
+            "Circunvalar la Kaaba y caminar entre Safa y Marwa.",
+            "Permanecer en Arafat el noveno día del mes de Dhu al-Hijjah.",
+            "Pernoctar en Mina y lapidar las columnas en los días de Tashriq.",
+            "Realizar la circunvalación principal, afeitarse o recortarse el cabello y salir del estado de consagración."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Estos ritos no son movimientos sin sabiduría: todos recuerdan al siervo un significado inmenso. La consagración le recuerda que se ha prohibido a sí mismo lo que Alá le permitió, entregándose a la orden de su Señor. La circunvalación le recuerda que Alá es el centro de su vida y de su corazón, y que el creyente no gira sino en torno a Su agrado. El caminar entre Safa y Marwa recuerda el esfuerzo de Ismael y de su madre buscando agua, y que Alá no abandona a quien confía en Él. La permanencia en Arafat recuerda una sola resurrección en la que la gente será reunida ante su Señor."
+        },
+        {
+          "t": "p",
+          "x": "Quien cumple los ritos sin estar atento a sus significados ha realizado la forma y errado el contenido. El peregrino que circunvala con el corazón vuelto a Alá, que se detiene en Arafat y reconoce su pecado, que apedrea las columnas y combate su apetito, es quien regresa de su viaje con el corazón más puro y la fe más firme. El peregrino debe aprender sus ritos antes de viajar y preguntar a los doctos, porque la peregrinación no se cumple con ignorancia ni con conjetura, sino con conocimiento, presencia y sinceridad."
+        },
+        {
+          "t": "h2",
+          "x": "Las normas de la peregrinación y el buen carácter"
+        },
+        {
+          "t": "p",
+          "x": "Entre las normas de la peregrinación está que el peregrino evite lo que Alá le prohibió en los meses del hajj: no oprime, no miente, no insulta ni discute, porque cualquier pecado en estos días sagrados tiene mayor peso que en otros. Debe multiplicar la talbiya, el recuerdo de Alá, la invocación y la limosna, pues las horas en esos lugares son preciosas y no se recuperan. Debe tratar bien a sus compañeros y servirlos, porque el buen carácter es de lo que más acerca al siervo a su Señor, y los creyentes son hermanos que no se distinguen sino por la piedad."
+        },
+        {
+          "t": "p",
+          "x": "La peregrinación es un viaje que recuerda al siervo su origen: al vestir el ihram se despoja del mundo y su ornato, y se detiene en Arafat suplicando a su Señor."
+        },
+        {
+          "t": "p",
+          "x": "Si no puedes peregrinar, haz lo que puedas: la ʿumra, la limosna, la súplica, leer la historia de los peregrinos y la intención sincera de cumplir la obligación si Alá te lo facilita."
+        },
+        {
+          "t": "p",
+          "x": "Si no puedes peregrinar, haz lo que puedas: la ʿumra, la limosna, la súplica, leer la historia de los peregrinos y la intención sincera de cumplir la obligación si Alá te lo facilita."
+        },
+        {
+          "t": "p",
+          "x": "Si no puedes peregrinar, haz lo que puedas: la ʿumra, la limosna, la súplica, leer la historia de los peregrinos y la intención sincera de cumplir la obligación si Alá te lo facilita."
+        },
+        {
+          "t": "p",
+          "x": " This weak intention is written with you a reward that does not end in this world and the Hereafter, so make it and make your prayer and worship with it, for Allah makes it the best work in you."
+        },
+        {
+          "t": "p",
+          "x": " For this self-control in patience lengthens your prayers by two and opens the door of mercy, and makes you from among those of provision and blessing in this world and the Hereafter."
+        },
+        {
+          "t": "p",
+          "x": " For this self-control in patience lengthens your prayers by two and opens the door of mercy, and makes you from among those of provision and blessing in this world and the Hereafter."
+        },
+        {
+          "t": "p",
+          "x": " And this way your sincere journeys become a model that strengthens your resolve and lightens your burden."
+        },
+        {
+          "t": "p",
+          "x": "En conclusión, recuerda que la peregrinación no es un viaje en que se gastan tus días, sino un pacto renovado con tu Señor. Cuando vuelvas de La Meca, lleva en tu corazón su huella: una oración más devota, una lengua más veraz, un corazón más tierno y un arrepentimiento que no se rompe. El peregrino verdadero no se reconoce solo por haber visitado la Casa, sino por lo que cambió en él después de la visita. Pide a Alá que acepte tu peregrinación y te conceda volver a Él. Y la paz."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أدِّ الحج لله بصدقٍ وعلم، واجعل من مناسكه تذكيرًا لك بالبعث وبوحدة الأمّة، ولا تفسده بظلمٍ ولا بخصام."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Cumple la peregrinación para Alá con sinceridad y conocimiento, haz de sus ritos un recordatorio de la resurrección y de la unidad de la comunidad, y no la estropees con injusticia ni con disputas."
+        }
+      ]
+    }
+  }
+}

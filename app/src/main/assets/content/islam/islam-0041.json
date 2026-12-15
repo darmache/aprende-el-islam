@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "islam-0041",
+  "windowId": "islam",
+  "number": 41,
+  "status": "published",
+  "titles": {
+    "ar": "الطهارة",
+    "es": "La pureza"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الطهارة من أهمّ ما يهتمّ به المسلم في دينه، فهي شرطٌ للصلاة وسببٌ لمحبة الله لعباده. نتعرف في هذا الدرس على معناها، وأنواعها، وآدابها، وما يترتّب عليها من أجرٍ وفضل."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La pureza es una de las cosas que más le importan al musulmán en su religión: es condición para la oración y motivo del amor de Alá hacia Sus siervos. En esta lección conocemos su significado, sus tipos, sus normas y la recompensa y el favor que de ella se derivan."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الطهارة من أهمّ ما يهتمّ به المسلم في دينه، فهي شرطٌ للصلاة وسببٌ لمحبة الله لعباده. نتعرف في هذا الدرس على معناها، وأنواعها، وآدابها، وما يترتّب عليها من أجرٍ وفضل."
+        },
+        {
+          "t": "p",
+          "x": "سأل أصحاب النبي ﷺ عن الحيض، فأخبر الله عباده أنه أذىً، وأمرهم أن يعتزلوا النساء في أيام الحيض وألا يقربوهنّ حتى يطهرنّ. فالآية بيّنت حكماً شرعياً، وأخبرت في ختامها عن محبة الله للتوّابين والمتطهّرين. فالطهارة في كتاب الله ليست مجرد نظافةٍ ظاهرية، بل هي حالٌ يتقرّب بها العبد من ربه، يجمع فيها بين طهارة الجسد وطهارة القلب من الذنوب."
+        },
+        {
+          "t": "q",
+          "x": "وَيَسْـَٔلُونَكَ عَنِ ٱلْمَحِيضِ ۖ قُلْ هُوَ أَذًۭى فَٱعْتَزِلُوا۟ ٱلنِّسَآءَ فِى ٱلْمَحِيضِ ۖ وَلَا تَقْرَبُوهُنَّ حَتَّىٰ يَطْهُرْنَ ۖ فَإِذَا تَطَهَّرْنَ فَأْتُوهُنَّ مِنْ حَيْثُ أَمَرَكُمُ ٱللَّهُ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلتَّوَّٰبِينَ وَيُحِبُّ ٱلْمُتَطَهِّرِينَ",
+          "ref": "البقرة: 222"
+        },
+        {
+          "t": "p",
+          "x": "وقد ختم الله هذه الآية ببيان محبّته لعباده الذين يرجعون إليه بالتوبة، ولعباده الذين يطلبون الطهارة، فجمع بين التوبة والطهارة، لأن الذنوب تُوجب للقلب ظلمةً، والأحداث تُوجب للجسد نجاسةً. فالتوبة تُنقي القلب من أثر المعصية، والطهارة تُنقي الجسد من أثر الحدث، وكلتاهما مطلوبةٌ لقيام العبد بين يدي ربه. ولا ينبغي للعبد أن يظنّ أن الطهارة الظاهرية تُغني عن التوبة، فكم من متوضّئٍ ووجهه طاهرٌ وقلبه مُصرّ على معصيةٍ، فلا ينفعه ظاهرُ طهارته مع فساد باطنه. فالمطلوب أن يجتمع للعبد أمران: أن يُطهّر جسده كما أمره الله، وأن يُطهّر قلبه بالتوبة والإنابة."
+        },
+        {
+          "t": "h2",
+          "x": "أنواع الطهارة"
+        },
+        {
+          "t": "p",
+          "x": "الطهارة في الشرع ثلاثة أقسام: طهارةٌ صغرى وهي الوضوء، وطهارةٌ كبرى وهي الغسل، وطهارةٌ بديلةٌ وهي التيمم عند فقدان الماء. فالوضوء يُرفع به الحدث الأصغر، والغسل يُرفع به الحدث الأكبر، والتيمم يقوم مقامهما عند العجز. وليس للمسلم أن يُفرّط في واحدٍ منها، فلكلٍّ موضعه وحكمه، ومن جهل الفرق بينها أدّى العبادة على غير وجهها."
+        },
+        {
+          "t": "list",
+          "items": [
+            "الوضوء لرفع الحدث الأصغر قبل الصلاة.",
+            "الغسل لرفع الحدث الأكبر كالجنابة.",
+            "التيمم عند فقدان الماء أو العجز عن استعماله.",
+            "إزالة النجاسة عن الجسد والثوب والمكان.",
+            "طهارة القلب بالتوبة والإنابة إلى الله."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "وقد أُمِر المسلم أن يُطهّر ثيابه ومكانه قبل الصلاة، فالنجاسة إذا كانت في الثوب أو في المكان منعت صحةَ الصلاة، ولا بدّ من إزالتها قبل الدخول فيها. وليس معنى الطهارة في الدين أن يُبالغ العبد في غسل كلّ شيء حتى يشقّ عليه، فالشارع قد رفع الحرج وجعل في الطهارة سعةً، فما عُفي عنه من اليسير فلا يُكلّف العبد نفسَه فيه، وما تيقّن نجاسته فلا بدّ من إزالته، وما شكّ فيه فليبنِ على اليقين وهو الطهارة."
+        },
+        {
+          "t": "h2",
+          "x": "الطهارة الظاهرية والباطنية"
+        },
+        {
+          "t": "p",
+          "x": "للطهارة في حياة المسلم وجهان: وجهٌ ظاهريٌّ يُعنى فيه بغسل الجسد وتنظيف الثوب والمكان، ووجهٌ باطنيٌّ يُعنى فيه بتطهير القلب من الشرك والحقد والكبر وحبّ الدنيا. فالوجه الأول يُهيّئ الجسد للقيام بين يدي الله، والوجه الثاني يُهيّئ القلب لقبول الإيمان والعمل الصالح. ولا يكتمل للمسلم إلا باجتماع الوجهين، لأن الله يريد من عباده طهارةً باطنةً وظاهرةً، ولا ينفعه أن يُنظّف جسده وقلبه ممتلئٌ بما يكره الله."
+        },
+        {
+          "t": "p",
+          "x": "ومن صور الطهارة الباطنية أن يُخلي المسلم قلبه من الغلّ لإخوانه، فيُسامح من ظلمه ويُحسن إلى من أساء إليه. ومنها أن يُطهّر لسانه من الكذب والغيبة والنميمة، فاللسان إذا تَعوّد الصدق صار منارةً للخير في بيته ومجلسه. ومنها أن يُطهّر ماله من الحرام، فلا يأكل المسلم مالاً حراماً ولا يُدخل بطنه ما لم يحلّ له. فإذا اجتمعت هذه الطهارات، كان المسلم أهلاً لأن تكون الصلاةُ قُرّةَ عينه، كما أراد الله لعباده الصالحين."
+        },
+        {
+          "t": "h2",
+          "x": "آداب الطهارة"
+        },
+        {
+          "t": "p",
+          "x": "من آداب الطهارة أن يُخلص العبد نيّته لله في كل غسلٍ وتوضّؤ، فلا يفعل ذلك ليراه الناس ولا ليُمدحوا له، بل لأن الله أمره بذلك. ومنها أن يُسمّي الله عند البدء، ويُحسن إتمام الأعضاء، ويُخفّف الماء بغير إسراف، ويُحسن الخلق مع من يشاركه المكان. فالطهارة عبادةٌ كما أنها نظافةٌ، وكلّ عبادةٍ تحتاج إلى حضورٍ ونيةٍ وإخلاصٍ."
+        },
+        {
+          "t": "list",
+          "items": [
+            "إخلاص النية لله في كل طهارة.",
+            "التسمية عند البدء والتذكير بنعمة الله.",
+            "إتمام غسل الأعضاء والموالاة بينها.",
+            "الاقتصاد في الماء واجتناب الإسراف.",
+            "حسن الخلق مع الخادم ورفقاء المكان."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "وليحذر المسلم من أن يظنّ أن الطهارة تُكفى مرةً في العمر، فالحدث يتجدّد، والطهارة تتجدّد بتجدّده. فكلّما أحدث العبد عاد إلى الوضوء أو الغسل أو التيمم حسب حاله. وليتذكّر أن الطهارة نعمةٌ من الله، فإذا توضّأ أو اغتسل حمد الله على ما يسّره له من الماء والصحة، وصرف ذلك في طاعة ربه، ولا جعلها عادةً غافلةً بلا معنى في قلبه."
+        },
+        {
+          "t": "p",
+          "x": "وقد جعل الله في الطهارة أجراً لكلّ عضوٍ يُغسل، فالغسل لا يذهب هدراً، بل يُكتب للمسلم به أجرٌ ويُمحى به خطيئةٌ، ولو كان العبد لا يشعر بذلك في ظاهره. فإذا توضّأ المسلم وهو يعرف أن الله يراه ويحبّ المتطهّرين، صار وضوؤه ذكراً وعبادةً، وارتفع من مستوى النظافة إلى مستوى القربة. فالفرق بين غسلٍ وغسلٍ في النية والحضور، لا في الماء ولا في العضو."
+        },
+        {
+          "t": "p",
+          "x": "وليحذر المسلم أن يتّخذ الطهارة عادةً آليةً يؤديها بلا فكر، فالعادة قد تُخرج العبادة من مقصدها، فتصبح حركةً بلا أثرٍ في القلب. فليُجدّد المسلم نيّته في كلّ مرة، وليستحضر أنّ الله أمره بالطهارة ليكون أهلاً للوقوف بين يديه. فمن استحضر ذلك، خشع في وضوئه، وخشع في صلاته، وامتدّ أثر طهارته إلى سائر أعماله، فتطهّر لسانه وماله وخلقه، وعادت الطهارة حالاً تُحيط بيومه كلّه."
+        },
+        {
+          "t": "p",
+          "x": "وخلاصة القول: الطهارة بابُ العبادات، وقد أمر الله عباده بها وبيّن ما يرفع الحدث وما يُبدّل به عند العجز، وختم ذكرها بمحبّته للمتطهّرين. فاجعل لك من كلّ صلاةٍ طهارةً صحيحةً وقلباً حاضراً، ولا تفرّق بين ظاهرٍ وباطنٍ، بل اجمع بينهما تجد رحمةَ الله قريبةً منك. فمن طهّر جسده وقلبه كان أهلاً لمناجاة ربه، ومن أهمل الطهارة وقلبه غافل فقد بابَ الخير أمامه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La pureza es una de las cosas que más le importan al musulmán en su religión: es condición para la oración y motivo del amor de Alá hacia Sus siervos. En esta lección conocemos su significado, sus tipos, sus normas y la recompensa y el favor que de ella se derivan."
+        },
+        {
+          "t": "p",
+          "x": "Los compañeros del Profeta ﷺ preguntaron sobre la menstruación, y Alá informó a Sus siervos de que es una molestia, y les ordenó apartarse de las mujeres en los días de la regla y no acercarse a ellas hasta que queden limpias. La aleya estableció una norma legal y terminó informando del amor de Alá hacia los que se arrepienten y hacia los que se purifican. La pureza en el Libro de Alá no es solo limpieza exterior, sino una condición con la que el siervo se acerca a su Señor, uniendo la pureza del cuerpo con la pureza del corazón frente a los pecados."
+        },
+        {
+          "t": "q",
+          "x": "Y TE preguntarán acerca de la menstruación. Di: \"Es un estado de impureza. Así pues, manteneos apartados de las mujeres durante la menstruación, y no os acerquéis a ellas hasta que queden limpias; y cuando queden limpias, id a ellas como Dios os ha ordenado.\"Ciertamente, Dios ama a los que se vuelven a Él arrepentidos, y ama a los que se purifican.",
+          "ref": "Corán 2:222"
+        },
+        {
+          "t": "p",
+          "x": "Alá cerró esta aleya manifestando Su amor por los siervos que vuelven a Él con arrepentimiento y por los siervos que buscan la pureza, y reunió así el arrepentimiento y la pureza, porque los pecados producen oscuridad en el corazón y los estados de impureza producen suciedad en el cuerpo. El arrepentimiento limpia el corazón del efecto de la desobediencia y la pureza limpia el cuerpo del efecto del estado ritual, y ambas se piden para que el siervo se presente ante su Señor. El siervo no debe pensar que la pureza exterior sustituye al arrepentimiento, pues cuántos se lavan la cara y la tienen limpia mientras el corazón persiste en pecado: no le sirve lo visible de su pureza con lo corrupto de su interior. Lo que se pide es que se reúnan dos cosas en el siervo: que purifique su cuerpo como Alá le ordenó y que purifique su corazón con el arrepentimiento y el retorno a Él."
+        },
+        {
+          "t": "h2",
+          "x": "Los tipos de pureza"
+        },
+        {
+          "t": "p",
+          "x": "La pureza en la ley islámica tiene tres clases: la menor, que es la ablución; la mayor, que es el baño completo; y la sustituta, que es el tayammum cuando falta el agua. Con la ablución se levanta el estado menor, con el baño se levanta el estado mayor, y el tayammum hace las veces de ambos cuando hay imposibilidad. El musulmán no debe descuidar ninguna de ellas, porque cada una tiene su lugar y su norma, y quien desconoce la diferencia entre ellas cumple la adoración de manera incorrecta."
+        },
+        {
+          "t": "list",
+          "items": [
+            "La ablución para levantar el estado menor antes de la oración.",
+            "El baño completo para levantar el estado mayor, como la impureza sexual.",
+            "El tayammum cuando falta el agua o no se puede usar.",
+            "Quitar la suciedad del cuerpo, la ropa y el lugar.",
+            "La pureza del corazón con el arrepentimiento y el retorno a Alá."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Se ordenó al musulmán purificar su ropa y su lugar antes de orar, porque la suciedad en la ropa o en el lugar impide la validez de la oración y hay que quitarla antes de entrar en ella. La pureza en la religión no significa que el siervo exagere lavando todo hasta cansarse, pues la Ley levantó la dificultad e hizo amplitud en la pureza: lo que se dispensa por insignificante, el siervo no debe cargarse con ello; lo que se sabe con certeza que está sucio, hay que quitarlo; y lo que duda, que se base en la certeza, que es la pureza."
+        },
+        {
+          "t": "h2",
+          "x": "La pureza exterior e interior"
+        },
+        {
+          "t": "p",
+          "x": "La pureza tiene en la vida del musulmán dos aspectos: uno exterior, que atiende al lavado del cuerpo y la limpieza de la ropa y el lugar; y otro interior, que atiende a purificar el corazón del politeísmo, el rencor, la arrogancia y el apego al mundo. El primer aspecto prepara el cuerpo para presentarse ante Alá, y el segundo prepara el corazón para aceptar la fe y la obra buena. El musulmán no se perfecciona sino con la unión de ambos, porque Alá quiere de Sus siervos pureza interior y exterior, y no le sirve limpiar su cuerpo mientras su corazón está lleno de lo que Alá detesta."
+        },
+        {
+          "t": "p",
+          "x": "Entre las formas de pureza interior está que el musulmán vacíe su corazón del rencor hacia sus hermanos, perdone a quien lo agravió y haga el bien a quien le hizo mal. También que purifique su lengua de la mentira, la calumnia y la difamación, porque si la lengua se acostumbra a la verdad se vuelve faro de bien en su casa y en su reunión. Y que purifique su dinero de lo ilícito: que el musulmán no coma riqueza prohibida ni introduzca en su vientre lo que no le es lícito. Cuando se reúnen estas purezas, el musulmán merece que la oración sea deleite de sus ojos, como Alá lo quiso para Sus siervos piadosos."
+        },
+        {
+          "t": "h2",
+          "x": "Las normas de la pureza"
+        },
+        {
+          "t": "p",
+          "x": "Entre las normas de la pureza está que el siervo purifique su intención para Alá en cada lavado y ablución: no lo haga para que la gente lo vea ni para que lo elogien, sino porque Alá se lo ordenó. También que mencione el nombre de Alá al empezar, complete bien los miembros, use el agua sin derroche y trate con amabilidad a quien comparte el lugar con él. La pureza es adoración además de limpieza, y toda adoración necesita presencia, intención y sinceridad."
+        },
+        {
+          "t": "list",
+          "items": [
+            "Sincerar la intención para Alá en toda pureza.",
+            "Mencionar el nombre de Alá al empezar y recordar Su favor.",
+            "Completar el lavado de los miembros sin intervalos.",
+            "Ser moderado en el agua y evitar el derroche.",
+            "Tratar bien al sirviente y a los compañeros del lugar."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Que el musulmán no piense que la pureza basta una sola vez en la vida, porque el estado de impureza se renueva y la pureza se renueva con él: cada vez que el siervo cae en ese estado vuelve a la ablución, al baño o al tayammum según su situación. Que recuerde que la pureza es un favor de Alá: cuando se lava o se baña, Lo alaba por el agua y la salud que le facilitó, y lo gasta en la obediencia a su Señor, sin convertirlo en una costumbre distraída sin significado en su corazón."
+        },
+        {
+          "t": "p",
+          "x": "Alá ha puesto en la pureza una recompensa para cada miembro que se lava: el lavado no se pierde, sino que se escribe al musulmán como recompensa y se borra con él un pecado, aunque el siervo no lo sienta en lo exterior. Cuando el musulmán se lava sabiendo que Alá lo ve y ama a quienes se purifican, su ablución se convierte en recuerdo y adoración, y pasa del nivel de la limpieza al nivel de la cercanía a Alá. La diferencia entre un lavado y otro está en la intención y la presencia, no en el agua ni en el miembro."
+        },
+        {
+          "t": "p",
+          "x": "Que el musulmán se cuide de convertir la pureza en una costumbre automática que cumple sin pensar, porque la costumbre puede sacar a la adoración de su propósito y volverla un movimiento sin efecto en el corazón. Que renueve su intención en cada ocasión y recuerde que Alá le ordenó la pureza para que mereciera presentarse ante Él. Quien tiene presente esto, se humilla en su ablución y se humilla en su oración, y el efecto de su pureza se extiende a todas sus obras: se purifican su lengua, su dinero y su carácter, y la pureza vuelve a ser un estado que rodea todo su día."
+        },
+        {
+          "t": "p",
+          "x": "En resumen: la pureza es la puerta de las adoraciones; Alá ordenó a Sus siervos practicarla, explicó qué levanta el estado ritual y qué lo sustituye cuando hay imposibilidad, y cerró su mención con Su amor por quienes se purifican. Haz que cada oración tenga una pureza correcta y un corazón presente, y no separes lo exterior de lo interior, sino reúne ambos y hallarás la misericordia de Alá cerca de ti. Quien purifica su cuerpo y su corazón merece hablar con su Señor; quien descuida la pureza con el corazón distraído, ha cerrado ante sí la puerta del bien."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "اجمع بين طهارة الجسد وطهارة القلب، فأدِّ الوضوء والغسل والتيمم كما أمر الله، وتُبْ إليه من كل ذنب، فالله يحب المتطهّرين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Reúne la pureza del cuerpo y la del corazón: cumple la ablución, el baño y el tayammum como Alá ordenó, y arrepiéntete de todo pecado, porque Alá ama a quienes se purifican."
+        }
+      ]
+    }
+  }
+}
