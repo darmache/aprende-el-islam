@@ -6,20 +6,20 @@
   "status": "published",
   "titles": {
     "ar": "لماذا خلقنا الله؟",
-    "es": "¿Por qué nos creó Alá?"
+    "es": "¿Por qué nos creó Alá؟"
   },
   "parts": {
     "lesson": {
       "ar": [
         {
           "t": "p",
-          "x": "خلقنا الله لعبادته وحده."
+          "x": "لماذا أنا موجود؟ لماذا خلقني الله في هذه الدنيا؟ هذا سؤال يخطر لكل إنسان في لحظة. والقرآن أجاب عليه بجواب واضح: الله خلقنا لعبادته، وجعل هذه الحياة امتحاناً ثم جزاء. ففي هذا الدرس نفهم الغاية من الخلق ببساطة، ونعرف كيف نصنع معنى لحياتنا."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "Alá nos creó para adorarlo únicamente a Él."
+          "x": "¿Por qué existo? ¿Por qué me creó Alá en este mundo? Es una pregunta que se le presenta a toda persona en algún momento. El Corán respondió con claridad: Alá nos creó para adorarlo, e hizo de esta vida una prueba y luego una retribución. En esta lección entendemos el fin de la creación de forma sencilla y sabemos cómo dar sentido a nuestra vida."
         }
       ]
     },
@@ -27,365 +27,201 @@
       "ar": [
         {
           "t": "p",
-          "x": "خلق الله الإنسان لحكمة عظيمة، وجعل وجوده في هذه الحياة مرحلة اختبار ثم جزاء. فليس الإنسان خلق عبثًا، ولا ترك سدى، بل خُلق لغاية واضحة بينها القرآن. ومن فهم هذه الغاية استقامت حياته واطمأن قلبه."
-        },
-        {
-          "t": "h2",
-          "x": "الغاية الأولى: عبادة الله وحده"
-        },
-        {
-          "t": "p",
-          "x": "أخبر الله أن الغاية من خلق الجن والإنس هي عبادته وحده، والعبادة اسم شامل لكل ما يحبه الله ويرضاه من الأقوال والأعمال الظاهرة والباطنة."
+          "x": "ليس الإنسان خلق عبثاً، ولا ترك في هذه الدنيا بلا غاية. فالله يعلم ما يفعل، وقد خلق الكون كله بحكمة، وخلق الإنسان بحكمة أيضاً، وبيّن له الغاية من خلقه في كتابه. ومن فهم هذه الغاية عاش حياة مستقرة، ومن ضيعها عاش حائراً متعباً."
         },
         {
           "t": "q",
-          "x": "وَمَا خَلَقْتُ الْجِنَّ وَالْإِنسَ إِلَّا لِيَعْبُدُونِ",
+          "x": "وَمَا خَلَقْتُ ٱلْجِنَّ وَٱلْإِنسَ إِلَّا لِيَعْبُدُونِ",
           "ref": "الذاريات: 56"
         },
         {
           "t": "p",
-          "x": "تفسير الآية: أخبر الله أنه ما خلق الجن والإنس إلا لعبادته، واللام في «ليعبدون» لام التعليل، أي لأجل عبادته. والعبادة هنا تشمل توحيده وطاعته واتباع رسله، فهي غاية الخلق وسبب الجزاء."
-        },
-        {
-          "t": "p",
-          "x": "وليس المراد بالعبادة الصلاة والصوم فقط، بل تشمل الدعاء والخوف والرجاء والتوكل والذكر والإحسان إلى الناس وبر الوالدين، بل كل عمل صالح قصد به وجه الله."
-        },
-        {
-          "t": "q",
-          "x": "قُلْ إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ",
-          "ref": "الأنعام: 162"
-        },
-        {
-          "t": "p",
-          "x": "تفسير الآية: أمر الله نبيه ﷺ أن يعلن أن صلاته وذبحه وحياته ومماته كلها لله رب العالمين. وفيها أن العبادة لا تقتصر على شعيرة واحدة، بل تشمل الحياة كلها إذا خلصت النية لله."
+          "x": "في هذه الآية يخبرنا الله أنه ما خلق الجن والإنس إلا لعبادته. أي أن الغاية العظيمة من وجودنا هي أن نعبد الله وحده، لا أن نعبد أنفسنا أو المال أو الجاه. والعبادة في الإسلام شاملة: فيها عبادة الله بالدعاء والصلاة والذكر، وفيها خلق حسن، وبر بالوالدين، وعدل في المعاملة."
         },
         {
           "t": "h2",
-          "x": "الاستخلاف في الأرض"
+          "x": "ما معنى عبادة الله في حياتك اليومية؟"
         },
         {
           "t": "p",
-          "x": "كلف الله الإنسان بإعمار الأرض وإصلاحها، وحمّله الأمانة، وجعله خليفة فيها، يسعى في طاعته ويقيم العدل."
-        },
-        {
-          "t": "q",
-          "x": "وَإِذْ قَالَ رَبُّكَ لِلْمَلَائِكَةِ إِنِّي جَاعِلٌ فِي الْأَرْضِ خَلِيفَةً",
-          "ref": "البقرة: 30"
-        },
-        {
-          "t": "p",
-          "x": "تفسير الآية: أخبر الله الملائكة أنه سيجعل في الأرض خليفة يعمرها بالطاعة والعدل. والاستخلاف تكريم للإنسان وتكليف له في الوقت نفسه؛ فعليه أن يحسن استخدام ما استخلفه الله فيه من عقل وقوة ومال."
-        },
-        {
-          "t": "q",
-          "x": "إِنَّا عَرَضْنَا الْأَمَانَةَ عَلَى السَّمَاوَاتِ وَالْأَرْضِ وَالْجِبَالِ فَأَبَيْنَ أَن يَحْمِلْنَهَا وَأَشْفَقْنَ مِنْهَا وَحَمَلَهَا الْإِنسَانُ",
-          "ref": "الأحزاب: 72"
-        },
-        {
-          "t": "p",
-          "x": "تفسير الآية: الأمانة هي التكاليف الشرعية والمسؤولية، وقد عظم شأنها حتى أشفقت منها المخلوقات العظيمة، فحملها الإنسان ليؤديها ويحاسب عليها. ومن أعظم الأمانة حفظ الدين والأهل والمال والوطن."
+          "x": "تعني أن تجعل الله وحده هدفك ومرجعك: أن تصدق لأنك تعلم أنه يعلم، وتحفظ لسانك لأنك تخافه، وتحسن إلى الناس لأنك تحب أن يُحسن إليك. فكل عمل خير تفعله بنية صادقة لله، فهو عبادة، ولو لم يكن له شكل شعيرة."
         },
         {
           "t": "h2",
-          "x": "الابتلاء والامتحان"
+          "x": "الحياة امتحان"
         },
         {
           "t": "p",
-          "x": "الحياة الدنيا دار اختبار، يبتلي الله فيها عباده بالخير والشر، وباليسر والشدة، ليتبين الصادق من غيره."
-        },
-        {
-          "t": "q",
-          "x": "الَّذِي خَلَقَ الْمَوْتَ وَالْحَيَاةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا",
-          "ref": "الملك: 2"
+          "x": "الله جعل هذه الدنيا داراً للامتحان: يبتلي الإنسان باليسر والشدة، فيظهر الصادق من غيره. فمن أطاع الله في رخائه صدق في فقره، ومن كذب في صبره كذب في سروره. فالحياة اختبار لقلبك، لا مجرد متعة."
         },
         {
           "t": "p",
-          "x": "تفسير الآية: خلق الله الموت والحياة ليختبر عباده، والاختبار يكون بحسن العمل لا بكثرته فقط؛ فالعمل الحسن ما كان خالصًا صوابًا. وفي الآية أن الموت غاية لا بد منها، وأن ما قبله فرصة للعمل."
-        },
-        {
-          "t": "q",
-          "x": "وَلَنَبْلُوَنَّكُم بِشَيْءٍ مِّنَ الْخَوْفِ وَالْجُوعِ وَنَقْصٍ مِّنَ الْأَمْوَالِ وَالْأَنفُسِ وَالثَّمَرَاتِ وَبَشِّرِ الصَّابِرِينَ",
-          "ref": "البقرة: 155"
-        },
-        {
-          "t": "p",
-          "x": "تفسير الآية: يبتلي الله الناس بأنواع من الشدائد ليظهر من يصبر ويرضى، ويبشر الصابرين بالثواب العظيم. فالمؤمن يتلقى البلاء بالصبر والدعاء، ويعلم أن مع العسر يسرًا."
+          "x": "ولهذا لا تعجب إذا أصابك ضيق: الله يمتحنك لتظهر قيمتك. ولا تعجب إذا لم تنل كل ما تريد: الله يعلم ما ينفعك، ويؤخر ما أخره لحكمة تعلمها في الآخرة. اجعل قلبك متعلماً لا متذمراً، فإن الامتحان ينجح فيه المتأنٍّ لا العجل."
         },
         {
           "t": "h2",
-          "x": "المحاسبة والجزاء"
-        },
-        {
-          "t": "p",
-          "x": "بعد الاختبار يأتي الجزاء، فيجازي الله المحسنين بالجنة والمسيئين بما عملوا، ولا يظلم ربك أحدًا."
-        },
-        {
-          "t": "q",
-          "x": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ ۝ وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ",
-          "ref": "الزلزلة: 7-8"
-        },
-        {
-          "t": "p",
-          "x": "تفسير الآية: لا يضيع عند الله شيء، ولو كان مثقال ذرة من خير أو شر، فسيراه صاحبه في كتابه وجزائه. وهذا يزرع في القلب مراقبة الله والحرص على الخير ولو قلّ، والبعد عن الشر ولو صغر."
-        },
-        {
-          "t": "q",
-          "x": "كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ الْقِيَامَةِ",
-          "ref": "آل عمران: 185"
-        },
-        {
-          "t": "p",
-          "x": "تفسير الآية: كل نفس تموت، وإنما تُعطى أجورها كاملة يوم القيامة. فمن زحزح عن النار وأدخل الجنة فقد فاز، وما الحياة الدنيا إلا متاع الغرور."
-        },
-        {
-          "t": "h2",
-          "x": "كيف نحقق الغاية؟"
+          "x": "كيف تصنع معنى لحياتك؟"
         },
         {
           "t": "list",
           "items": [
-            "إخلاص العبادة لله وحده.",
-            "اتباع سنة النبي ﷺ في القول والعمل.",
-            "الإكثار من الأعمال الصالحة والذكر.",
-            "التحلي بالأخلاق الحسنة والإحسان إلى الناس.",
-            "الدعوة إلى الله بالحكمة والموعظة الحسنة.",
-            "الصبر على البلاء والرضا بقضاء الله."
+            "حدد هدفك: اعبد الله، وأصلح نفسك، وأنفع الناس.",
+            "اجعل لك ورداً يومياً من القرآن والدعاء.",
+            "تعلّم ما ينفعك في دينك ودنياك، ولا تضيّع وقتك.",
+            "استحضر أنك ستحاسب على ما تعمل، فالمحاسبة تضبط السلوك.",
+            "احرص على أثر طيب يبقى بعدك: كلمة مفيدة، أو صلة رحم، أو تعلم."
           ]
         },
         {
-          "t": "h",
-          "x": "إنَّما الأعمالُ بالنياتِ، وإنَّما لكلِّ امرئٍ ما نوى...",
-          "ref": "صحيح البخاري: 1"
+          "t": "h2",
+          "x": "الفرق بين الغاية والوسيلة"
         },
         {
           "t": "p",
-          "x": "تفسير الحديث: مدار قبول العمل على النية؛ فمن عمل لله خالصًا قُبل عمله، ومن عمل لغير الله أو رياءً لم يقبله الله. ولهذا ينبغي للمسلم أن يستحضر نيته الصالحة في كل عمل، حتى يكون عادته وعبادته لله."
-        },
-        {
-          "t": "q",
-          "x": "قُلْ إِنَّمَا أَنَا بَشَرٌ مِّثْلُكُمْ يُوحَىٰ إِلَيَّ أَنَّمَا إِلَٰهُكُمْ إِلَٰهٌ وَاحِدٌ فَمَن كَانَ يَرْجُو لِقَاءَ رَبِّهِ فَلْيَعْمَلْ عَمَلًا صَالِحًا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِ أَحَدًا",
-          "ref": "الكهف: 110"
+          "x": "كثير من الناس يخلط بين وسيلة السعادة وغايتها: يظن أن المال غاية، أو الشهرة، أو الاستمتاع. والحقيقة أن هذه وسيلة محدودة، تنتهي بانتهاء الدنيا. أما الغاية الحقيقية فهي عبادة الله والقرب منه، وكل ما سواها زينة ينتفع بها إذا استعملها في طريق الله."
         },
         {
           "t": "p",
-          "x": "تفسير الآية: أعلن النبي ﷺ أنه بشر يوحي إليه، وأن إلهكم إله واحد. ثم بشر من يرجو لقاء ربه بأن يعمل عملًا صالحًا موافقًا للسنة، ولا يشرك بعبادة ربه أحدًا. فالعمل الصالح والإخلاص شرطان لقبول العمل."
+          "x": "فالمال إذا برك فيه صار وسيلة للجنة: به تتصدق، وتطعّم جارك، وتساعد المحتاج. والعلم إذا كان لله نفع الناس ونفعت به. أما إذا صار غاية لنفسه فقد أضاع الإنسان عمره في مطاردة ظل لا يشبع."
         },
         {
           "t": "h2",
-          "x": "أخطاء في فهم الغاية"
-        },
-        {
-          "t": "p",
-          "x": "من الناس من يظن أن الغاية من الحياة مجرد تحصيل المال واللذات، فيغفل عن الآخرة ويظلم نفسه وغيره. ومنهم من يفهم العبادة فهمًا ضيقًا فيحصرها في الشعائر ويعطل الحياة والأخلاق. وأما المؤمن فيوازن بين حاجات الدنيا ومتطلبات الآخرة."
-        },
-        {
-          "t": "p",
-          "x": "ومن الأخطاء أيضًا اليأس من رحمة الله عند الذنب أو الكسل عن العمل لأن العبد لا يعلم حاله؛ والصواب أن يسارع إلى التوبة والاستقامة ولا يحتقر من الخير شيئًا ولا يستصغر من الشر شيئًا."
-        },
-        {
-          "t": "p",
-          "x": "فمن عرف أنه خُلق لعبادة الله، وعمل لذلك بصدق واتباع، فقد فاز في الدنيا والآخرة. ومن أعرض عن ذكر ربه، فقد خسر نفسه وما أراد."
-        },
-        {
-          "t": "h2",
-          "x": "برنامج عملي يومي"
+          "x": "علامات أنك تعيش على الغاية"
         },
         {
           "t": "list",
           "items": [
-            "المحافظة على الصلوات الخمس في أوقاتها في جماعة إن أمكن.",
-            "قراءة ورد يومي من القرآن والتفكر في معانيه.",
-            "التزام الأذكار الصباحية والمسائية وذكر الله في الأوقات كلها.",
-            "بر الوالدين وصلة الأرحام وإدخال السرور على الناس.",
-            "الأمانة في العمل والمال والوقت.",
-            "محاسبة النفس في نهاية كل يوم على ما قدمت وما أخطأت فيه."
+            "إن صرفت وقتك في ما ينفعك في الآخرة.",
+            "إن ذكرت الله أكثر مما يشغلك غيره.",
+            "إن صرت تخاف الله في السر.",
+            "إن صرت ترى الموت قريباً وتهيأ له.",
+            "إن صارت أخلاقك تتحسن بتدبرك للقرآن."
           ]
         },
         {
           "t": "p",
-          "x": "فالغاية من الخلق ليست مجرد الأكل والتكاثر، بل عبادة الله وإعمار الأرض بالخير، والاستعداد للقاء الله والجزاء العادل. فمن عاش لهذه الغاية فقد عاش حياة مفعمة بالمعنى، وطوبى له بحسن العاقبة."
+          "x": "وليس المطلوب أن تكون ملاكاً، بل أن تكون على الاتجاه الصحيح. إذا وجدت نفسك تؤدي الصلاة وتشكر وتطلب المغفرة فهذا دليل أنك في الطريق. وإن تعثرت فارجع، فالله يفرح بتوبة عبده كما يفرح رجل يجد راحلته بعد أن يئس منها."
+        },
+        {
+          "t": "h2",
+          "x": "ماذا تفعل بوقتك الآن؟"
+        },
+        {
+          "t": "list",
+          "items": [
+            "اجعل لك ساعة يومياً لتعلم دينك: درس أو كتاب أو محاضرة.",
+            "احفظ اسم الله أو دعاءاً قصيراً يذكرك به.",
+            "أصلح علاقتك بأهلك وأصحابك، فصلة الرحم تزيد الرزق.",
+            "اعمل عملاً صغيراً مستمراً، ولو صدقة أسبوعية."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "وقتك أثمن ما تملك، وكل ساعة تمضي لا تعود. فإذا ضيّعتها في ما لا ينفع، ندمت يوم لا ينفع الندم. فإذا استثمرتها في عبادة وعلم وصلة، نعمت بها في الدنيا ووجدتها ثمينة في الآخرة. فابدأ اليوم، ولا تؤجل العمل إلى غد، فالموت لا ينتظر."
+        },
+        {
+          "t": "p",
+          "x": "فالغاية من الخلق ليست مجرد الأكل والشراب والتكاثر، بل عبادة الله وإعمار الأرض بالخير، والاستعداد للقاء الله. ومن عاش لهذه الغاية عاش حياة مفعمة بالمعنى، وطوبى له بحسن العاقبة."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "Alá creó al ser humano con una gran sabiduría, e hizo de su existencia en esta vida una etapa de prueba y luego de retribución. El ser humano no fue creado en vano ni abandonado sin sentido, sino para un fin claro que el Corán explica. Quien entiende este fin, su vida se endereza y su corazón se aquieta."
-        },
-        {
-          "t": "h2",
-          "x": "El primer fin: adorar solo a Alá"
-        },
-        {
-          "t": "p",
-          "x": "Alá informó que el fin de la creación de los genios y de los humanos es Su adoración exclusiva. La adoración es un término que abarca todo lo que Alá ama y acepta, de palabras y obras, externas e internas."
+          "x": "El ser humano no fue creado en vano ni abandonado en este mundo sin un fin. Alá sabe lo que hace; creó el universo con sabiduría y al ser humano también, y le explicó en Su Libro el fin de su creación. Quien entiende este fin vive una vida estable; quien lo pierde vive confundido y agotado."
         },
         {
           "t": "q",
-          "x": "Y no he creado a los genios y a los humanos sino para que Me adoren.",
+          "x": "y [diles que] no he creado a los seres invisibles y a los hombres sino para que Me [conozcan y] adoren.",
           "ref": "Corán 51:56"
         },
         {
           "t": "p",
-          "x": "Comentario: Alá informa de que no creó a los genios y a los humanos sino para Su adoración; la partícula «para» indica la causa: la razon de su creación. La adoración incluye Su unicidad, la obediencia y seguir a Sus mensajeros; es el fin de la creación y la causa de la retribución."
-        },
-        {
-          "t": "p",
-          "x": "La adoración no se limita a la oración y al ayuno, sino que incluye la súplica, el temor, la esperanza, la confianza en Alá, el recuerdo de Alá, el buen trato a las personas y la bondad con los padres; en verdad, toda obra buena realizada buscando el rostro de Alá."
-        },
-        {
-          "t": "q",
-          "x": "Di: «En verdad, mi oración, mi sacrificio, mi vida y mi muerte pertenecen a Alá, el Señor de los mundos».",
-          "ref": "Corán 6:162"
-        },
-        {
-          "t": "p",
-          "x": "Comentario: Alá ordena a Su Profeta ﷺ que declare que su oración, su sacrificio, su vida y su muerte son todos para Alá, el Señor de los mundos. Esto muestra que la adoración no se reduce a un solo rito, sino que abarca toda la vida cuando la intención es sincera para Alá."
+          "x": "En esta aleya Alá informa de que no creó a los genios y a los humanos sino para Su adoración. El gran fin de nuestra existencia es adorar solo a Alá, no adorarnos a nosotros mismos, al dinero ni al poder. La adoración en el islam es amplia: invocar a Alá, rezar y recordarlo, y también tener buen carácter, ser bueno con los padres y ser justo en el trato."
         },
         {
           "t": "h2",
-          "x": "La sucesión en la tierra"
+          "x": "¿Qué significa adorar a Alá en tu vida diaria?"
         },
         {
           "t": "p",
-          "x": "Alá encargó al ser humano poblar la tierra y mejorarla, le confió la responsabilidad y lo hizo sucesor en ella, para que camine en Su obediencia y establezca la justicia."
-        },
-        {
-          "t": "q",
-          "x": "Y cuando tu Señor dijo a los ángeles: «Voy a poner en la tierra un sucesor».",
-          "ref": "Corán 2:30"
-        },
-        {
-          "t": "p",
-          "x": "Comentario: Alá informó a los ángeles de que pondría en la tierra un sucesor que la pueble con obediencia y justicia. La sucesión es un honor para el ser humano y, a la vez, una responsabilidad; debe usar bien la razón, la fuerza y el dinero que Alá le ha confiado."
-        },
-        {
-          "t": "q",
-          "x": "En verdad, ofrecimos la confianza a los cielos, a la tierra y a las montañas, y se negaron a cargar con ella y tuvieron miedo; pero el ser humano la cargó.",
-          "ref": "Corán 33:72"
-        },
-        {
-          "t": "p",
-          "x": "Comentario: la confianza son las obligaciones religiosas y la responsabilidad; su asunto es tan grave que las criaturas inmensas tuvieron miedo de ella, y el ser humano la cargó para cumplirla y rendir cuentas. Parte de esa confianza es cuidar la religión, la familia, el dinero y la patria."
+          "x": "Significa hacer de Alá tu único objetivo y tu referencia: decir la verdad porque sabes que Él sabe, cuidar tu lengua porque Le temes y tratar bien a la gente porque deseas que se te trate bien. Toda obra buena que haces con una intención sincera para Alá es adoración, aunque no tenga forma de rito."
         },
         {
           "t": "h2",
-          "x": "La prueba y el examen"
+          "x": "La vida es una prueba"
         },
         {
           "t": "p",
-          "x": "La vida de este mundo es una morada de prueba: Alá prueba a Sus siervos con el bien y el mal, con la facilidad y la dificultad, para que se distinga el sincero de los demás."
-        },
-        {
-          "t": "q",
-          "x": "El que creó la muerte y la vida para probaros y ver quién de vosotros hace el mejor trabajo.",
-          "ref": "Corán 67:2"
+          "x": "Alá hizo de esta vida una morada de prueba: prueba al ser humano con la facilidad y la dificultad, y aparece quién es sincero. Quien obedece a Alá en la abundancia es veraz en la pobreza, y quien es falso en la paciencia es falso en la alegría. La vida prueba tu corazón, no es solo un placer."
         },
         {
           "t": "p",
-          "x": "Comentario: Alá creó la muerte y la vida para probar a Sus siervos; la prueba se cumple con la mejor obra, no solo con la abundancia de obras. La obra mejor es la que se hace con sinceridad y según la Sunna. La muerte es un término inevitable, y lo anterior es una oportunidad para obrar."
-        },
-        {
-          "t": "q",
-          "x": "Y os probaremos con algo de miedo, de hambre, de pérdida de bienes, de vidas y de frutos; y da la buena nueva a los pacientes.",
-          "ref": "Corán 2:155"
-        },
-        {
-          "t": "p",
-          "x": "Comentario: Alá prueba a las personas con diversos tipos de dificultades para que se manifieste quien tiene paciencia y acepta, y anuncia a los pacientes una gran recompensa. El creyente recibe la prueba con paciencia y súplica, y sabe que con la dificultad viene la facilidad."
+          "x": "Por eso no te sorprendas si te alcanza una dificultad: Alá te prueba para aparecer tu valor. Ni te sorprendas si no obtienes todo lo que quieres: Alá sabe lo que te aprovecha, y lo que retrasó lo retrasó con una sabiduría que conocerás en el último mundo. Haz de tu corazón un corazón que aprende, no que se queja; el examen lo aprueba quien es paciente, no quien se apresura."
         },
         {
           "t": "h2",
-          "x": "La rendición de cuentas y la retribución"
-        },
-        {
-          "t": "p",
-          "x": "Después de la prueba viene la retribución: Alá recompensa a los que hacen el bien con el Paraíso y a los que obran mal según lo que hicieron, y tu Señor no es injusto con nadie."
-        },
-        {
-          "t": "q",
-          "x": "Así, quien haya hecho el peso de un átomo de bien lo verá, y quien haya hecho el peso de un átomo de mal lo verá.",
-          "ref": "Corán 99:7-8"
-        },
-        {
-          "t": "p",
-          "x": "Comentario: nada se pierde ante Alá, aunque sea el peso de un átomo de bien o de mal; su dueño lo verá en su libro y en su recompensa. Esto siembra en el corazón la conciencia de que Alá nos ve, el afán por el bien aunque sea poco y el alejamiento del mal aunque sea pequeño."
-        },
-        {
-          "t": "q",
-          "x": "Toda alma probará la muerte, y solo el Día de la Resurrección recibiréis vuestras recompensas completas.",
-          "ref": "Corán 3:185"
-        },
-        {
-          "t": "p",
-          "x": "Comentario: toda alma muere, y solo el Día del Juicio se darán las recompensas completas. Quien sea alejado del Fuego y entre en el Paraíso habrá triunfado; la vida de este mundo no es sino un disfrute engañoso."
-        },
-        {
-          "t": "h2",
-          "x": "¿Cómo realizamos este fin?"
+          "x": "¿Cómo das sentido a tu vida?"
         },
         {
           "t": "list",
           "items": [
-            "Sincerar la adoración solo para Alá.",
-            "Seguir la Sunna del Profeta ﷺ en la palabra y en la obra.",
-            "Multiplicar las buenas obras y el recuerdo de Alá.",
-            "Adornarse con la buena moral y tratar bien a las personas.",
-            "Invitar a Alá con sabiduría y buena exhortación.",
-            "Tener paciencia ante la prueba y aceptar el decreto de Alá."
+            "Fija tu objetivo: adorar a Alá, mejorarte a ti mismo y beneficiar a la gente.",
+            "Ten una porción diaria de Corán y de súplica.",
+            "Aprende lo que te sirve en tu religión y en tu vida, y no desperdicies tu tiempo.",
+            "Recuerda que serás juzgado por lo que haces; la rendición de cuentas ordena la conducta.",
+            "Busca dejar un bien que perdure: una palabra útil, mantener un lazo familiar o enseñar algo bueno."
           ]
         },
         {
-          "t": "h",
-          "x": "Las obras se juzgan por las intenciones, y cada persona tendrá lo que haya pretendido...",
-          "ref": "Sahih al-Bujari: 1"
+          "t": "h2",
+          "x": "La diferencia entre el fin y el medio"
         },
         {
           "t": "p",
-          "x": "Comentario: la aceptación de la obra depende de la intención; quien obra para Alá con sinceridad, Alá acepta su obra, y quien obra para otro o por ostentación, Alá no lo acepta. Por eso el musulmán debe renovar su buena intención en cada acto, para que su costumbre y su adoración sean para Alá."
-        },
-        {
-          "t": "q",
-          "x": "Di: «Solo soy un ser humano como vosotros; se me ha revelado que vuestro Dios es un Dios único. Quien espere el encuentro con su Señor, que obre con una obra buena y no asocie a nadie en la adoración de su Señor».",
-          "ref": "Corán 18:110"
+          "x": "Muchas personas confunden el medio de la felicidad con su fin: creen que el dinero, la fama o el placer son el objetivo. La verdad es que son medios limitados que terminan con este mundo. El fin verdadero es adorar a Alá y acercarse a Él; todo lo demás es adorno que aprovecha quien lo usa por el camino de Alá."
         },
         {
           "t": "p",
-          "x": "Comentario: el Profeta ﷺ declara que es un ser humano a quien se revela, y que vuestro Dios es uno. Luego anuncia a quien espera el encuentro con su Señor que obre una obra buena conforme a la Sunna y no asocie a nadie en la adoración de su Señor. La obra buena y la sinceridad son condiciones para que la obra sea aceptada."
+          "x": "Así, el dinero si está bendito se vuelve camino al Paraíso: con él das limosna, alimentas a tu vecino y ayudas al necesitado. El conocimiento si es para Alá beneficia a la gente y te beneficia. Pero si se convirtió en un fin en sí mismo, la persona perdió su vida persiguiendo una sombra que no sacia."
         },
         {
           "t": "h2",
-          "x": "Errores en la comprensión del fin"
-        },
-        {
-          "t": "p",
-          "x": "Algunas personas creen que el fin de la vida es solo conseguir dinero y placeres, y descuidan el último mundo y se hacen injusticia a sí mismos y a los demás. Otras entienden la adoración de forma estrecha y la reducen a los ritos, descuidando la vida y la moral. El creyente, en cambio, equilibra las necesidades de este mundo y las exigencias del último."
-        },
-        {
-          "t": "p",
-          "x": "Otro error es desesperarse de la misericordia de Alá ante el pecado, o ser perezoso para obrar porque no sabe cuál será su final; lo correcto es apresurarse al arrepentimiento y a la rectitud, sin despreciar ninguna obra buena ni considerar pequeño ningún mal."
-        },
-        {
-          "t": "p",
-          "x": "Quien sabe que fue creado para adorar a Alá, y obra para ello con sinceridad y siguiendo la Sunna, triunfa en este mundo y en el último. Quien se aparta del recuerdo de su Señor pierde su propia alma y lo que desea."
-        },
-        {
-          "t": "h2",
-          "x": "Programa práctico diario"
+          "x": "Señales de que vives para el fin"
         },
         {
           "t": "list",
           "items": [
-            "Mantener las cinco oraciones en sus tiempos y en congregación cuando sea posible.",
-            "Leer una porción diaria del Corán y meditar en su significado.",
-            "Cumplir las súplicas de la mañana y de la tarde y recordar a Alá en todo momento.",
-            "Ser bueno con los padres, mantener los lazos familiares y alegrar a las personas.",
-            "Ser honesto en el trabajo, el dinero y el tiempo.",
-            "Hacer examen de conciencia al final de cada día por lo que hizo y en lo que falló."
+            "Si pasas tu tiempo en lo que te aprovecha en el último mundo.",
+            "Si recuerdas a Alá más de lo que te distrae otro.",
+            "Si temes a Alá en la secretez.",
+            "Si ves la muerte cercana y te preparas para ella.",
+            "Si tu moral mejora al meditar en el Corán."
           ]
         },
         {
           "t": "p",
-          "x": "El fin de la creación no es solo comer y multiplicarse, sino adorar a Alá, mejorar la tierra con el bien y prepararse para el encuentro con Alá y Su justa retribución. Quien vive para este fin vive una vida llena de sentido; dichoso quien tenga un buen desenlace."
+          "x": "No se te pide ser un ángel, sino ir en la dirección correcta. Si te encuentras rezando, agradeciendo y pidiendo perdón, es señal de que vas por buen camino. Y si tropiezas, vuelve: Alá se alegra con el arrepentimiento de Su siervo como se alegra el hombre que recupera su montura cuando ya había desesperado de ella."
+        },
+        {
+          "t": "h2",
+          "x": "¿Qué haces ahora con tu tiempo?"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Reserva una hora diaria para aprender tu religión: una lección, un libro o una charla.",
+            "Memoriza un nombre de Alá o una súplica breve que te lo recuerde.",
+            "Repara tu relación con tu familia y tus amigos, pues mantener los lazos multiplica la provisión.",
+            "Haz una obra pequeña y constante, aunque sea una limosna semanal."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Tu tiempo es lo más valioso que posees, y cada hora que pasa no vuelve. Si lo desperdicias en lo que no aprovecha, te arrepentirás cuando ya no sirve de nada el arrepentimiento. Si lo inviertes en adoración, conocimiento y lazos, lo disfrutarás aquí y lo encontrarás precioso allá. Empieza hoy: no pospongas la obra para mañana, pues la muerte no espera."
+        },
+        {
+          "t": "p",
+          "x": "El fin de la creación no es solo comer, beber y multiplicarse, sino adorar a Alá, mejorar la tierra con el bien y prepararse para el encuentro con Alá. Quien vive para este fin vive una vida llena de sentido; y dichoso quien tenga un buen desenlace."
         }
       ]
     },
@@ -393,13 +229,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "غاية خلق الإنسان عبادة الله وحده."
+          "x": "الله ما خلقنا إلا لعبادته، وجعل هذه الحياة امتحاناً ثم جزاء. اجعل هدفك عبادة الله، وتعلّم ما ينفعك، واستحضر المحاسبة، فتعيش حياة مفعمة بالمعنى."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "La finalidad de la creación del ser humano es adorar únicamente a Alá."
+          "x": "Alá no nos creó sino para adorarlo, e hizo de esta vida una prueba y luego una retribución. Haz de tu fin adorar a Alá, aprende lo que te sirve, recuerda el juicio y vive una vida llena de sentido."
         }
       ]
     }

@@ -6,20 +6,20 @@
   "status": "published",
   "titles": {
     "ar": "من هو الله؟",
-    "es": "¿Quién es Alá?"
+    "es": "¿Quién es Alá؟"
   },
   "parts": {
     "lesson": {
       "ar": [
         {
           "t": "p",
-          "x": "الله هو الخالق الواحد الذي لا شريك له."
+          "x": "معرفة الله هي أصل الدين وبداية طريقك. كثير من الناس يسمع كلمة «الله» يومياً دون أن يعرف معناها. ففي هذا الدرس نتعرف على الله بمفهوم بسيط: من هو، ما صفاته، ولماذا نعبده وحده. ومعرفته تقرّب قلبك منه وتمنحك طمأنينة."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "Alá es el único Creador, sin asociados."
+          "x": "Conocer a Alá es el fundamento de la religión y el comienzo de tu camino. Muchas personas oyen la palabra «Alá» a diario sin comprender su significado. En esta lección conocemos a Alá de manera sencilla: quién es, cuáles son Sus atributos y por qué lo adoramos solo. Su conocimiento acerca tu corazón y te da tranquilidad."
         }
       ]
     },
@@ -27,59 +27,29 @@
       "ar": [
         {
           "t": "p",
-          "x": "الله هو الإله الواحد الأحد، خالق السماوات والأرض، ورب كل شيء ومليكه. له الأسماء الحسنى والصفات العلى، لا شريك له ولا مثل له، ولا معبود بحق غيره. فمعرفته سبحانه أصل الدين، وعبادته وحدها غاية الخلق."
-        },
-        {
-          "t": "h2",
-          "x": "براهين وجود الله ووحدانيته"
-        },
-        {
-          "t": "p",
-          "x": "دلّت الفطرة والعقل والشرع على وجود الله ووحدانيته. فأما الفطرة فكل إنسان مفطور على الإقرار بخالقه عند الشدائد. وأما العقل فينظر في هذا الكون المنظم فيعلم أن له خالقًا حكيمًا، وأما الشرع فقد أخبر به وأقام عليه الأدلة."
+          "x": "الله هو الإله الواحد الحق، الخالق للسماوات والأرض، ورب كل شيء ومليكه. له أسماء حسنى وصفات كمال، لا شريك له ولا نظير ولا مثل، ولا معبود بحق سواه. فمعرفة الله ليست معرفة اسم، بل معرفة وحده في خلقه وتدبيره ورحمته وحكمته."
         },
         {
           "t": "q",
-          "x": "أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ أَمْ هُمُ الْخَالِقُونَ",
-          "ref": "الطور: 35"
-        },
-        {
-          "t": "p",
-          "x": "تفسير الآية: هذا استفهام إنكاري يقرر أن الخلق لا يوجد من غير موجد، وأن الإنسان لا يخلق نفسه، فوجب أن يكون له خالق ومدبر هو الله. والعقل السليم يرفض أن يوجد بناء محكم بلا باني."
-        },
-        {
-          "t": "q",
-          "x": "لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ لَفَسَدَتَا",
-          "ref": "الأنبياء: 22"
-        },
-        {
-          "t": "p",
-          "x": "تفسير الآية: لو كان في السماوات والأرض أكثر من إله لاختلف التقدير والتدبير وللفسد نظام الكون. ووحدة النظام وانتظامه دليل على وحدة المدبر سبحانه."
-        },
-        {
-          "t": "h2",
-          "x": "وحدانية الله"
-        },
-        {
-          "t": "p",
-          "x": "الله واحد في ذاته وصفاته وأفعاله، لا يتعدد ولا يتجزأ، وليس له ولد ولا والد ولا صاحبة."
-        },
-        {
-          "t": "q",
-          "x": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ",
-          "ref": "الإخلاص: 1-4"
-        },
-        {
-          "t": "p",
-          "x": "تفسير السورة: «أحد» أي واحد لا شريك له، و«الصمد» الذي تقصده الخلائق في حوائجها وهو غني عن كل شيء، «لم يلد ولم يولد» ليس له ولد ولا والد، «ولم يكن له كفوًا أحد» لا مثيل له ولا نظير."
-        },
-        {
-          "t": "q",
-          "x": "لَيْسَ كَمِثْلِهِ شَيْءٌ وَهُوَ السَّمِيعُ الْبَصِيرُ",
+          "x": "فَاطِرُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ جَعَلَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًۭا وَمِنَ ٱلْأَنْعَٰمِ أَزْوَٰجًۭا ۖ يَذْرَؤُكُمْ فِيهِ ۚ لَيْسَ كَمِثْلِهِۦ شَىْءٌۭ ۖ وَهُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ",
           "ref": "الشورى: 11"
         },
         {
           "t": "p",
-          "x": "تفسير الآية: نفى الله عن نفسه الشبيه والمثل، وأثبت لنفسه السمع والبصر على ما يليق بجلاله، فلا يشبه خلقه في ذاته ولا في صفاته ولا في أفعاله."
+          "x": "في هذه الآية يقرر الله أنه لا شيء يشبهه، وأنه السميع البصير. أي أنه لا يشبه خلقه في ذاته ولا في صفاته ولا في أفعاله، وأنه يسمع كل صوت ويرى كل شيء. وهذا يمنحك وحدة تفكير: لا تخاف غيره ولا ترجو سواه في أمرك كله."
+        },
+        {
+          "t": "h2",
+          "x": "كيف نعرف الله؟"
+        },
+        {
+          "t": "list",
+          "items": [
+            "بالتفكر في خلق السماوات والأرض والليل والنهار.",
+            "بتدبر آيات القرآن وما فيها من نداء للعقول.",
+            "بمعرفة أسمائه وصفاته كما وصفها القرآن والسنة.",
+            "بالتجربة: إذا دعوته استجاب، وإذا ابتليته فكّرك، وإذا رزقك شكرته."
+          ]
         },
         {
           "t": "h2",
@@ -87,196 +57,110 @@
         },
         {
           "t": "p",
-          "x": "عرف الله عباده بنفسه من خلال أسمائه الحسنى وصفاته الكاملة، ومنها:"
+          "x": "الله له أسماء حسنى يسمى بها: الرحمن الرحيم، الخالق البارئ، الرزاق، السميع البصير، العليم الحكيم، الغفور الرحيم. وكل اسم يدل على صفة كمال، وبها يعرف المسلم رحمة ربه ورحمته، فيحبه ويخافه ويطيعه."
+        },
+        {
+          "t": "h2",
+          "x": "لماذا نعبده وحده؟"
+        },
+        {
+          "t": "p",
+          "x": "لأنه الخالق الرازق المدبر، وهو الذي خلقنا بلا منشأ ولم نكن شيئاً، فوجب أن نعترف له بالشكر ونخصه بالعبادة. ولهذا أرسل الرسل، لأن عبادة الله وحده غاية الخلق، ومن أشرك معه غيره فقد أظلم نفسه وضيّع معناها."
+        },
+        {
+          "t": "p",
+          "x": "والاعتراف بالوحدانية يحررك من الخوف من المخلوقين، ويجعلك مطمئناً في الشدائد. فتعرف أن ما أصابك كان بإذن الله، وأن ما لم يصلك كان بنعمة منه، وأن الله قريب منك يسمعك ويرى عملك."
+        },
+        {
+          "t": "h2",
+          "x": "أخطاء شائعة عند البداية"
         },
         {
           "t": "list",
           "items": [
-            "الرحمن الرحيم: رحمته وسعت كل شيء.",
-            "الخالق البارئ المصور: خلق الخلق وأحسن صورته.",
-            "الرزاق: يرزق جميع المخلوقات.",
-            "السميع البصير: يسمع كل صوت ويرى كل شيء.",
-            "العليم الحكيم: يعلم كل شيء ويفعل كل شيء بحكمة.",
-            "الغفور الرحيم: يغفر الذنوب لمن تاب إليه.",
-            "الملك القدوس السلام المؤمن المهيمن العزيز الجبار المتكبر: له الكمال كله والسلطان التام."
+            "أن تظن أن الله في مكان، أو أنه كالإنسان.",
+            "أن تظن أن معرفة الله لا يحتاج إليها، ويكفي الصلاة.",
+            "أن تظن أن الله بعيد عنك في حاجتك."
           ]
         },
         {
-          "t": "q",
-          "x": "هُوَ اللَّهُ الَّذِي لَا إِلَٰهَ إِلَّا هُوَ عَالِمُ الْغَيْبِ وَالشَّهَادَةِ هُوَ الرَّحْمَٰنُ الرَّحِيمُ",
-          "ref": "الحشر: 22"
+          "t": "h2",
+          "x": "الخوف والرجاء في معرفة الله"
         },
         {
           "t": "p",
-          "x": "تفسير الآية: عرّف الله نفسه بأنه لا معبود بحق غيره، يعلم ما غاب وما حضر، وأن رحمته واسعة تشمل الخلق كله. فأسماء الله وصفاته تُعرف بالقرآن والسنة، وتُثبت كما جاءت من غير تحريف ولا تعطيل ولا تمثيل."
+          "x": "معرفة الله الصحيحة تجمع بين رجاء رحمته وخوف عذابه، لا أحدهما دون الآخر. فمن رجا الله وحده غفل عن التوبة، ومن خافه وحده يئس من رحمته. والمعادلة: اعمل الخير موقناً بالله، واستغفر تائباً، واعلم أن الله غفور رحيم."
+        },
+        {
+          "t": "p",
+          "x": "وقد خص الله المؤمنين بشيء عظيم في القرآن: «فلا خوف عليهم ولا هم يحزنون». فالذي يعرف الله لا يخاف من المخلوقين، ولا ييأس من محن الدنيا. طمأنينتك تأتي من معرفته، لا من كثرة المال ولا من صحة البدن."
         },
         {
           "t": "h2",
-          "x": "أنواع التوحيد"
-        },
-        {
-          "t": "p",
-          "x": "ينقسم التوحيد الذي جاءت به الرسل إلى ثلاثة أنواع:"
+          "x": "أسماء الله في حياتك اليومية"
         },
         {
           "t": "list",
           "items": [
-            "توحيد الربوبية: الإيمان بأن الله وحده الخالق الرازق المدبر.",
-            "توحيد الألوهية: إفراد الله بالعبادة، فلا يُدعى ولا يُخاف ولا يُرجى إلا هو.",
-            "توحيد الأسماء والصفات: إثبات ما أثبته الله لنفسه من الأسماء والصفات على وجه يليق بجلاله."
+            "استحضر الرحمن الرحيم حين ترحم الناس.",
+            "استحضر الرزاق حين يضيق رزقك فليس لك إلا الله.",
+            "استحضر السميع البصير حين تُخادع الناس فعلمك.",
+            "استحضر العليم حين يشتبه عليك أمر.",
+            "واستغفر الغفور الرحيم حين تخطئ."
           ]
         },
         {
           "t": "p",
-          "x": "وأعظم هذه الأنواع توحيد الألوهية، لأن الرسل عليهم السلام إنما بعثوا لتقريره في الناس، وقد أقرّ المشركون بتوحيد الربوبية ومع ذلك لم يدخلوا في الإسلام لأنهم صرفوا أنواعًا من العبادة لغير الله."
+          "x": "وحين تتعارف على أسماء الله تنعكس على أخلاقك: من عرف الرحمن صار رحيماً، ومن عرف العدل صار عادلاً، ومن عرف الوهاب صار كريماً. فالمعرفة تغيّر السلوك، لا تبقى معلومة في الذهن."
         },
         {
           "t": "h2",
-          "x": "معنى لا إله إلا الله"
-        },
-        {
-          "t": "p",
-          "x": "هذه الكلمة العظيمة تنفي الإلهية عن كل ما سوى الله، وتثبتها لله وحده. ولا تصح بالإقرار المجرد، بل لابد فيها من نفي وإثبات: نفي العبادة عن غير الله، وإثباتها لله وحده. قال تعالى:"
-        },
-        {
-          "t": "q",
-          "x": "شَهِدَ اللَّهُ أَنَّهُ لَا إِلَٰهَ إِلَّا هُوَ وَالْمَلَائِكَةُ وَأُولُو الْعِلْمِ قَائِمًا بِالْقِسْطِ لَا إِلَٰهَ إِلَّا هُوَ الْعَزِيزُ الْحَكِيمُ",
-          "ref": "آل عمران: 18"
-        },
-        {
-          "t": "p",
-          "x": "في الآية أن أعظم شهادة هي شهادة الله لنفسه بالوحدانية، وشهد بها الملائكة وأهل العلم، وأنه سبحانه قائم بالعدل في خلقه وأمره."
-        },
-        {
-          "t": "h2",
-          "x": "عبادة الله وحده"
-        },
-        {
-          "t": "p",
-          "x": "غاية معرفة الله أن يخلص الإنسان العبادة له وحده، فيدعوه ويصلي له ويصوم له ويحج له، ويستعين به في كل أموره."
-        },
-        {
-          "t": "q",
-          "x": "يَا أَيُّهَا النَّاسُ اعْبُدُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ وَالَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
-          "ref": "البقرة: 21"
-        },
-        {
-          "t": "p",
-          "x": "تفسير الآية: أمر الله الناس كلهم بعبادته وحده، وقرر أن ذلك هو السبب الذي خلقهم لأجله، وأنه العليم بخلقهم ورزقهم. وفي الأمر بالعبادة تذكير بالنعمة والاستعداد للتقوى."
-        },
-        {
-          "t": "h",
-          "x": "حقُّ اللهِ على العبادِ أن يعبدوه ولا يشركوا به شيئًا",
-          "ref": "صحيح البخاري: 2856"
-        },
-        {
-          "t": "p",
-          "x": "تفسير الحديث: سأل معاذ بن جبل رسول الله ﷺ عن حق الله على عباده، فأخبره أنه أن يعبدوه وحده ولا يشركوا به شيئًا. فتوحيد الله أصل دخول الجنة، والشرك أعظم ما حرمه الله."
-        },
-        {
-          "t": "h2",
-          "x": "التوحيد والشرك"
-        },
-        {
-          "t": "p",
-          "x": "الشرك أعظم الذنوب وأبشع الظلم، لأنه تسوية للمخلوق بالخالق في العبادة. وصاحبه إن مات عليه فلا يُغفر له إلا بالتوبة، أما ما دونه من الذنوب فتحت مشيئة الله."
-        },
-        {
-          "t": "q",
-          "x": "إِنَّ اللَّهَ لَا يَغْفِرُ أَن يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَن يَشَاءُ",
-          "ref": "النساء: 48"
-        },
-        {
-          "t": "p",
-          "x": "تفسير الآية: أخبر الله أنه لا يغفر لمن مات على الشرك، وأنه يغفر ما دون الشرك من الذنوب لمن يشاء. وهذا يبعث على تعظيم التوحيد والمسارعة إلى التوبة من الشرك الأكبر والأصغر."
-        },
-        {
-          "t": "h2",
-          "x": "معرفة الله"
-        },
-        {
-          "t": "p",
-          "x": "معرفة الله تكون بتدبر أسمائه وصفاته وآياته في الكون والقرآن، وبالتفكر في خلقه وتدبيره. وكلما ازداد العبد معرفة بربه ازداد خشية له ومحبة له وطاعة لأمره."
-        },
-        {
-          "t": "p",
-          "x": "ومن رحمة الله بعباده أن جعل معرفته فطرية في القلوب، وأرسل الرسل وأنزل الكتب لتبيينها، فلا عذر لأحد في الجهل به بعد البلاغ. والإيمان بالله يملأ القلب طمأنينة، ويحرر الإنسان من الخوف إلا من الله."
-        },
-        {
-          "t": "h2",
-          "x": "أثر الإيمان بالله في حياة الإنسان"
+          "x": "أخطاء في تصور الله"
         },
         {
           "t": "list",
           "items": [
-            "طمأنينة القلب في الشدائد والتوكل على الله في الأمور كلها.",
-            "مراقبة الله في السر والعلن فتستقيم الأخلاق.",
-            "الرضا بالقضاء والصبر على البلاء والشكر على النعم.",
-            "العدل والرحمة مع الناس لأن المؤمن يعلم أن الله يراه.",
-            "الاستعداد للآخرة والعمل الصالح ابتغاء ثواب الله."
+            "أن يتصوره بشبهة من خلقه، فالتشبيه مذهب أهل البدع.",
+            "أن يظن أنه بعيد لا يسمع الدعاء.",
+            "أن يظن أنه لا يهتم بأحوال عباده الصغار.",
+            "أن ينتظر منه عجلاً دون تدبير وحكمة."
           ]
         },
         {
           "t": "p",
-          "x": "فالله هو المعبود بحق، وعبادته هي غاية الوجود، ومن أطاعه فقد أفلح في الدنيا والآخرة. ونسأل الله أن يرزقنا معرفته وحبه وعبادته على الوجه الذي يرضيه."
+          "x": "الله قريب حي محيط بكل شيء، لا يعزب عنه مثقال ذرة ولا أصغر من ذلك، ولا يعجزه شيء في السماوات ولا في الأرض. وهذا وحده يكفيك في كل لحظة: قلبي معلق به، وعملي محسوب عنده."
+        },
+        {
+          "t": "p",
+          "x": "فمعرفة الله ليست فكرة فلسفية، بل حقيقة يعيشها القلب. وكلما زاد تفكيرك في خلقه ورحمته، زاد حبك له واطمأنينتك. ونسأل الله أن يرزقنا معرفته وحبه وعبادته على الوجه الذي يرضيه."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "Alá es el Dios único, el Uno, Creador de los cielos y de la tierra, Señor de todas las cosas y su Dueño. Suyos son los nombres más hermosos y los atributos más sublimes; no tiene socio ni semejante, y no hay divinidad verdadera fuera de Él. Conocerlo es el fundamento de la religión, y adorarlo solo es el fin de la creación."
-        },
-        {
-          "t": "h2",
-          "x": "Pruebas de la existencia y unicidad de Alá"
-        },
-        {
-          "t": "p",
-          "x": "La naturaleza humana, la razón y la revelación señalan la existencia de Alá y Su unicidad. La naturaleza interior del ser humano reconoce a su Creador en las dificultades; la razón contempla este universo ordenado y sabe que tiene un Creador sabio; y la revelación lo anuncia y establece sus pruebas."
+          "x": "Alá es el Dios verdadero y único, Creador de los cielos y de la tierra, Señor y Dueño de todas las cosas. Tiene nombres hermosos y atributos de perfección; no tiene socio, ni semejante, ni igual, y no hay nadie que merezca adoración fuera de Él. Conocer a Alá no es conocer un nombre, sino conocerlo en Su creación, Su gobierno, Su misericordia y Su sabiduría."
         },
         {
           "t": "q",
-          "x": "¿O fueron creados de la nada, o son ellos los creadores?",
-          "ref": "Corán 52:35"
-        },
-        {
-          "t": "p",
-          "x": "Comentario: es una pregunta de reproche que afirma que la creación no existe sin un creador y que el ser humano no se crea a sí mismo; por tanto, debe tener un Creador y Regente que es Alá. La razón sana rechaza que exista un edificio ordenado sin constructor."
-        },
-        {
-          "t": "q",
-          "x": "Si en ambos hubiera divinidades fuera de Alá, se habrían corrompido.",
-          "ref": "Corán 21:22"
-        },
-        {
-          "t": "p",
-          "x": "Comentario: si en los cielos y la tierra hubiera más de un dios, se contradirían su voluntad y su gobierno y se corrompería el orden del universo. La unidad del orden es prueba de la unidad de quien lo gobierna."
-        },
-        {
-          "t": "h2",
-          "x": "La unicidad de Alá"
-        },
-        {
-          "t": "p",
-          "x": "Alá es uno en Su esencia, en Sus atributos y en Sus actos. No se multiplica ni se divide, y no tiene hijo, ni padre, ni esposa."
-        },
-        {
-          "t": "q",
-          "x": "Di: Él es Alá, Uno. Alá, el Sustentador. No ha engendrado ni ha sido engendrado. Y no hay nadie igual a Él.",
-          "ref": "Corán 112:1-4"
-        },
-        {
-          "t": "p",
-          "x": "Comentario de la sura: «Uno» significa que no tiene socio; «el Sustentador» es Aquel a quien acuden todas las criaturas en sus necesidades y que es independiente de todo; «no ha engendrado ni ha sido engendrado»: no tiene hijo ni padre; y «no hay nadie igual a Él»: no tiene semejante ni parecido."
-        },
-        {
-          "t": "q",
-          "x": "No hay nada que se Le asemeje; y Él es el Oyente, el Vidente.",
+          "x": "El Originador de los cielos y la tierra. Os ha dado cónyuges de entre vosotros mismos --igual que [ha dispuesto que] en el ganado [haya] parejas—para así multiplicaros: [pero] nada hay que se asemeje a Él, y sólo Él todo lo oye, todo lo ve.",
           "ref": "Corán 42:11"
         },
         {
           "t": "p",
-          "x": "Comentario: Alá niega de Sí mismo todo parecido y semejanza, y afirma para Sí mismo el oído y la vista de la manera que corresponde a Su majestad. No se parece a Su creación ni en Su esencia, ni en Sus atributos, ni en Sus actos."
+          "x": "En esta aleya Alá afirma que nada se Le asemeja y que Él es el Oyente y el Vidente. No se parece a Su creación en Su esencia, Sus atributos ni Sus actos, y oye toda voz y ve todas las cosas. Esto te da claridad: no temas a nadie más ni esperes de nadie más en todos tus asuntos."
+        },
+        {
+          "t": "h2",
+          "x": "¿Cómo conocemos a Alá?"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Reflexionando en la creación de los cielos y la tierra, la noche y el día.",
+            "Meditando en los versos del Corán y en lo que contienen de apelación a las mentes.",
+            "Conociendo Sus nombres y atributos tal como los describieron el Corán y la Sunna.",
+            "Con la experiencia: si Le suplicaste, te respondió; si te probó, te recordó; y si te dio de comer, te agradeciste."
+          ]
         },
         {
           "t": "h2",
@@ -284,138 +168,82 @@
         },
         {
           "t": "p",
-          "x": "Alá se dio a conocer a Sus siervos mediante Sus nombres hermosos y Sus atributos perfectos, entre ellos:"
+          "x": "Alá tiene nombres hermosos con los que se llama: Ar-Rahman, Ar-Rahim, el Creador, el Proveedor, el Oyente, el Vidente, el Sabio, el Clemente. Cada nombre indica un atributo de perfección, y con ellos el musulmán conoce la misericordia de su Señor, y por eso lo ama, Le teme y Le obedece."
+        },
+        {
+          "t": "h2",
+          "x": "¿Por qué lo adoramos solo a Él?"
+        },
+        {
+          "t": "p",
+          "x": "Porque es el Creador, el Proveedor y el que dispone de todo; Él nos creó sin que fuéramos nada, y por eso debemos agradecerle y reservarle la adoración. Por eso envió a los mensajeros: la adoración solo de Alá es el fin de la creación, y quien asocia algo con Él se hace injusto y pierde su significado."
+        },
+        {
+          "t": "p",
+          "x": "La creencia en la unicidad te libera del miedo a las criaturas y te da tranquilidad en la adversidad. Sabes que lo que te ocurrió fue por permiso de Alá, que lo que no te llegó fue por Su gracia, y que Alá está cerca, te oye y ve tu obra."
+        },
+        {
+          "t": "h2",
+          "x": "Errores comunes al comenzar"
         },
         {
           "t": "list",
           "items": [
-            "Ar-Rahman, Ar-Rahim: Su misericordia abarca todas las cosas.",
-            "Al-Jaliq, Al-Bari, Al-Musawwir: creó la creación y le dio la mejor forma.",
-            "Ar-Razzaq: provee el sustento a todas las criaturas.",
-            "As-Sami, Al-Basir: oye toda voz y ve todas las cosas.",
-            "Al-Alim, Al-Hakim: conoce todo y hace todo con sabiduría.",
-            "Al-Ghafur, Ar-Rahim: perdona los pecados a quien se arrepiente.",
-            "Al-Malik, Al-Quddus, As-Salam, Al-Mu'min, Al-Muhaymin, Al-Aziz, Al-Jabbar, Al-Mutakabbir: Suya es toda perfección y autoridad."
+            "Creer que Alá está en un lugar, o que es como el ser humano.",
+            "Creer que conocer a Alá no es necesario y basta con rezar.",
+            "Creer que Alá está lejos de ti cuando tienes una necesidad."
           ]
         },
         {
-          "t": "q",
-          "x": "Él es Alá, no hay divinidad sino Él, conocedor de lo oculto y de lo manifiesto; Él es el Misericordioso, el Compasivo.",
-          "ref": "Corán 59:22"
+          "t": "h2",
+          "x": "Temor y esperanza al conocer a Alá"
         },
         {
           "t": "p",
-          "x": "Comentario: Alá Se describe a Sí mismo como la única divinidad verdadera, que conoce lo oculto y lo presente, y cuya misericordia abarca toda la creación. Sus nombres y atributos se conocen por el Corán y la Sunna, y se afirman tal como vinieron, sin deformarlos, sin negarlos y sin asemejarlos a las criaturas."
+          "x": "El conocimiento verdadero de Alá une la esperanza en Su misericordia con el temor a Su castigo; no uno sin el otro. Quien solo espera se descuida del arrepentimiento, y quien solo teme desespera de Su misericordia. La medida es: haz el bien confiando en Alá, pide perdón arrepintiéndote y sabe que Alá es indulgente y misericordioso."
+        },
+        {
+          "t": "p",
+          "x": "Alá distinguió a los creyentes con algo inmenso en el Corán: «No tendrán temor ni se entristecerán». Quien conoce a Alá no teme a las criaturas ni desespera por las vicisitudes de este mundo. Tu tranquilidad viene de conocerlo, no de tener dinero ni salud."
         },
         {
           "t": "h2",
-          "x": "Las clases de tawhid"
-        },
-        {
-          "t": "p",
-          "x": "El tawhid con el que vinieron los profetas se divide en tres clases:"
+          "x": "Los nombres de Alá en tu vida diaria"
         },
         {
           "t": "list",
           "items": [
-            "Tawhid de la señoría: creer que solo Alá es el Creador, el Proveedor y el que dispone de todo.",
-            "Tawhid de la divinidad: dedicar la adoración solo a Alá; no se invoca, no se teme y no se espera sino de Él.",
-            "Tawhid de los nombres y atributos: afirmar los nombres y atributos que Alá afirmó para Sí mismo, de la manera que corresponde a Su majestad."
+            "Recuerda a Ar-Rahman, Ar-Rahim cuando tengas misericordia de la gente.",
+            "Recuerda a Ar-Razzaq cuando se te estreche la provisión: no tienes más remedio que Alá.",
+            "Recuerda a Al-Sami, Al-Basir cuando te engañen la gente, pues Él te conoce.",
+            "Recuerda a Al-Alim cuando algo se te confunda.",
+            "Y pide perdón a Al-Ghafur, Ar-Rahim cuando falles."
           ]
         },
         {
           "t": "p",
-          "x": "La más importante de estas clases es el tawhid de la divinidad, porque los mensajeros fueron enviados para establecerlo en la gente. Los politeístas reconocían la señoría de Alá y, sin embargo, no entraron en el islam porque dedicaban algunas formas de adoración a otros fuera de Él."
+          "x": "Cuando te acostumbras a los nombres de Alá, se reflejan en tu conducta: quien conoce al Misericordioso se vuelve misericordioso, quien conoce la justicia se vuelve justo y quien conoce la generosidad se vuelve generoso. El conocimiento cambia el comportamiento; no queda como dato en la mente."
         },
         {
           "t": "h2",
-          "x": "El significado de «no hay divinidad sino Alá»"
-        },
-        {
-          "t": "p",
-          "x": "Esta gran palabra niega la divinidad a todo lo que no sea Alá y la afirma solo para Él. No basta con enunciarla: requiere negación y afirmación, negar la adoración a otro y afirmarla solo para Alá. Dice Alá:"
-        },
-        {
-          "t": "q",
-          "x": "Alá atestigua que no hay divinidad sino Él, y también los ángeles y los hombres de conocimiento, manteniendo la justicia. No hay divinidad sino Él, el Poderoso, el Sabio.",
-          "ref": "Corán 3:18"
-        },
-        {
-          "t": "p",
-          "x": "En la aleya, el mayor testimonio es el que Alá da de Sí mismo como único, y con él atestiguan los ángeles y la gente de conocimiento; y Él mantiene la justicia en Su creación y en Su orden."
-        },
-        {
-          "t": "h2",
-          "x": "Adorar solo a Alá"
-        },
-        {
-          "t": "p",
-          "x": "El fruto de conocer a Alá es que el ser humano dedique la adoración solo a Él: Le invoque, rece para Él, ayune para Él, peregrine para Él y busque Su ayuda en todos sus asuntos."
-        },
-        {
-          "t": "q",
-          "x": "¡Oh, gente! Adorad a vuestro Señor que os creó a vosotros y a los que fueron antes que vosotros, para que así os guardéis.",
-          "ref": "Corán 2:21"
-        },
-        {
-          "t": "p",
-          "x": "Comentario: Alá ordena a toda la gente que Le adore solo a Él, y declara que esa es la razón por la que los creó; Él conoce su creación y Su sustento. En la orden de adorar hay un recuerdo de la gracia y una preparación para la piedad."
-        },
-        {
-          "t": "h",
-          "x": "El derecho de Alá sobre los siervos es que Le adoren y no Le asocien nada.",
-          "ref": "Sahih al-Bujari: 2856"
-        },
-        {
-          "t": "p",
-          "x": "Comentario: Mu'adh ibn Yabal preguntó al Mensajero de Alá ﷺ por el derecho de Alá sobre Sus siervos, y le respondió que es que Le adoren solo a Él y no Le asocien nada. El tawhid es la base para entrar en el Paraíso, y el politeísmo es lo más grave que Alá ha prohibido."
-        },
-        {
-          "t": "h2",
-          "x": "Tawhid y politeísmo"
-        },
-        {
-          "t": "p",
-          "x": "El politeísmo es el pecado más grave y la injusticia más evidente, porque equipara a la criatura con el Creador en la adoración. Quien muere en él sin arrepentirse no será perdonado; los pecados menores quedan bajo la voluntad de Alá."
-        },
-        {
-          "t": "q",
-          "x": "Alá no perdona que se Le asocie algo, pero perdona lo que es menos que eso a quien Él quiere.",
-          "ref": "Corán 4:48"
-        },
-        {
-          "t": "p",
-          "x": "Comentario: Alá informa de que no perdona a quien muere en el politeísmo, y que perdona los pecados menores a quien Él quiere. Esto impulsa a honrar el tawhid y a apresurarse al arrepentimiento del politeísmo mayor y menor."
-        },
-        {
-          "t": "h2",
-          "x": "Conocer a Alá"
-        },
-        {
-          "t": "p",
-          "x": "Conocer a Alá se logra meditando en Sus nombres, atributos y signos en el universo y en el Corán, y reflexionando sobre Su creación y Su gobierno. Cuanto más conoce el siervo a su Señor, más Le teme, más Le ama y más obedece Su orden."
-        },
-        {
-          "t": "p",
-          "x": "De la misericordia de Alá con Sus siervos es que puso Su conocimiento en la naturaleza humana, y envió a los mensajeros y reveló los libros para explicarlo; nadie tiene excusa de ignorarlo después de recibir el mensaje. La fe en Alá llena el corazón de tranquilidad y libera al ser humano del miedo a todo excepto a Alá."
-        },
-        {
-          "t": "h2",
-          "x": "Efecto de la fe en Alá en la vida humana"
+          "x": "Errores en la imagen de Alá"
         },
         {
           "t": "list",
           "items": [
-            "Tranquilidad del corazón en la adversidad y confianza en Alá en todos los asuntos.",
-            "Conciencia de que Alá nos ve en secreto y en público, lo que endereza la moral.",
-            "Aceptación del decreto, paciencia ante la prueba y gratitud por las bendiciones.",
-            "Justicia y misericordia con las personas, porque el creyente sabe que Alá lo ve.",
-            "Preparación para el último mundo y buenas obras buscando la recompensa de Alá."
+            "Imaginarlo con semejanza de Sus criaturas; la similitud es el error de los innovadores.",
+            "Creer que está lejos y no oye la súplica.",
+            "Creer que no se ocupa de los asuntos pequeños de Sus siervos.",
+            "Esperar de Él algo inmediato sin considerar Su sabiduría."
           ]
         },
         {
           "t": "p",
-          "x": "Alá es, pues, la divinidad verdadera, y Su adoración es la finalidad de la existencia. Quien Le obedece triunfa en este mundo y en el último. Pedimos a Alá que nos conceda conocerlo, amarlo y adorarlo como a Él Le agrada."
+          "x": "Alá está cerca, vivo y abarca todo; no Se le escapa una mota de polvo, ni algo más pequeño que eso, y nada en los cielos ni en la tierra Le es imposible. Esto basta en todo momento: mi corazón pende de Él y mi obra está registrada ante Él."
+        },
+        {
+          "t": "p",
+          "x": "Conocer a Alá no es una idea filosófica, sino una realidad que vive el corazón. Cuanto más reflexionas en Su creación y Su misericordia, más lo amas y más tranquilidad sientes. Pedimos a Alá que nos conceda conocerlo, amarlo y adorarlo como a Él Le agrada."
         }
       ]
     },
@@ -423,13 +251,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "الله واحد كامل في أسمائه وصفاته."
+          "x": "الله هو الإله الواحد الحق، الخالق الرازق، له أسماء حسنى وصفات كمال لا شبه له فيها. معرفته أصل الدين، وهي تقرّب قلبك وتصنع طمأنينتك."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "Alá es único y perfecto en Sus nombres y atributos."
+          "x": "Alá es el Dios verdadero y único, Creador y Proveedor, con nombres hermosos y atributos perfectos sin semejanza. Conocerlo es el fundamento de la religión; acerca tu corazón y produce tranquilidad."
         }
       ]
     }
