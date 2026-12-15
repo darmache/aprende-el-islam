@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 15,
+  "count": 20,
   "lessons": [
     {
       "id": "women-0001",
@@ -136,6 +136,51 @@
       "titles": {
         "ar": "تكريم البنت وذم وأد الإناث",
         "es": "El honor de la niña y la censura del enterramiento de las niñas"
+      }
+    },
+    {
+      "id": "women-0016",
+      "number": 16,
+      "status": "published",
+      "titles": {
+        "ar": "المهر والصداق: حق المرأة وحكمته وأحكامه",
+        "es": "La dote y el regalo nupcial: derecho de la mujer, sabiduría y normas"
+      }
+    },
+    {
+      "id": "women-0017",
+      "number": 17,
+      "status": "published",
+      "titles": {
+        "ar": "بيعة النساء للنبي ﷺ ومعناها في الدين",
+        "es": "El juramento de fidelidad de las mujeres al Profeta ﷺ y su significado"
+      }
+    },
+    {
+      "id": "women-0018",
+      "number": 18,
+      "status": "published",
+      "titles": {
+        "ar": "عدة المرأة: مددها وأحكامها وحكمتها",
+        "es": "La espera de la mujer: sus plazos, normas y sabiduría"
+      }
+    },
+    {
+      "id": "women-0019",
+      "number": 19,
+      "status": "published",
+      "titles": {
+        "ar": "محرمات النكاح من الرضاع والمصاهرة",
+        "es": "Los impedimentos del matrimonio por lactancia y parentesco por afinidad"
+      }
+    },
+    {
+      "id": "women-0020",
+      "number": 20,
+      "status": "published",
+      "titles": {
+        "ar": "زواج المرأة المسلمة من غير المسلم: حكمه وحكمته",
+        "es": "El matrimonio de la mujer musulmana con un no musulmán: su fallo y sabiduría"
       }
     }
   ]
