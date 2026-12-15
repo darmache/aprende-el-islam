@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0091",
+  "windowId": "women",
+  "number": 91,
+  "status": "published",
+  "titles": {
+    "ar": "آداب زيارة المولود والتهنئة به",
+    "es": "Los modales de visitar al recién nacido y felicitar"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس آداب زيارة المولود والتهنئة به، فالمولود نعمة تستحق الشكر، وزيارته أدب يجمع الفرح والدعاء وحفظ خصوصية الأسرة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata los modales de visitar al recién nacido y felicitar: el bebé es una bendición que merece gratitud, y la visita es un modo de ser que une alegría, súplica y respeto a la intimidad de la familia."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "وَٱللَّهُ جَعَلَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًۭا وَجَعَلَ لَكُم مِّنْ أَزْوَٰجِكُم بَنِينَ وَحَفَدَةًۭ وَرَزَقَكُم مِّنَ ٱلطَّيِّبَٰتِ ۚ أَفَبِٱلْبَٰطِلِ يُؤْمِنُونَ وَبِنِعْمَتِ ٱللَّهِ هُمْ يَكْفُرُونَ",
+          "ref": "النحل: 72"
+        },
+        {
+          "t": "p",
+          "x": "استقبال المولود نعمة تستحق الشكر والتهنئة، وزيارة المولود أدب إسلامي يجمع الفرح والدعاء وحفظ خصوصية الأسرة."
+        },
+        {
+          "t": "p",
+          "x": "ويستحب للمزور أن يدعو بالبركة، ويقول: بارك الله لك في الموهوب، وشكرت الواهب، ورزقت بره. ولا يبدأ بالانتقاد أو المقارنة."
+        },
+        {
+          "t": "p",
+          "x": "ويقصر الزيارة، ولا يزعج الأم في وقت راحتها أو رضاعتها، ويسأل قبل الدخول إن كان الوقت مناسبًا."
+        },
+        {
+          "t": "p",
+          "x": "ولا يقبل المزور الطفل من غير إذن، ولا يقربه إن كان مريضًا، فسلامة الرضيع أولى من المجاملة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ المرأة خصوصية بيتها، فلا تصور الطفل وتنشر صورته بلا اتفاق، ولا تكشف تفاصيل الولادة لكل زائر."
+        },
+        {
+          "t": "p",
+          "x": "وتقبل الهدايا والأطعمة بلا إسراف، وتشكر الناس، ولا تجعل المناسبة بابًا للمقارنة أو التفاخر."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت المولودة بنتًا، فرح بها وأظهر البشر، فكرامة البنت من الدين، ولا يجوز الحزن لقدومها."
+        },
+        {
+          "t": "p",
+          "x": "وإذا تأخر الحمل عند قريبة، تجنبت الكلام الجارح والسؤال الملح، ودعت لها بظهر الغيب."
+        },
+        {
+          "t": "p",
+          "x": "ويستقبل أهل المولود الزائرين بالبشر والشكر، ولا يكلّفون أنفسهم فوق الطاقة، فمن لم يستطع استقبال الناس في تلك الأيام اعتذر بلطف، والناس يقبلون العذر إن عرفوا أنه صادق، ولا يفسد العذر محبة قديمة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا زار الإنسان مولودًا، سأل عن حال الأم قبل سؤاله عن جنس المولود، فالأم إنسانة لها حق الرعاية، وليست مجرد وعاء للطفل، ومن سأل عنها شعرت أنها محبوبة لا مهملة، وهذا من كمال الأدب."
+        },
+        {
+          "t": "p",
+          "x": "ولا يفتح الزائر موضوعًا خلافيًا في مجلس الفرح: كلام عن طريقة التربية أو عدد الأولاد أو جنسهم يفسد المناسبة، ويجعل المجلس مجلس مقارنة وغم، والفرح عبادة إذا حفظ فيه اللسان عن الجرح."
+        },
+        {
+          "t": "p",
+          "x": "وتحرص الأسرة على ألا يتحول المولود إلى موضوع تفاخر بالملابس والأثاث والهدايا، فالمقارنة بين البيوت تزرع الحسد في القلوب، وتجعل المرأة تشعر بالتقصير، والفرح الحقيقي شكر الله لا استعراض ما أعطى."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت الأم في غرفة ضيقة أو بيت صغير، لم تمنع الزيارة من باب الحياء، بل حددت وقتًا قصيرًا ومن تتقبلهم، فالإسلام لا يكلفها فوق طاقتها، والاعتذار عن الزحام أولى من إظهار التعب والضيق."
+        },
+        {
+          "t": "p",
+          "x": "ومن الأدب ألا يطيل الزائر الجلوس بعد أن يقضي حاجته، ولا يطلب الطعام أو الشراب، ولا يسأل عن تفاصيل الولادة والرضاعة أمام الرجال، فبعض الأسئلة تُحرج الأم، والصمت عن التفاصيل من الستر."
+        },
+        {
+          "t": "p",
+          "x": "وإذا تأخرت زيارة أحد الأقارب، فلا يجوز أن يُشهر بها أو يُقال إنها قطيعة، فقد يكون مشغولًا أو مريضًا، والتماس العذر للمسلم من حسن الظن، ولا تبنى العلاقات على الزيارات والمناسبات فقط."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم الأم أولادها أن يفرحوا بالمولود الجديد وأن يساعدوا في العناية به بلا غيرة، فالأطفال يحتاجون إلى تهيئة قبل الولادة، والغيرة إن لم تعالج تحولت إلى عداوة بين الإخوة، والتوجيه الهادئ أصلح من العقاب."
+        },
+        {
+          "t": "p",
+          "x": "والدعاء للمولود أن يكون بارًّا بوالديه صالحًا نافعًا خير من الدعاء بأن يكون جميلًا أو غنيًا، فجمال الدنيا يزول، وصلاح القلب يبقى، وتربية الطفل على الخير تبدأ من أول يوم بالدعاء والعمل."
+        },
+        {
+          "t": "p",
+          "x": "ومجلس المولود فرصة لصلة الأرحام وإدخال السرور، فمن قدر على مساعدة الأم أو إحضار طعام أو تنظيف بسيط فليفعل، فالمعروف في هذه الأيام لا يُنسى، ويبقى في القلب ذكرًا جميلًا."
+        },
+        {
+          "t": "p",
+          "x": "وإذا ولدت المرأة في بلد بعيد عن أهلها، عوضتها الجارات والصديقات بالزيارة والطعام، فلا تترك وحيدة في أيام تحتاج فيها إلى من يسأل عنها."
+        },
+        {
+          "t": "p",
+          "x": "ولا يزور المولود من كان مريضًا بمرض معدٍ، ولو كان قريبًا، فسلامة الرضيع مقدمة على العادة، والاعتذار بالتأجيل أفضل من نقل المرض."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الأم لنفسها بالشفاء والقوة، ولا تشعر بالذنب إن لم تستطع خدمة الزوار، فمرحلة النفاس ليست وقت استعراض الكرم."
+        },
+        {
+          "t": "p",
+          "x": "وإذا توفي مولود، عوض الله والديه، وراعى الناس مشاعرهما، ولم يقولوا كلامًا جارحًا كأنه كان يجب أن يكون مكانه غيره، فالتعزية أدب."
+        },
+        {
+          "t": "p",
+          "x": "ويحسن بالمزور أن يقدم هدية نافعة: حفاضات أو طعام جاهز أو مساعدة في البيت، بدل الهدايا التي تزدحم ولا تنفع."
+        },
+        {
+          "t": "p",
+          "x": "ولا تفتح الأم باب المقارنة بين مولودها وأبناء الأخريات في الوزن أو النوم أو الرضاعة، فكل طفل مختلف، والقلق الزائد يضرها."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم الأم أبناءها أن يحملوا المولود بحذر وبإشراف الكبار، فيشعرون بالمسؤولية والمحبة، وتقل غيرتهم."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أرادت الأسرة الاحتفال، جعلته بسيطًا بلا إسراف ولا اختلاط محرم، فالأصل في الفرح الشكر لا التكلف."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت الأم مريضة بعد الولادة، وجب على الأهل تأجيل الزيارات حتى تتحسن، فحقها في الراحة أسبق من حق الناس في التهنئة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كان المولود في الحضانة، سأل الزائر عن حاله بلطف، ولم يقدم نصائح طبية غير موثوقة، فالمختصون أولى بالكلام في العلاج."
+        },
+        {
+          "t": "p",
+          "x": "ولا تنسى الأسرة شكر من ساعدها في أيام النفاس: أم أو أخت أو جارة، فالكلمة الطيبة والدعاء يردان الجميل."
+        },
+        {
+          "t": "p",
+          "x": "وتفرح الأسرة بالمولود ذكرًا أو أنثى، وتعلم الناس أن الفرح بالبنت سنة، وأن الحزن لقدومها من عادات الجاهلية."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن التهنئة دعاء، فلتكن كلمات الزائر طيبة تترك أثرًا في القلب سنوات."
+        },
+        {
+          "t": "p",
+          "x": "بلا إسراف ولا تكلف."
+        },
+        {
+          "t": "p",
+          "x": "والتهنئة الحسنة كلمة طيبة ودعاء صادق، وهي صدقة، فليكن مجلس المولود مجلس خير لا مجلس غيبة ومقارنة."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "Y Dios os ha dado cónyuges de entre vosotros mismos y os ha dado, por medio de vuestros cónyuges, hijos y nietos, y os ha proveído de las cosas buenas de la vida.¿Van, pues, esos a [seguir] creyendo en cosas falsas y vanas, blasfemando con ello de las bendiciones de Dios? --",
+          "ref": "Corán 16:72"
+        },
+        {
+          "t": "p",
+          "x": "Recibir al recién nacido es una bendición que merece gratitud y felicitación, y la visita es un modo de ser islámico que une alegría, súplica y protección de la intimidad familiar."
+        },
+        {
+          "t": "p",
+          "x": "Es recomendable que el visitante suplique por la bendición y diga: que Alá te bendiga en lo concedido, agradezcas al Dador y te conceda su piedad. Y no empieza con crítica ni comparación."
+        },
+        {
+          "t": "p",
+          "x": "Acorta la visita, no molesta a la madre en su descanso o lactancia y pregunta antes de entrar si el momento es adecuado."
+        },
+        {
+          "t": "p",
+          "x": "El visitante no toma al bebé sin permiso ni se acerca si está enfermo: la salud del lactante es más importante que la cortesía."
+        },
+        {
+          "t": "p",
+          "x": "La mujer protege la intimidad de su casa: no fotografía al bebé ni publica su imagen sin acuerdo ni revela los detalles del parto a cada visitante."
+        },
+        {
+          "t": "p",
+          "x": "Acepta los regalos y la comida sin derroche, agradece a la gente y no hace de la ocasión una puerta de comparación o vanagloria."
+        },
+        {
+          "t": "p",
+          "x": "Si la recién nacida es niña, se alegra y muestra contento: la dignidad de la hija es parte de la religión y no es lícito entristecerse por su llegada."
+        },
+        {
+          "t": "p",
+          "x": "Si una pariente tarda en concebir, evita la palabra hiriente y la pregunta insistente, y suplica por ella en su ausencia."
+        },
+        {
+          "t": "p",
+          "x": "Los dueños del recién nacido reciben a los visitantes con alegría y gratitud sin cargarse más de su capacidad: quien no puede recibir en esos días se disculpa con suavidad, la gente acepta la disculpa sincera y no se pierde un cariño antiguo."
+        },
+        {
+          "t": "p",
+          "x": "Si alguien visita a un recién nacido, pregunta por la madre antes que por el sexo del bebé: la madre es una persona con derecho al cuidado, no un mero recipiente del niño; quien pregunta por ella siente que es querida y no olvidada."
+        },
+        {
+          "t": "p",
+          "x": "El visitante no abre un tema conflictivo en la reunión de alegría: hablar de la crianza, del número de hijos o de su sexo estropea la ocasión y la convierte en comparación y pena; la alegría es adoración si la lengua se guarda de herir."
+        },
+        {
+          "t": "p",
+          "x": "La familia cuida que el bebé no se convierta en motivo de vanagloria por ropa, muebles y regalos: la comparación entre casas siembra envidia y hace sentir a la mujer deficiente, y la alegría real es agradecer a Alá, no exhibir lo dado."
+        },
+        {
+          "t": "p",
+          "x": "Si la madre está en una habitación estrecha o casa pequeña, no impide la visita por pudor, sino que fija un tiempo breve y a quienes recibe: el islam no le carga más de su capacidad, y disculparse por el espacio es mejor que mostrar cansancio."
+        },
+        {
+          "t": "p",
+          "x": "Es de buen gusto no prolongar la visita tras cumplir su necesidad, no pedir comida o bebida ni preguntar detalles del parto y la lactancia ante hombres: algunas preguntas avergüenzan a la madre y callar detalles es recato."
+        },
+        {
+          "t": "p",
+          "x": "Si se retrasa la visita de un pariente, no se le expone ni se dice que es ruptura: puede estar ocupado o enfermo, y excusar al musulmán es buena suposición; las relaciones no se construyen solo con visitas y ocasiones."
+        },
+        {
+          "t": "p",
+          "x": "La madre enseña a sus hijos a alegrarse por el nuevo bebé y a ayudar en su cuidado sin celos: los niños necesitan preparación antes del nacimiento, y los celos no tratados se vuelven enemistad entre hermanos; la orientación serena es mejor que el castigo."
+        },
+        {
+          "t": "p",
+          "x": "Suplicar que el bebé sea piadoso con sus padres, recto y útil es mejor que suplicar que sea bello o rico: la belleza del mundo pasa y la rectitud del corazón queda; la educación en el bien empieza el primer día con súplica y obra."
+        },
+        {
+          "t": "p",
+          "x": "La reunión del recién nacido es ocasión de unir lazos y alegrar: quien pueda ayudar a la madre, traer comida o limpiar un poco, que lo haga; el favor en estos días no se olvida y deja buen recuerdo en el corazón."
+        },
+        {
+          "t": "p",
+          "x": "Si da a luz en un país lejos de su familia, las vecinas y amigas la compensan con visitas y comida: no se la deja sola en días en que necesita a alguien que pregunte por ella."
+        },
+        {
+          "t": "p",
+          "x": "No visita al recién nacido quien tiene una enfermedad contagiosa, aunque sea pariente: la salud del lactante está antes que la costumbre, y disculparse aplazando es mejor que transmitir la enfermedad."
+        },
+        {
+          "t": "p",
+          "x": "La madre suplica para sí salud y fuerza, y no se siente culpable si no puede atender a los visitantes: la etapa del puerperio no es tiempo de exhibir generosidad."
+        },
+        {
+          "t": "p",
+          "x": "Si fallece un recién nacido, Alá compensa a sus padres, y la gente respeta sus sentimientos y no dice palabras hirientes como que otro debía ocupar su lugar: el pésame tiene modales."
+        },
+        {
+          "t": "p",
+          "x": "Es bueno que el visitante ofrezca un regalo útil: pañales, comida preparada o ayuda en la casa, en lugar de regalos que se acumulan sin servir."
+        },
+        {
+          "t": "p",
+          "x": "La madre no abre la puerta de la comparación entre su bebé y los hijos de otras en peso, sueño o lactancia: cada niño es distinto y la ansiedad excesiva la daña."
+        },
+        {
+          "t": "p",
+          "x": "La madre enseña a sus hijos a sostener al bebé con cuidado y bajo supervisión de los mayores: sienten responsabilidad y cariño y disminuyen sus celos."
+        },
+        {
+          "t": "p",
+          "x": "Si la familia quiere celebrar, lo hace de forma sencilla, sin derroche ni mezcla ilícita: lo propio en la alegría es la gratitud, no la afectación."
+        },
+        {
+          "t": "p",
+          "x": "Si la madre está enferma tras el parto, la familia debe aplazar las visitas hasta que mejore: su derecho al descanso va antes que el derecho de la gente a felicitar."
+        },
+        {
+          "t": "p",
+          "x": "Si el bebé está en incubadora, el visitante pregunta por su estado con suavidad y no da consejos médicos sin fundamento: los especialistas son más aptos para hablar del tratamiento."
+        },
+        {
+          "t": "p",
+          "x": "La familia no olvida agradecer a quien la ayudó en los días del puerperio —madre, hermana o vecina—: la palabra amable y la súplica devuelven el favor."
+        },
+        {
+          "t": "p",
+          "x": "La familia se alegra por el recién nacido, varón o mujer, y enseña a la gente que alegrarse por la niña es sunna y que entristecerse por su llegada es costumbre de la ignorancia."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la felicitación es súplica: que las palabras del visitante sean amables y dejen huella en el corazón por años."
+        },
+        {
+          "t": "p",
+          "x": "Sin derroche ni afectación."
+        },
+        {
+          "t": "p",
+          "x": "La buena felicitación es palabra amable y súplica sincera, y es caridad; que la reunión del recién nacido sea de bien, no de murmuración y comparación."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "زيارة المولود أدب ودعاء. يدعو الزائر بالبركة، ويقصر الزيارة، ويستأذن قبل التقبيل والتصوير، ويحفظ خصوصية الأم والرضيع."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Visitar al recién nacido es modo y súplica. El visitante suplica la bendición, acorta la visita, pide permiso antes de besar o fotografiar y protege la intimidad de la madre y el bebé."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0095",
+  "windowId": "women",
+  "number": 95,
+  "status": "published",
+  "titles": {
+    "ar": "العناية بصحة الفم والأسنان للمرأة",
+    "es": "El cuidado de la salud bucodental de la mujer"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس العناية بصحة الفم والأسنان، فهي من الفطرة والوقاية، وتحفظ صحة المرأة وثقتها ومظهرها، وتقي من أمراض تؤثر في الجسد كله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata el cuidado de la salud bucodental: es parte de la fitra y la prevención, protege la salud, la confianza y el aspecto de la mujer, y previene enfermedades que afectan a todo el cuerpo."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَأْكُلُوٓا۟ أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ إِلَّآ أَن تَكُونَ تِجَٰرَةً عَن تَرَاضٍۢ مِّنكُمْ ۚ وَلَا تَقْتُلُوٓا۟ أَنفُسَكُمْ ۚ إِنَّ ٱللَّهَ كَانَ بِكُمْ رَحِيمًۭا",
+          "ref": "النساء: 29"
+        },
+        {
+          "t": "p",
+          "x": "نظافة الفم والأسنان من الفطرة، وهي عبادة ووقاية، تحفظ صحة المرأة وثقتها ومظهرها."
+        },
+        {
+          "t": "p",
+          "x": "تغسل الأسنان مرتين يوميًا بالفرشاة والمعجون، وتستخدم الخيط، وتزور طبيب الأسنان مرة كل ستة أشهر."
+        },
+        {
+          "t": "p",
+          "x": "وتقلل السكر والمشروبات الغازية والحلويات بين الوجبات، فهي من أكبر أسباب التسوس."
+        },
+        {
+          "t": "p",
+          "x": "وتشرب الماء بكمية كافية، فهو يحافظ على رطوبة الفم ويقلل الروائح."
+        },
+        {
+          "t": "p",
+          "x": "وإذا ظهر نزيف في اللثة أو ألم أو رائحة مستمرة، راجعت الطبيبة ولم تؤجل، فالتأجيل يزيد التكلفة والألم."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الوصفات الشعبية الحارقة أو المواد الكاشطة التي تؤذي المينا، وتتبع نصيحة الطبيبة."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أولادها تنظيف الأسنان من صغرهم، ولا تسمح لهم بالنوم دون تنظيف."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب التدخين، وتغير فرشاة الأسنان كل ثلاثة أشهر، ولا تشارك فرشاة غيرها."
+        },
+        {
+          "t": "p",
+          "x": "والعناية بالأسنان تبدأ من الصغر، فالأم تعلم الطفل أن يفرش أسنانه بعد الأكل وقبل النوم، وتجعل ذلك عادة ممتعة لا معركة يومية، وتراقبه حتى يعتاد، فالوقاية أرخص من العلاج بكثير."
+        },
+        {
+          "t": "p",
+          "x": "ويُستحب السواك والعناية بالفم، ويُتجنب الإفراط في المعاجين القاسية أو الفرشاة الصلبة التي تجرح اللثة، فالقوة المبالغ فيها تضر كما يضر الإهمال، والاعتدال هو الأصل في كل شيء."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كان الطعام غنيًا بالسكر، نظفت الأم أسنانها بعده أو شربت ماءً، وتجنبت النوم بعد الحلويات مباشرة، فالسكر يغذي البكتيريا التي تنتج الحمض وتسبب التسوس."
+        },
+        {
+          "t": "p",
+          "x": "وتزور المرأة طبيب الأسنان في الحمل إن احتاجت، وتخبره بحملها، فبعض العلاجات آمنة وبعضها يُؤجل، ولا يجوز إهمال ألم شديد خوفًا من العلاج، فالألم والالتهاب قد يضران أكثر."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت ترضع طفلًا، تجنبت الأدوية التي تنتقل في الحليب إلا بعد استشارة، وتعلم أن صحة فمها جزء من صحتها العامة، وأن الالتهابات المزمنة قد تؤثر في الجسم كله."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر الأم من مشاركة أدوات الطعام مع طفلها عند المرض، وتغسل يديها، وتعلم الطفل آداب السعال، فالنظافة تحمي الأسرة من انتقال الجراثيم."
+        },
+        {
+          "t": "p",
+          "x": "وإذا ظهر تسوس في أسنان الطفل اللبنية، عالجته ولا تتركه بحجة أنها ستسقط، فالتسوس يسبب ألمًا ويؤثر في الأسنان الدائمة وفي التغذية والنوم."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الأم الوصفات المنزلية التي تضع حبوبًا أو أعشابًا على الأسنان، فقد تؤذي اللثة أو تسبب حروقًا، وتذهب إلى المختص بالطريقة الصحيحة."
+        },
+        {
+          "t": "p",
+          "x": "وتنتبه إلى رائحة الفم المستمرة، فقد تدل على تسوس أو التهاب لثة أو مشكلة في المعدة، ولا تخفيها بالعلكة فقط، بل تسأل الطبيبة عن السبب."
+        },
+        {
+          "t": "p",
+          "x": "والابتسامة النظيفة صدقة وجمال، فتعتني المرأة بفمها احتسابًا لله، وتحفظ به صحتها وثقتها، وتعلم أولادها أن النظافة عبادة لا عادة فقط."
+        },
+        {
+          "t": "p",
+          "x": "وتستعمل الفرشاة الناعمة أو المتوسطة، وتفرش بلطف على اللثة، ولا تضغط بقوة، فالتسوس والالتهاب يحتاجان عناية لا شدة."
+        },
+        {
+          "t": "p",
+          "x": "وتنظف الأم لسانها بلطف، فبعض الروائح تأتي من اللسان لا من الأسنان، والنظافة تكون كاملة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت تضع تقويمًا للأسنان، اتبعت تعليمات الطبيبة في التنظيف والطعام، فالتقويم يحتاج عناية أكبر."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب المشروبات الغازية والحمضية بكثرة، فهي تضعف المينا، وإن شربتها شربت ماءً بعدها ولم تفرش فورًا."
+        },
+        {
+          "t": "p",
+          "x": "وتحتفظ بموعد دوري للفحص، فالتسوس المبكر يُعالج بحشوة صغيرة قبل أن يصبح ألمًا كبيرًا."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أولادها أن الحلويات اللزجة أشد ضررًا من السكرية لأنها تبقى بين الأسنان."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كان أحد الأبناء يخاف طبيب الأسنان، هدأته الأم بالكلام واللعب قبل الزيارة، ولم تخفه به."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من العلاجات المجهولة عبر الإنترنت، فبعضها يعد بتبييض سريع ويؤذي المينا."
+        },
+        {
+          "t": "p",
+          "x": "وتشرب الماء بعد القهوة والشاي، فهما يصبغان الأسنان، والتنظيف المنتظم يقلل الأثر."
+        },
+        {
+          "t": "p",
+          "x": "وتضع فرشاة لكل فرد في الأسرة، ولا تشارك الفرشاة ولو بين الأقارب."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن صحة الفم تؤثر في التغذية والنوم والثقة، فالعناية بها عناية بالجسم كله."
+        },
+        {
+          "t": "p",
+          "x": "وتستعمل معجونًا فيه فلورايد، وتضع كمية صغيرة، وتغسل فمها بعد التفريش بلطف، ولا تبلع المعجون."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أولادها أن يشربوا الماء بعد الحلويات، وأن يأكلوا الحلويات مع الوجبة لا بينها دائمًا."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من فتح الأسنان بأظافرها أو قطع الخيط بأسنانها، فتتسبب في كسر أو جرح."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت تعاني من جفاف الفم، شربت ماءً أكثر، واستشارت الطبيبة عن السبب والدواء."
+        },
+        {
+          "t": "p",
+          "x": "وتستعمل غسولًا مناسبًا بعد استشارة، ولا تفرط فيه حتى لا يزعج الفلورايد والتوازن."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أبناءها زيارة الطبيب بلا خوف، فيرون الأم تجلس هادئة، فيتعلمون الهدوء."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب السكريات قبل النوم، وتنظف أسنان الطفل الصغير بقطعة قماش ناعمة إن لم يستطع التفريش."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الطبيبة وتتبع نصيحتها، وتعيد الفحص في الموعد، فالاستمرار هو سر صحة الفم."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت تعاني من ألم في الفك أو طقطقة، أخبرت الطبيبة، فقد يكون سببه ضغط الأسنان ليلًا ويحتاج علاجًا."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الوقاية اليومية أرخص وأسهل من علاج طويل، فالاهتمام اليومي يحفظ الابتسامة سنوات."
+        },
+        {
+          "t": "p",
+          "x": "وتستعمل خيطًا أو فرشاة بين الأسنان مرة يوميًا، فبعض الفراغات لا تصلها الفرشاة العادية."
+        },
+        {
+          "t": "p",
+          "x": "وتشرب الماء بعد الحلويات، وتنتظر نصف ساعة قبل التفريش بعد الطعام الحامض، فالمينا تكون لينة بعد الحمض."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الأسنان جزء من الجسد، فالتهابها قد يؤثر في القلب والجهاز، والعناية بها وقاية شاملة."
+        },
+        {
+          "t": "p",
+          "x": "بلا إهمال ولا مبالغة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت حاملًا أو مرضعة، أخبرت طبيب الأسنان بذلك قبل العلاج أو الدواء."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! No os arrebatéis los bienes injustamente unos a otros --ni siquiera mediante transacciones basadas en acuerdo mutuo y no os destruyáis unos a otros: pues, ciertamente, Dios es en verdad un dispensador de gracia para vosotros.",
+          "ref": "Corán 4:29"
+        },
+        {
+          "t": "p",
+          "x": "La limpieza de la boca y los dientes es parte de la fitra, es adoración y prevención, y protege la salud, la confianza y el aspecto de la mujer."
+        },
+        {
+          "t": "p",
+          "x": "Lava los dientes dos veces al día con cepillo y pasta, usa el hilo dental y visita al dentista una vez cada seis meses."
+        },
+        {
+          "t": "p",
+          "x": "Reduce el azúcar, las bebidas gaseosas y los dulces entre comidas: son de las mayores causas de caries."
+        },
+        {
+          "t": "p",
+          "x": "Bebe agua suficiente: mantiene la humedad de la boca y reduce los olores."
+        },
+        {
+          "t": "p",
+          "x": "Si aparece sangrado de encías, dolor u olor persistente, consulta a la médica sin aplazar: aplazar aumenta el costo y el dolor."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de remedios populares cáusticos o materiales abrasivos que dañan el esmalte, y sigue el consejo de la médica."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos a limpiarse los dientes desde pequeños y no les permite dormir sin lavarlos."
+        },
+        {
+          "t": "p",
+          "x": "Evita fumar, cambia el cepillo cada tres meses y no comparte el cepillo de otra persona."
+        },
+        {
+          "t": "p",
+          "x": "El cuidado dental empieza de pequeño: la madre enseña al niño a cepillar sus dientes tras comer y antes de dormir, hace de ello un hábito agradable y no una batalla diaria, y lo vigila hasta que se acostumbra, pues prevenir es mucho más barato que tratar."
+        },
+        {
+          "t": "p",
+          "x": "Se recomienda el siwak y el cuidado de la boca, y se evita el exceso de pastas duras o cepillo duro que hiere las encías: la fuerza excesiva daña como el descuido, y la moderación es la base en todo."
+        },
+        {
+          "t": "p",
+          "x": "Si la comida es rica en azúcar, la madre limpia sus dientes después o bebe agua y evita dormir tras los dulces: el azúcar alimenta las bacterias que producen ácido y causan caries."
+        },
+        {
+          "t": "p",
+          "x": "La mujer visita al dentista durante el embarazo si lo necesita e informa de su estado: algunos tratamientos son seguros y otros se aplazan, y no es lícito descuidar un dolor intenso por miedo al tratamiento, pues el dolor y la inflamación dañan más."
+        },
+        {
+          "t": "p",
+          "x": "Si amamanta, evita los medicamentos que pasan a la leche salvo tras consulta, y sabe que la salud de su boca es parte de su salud general y que las inflamaciones crónicas pueden afectar a todo el cuerpo."
+        },
+        {
+          "t": "p",
+          "x": "La madre evita compartir utensilios de comida con su hijo en la enfermedad, se lava las manos y enseña al niño los modales de la tos: la limpieza protege a la familia de transmitir gérmenes."
+        },
+        {
+          "t": "p",
+          "x": "Si aparece caries en los dientes de leche del niño, la trata y no la deja alegando que caerán: la caries causa dolor y afecta a los dientes definitivos, a la alimentación y al sueño."
+        },
+        {
+          "t": "p",
+          "x": "La madre evita los remedios caseros que ponen granos o hierbas sobre los dientes, pues pueden dañar las encías o causar quemaduras, y acude al especialista por la vía correcta."
+        },
+        {
+          "t": "p",
+          "x": "Presta atención al mal aliento persistente: puede indicar caries, inflamación de encías o un problema estomacal; no lo oculta solo con chicle, sino que pregunta a la médica por la causa."
+        },
+        {
+          "t": "p",
+          "x": "La sonrisa limpia es caridad y belleza: la mujer cuida su boca buscando la recompensa de Alá, protege su salud y su confianza y enseña a sus hijos que la limpieza es adoración, no solo costumbre."
+        },
+        {
+          "t": "p",
+          "x": "Usa cepillo suave o medio, cepilla con delicadeza sobre las encías y no presiona con fuerza: la caries y la inflamación necesitan cuidado, no dureza."
+        },
+        {
+          "t": "p",
+          "x": "La madre limpia su lengua con suavidad: algunos olores vienen de la lengua y no de los dientes, y la limpieza queda completa."
+        },
+        {
+          "t": "p",
+          "x": "Si lleva ortodoncia, sigue las indicaciones de la médica en limpieza y comida: la ortodoncia necesita mayor cuidado."
+        },
+        {
+          "t": "p",
+          "x": "Evita el exceso de bebidas gaseosas y ácidas porque debilitan el esmalte; si las bebe, toma agua después y no cepilla de inmediato."
+        },
+        {
+          "t": "p",
+          "x": "Mantiene su cita periódica de revisión: la caries temprana se trata con un empaste pequeño antes de volverse dolor grande."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos que los dulces pegajosos dañan más que los azucarados porque permanecen entre los dientes."
+        },
+        {
+          "t": "p",
+          "x": "Si uno de los hijos teme al dentista, la madre lo calma con palabras y juego antes de la visita y no lo asusta con él."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de los tratamientos desconocidos de internet: algunos prometen blanqueamiento rápido y dañan el esmalte."
+        },
+        {
+          "t": "p",
+          "x": "Bebe agua después del café y el té, pues tiñen los dientes, y la limpieza regular reduce el efecto."
+        },
+        {
+          "t": "p",
+          "x": "Pone un cepillo para cada miembro de la familia y no comparte el cepillo ni entre parientes."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la salud bucal afecta a la alimentación, el sueño y la confianza: cuidarla es cuidar todo el cuerpo."
+        },
+        {
+          "t": "p",
+          "x": "Usa pasta con flúor, pone cantidad pequeña, enjuaga con suavidad tras el cepillado y no traga la pasta."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos a beber agua tras los dulces y a comerlos con la comida, no siempre entre comidas."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de abrir cosas con los dientes o cortar hilo con ellos, pues causa fractura o herida."
+        },
+        {
+          "t": "p",
+          "x": "Si sufre sequedad de boca, bebe más agua y consulta a la médica por la causa y el medicamento."
+        },
+        {
+          "t": "p",
+          "x": "Usa enjuague adecuado tras consulta y no abusa de él para no alterar el flúor y el equilibrio."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos a visitar al médico sin miedo: ven a la madre sentada con calma y aprenden la calma."
+        },
+        {
+          "t": "p",
+          "x": "Evita los azúcares antes de dormir y limpia los dientes del niño pequeño con un paño suave si no puede cepillarse."
+        },
+        {
+          "t": "p",
+          "x": "Agradece a la médica, sigue su consejo y repite la revisión en su fecha: la constancia es el secreto de la salud bucal."
+        },
+        {
+          "t": "p",
+          "x": "Si sufre dolor de mandíbula o chasquidos, informa a la médica: puede deberse al bruxismo nocturno y necesitar tratamiento."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la prevención diaria es más barata y fácil que un tratamiento largo: el cuidado diario guarda la sonrisa por años."
+        },
+        {
+          "t": "p",
+          "x": "Usa hilo o cepillo interdental una vez al día: algunos espacios no los alcanza el cepillo normal."
+        },
+        {
+          "t": "p",
+          "x": "Bebe agua tras los dulces y espera media hora antes de cepillar tras comida ácida: el esmalte está blando después del ácido."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que los dientes son parte del cuerpo: su inflamación puede afectar al corazón y al organismo, y cuidarlos es prevención integral."
+        },
+        {
+          "t": "p",
+          "x": "Sin descuido ni exceso."
+        },
+        {
+          "t": "p",
+          "x": "Si está embarazada o amamantando, informa al dentista antes del tratamiento o del medicamento."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "صحة الفم من الفطرة والوقاية. تنظف المرأة أسنانها مرتين يوميًا، وتقلل السكر، وتزور الطبيب دوريًا، وتخبره إن كانت حاملًا أو مرضعة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La salud bucal es fitra y prevención. La mujer lava sus dientes dos veces al día, reduce el azúcar, visita al médico periódicamente y le informa si está embarazada o amamantando."
+        }
+      ]
+    }
+  }
+}

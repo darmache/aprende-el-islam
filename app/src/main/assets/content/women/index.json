@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 90,
+  "count": 95,
   "lessons": [
     {
       "id": "women-0001",
@@ -811,6 +811,51 @@
       "titles": {
         "ar": "الرفق بمن في العهدة من العاملات",
         "es": "La bondad con quienes están bajo su cuidado entre las trabajadoras"
+      }
+    },
+    {
+      "id": "women-0091",
+      "number": 91,
+      "status": "published",
+      "titles": {
+        "ar": "آداب زيارة المولود والتهنئة به",
+        "es": "Los modales de visitar al recién nacido y felicitar"
+      }
+    },
+    {
+      "id": "women-0092",
+      "number": 92,
+      "status": "published",
+      "titles": {
+        "ar": "رعاية المرأة في النفاس والرضاعة",
+        "es": "El cuidado de la mujer en el puerperio y la lactancia"
+      }
+    },
+    {
+      "id": "women-0093",
+      "number": 93,
+      "status": "published",
+      "titles": {
+        "ar": "الوقاية من إنهاك المرأة وتوزيع مهام البيت",
+        "es": "Prevenir el agotamiento de la mujer y repartir las tareas del hogar"
+      }
+    },
+    {
+      "id": "women-0094",
+      "number": 94,
+      "status": "published",
+      "titles": {
+        "ar": "تعليم الأولاد إدارة المصروف",
+        "es": "Enseñar a los hijos a administrar su dinero"
+      }
+    },
+    {
+      "id": "women-0095",
+      "number": 95,
+      "status": "published",
+      "titles": {
+        "ar": "العناية بصحة الفم والأسنان للمرأة",
+        "es": "El cuidado de la salud bucodental de la mujer"
       }
     }
   ]

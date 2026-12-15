@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0094",
+  "windowId": "women",
+  "number": 94,
+  "status": "published",
+  "titles": {
+    "ar": "تعليم الأولاد إدارة المصروف",
+    "es": "Enseñar a los hijos a administrar su dinero"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس تعليم الأولاد إدارة المصروف، فهو تربية على المسؤولية والاعتدال، ووقاية من الإسراف والديون في الكبر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata la enseñanza a los hijos de la administración del dinero: es educación en responsabilidad y moderación, y prevención del derroche y las deudas en la edad adulta."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ إِذَآ أَنفَقُوا۟ لَمْ يُسْرِفُوا۟ وَلَمْ يَقْتُرُوا۟ وَكَانَ بَيْنَ ذَٰلِكَ قَوَامًۭا",
+          "ref": "الفرقان: 67"
+        },
+        {
+          "t": "p",
+          "x": "تعليم الأولاد إدارة المال يبدأ من البيت، وهو أمانة تربوية ووقاية من الإسراف والديون في الكبر."
+        },
+        {
+          "t": "p",
+          "x": "تحدد الأسرة مصروفًا ثابتًا مناسبًا لعمر الطفل، وتشرح ما يغطيه، ويترك له حرية اختيار صغيرة."
+        },
+        {
+          "t": "p",
+          "x": "وتعلمه أن يوازن بين الحاجة والرغبة، وأن ينتظر ما يريد بدل الشراء الفوري."
+        },
+        {
+          "t": "p",
+          "x": "ولا تعوض الأم كل نقص أو خطأ بمال، ولا تجعل المال مكافأة لكل سلوك، فالمحبة ليست سلعة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أخطأ الطفل وأنفق كل مصروفه، لا تنقذه دائمًا، بل تعلمه نتيجة اختياره في حدود آمنة."
+        },
+        {
+          "t": "p",
+          "x": "وتعلمه الصدقة ومساعدة المحتاج من مصروفه، ولو قليلًا، فينشأ على العطاء."
+        },
+        {
+          "t": "p",
+          "x": "وتفرق بين المصروف الواجب كطعام وكسوة وبين الكماليات، فلا تحرمه الضروري ولا تغدق الكمالي."
+        },
+        {
+          "t": "p",
+          "x": "ولا تقارن مصروف أولادها بمصروف غيرهم أمامهم، فالمقارنة تزرع الحسد والإلحاح."
+        },
+        {
+          "t": "p",
+          "x": "وتبدأ الأسرة بتعليم الطفل قيمة المال من أين يأتي وكيف ينفق، فيعرف أن المال جهد وعمل، لا مجرد ورقة تُسحب من الجهاز، ويفهم أن الشراء قرار له نتيجة، وأن بعض الرغبات تُؤجل."
+        },
+        {
+          "t": "p",
+          "x": "وتحدد الأم موعد المصروف أسبوعيًا أو شهريًا بقدر مناسب، وتشرح ما يجب أن يغطيه: المواصلات، أو الوجبات الخفيفة، أو الهدايا، ويُترك له قرار صغير ليخطئ ويتعلم."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أنفق الطفل مصروفه في أول يوم وبقي بلا مال، فلا تجري الأم لإصلاح الأمر فورًا، بل تتركه يشعر بالنتيجة في حدود آمنة، وتسأله بعد ذلك: ماذا تعلمت؟ فالتجربة أبلغ من المحاضرة."
+        },
+        {
+          "t": "p",
+          "x": "وتفرق الأسرة بين المكافأة والرشوة: المكافأة تكون على جهد حقيقي أو سلوك طيب بعد اتفاق واضح، أما دفع المال لكل طاعة أو لكل صمت فيجعل الطفل يتاجر بسلوكه."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم الأم الطفل أن يخطط لهدف صغير: لعبة أو كتاب أو هدية، فيجمع المال على أسابيع، ويتعلم الصبر والتوفير، ويكتشف أن الانتظار ليس حرمانًا بل قوة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا طلب الطفل شيئًا غاليًا في وقت لا تقدر الأسرة عليه، شرحت له الوضع بصدق وبلا إهانة، واقترحت بديلًا أو تأجيلًا، ولا تكذب عليه ولا تقارنه بأولاد الآخرين الذين عندهم أكثر."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك الأسرة في قرارات المال الكبيرة بقدر عمر الأولاد، فتشرح أن الشراء الفلاني يعني تأجيل شيء آخر، وأن الميزانية محدودة، فيتعلمون أن الحياة اختيارات لا أمنيات فقط."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم الأم الطفل الصدقة من مصروفه، ولو بدرهم، وتسأله لمن يعطي، وتشعره بلذة العطاء، فلا ينشأ على جمع المال فقط، بل على أن المال أداة خير ومسؤولية."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الرسائل التجارية التي تخاطب الطفل عبر الشاشات، وتشرح له أن الإعلان يريد بيعه لا إسعاده، وأن كل ما يُعرض ليس ضروريًا، فينشأ ناقدًا لا مقلدًا."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كبر الأولاد وبدأوا العمل، شجعتهم على الادخار والاستقلال، وعلمتهم أن يعطوا البيت حقه إن أمكن، وأن لا يستدينوا لكماليات، وأن الفخر في الكفاف والعفة لا في المظاهر."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم الطفل أن يحتفظ بجزء من مصروفه للطوارئ، ولو قليلًا، فيتعلم أن الحياة تحتاج احتياطًا."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أعطاه قريب مالًا في العيد، علمته الأم أن يوزع: جزء للادخار، وجزء للصدقة، وجزء للاستمتاع المباح."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر الأم من إعطاء الطفل مبالغ كبيرة بلا رقابة، فالمال الكثير في يد صغيرة يفسد أكثر مما يعلم."
+        },
+        {
+          "t": "p",
+          "x": "وتفرق بين الفقر والتدبير: قد تكون الأسرة قادرة وتختار الاقتصاد، فلا تشعر الطفل بالذل، بل تعلمه القناعة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أراد الطفل أن يعمل عملًا بسيطًا مناسبًا لعمره، شجعته وراقبته، فالعمل يعلمه قيمة الجهد."
+        },
+        {
+          "t": "p",
+          "x": "وتعلمه أن يعتذر إن أخذ مالًا بغير إذن، وترد الحق، فالتوبة من الصغر تحفظ الأمانة في الكبر."
+        },
+        {
+          "t": "p",
+          "x": "ولا تجعل الأم الطفل يقارن نفسه بأصدقائه الأغنياء، بل تعلمه أن يقدر ما عنده ويشكر الله."
+        },
+        {
+          "t": "p",
+          "x": "وتشرح له أن الادخار ليس بخلًا، وأن الصدقة ليست إسرافًا، وأن الاعتدال وسط بين الطرفين."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أخطأت الأسرة في تقدير المصروف، راجعته بالعقل لا بالعقاب، فالتربية تجربة تحتاج تعديلًا."
+        },
+        {
+          "t": "p",
+          "x": "وتعلمه أن يستشير قبل الشراء الكبير، وأن يقرأ السعر ويقارن، فتصبح القرارات المالية عادة واعية."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الأم سجلًا بسيطًا لمصروف الطفل إن كبر، فيعرف أين ذهب المال، ويتعلم المحاسبة الذاتية."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أضاع الطفل نقوده، لا تعاقبه بشدة، بل تسأله كيف يحفظها في المرة القادمة، فالتعلم من الخطأ أنفع من العقاب."
+        },
+        {
+          "t": "p",
+          "x": "وتشرح له أن الهدية لا تُقاس بثمنها، وأن المحبة لا تُشترى، فلا يظن أن المال طريق القلوب."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كان في الأسرة أكثر من طفل، عدلت الأم في المصروف بحسب العمر والحاجة، لا بحسب المحبة."
+        },
+        {
+          "t": "p",
+          "x": "وتعلمه أن يدفع ثمن ما أتلف بخطئه من مصروفه، فيتحمل مسؤولية أفعاله."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الطفل يتعلم من سلوك الأم أكثر من كلامها، فإن كانت مسرفة لم تنفع النصائح."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع الطفل على الادخار لمساعدة أخ أو صديق محتاج، فيتعلم أن المال أداة تعاون."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم الطفل أن يعتذر لمن أخطأ في حقه بالمال، وأن يرد ما أخذه، فالأمانة المالية تبدأ باعتراف صغير."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كبر الطفل وأراد شراء هاتف أو لعبة غالية، ناقشته في المصدر والاستعمال والمدة، ووافقت بشرط واضح يربي المسؤولية."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كان المصروف قليلًا، علمته أن يقنع بما عنده، وأن يطلب الزيادة بالعمل لا بالإلحاح."
+        },
+        {
+          "t": "p",
+          "x": "بلا إسراف ولا بخل."
+        },
+        {
+          "t": "p",
+          "x": "بلا تبذير ولا شح."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كبر الأولاد، شاركتهم في قرارات شراء كبيرة، وشرحت الأسعار والقدرة، فالشفافية تعلمهم المسؤولية."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "y los que, cuando gastan en los demás, no son ni extravagantes ni tacaños sino [recuerdan] que existe siempre un término medio entre esos [dos extremos];",
+          "ref": "Corán 25:67"
+        },
+        {
+          "t": "p",
+          "x": "Enseñar a los hijos a administrar el dinero empieza en casa: es un depósito educativo y una prevención del derroche y las deudas en la adultez."
+        },
+        {
+          "t": "p",
+          "x": "La familia fija un dinero de bolsillo constante y adecuado a la edad del niño, explica qué cubre y le deja una pequeña libertad de elección."
+        },
+        {
+          "t": "p",
+          "x": "Le enseña a equilibrar necesidad y deseo, y a esperar lo que quiere en lugar de comprar de inmediato."
+        },
+        {
+          "t": "p",
+          "x": "La madre no compensa cada carencia o error con dinero ni hace del dinero premio de toda conducta: el cariño no es mercancía."
+        },
+        {
+          "t": "p",
+          "x": "Si el niño se equivoca y gasta todo su dinero, no siempre se le rescata, sino que se le enseña la consecuencia de su elección dentro de límites seguros."
+        },
+        {
+          "t": "p",
+          "x": "Le enseña la caridad y la ayuda al necesitado con su dinero, aunque sea poco, y crece dando."
+        },
+        {
+          "t": "p",
+          "x": "Distingue entre lo obligatorio —comida y ropa— y lo superfluo: no le priva lo necesario ni le colma de lo accesorio."
+        },
+        {
+          "t": "p",
+          "x": "No compara el dinero de sus hijos con el de otros ante ellos: la comparación siembra envidia e insistencia."
+        },
+        {
+          "t": "p",
+          "x": "La familia empieza enseñando al niño de dónde viene el dinero y cómo se gasta: sabe que es esfuerzo y trabajo, no un papel que sale del aparato, entiende que comprar tiene consecuencia y que algunos deseos se aplazan."
+        },
+        {
+          "t": "p",
+          "x": "La madre fija la fecha del dinero de bolsillo —semanal o mensual— en cantidad adecuada, explica qué debe cubrir: transporte, merienda o regalos, y le deja una decisión pequeña para equivocarse y aprender."
+        },
+        {
+          "t": "p",
+          "x": "Si el niño gasta su dinero el primer día y queda sin nada, la madre no corre a arreglarlo de inmediato, sino que le deja sentir la consecuencia dentro de límites seguros y luego le pregunta: ¿qué aprendiste? La experiencia enseña más que la charla."
+        },
+        {
+          "t": "p",
+          "x": "La familia distingue premio y soborno: el premio es por esfuerzo real o buena conducta tras un acuerdo claro, mientras pagar por cada obediencia o cada silencio hace que el niño negocie con su conducta."
+        },
+        {
+          "t": "p",
+          "x": "La madre enseña al niño a planear una meta pequeña: un juguete, un libro o un regalo; reúne el dinero durante semanas, aprende paciencia y ahorro y descubre que esperar no es privación sino fuerza."
+        },
+        {
+          "t": "p",
+          "x": "Si el niño pide algo caro cuando la familia no puede, le explica la situación con sinceridad y sin humillación, propone una alternativa o un aplazamiento, y no le miente ni lo compara con hijos de otros que tienen más."
+        },
+        {
+          "t": "p",
+          "x": "La familia participa en las decisiones grandes de dinero según la edad de los hijos: explica que tal compra significa aplazar otra cosa y que el presupuesto es limitado, y aprenden que la vida son elecciones, no solo deseos."
+        },
+        {
+          "t": "p",
+          "x": "La madre enseña al niño la caridad con su dinero, aunque sea poco, le pregunta a quién dar y le hace sentir el gusto de dar: no crece solo acumulando, sino sabiendo que el dinero es instrumento de bien y responsabilidad."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de los mensajes comerciales que hablan al niño por las pantallas y le explica que el anuncio quiere venderlo, no hacerlo feliz, y que no todo lo mostrado es necesario: crece crítico, no imitador."
+        },
+        {
+          "t": "p",
+          "x": "Si los hijos crecen y empiezan a trabajar, los anima a ahorrar y ser independientes, les enseña a dar a la casa su derecho si pueden, a no endeudarse por lo superfluo y a sentir orgullo en la suficiencia y la honra, no en las apariencias."
+        },
+        {
+          "t": "p",
+          "x": "Enseña al niño a guardar parte de su dinero para emergencias, aunque sea poco, y aprende que la vida necesita reserva."
+        },
+        {
+          "t": "p",
+          "x": "Si un pariente le da dinero en la fiesta, la madre le enseña a repartirlo: una parte para ahorro, otra para caridad y otra para disfrute lícito."
+        },
+        {
+          "t": "p",
+          "x": "La madre evita dar al niño cantidades grandes sin control: mucho dinero en mano pequeña corrompe más de lo que enseña."
+        },
+        {
+          "t": "p",
+          "x": "Distingue pobreza de administración: la familia puede ser capaz y elegir la economía; no hace sentir al niño humillado, sino que le enseña contentamiento."
+        },
+        {
+          "t": "p",
+          "x": "Si el niño quiere hacer un trabajo sencillo adecuado a su edad, lo anima y lo supervisa: el trabajo le enseña el valor del esfuerzo."
+        },
+        {
+          "t": "p",
+          "x": "Le enseña a disculparse si tomó dinero sin permiso y a devolver el derecho: el arrepentimiento desde pequeño guarda la fidelidad en la adultez."
+        },
+        {
+          "t": "p",
+          "x": "La madre no hace que el niño se compare con amigos ricos, sino que valore lo que tiene y agradezca a Alá."
+        },
+        {
+          "t": "p",
+          "x": "Le explica que ahorrar no es tacañería, que la caridad no es derroche y que la moderación está entre ambos extremos."
+        },
+        {
+          "t": "p",
+          "x": "Si la familia se equivocó al fijar el dinero de bolsillo, lo revisa con razón y no con castigo: la educación es experiencia que necesita ajuste."
+        },
+        {
+          "t": "p",
+          "x": "Le enseña a consultar antes de una compra grande, a leer el precio y comparar, y las decisiones financieras se vuelven costumbre consciente."
+        },
+        {
+          "t": "p",
+          "x": "La madre mantiene un registro sencillo del dinero del niño cuando crece, para que sepa a dónde fue y aprenda a rendir cuentas de sí mismo."
+        },
+        {
+          "t": "p",
+          "x": "Si el niño pierde su dinero, no lo castiga con dureza, sino que le pregunta cómo cuidarlo la próxima vez: aprender del error es más útil que el castigo."
+        },
+        {
+          "t": "p",
+          "x": "Le explica que el regalo no se mide por su precio y que el cariño no se compra, para que no crea que el dinero es camino de los corazones."
+        },
+        {
+          "t": "p",
+          "x": "Si hay más de un hijo, la madre reparte el dinero según edad y necesidad, no según el cariño."
+        },
+        {
+          "t": "p",
+          "x": "Le enseña a pagar de su dinero lo que rompió por error, y asume la responsabilidad de sus actos."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que el niño aprende de la conducta de la madre más que de sus palabras: si ella derrocha, los consejos no sirven."
+        },
+        {
+          "t": "p",
+          "x": "Anima al niño a ahorrar para ayudar a un hermano o amigo necesitado y aprende que el dinero es instrumento de cooperación."
+        },
+        {
+          "t": "p",
+          "x": "Enseña al niño a disculparse con quien perjudicó en su dinero y a devolver lo tomado: la fidelidad financiera empieza con un reconocimiento pequeño."
+        },
+        {
+          "t": "p",
+          "x": "Si el niño crece y quiere un teléfono o un juego caro, habla con él de la fuente, el uso y la duración, y acepta con condición clara que eduque responsabilidad."
+        },
+        {
+          "t": "p",
+          "x": "Si el dinero es poco, le enseña a contentarse con lo que tiene y a pedir más con trabajo, no con insistencia."
+        },
+        {
+          "t": "p",
+          "x": "Sin derroche ni tacañería."
+        },
+        {
+          "t": "p",
+          "x": "Sin despilfarro ni avaricia."
+        },
+        {
+          "t": "p",
+          "x": "Si los hijos crecen, participa con ellos en las compras grandes y explica los precios y la capacidad: la transparencia les enseña responsabilidad."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تعليم المصروف تربية على الاعتدال. تحدد الأسرة مبلغًا مناسبًا، وتشرح الحاجة والرغبة، وتعلم الصدقة، ولا تجعل المال مكافأة لكل سلوك."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Enseñar el dinero de bolsillo educa en moderación. La familia fija una cantidad adecuada, explica necesidad y deseo, enseña la caridad y no hace del dinero premio de toda conducta."
+        }
+      ]
+    }
+  }
+}
