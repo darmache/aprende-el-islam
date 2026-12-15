@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "islam",
-  "count": 57,
+  "count": 62,
   "lessons": [
     {
       "id": "islam-0001",
@@ -514,6 +514,51 @@
       "titles": {
         "ar": "الأمانة وأداء الحقوق",
         "es": "La fidelidad y la entrega de los derechos"
+      }
+    },
+    {
+      "id": "islam-0058",
+      "number": 58,
+      "status": "published",
+      "titles": {
+        "ar": "الحياء وغض البصر وحفظ الجوارح",
+        "es": "El pudor, bajar la mirada y guardar los miembros"
+      }
+    },
+    {
+      "id": "islam-0059",
+      "number": 59,
+      "status": "published",
+      "titles": {
+        "ar": "الرحمة بالخلق والإحسان إليهم",
+        "es": "La misericordia con las criaturas y la bondad hacia ellas"
+      }
+    },
+    {
+      "id": "islam-0060",
+      "number": 60,
+      "status": "published",
+      "titles": {
+        "ar": "كظم الغيظ والعفو عن الناس",
+        "es": "Reprimir la ira y perdonar a la gente"
+      }
+    },
+    {
+      "id": "islam-0061",
+      "number": 61,
+      "status": "published",
+      "titles": {
+        "ar": "الجود والصدقة وإطعام المحتاج",
+        "es": "La generosidad, la limosna y alimentar al necesitado"
+      }
+    },
+    {
+      "id": "islam-0062",
+      "number": 62,
+      "status": "published",
+      "titles": {
+        "ar": "الأمر بالمعروف والنهي عن المنكر والنصيحة",
+        "es": "Ordenar el bien, prohibir lo reprochable y aconsejar"
       }
     }
   ]
