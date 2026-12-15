@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "id": "islam-0081",
+  "windowId": "islam",
+  "number": 81,
+  "status": "published",
+  "titles": {
+    "ar": "الشجاعة الأدبية وقول الحق",
+    "es": "La valentía moral y decir la verdad"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الشجاعة الأدبية قول الحق بعلم وحكمة وأدب وتحمل تبعته من غير مداهنة ولا تهور. نتعرّف على حرمة كتمان الحق وخلطه بالباطل، وآداب النصح والشهادة العادلة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La valentía moral es decir la verdad con conocimiento, sabiduría y cortesía y asumir su consecuencia sin adulación ni temeridad. Conocemos la prohibición de ocultar la verdad y mezclarla con la falsedad, y las normas del consejo y el testimonio justo."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الشجاعة الأدبية هي أن يقول المسلم الحق ويشهد به وينصح به في موضعه، من غير خوف يمنعه من أداء الواجب ولا تهور يجعله يجرح الناس بلا علم ولا حكمة. فليس كل صوت مرتفع شجاعة، ولا كل سكوت جبنًا، بل الشجاعة أن يُقال الحق بدليله وفي وقته وبأسلوبه اللائق، ويُتحمل ما قد يترتب عليه من لوم أو خسارة. وقد نهى الله عن لبس الحق بالباطل وكتمان الحق مع العلم به، فجعل الأمانة العلمية جزءًا من أمانة الدين. وفي هذا الدرس نتعرف على ضوابط قول الحق، والفرق بين الجرأة المهذبة والوقاحة، وكيف يشهد المسلم بالعدل في بيته وعمله ومجتمعه بلا مداهنة ولا ظلم."
+        },
+        {
+          "t": "h2",
+          "x": "لا تلبسوا الحق بالباطل"
+        },
+        {
+          "t": "p",
+          "x": "لبس الحق بالباطل أن يُقدّم الكلام في صورة مختلطة تجعل الباطل يبدو حقًا والحق يبدو باطلًا، إما بكتمان جزء من الحقيقة، أو بإضافة مبالغات، أو بتقديم الخصم بصورة مشوهة. وكتمان الحق مع العلم به خيانة أعظم حين يكون الشاهد أو العالم أو المسؤول يعرف الحقيقة ويختار الصمت حبًا في المنصب أو خوفًا من الناس. فالمسلم الأمين لا يشتري رضا الناس بسخط الله، ولا يبيع شهادته بمال أو منصب أو عاطفة قرابة. بل يقول ما علمه الله، ينسب القول إلى مصدره، ويفرّق بين اليقين والظن، ويعتذر إذا أخطأ. فبهذه الأمانة يحفظ الحق في المجتمع، ويمنع أن يتحول الشهود إلى شهود زور يضللون القاضي والجماعة."
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَلْبِسُوا۟ ٱلْحَقَّ بِٱلْبَٰطِلِ وَتَكْتُمُوا۟ ٱلْحَقَّ وَأَنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 42"
+        },
+        {
+          "t": "p",
+          "x": "تنهى الآية عن خلط الحق بالباطل وعن كتمان الحق مع العلم به، فتجعل من أمانة المؤمن أن يبين ولا يدلس، وأن يشهد ولا يكتم، وأن ينصح ولا يجامل. فالحق الذي يُكتم في مجلس قد يظلم بريئًا، والحق الذي يُلبس بباطل قد يزين ظالمًا ويشوه مظلومًا. فالمسلم لا يقول: لا أتدخل ما دام الأمر لا يخصني، إذا كان سكوته يضيع حقًا أو يثبت باطلًا. بل يتدخل بقدر علمه ومسؤوليته وبأسلوب يحفظ الحقوق والكرامات. فالشجاعة الأدبية ليست أن ترفع صوتك في كل مجلس، بل أن تقول كلمة الحق في موضعها ولو كان ثمنها أن تُنقد أو تُهجر أو تُحرم منفعة. فمن باع الحق بسلامته الاجتماعية خسر دينه، ومن قال الحق بثباته وحكمته ربح وجه الله واطمأن قلبه."
+        },
+        {
+          "t": "h2",
+          "x": "الجرأة المهذبة والوقاحة"
+        },
+        {
+          "t": "p",
+          "x": "الفرق بين الجرأة والوقاحة عظيم: الجرأة تقول الحق بعلم وحكمة وأدب، والوقاحة تقوله بجهل وغرور وجرح للناس. فمن نصح أخاه أمام الناس ليظهر شجاعته فقد أساء الأدب وإن كان كلامه صادقًا في أصله. ومن سكت عن منكر ظاهر وهو قادر على إنكاره بحكمة فقد فرّط في واجبه وإن زعم أنه لا يحب المشاكل. والصواب أن يُنصح المخطئ في السر ما أمكن، وأن يُتكلم في العلن إذا كان الضرر عامًا أو احتاج الحق إلى بيان، وأن تُستخدم الكلمات التي تفتح القلوب لا التي تغلقها. فالشجاعة الأدبية تجمع بين صدق المضمون وحسن الأسلوب، وبين ثبات الموقف ولين العبارة. فمن جمعهما كان كلامه نافعًا، ومن فقد أحدهما أضر أكثر مما نفع."
+        },
+        {
+          "t": "list",
+          "items": [
+            "قول الحق بعلم ودليل وفي وقته المناسب.",
+            "النصح في السر ما أمكن وترك التشهير بالناس.",
+            "عدم خلط الحق بالباطل ولا كتمانه مع العلم به.",
+            "الشهادة العادلة ولو كانت على النفس أو القريب.",
+            "تحمل تبعة الحق بصبر من غير تهور ولا إيذاء."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "ومن مواضع الشجاعة الأدبية أن يشهد الإنسان بالحق في خصومة بين قريبين، فلا يميل لابنه على ابن أخيه، ولا لصديقه على جاره، ولا لصاحب مال على فقير، لأن الشهادة أمانة لا مجاملة. ومنها أن يقول للمدير أو الزوج أو الأب كلمة الحق برفق إذا أخطأ، فلا يخاف أن يغضب صاحب سلطان فيسكت عن ظلم. ومنها أن يرد الشائعة عن مسلم بريء إذا علم كذبها، فيحمي عرضه ولو كان الرد يحرجه أمام مجلسه. فالشجاعة ليست بطولة في المواقف الكبيرة فقط، بل في الكلمات الصغيرة التي تحفظ الحق كل يوم. فمن تعود أن يقول الحق في الصغير سهل عليه أن يقوله في الكبير، ومن تعود الكتمان في الصغير وجد لسانه مقيدًا عند الحاجة العظمى."
+        },
+        {
+          "t": "p",
+          "x": "ويجب أن يتحقق قائل الحق من علمه قبل أن يتكلم، فإن الكلام بلا علم قد يكون ظلمًا مقنعًا بالشجاعة. فقبل أن تتهم إنسانًا أو تدّعي فسادًا، اجمع البينة، واسمع الطرف الآخر، واسأل أهل الاختصاص، وفرّق بين ما رأيته بنفسك وما سمعته من غيرك. فإن كان الأمر يحتاج إلى سلطة فليُبلغ إلى الجهة المختصة بالدليل من غير نشر في الناس. وإن كان نصيحة شخصية فليكن الدليل واضحًا والنية خالصة والوقت مناسبًا. فبهذا التثبت تكون الشجاعة قوة للعدل لا أداة للظلم. أما من يتكلم بكل ما يخطر بباله باسم الشجاعة فقد جمع بين الجهل والوقاحة، وعرّض نفسه وأهله لخصومات لا تنتهي."
+        },
+        {
+          "t": "h2",
+          "x": "ثمن الحق وثمار الثبات"
+        },
+        {
+          "t": "p",
+          "x": "للحق ثمن قد يكون فقد منصب أو خسارة مال أو هجر صديق أو سخرية مجلس، ومن دخل طريق الحق وهو يظن أنه بلا ثمن فسرعان ما يتراجع عند أول امتحان. فالمؤمن الشجاع يوطّن نفسه على أن رضا الله مقدم على رضا الناس، وأن الخسارة في الدنيا لأجل المبدأ أهون من خسارة الآخرة لأجل هوى عابر. فإذا أدى الشهادة العادلة غضب عليه قريب، أو قال كلمة الحق فخسر صفقة، صبر واحتسب الأجر عند الله. فبهذا الصبر يتعلم قلبه أن العز الحقيقي في طاعة الله لا في قبول الناس. أما الذي يتردد حتى يرى أين تميل مصلحته ثم يقول الحق بعدها، فكلامه ليس شجاعة بل حسابات خسيسة. فالشجاعة الصادقة تُعرف حين يكون الكلام مكلفًا لا حين يكون مجانيًا ومربحًا."
+        },
+        {
+          "t": "p",
+          "x": "وفي ختام الدرس، تذكّر أن الشجاعة الأدبية أمانة تنطق بالحق حيث يجب، وتسكت حيث يكون الكلام فتنة بلا علم ولا مصلحة. فلا تلبس الحق بالباطل لتجامل الناس، ولا تكتمه لتسلم من لومهم، بل قله بعلم ورفق وثبات. فبذلك تكون شاهدًا لله في أهلك وعملك ومجتمعك، وتحفظ حقوق الناس من الضياع. فاللهم ارزقنا شجاعة أدبية تقول الحق عند الحاجة، وقلوبًا لا تخاف فيك لومة لائم، وألسنة صادقة لا تلبس الحق بالباطل ولا تكتمه مع العلم به."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La valentía moral es que el musulmán diga la verdad, testifique por ella y aconseje con ella en su lugar, sin miedo que le impida cumplir el deber ni temeridad que lo haga herir a la gente sin conocimiento ni sabiduría. No toda voz elevada es valentía, ni todo silencio cobardía, sino que la valentía es decir la verdad con su prueba, en su tiempo y con su estilo adecuado, y soportar lo que puede seguir de reprensión o pérdida. Alá prohibió mezclar la verdad con la falsedad y ocultar la verdad sabiéndola, e hizo de la fidelidad al conocimiento parte de la fidelidad de la religión. En esta lección conocemos las reglas de decir la verdad, la diferencia entre la audacia educada y la insolencia, y cómo el musulmán testifica con justicia en su casa, su trabajo y su sociedad sin adulación ni opresión."
+        },
+        {
+          "t": "h2",
+          "x": "No mezcléis la verdad con la falsedad"
+        },
+        {
+          "t": "p",
+          "x": "Mezclar la verdad con la falsedad es presentar la palabra en una forma mezclada que hace parecer la falsedad verdad y la verdad falsedad, ya sea ocultando parte de la verdad, añadiendo exageraciones o presentando al adversario en una imagen deformada. Ocultar la verdad sabiéndola es una traición mayor cuando el testigo, el sabio o el responsable conoce la verdad y elige el silencio por amor al cargo o temor a la gente. El musulmán fiel no compra el agrado de la gente con el disgusto de Alá, ni vende su testimonio por dinero, cargo o afecto de parentesco. Al contrario, dice lo que Alá le enseñó, atribuye la palabra a su fuente, distingue entre certeza y sospecha, y se disculpa si se equivoca. Con esta fidelidad guarda la verdad en la sociedad e impide que los testigos se vuelvan testigos falsos que extravíen al juez y al grupo."
+        },
+        {
+          "t": "q",
+          "x": "Y no cubráis la verdad con falsedad, ni ocultéis la verdad a sabiendas;",
+          "ref": "Corán 2:42"
+        },
+        {
+          "t": "p",
+          "x": "La aleya prohíbe mezclar la verdad con la falsedad y ocultar la verdad sabiéndola, y hace de la fidelidad del creyente que aclare y no engañe, testifique y no oculte, aconseje y no adulé. La verdad ocultada en una reunión puede oprimir a un inocente, y la verdad mezclada con falsedad puede embellecer a un opresor y deformar a un oprimido. El musulmán no dice: no intervengo mientras el asunto no me concierna, si su silencio pierde un derecho o afirma una falsedad. Al contrario, interviene según su conocimiento y su responsabilidad y con un estilo que guarda los derechos y las dignidades. La valentía moral no es levantar la voz en cada reunión, sino decir la palabra de verdad en su lugar aunque su precio sea ser criticado, abandonado o privado de un beneficio. Quien vende la verdad por su seguridad social pierde su religión, y quien dice la verdad con firmeza y sabiduría gana el rostro de Alá y su corazón se tranquiliza."
+        },
+        {
+          "t": "h2",
+          "x": "La audacia educada y la insolencia"
+        },
+        {
+          "t": "p",
+          "x": "La diferencia entre la audacia y la insolencia es inmensa: la audacia dice la verdad con conocimiento, sabiduría y cortesía, y la insolencia la dice con ignorancia, vanidad y herir a la gente. Quien aconseja a su hermano ante la gente para mostrar su valentía falta a la cortesía aunque su palabra sea sincera en su origen. Y quien calla ante un mal manifiesto pudiendo reprocharlo con sabiduría descuida su obligación aunque afirme que no le gustan los problemas. Lo correcto es aconsejar al que yerra en secreto en lo posible, y hablar en público si el daño es general o la verdad necesita aclaración, y usar palabras que abran los corazones y no que los cierren. La valentía moral une sinceridad del contenido con belleza del estilo, y firmeza de la postura con suavidad de la expresión. Quien las une hace su palabra útil, y quien pierde una de las dos daña más de lo que beneficia."
+        },
+        {
+          "t": "list",
+          "items": [
+            "Decir la verdad con conocimiento, prueba y en su tiempo adecuado.",
+            "Aconsejar en secreto en lo posible y dejar de difamar a la gente.",
+            "No mezclar la verdad con la falsedad ni ocultarla sabiéndola.",
+            "Testimoniar con justicia aunque sea contra uno mismo o un pariente.",
+            "Asumir la consecuencia de la verdad con paciencia sin temeridad ni daño."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Entre los lugares de la valentía moral está que el ser humano testifique la verdad en una disputa entre parientes: no se inclina por su hijo sobre el hijo de su hermano, ni por su amigo sobre su vecino, ni por el rico sobre el pobre, porque el testimonio es una confianza y no una adulación. De ellos es decir al director, al esposo o al padre la palabra de verdad con suavidad si se equivoca, sin temer enfadar a un dueño de autoridad y callar ante una opresión. De ellos es rechazar el rumor sobre un musulmán inocente si sabe su falsedad, protegiendo su honor aunque la respuesta lo avergüence ante su reunión. La valentía no es solo heroísmo en las situaciones grandes, sino en las palabras pequeñas que guardan la verdad cada día. Quien se acostumbra a decir la verdad en lo pequeño le es fácil decirla en lo grande, y quien se acostumbra a ocultarla en lo pequeño halla su lengua atada en la necesidad mayor."
+        },
+        {
+          "t": "p",
+          "x": "Conviene que quien dice la verdad se asegure de su conocimiento antes de hablar, porque hablar sin conocimiento puede ser una opresión disfrazada de valentía. Antes de acusar a una persona o afirmar una corrupción, reúne la prueba, oye a la otra parte, pregunta a la gente de la especialidad, y distingue entre lo que viste por ti mismo y lo que oíste de otro. Si el asunto necesita autoridad, que se denuncie a la parte competente con la prueba sin difundirlo entre la gente. Y si es un consejo personal, que la prueba sea clara, la intención pura y el tiempo adecuado. Con esta comprobación la valentía es una fuerza para la justicia y no una herramienta para la opresión. En cambio, quien habla de todo lo que se le ocurre en nombre de la valentía une ignorancia e insolencia, y expone a sí mismo y a su familia a disputas sin fin."
+        },
+        {
+          "t": "h2",
+          "x": "Precio de la verdad y frutos de la firmeza"
+        },
+        {
+          "t": "p",
+          "x": "La verdad tiene un precio que puede ser perder un cargo, dinero, un amigo o ser objeto de burla en una reunión, y quien entra en el camino de la verdad creyendo que no tiene precio pronto retrocede en la primera prueba. El creyente valiente se prepara a que el agrado de Alá preceda al agrado de la gente, y que la pérdida en este mundo por un principio es más fácil que la pérdida del más allá por un capricho pasajero. Si testifica justamente y un pariente se enfada con él, o dice la palabra de verdad y pierde un negocio, tiene paciencia y cuenta la recompensa ante Alá. Con esta paciencia su corazón aprende que la verdadera honra está en obedecer a Alá y no en ser aceptado por la gente. En cambio, quien duda hasta ver adónde se inclina su interés y luego dice la verdad no es valentía sino cálculos miserables. La valentía sincera se conoce cuando la palabra cuesta, y no cuando es gratuita y lucrativa."
+        },
+        {
+          "t": "p",
+          "x": "Para concluir, recuerda que la valentía moral es una confianza que pronuncia la verdad donde debe, y calla donde la palabra sería discordia sin conocimiento ni interés. No mezcles la verdad con la falsedad para adular a la gente, ni la ocultes para salvarte de su reproche, sino dila con conocimiento, suavidad y firmeza. Así serás testigo por Alá en tu familia, tu trabajo y tu sociedad, y guardarás los derechos de la gente de perderse. Alá, concédenos una valentía moral que diga la verdad cuando haga falta, corazones que en Ti no teman la reprimenda de ningún censurador, y lenguas sinceras que no mezclen la verdad con la falsedad ni la oculten sabiéndola."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قل الحق بعلم ورفق وفي وقته، ولا تلبسه بالباطل ولا تكتمه مع العلم به، واشهد بالعدل ولو كان على نفسك أو قريبك."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Di la verdad con conocimiento, suavidad y en su tiempo, no la mezcles con la falsedad ni la ocultes sabiéndola, y testifica con justicia aunque sea contra ti mismo o tu pariente."
+        }
+      ]
+    }
+  }
+}

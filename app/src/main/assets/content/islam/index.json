@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "islam",
-  "count": 77,
+  "count": 82,
   "lessons": [
     {
       "id": "islam-0001",
@@ -694,6 +694,51 @@
       "titles": {
         "ar": "الثبات والاستقامة عند الفتن",
         "es": "La firmeza y la rectitud ante las tentaciones"
+      }
+    },
+    {
+      "id": "islam-0078",
+      "number": 78,
+      "status": "published",
+      "titles": {
+        "ar": "أخلاق المسلم في العالم الرقمي",
+        "es": "La moral del musulmán en el mundo digital"
+      }
+    },
+    {
+      "id": "islam-0079",
+      "number": 79,
+      "status": "published",
+      "titles": {
+        "ar": "حفظ الخصوصية وأمانة المعلومات والسر",
+        "es": "Guardar la privacidad y la fidelidad de la información y el secreto"
+      }
+    },
+    {
+      "id": "islam-0080",
+      "number": 80,
+      "status": "published",
+      "titles": {
+        "ar": "القناعة وترك التكاثر والطمع",
+        "es": "La conformidad y dejar la rivalidad en abundancia y la codicia"
+      }
+    },
+    {
+      "id": "islam-0081",
+      "number": 81,
+      "status": "published",
+      "titles": {
+        "ar": "الشجاعة الأدبية وقول الحق",
+        "es": "La valentía moral y decir la verdad"
+      }
+    },
+    {
+      "id": "islam-0082",
+      "number": 82,
+      "status": "published",
+      "titles": {
+        "ar": "التوازن النفسي والسكينة الداخلية",
+        "es": "El equilibrio psicológico y la tranquilidad interior"
       }
     }
   ]

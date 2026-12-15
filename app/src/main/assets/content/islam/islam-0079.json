@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "id": "islam-0079",
+  "windowId": "islam",
+  "number": 79,
+  "status": "published",
+  "titles": {
+    "ar": "حفظ الخصوصية وأمانة المعلومات والسر",
+    "es": "Guardar la privacidad y la fidelidad de la información y el secreto"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "حفظ الخصوصية احترام حق الإنسان في بيته ومعلوماته وأسراره وعدم الاطلاع عليها بلا إذن. نتعرّف على حرمة الاستئذان وأمانة البيانات وحماية الحسابات والستر على الناس."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Guardar la privacidad es respetar el derecho del ser humano en su casa, su información y sus secretos y no verlos sin permiso. Conocemos la inviolabilidad del permiso, la fidelidad de los datos y proteger las cuentas y ocultar a la gente."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "حفظ الخصوصية هو احترام حق الإنسان في أن تبقى بيته وأسراره وصوره ومعلوماته بعيدًا عن فضول الناس وتتبعهم، إلا بإذن واضح أو ضرورة شرعية معتبرة. فكما لا يجوز اقتحام بيت إنسان بلا استئذان، لا يجوز فتح هاتفه أو قراءة رسائله أو نشر صوره الخاصة أو تتبع موقعه بلا رضاه. وقد صارت المعلومات اليوم أمانة ثقيلة: كلمات مرور، وصور عائلية، وبيانات طبية ومالية، وأسرار عمل ومجالس. وفي هذا الدرس نتعرف على حرمة الخصوصية في الإسلام، وضوابط الوصول إلى المعلومات، وآداب حفظ الأسرار في البيت والعمل والعالم الرقمي، وكيف نحمي أنفسنا وأهلنا من انتهاك هذا الحق العظيم."
+        },
+        {
+          "t": "h2",
+          "x": "الاستئذان باب الخصوصية"
+        },
+        {
+          "t": "p",
+          "x": "جعل الإسلام الاستئذان قبل دخول البيوت قانونًا يحفظ سكينة النفوس وستر العورات، فيستأذن الداخل ويسلّم قبل أن يدخل، ولا يدخل بيتًا ليس له بلا إذن أهله. فالبيت ليس مكانًا مفتوحًا لمن أراد النظر، بل حرمة لها صاحب يملك حق الإذن والمنع. ويمتد هذا الأصل إلى الهاتف والحساب والبريد والرسائل الخاصة، فلا صلاحية لصديق ولا قريب في فتحها لمجرد الفضول أو الشك العابر. فمن فتح هاتف أخيه بلا إذن فقد انتهك حرمة ائتمنه الله عليها، ولو لم يجد فيها شيئًا يخجل منه. أما من طلب إذنًا صريحًا قبل الاطلاع على معلومة يحتاجها لعمل أو عون فقد سلك طريق الأمانة وحفظ حق صاحبها."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَدْخُلُوا۟ بُيُوتًا غَيْرَ بُيُوتِكُمْ حَتَّىٰ تَسْتَأْنِسُوا۟ وَتُسَلِّمُوا۟ عَلَىٰٓ أَهْلِهَا ۚ ذَٰلِكُمْ خَيْرٌۭ لَّكُمْ لَعَلَّكُمْ تَذَكَّرُونَ",
+          "ref": "النور: 27"
+        },
+        {
+          "t": "p",
+          "x": "تأمر الآية المؤمنين ألا يدخلوا بيوتًا ليست بيوتهم حتى يستأنسوا ويسلموا على أهلها، وتختم بأن ذلك خير لهم لعلهم يتذكرون حقوق بعضهم بعضًا. فالاستئناس طلب الإذن بطمأنينة، والسلام إعلان نية طيبة لا اقتحام خفي. فالخصوصية هنا ليست انعزالًا عن الناس، بل أدب يحفظ الود ويمنع سوء الظن. فمن استأذن دخل بوجه محبوب، ومن اقتحم دخل موضع ريبة وإن كان مقصده سليمًا. فهذا الأصل العظيم يعلّمنا أن كل دخول إلى بيت أو حساب أو ملف يحتاج إلى إذن من صاحبه بحسب نوع المعلومة وخطورتها. وبهذا تظل العلاقات قائمة على الثقة، ويبقى للناس على بعضهم حق الستر الذي أمر الله بحفظه."
+        },
+        {
+          "t": "h2",
+          "x": "الأسرار والبيانات أمانة"
+        },
+        {
+          "t": "p",
+          "x": "من أمانة المعلومات أن لا تُنشر صورة إنسان أو رسالة خاصة أو معلومة طبية أو مالية وصلت إليك بثقة إلا بإذنه الصريح، وأن لا تُستخدم ضده في خصومة أو سخرية أو ابتزاز. فكثير من الناس يمزح بإرسال لقطة شاشة لمحادثة خاصة، ويظن أن الأمر هين، وهو عند الله خيانة أمانة وفضح لستر مسلم. ومنها حفظ كلمات المرور وعدم مشاركتها، وحماية الحسابات من الاختراق، وعدم فتح روابط مشبوهة قد تسرق بيانات الآخرين. ومنها مراجعة من تشاركهم الصور والمواقع في برامج التواصل، وضبط إعدادات الخصوصية بحسب الحاجة. فالمسلم الأمين لا يكون سببًا في تسرب بيانات أهله أو زملائه أو عملائه بتهاونه في حفظها. فالتهاون في الأمانة الرقمية يفضي إلى خسائر مادية ومعنوية قد لا تُجبر بعد انتشارها."
+        },
+        {
+          "t": "list",
+          "items": [
+            "عدم دخول بيت أو حساب أو هاتف بلا إذن صريح.",
+            "حفظ الأسرار والرسائل والصور الخاصة وعدم نشرها.",
+            "حماية كلمات المرور ومراجعة إعدادات الخصوصية.",
+            "عدم تتبع عورات الناس وأخبارهم الخاصة بلا حق.",
+            "رد المعلومات المسربة والاعتذار إذا وقع خطأ."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "ويجب أن يفرّق المسلم بين الخصوصية المشروعة والكتمان الذي يخفي ضررًا عامًا أو جريمة يجب التبليغ عنها. فمن علم أن إنسانًا يخطط لأذى الناس أو يفسد في الأرض وجب عليه التبليغ إلى الجهات المختصة بما ثبت عنده بالدليل، لا نشر الاتهام في المجالس. ومن علم بفساد في عمله يضر بالناس فليسأل أهل العلم والاختصاص عن طريق النصح والتبليغ الصحيح، ولا يكتم بحجة أن المعلومة خاصة يقصد بها حماية نفسه. فالخصوصية تحمي الأسرار المشروعة لا الجرائم الظاهرة. كما يجوز للولي أن يتابع ولده القاصر بقدر لحمايته من خطر محقق، من غير تفتيش مهين بلا سبب ولا إعلان لما وجده أمام الناس. فالمتابعة الأبوية الحكيمة تحفظ الابن وتصون كرامته في آن واحد."
+        },
+        {
+          "t": "p",
+          "x": "ومن صور حفظ الخصوصية في البيت أن لا يفشي أحد الزوجين أسرار فراشه وبيته للناس، وأن لا يقرأ أحدهما هاتف الآخر بلا إذن بحجة الغيرة، وأن لا ينقل الأولاد ما يسمعونه في مجالس الأسرة إلى أصحابهم. فالثقة الزوجية لا تُبنى بالتجسس، بل بالصدق المتبادل والوضوح والحوار عند الاشتباه. ومن صورها في العمل أن لا يطّلع الموظف على ملفات زملائه الخاصة، ولا ينشر معلومة عميل أو مريض وصلته بحكم وظيفته. فالمهن التي تتعامل مع أسرار الناس كالطب والمحاماة والتعليم والخدمات تقتضي أمانة مضاعفة، لأن الناس لا يبوحون بأسرارهم إلا وهم مطمئنون إلى كتمانها. فمن خان السر المهني خان دينه ومهنته معًا، ولو ربح من خيانته مالًا أو شهرة."
+        },
+        {
+          "t": "h2",
+          "x": "الستر على الناس عبادة"
+        },
+        {
+          "t": "p",
+          "x": "من أعظم أبواب الخصوصية أن يستر المسلم عيوب إخوانه فلا يفضح زلتهم في المجالس ولا ينشر صورهم في لحظات ضعفهم. فالإنسان قد يخطئ مرة ويتوب، فإذا فضحته صار ذنبك بعد توبته أثقل من ذنبه الأول. وليس الستر أن نترك المنكر العلني بلا إنكار، بل أن نفرق بين منكر ظاهر يحتاج إلى نصح وحق عام، وبين زلة خاصة لا نفع في نشرها. فالفضيحة لا تصلح القلب، بل تزيد صاحبها عنادًا وتبعده عن التوبة. أما النصيحة في السر برفق فتصلح وتستر معًا. فاجعل لسانك ساترًا لا فاضحًا، وقلبك محبًا للخير للناس لا متتبعًا لعوراتهم. فبهذا الأدب تعيش الأسر في أمان، وتتقوى الثقة بين الأصدقاء والزملاء، ويبقى للمجتمع حياؤه الذي يحفظه من التفسخ."
+        },
+        {
+          "t": "p",
+          "x": "وفي ختام الدرس، راجع عاداتك الرقمية والمنزلية: هل تفتح هاتف غيرك بلا إذن؟ وهل تنشر صورة أو رسالة وصلتك بثقة؟ وهل تحفظ كلمات المرور وتضبط خصوصية حسابات أهلك؟ فبادر بتصحيح ما وجدته منتهكًا، واعتذر لمن آذيت بفضح سره إن وقع منك خطأ. واجعل الاستئذان وحفظ السر عادة ثابتة في بيتك وعملك، حتى يأمنك الناس على ما لا يأمنون عليه أنفسهم. فاللهم ارزقنا سترًا يحفظ به الله عباده بنا، وأمانة تصون بها بيوت الناس وأسرارهم، وقلوبًا لا تتتبع عورات الخلق ولا تنشر ما ائتمنها عليه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Guardar la privacidad es respetar el derecho del ser humano a que su casa, sus secretos, sus imágenes y su información permanezcan lejos de la curiosidad y el espionaje de la gente, salvo con un permiso claro o una necesidad legal reconocida. Así como no es lícito entrar en la casa de una persona sin permiso, no es lícito abrir su teléfono, leer sus mensajes, publicar sus imágenes privadas ni seguir su ubicación sin su consentimiento. La información hoy se ha vuelto una confianza pesada: contraseñas, fotos familiares, datos médicos y financieros, secretos de trabajo y reuniones. En esta lección conocemos la inviolabilidad de la privacidad en el islam, las reglas de acceder a la información, las normas de guardar los secretos en casa, en el trabajo y en el mundo digital, y cómo protegernos a nosotros y a nuestra familia de violar este gran derecho."
+        },
+        {
+          "t": "h2",
+          "x": "Pedir permiso es la puerta de la privacidad"
+        },
+        {
+          "t": "p",
+          "x": "El islam hizo de pedir permiso antes de entrar en las casas una ley que guarda la tranquilidad de las almas y cubre lo íntimo: quien entra pide permiso y saluda antes de entrar, y no entra en una casa que no es suya sin el permiso de su gente. La casa no es un lugar abierto a quien quiera mirar, sino una inviolabilidad cuyo dueño posee el derecho de permitir e impedir. Este fundamento se extiende al teléfono, la cuenta, el correo y los mensajes privados, de modo que ni un amigo ni un pariente tiene facultad de abrirlos por mera curiosidad o sospecha pasajera. Quien abre el teléfono de su hermano sin permiso viola una inviolabilidad que Alá le confió, aunque no halle en él nada de lo que avergonzarse. En cambio, quien pide un permiso explícito antes de ver una información que necesita para un trabajo o una ayuda sigue el camino de la fidelidad y guarda el derecho de su dueño."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! No entréis en caja ajena sin antes haber obtenido permiso y haber saludado a sus moradores. Esto es [obligatorio] por vuestro bien, y para que tengáis presentes [vuestros mutuos derechos].",
+          "ref": "Corán 24:27"
+        },
+        {
+          "t": "p",
+          "x": "La aleya ordena a los creyentes no entrar en casas que no son suyas hasta pedir permiso con tranquilidad y saludar a su gente, y concluye que eso es mejor para ellos para que recuerden los derechos de unos sobre otros. Pedir calma es pedir permiso con tranquilidad, y saludar es anunciar una intención buena y no una irrupción oculta. La privacidad aquí no es aislamiento de la gente, sino una cortesía que guarda el afecto e impide la mala opinión. Quien pide permiso entra con rostro amado, y quien irrumpe entra en un lugar de sospecha aunque su intención sea sana. Este gran fundamento nos enseña que toda entrada a una casa, una cuenta o un archivo necesita el permiso de su dueño según el tipo de información y su gravedad. Con esto las relaciones permanecen fundadas en la confianza, y a la gente le queda unos sobre otros el derecho al ocultamiento que Alá ordenó guardar."
+        },
+        {
+          "t": "h2",
+          "x": "Los secretos y los datos son una confianza"
+        },
+        {
+          "t": "p",
+          "x": "Entre la fidelidad de la información está no publicar la imagen de una persona, un mensaje privado o una información médica o financiera que te llegó en confianza salvo con su permiso explícito, y no usarla contra él en una disputa, burla o chantaje. Mucha gente broméa enviando una captura de pantalla de una conversación privada y cree que el asunto es ligero, cuando ante Alá es una traición a la confianza y una exposición del ocultamiento de un musulmán. De ella es guardar las contraseñas y no compartirlas, proteger las cuentas del pirateo, y no abrir enlaces sospechosos que pueden robar los datos de otros. De ella es revisar con quién compartes fotos y ubicaciones en los programas sociales, y ajustar los ajustes de privacidad según la necesidad. El musulmán fiel no es causa de que se filtren los datos de su familia, sus compañeros o sus clientes por negligencia al guardarlos. La negligencia en la fidelidad digital conduce a pérdidas materiales y morales que quizá no se reparen tras extenderse."
+        },
+        {
+          "t": "list",
+          "items": [
+            "No entrar en una casa, una cuenta o un teléfono sin un permiso explícito.",
+            "Guardar los secretos, los mensajes y las imágenes privadas y no publicarlos.",
+            "Proteger las contraseñas y revisar los ajustes de privacidad.",
+            "No perseguir lo íntimo de la gente ni sus noticias privadas sin derecho.",
+            "Devolver la información filtrada y disculparse si ocurre un error."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Conviene que el musulmán distinga entre la privacidad legítima y el ocultamiento que esconde un daño público o un crimen que debe denunciarse. Quien sabe que una persona planea dañar a la gente o corromper en la tierra debe denunciarlo a las partes competentes con lo que se le probó por la prueba, y no publicar la acusación en las reuniones. Y quien sabe de una corrupción en su trabajo que daña a la gente que pregunte a la gente del conocimiento y la especialidad sobre el camino del consejo y la denuncia correcta, y no oculte alegando que la información es privada queriendo protegerse a sí mismo. La privacidad protege los secretos legítimos y no los crímenes manifiestos. También es lícito que el tutor siga a su hijo menor en la medida de protegerlo de un peligro cierto, sin registro humillante sin causa ni anunciar lo que halló ante la gente. El seguimiento parental sabio guarda al hijo y protege su dignidad a la vez."
+        },
+        {
+          "t": "p",
+          "x": "Entre las formas de guardar la privacidad en casa está que ninguno de los esposos divulgue los secretos de su lecho y su casa a la gente, que ninguno lea el teléfono del otro sin permiso alegando celos, y que los hijos no transmitan a sus amigos lo que oyen en las reuniones familiares. La confianza conyugal no se construye con espionaje, sino con sinceridad mutua, claridad y diálogo ante la duda. Entre sus formas en el trabajo está que el empleado no vea los archivos privados de sus compañeros, ni publique la información de un cliente o enfermo que le llegó por su función. Las profesiones que tratan con los secretos de la gente, como la medicina, la abogacía, la enseñanza y los servicios, exigen una fidelidad doble, porque la gente no confiesa sus secretos sino estando tranquila de su ocultamiento. Quien traiciona el secreto profesional traiciona su religión y su profesión a la vez, aunque gane con su traición dinero o fama."
+        },
+        {
+          "t": "h2",
+          "x": "Ocultar a la gente es una adoración"
+        },
+        {
+          "t": "p",
+          "x": "Una de las mayores puertas de la privacidad es que el musulmán cubra los defectos de sus hermanos sin exponer su desliz en las reuniones ni publicar sus imágenes en momentos de debilidad. El ser humano puede errar una vez y arrepentirse, y si lo expones tu pecado tras su arrepentimiento es más pesado que su primer pecado. Ocultar no significa dejar un mal público sin reprobación, sino distinguir entre un mal manifiesto que necesita consejo y un derecho público, y un desliz privado sin provecho en difundirlo. El escándalo no corrige el corazón, sino que aumenta a su dueño en obstinación y lo aleja del arrepentimiento. En cambio, el consejo en secreto con suavidad corrige y oculta a la vez. Haz de tu lengua una encubridora y no una expositora, y de tu corazón un amante del bien para la gente y no un seguidor de sus intimidades. Con esta cortesía las familias viven seguras, la confianza entre amigos y compañeros se fortalece, y a la sociedad le queda su pudor que la guarda de la descomposición."
+        },
+        {
+          "t": "p",
+          "x": "Para concluir, revisa tus hábitos digitales y domésticos: ¿abres el teléfono de otro sin permiso? ¿Publicas una imagen o mensaje que te llegó en confianza? ¿Guardas las contraseñas y ajustas la privacidad de las cuentas de tu familia? Apresúrate a corregir lo que halles violado, y discúlpate con quien dañaste exponiendo su secreto si de ti ocurrió un error. Haz de pedir permiso y guardar el secreto un hábito fijo en tu casa y tu trabajo, para que la gente se sienta segura contigo en lo que no se siente segura ni consigo misma. Alá, concédenos un ocultamiento con el que Alá guarde a Sus siervos por medio de nosotros, una fidelidad con la que protejamos las casas y los secretos de la gente, y corazones que no persigan lo íntimo de las criaturas ni difundan lo que se les confió."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "لا تدخل بيتًا أو حسابًا بلا إذن، واحفظ الأسرار والصور الخاصة، واحمِ كلمات المرور، واستر على الناس كما تحب أن تُستر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "No entres en una casa o una cuenta sin permiso, guarda los secretos y las imágenes privadas, protege las contraseñas y oculta a la gente como amas que te oculten a ti."
+        }
+      ]
+    }
+  }
+}
