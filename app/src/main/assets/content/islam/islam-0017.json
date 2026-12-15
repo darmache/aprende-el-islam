@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "id": "islam-0017",
+  "windowId": "islam",
+  "number": 17,
+  "status": "published",
+  "titles": {
+    "ar": "الإيمان بالرسل والأنبياء",
+    "es": "Creer en los mensajeros y profetas"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الإيمان بالرسل والأنبياء أصل من أصول الإيمان، وفي هذا الدرس نتعرّف على مقامهم وما يجمعهم وما يميز آخرهم محمد ﷺ."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Creer en los mensajeros y profetas es un fundamento de la fe; en esta lección conocemos su rango, lo que los une y la particularidad del último, Muhammad ﷺ."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الإيمان بالرسل والأنبياء ركن من أركان الإيمان: نؤمن بأن الله بعث رسلًا إلى كل أمة يدعونها إلى عبادته وحده. والرسل بشر يوحى إليهم، لا آلهة يُعبدون، وقد كُلّفهم بتبليغ الرسالة لا بخلق الخلق. والإيمان بهم يعلمك أصول الدين، ويمنعك من افتراض أن الله يترك عباده بلا هدى، ويقرّب قلبك من صفات الصدق والصبر والثبات في الدعوة."
+        },
+        {
+          "t": "q",
+          "x": "وَلَقَدْ بَعَثْنَا فِى كُلِّ أُمَّةٍۢ رَّسُولًا أَنِ ٱعْبُدُوا۟ ٱللَّهَ وَٱجْتَنِبُوا۟ ٱلطَّٰغُوتَ ۖ فَمِنْهُم مَّنْ هَدَى ٱللَّهُ وَمِنْهُم مَّنْ حَقَّتْ عَلَيْهِ ٱلضَّلَٰلَةُ ۚ فَسِيرُوا۟ فِى ٱلْأَرْضِ فَٱنظُرُوا۟ كَيْفَ كَانَ عَٰقِبَةُ ٱلْمُكَذِّبِينَ",
+          "ref": "النحل: 36"
+        },
+        {
+          "t": "p",
+          "x": "في هذه الآية يخبر الله أنه بعث في كل أمة رسولاً يدعو إلى عبادة الله وحده واجتناب الطاغوت. فانظر إلى اتساع الرسالة: كل أمة وُجد لها داعٍ من عند الله. والغاية واحدة في كل رسالة: العبادة لله وحده. و«الطاغوت» يعني كل ما يُعبد من دونه أو يُحكم به من هوى. وبهذا تعلم أن الأنبياء كلهم جاؤوا بشيء واحد، وأن الخلاف بينهم إنما هو في التفاصيل والشرائع."
+        },
+        {
+          "t": "h2",
+          "x": "من هم الرسل؟"
+        },
+        {
+          "t": "p",
+          "x": "أولهم آدم، وآخرهم محمد ﷺ، ودُعي في القرآن بأسماء عديدة: نوح وإبراهيم وإسماعيل وإسحاق ويعقوب ويوسف وأيوب وهود وصالح وزكريا ويحيى وعيسى لوط وإسحاق وغيرهم. والإسلام لا يفرق بين نبى وآخر، بل يؤمن بهم جميعاً ويصدّقهم. ومن أنكر رسولاً واحداً ممن ذكرهم القرآن فقد كفر بما أنزل الله."
+        },
+        {
+          "t": "h2",
+          "x": "ما يجمع الرسل؟"
+        },
+        {
+          "t": "list",
+          "items": [
+            "التوحيد: كلهم دعوا إلى عبادة الله وحده.",
+            "الصدق: كلهم صدّقوا ما أوحى الله إليهم.",
+            "الصبر: كلهم صبروا على أذى قومهم.",
+            "الإخلاص: كلهم خلصوا نيتهم لله.",
+            "التبليغ: كلهم بلّغوا الرسالة كاملة."
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "خاتم الأنبياء محمد ﷺ"
+        },
+        {
+          "t": "p",
+          "x": "محمد ﷺ خاتم الأنبياء والرسل، وبه خُتمت الرسالة، وبشّره به من قبلك. وشرعه شريعة جامعة، وحكمه حكم عام لكل الأمة والزمان. ولهذا لا يصح بعد محمداً ﷺ نبى ولا شريعة جديدة، بل المسلمون يتبعونه في عبادتهم وأخلاقهم ومعاملاتهم. ومن أحبه حقاً سار على هديه، وجعل قدوته في كل أمر، وآمن بما أخبر به من الغيب."
+        },
+        {
+          "t": "h2",
+          "x": "أخطاء شائعة في الإيمان بالرسل"
+        },
+        {
+          "t": "list",
+          "items": [
+            "إلزام الأمة بشريعة موسى أو عيسى بعد مبعث محمداً ﷺ.",
+            "تكفير من سبق من الأنبياء أو من أتباعهم بغير حجة.",
+            "التساهل في ذنب أو عيب يُنسب إلى نبى من الأنبياء.",
+            "الاعتقاد أن الأنبياء معصومون في كل شيء كالملائكة.",
+            "التشكيك في نبوة بعضهم لاختلاف تفاصيل قصصهم."
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "وظيفة الأنبياء في حياة الأمم"
+        },
+        {
+          "t": "p",
+          "x": "الأنبياء لم يُبعثوا ليخلقوا الخلق، بل ليدلوا الناس على خالقهم. فهم بشر يوحى إليهم، يأكلون الطعام ويمشون في الأسواق، مع أنهم كُلّفوا بتبليغ أعظم رسالة. وبهذا يعرف المسلم أن النبوة فضل يختاره الله لمن يشاء من عباده، وأنهم لا يملكون الضر والنفع، وأنهم لا يُعبدون ولا يُتوسل بهم. وهم أمانة في الرسالة، وأمانة في الاقتداء بهم."
+        },
+        {
+          "t": "p",
+          "x": "ومن وظائفهم أن يحيوا الأمة بعد موتها: فكثير من الأمم باتوا في الظلال فأرسل الله إليهم رسلاً فنادواهم فآمنوا. وبهذا لا يخلو زمان من داعٍ من عند الله: إما نبي مبعوث، أو أمة تدعو إلى الخير، أو حجة قامة. فاسأل نفسك: ماذا فعلت في زمانك؟ هل أصبحت داعية لمن حولك؟"
+        },
+        {
+          "t": "h2",
+          "x": "الأنبياء أولو العزم"
+        },
+        {
+          "t": "list",
+          "items": [
+            "نوح عليه السلام: الصبر مع قومه ألف سنة إلا خمسين.",
+            "إبراهيم عليه السلام: التوحيد والهجرة في سبيل الله.",
+            "موسى عليه السلام: المناقشة مع فرعون والصبر على أمه.",
+            "عيسى عليه السلام: البشارة والرحمة والمعجزات بإذن الله.",
+            "محمد ﷺ: الخاتمة الجامعة للشرائع والأخلاق."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "أولو العزم هم أعظم الأنبياء حملاً للرسالة، وقاسوا في سبيلها ما لا يُقاس. ومن تأمل في قصصهم وجد فيها الصبر والعزم والثقة بالله. وقصصهم ليست للتسلية، بل فيها العبرة: فكيف صبر نوح على أذى قومه؟ وكيف ثبت إبراهيم على الحريق؟ وكيف عامل موسى فرعون بلطف قبل أن يصرخ؟ وبهذا تتعلم أن الرسالة تحتاج صبراً وحكمة."
+        },
+        {
+          "t": "h2",
+          "x": "الإسلام لا يفرق بين الأنبياء"
+        },
+        {
+          "t": "p",
+          "x": "المسلم لا يؤمن بنبى دون آخر: يؤمن بآدم وإبراهيم وإسماعيل وإسحاق ويعقوب ويوسف وأيوب وهود وصالح وزكريا ويحيى وعيسى ومحمد عليهم السلام جميعاً. ولا يصح أن يُكفر نبى لاختلاف تفاصيل قصته، ولا أن يُقدّم نبى على آخر بغير حجة. وكلهم أوصى الله بهم خيراً، ونحن نصدقهم ونحبهم ونتبع هديهم."
+        },
+        {
+          "t": "h2",
+          "x": "أخطاء شائعة في الإيمان بالرسل"
+        },
+        {
+          "t": "list",
+          "items": [
+            "إلزام الأمة بشريعة موسى أو عيسى بعد مبعث محمداً ﷺ.",
+            "تكفير من سبق من الأنبياء أو من أتباعهم بغير حجة.",
+            "التساهل في ذنب أو عيب يُنسب إلى نبى من الأنبياء.",
+            "الاعتقاد أن الأنبياء معصومون في كل شيء كالملائكة.",
+            "التشكيك في نبوة بعضهم لاختلاف تفاصيل قصصهم."
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "ماذا تفعل بسيرتهم؟"
+        },
+        {
+          "t": "p",
+          "x": "اقرأ سير الأنبياء وتأمل: فيها من الحكمة ما لا تجده في الكتب الأخرى. وتعلم منها الصبر عند الابتلاء، والثقة بالله عند العجز، والرحمة بالضعفاء، والثبات على الحق عند الخوف. وبهذا تصير سيرتهم قدوة لك في حياتك اليومية: تصبر كما صبروا، وترحم كما رحموا، وتدعو كما دعوا."
+        },
+        {
+          "t": "p",
+          "x": "الإيمان بالرسل يصنع في قلبك أملًا وثقة: تعلم أن الله لم يترك عباده منذ آلاف السنين، وأنه أرسل إليهم الدعاة الصادقين. وستجد في سيرتهم عبرة: قومهم كذبوهم فحل بهم ما كذبوا، وقومهم صدّقوهم فنالوا الخير كله. فاقرأ سيرهم وتأمل، واستخلص الدروس، واعلم أنك تسير على خطى هؤلاء الصادقين إن سرت على هدي رسولك ﷺ."
+        },
+        {
+          "t": "p",
+          "x": "وأكثر من الصلاة على النبي ﷺ فهي من أجل القربات. وحبه حق: أن تتبع هديه، وتحب أهله وأصحابه، وتدعو لهم بالخير. وبهذا تكون على محبته بلسانك ويدك وقلبك، لا بلسانك فقط. ومن سار على هديه وصلى عليه ودعا له كان من المحبين حقًا، ونال شفاعته يوم القيامة بإذن الله. ولا يكفي أن تقول «أحبه» بل أن تقول وتفعل: فتترك ما نهى عنه، وتتبع ما أمر به، وتدعو إلى ما بعث به. فالمحبة حكم، والحكم طاعة."
+        },
+        {
+          "t": "p",
+          "x": "واعلم أن الإيمان بالرسل يدفعك إلى تحببهم: فكلما قرأت سيرة نبى استشعرت قربه منك، وبقيت في قلبك حلاوة يزيدها ذكرهم. وحبهم يقود إلى حب مقتدهم: تصبر كما صبروا، وتتقن عملك كما أتقنوا، وتدعو كما دعوا. وبهذا تصير سيرتهم حاضرة في حياتك لا في الكتب المغلقة."
+        },
+        {
+          "t": "p",
+          "x": "الإيمان بالرسل يصنع في قلبك أملًا وثقة: تعلم أن الله لم يترك عباده منذ آلاف السنين، وأنه أرسل إليهم الدعاة الصادقين. وستجد في سيرتهم عبرة: قومهم كذبوهم فحل بهم ما كذبوا، وقومهم صدّقوهم فنالوا الخير كله. فاقرأ سيرهم وتأمل، واستخلص الدروس، واعلم أنك تسير على خطى هؤلاء الصادقين إن سرت على هدي رسولك ﷺ."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Creer en los mensajeros y profetas es un artículo de la fe: creemos que Alá envió mensajeros a cada comunidad llamándolos a adorarlo solo. Los mensajeros son humanos a los que se reveló, no dioses que se adoran, y se les encomendó transmitir el mensaje, no crear la creación. Esta fe te enseña los fundamentos de la religión, te impide suponer que Alá dejó a Sus siervos sin guía y acerca a tu corazón las cualidades de la verdad, la paciencia y el valor."
+        },
+        {
+          "t": "q",
+          "x": "Y en verdad, hemos suscitado en el seno de cada comunidad a un profeta [portador de este mensaje:] “¡Adorad a Dios, y apartaos de los poderes del mal!”Y entre esas [generaciones pasadas] hubo gente a la que Dios otorgó Su guía, mientras que hubo [muchos] entre ellos que inevitablemente cayeron en el extravío: ¡id, pues, por la tierra y contemplad cómo acabaron los que desmintieron la verdad!",
+          "ref": "Corán 16:36"
+        },
+        {
+          "t": "p",
+          "x": "En esta aleya Alá informa de que suscitó en cada comunidad un mensajero que llamaba a adorar solo a Alá y a evitar al ídolo. Mira la amplitud del mensaje: cada comunidad tuvo un llamador de parte de Alá. El fin es el mismo en cada mensaje: la adoración solo de Alá. «El ídolo» significa todo lo que se adora en lugar de Él o se juzga con el capricho. Así sabes que los profetas vinieron todos con una sola cosa, y que la diferencia entre ellos está en los detalles y las legislaciones."
+        },
+        {
+          "t": "h2",
+          "x": "¿Quiénes son los mensajeros?"
+        },
+        {
+          "t": "p",
+          "x": "El primero Adán y el último Muhammad ﷺ, y el Corán los llama por muchos nombres: Noé, Abraham, Ismael, Isaac, Jacob, José, Job, Hud, Salomón, Zacarías, Juan, Jesús, Lot y otros. El islam no distingue entre un profeta y otro, sino que cree en todos y los confirma. Quien niegue a un mensajero de los que mencionó el Corán ha descreído en lo que Alá reveló."
+        },
+        {
+          "t": "h2",
+          "x": "Lo que une a los mensajeros"
+        },
+        {
+          "t": "list",
+          "items": [
+            "El tawhid: todos llamaron a adorar solo a Alá.",
+            "La verdad: todos confirmaron lo que Alá les reveló.",
+            "La paciencia: todos soportaron el daño de su pueblo.",
+            "La sinceridad: todos purificaron su intención para Alá.",
+            "La transmisión: todos transmitieron el mensaje completo."
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "El sello de los profetas, Muhammad ﷺ"
+        },
+        {
+          "t": "p",
+          "x": "Muhammad ﷺ es el sello de los profetas y los mensajeros, y con él se selló el mensaje, y los anunciaron antes de él. Su legislación es una legislación completa y su juicio es un juicio general para toda la comunidad y todo tiempo. Por eso no es válido después de Muhammad ﷺ un profeta ni una legislación nueva, sino que los musulmanes le siguen en su adoración, su moral y su trato. Quien lo ama de verdad sigue su guía, hace de su ejemplo el modelo en todo asunto y cree en lo que informó de los mundos invisibles."
+        },
+        {
+          "t": "h2",
+          "x": "Errores comunes en la fe en los mensajeros"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Obligar a la comunidad con la legislación de Moisés o Jesús después del envío de Muhammad ﷺ.",
+            "Declarar incrédulos a los anteriores profetas o a sus seguidores sin argumento.",
+            "Ser ligero en un pecado o defecto que se atribuya a un profeta.",
+            "Creer que los profetas son infalibles en todo como los ángeles.",
+            "Dudar de la profecía de alguno por diferencias en los detalles de sus relatos."
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "La función de los profetas en la vida de las naciones"
+        },
+        {
+          "t": "p",
+          "x": "Los profetas no fueron enviados para crear la creación, sino para orientar a la gente a su Creador. Son humanos a los que se les revela, comen caminan por los mercados, y aun así se les encomendó el mensaje más grande. Así sabe el musulmán que la profecía es un favor que Alá elige para quien quiere de Sus siervos, que no poseen daño ni provecho, y que no se adoran ni se les pide intercesión. Son una carga en el mensaje y un modelo a seguir."
+        },
+        {
+          "t": "p",
+          "x": "Y entre sus funciones revivir a la nación tras su muerte: muchas naciones se quedaron en las tinieblas y Alá les envió profetas que les llamaron y creyeron. Así no hay tiempo sin un llamador de parte de Alá: sea un profeta enviado, o una comunidad que llama al bien, o un argumento firme. Pregúntate: ¿qué hiciste en tu tiempo? ¿Te has convertido en un llamador de los que te rodean?"
+        },
+        {
+          "t": "h2",
+          "x": "Los profetas de firme resolución"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Noé, la paz sea con él: paciencia con su pueblo casi mil años menos cincuenta.",
+            "Abraham, la paz sea con él: unicidad y emigración por causa de Alá.",
+            "Moisés, la paz sea con él: discusión con Faraón y paciencia con su madre.",
+            "Jesús, la paz sea con él: buena noticia, misericordia y milagros por permiso de Alá.",
+            "Muhammad ﷺ: el sello que unifica legislaciones y moral."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Los de firme resolución son los más grandes profetas en la carga del mensaje, y soportaron en su camino lo que no se soporta. Quien medita en sus relatos encuentra paciencia, decisión y confianza en Alá. Sus relatos no son para entretener, sino que contienen la lección: ¿cómo soportó Noé el daño de su pueblo? ¿Cómo se mantuvo Abraham en la llama? ¿Cómo trató Moisés a Faraón con amabilidad antes de gritar? Así aprendes que el mensaje necesita paciencia y sabiduría."
+        },
+        {
+          "t": "h2",
+          "x": "El islam no distingue entre los profetas"
+        },
+        {
+          "t": "p",
+          "x": "El musulmán no cree en un profeta sin otro: cree en Adán, Abraham, Ismael, Isaac, Jacob, José, Job, Hud, Salomón, Zacarías, Juan, Jesús y Muhammad, la paz de Alá sea sobre todos ellos. No es válido declarar incrédulo a un profeta por diferencias en los detalles de su relato, ni priorizar a un profeta sobre otro sin argumento. Alá les habló bien de todos ellos, y nosotros los confirmamos, los amamos y seguimos su guía."
+        },
+        {
+          "t": "h2",
+          "x": "Errores comunes en la fe en los mensajeros"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Obligar a la comunidad con la legislación de Moisés o Jesús después del envío de Muhammad ﷺ.",
+            "Declarar incrédulos a los anteriores profetas o a sus seguidores sin argumento.",
+            "Ser ligero en un pecado o defecto que se atribuya a un profeta.",
+            "Creer que los profetas son infalibles en todo como los ángeles.",
+            "Dudar de la profecía de alguno por diferencias en los detalles de sus relatos."
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "¿Qué haces con sus historias?"
+        },
+        {
+          "t": "p",
+          "x": "Lee las historias de los profetas y reflexiona: en ellas hay sabiduría que no encuentras en otros libros. Y aprendes de ellas paciencia en la prueba, confianza en Alá ante la impotencia, misericordia con los débiles y firmeza en la verdad ante el miedo. Así sus historias se vuelven un modelo en tu vida diaria: soportas como soportaron, te compadeces como se compadecieron y llamas como llamaron."
+        },
+        {
+          "t": "p",
+          "x": "La fe en los mensajeros crea esperanza y confianza en tu corazón: sabes que Alá no dejó a Sus siervos desde hace miles de años y que les envió llamadores sinceros. Encontrarás en sus historias una lección: su pueblo los desmintió y les alcanzó lo que desmintieron, y su pueblo los confirmó y obtuvo todo el bien. Léelas y reflexiona, extrae las lecciones y sabe que estás siguiendo los pasos de estos sinceros si vas por la guía de Su Mensajero ﷺ."
+        },
+        {
+          "t": "p",
+          "x": "Y multiplica la bendición sobre el Profeta ﷺ, pues es de las obras más cercanas. Amarlo de verdad es seguir su guía, amar a su familia y a sus compañeros y pedir por ellos el bien. Así estás en amor con tu lengua, tu mano y tu corazón, no solo con tu lengua. Quien sigue su guía, lo bendice y pide por él es de los que lo aman de verdad, y alcanza su intercesión el Día del Juicio por permiso de Alá. No basta con decir «lo amo», sino decir y hacer: dejas lo que prohibió, sigues lo que ordenó y llamas a lo con lo que fue enviado. Pues el amor es un juicio, y el juicio es obediencia."
+        },
+        {
+          "t": "p",
+          "x": "Y sabe que la fe en los mensajeros te impulsa a hacerlos queridos: cuanto más lees la historia de un profeta sientes su cercanía, y se queda en tu corazón una dulzura que su recuerdo aumenta. Amarlos te lleva a amar su conducta: soportas como soportaron, perfeccionas tu obra como la perfeccionaron y llamas como llamaron. Así sus historias se vuelven presentes en tu vida, no en libros cerrados."
+        },
+        {
+          "t": "p",
+          "x": "La fe en los mensajeros crea esperanza y confianza en tu corazón: sabes que Alá no dejó a Sus siervos desde hace miles de años y que les envió llamadores sinceros. Encontrarás en sus historias una lección: su pueblo los desmintió y les alcanzó lo que desmintieron, y su pueblo los confirmó y obtuvo todo el bien. Léelas y reflexiona, extrae las lecciones y sabe que estás siguiendo los pasos de estos sinceros si vas por la guía de Su Mensajero ﷺ."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "آمن بالرسل جميعاً، واتبع هدى خاتمهم محمد ﷺ، واحذر من تخطئة من سبقهم أو إلزامهم بشريعتهم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Cree en todos los mensajeros, sigue la guía del último de ellos, Muhammad ﷺ, y evita condenar a los anteriores o imponer su legislación."
+        }
+      ]
+    }
+  }
+}

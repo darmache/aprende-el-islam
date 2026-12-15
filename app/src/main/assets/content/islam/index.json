@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "islam",
-  "count": 13,
+  "count": 17,
   "lessons": [
     {
       "id": "islam-0001",
@@ -118,6 +118,42 @@
       "titles": {
         "ar": "خصائص الإسلام ووسطيته",
         "es": "Características del islam y su moderación"
+      }
+    },
+    {
+      "id": "islam-0014",
+      "number": 14,
+      "status": "published",
+      "titles": {
+        "ar": "التوحيد: أصل الدين",
+        "es": "El tawhid: el fundamento de la religión"
+      }
+    },
+    {
+      "id": "islam-0015",
+      "number": 15,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان بالملائكة",
+        "es": "Creer en los ángeles"
+      }
+    },
+    {
+      "id": "islam-0016",
+      "number": 16,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان بالكتب السماوية",
+        "es": "Creer en las escrituras celestiales"
+      }
+    },
+    {
+      "id": "islam-0017",
+      "number": 17,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان بالرسل والأنبياء",
+        "es": "Creer en los mensajeros y profetas"
       }
     }
   ]
