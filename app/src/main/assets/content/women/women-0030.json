@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0030",
+  "windowId": "women",
+  "number": 30,
+  "status": "published",
+  "titles": {
+    "ar": "وصية المرأة لأولادها وأقاربها وحدودها الشرعية",
+    "es": "El testamento de la mujer a favor de sus hijos y parientes y sus límites legales"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "وصية المرأة هي تصرفها الشرعي في مالها وقضاء شؤونها بعد وفاتها، تشمل سداد الديون وتنفيذ الحقوق وحفظ الأبناء وتخصيص شيء من مالها للأقارب والصدقات في حدود الشرع. وقد أوصى الله المؤمن إذا حضره الموت وترك مالًا أن يوصي لوالديه وأقربيه بالمعروف، فكان هذا الأمر شاملًا للرجال والنساء معًا. وفي هذا الدرس نتعرف على معنى وصية المرأة وحكمها، وعلاقتها بالميراث والوقف، وشروط صحتها وحدودها، وكيف تكتبها المرأة بوضوح وعدل وشهود، حتى تبقى بعد وفاتها سببا لراحة أهلها وصلاح أبنائها وبركة أعمالها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El testamento de la mujer es su disposición legal sobre su dinero y la resolución de sus asuntos tras su muerte, e incluye pagar las deudas, cumplir los derechos, cuidar a los hijos y destinar parte de su dinero a los parientes y las caridades dentro de los límites de la Ley. Alá encomendó al creyente que, cuando le llegue la muerte y deja dinero, haga testamento a favor de sus padres y parientes cercanos de forma honorable, y esta orden abarca a hombres y mujeres a la vez. En esta lección conocemos el significado del testamento de la mujer y su fallo, su relación con la herencia y la fundación, las condiciones de su validez y sus límites, y cómo lo escribe la mujer con claridad, justicia y testigos, para que tras su muerte sea causa de consuelo de su familia, rectitud de sus hijos y bendición de sus obras."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "معنى وصية المرأة وحكمها"
+        },
+        {
+          "t": "p",
+          "x": "الوصية في اللغة هي العهد والإنفاذ، وفي الشرع هي تصرف في المال أو المنفعة يُضاف نفاذه إلى ما بعد الموت. فالمرأة الرشيدة تملك مالها كاملًا، فيحق لها أن توصي بجزء منه لأقاربها أو لوجوه البر، وأن تعيّن منفذًا لوصيتها، وأن تذكر ما عليها من ديون وحقوق. وقد ذكر الله الوصية للوالدين والأقربين بالمعروف حقًا على المتقين، فجعلها من دلائل التقوى والبر بعد الموت. فالوصية إذن باب خير مفتوح للمرأة كما للرجل، برًّا بوالديها وقرابتها وصدقةً تصل إليها بعد وفاتها. فمن أحسنت وصيتها أحسنت خاتمتها في أعمالها الدنيوية، وتركت أهلها على بصيرة وطمأنينة."
+        },
+        {
+          "t": "q",
+          "x": "كُتِبَ عَلَيْكُمْ إِذَا حَضَرَ أَحَدَكُمُ ٱلْمَوْتُ إِن تَرَكَ خَيْرًا ٱلْوَصِيَّةُ لِلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ بِٱلْمَعْرُوفِ ۖ حَقًّا عَلَى ٱلْمُتَّقِينَ",
+          "ref": "البقرة: 180"
+        },
+        {
+          "t": "p",
+          "x": "تخبر الآية أن الله كتب على المؤمن إذا حضره الموت وترك خيرًا أي مالًا، أن يوصي لوالديه والأقربين بالمعروف، حقًا واجبًا على المتقين. فالوصية إذن إرث إيماني يتركه الإنسان لأهله، يذكرهم به بحسن العهد والبر بعد غيابه. ولا تتعارض الوصية مع الميراث، بل يكمل أحدهما الآخر، فالميراث فريضة الله في الأنصباء، والوصية تصرف المالك في حدود الشرع قبل انتقال الأموال بالميراث. وقد اتفق العلماء أن الوصية لا تُنفّذ بما يبطل فريضة ولا بما يظلم وارثًا، وأنها تُحمل على الثلث في أكثر من غيره من التصرفات. فبهذا الضبط الشرعي تبقى الوصية برًا ورحمة لا سببًا للحرمان والخصام."
+        },
+        {
+          "t": "h2",
+          "x": "شروط وصية المرأة وحدودها"
+        },
+        {
+          "t": "p",
+          "x": "من شروط صحة الوصية أن تكون الوصية رشيدة مالكة لمالها، وأن يكون الموصى به مالًا معلومًا مباحًا، وأن تكون الوصية مكتوبة واضحة التاريخ موقعة بشهود عدول. ويُستحسن أن تُسجّل الوصية عند الجهات المختصة في بلدها حتى تُحفظ من الضياع والتلاعب. ومن حدود الوصية أن لا تتجاوز الثلث في الأكثر عند جمهور العلماء إلا بإجازة الورثة بعد الموت، وأن لا تكون لوارث إلا بإجازة بقية الورثة عند كثير من الفقهاء. ولا يجوز أن توصي المرأة بحرمان بنت أو إقصاء ابن، فالميراث فريضة لا تُبدّل بالوصايا. ويجوز لها أن توصي بصدقات جارية في حدود الثلث، وبوصاية على أبنائها الصغار تختار فيها الأمينة الثقة من أهلها. فبهذه الشروط تبقى الوصية صحيحة نافذة لا مطعن فيها."
+        },
+        {
+          "t": "p",
+          "x": "وعلى المرأة أن تذكر في وصيتها ديونها بدقة، فتُبيّن ما عليها من أموال للناس وما لها عليهم، حتى لا تظلم نفسها ولا تظلم غيرها بعد وفاتها. ويستحسن أن تعيّن منفذًا لوصيتها من أهل الثقة، وتذكر مكانه وأوصافه بوضوح. ويجوز لها أن توصي بتعليم أبنائها ورعايتهم وبر والديها، وأن تخصص شيئًا من مالها لأزواج البنات الفقراء أو الأقارب المحتاجين في حدود الشرع. فالوصية الصالحة تجمع بين سداد الحقوق وبر الأقارب وصدقة الخير. ولا يجوز أن تُكتب الوصية سرًا في مكان مجهول لا يعلمه المنفذ، فذلك تضييع للأمانة وإثارة للخصومات. فمن كتبت وصيتها بصدق ووضوح وعدل، تركت لأبنائها راحة بال ونورًا في طريقهم بعدها."
+        },
+        {
+          "t": "list",
+          "items": [
+            "الوصية تصرف في المال يُنفّذ بعد الموت بالمعروف.",
+            "الأصل فيها الثلث فأقل إلا بإجازة الورثة بعد الموت.",
+            "لا تُوصى المرأة بحرمان وارث من فريضته الشرعية.",
+            "تُكتب الوصية بوضوح وتاريخ وشهود وتُسجّل رسميًا.",
+            "تُذكر الديون والحقوق ويُعيّن المنفذ الأمين لها."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "وللوصية الحكيمة آثار طيبة في الأسرة، فحين تُرتّب المرأة أمورها قبل موتها بصدق ووضوح، يسهل على أبنائها تنفيذ رغبتها وتسوية تركتِها بلا خصام. فالوصية الواضحة تمنع الشكوك بين الورثة، وتحفظ للحقوق أصحابها، وتُبقي برّ الأم وقرابتها واضحين بعد رحيلها. فكم من أسرة تشتتت لسبب وصية غامضة لم تُكتب، وكم من أسرة اجتمعت على وصية عادلة مكتوبة بشهود. فكتابة الوصية ليست تشاؤمًا بالموت، بل حسن تدبير وحسن خاتمة. والمرأة الحكيمة توازن بين بر والديها ووصية لأولادها وصدقة لفقراء أقاربها، فلا تُهمل حقًا واجبًا ولا تُسرف في الثلث المشروط. فبهذا التوازن تصير وصيتها صدقة جارية تنفعها في قبرها وتنفع أهلها في حياتهم."
+        },
+        {
+          "t": "h2",
+          "x": "كتابة الوصية وحفظها من الضياع"
+        },
+        {
+          "t": "p",
+          "x": "وينبغي للمرأة أن تكتب وصيتها وهي في صحتها وعقلها كامل، فلا تؤخرها إلى مرض الموت حين يضطرب العقل ويكثر الخلاف. وتُكتب الوصية بخط واضح منظم، تُذكر فيها الديون والحقوق والأموال والأوصياء والمنفذون والمستفيدون بلا غموض. وتُوقّع أمام شاهدين عدلين وتُسجّل عند الجهات المختصة بحسب قانون البلد، ثم تُحفظ نسخ منها عند المنفذ وعند جهة رسمية موثوقة. وينبغي مراجعة الوصية كلما تغيرت أحوال الأسرة بزواج أو ولادة أو وفاة أو شراء عقار جديد. فالوصية المنسية في درج قديم لا تُدرى مكانه تضيع بها الحقوق وتكثر بها الخصومات. أما الوصية الحاضرة الموثقة فتسهّل على الأبناء تصفية التركة وتُرضي قلوبهم براحة اليقين. فبهذا الإعداد المبكر تحمي المرأة أهلها من النزاع وتنال أجر ترتيب أمورهم بعدها بوجه كريم."
+        },
+        {
+          "t": "p",
+          "x": "وفي ختام الدرس، إن وصية المرأة بالمعروف حق شرعي وبر متصل بعد الموت، وحدودها العدل وعدم الإضرار بالوارثين والالتزام بالثلث. فمن كتبت وصيتها واضحة عادلة موثقة، تركت لأولادها نورًا وسكينة بعد رحيلها، ونالت أجر بر الوالدين والأقارب والصدقة الجارية. فليتقِ المسلمون الله في وصاياهم، وليكتبوها بأيديهم قبل أن تُكتب عليهم الأقدار. فاللهم ارزقنا وصايا عادلة وحسن خاتمة، وذراري صالحة تحفظ العهد وتصل الأرحام حتى نلقاك. فليكتبن وصاياهن وهن في كامل صحتهن وعقولهن، وليُعلمن أولياءهن مكانها ومنفذها، حتى لا تضيع الحقوق بعد وفاتهن ولا تقع الخصومات بين الأبناء بسبب غموض أو نسيان. فمن كتبت وصيتها بعدل ووضوح وشهود وتوثيق، نالت ثوابها واطمأن قلبها على أهلها من بعدها."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "El significado del testamento de la mujer y su fallo"
+        },
+        {
+          "t": "p",
+          "x": "El testamento, en el lenguaje, es el pacto y la ejecución, y en la Ley es una disposición sobre el dinero o el beneficio cuyo cumplimiento se añade a lo posterior a la muerte. La mujer inteligente posee su dinero por completo, y tiene derecho a encomendar parte de él a sus parientes o a fines de bondad, a nombrar un ejecutor de su testamento, y a mencionar lo que debe de deudas y derechos. Alá mencionó el testamento a favor de los padres y los parientes cercanos de forma honorable, como deber para los conscientes, e hizo de él una de las señales de la piedad y la bondad tras la muerte. El testamento es, por tanto, una puerta de bien abierta a la mujer como al hombre, como bondad con sus padres y parientes y caridad que le llega tras su muerte. Quien perfecciona su testamento perfecciona su final en sus obras mundanas, y deja a su familia con claridad y tranquilidad."
+        },
+        {
+          "t": "q",
+          "x": "SE OS ha prescrito que, cuando uno de vosotros sienta cercana la muerte y deja una gran riqueza, haga testamento a favor de sus padres y [otros] parientes cercanos en forma honorable: esto es un deber para quienes son conscientes de Dios.",
+          "ref": "Corán 2:180"
+        },
+        {
+          "t": "p",
+          "x": "La aleya informa de que Alá prescribió al creyente que, cuando le llegue la muerte y deje un bien, es decir, un dinero, haga testamento a favor de sus padres y parientes cercanos de forma honorable, como deber de los conscientes. El testamento es, por tanto, una herencia de fe que deja el ser humano a su familia, y les recuerda en ella el buen pacto y la bondad tras su ausencia. El testamento no contradice la herencia, sino que uno completa al otro: la herencia es una obligación de Alá en las cuotas, y el testamento es la disposición del propietario dentro de los límites de la Ley antes de la transmisión de los bienes por herencia. Los sabios coinciden en que el testamento no se ejecuta con lo que anula una obligación ni con lo que oprime a un heredero, y en que se lleva sobre el tercio en la mayoría de las disposiciones distintas de él. Con este ajuste legal el testamento permanece bondad y misericordia, no causa de privación y disputa."
+        },
+        {
+          "t": "h2",
+          "x": "Condiciones del testamento de la mujer y sus límites"
+        },
+        {
+          "t": "p",
+          "x": "Entre las condiciones de validez del testamento está que la testadora sea inteligente y dueña de su dinero, que lo encomendado sea un dinero conocido y lícito, y que el testamento esté escrito con fecha clara y firmado con testigos justos. Se recomienda registrar el testamento ante las autoridades competentes de su país, para guardarlo de la pérdida y la manipulación. Entre los límites del testamento está que no exceda el tercio en la mayoría de los casos según la mayoría de los sabios, salvo con la aprobación de los herederos tras la muerte, y que no sea a favor de un heredero salvo con la aprobación del resto de los herederos según muchos juristas. No es lícito a la mujer encomendar la privación de una hija o la exclusión de un hijo, pues la herencia es una obligación que no se cambia por testamentos. Puede encomendar caridades perdurables dentro del tercio, y tutoría sobre sus hijos pequeños eligiendo en ella a la persona fiel y de confianza de su familia. Con estas condiciones el testamento permanece válido y ejecutable, sin objeción."
+        },
+        {
+          "t": "p",
+          "x": "La mujer debe mencionar en su testamento sus deudas con precisión: aclara lo que debe a la gente y lo que tiene sobre ellos, para no oprimirse a sí misma ni oprimir a otros tras su muerte. Se recomienda que nombre un ejecutor de su testamento entre la gente de confianza, y mencione su lugar y sus señas con claridad. Puede encomendar la educación y el cuidado de sus hijos y la bondad con sus padres, y destinar parte de su dinero a las hijas pobres, a los esposos de las hijas o a los parientes necesitados dentro de los límites de la Ley. El buen testamento reúne el pago de los derechos, la bondad con los parientes y la caridad de bien. No es lícito que el testamento se escriba en secreto en un lugar desconocido que el ejecutor ignores, pues eso es perder la confianza y suscitar disputas. Quien escribe su testamento con sinceridad, claridad y justicia deja a sus hijos tranquilidad de ánimo y luz en su camino después de ella."
+        },
+        {
+          "t": "list",
+          "items": [
+            "El testamento es una disposición sobre el dinero que se ejecuta tras la muerte de forma honorable.",
+            "El fundamento en él es el tercio o menos, salvo aprobación de los herederos tras la muerte.",
+            "La mujer no encomienda privar a un heredero de su cuota legal.",
+            "El testamento se escribe con claridad, fecha y testigos, y se registra oficialmente.",
+            "Se mencionan las deudas y los derechos, y se nombra su ejecutor fiel."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "El testamento sabio tiene efectos benéficos en la familia: cuando la mujer ordena sus asuntos antes de su muerte con sinceridad y claridad, a sus hijos les resulta fácil ejecutar su deseo y liquidar su herencia sin disputa. El testamento claro impide las sospechas entre los herederos, guarda los derechos a sus dueños, y mantiene clara la bondad de la madre y sus parientes tras su partida. Cuántas familias se dispersaron a causa de un testamento ambiguo no escrito, y cuántas se reunieron sobre un testamento justo escrito con testigos. Escribir el testamento no es pesimismo ante la muerte, sino buena administración y buen final. La mujer sabia equilibra entre la bondad con sus padres, el testamento a favor de sus hijos y la caridad a los pobres de sus parientes, sin descuidar un derecho obligatorio ni exceder el tercio condicionado. Con este equilibrio su testamento se convierte en una caridad perdurable que le beneficia en su tumba y beneficia a su familia en su vida."
+        },
+        {
+          "t": "h2",
+          "x": "Escribir el testamento y guardarlo de la pérdida"
+        },
+        {
+          "t": "p",
+          "x": "La mujer debe escribir su testamento estando sana y con su razón completa, sin retrasarlo hasta la enfermedad de la muerte cuando la razón se perturba y aumentan las disputas. El testamento se escribe con una letra clara y ordenada, en la que se mencionan las deudas, los derechos, los bienes, los tutores, los ejecutores y los beneficiarios sin ambigüedad. Se firma ante dos testigos justos y se registra ante las autoridades competentes según la ley del país, y luego se guardan copias de él ante el ejecutor y ante un organismo oficial de confianza. El testamento debe revisarse cada vez que cambien las circunstancias de la familia por matrimonio, nacimiento, muerte o compra de un inmueble nuevo. El testamento olvidado en un cajón viejo de lugar desconocido pierde los derechos con él y multiplica las disputas. En cambio, el testamento presente y documentado facilita a los hijos liquidar la herencia y satisface sus corazones con la tranquilidad de la certeza. Con esta preparación temprana la mujer protege a su familia del conflicto y obtiene la recompensa de ordenar sus asuntos tras ella de forma noble."
+        },
+        {
+          "t": "p",
+          "x": "Para concluir, el testamento de la mujer de forma honorable es un derecho legal y una bondad continua tras la muerte, y sus límites son la justicia, no perjudicar a los herederos y adherirse al tercio. Quien escribe su testamento claro, justo y documentado, deja a sus hijos luz y serenidad tras su partida, y obtiene la recompensa de la bondad con los padres, los parientes y la caridad perdurable. Que los musulmanes teman a Alá en sus testamentos, y los escriban con sus manos antes de que los destinos se escriban sobre ellos. Alá, concédenos testamentos justos y un buen final, y descendencia honrada que guarde el pacto y una a los parientes hasta que nos encontremos Contigo. Que escriban sus testamentos estando en plena salud y razón, e informen a sus tutores de su lugar y su ejecutor, para que los derechos no se pierdan tras su muerte ni ocurran disputas entre los hijos por ambigüedad o olvido. Quien escribe su testamento con justicia, claridad, testigos y documentación, obtiene su recompensa y su corazón se tranquiliza respecto a su familia después de ella."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "وفي ختام الدرس، إن وصية المرأة بالمعروف حق شرعي وبر متصل بعد الموت، وحدودها العدل وعدم الإضرار بالوارثين والالتزام بالثلث. فمن كتبت وصيتها واضحة عادلة موثقة، تركت لأولادها نورًا وسكينة بعد رحيلها، ونالت أجر بر الوالدين والأقارب والصدقة الجارية. فليتقِ المسلمون الله في وصاياهم، وليكتبوها بأيديهم قبل أن تُكتب عليهم الأقدار. فاللهم ارزقنا وصايا عادلة وحسن خاتمة، وذراري صالحة تحفظ العهد وتصل الأرحام حتى نلقاك."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Para concluir, el testamento de la mujer de forma honorable es un derecho legal y una bondad continua tras la muerte, y sus límites son la justicia, no perjudicar a los herederos y adherirse al tercio. Quien escribe su testamento claro, justo y documentado, deja a sus hijos luz y serenidad tras su partida, y obtiene la recompensa de la bondad con los padres, los parientes y la caridad perdurable. Que los musulmanes teman a Alá en sus testamentos, y los escriban con sus manos antes de que los destinos se escriban sobre ellos. Alá, concédenos testamentos justos y un buen final, y descendencia honrada que guarde el pacto y una a los parientes hasta que nos encontremos Contigo."
+        }
+      ]
+    }
+  }
+}

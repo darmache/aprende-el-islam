@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 25,
+  "count": 30,
   "lessons": [
     {
       "id": "women-0001",
@@ -226,6 +226,51 @@
       "titles": {
         "ar": "متعة المطلقة: حق المرأة عند الفراق",
         "es": "La compensación honorable de la repudiada: derecho de la mujer tras la separación"
+      }
+    },
+    {
+      "id": "women-0026",
+      "number": 26,
+      "status": "published",
+      "titles": {
+        "ar": "الحمل ومراحل خلق الجنين وحق الأم والجنين",
+        "es": "El embarazo, las etapas de creación del feto y los derechos de la madre y el feto"
+      }
+    },
+    {
+      "id": "women-0027",
+      "number": 27,
+      "status": "published",
+      "titles": {
+        "ar": "وصاية الأم على مال أولادها اليتامى",
+        "es": "La tutela de la madre sobre el dinero de sus hijos huérfanos"
+      }
+    },
+    {
+      "id": "women-0028",
+      "number": 28,
+      "status": "published",
+      "titles": {
+        "ar": "الرياضة والترفيه المباح للمرأة وضوابطه",
+        "es": "El deporte y la recreación lícita de la mujer y sus reglas"
+      }
+    },
+    {
+      "id": "women-0029",
+      "number": 29,
+      "status": "published",
+      "titles": {
+        "ar": "قدوات من نساء السلف الصالح في الإيمان والصبر والعلم",
+        "es": "Modelos de mujeres honradas de las primeras generaciones en la fe, la paciencia y el conocimiento"
+      }
+    },
+    {
+      "id": "women-0030",
+      "number": 30,
+      "status": "published",
+      "titles": {
+        "ar": "وصية المرأة لأولادها وأقاربها وحدودها الشرعية",
+        "es": "El testamento de la mujer a favor de sus hijos y parientes y sus límites legales"
       }
     }
   ]
