@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "islam",
-  "count": 17,
+  "count": 27,
   "lessons": [
     {
       "id": "islam-0001",
@@ -154,6 +154,96 @@
       "titles": {
         "ar": "الإيمان بالرسل والأنبياء",
         "es": "Creer en los mensajeros y profetas"
+      }
+    },
+    {
+      "id": "islam-0018",
+      "number": 18,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان باليوم الآخر",
+        "es": "Creer en el Día Final"
+      }
+    },
+    {
+      "id": "islam-0019",
+      "number": 19,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان بالقدر",
+        "es": "Creer en el decreto"
+      }
+    },
+    {
+      "id": "islam-0020",
+      "number": 20,
+      "status": "published",
+      "titles": {
+        "ar": "الدعوة إلى الله",
+        "es": "La invitación a Alá"
+      }
+    },
+    {
+      "id": "islam-0021",
+      "number": 21,
+      "status": "published",
+      "titles": {
+        "ar": "الأخلاق في الإسلام",
+        "es": "La moral en el islam"
+      }
+    },
+    {
+      "id": "islam-0022",
+      "number": 22,
+      "status": "published",
+      "titles": {
+        "ar": "حقوق الإنسان في الإسلام",
+        "es": "Los derechos humanos en el islam"
+      }
+    },
+    {
+      "id": "islam-0023",
+      "number": 23,
+      "status": "published",
+      "titles": {
+        "ar": "السلام في الإسلام",
+        "es": "La paz en el islam"
+      }
+    },
+    {
+      "id": "islam-0024",
+      "number": 24,
+      "status": "published",
+      "titles": {
+        "ar": "العلم في الإسلام",
+        "es": "El conocimiento en el islam"
+      }
+    },
+    {
+      "id": "islam-0025",
+      "number": 25,
+      "status": "published",
+      "titles": {
+        "ar": "الصبر",
+        "es": "La paciencia"
+      }
+    },
+    {
+      "id": "islam-0026",
+      "number": 26,
+      "status": "published",
+      "titles": {
+        "ar": "الشكر",
+        "es": "El agradecimiento"
+      }
+    },
+    {
+      "id": "islam-0027",
+      "number": 27,
+      "status": "published",
+      "titles": {
+        "ar": "التقوى",
+        "es": "La piedad"
       }
     }
   ]

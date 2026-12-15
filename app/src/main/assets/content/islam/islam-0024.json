@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "id": "islam-0024",
+  "windowId": "islam",
+  "number": 24,
+  "status": "published",
+  "titles": {
+    "ar": "العلم في الإسلام",
+    "es": "El conocimiento en el islam"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "العلم في الإسلام فريضة وعبادة، وفي هذا الدرس نتعرّف على منزلة العلم وأنواعه وأثره في بناء الأمة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El conocimiento en el islam es un deber y una adoración; en esta lección conocemos su rango, sus tipos y su efecto en la construcción de la comunidad."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "العلم في الإسلام ليس ترفاً، بل هو فريضة على كل مسلم ومسلمة. فهو نور يهدي به الله من يشاء، وهو أصل العمل، وأول ما نزل من القرآن أمر بالقراءة. والعلم يرفع صاحبه درجات، ويفرّق بين الحق والباطل، ويمنع من التخبط في الأمور. وبهذا تجد أن الأمم قويت بعلمها وضعفت بجهلها، وأن المسلم المتعلم أحب إلى الله من المتعلم بغير وعي."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا قِيلَ لَكُمْ تَفَسَّحُوا۟ فِى ٱلْمَجَٰلِسِ فَٱفْسَحُوا۟ يَفْسَحِ ٱللَّهُ لَكُمْ ۖ وَإِذَا قِيلَ ٱنشُزُوا۟ فَٱنشُزُوا۟ يَرْفَعِ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ مِنكُمْ وَٱلَّذِينَ أُوتُوا۟ ٱلْعِلْمَ دَرَجَٰتٍۢ ۚ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌۭ",
+          "ref": "المجادلة: 11"
+        },
+        {
+          "t": "p",
+          "x": "في هذه الآية يخبر الله أنه يرفع الذين آمنوا منكم والذين أوتوا العلم درجات. والرفع هنا في الدنيا بالهداية والرضا، وفي الآخرة بالدرجات العُلى. والمعنى: أن الله جعل بين العلم والإيمان ارتباطاً، وأن طلب العلم رفعة لا خنوع. وبهذا تعرف أن العلم ليس للكبار فقط، وأنه باب يدخل منه الصغير قبل الكبير، وأن الله يرفع به من شاء من عباده."
+        },
+        {
+          "t": "h2",
+          "x": "أنواع العلم النافع"
+        },
+        {
+          "t": "list",
+          "items": [
+            "علم العقيدة: به تعرف ربك وتوحده.",
+            "علم القرآن والسنة: به تعرف أمرك ونهيك.",
+            "علم الفقه: به تعرف حلالك وحرامك.",
+            "علم اللغة: بها تفهم الوحي وتحفظه.",
+            "علم العمل: به تُصلح بيتك ومجتمعتك."
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "آداب طالب العلم"
+        },
+        {
+          "t": "list",
+          "items": [
+            "الإخلاص: أن تطلب لله لا للمنصب.",
+            "التواضع: أن لا تتكبر على من دونك.",
+            "الصدق: أن لا تروج ما لا تعلم.",
+            "العمل: أن تعمل بما تعلم.",
+            "الاستعانة بالله: أن تسأله الهداية."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "ومن آداب طالب العلم أن يجمع بين العلم والعمل: فالعلم بلا عمل كالشجرة بلا ثمر، والعمل بلا علم كالعمى في الظلمات. وبهذا تجد أن أفضل ما في الناس العالم العامل، الذي يسمع القول فيتبع أحسنه، ويصلح لسانه وقلبه وعمله. ومن طلب العلم ليُحاج به الناس أو ليكسب به مالاً فقد ضاع أجره، وإن نفع الناس فقد نفع نفسه."
+        },
+        {
+          "t": "h2",
+          "x": "العلم والعمل معاً"
+        },
+        {
+          "t": "p",
+          "x": "العلم يُطلب ليعمل به: تتعلم الصلاة فتصلي، والزكاة فتصدق، والصوم فتصوم. ولا يكفي أن تعرف الحكم دون أن تفعله. وبهذا تجد أن المسلم الكامل هو الذي علّم الناس خيره وعمل به، وأن العالم الذي لا يعمل كالمصباح الذي لا يُشعل. واجعل لك نصيباً من العلم كل يوم: آية تفهمها، أو حديثاً تعلمه، أو فقهاً تحفظه. وبهذا تبقى حياً، ولا تموت جاهلاً بما يجب عليك."
+        },
+        {
+          "t": "h2",
+          "x": "أخطاء شائعة حول العلم"
+        },
+        {
+          "t": "list",
+          "items": [
+            "أن تظن العلم للكبار فقط.",
+            "أن تعلم الناس ما لا تعلم.",
+            "أن تترك العمل بحجة العلم.",
+            "أن تتكبر على من هو أقل منك علماً.",
+            "أن تجعل العلم وسيلة للشهرة."
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "العلم أول ما نزل به الوحي"
+        },
+        {
+          "t": "p",
+          "x": "أول ما نزل من الوحي كان الأمر بالقراءة، وفي ذلك إشارة عظيمة إلى أن العلم هو باب الهداية الأول. فمن لا يقرأ ولا يتعلم يبقى في جهله، ومن تعلّم عرف ربه ودينه وحقه. والقراءة ليست للكتب الدينية فقط، بل هي لكل علم نافع: في الطب لمن يعالج الناس، وفي الهندسة لمن يبني البيوت، وفي الزراعة لمن يطعم الناس. فكل علم ينتفع به الناس ويقرّبهم إلى الله فهو علم مبارك. وبهذا يكون المسلم طالب علم في كل فن، يسأل الله أن ينفعه بما علّمه وأن يعينه على تعليم غيره."
+        },
+        {
+          "t": "p",
+          "x": "ومن فضل العلم أن الله يرفع به صاحبه في الدنيا والآخرة: في الدنيا بالكرامة والثقة والمكانة بين الناس، وفي الآخرة بالدرجات العلى عند الله. فالعالم الصادق محبوب من الناس، مقدّم في المجالس، مرجوع إليه في الأمور. وبهذا لا يكون العلم طريقاً إلى الكبر، بل هو طريق إلى التواضع والخدمة. فمن طلب العلم ليخدم الناس رفعه الله، ومن طلبه ليتفاخر به على الناس وضعه الله. فنية العالم تصنع مقامه قبل معلوماته."
+        },
+        {
+          "t": "h2",
+          "x": "كيف تطلب العلم بجدية؟"
+        },
+        {
+          "t": "list",
+          "items": [
+            "اجعل لك وقتاً ثابتاً للطلب ولو نصف ساعة يومياً.",
+            "ابدأ بالأهم فالمهم: العقيدة ثم العبادة ثم الأخلاق.",
+            "اقرأ على شيخ موثوق ولا تكتفِ بالكتب وحدها.",
+            "دوّن ما تعلمته في دفتر تحفظه وتراجعه.",
+            "علّم غيرك ما تعلمت فبه يثبت علمك."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "طلب العلم بجدية يحتاج إلى نظام: فلا يكفي أن تحب العلم، بل أن تخصص له وقتاً ومكاناً ودفتراً. اقرأ كل يوم ولو قليلاً، واستمع إلى درس ولو قصيراً، وسجّل ما فهمته بكلماتك. وبهذا يتحول العلم من معلومة عابرة إلى ملكة ثابتة. ومن قرأ بلا تدوين نسي، ومن كتب بقي له. وكلما زاد علمك احتجت إلى مراجعته، كما يحتاج البدن إلى الطعام كل يوم. فالعلم غذاء القلب، وتركه يُمرضه كما يُمرض ترك الطعام البدن."
+        },
+        {
+          "t": "p",
+          "x": "واعلم أن تعليم الصغار من أعظم أعمال العلم: فمن علّم صغيراً آية أو حديثاً أو خلقاً حسناً فقد غرس في قلبه بذرة هداية قد تثمر شجرة عظيمة. فلا تحقرن تعليماً صغيراً، ولا تستصغر سؤال صغير. وبهذا تكون الأمة متعلمة من صغرها إلى كبرها، لا تنقطع فيها سلسلة العلم. ومن علّم بإخلاص وجد أجره عند الله ولو لم يشكره الناس، لأن الله لا يضيع عمل المخلصين."
+        },
+        {
+          "t": "h2",
+          "x": "العلماء يحملون أمانة الهداية"
+        },
+        {
+          "t": "p",
+          "x": "العلماء الذين ربّاهم الله بالعلم يحملون أمانة الهداية للناس: يعلّمون الجاهل ويصححون المخطئ ويواسون الحزين ويردّون الحائر إلى الحق. وهم لا يطلبون بعلمهم مالاً ولا جاهاً، بل يطلبون رضا الله ونفع عباده. وبهذا يكون العالم الصادق نوراً في مجتمعه: من جلس إليه استفاد، ومن سأله اهتدى، ومن خالطه أحب العلم. فمن احترم العلماء وأخذ عنهم فقد سار على طريق الهداية، ومن استهزأ بهم أو اتّهمهم في نياتهم فقد حرم نفسه خيراً كثيراً. فالعلماء أمناء الشريعة، وحملتهم على الصدق والإخلاص واجب المسلم."
+        },
+        {
+          "t": "p",
+          "x": "ومن أمانة طالب العلم أن يحفظ كرامة شيخه ولا يجادله بعنف في المجالس. فالطالب الذي يرفع صوته على شيخه يقطع عن نفسه باب الاستفادة، والطالب الذي يسأل بأدب ويستمع بصبر يفتح لنفسه أبواباً من العلم. وبهذا تكون آداب الطلب نصف التحصيل: فمن تأدب تعلّم، ومن أساء الأدب حُرم. فاجعل شيخك أباً ثانياً في العلم: احترمه واحفظ غيبته وادعُ له بالخير. وبهذا يبارك الله لك في علمك، وينفعك بما تعلمت، ويجعلك عالماً عاملاً نافعاً لنفسك وأمتك."
+        },
+        {
+          "t": "p",
+          "x": "العلم نور وقوة وهداية: به تفرق بين الحلال والحرام، وتفهم أمر الله ونهيه، وتصنع الخير في بيتك ومجتمعتك. وستجد أن الأمم التي احترمت العلم علت، وأن التي سخرت منه ذلّت. فاطلب العلم النافع، وعلّمه لأهلك وجارك، واحفظ لسانك من العلم الذي يُنافس ويُفسد. وبهذا تُرفع درجاتك في الدنيا والآخرة، وتدخل الجنة بغير حساب إن شاء الله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El conocimiento en el islam no es un lujo, sino un deber sobre todo musulmán y musulmana. Es una luz con la que Alá guía a quien quiere, es la raíz de la obra y lo primero que se reveló en el Corán fue la orden de leer. El conocimiento eleva a su dueño, distingue la verdad de la falsedad y evita el extravío en los asuntos. Así encuentras que las naciones se fortalecieron con su ciencia y se debilitaron con su ignorancia, y que el musulmán docto es más amado por Alá que el que sabe sin conciencia."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Cuando se os diga: “Haceos sitio unos a otros en vuestra vida colectiva”, haceos sitio: [y a cambio,] Dios os hará sitio [en Su misericordia]. Y cuando se os diga: “Levantaos [para una buena acción]”, levantaos; [y] Dios elevará en [muchos] grados a quienes de vosotros hayan llegado a creer y, [sobre todo,] a quienes se haya dado [verdadero] conocimiento: pues Dios es plenamente consciente de lo que hacéis.",
+          "ref": "Corán 58:11"
+        },
+        {
+          "t": "p",
+          "x": "En esta aleya Alá informa de que elevará en grados a quienes creyeron entre vosotros y a los dotados de ciencia. La elevación aquí en este mundo es con la guía y el agrado, y en el más allá con los grados altos. El sentido es que Alá puso entre el conocimiento y la fe un vínculo, y que buscar conocimiento es elevación, no humillación. Así sabes que el conocimiento no es solo para los mayores, que es una puerta por la que entra el pequeño antes que el grande, y que Alá eleva con él a quien quiere de Sus siervos."
+        },
+        {
+          "t": "h2",
+          "x": "Tipos de conocimiento útil"
+        },
+        {
+          "t": "list",
+          "items": [
+            "El conocimiento de la creencia: con él conoces a tu Señor y Lo unificas.",
+            "El conocimiento del Corán y la Sunna: con ellos conoces tu orden y tu prohibición.",
+            "El conocimiento de la jurisprudencia: con él conoces tu lícito y tu prohibido.",
+            "El conocimiento de la lengua: con ella entiendes la revelación y la preservas.",
+            "El conocimiento de la obra: con él arreglas tu casa y tu sociedad."
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "Buenas maneras del estudiante"
+        },
+        {
+          "t": "list",
+          "items": [
+            "La sinceridad: buscarlo por Alá, no por el cargo.",
+            "La humildad: no ensoberbecerte sobre quien está debajo de ti.",
+            "La veracidad: no divulgar lo que no sabes.",
+            "La obra: practicar lo que sabes.",
+            "Pedir ayuda a Alá: pedirle la guía."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Y entre las buenas maneras del estudiante unir el conocimiento y la obra: el conocimiento sin obra es un árbol sin fruto, y la obra sin conocimiento es ceguera en la oscuridad. Así encuentras que el mejor de la gente es el docto que obra, que oye la palabra y sigue lo mejor, y que arregla su lengua, su corazón y su obra. Y quien busca conocimiento para discutir con la gente o ganar dinero con él pierde su recompensa, aunque haya beneficiado a la gente, y se ha beneficiado a sí mismo."
+        },
+        {
+          "t": "h2",
+          "x": "Conocimiento y obra juntos"
+        },
+        {
+          "t": "p",
+          "x": "El conocimiento se busca para obrar con él: aprendes la oración y oras, la limosna y das, el ayuno y ayunas. No basta con conocer la norma sin cumplirla. Así encuentras que el musulmán completo es quien enseñó a la gente su bien y lo practicó, y que el docto que no obra es como una lámpara que no se enciende. Ten tu parte de conocimiento cada día: un versículo que comprendes, un relato que aprendes o una norma que memorizas. Así sigues vivo y no mueres ignorante de lo que te corresponde."
+        },
+        {
+          "t": "h2",
+          "x": "Errores comunes sobre el conocimiento"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Creer que el conocimiento es solo para los mayores.",
+            "Enseñar a la gente lo que no sabes.",
+            "Dejar la obra por causa del conocimiento.",
+            "Ensoberbecerte sobre quien tiene menos conocimiento que tú.",
+            "Hacer del conocimiento un medio para la fama."
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "El conocimiento, lo primero con lo que descendió la revelación"
+        },
+        {
+          "t": "p",
+          "x": "Lo primero que descendió de la revelación fue la orden de leer, y en ello hay una gran indicación de que el conocimiento es la primera puerta de la guía. Quien no lee ni aprende permanece en su ignorancia, y quien aprendió conoció a su Señor, su religión y su derecho. La lectura no es solo para los libros religiosos, sino para todo conocimiento útil: en la medicina para quien cura a la gente, en la ingeniería para quien construye las casas, en la agricultura para quien alimenta a la gente. Todo conocimiento del que se beneficie la gente y la acerque a Alá es un conocimiento bendito. Así el musulmán es estudiante en toda arte, pide a Alá que le beneficie con lo que le enseñó y que le ayude a enseñar a otros."
+        },
+        {
+          "t": "p",
+          "x": "Y entre la excelencia del conocimiento está que Alá eleva con él a su dueño en este mundo y en el más allá: en este mundo con la dignidad, la confianza y el rango entre la gente, y en el más allá con los grados altos ante Alá. Pues el docto veraz es amado por la gente, adelantado en las reuniones y consultado en los asuntos. Así el conocimiento no es camino a la soberbia, sino camino a la humildad y al servicio. Quien busca el conocimiento para servir a la gente, Alá lo eleva, y quien lo busca para presumir sobre la gente, Alá lo rebaja. Pues la intención del docto hace su rango antes que sus informaciones."
+        },
+        {
+          "t": "h2",
+          "x": "¿Cómo buscas el conocimiento con seriedad?"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Ten un tiempo fijo para buscarlo, aunque sea media hora diaria.",
+            "Empieza por lo más importante, luego lo importante: la creencia, luego la adoración, luego la moral.",
+            "Lee con un maestro fiable y no te conformes solo con los libros.",
+            "Anota lo que aprendiste en un cuaderno que guardas y revisas.",
+            "Enseña a otro lo que aprendiste, pues con ello se afirma tu conocimiento."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Buscar el conocimiento con seriedad necesita un sistema: no basta amar el conocimiento, sino dedicarle un tiempo, un lugar y un cuaderno. Lee cada día aunque sea poco, escucha una lección aunque sea breve y registra lo que entendiste con tus palabras. Así el conocimiento pasa de una información pasajera a una facultad firme. Quien leyó sin anotar olvidó, y quien escribió le quedó. Cuanto más crece tu conocimiento, más necesitas revisarlo, como el cuerpo necesita el alimento cada día. Pues el conocimiento es alimento del corazón, y dejarlo lo enferma como dejar el alimento enferma al cuerpo."
+        },
+        {
+          "t": "p",
+          "x": "Y sabe que enseñar a los pequeños es entre las mayores obras del conocimiento: quien enseña a un pequeño un versículo, un relato o una buena conducta ha sembrado en su corazón una semilla de guía que puede dar un árbol grande. No desprecies una enseñanza pequeña, ni minimices la pregunta de un pequeño. Así la comunidad queda educada desde su infancia hasta su vejez, y no se corta en ella la cadena del conocimiento. Quien enseña con sinceridad encuentra su recompensa ante Alá aunque la gente no le agradezca, pues Alá no pierde la obra de los sinceros."
+        },
+        {
+          "t": "h2",
+          "x": "Los doctos llevan la confianza de la guía"
+        },
+        {
+          "t": "p",
+          "x": "Los doctos que Alá educó con el conocimiento llevan la confianza de la guía para la gente: enseñan al ignorante, corrigen al que yerra, consuelan al triste y devuelven al confundido a la verdad. No buscan con su conocimiento dinero ni rango, sino buscan el agrado de Alá y el beneficio de Sus siervos. Así el docto sincero es una luz en su sociedad: quien se sienta con él se beneficia, quien le pregunta se guía, y quien lo trata ama el conocimiento. Quien respeta a los doctos y toma de ellos ha caminado en el camino de la guía, y quien se burla de ellos o los acusa en sus intenciones se ha privado de un gran bien. Pues los doctos son guardianes de la legislación, y llevarlos con veracidad y sinceridad es deber del musulmán."
+        },
+        {
+          "t": "p",
+          "x": "Y entre la confianza del estudiante está guardar la dignidad de su maestro y no discutirle con violencia en las reuniones. El estudiante que eleva su voz sobre su maestro se corta a sí mismo la puerta del beneficio, y el estudiante que pregunta con cortesía y escucha con paciencia se abre a sí mismo puertas de conocimiento. Así las buenas maneras de buscar son la mitad de la adquisición: quien se educa aprende, y quien falta a la educación es privado. Haz de tu maestro un segundo padre en el conocimiento: respétalo, guarda su ausencia y pide por él el bien. Así Alá te bendice en tu conocimiento, te beneficia con lo que aprendiste y te hace un docto que obra y beneficia a ti mismo y a tu comunidad."
+        },
+        {
+          "t": "p",
+          "x": "El conocimiento es luz, fuerza y guía: con él distingues el lícito del prohibido, entiendes la orden y la prohibición de Alá, y haces el bien en tu casa y en tu sociedad. Y notarás que las naciones que respetaron el conocimiento se elevaron y las que se burlaron de él se humillaron. Busca el conocimiento útil, enséñalo a tu familia y a tu vecino, y guarda tu lengua del conocimiento que envidia y corrompe. Así se elevan tus grados en este mundo y en el más allá, y entras en el Paraíso sin rendición de cuentas si Alá quiere."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "اطلب العلم النافع وعلّمه، واحفظ لسانك وقلبك من العلم النافس، فتُرفع درجاتك وتنفع أهلك."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Busca el conocimiento útil y enséñalo, y guarda tu lengua y tu corazón del conocimiento dañino, y así se elevan tus grados y beneficias a tu familia."
+        }
+      ]
+    }
+  }
+}
