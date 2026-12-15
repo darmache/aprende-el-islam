@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "islam",
-  "count": 117,
+  "count": 120,
   "lessons": [
     {
       "id": "islam-0001",
@@ -1054,6 +1054,33 @@
       "titles": {
         "ar": "سليمان عليه السلام بين الملك والشكر والعدل",
         "es": "Salomón, la paz sea con él, entre el reino, la gratitud y la justicia"
+      }
+    },
+    {
+      "id": "islam-0118",
+      "number": 118,
+      "status": "published",
+      "titles": {
+        "ar": "إبراهيم وإسماعيل والتسليم لأمر الله",
+        "es": "Abraham e Ismael y someterse a la orden de Alá"
+      }
+    },
+    {
+      "id": "islam-0119",
+      "number": 119,
+      "status": "published",
+      "titles": {
+        "ar": "الوفاء بالعهد مع الله وصدق البر العملي",
+        "es": "Cumplir el pacto con Alá y la sinceridad de la piedad práctica"
+      }
+    },
+    {
+      "id": "islam-0120",
+      "number": 120,
+      "status": "published",
+      "titles": {
+        "ar": "ما هو الإسلام؟ منهج حياة متكامل وخاتمة النافذة",
+        "es": "¿Qué es el islam? Un método completo de vida y cierre de la ventana"
       }
     }
   ]
