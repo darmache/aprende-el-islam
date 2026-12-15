@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 5,
+  "count": 10,
   "lessons": [
     {
       "id": "women-0001",
@@ -46,6 +46,51 @@
       "titles": {
         "ar": "الخلع وفسخ النكاح عند استحالة العشرة",
         "es": "El jul' y disolución del matrimonio ante la imposibilidad de convivencia"
+      }
+    },
+    {
+      "id": "women-0006",
+      "number": 6,
+      "status": "published",
+      "titles": {
+        "ar": "عمل المرأة في خدمة النساء: الطب والتعليم والقبالة",
+        "es": "El trabajo de la mujer al servicio de las mujeres: medicina, enseñanza y partería"
+      }
+    },
+    {
+      "id": "women-0007",
+      "number": 7,
+      "status": "published",
+      "titles": {
+        "ar": "الزينة المشروعة وحدود التبرج للمرأة",
+        "es": "El adorno legítimo y los límites del exhibicionismo para la mujer"
+      }
+    },
+    {
+      "id": "women-0008",
+      "number": 8,
+      "status": "published",
+      "titles": {
+        "ar": "نفقة المطلقة وسكناها في العدة وحضانة الرضيع بعد الفراق",
+        "es": "Gasto de la divorciada, su vivienda en la espera y custodia del bebé tras la separación"
+      }
+    },
+    {
+      "id": "women-0009",
+      "number": 9,
+      "status": "published",
+      "titles": {
+        "ar": "اختيار الزوج الكفء ورضا المرأة والاستخارة قبل الزواج",
+        "es": "Elegir al esposo idóneo, el consentimiento de la mujer y la istijara antes del matrimonio"
+      }
+    },
+    {
+      "id": "women-0010",
+      "number": 10,
+      "status": "published",
+      "titles": {
+        "ar": "حج المرأة وعمرتها وضوابط سفرها وأمنها",
+        "es": "La peregrinación mayor y menor de la mujer y las reglas de su viaje y seguridad"
       }
     }
   ]
