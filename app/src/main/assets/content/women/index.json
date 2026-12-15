@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 55,
+  "count": 60,
   "lessons": [
     {
       "id": "women-0001",
@@ -496,6 +496,51 @@
       "titles": {
         "ar": "عيادة المرأة المريضة وتمريضها وآداب الزيارة",
         "es": "La visita de la mujer enferma, su cuidado y los modales de la visita"
+      }
+    },
+    {
+      "id": "women-0056",
+      "number": 56,
+      "status": "published",
+      "titles": {
+        "ar": "تغسيل المرأة الميتة وتكفينها وآدابه",
+        "es": "El lavado y amortajamiento de la mujer fallecida y sus modales"
+      }
+    },
+    {
+      "id": "women-0057",
+      "number": 57,
+      "status": "published",
+      "titles": {
+        "ar": "الوقف الخيري للمرأة وإدارة ريعه",
+        "es": "El waqf benéfico de la mujer y la administración de sus rendimientos"
+      }
+    },
+    {
+      "id": "women-0058",
+      "number": 58,
+      "status": "published",
+      "titles": {
+        "ar": "كفالة اليتيم ورعاية الطفل فاقد الرعاية",
+        "es": "El cuidado del huérfano y del niño privado de cuidados"
+      }
+    },
+    {
+      "id": "women-0059",
+      "number": 59,
+      "status": "published",
+      "titles": {
+        "ar": "آداب المرأة مع الجارات والضيافة وحفظ الخصوصية",
+        "es": "Los modales de la mujer con las vecinas, la hospitalidad y la privacidad"
+      }
+    },
+    {
+      "id": "women-0060",
+      "number": 60,
+      "status": "published",
+      "titles": {
+        "ar": "حماية البيئة وترشيد الماء في حياة المرأة",
+        "es": "La protección del medio ambiente y el uso responsable del agua en la vida de la mujer"
       }
     }
   ]
