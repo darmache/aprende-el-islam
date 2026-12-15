@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 60,
+  "count": 65,
   "lessons": [
     {
       "id": "women-0001",
@@ -541,6 +541,51 @@
       "titles": {
         "ar": "حماية البيئة وترشيد الماء في حياة المرأة",
         "es": "La protección del medio ambiente y el uso responsable del agua en la vida de la mujer"
+      }
+    },
+    {
+      "id": "women-0061",
+      "number": 61,
+      "status": "published",
+      "titles": {
+        "ar": "اعتكاف المرأة وضوابط عبادتها في المسجد",
+        "es": "El retiro espiritual de la mujer y las normas de su adoración en la mezquita"
+      }
+    },
+    {
+      "id": "women-0062",
+      "number": 62,
+      "status": "published",
+      "titles": {
+        "ar": "العقيقة عن المولود وتسمية الطفل وآداب الفرح",
+        "es": "La aqiqah, el nombre del recién nacido y los modales de la alegría"
+      }
+    },
+    {
+      "id": "women-0063",
+      "number": 63,
+      "status": "published",
+      "titles": {
+        "ar": "حفظ نسب الأسرة والفحوص الطبية وأمانة المعلومات",
+        "es": "La protección del linaje familiar y la honestidad de la información médica"
+      }
+    },
+    {
+      "id": "women-0064",
+      "number": 64,
+      "status": "published",
+      "titles": {
+        "ar": "قرار المرأة في التداوي والموافقة الطبية",
+        "es": "La decisión de la mujer sobre su tratamiento y el consentimiento médico"
+      }
+    },
+    {
+      "id": "women-0065",
+      "number": 65,
+      "status": "published",
+      "titles": {
+        "ar": "الصلح في النزاعات المالية بين الأقارب وحفظ الذمم",
+        "es": "La reconciliación en disputas económicas entre parientes y la protección de los derechos"
       }
     }
   ]
