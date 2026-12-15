@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "islam",
-  "count": 107,
+  "count": 112,
   "lessons": [
     {
       "id": "islam-0001",
@@ -964,6 +964,51 @@
       "titles": {
         "ar": "فتح مكة والعفو عند المقدرة",
         "es": "La Conquista de La Meca y perdonar teniendo poder"
+      }
+    },
+    {
+      "id": "islam-0108",
+      "number": 108,
+      "status": "published",
+      "titles": {
+        "ar": "صبر أيوب عليه السلام في البلاء",
+        "es": "La paciencia de Job, la paz sea con él, ante la prueba"
+      }
+    },
+    {
+      "id": "islam-0109",
+      "number": 109,
+      "status": "published",
+      "titles": {
+        "ar": "يوسف عليه السلام بين السجن والتمكين",
+        "es": "José, la paz sea con él, entre la cárcel y la autoridad"
+      }
+    },
+    {
+      "id": "islam-0110",
+      "number": 110,
+      "status": "published",
+      "titles": {
+        "ar": "موسى عليه السلام وثباته أمام فرعون",
+        "es": "Moisés, la paz sea con él, y su firmeza ante Faraón"
+      }
+    },
+    {
+      "id": "islam-0111",
+      "number": 111,
+      "status": "published",
+      "titles": {
+        "ar": "مريم وعيسى عليهما السلام في الإسلام",
+        "es": "María y Jesús, la paz sea con ambos, en el islam"
+      }
+    },
+    {
+      "id": "islam-0112",
+      "number": 112,
+      "status": "published",
+      "titles": {
+        "ar": "أصحاب الكهف والثبات على الإيمان",
+        "es": "Los Compañeros de la Caverna y la firmeza sobre la fe"
       }
     }
   ]
