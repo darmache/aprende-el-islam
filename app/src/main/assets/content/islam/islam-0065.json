@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "id": "islam-0065",
+  "windowId": "islam",
+  "number": 65,
+  "status": "published",
+  "titles": {
+    "ar": "التثبت في الأخبار وعدم نشر الشائعات",
+    "es": "Comprobar las noticias y no difundir rumores"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التثبت أن لا يُصدّق المسلم أو ينشر خبرًا مؤذيًا قبل معرفة مصدره والتحقق منه. نتعرّف على خطر الشائعات وضوابط النشر وتصحيح الخطأ والاعتذار عنه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Comprobar es que el musulmán no crea ni publique una noticia dañina antes de conocer su fuente y asegurarse de ella. Conocemos el peligro de los rumores, las reglas de publicar y corregir el error y disculparse por él."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التثبت في الأخبار هو أن لا يسارع المسلم إلى تصديق كل ما يسمعه أو ينقله إلى غيره قبل أن يعرف مصدره ويتحقق من صحته، خاصة إذا كان الخبر يتعلق بأعراض الناس وأمن المجتمع وأموالهم. ففي زمن الشاشات والرسائل السريعة صار الكاذب يسبق الصادق، وصارت الشائعة تنتشر في دقائق قبل أن يتبين للناس وجه الحقيقة. فالمؤمن الحكيم يحفظ لسانه من نقل الباطل، ويحفظ قلبه من بناء الحكم على الظن، ويحفظ مجتمعه من الفتنة التي تصنعها الأخبار الكاذبة. وفي هذا الدرس نتعرف على خطر العجلة في نقل الأخبار، وضوابط التحقق قبل النشر، وآداب الاعتذار وتصحيح الخطأ إذا وقع."
+        },
+        {
+          "t": "h2",
+          "x": "الشائعة نار تأكل الثقة"
+        },
+        {
+          "t": "p",
+          "x": "تبدأ الشائعة غالبًا بخبر صغير ناقص، ثم يزيد كل ناقل فيه من عنده، حتى تصير قصة كاملة لا أصل لها في الواقع. وقد يكون مصدرها حاسد يريد تشويه سمعة، أو خصم يريد إثارة فتنة، أو إنسان متهور يحب أن يكون أول من يخبر بما لا يعلم. فإذا صدقها الناس وبنوا عليها مواقفهم ظلموا أبرياء واتهموا صادقين وانقطعت علاقات كانت بريئة. ولذلك كان التثبت خلقًا للمؤمنين، لأنه يحمي الأعراض والأموال والقلوب من سهام لا مرئية تصل قبل أن يعرف صاحبها وجه الحقيقة. فمن سمع خبرًا مؤذيًا فليسأل نفسه: هل هذا الخبر ثابت؟ وهل نقله ينفع أم يضر؟ وهل أتحمل تبعة نشره أمام الله؟"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِن جَآءَكُمْ فَاسِقٌۢ بِنَبَإٍۢ فَتَبَيَّنُوٓا۟ أَن تُصِيبُوا۟ قَوْمًۢا بِجَهَٰلَةٍۢ فَتُصْبِحُوا۟ عَلَىٰ مَا فَعَلْتُمْ نَٰدِمِينَ",
+          "ref": "الحجرات: 6"
+        },
+        {
+          "t": "p",
+          "x": "تأمر الآية المؤمنين إذا جاءهم فاسق بنبإ أن يتبينوا، لئلا يصيبوا قومًا بجهالة فيندموا على فعلتهم. فالفاسق هنا من عُرف بالفسق وعدم العدالة، وخبره يحتاج إلى تحقق أشد لأن كذبه محتمل وقصده قد يكون الإضرار. والجهالة المذكورة هي الوقوع في الظلم بسبب التسرع وعدم العلم، والندم بعدها يدل على أن الإنسان قد يتحرك في لحظة غضب أو حماس ثم يتبين خطؤه بعد فوات الأوان. فالدرس العام أن لا يُبنى قرار ولا يُنشر اتهام ولا تُحمل عداوة على خبر لم يثبت. وليس معنى التثبت أن نكذب كل خبر، بل أن نطلب تثبتًا من مصدر موثوق أو قرائن قوية أو شهود عدول بحسب أهمية الخبر وخطره."
+        },
+        {
+          "t": "h2",
+          "x": "كيف نتحقق قبل أن ننشر"
+        },
+        {
+          "t": "p",
+          "x": "أول التحقق سؤال المصدر: من أين جاء الخبر؟ وهل الناقل عدل صادق أم مجهول الهوى؟ وهل رأى بنفسه أم سمع من غيره؟ وثانيه النظر في التناقضات: هل زمن الخبر ومكانه وأشخاصه متسقة مع ما يعرف؟ وثالثه مقارنة روايات متعددة مستقلة لا نسخ مكررة من مصدر واحد. وإذا كان الخبر يمس شخصًا بعينه وجب سؤاله أو سماع دفاعه قبل الحكم عليه، لأن الظن لا يكفي لإدانة إنسان. وإذا لم تصل إلى يقين فالامتناع عن النشر أولى من نشر الشك، وكتم الخبر المشكوك فيه حفظ للسان من الإثم وحفظ للمجتمع من الفتنة. فالمؤمن لا يكون بوقًا للشائعات ولا جسرًا يمر عبره الكذب إلى القلوب."
+        },
+        {
+          "t": "list",
+          "items": [
+            "السؤال عن مصدر الخبر وعدالة ناقله وطريقة علمه.",
+            "عدم إعادة نشر خبر مؤذٍ قبل التحقق من ثبوته.",
+            "سماع الطرف الآخر قبل الحكم على شخص معين.",
+            "التمييز بين الخبر الموثق والرأي والشائعة المجهولة.",
+            "تصحيح الخطأ والاعتذار عنه إذا تبين عدم صحته."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "ومن التثبت أن نفرق بين الخبر والرأي والتعليق؛ فكثير من المنشورات تقدم تحليلًا شخصيًا في قالب الخبر المحقق، فيظن القارئ أنه حقيقة ثابتة وهو مجرد ظن صاحبه. فالمؤمن الصادق ينقل ما علم يقينًا وينسب الرأي إلى صاحبه، ولا يلبس كلامه ثوب الوحي ولا يخفي مصدره ليبدو موثوقًا. كما يمتنع عن نشر صور أو مقاطع قديمة على أنها أحداث جديدة، لأنه يعلم أن خداع الناس باطل ولو قصد به إثارة الانتباه لخير مزعوم. فالهاتف اليوم منبر في يد كل إنسان، ومن لم يحفظ منبره من الكذب صار شريكًا في كل فتنة مرت به. والكلمة التي ترسلها قد تصل إلى ألف قلب قبل أن تصل إلى صاحب الخبر نفسه لتكذيبه."
+        },
+        {
+          "t": "p",
+          "x": "ومن شجاعة المؤمن أن يصحح خطأه إذا تبين له أن خبرًا نشره كان كاذبًا، فيعتذر لمن وصل إليه الخبر ويبين الحقيقة بنفس الوسيلة التي نشر بها الباطل ما أمكن. فبعض الناس يخطئ في النشر ثم يستحي من التصحيح فيترك الكذب يجري على الألسنة، وهو يعلم أنه مسؤول عنه. والاعتذار لا ينقص من قدر الصادق، بل يرفعه لأنه قدم الحق على كبريائه. فإذا أخطأت في تصديق شائعة فأصلح ما أفسدت برد الحقوق وطيب القلوب، ولا تقل إن العبرة بالنية وحدها، لأن الضرر الواقع على الناس يحتاج إلى جبر. فالتوبة من نشر الباطل تتضمن الندم والإقلاع ورد الحقوق وتصحيح الأثر ما استطعت إلى ذلك سبيلًا."
+        },
+        {
+          "t": "h2",
+          "x": "حفظ اللسان في زمن السرعة"
+        },
+        {
+          "t": "p",
+          "x": "كان الناس في الزمن الماضي يحتاجون إلى وقت حتى يصل الخبر، فكان للتثبت فسحة، أما اليوم فالخبر يصل في ثوانٍ والقلوب تتحرك قبل العقول. فصار على المسلم أن يضع لنفسه وقفة عمدية قبل الضغط على زر النشر، يسأل فيها عن المصدر والمقصود والأثر. وليعوّد المسلم نفسه أن يقول: لا أعلم، إذا لم يعلم، فهي كلمة نجاة تحفظه من الوقوع في الباطل. وليحذر من مجالس تنقل الأخبار بلا تمحيص وتعتبر الكذب سرعة بديهة وذكاء اجتماعيًا، فإن مجالسة هؤلاء تلوث اللسان وتضعف التثبت في القلب. فمن حفظ لسانه في زمن السرعة حفظ دينه ومجتمعه من نار لا تُطفأ بالاعتذار وحده."
+        },
+        {
+          "t": "p",
+          "x": "وفي ختام الدرس، تذكّر أن كل خبر تنقله أمانة في عنقك حتى يثبت أو يتبين كذبه، وأن سكوتك عن شائعة مؤذية قد يكون أبلغ من ألف تصحيح بعد انتشارها. فكن بطيئًا في التصديق سريعًا في التحقق، ولا تنشر إلا ما ثبت عندك أو كان نفعه أعظم من ضرره الشرعي المعلوم. فبذلك تحفظ الأعراض والأموال وتمنع الفتن وتسلم من ندم قد لا ينفع صاحبه. فاللهم ارزقنا بصيرة لا تنخدع بالشائعات، ولسانًا لا ينقل إلا الحق، وقلبًا لا يحكم على أحد بلا بينة ولا يقين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Comprobar las noticias es que el musulmán no se apresure a creer todo lo que oye ni transmitirlo a otros antes de conocer su fuente y asegurarse de su veracidad, especialmente si la noticia se refiere al honor de la gente, la seguridad de la sociedad o sus bienes. En la época de las pantallas y los mensajes rápidos, el mentiroso adelanta al veraz, y el rumor se extiende en minutos antes de que la verdad se aclare a la gente. El creyente sabio guarda su lengua de transmitir la falsedad, guarda su corazón de construir el juicio sobre la sospecha y guarda a su sociedad de la discordia que fabrican las noticias falsas. En esta lección conocemos el peligro de apresurarse a transmitir noticias, las reglas de comprobar antes de publicar y las normas de disculparse y corregir el error si ocurre."
+        },
+        {
+          "t": "h2",
+          "x": "El rumor es un fuego que consume la confianza"
+        },
+        {
+          "t": "p",
+          "x": "El rumor comienza a menudo con una noticia pequeña e incompleta, y luego cada transmisor añade lo suyo, hasta volverse una historia completa sin fundamento en la realidad. Su fuente puede ser un envidioso que quiere manchar una reputación, un adversario que quiere provocar discordia, o una persona temeraria que ama ser el primero en contar lo que no sabe. Si la gente la cree y construye sus posturas sobre ella, oprime a inocentes, acusa a veraces y corta relaciones que eran puras. Por eso comprobar es una cualidad de los creyentes, porque protege el honor, los bienes y los corazones de flechas invisibles que llegan antes de que su dueño conozca el rostro de la verdad. Quien oye una noticia dañina que se pregunte: ¿esta noticia es segura? ¿Transmitirla beneficia o daña? ¿Soporto la consecuencia de difundirla ante Alá?"
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Si una persona malvada viene a vosotros con una información [deshonrosa], usad vuestro discernimiento, no sea que causéis daño a una gente por ignorancia y luego tengáis remordimientos por lo que habéis hecho.",
+          "ref": "Corán 49:6"
+        },
+        {
+          "t": "p",
+          "x": "La aleya ordena a los creyentes que si una persona malvada viene con una información, usen su discernimiento, no sea que causen daño a una gente por ignorancia y luego se arrepientan de lo hecho. El malvado aquí es quien es conocido por la iniquidad y la falta de justicia, y su noticia necesita una comprobación mayor porque su mentira es probable y su intención puede ser dañar. La ignorancia mencionada es caer en la opresión por precipitación y falta de conocimiento, y el arrepentimiento después indica que el ser humano puede moverse en un momento de ira o entusiasmo y luego descubrir su error cuando ya es tarde. La lección general es que no se construya una decisión, ni se publique una acusación, ni se cargue una enemistad sobre una noticia no probada. Comprobar no significa desmentir toda noticia, sino buscar confirmación de una fuente fiable, indicios fuertes o testigos justos según la importancia y el peligro de la noticia."
+        },
+        {
+          "t": "h2",
+          "x": "Cómo comprobar antes de publicar"
+        },
+        {
+          "t": "p",
+          "x": "La primera comprobación es preguntar por la fuente: ¿de dónde vino la noticia? ¿El transmisor es justo y sincero o un desconocido movido por el capricho? ¿Vio por sí mismo o oyó de otro? La segunda es mirar las contradicciones: ¿el tiempo, el lugar y las personas de la noticia son coherentes con lo conocido? La tercera es comparar relatos múltiples e independientes y no copias repetidas de una sola fuente. Si la noticia afecta a una persona en concreto, hay que preguntarle u oír su defensa antes de juzgarla, porque la sospecha no basta para condenar a un ser humano. Y si no llegas a certeza, abstenerse de publicar es mejor que difundir la duda, y ocultar la noticia dudosa guarda la lengua del pecado y a la sociedad de la discordia. El creyente no es un altavoz de rumores ni un puente por el que la mentira pasa a los corazones."
+        },
+        {
+          "t": "list",
+          "items": [
+            "Preguntar por la fuente de la noticia, la justicia de su transmisor y su modo de saberla.",
+            "No volver a publicar una noticia dañina antes de asegurarse de su veracidad.",
+            "Oír a la otra parte antes de juzgar a una persona concreta.",
+            "Distinguir entre la noticia documentada, la opinión y el rumor desconocido.",
+            "Corregir el error y disculparse si se aclara que no era verdadero."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Entre comprobar está distinguir entre noticia, opinión y comentario, porque muchas publicaciones presentan un análisis personal en forma de noticia verificada, y el lector cree que es una verdad segura cuando es solo la sospecha de su autor. El creyente sincero transmite lo que sabe con certeza y atribuye la opinión a su dueño, no viste sus palabras con ropaje de revelación ni oculta su fuente para parecer fiable. También se abstiene de publicar fotos o clips antiguos como si fueran hechos nuevos, porque sabe que engañar a la gente es falsedad aunque busque con ello atraer atención a un bien supuesto. El teléfono hoy es un púlpito en la mano de cada persona, y quien no guarda su púlpito de la mentira se vuelve socio en toda discordia que pasa por él. La palabra que envías puede llegar a mil corazones antes de llegar al propio dueño de la noticia para desmentirla."
+        },
+        {
+          "t": "p",
+          "x": "Entre la valentía del creyente está corregir su error si se le aclara que una noticia que publicó era falsa: se disculpa ante quien recibió la noticia y aclara la verdad por el mismo medio con que publicó la falsedad en lo posible. Hay gente que se equivoca al publicar y luego le da vergüenza corregirlo y deja que la mentira corra por las lenguas sabiendo que es responsable de ella. La disculpa no disminuye el valor del sincero, sino que lo eleva porque antepone la verdad a su orgullo. Si te equivocaste al creer un rumor, repara lo que estropeaste devolviendo los derechos y reconciliando los corazones, y no digas que basta la intención, porque el daño ocurrido a la gente necesita reparación. El arrepentimiento por publicar la falsedad incluye el pesar, dejarlo, devolver los derechos y corregir el efecto en la medida de lo posible."
+        },
+        {
+          "t": "h2",
+          "x": "Guardar la lengua en época de velocidad"
+        },
+        {
+          "t": "p",
+          "x": "La gente en el pasado necesitaba tiempo para que la noticia llegara, y había amplitud para comprobar, pero hoy la noticia llega en segundos y los corazones se mueven antes que las razones. El musulmán debe ponerse una pausa deliberada antes de pulsar el botón de publicar, preguntándose por la fuente, la intención y el efecto. Que se acostumbre a decir: no sé, si no sabe, porque es una palabra de salvación que lo guarda de caer en la falsedad. Y que se cuide de reuniones que transmiten noticias sin examen y consideran la mentira rapidez de ingenio e inteligencia social, porque frecuentarlas contamina la lengua y debilita la comprobación en el corazón. Quien guarda su lengua en la época de velocidad guarda su religión y su sociedad de un fuego que no se apaga solo con disculpas."
+        },
+        {
+          "t": "p",
+          "x": "Para concluir, recuerda que toda noticia que transmites es una confianza sobre tu cuello hasta probarse o aclararse su falsedad, y que tu silencio ante un rumor dañino puede ser más elocuente que mil correcciones tras extenderse. Sé lento en creer y rápido en comprobar, y no publiques sino lo que se te ha probado o cuyo beneficio sea mayor que su daño legal conocido. Así guardarás el honor y los bienes, impedirás las discordias y te salvarás de un arrepentimiento que quizá no aproveche a su dueño. Alá, concédenos una perspicacia que no se deje engañar por los rumores, una lengua que no transmita sino la verdad y un corazón que no juzgue a nadie sin prueba ni certeza."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "لا تصدّق خبرًا ولا تنشره قبل التحقق من مصدره، واسمع الطرف الآخر، وصحّح خطأك واعتذر إذا تبين الباطل."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "No creas una noticia ni la publiques antes de comprobar su fuente, oye a la otra parte y corrige tu error y discúlpate si la falsedad se aclara."
+        }
+      ]
+    }
+  }
+}

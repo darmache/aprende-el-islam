@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "islam",
-  "count": 62,
+  "count": 67,
   "lessons": [
     {
       "id": "islam-0001",
@@ -559,6 +559,51 @@
       "titles": {
         "ar": "الأمر بالمعروف والنهي عن المنكر والنصيحة",
         "es": "Ordenar el bien, prohibir lo reprochable y aconsejar"
+      }
+    },
+    {
+      "id": "islam-0063",
+      "number": 63,
+      "status": "published",
+      "titles": {
+        "ar": "حسن العشرة بين الزوجين",
+        "es": "El buen trato entre los esposos"
+      }
+    },
+    {
+      "id": "islam-0064",
+      "number": 64,
+      "status": "published",
+      "titles": {
+        "ar": "تربية الأولاد على الإيمان والخلق",
+        "es": "Educar a los hijos en la fe y el carácter"
+      }
+    },
+    {
+      "id": "islam-0065",
+      "number": 65,
+      "status": "published",
+      "titles": {
+        "ar": "التثبت في الأخبار وعدم نشر الشائعات",
+        "es": "Comprobar las noticias y no difundir rumores"
+      }
+    },
+    {
+      "id": "islam-0066",
+      "number": 66,
+      "status": "published",
+      "titles": {
+        "ar": "الصبر عند المرض والابتلاء ومواساة المرضى",
+        "es": "La paciencia en la enfermedad y la prueba y consolar a los enfermos"
+      }
+    },
+    {
+      "id": "islam-0067",
+      "number": 67,
+      "status": "published",
+      "titles": {
+        "ar": "العمل الصالح وكسب الرزق الحلال",
+        "es": "El trabajo recto y ganar el sustento lícito"
       }
     }
   ]
