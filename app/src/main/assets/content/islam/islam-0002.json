@@ -1,12 +1,13 @@
 {
+  "schemaVersion": 1,
   "id": "islam-0002",
+  "windowId": "islam",
   "number": 2,
   "status": "published",
   "titles": {
     "ar": "من هو الله؟",
     "es": "¿Quién es Alá?"
   },
-  "windowId": "islam",
   "parts": {
     "lesson": {
       "ar": [

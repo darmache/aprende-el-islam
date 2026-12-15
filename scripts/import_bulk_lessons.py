@@ -323,9 +323,11 @@ def split_bulk_to_internal(
             "titles": titles,
         }
 
-        # يُحقن windowId من مستوى النافذة حتى يجتاز التحقق في ContentRepository
+        # يُحقن windowId من مستوى النافذة حتى يجتاز التحقق في ContentRepository،
+        # ويُضمن schemaVersion لأن التطبيق يرفض أي درس بدونه ويعرضه فارغاً.
         lesson_for_file = dict(lesson)
         lesson_for_file["windowId"] = window_id
+        lesson_for_file["schemaVersion"] = 1
 
         lesson_file = window_dir / f"{lid}.json"
         lesson_file.write_text(

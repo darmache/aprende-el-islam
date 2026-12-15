@@ -1,12 +1,13 @@
 {
+  "schemaVersion": 1,
   "id": "islam-0001",
+  "windowId": "islam",
   "number": 1,
   "status": "published",
   "titles": {
     "ar": "ما هو الإسلام؟",
     "es": "¿Qué es el islam?"
   },
-  "windowId": "islam",
   "parts": {
     "lesson": {
       "ar": [

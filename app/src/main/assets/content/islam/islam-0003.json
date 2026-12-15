@@ -1,12 +1,13 @@
 {
+  "schemaVersion": 1,
   "id": "islam-0003",
+  "windowId": "islam",
   "number": 3,
   "status": "published",
   "titles": {
     "ar": "لماذا خلقنا الله؟",
     "es": "¿Por qué nos creó Alá?"
   },
-  "windowId": "islam",
   "parts": {
     "lesson": {
       "ar": [

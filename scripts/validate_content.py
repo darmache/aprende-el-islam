@@ -127,6 +127,8 @@ def validate_lesson(
     if not isinstance(lesson, dict):
         errors.append(f"{where}: lección inválida")
         return None
+    if lesson.get("schemaVersion") != SCHEMA_VERSION:
+        errors.append(f"{where}: schemaVersion no soportada (falta o incorrecta)")
     lesson_id = lesson.get("id")
     if not isinstance(lesson_id, str) or not LESSON_ID.match(lesson_id):
         errors.append(f"{where}: id de lección inválido {lesson_id!r}")
