@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "windowId": "islam",
+  "windowTitle": {
+    "ar": "ما هو الإسلام؟",
+    "es": "¿Qué es el Islam?"
+  },
+  "lessons": [
+    {
+      "id": "islam-0001",
+      "number": 1,
+      "status": "draft",
+      "titles": {
+        "ar": "ما هو الإسلام؟",
+        "es": "¿Qué es el Islam?"
+      },
+      "parts": {
+        "lesson": {
+          "ar": [
+            { "t": "p", "x": "الإسلام هو دين الله الذي يدعو الإنسان إلى عبادة خالقه وحده دون شريك، والاستسلام له بالطاعة واتباع هدايته. وهو منهج متكامل للحياة يقوم على الإيمان والرحمة والعدل والأخلاق الحسنة." },
+            { "t": "h2", "x": "معنى الإسلام" },
+            { "t": "list", "items": ["الاستسلام لله بالتوحيد", "الانقياد لله بالطاعة", "قبول هداية الله عن إيمان واقتناع"] }
+          ],
+          "es": [
+            { "t": "p", "x": "El Islam es la religión de Allah que invita al ser humano a adorar únicamente a su Creador, sin asociarle nada, a someterse a Él mediante la obediencia y a seguir Su guía. Es un modo de vida integral basado en la fe, la misericordia, la justicia y las buenas cualidades morales." },
+            { "t": "h2", "x": "El significado del Islam" },
+            { "t": "list", "items": ["Someterse a Allah mediante el monoteísmo", "Obedecerlo con sumisión", "Aceptar Su guía con fe y convicción"] }
+          ]
+        },
+        "explanation": {
+          "ar": [
+            { "t": "p", "x": "الإسلام يعني الاستسلام لله بالتوحيد والانقياد له بالطاعة. والاستسلام لله يعني قبول هدايته واتباع تعاليمه عن إيمان واقتناع." },
+            { "t": "h2", "x": "الإسلام دين لجميع البشر" },
+            { "t": "p", "x": "الإسلام ليس ديناً خاصاً بالعرب أو بشعب معين، وإنما هو رسالة لجميع البشر مهما اختلفت لغاتهم وألوانهم وجنسياتهم." },
+            { "t": "q", "x": "﴿إِنَّ الدِّينَ عِندَ اللَّهِ الْإِسْلَامُ﴾", "ref": "آل عمران: 19" },
+            { "t": "h", "x": "«مَنْ لَا يَرْحَمْ لَا يُرْحَمْ»", "ref": "صحيح البخاري: 5997" }
+          ],
+          "es": [
+            { "t": "p", "x": "El Islam significa someterse a Allah mediante el monoteísmo y obedecerlo con sumisión. Someterse a Allah significa aceptar Su guía y seguir Sus enseñanzas con fe y convicción." },
+            { "t": "h2", "x": "El Islam es una religión para toda la humanidad" },
+            { "t": "p", "x": "El Islam no es una religión exclusiva de los árabes ni de un pueblo determinado, sino un mensaje para todos los seres humanos, sin importar sus lenguas, colores o nacionalidades." },
+            { "t": "q", "x": "﴿إِنَّ الدِّينَ عِندَ اللَّهِ الْإِسْلَامُ﴾", "ref": "Al ‘Imran: 19" },
+            { "t": "h", "x": "«مَنْ لَا يَرْحَمْ لَا يُرْحَمْ»", "ref": "Sahih al-Bujari: 5997" }
+          ]
+        },
+        "summary": {
+          "ar": [
+            { "t": "p", "x": "الإسلام هو دين عبادة الله وحده والاستسلام له بالطاعة. وهو رسالة لجميع البشر ومنهج متكامل للحياة، يقوم على الإيمان والرحمة والعدل والعلم والأخلاق الحسنة." }
+          ],
+          "es": [
+            { "t": "p", "x": "El Islam es la religión de adorar únicamente a Allah y someterse a Él mediante la obediencia. Es un mensaje para toda la humanidad y un modo de vida integral, basado en la fe, la misericordia, la justicia, el conocimiento y las buenas cualidades morales." }
+          ]
+        }
+      }
+    },
+    {
+      "id": "islam-0002",
+      "number": 2,
+      "status": "draft",
+      "titles": {
+        "ar": "أركان الإسلام الخمسة",
+        "es": "Los cinco pilares del Islam"
+      },
+      "parts": {
+        "lesson": {
+          "ar": [
+            { "t": "p", "x": "أركان الإسلام هي خمس واجبات أساسية يقع عليها كل مسلم ومسلمة، وهي شاهدة الإس، والصلاة، والزكاة، وصيام رمضان، والحج لمن استطاع إليه سبيلاً." },
+            { "t": "list", "items": ["الشهادة: لا إله إلا الله محمد رسول الله", "الصلاة: خمس صلوات في اليوم والليلة", "زكاة المال: إخراج حق الفقراء من المال", "صوم رمضان: الامتناع عن المفطرات من الفجر حتى الغروب", "الحج: الذهاب إلى البيت الحرام في مكة المكرمة"] }
+          ],
+          "es": [
+            { "t": "p", "x": "Los pilares del Islam son cinco obligaciones básicas que recaen sobre todo musulmán y musulmana: la Shahada, la oración, la zakat, el ayuno de Ramadán y el peregrinaje para quien puede hacerlo." },
+            { "t": "list", "items": ["Shahada: no hay más dios que Allah y Muhammad es Su mensajero", "Oración: cinco oraciones al día y la noche", "Zakat: dar el derecho de los pobres del dinero", "Ayuno de Ramadán: abstenerse de los anuladores del amanecer al atardecer", "Hajj: ir a la Casa Sagrada en La Meca"] }
+          ]
+        },
+        "explanation": {
+          "ar": [
+            { "t": "h2", "x": "الركن الأول: الشهادتين" },
+            { "t": "p", "x": "الشهادة الأولى: لا إله إلا الله، أي إفراده بالعبادة. والثانية: محمد رسول الله، أي اتباعه وتصديقه في كل ما جاء به." },
+            { "t": "q", "x": "﴿لَا إِكْرَاهَ فِي الدِّينِ﴾", "ref": "البقرة: 256" },
+            { "t": "h2", "x": "الركن الثاني: الصلاة" },
+            { "t": "p", "x": "الصلاة هي الصلة بين العبد وربه، وتقام خمس مرات في اليوم والليلة، وهي ثاني ركن من أركان الإسلام بعد الشهادتين." },
+            { "t": "h", "x": "«بُنِيَ الإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَصَوْمِ رَمَضَانَ، وَحَجِّ الْبَيْتِ لِمَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا»", "ref": "صحيح البخاري: 8" }
+          ],
+          "es": [
+            { "t": "h2", "x": "El primer pilar: las dos testimonias" },
+            { "t": "p", "x": "La primera testimonia: no hay más dios que Allah, es decir, adorarlo únicamente a Él. La segunda: Muhammad es Su mensajero, es decir, seguirlo y creer en todo lo que trajo." },
+            { "t": "q", "x": "﴿لَا إِكْرَاهَ فِي الدِّينِ﴾", "ref": "Al-Baqarah: 256" },
+            { "t": "h2", "x": "El segundo pilar: la oración" },
+            { "t": "p", "x": "La oración es el vínculo entre el siervo y su Señor, y se establece cinco veces al día y la noche, y es el segundo pilar del Islam después de las dos testimonias." },
+            { "t": "h", "x": "«بُنِيَ الإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَصَوْمِ رَمَضَانَ، وَحَجِّ الْبَيْتِ لِمَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا»", "ref": "Sahih al-Bujari: 8" }
+          ]
+        },
+        "summary": {
+          "ar": [
+            { "t": "p", "x": "أركان الإسلام الخمسة هي foundation الدين الذي يبنى عليه كل عمل، وهي الشهادتين والصلاة والزكاة وصيام رمضان والحج." }
+          ],
+          "es": [
+            { "t": "p", "x": "Los cinco pilares del Islam son la base de la religión sobre la cual se construye toda obra, y son las dos testimonias, la oración, la zakat, el ayuno de Ramadán y el peregrinaje." }
+          ]
+        }
+      }
+    }
+  ]
+}
