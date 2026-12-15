@@ -1,0 +1,64 @@
+{
+  "id": "islam-0002",
+  "number": 2,
+  "status": "draft",
+  "titles": {
+    "ar": "من هو الله؟",
+    "es": "¿Quién es Alá?"
+  },
+  "windowId": "islam",
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الله هو الخالق الواحد الذي لا شريك له."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Alá es el único Creador, sin asociados."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الله خلق جميع المخلوقات، ولم يخلقه أحد. وهو يعلم كل شيء ولا يشبه خلقه. وجميع المخلوقات تحتاج إليه، وهو غني عنها."
+        },
+        {
+          "t": "q",
+          "x": "لَيْسَ كَمِثْلِهِ شَيْءٌ وَهُوَ السَّمِيعُ الْبَصِيرُ",
+          "ref": "الشورى 11"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Alá creó a todas las criaturas y nadie lo creó a Él. Lo sabe todo y no se asemeja a Su creación. Todas las criaturas necesitan de Él, pero Él no necesita de ellas."
+        },
+        {
+          "t": "q",
+          "x": "Nada se asemeja a Él, y Él es Quien todo lo oye y todo lo ve.",
+          "ref": "Corán 42:11"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الله واحد كامل في أسمائه وصفاته."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Alá es único y perfecto en Sus nombres y atributos."
+        }
+      ]
+    }
+  }
+}

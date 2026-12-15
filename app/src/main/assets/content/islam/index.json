@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "islam",
-  "count": 1,
+  "count": 3,
   "lessons": [
     {
       "id": "islam-0001",
@@ -9,7 +9,25 @@
       "status": "draft",
       "titles": {
         "ar": "ما هو الإسلام؟",
-        "es": "¿Qué es el Islam?"
+        "es": "¿Qué es el islam?"
+      }
+    },
+    {
+      "id": "islam-0002",
+      "number": 2,
+      "status": "draft",
+      "titles": {
+        "ar": "من هو الله؟",
+        "es": "¿Quién es Alá?"
+      }
+    },
+    {
+      "id": "islam-0003",
+      "number": 3,
+      "status": "draft",
+      "titles": {
+        "ar": "لماذا خلقنا الله؟",
+        "es": "¿Por qué nos creó Alá?"
       }
     }
   ]

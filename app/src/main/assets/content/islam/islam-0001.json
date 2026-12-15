@@ -1,201 +1,48 @@
 {
-  "schemaVersion": 1,
   "id": "islam-0001",
-  "windowId": "islam",
   "number": 1,
   "status": "draft",
   "titles": {
     "ar": "ما هو الإسلام؟",
-    "es": "¿Qué es el Islam?"
+    "es": "¿Qué es el islam?"
   },
+  "windowId": "islam",
   "parts": {
     "lesson": {
       "ar": [
         {
           "t": "p",
-          "x": "الإسلام هو دين الله الذي يدعو الإنسان إلى عبادة خالقه وحده دون شريك، والاستسلام له بالطاعة واتباع هدايته. وهو منهج متكامل للحياة يقوم على الإيمان والرحمة والعدل والأخلاق الحسنة."
+          "x": "الإسلام هو الاستسلام لله بالتوحيد والطاعة."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "El Islam es la religión de Allah que invita al ser humano a adorar únicamente a su Creador, sin asociarle nada, a someterse a Él mediante la obediencia y a seguir Su guía. Es un modo de vida integral basado en la fe, la misericordia, la justicia y las buenas cualidades morales."
+          "x": "El islam consiste en someterse a Alá, reconociendo Su unicidad y obedeciéndolo."
         }
       ]
     },
     "explanation": {
       "ar": [
         {
-          "t": "h2",
-          "x": "معنى الإسلام"
-        },
-        {
           "t": "p",
-          "x": "الإسلام يعني الاستسلام لله بالتوحيد والانقياد له بالطاعة. والاستسلام لله يعني قبول هدايته واتباع تعاليمه عن إيمان واقتناع."
-        },
-        {
-          "t": "h2",
-          "x": "الإسلام دين لجميع البشر"
-        },
-        {
-          "t": "p",
-          "x": "الإسلام ليس ديناً خاصاً بالعرب أو بشعب معين، وإنما هو رسالة لجميع البشر مهما اختلفت لغاتهم وألوانهم وجنسياتهم. ولا يحتاج الإنسان إلى التخلي عن هويته الثقافية ما دامت عاداته لا تخالف تعاليم الإسلام."
-        },
-        {
-          "t": "h2",
-          "x": "الإسلام دين الله"
+          "x": "الإسلام رسالة لجميع البشر، لا تختص بشعب أو لغة. ويظهر أثره في العبادة والصدق والعدل والرحمة."
         },
         {
           "t": "q",
-          "x": "قال الله تعالى: ﴿إِنَّ الدِّينَ عِندَ اللَّهِ الْإِسْلَامُ﴾. توضح الآية أن الإسلام هو الدين الذي ارتضاه الله لعباده، وأن أساسه قبول هدايته والاستسلام له.",
-          "ref": "آل عمران: 19"
-        },
-        {
-          "t": "h2",
-          "x": "الإسلام منهج للحياة"
-        },
-        {
-          "t": "p",
-          "x": "لا يقتصر الإسلام على الشعائر الدينية، بل ينظم علاقة الإنسان بخالقه وأسرته ومجتمعه. ويعلمه احترام الحقوق وتحمل المسؤولية والصدق في العمل وحسن التعامل مع الآخرين."
-        },
-        {
-          "t": "h2",
-          "x": "الإسلام دين الرحمة"
-        },
-        {
-          "t": "h",
-          "x": "قال رسول الله ﷺ: «مَنْ لَا يَرْحَمْ لَا يُرْحَمْ». يعلمنا هذا الحديث أن الرحمة من الأخلاق العظيمة في الإسلام، وتظهر في مساعدة المحتاجين والإحسان إلى الضعفاء والرفق بالإنسان والحيوان.",
-          "ref": "صحيح البخاري: 5997"
-        },
-        {
-          "t": "h2",
-          "x": "الإسلام دين العدل"
-        },
-        {
-          "t": "q",
-          "x": "قال الله تعالى: ﴿إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ﴾. والعدل يعني إعطاء الناس حقوقهم وعدم ظلمهم، أما الإحسان فيعني فعل الخير وحسن المعاملة.",
-          "ref": "النحل: 90"
-        },
-        {
-          "t": "h2",
-          "x": "الإسلام دين اليسر"
-        },
-        {
-          "t": "h",
-          "x": "قال رسول الله ﷺ: «إِنَّ الدِّينَ يُسْرٌ». يراعي الإسلام قدرة الإنسان وظروفه، ويمنح أصحاب الأعذار تيسيرات وفق أحكامه. ولا يعني اليسر إلغاء الواجبات، وإنما مراعاة الاستطاعة.",
-          "ref": "صحيح البخاري: 39"
-        },
-        {
-          "t": "h2",
-          "x": "الإسلام دين العلم"
-        },
-        {
-          "t": "p",
-          "x": "يشجع الإسلام الإنسان على التعلم والتفكر وطلب المعرفة النافعة. وينبغي للمسلم أن يتعلم دينه من المصادر الموثوقة، وألا يخجل من السؤال عما لا يفهمه."
-        },
-        {
-          "t": "h2",
-          "x": "عدم الإكراه في الدين"
-        },
-        {
-          "t": "q",
-          "x": "قال الله تعالى: ﴿لَا إِكْرَاهَ فِي الدِّينِ﴾. فلا يجوز إجبار الإنسان على اعتناق الإسلام، وإنما ينبغي تعريفه بالدين بالحكمة والاحترام.",
-          "ref": "البقرة: 256"
-        },
-        {
-          "t": "h2",
-          "x": "أثر الإسلام في الحياة"
-        },
-        {
-          "t": "p",
-          "x": "يظهر أثر الإسلام في أخلاق الإنسان وتصرفاته اليومية، مثل الصدق والأمانة والرحمة واحترام الآخرين. ولا يعني ذلك أن المسلم لا يخطئ، بل يسعى دائماً إلى إصلاح نفسه وتحسين أعماله."
+          "x": "إِنَّ الدِّينَ عِندَ اللَّهِ الْإِسْلَامُ",
+          "ref": "آل عمران 19"
         }
       ],
       "es": [
         {
-          "t": "h2",
-          "x": "El significado del Islam"
-        },
-        {
           "t": "p",
-          "x": "El Islam significa someterse a Allah mediante el monoteísmo y obedecerlo con sumisión. Someterse a Allah significa aceptar Su guía y seguir Sus enseñanzas con fe y convicción."
-        },
-        {
-          "t": "h2",
-          "x": "El Islam es una religión para toda la humanidad"
-        },
-        {
-          "t": "p",
-          "x": "El Islam no es una religión exclusiva de los árabes ni de un pueblo determinado, sino un mensaje para todos los seres humanos, sin importar sus lenguas, colores o nacionalidades. La persona no necesita abandonar su identidad cultural siempre que sus costumbres no contradigan las enseñanzas del Islam."
-        },
-        {
-          "t": "h2",
-          "x": "El Islam es la religión de Allah"
+          "x": "El islam es un mensaje para toda la humanidad, sin distinción de pueblo o idioma. Se refleja en la adoración, la sinceridad, la justicia y la misericordia."
         },
         {
           "t": "q",
-          "x": "Allah, el Altísimo, dijo: ﴿إِنَّ الدِّينَ عِندَ اللَّهِ الْإِسْلَامُ﴾. El versículo aclara que el Islam es la religión que Allah ha elegido para Sus siervos y que su base es aceptar Su guía y someterse a Él.",
-          "ref": "Al ‘Imran: 19"
-        },
-        {
-          "t": "h2",
-          "x": "El Islam es un modo de vida"
-        },
-        {
-          "t": "p",
-          "x": "El Islam no se limita a los actos de adoración ritual, sino que organiza la relación del ser humano con su Creador, con su familia y con su sociedad. Le enseña a respetar los derechos, asumir responsabilidades, ser sincero en el trabajo y tratar bien a los demás."
-        },
-        {
-          "t": "h2",
-          "x": "El Islam es una religión de misericordia"
-        },
-        {
-          "t": "h",
-          "x": "El Mensajero de Allah ﷺ dijo: «مَنْ لَا يَرْحَمْ لَا يُرْحَمْ». Este hadiz nos enseña que la misericordia es una de las grandes cualidades morales del Islam, y se manifiesta al ayudar al necesitado, hacer el bien a los débiles y ser compasivo con las personas y los animales.",
-          "ref": "Sahih al-Bujari: 5997"
-        },
-        {
-          "t": "h2",
-          "x": "El Islam es una religión de justicia"
-        },
-        {
-          "t": "q",
-          "x": "Allah, el Altísimo, dijo: ﴿إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ﴾. La justicia significa dar a las personas sus derechos y no oprimirlas, mientras que la excelencia (ihsan) significa hacer el bien y tratar a los demás con bondad.",
-          "ref": "An-Nahl: 90"
-        },
-        {
-          "t": "h2",
-          "x": "El Islam es una religión de facilidad"
-        },
-        {
-          "t": "h",
-          "x": "El Mensajero de Allah ﷺ dijo: «إِنَّ الدِّينَ يُسْرٌ». El Islam tiene en cuenta la capacidad y las circunstancias de la persona, y concede facilidades a quienes tienen excusas válidas conforme a sus normas. La facilidad no significa anular las obligaciones, sino tener en cuenta la capacidad real.",
-          "ref": "Sahih al-Bujari: 39"
-        },
-        {
-          "t": "h2",
-          "x": "El Islam es una religión de conocimiento"
-        },
-        {
-          "t": "p",
-          "x": "El Islam anima al ser humano a aprender, reflexionar y buscar el conocimiento beneficioso. El musulmán debe aprender su religión de fuentes confiables y no debe avergonzarse de preguntar aquello que no entiende."
-        },
-        {
-          "t": "h2",
-          "x": "No hay coacción en la religión"
-        },
-        {
-          "t": "q",
-          "x": "Allah, el Altísimo, dijo: ﴿لَا إِكْرَاهَ فِي الدِّينِ﴾. No está permitido obligar a nadie a aceptar el Islam; más bien, debe presentarse la religión con sabiduría y respeto.",
-          "ref": "Al-Baqarah: 256"
-        },
-        {
-          "t": "h2",
-          "x": "El efecto del Islam en la vida"
-        },
-        {
-          "t": "p",
-          "x": "El efecto del Islam se manifiesta en la moral y el comportamiento diario de la persona, como la sinceridad, la honradez, la misericordia y el respeto hacia los demás. Esto no significa que el musulmán no cometa errores, sino que siempre procura corregirse y mejorar sus acciones."
+          "x": "La religión ante Alá es el islam.",
+          "ref": "Corán 3:19"
         }
       ]
     },
@@ -203,13 +50,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "الإسلام هو دين عبادة الله وحده والاستسلام له بالطاعة. وهو رسالة لجميع البشر ومنهج متكامل للحياة، يقوم على الإيمان والرحمة والعدل والعلم والأخلاق الحسنة. ويدعو الإنسان إلى معرفة الحق والعمل به والسعي إلى رضا الله."
+          "x": "الإسلام عبادة الله واتباع هدايته."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "El Islam es la religión de adorar únicamente a Allah y someterse a Él mediante la obediencia. Es un mensaje para toda la humanidad y un modo de vida integral, basado en la fe, la misericordia, la justicia, el conocimiento y las buenas cualidades morales. Invita al ser humano a conocer la verdad, actuar conforme a ella y buscar la complacencia de Allah."
+          "x": "El islam consiste en adorar a Alá y seguir Su guía."
         }
       ]
     }

@@ -124,6 +124,13 @@
     <string name="about_goal_title">Nuestro objetivo</string>
     <string name="about_goal">Facilitar el aprendizaje del Islam a todas las personas, sea cual sea su idioma o nivel de conocimiento.</string>
     <string name="about_closing">Pedimos a Allah que haga de esta obra una obra útil y sincera por Su noble rostro.</string>
+
+    <!-- Dedicatoria -->
+    <string name="about_dedication_title">إهداء — Dedicatoria</string>
+    <string name="about_dedication_basmala">En el nombre de Alá, el Compasivo, el Misericordioso.</string>
+    <string name="about_dedication_subtitle">Dedicatoria</string>
+    <string name="about_dedication_names">señor Darmache Toumi y de la señora Guendouz Fatima Zahra</string>
+    <string name="about_dedication_body">Esta obra está dedicada a la memoria del %1$s. Que Alá los cubra con Su infinita misericordia.\n\nPedimos a Alá que haga de esta obra una caridad continua en su nombre, que perdone sus pecados, ilumine sus tumbas, eleve sus grados y les conceda el más alto nivel del Paraíso.\n\nQue Alá haga que cada conocimiento beneficioso adquirido a través de esta aplicación se sume a sus buenas obras y nos reúna con ellos en los jardines del Paraíso.</string>
     <!-- Colores de iconos -->
     <string name="settings_icon_colors">Colores de los iconos</string>
     <string name="settings_icon_one_color">Un mismo color para todos los iconos</string>

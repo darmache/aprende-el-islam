@@ -32,9 +32,11 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
@@ -46,6 +48,8 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.islam.paratodos.R
+import com.islam.paratodos.ui.LessonStore
+import com.islam.paratodos.ui.lessons.LessonLang
 
 private val WhatsAppGreen = Color(0xFF25D366)
 
@@ -57,6 +61,8 @@ private val WhatsAppGreen = Color(0xFF25D366)
 fun AboutScreen(onBack: () -> Unit) {
     val scheme = MaterialTheme.colorScheme
     val context = LocalContext.current
+    val isDark = scheme.background.luminance() < 0.5f
+    val lang = remember { LessonStore.lessonLanguage(context) }
 
     Column(
         modifier = Modifier
@@ -195,6 +201,8 @@ fun AboutScreen(onBack: () -> Unit) {
                 .padding(horizontal = 10.dp),
         )
 
+        DedicationCard(lang = lang, isDark = isDark)
+
         Spacer(modifier = Modifier.height(6.dp))
 
         Column(
@@ -286,5 +294,150 @@ private fun AboutCard(
             )
         }
         content()
+    }
+}
+
+/**
+ * Tarjeta de elegancia con marco dorado y zoclo estilo islámico.
+ * Muestra el texto del édedicace en el idioma seleccionado,
+ * con dirección de escritura automática (RTL árabe, LTR español)
+ * y soporte para los dos temas de color.
+ */
+@Composable
+private fun DedicationCard(lang: LessonLang, isDark: Boolean) {
+    val scheme = MaterialTheme.colorScheme
+    val context = LocalContext.current
+    val gold = Color(0xFFD4A017)
+    val goldDark = Color(0xFFB8860B)
+    val frame = if (isDark) goldDark else gold
+
+    // Fuerza el idioma de los recursos según la elección del usuario (AR/ES),
+    // independientemente del idioma del sistema.
+    val dedicatedContext = context.createConfigurationContext(
+        android.content.res.Configuration().apply {
+            setLocale(if (lang == LessonLang.AR) java.util.Locale("ar") else java.util.Locale("es"))
+        },
+    )
+
+    val res = dedicatedContext.resources
+    val title = res.getString(R.string.about_dedication_title)
+    val basmala = res.getString(R.string.about_dedication_basmala)
+    val subtitle = res.getString(R.string.about_dedication_subtitle)
+    val names = res.getString(R.string.about_dedication_names)
+    val body = res.getString(R.string.about_dedication_body, names)
+
+    val align = if (lang.rtl) TextAlign.End else TextAlign.Start
+
+    Box(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 4.dp, vertical = 2.dp)
+            .clip(RoundedCornerShape(26.dp)),
+        contentAlignment = Alignment.Center,
+    ) {
+        // Marco dorado exterior
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(26.dp))
+                .background(frame)
+                .padding(3.dp),
+        ) {
+            // Fondo interior suave
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(if (isDark) scheme.surfaceVariant else Color.White)
+                    .clip(RoundedCornerShape(22.dp))
+                    .padding(20.dp),
+            ) {
+                // Adorno superior (línea dorada con centro)
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.Center,
+                ) {
+                    Spacer(modifier = Modifier.weight(1f))
+                    Box(
+                        modifier = Modifier
+                            .size(10.dp)
+                            .clip(CircleShape)
+                            .background(frame),
+                    )
+                    Spacer(modifier = Modifier.weight(1f))
+                }
+                Spacer(modifier = Modifier.height(12.dp))
+
+                // Basmala (en árabe o español, centrado y destacada)
+                Text(
+                    text = basmala,
+                    fontSize = 16.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    fontFamily = FontFamily.Serif,
+                    color = frame,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                Spacer(modifier = Modifier.height(8.dp))
+
+                // Subtítulo: «إهداء» / «Dedicatoria»
+                Text(
+                    text = subtitle,
+                    fontSize = 20.sp,
+                    fontWeight = FontWeight.Bold,
+                    fontFamily = FontFamily.Serif,
+                    color = scheme.onSurface,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                Spacer(modifier = Modifier.height(16.dp))
+
+                // Nombres destacados
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(16.dp))
+                        .background(if (isDark) frame.copy(alpha = 0.18f) else frame.copy(alpha = 0.12f))
+                        .padding(horizontal = 16.dp, vertical = 12.dp),
+                ) {
+                    Text(
+                        text = names,
+                        fontSize = 15.5.sp,
+                        fontWeight = FontWeight.Bold,
+                        fontFamily = FontFamily.Serif,
+                        color = frame,
+                        textAlign = align,
+                        modifier = Modifier.fillMaxWidth(),
+                    )
+                }
+                Spacer(modifier = Modifier.height(16.dp))
+
+                // Cuerpo del édedicace
+                Text(
+                    text = body,
+                    fontSize = 14.5.sp,
+                    lineHeight = 25.sp,
+                    color = scheme.onSurface.copy(alpha = 0.9f),
+                    textAlign = align,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+
+                Spacer(modifier = Modifier.height(12.dp))
+
+                // Adorno inferior
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.Center,
+                ) {
+                    Spacer(modifier = Modifier.weight(1f))
+                    Box(
+                        modifier = Modifier
+                            .size(10.dp)
+                            .clip(CircleShape)
+                            .background(frame),
+                    )
+                    Spacer(modifier = Modifier.weight(1f))
+                }
+            }
+        }
     }
 }

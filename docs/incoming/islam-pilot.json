@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "windowId": "islam",
+  "count": 3,
+  "lessons": [
+    {
+      "id": "islam-0001",
+      "number": 1,
+      "status": "draft",
+      "titles": {
+        "ar": "ما هو الإسلام؟",
+        "es": "¿Qué es el islam?"
+      },
+      "content": {
+        "ar": {
+          "lesson": "الإسلام هو الاستسلام لله بالتوحيد والطاعة.",
+          "explanation": "الإسلام رسالة لجميع البشر، لا تختص بشعب أو لغة. ويظهر أثره في العبادة والصدق والعدل والرحمة.",
+          "summary": "الإسلام عبادة الله واتباع هدايته."
+        },
+        "es": {
+          "lesson": "El islam consiste en someterse a Alá, reconociendo Su unicidad y obedeciéndolo.",
+          "explanation": "El islam es un mensaje para toda la humanidad, sin distinción de pueblo o idioma. Se refleja en la adoración, la sinceridad, la justicia y la misericordia.",
+          "summary": "El islam consiste en adorar a Alá y seguir Su guía."
+        }
+      },
+      "evidence": [
+        {
+          "type": "quran",
+          "textAr": "إِنَّ الدِّينَ عِندَ اللَّهِ الْإِسْلَامُ",
+          "meaningEs": "La religión ante Alá es el islam.",
+          "sourceAr": "آل عمران 19",
+          "sourceEs": "Corán 3:19",
+          "excerpt": true
+        }
+      ]
+    },
+    {
+      "id": "islam-0002",
+      "number": 2,
+      "status": "draft",
+      "titles": {
+        "ar": "من هو الله؟",
+        "es": "¿Quién es Alá?"
+      },
+      "content": {
+        "ar": {
+          "lesson": "الله هو الخالق الواحد الذي لا شريك له.",
+          "explanation": "الله خلق جميع المخلوقات، ولم يخلقه أحد. وهو يعلم كل شيء ولا يشبه خلقه. وجميع المخلوقات تحتاج إليه، وهو غني عنها.",
+          "summary": "الله واحد كامل في أسمائه وصفاته."
+        },
+        "es": {
+          "lesson": "Alá es el único Creador, sin asociados.",
+          "explanation": "Alá creó a todas las criaturas y nadie lo creó a Él. Lo sabe todo y no se asemeja a Su creación. Todas las criaturas necesitan de Él, pero Él no necesita de ellas.",
+          "summary": "Alá es único y perfecto en Sus nombres y atributos."
+        }
+      },
+      "evidence": [
+        {
+          "type": "quran",
+          "textAr": "لَيْسَ كَمِثْلِهِ شَيْءٌ وَهُوَ السَّمِيعُ الْبَصِيرُ",
+          "meaningEs": "Nada se asemeja a Él, y Él es Quien todo lo oye y todo lo ve.",
+          "sourceAr": "الشورى 11",
+          "sourceEs": "Corán 42:11",
+          "excerpt": true
+        }
+      ]
+    },
+    {
+      "id": "islam-0003",
+      "number": 3,
+      "status": "draft",
+      "titles": {
+        "ar": "لماذا خلقنا الله؟",
+        "es": "¿Por qué nos creó Alá?"
+      },
+      "content": {
+        "ar": {
+          "lesson": "خلقنا الله لعبادته وحده.",
+          "explanation": "العبادة تشمل الأعمال التي يحبها الله، مثل الصلاة والصدق والإحسان. ويمكن أن يصبح العمل المباح عبادة إذا قصد به الإنسان الخير ورضا الله. والله لا يحتاج إلى عبادتنا، وإنما نحن المحتاجون إليه.",
+          "summary": "غاية خلق الإنسان عبادة الله وحده."
+        },
+        "es": {
+          "lesson": "Alá nos creó para adorarlo únicamente a Él.",
+          "explanation": "La adoración incluye las obras que Alá ama, como la oración, la sinceridad y la bondad. Una actividad permitida puede convertirse en adoración si se realiza con una buena intención y buscando la complacencia de Alá. Él no necesita nuestra adoración; nosotros necesitamos de Él.",
+          "summary": "La finalidad de la creación del ser humano es adorar únicamente a Alá."
+        }
+      },
+      "evidence": [
+        {
+          "type": "quran",
+          "textAr": "وَمَا خَلَقْتُ الْجِنَّ وَالْإِنسَ إِلَّا لِيَعْبُدُونِ",
+          "meaningEs": "No he creado a los genios y a los seres humanos sino para que Me adoren.",
+          "sourceAr": "الذاريات 56",
+          "sourceEs": "Corán 51:56",
+          "excerpt": false
+        }
+      ]
+    }
+  ]
+}

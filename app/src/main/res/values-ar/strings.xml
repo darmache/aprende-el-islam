@@ -124,6 +124,13 @@
     <string name="about_goal_title">هدفنا</string>
     <string name="about_goal">تسهيل تعلم الإسلام لجميع الناس، مهما كانت لغتهم أو مستواهم المعرفي.</string>
     <string name="about_closing">نسأل الله أن يجعل هذا العمل نافعًا وخالصًا لوجهه الكريم.</string>
+
+    <!-- الإهداء -->
+    <string name="about_dedication_title">إهداء — Dedicatoria</string>
+    <string name="about_dedication_basmala">بسم الله الرحمن الرحيم</string>
+    <string name="about_dedication_subtitle">إهداء</string>
+    <string name="about_dedication_names">السيد درمش تومي والسيدة ڨندوز فاطمة الزهراء</string>
+    <string name="about_dedication_body">هذا العمل إهداء إلى روح %1$s، رحمهما الله رحمة واسعة.\n\nنسأل الله العظيم أن يجعل هذا العمل صدقة جارية عنهما، وأن يغفر لهما ويرحمهما، وينير قبريهما، ويرفع درجاتهما، ويسكنهما الفردوس الأعلى من الجنة.\n\nاللهم اجعل كل علم نافع يُكتسب من هذا التطبيق في ميزان حسناتهما، واجمعنا بهما في جنات النعيم.</string>
     <!-- ألوان الأيقونات -->
     <string name="settings_icon_colors">ألوان الأيقونات</string>
     <string name="settings_icon_one_color">لون واحد لكل الأيقونات</string>

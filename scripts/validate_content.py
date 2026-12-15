@@ -33,7 +33,7 @@ STATUSES = ("draft", "published", "hidden")
 
 WINDOW_ID = re.compile(r"^[a-z0-9_]{2,32}$")
 LESSON_ID = re.compile(r"^[a-z0-9_]{2,32}-\d{4}$")
-QURAN_REF = re.compile(r"[\w\u0600-\u06FF][\w\u0600-\u06FF\s'’._-]*[:：]\s*\d+")
+QURAN_REF = re.compile(r"[\w\u0600-\u06FF][\w\u0600-\u06FF\s'’._-]*[:：]?\s*\d+")
 
 AR_SOURCES = (
     "صحيح", "سنن", "رواه", "مسند", "موطأ", "البخاري", "مسلم",

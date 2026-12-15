@@ -86,6 +86,72 @@ def load_json(path: Path) -> dict:
         fail(f"ملف JSON تالف: {path} ({exc})")
 
 
+def transform_pilot_to_internal(lesson: dict) -> dict:
+    """
+    يحول صيغة الملف الرائد (content.ar.lesson كنص بسيط + evidence)
+    إلى البنية الداخلية (parts مع كتل بمype p/q/h).
+
+    صيغة الملف الرائد:
+      content.ar.lesson: "نص"
+      content.ar.explanation: "نص"
+      content.ar.summary: "نص"
+      evidence: [{type: "quran", textAr: "...", sourceAr: "...", ...}]
+
+    صيغة الهدف:
+      parts.lesson.ar: [{"t": "p", "x": "نص"}]
+      parts.explanation.ar: [{"t": "p", "x": "نص"}, {"t": "q", "x": "...", "ref": "..."}]
+      parts.summary.ar: [{"t": "p", "x": "نص"}]
+    """
+    result = dict(lesson)
+    result["windowId"] = lesson.get("windowId")  # يُورّث من مستوى النافذة عند الاستيراد
+    content = lesson.get("content")
+    evidence = lesson.get("evidence", [])
+
+    if not isinstance(content, dict):
+        # بالفعل بصيغة internal (parts) — لا يحتاج تحويل
+        return result
+
+    parts = {}
+    for part_name in PART_NAMES:
+        parts[part_name] = {}
+        for lang in LANGS:
+            lang_content = content.get(lang)
+            if not isinstance(lang_content, dict):
+                fail(f"درس {lesson.get('id')}: content.{lang} غير موجود أو غير صالح")
+
+            text = lang_content.get(part_name, "") or ""
+            blocks = [{"t": "p", "x": text}]
+
+            # إضافة الأدلة كأBlockات في قسم الشرح فقط
+            if part_name == "explanation":
+                for ev in evidence:
+                    ev_type = ev.get("type")
+                    if ev_type == "quran":
+                        if lang == "ar":
+                            ev_text = ev.get("textAr", "")
+                            ev_ref = ev.get("sourceAr", "")
+                        else:
+                            ev_text = ev.get("meaningEs", "")
+                            ev_ref = ev.get("sourceEs", "")
+                        blocks.append({"t": "q", "x": ev_text, "ref": ev_ref})
+                    elif ev_type == "hadith":
+                        if lang == "ar":
+                            ev_text = ev.get("textAr", "")
+                            ev_ref = ev.get("sourceAr", "")
+                        else:
+                            ev_text = ev.get("meaningEs", "")
+                            ev_ref = ev.get("sourceEs", "")
+                        blocks.append({"t": "h", "x": ev_text, "ref": ev_ref})
+
+            parts[part_name][lang] = blocks
+
+    result["parts"] = parts
+    # إزالة حقول الصيغة الرائدة التي ليست جزءاً من البنية الداخلية
+    result.pop("content", None)
+    result.pop("evidence", None)
+    return result
+
+
 def validate_block(block: dict, where: str, lang: str, errors: list[str]) -> None:
     if not isinstance(block, dict):
         errors.append(f"{where}: كتلة غير صالحة")
@@ -184,10 +250,11 @@ def validate_bulk_file(data: dict, path: Path, errors: list[str]) -> str | None:
         errors.append(f"{path}: windowId غير معترف به أو مفقود ({window_id!r})")
         return None
     titles = data.get("windowTitle")
-    if not isinstance(titles, dict):
-        errors.append(f"{path}: عناوين النافذة ناقصة")
-    else:
-        vc.validate_titles(titles, f"{path}/windowTitle", errors)
+    if titles is not None:
+        if not isinstance(titles, dict):
+            errors.append(f"{path}: عناوين النافذة غير صالحة")
+        else:
+            vc.validate_titles(titles, f"{path}/windowTitle", errors)
     lessons = data.get("lessons")
     if not isinstance(lessons, list):
         errors.append(f"{path}: قائمة الدروس ناقصة")
@@ -293,6 +360,22 @@ def split_bulk_to_internal(
 def import_one(bulk_path: Path, assets: Path) -> int:
     errors: list[str] = []
     data = load_json(bulk_path)
+
+    # تحويل دروس الصيغة الرائدة (content + evidence) إلى البنية الداخلية (parts)
+    lessons = data.get("lessons")
+    window_id_from_file = data.get("windowId")
+    if isinstance(lessons, list):
+        transformed = []
+        for lesson in lessons:
+            if isinstance(lesson, dict) and "content" in lesson:
+                t = transform_pilot_to_internal(lesson)
+                if window_id_from_file:
+                    t["windowId"] = window_id_from_file
+                transformed.append(t)
+            else:
+                transformed.append(lesson)
+        data["lessons"] = transformed
+
     window_id = validate_bulk_file(data, bulk_path, errors)
     if errors:
         for e in errors:

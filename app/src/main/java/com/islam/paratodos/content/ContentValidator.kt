@@ -10,7 +10,7 @@ package com.islam.paratodos.content
 object ContentValidator {
     private val WINDOW_ID = Regex("^[a-z0-9_]{2,32}$")
     private val LESSON_ID = Regex("^[a-z0-9_]{2,32}-\\d{4}$")
-    private val QURAN_REF = Regex("[\\p{L}\\d][\\p{L}\\d\\s'’._-]*[:：]\\s*\\d+")
+    private val QURAN_REF = Regex("[\\p{L}\\d][\\p{L}\\d\\s'’._-]*[:：]?\\s*\\d+")
 
     private val AR_SOURCES = listOf(
         "صحيح", "سنن", "رواه", "مسند", "موطأ", "البخاري", "مسلم",
