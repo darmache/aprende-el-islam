@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "islam",
-  "count": 102,
+  "count": 107,
   "lessons": [
     {
       "id": "islam-0001",
@@ -919,6 +919,51 @@
       "titles": {
         "ar": "الاستعداد للموت وحسن الخاتمة",
         "es": "Prepararse para la muerte y el buen final"
+      }
+    },
+    {
+      "id": "islam-0103",
+      "number": 103,
+      "status": "published",
+      "titles": {
+        "ar": "مولد النبي وبعثته والاقتداء به",
+        "es": "El nacimiento del Profeta, su misión y seguirlo"
+      }
+    },
+    {
+      "id": "islam-0104",
+      "number": 104,
+      "status": "published",
+      "titles": {
+        "ar": "الهجرة إلى المدينة وبناء المجتمع",
+        "es": "La Hégira a Medina y construir la sociedad"
+      }
+    },
+    {
+      "id": "islam-0105",
+      "number": 105,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة بدر الكبرى وثبات المؤمنين",
+        "es": "La Gran Batalla de Badr y la firmeza de los creyentes"
+      }
+    },
+    {
+      "id": "islam-0106",
+      "number": 106,
+      "status": "published",
+      "titles": {
+        "ar": "صلح الحديبية والحكمة والصبر",
+        "es": "La Tregua de Hudaybiyyah, la sabiduría y la paciencia"
+      }
+    },
+    {
+      "id": "islam-0107",
+      "number": 107,
+      "status": "published",
+      "titles": {
+        "ar": "فتح مكة والعفو عند المقدرة",
+        "es": "La Conquista de La Meca y perdonar teniendo poder"
       }
     }
   ]
