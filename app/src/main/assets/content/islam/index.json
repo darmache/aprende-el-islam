@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "islam",
-  "count": 72,
+  "count": 77,
   "lessons": [
     {
       "id": "islam-0001",
@@ -649,6 +649,51 @@
       "titles": {
         "ar": "خدمة المجتمع والتطوع ونفع الناس",
         "es": "Servir a la sociedad, el voluntariado y beneficiar a la gente"
+      }
+    },
+    {
+      "id": "islam-0073",
+      "number": 73,
+      "status": "published",
+      "titles": {
+        "ar": "المحافظة على البيئة وترشيد الموارد",
+        "es": "Proteger el medio ambiente y racionalizar los recursos"
+      }
+    },
+    {
+      "id": "islam-0074",
+      "number": 74,
+      "status": "published",
+      "titles": {
+        "ar": "الإصلاح بين الناس وحل النزاعات",
+        "es": "Reconciliar a la gente y resolver las disputas"
+      }
+    },
+    {
+      "id": "islam-0075",
+      "number": 75,
+      "status": "published",
+      "titles": {
+        "ar": "الأخوة والوحدة ونبذ الفرقة بين المسلمين",
+        "es": "La hermandad y la unidad y rechazar la división entre los musulmanes"
+      }
+    },
+    {
+      "id": "islam-0076",
+      "number": 76,
+      "status": "published",
+      "titles": {
+        "ar": "التعايش السلمي واحترام الآخرين",
+        "es": "La coexistencia pacífica y el respeto a los demás"
+      }
+    },
+    {
+      "id": "islam-0077",
+      "number": 77,
+      "status": "published",
+      "titles": {
+        "ar": "الثبات والاستقامة عند الفتن",
+        "es": "La firmeza y la rectitud ante las tentaciones"
       }
     }
   ]

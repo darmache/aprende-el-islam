@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "id": "islam-0074",
+  "windowId": "islam",
+  "number": 74,
+  "status": "published",
+  "titles": {
+    "ar": "الإصلاح بين الناس وحل النزاعات",
+    "es": "Reconciliar a la gente y resolver las disputas"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الإصلاح بين الناس سعي عادل لإطفاء الخصومات ورد الحقوق وإعادة الألفة بين الإخوة المتخاصمين. نتعرّف على فضله وآداب الوسيط وخطوات حل النزاع بلا ظلم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Reconciliar a la gente es un esfuerzo justo para apagar las disputas, devolver los derechos y restaurar la concordia entre hermanos enfrentados. Conocemos su mérito, las normas del mediador y los pasos para resolver la disputa sin opresión."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الإصلاح بين الناس هو السعي الصادق لإنهاء الخصومات ورد الحقوق وإعادة الألفة بين المتخاصمين بالعدل والحكمة، من غير ظلم ولا محاباة ولا نشر للأسرار. فكثير من البيوت والصداقات والجماعات تمزقت بسبب سوء تفاهم صغير ارتقى إلى عداوة دائمة لأن لا وسيط عادل تدخل في الوقت المناسب. والمصلح الحقيقي لا ينقل الكلام بين الطرفين ليوقد النار، بل يطفئها بالسماع الهادئ والإنصاف والكلمة الطيبة. وفي هذا الدرس نتعرف على فضل الإصلاح بين الإخوة، وآداب الوسيط العادل، وخطوات حل النزاع من غير أن تُهدر الحقوق أو تُجبر القلوب على صلح كاذب."
+        },
+        {
+          "t": "h2",
+          "x": "المؤمنون إخوة يصلحون"
+        },
+        {
+          "t": "p",
+          "x": "حين يقرر الله أن المؤمنين إخوة، يجعل النزاع بينهم خروجًا عن الأصل الذي ينبغي أن يعودوا إليه بسرعة، لا حالة دائمة يُعتاد عليها. فالأخ لا يترك أخاه في خصومته وحده، بل يسعى إلى تقريب القلوب ورد الحقوق وطي صفحة الغضب. فالإصلاح ليس ترفًا اجتماعيًا، بل عبادة تطفئ نار العداوة وتحفظ الجماعة من التمزق. وقد يكون المصلح بلسانه وحده، بأن ينقل كلمة طيبة ويذكّر الطرفين بفضل العفو وصلة الرحم، وقد يكون بماله، بأن يسدد دينًا أو يعوض ضررًا، وقد يكون بوقته، بأن يجلس ويسمع ويقترح حلًا عادلًا يرضي الطرفين. فكل هذه الوجوه من البر الذي يحبه الله ويأجر عليه المصلحين."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+          "ref": "الحجرات: 10"
+        },
+        {
+          "t": "p",
+          "x": "تقرر الآية أن المؤمنين إخوة، وتأمرهم بأن يصلحوا بين أخويهم وأن يتقوا الله لعلهم يُرحمون. فالأخوة هنا ليست شعارًا عاطفيًا، بل رابطة توجب النصر والستر وحسن النية وسلامة الصدر. فإذا وقع خلاف بين مسلمين وجب التدخل بالإصلاح لا بالتحريض، وبالتقوى التي تمنع المصلح من أن يميل لهوى أو قرابة أو مصلحة. فالرحمة الموعودة لمن اتقى الله في إصلاحه، لأنه سعى في إطفاء فتنة قد تمتد إلى بيوت وأجيال. ومن هنا كانت وساطة الإصلاح أمانة ثقيلة: من سمع من طرفين فلا ينقل كلامًا يجرح، ومن اقترح حلًا فليجعله عادلًا لا إسكاتًا للضعيف، ومن شهد على صلح فليحفظ العهد ولا يسمح بنقضه بعد الاستقرار."
+        },
+        {
+          "t": "h2",
+          "x": "آداب الوسيط العادل"
+        },
+        {
+          "t": "p",
+          "x": "أول أدب للوسيط أن يكون عادلًا لا يميل لصديق ولا لقريب ولا لمن أغناه أو ساعده، وأن يسمع الطرفين بلا مقاطعة واستعجال حكم. فكثير من الخلافات تتفاقم لأن كل طرف يشعر أن صوته لم يُسمع أو أن الوسيط حسم الأمر قبل أن يفهم. وثاني أدبه أن يحفظ السر فلا ينشر ما سمعه في مجالس أخرى ليكسب ودًا، وأن لا يهدد بالفضيحة إن لم يقبل أحد الطرفين حله. وثالث أدبه أن يفرق بين المشاعر والحقوق: فيواسي الغاضب بكلمة لينة، ثم يرد الحق إلى صاحبه بلا مجاملة. فإذا كان النزاع حول مال أو ضرر وجب رد الحق أو التعويض العادل، ولا يكفي أن يقال: تصالحا وانسيَا، والحق ما يزال عند ظالمه. فالصلح العادل يجمع بين راحة القلوب وسلامة الحقوق."
+        },
+        {
+          "t": "list",
+          "items": [
+            "سماع الطرفين بلا مقاطعة ولا حكم مسبق.",
+            "حفظ أسرار الخصومة وعدم نقل الكلام المؤجج.",
+            "رد الحقوق والتعويض العادل قبل طلب الصفح.",
+            "اقتراح حل واقعي يحفظ كرامة الطرفين.",
+            "توثيق الصلح والالتزام به من غير نقض ولا تحريض."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "ومن خطوات حل النزاع أن يبدأ المصلح بتهدئة النفوس، فيجلس كل طرف في وقت مناسب وكلام مهذب، ثم يُعاد عرض المشكلة من غير إثارة للمهانات القديمة. فإن كان الخلاف سوء فهم وجب توضيح المقصود والاعتذار عن الخطأ اللفظي، وإن كان حول حق مالي رُد الحق أو قُسّم بالعدل، وإن كان حول إساءة متبادلة طُلب العفو بعد الاعتراف والتعويض. ولا يُجبر أحد على مصالحة تذله أو تتنازل عن حق ثابت بغير رضاه، فإن الصلح الذي يبنى على الإكراه لا يدوم وإن بدا هدوءًا مؤقتًا. وليُختم الصلح بوعد واضح بالتزام جديد، ثم بزيارة أو هدية أو كلمة مصالحة تُعيد الدفء إلى القلوب. فبهذه الخطوات يبنى صلح راسخ لا مجرد سكوت موقت ينتظر أول شرارة."
+        },
+        {
+          "t": "p",
+          "x": "ويجب أن يعلم المصلح أن بعض النزاعات لا تُحل بالتراضي وحده، بل تحتاج إلى حكم أو سلطان إذا تعلق الأمر بجريمة أو اعتداء على مال أو عرض أو سلامة عامة. فلا يجوز للمصلح أن يستر مجرمًا بحجة منع الفتنة، ولا أن يجبر مظلومًا على التنازل عن حقه ليبدو صلحًا ناجحًا في المجالس. بل يفرق بين خلافات القلوب التي يعالجها العفو، وحقوق العباد التي يجب ردها، والجرائم العامة التي تتولاها الجهات المختصة بالعدل. فبهذا التمييز يكون الإصلاح رحيمًا ومنضبطًا، لا غطاء للظلم ولا مصيدة للضعفاء. ومن سعى في إصلاح باطل فقد شارك في ظلمه وإن رفع شعار الصلح والإخاء."
+        },
+        {
+          "t": "h2",
+          "x": "ثمرة الصلح في المجتمع"
+        },
+        {
+          "t": "p",
+          "x": "إذا عاش الناس بثقافة الإصلاح قلّت العداوات واطمأنت البيوت، ووجد المتخاصمان من يعينهما على العودة بدل من ينقل لهما كلام الفتنة. فالمجتمع الذي يكرّم المصلحين العادلين يحفظ أمنه الداخلي ويمنع تحول الخلافات الصغيرة إلى حروب أهلية مصغرة في العائلات والأحياء. أما المجتمع الذي يتلذذ بنقل الشائعات وتأجيج الخصومات فيصير كله ساحة صراع لا يهدأ فيها قلب. فليعلّم الوالدان الأبناء فن الاعتذار وقبول النصيحة وطلب الصلح بحفظ الكرامة، وليحترم الكبار من سعى في الإصلاح بلا رياء. فبهذه التربية الجماعية تصير الأخوة واقعًا يُعاش في البيوت والأسواق والمساجد، لا مجرد كلمة تُقال في الخطب والمناسبات."
+        },
+        {
+          "t": "p",
+          "x": "وفي ختام الدرس، تذكّر أن المصلح بين إخوته وسيط إلى رحمة الله إن أخلص وعدل، وأن المتخاصم قد ينتظر كلمتك الطيبة ليعود أخًا بعد أن تعب من الخصومة. فإذا علمت بنزاع فسارع بالسماع العادل، ولا تنقل كلامًا يضرم النار، ولا تطلب صلحًا يظلم ضعيفًا ليرتاح الجميع شكليًا. فبذلك تكون من المتقين الذين تُرحم بهم الجماعة وتسكن بهم الفتن. فاللهم اجعلنا مصلحين عادلين بين عبادك، واهد قلوب المتخاصمين إلى الحق، واجمع شمل الأسر والأصدقاء على مودة ورحمة وتقوى."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Reconciliar a la gente es el esfuerzo sincero de terminar las disputas, devolver los derechos y restaurar la concordia entre los adversarios con justicia y sabiduría, sin opresión, favoritismo ni difusión de secretos. Muchas casas, amistades y grupos se rompieron por un pequeño malentendido que ascendió a enemistad permanente porque ningún mediador justo intervino en el momento adecuado. El reconciliador verdadero no transmite palabras entre ambas partes para encender el fuego, sino que lo apaga con la escucha tranquila, la equidad y la palabra buena. En esta lección conocemos el mérito de reconciliar entre hermanos, las normas del mediador justo, y los pasos para resolver la disputa sin desperdiciar los derechos ni obligar a los corazones a una reconciliación falsa."
+        },
+        {
+          "t": "h2",
+          "x": "Los creyentes son hermanos que se reconcilian"
+        },
+        {
+          "t": "p",
+          "x": "Cuando Alá decide que los creyentes son hermanos, hace de la disputa entre ellos una salida del origen al que deben volver pronto, y no un estado permanente al que se acostumbren. El hermano no deja a su hermano en su disputa solo, sino que busca acercar los corazones, devolver los derechos y pasar la página de la ira. La reconciliación no es un lujo social, sino una adoración que apaga el fuego de la enemistad y guarda al grupo de la ruptura. El reconciliador puede ser con su lengua solamente, transmitiendo una palabra buena y recordando a ambas partes el mérito del perdón y la unión familiar, puede ser con su dinero pagando una deuda o compensando un daño, y puede ser con su tiempo sentándose, escuchando y proponiendo una solución justa que satisfaga a ambas partes. Todas estas formas son del bien que Alá ama y recompensa a los reconciliadores."
+        },
+        {
+          "t": "q",
+          "x": "Todos los creyentes son hermanos. Por tanto, reconciliad a vuestros hermanos [cuando estén enemistados], y sed conscientes de Dios, para que seáis agraciados con Su misericordia.",
+          "ref": "Corán 49:10"
+        },
+        {
+          "t": "p",
+          "x": "La aleya decide que los creyentes son hermanos, y les ordena reconciliar entre sus hermanos y ser conscientes de Alá para que se les muestre misericordia. La hermandad aquí no es un lema emocional, sino un vínculo que obliga al apoyo, al ocultamiento, a la buena intención y a la pureza del pecho. Si ocurre un desacuerdo entre dos musulmanes, hay que intervenir reconciliando y no incitando, con la consciencia de Alá que impide al reconciliador inclinarse por capricho, parentesco o interés. La misericordia prometida es para quien teme a Alá en su reconciliación, porque buscó apagar una discordia que puede extenderse a casas y generaciones. De aquí que la mediación de la reconciliación es una confianza pesada: quien oyó de ambas partes no transmite una palabra que hiera, quien propone una solución que la haga justa y no silenciadora del débil, y quien testifica una reconciliación que guarde el pacto y no permita romperlo tras la estabilidad."
+        },
+        {
+          "t": "h2",
+          "x": "Normas del mediador justo"
+        },
+        {
+          "t": "p",
+          "x": "La primera norma del mediador es ser justo, sin inclinarse por un amigo, un pariente ni quien lo enriqueció o lo ayudó, y oír a ambas partes sin interrupción ni precipitación de juicio. Muchas disputas se agravan porque cada parte siente que su voz no fue oída o que el mediador decidió el asunto antes de entenderlo. Su segunda norma es guardar el secreto sin difundir lo que oyó en otras reuniones para ganar afecto, y no amenazar con el escándalo si una parte no acepta su solución. Su tercera norma es distinguir entre los sentimientos y los derechos: consuela al enojado con una palabra suave, y luego devuelve el derecho a su dueño sin adulación. Si la disputa es sobre dinero o daño, hay que devolver el derecho o compensar justamente, y no basta decir: reconciliaos y olvidad, mientras el derecho sigue en manos de su opresor. La reconciliación justa une el descanso de los corazones con la salud de los derechos."
+        },
+        {
+          "t": "list",
+          "items": [
+            "Oír a ambas partes sin interrupción ni juicio previo.",
+            "Guardar los secretos de la disputa y no transmitir palabras incendiarias.",
+            "Devolver los derechos y compensar justamente antes de pedir el perdón.",
+            "Proponer una solución realista que guarde la dignidad de ambas partes.",
+            "Documentar la reconciliación y cumplirla sin romperla ni incitar."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Entre los pasos para resolver la disputa está que el reconciliador comience calmando las almas, sentando a cada parte en un tiempo adecuado y una palabra culta, y luego se vuelva a presentar el problema sin suscitar humillaciones antiguas. Si el desacuerdo es un malentendido, hay que aclarar la intención y disculparse por el error verbal; si es sobre un derecho financiero, se devuelve el derecho o se reparte con justicia; y si es sobre ofensas mutuas, se pide el perdón tras la confesión y la compensación. Nadie es obligado a una reconciliación que lo humille o renuncie a un derecho fijo sin su consentimiento, porque la reconciliación construida sobre la coerción no dura aunque parezca una calma temporal. Que la reconciliación se cierre con una promesa clara de un compromiso nuevo, luego con una visita, un regalo o una palabra de reconciliación que devuelva el calor a los corazones. Con estos pasos se construye una reconciliación firme y no un simple silencio temporal que espera la primera chispa."
+        },
+        {
+          "t": "p",
+          "x": "El reconciliador debe saber que algunas disputas no se resuelven solo con el acuerdo mutuo, sino que necesitan un juicio o una autoridad si el asunto se refiere a un crimen, una agresión contra un bien, un honor o la seguridad pública. No es lícito que el reconciliador cubra a un criminal con pretexto de impedir la discordia, ni que obligue a un oprimido a renunciar a su derecho para parecer una reconciliación exitosa en las reuniones. Debe distinguir entre los desacuerdos de los corazones que trata el perdón, los derechos de las personas que deben devolverse, y los crímenes públicos que asumen las partes competentes con justicia. Con esta distinción la reconciliación es misericordiosa y regulada, y no una cubierta para la opresión ni una trampa para los débiles. Quien busca reconciliar una falsedad participa en su opresión aunque levante el lema de la reconciliación y la hermandad."
+        },
+        {
+          "t": "h2",
+          "x": "Fruto de la reconciliación en la sociedad"
+        },
+        {
+          "t": "p",
+          "x": "Si la gente vive con una cultura de reconciliación disminuyen las enemistades, las casas se tranquilizan, y los adversarios hallan quien los ayude a volver en lugar de quien les transmita palabras de discordia. La sociedad que honra a los reconciliadores justos guarda su seguridad interior e impide que pequeños desacuerdos se conviertan en guerras civiles en miniatura en las familias y los barrios. En cambio, la sociedad que se deleita transmitiendo rumores e incendiando disputas se vuelve toda un campo de batalla donde ningún corazón se calma. Que los padres enseñen a los hijos el arte de disculparse, aceptar el consejo y buscar la reconciliación guardando la dignidad, y que los mayores respeten a quien buscó reconciliar sin ostentación. Con esta educación colectiva la hermandad se vuelve una realidad que se vive en las casas, los mercados y las mezquitas, y no una simple palabra que se dice en sermones y ocasiones."
+        },
+        {
+          "t": "p",
+          "x": "Para concluir, recuerda que quien reconcilia entre sus hermanos es un mediador a la misericordia de Alá si es sincero y justo, y que el adversario puede esperar tu palabra buena para volver a ser hermano después de cansarse de la disputa. Si sabes de un desacuerdo, apresúrate a la escucha justa, no transmitas una palabra que encienda el fuego, ni busques una reconciliación que oprima a un débil para que todos descansen formalmente. Así serás de los conscientes de Alá por los que el grupo es compadecido y las discordias se aquietan. Alá, haznos reconciliadores justos entre Tus siervos, guía los corazones de los adversarios a la verdad, y reúne a las familias y a los amigos en amor, misericordia y consciencia de Ti."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "اسمع الطرفين بعدل، واحفظ السر، ورد الحقوق، واقترح صلحًا عادلًا، تطفئ نار الخصومة وتكسب رحمة الله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Oye a ambas partes con justicia, guarda el secreto, devuelve los derechos y propone una reconciliación justa, y apagarás el fuego de la disputa y ganarás la misericordia de Alá."
+        }
+      ]
+    }
+  }
+}
