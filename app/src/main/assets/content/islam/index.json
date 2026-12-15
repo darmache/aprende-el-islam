@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "islam",
-  "count": 82,
+  "count": 87,
   "lessons": [
     {
       "id": "islam-0001",
@@ -739,6 +739,51 @@
       "titles": {
         "ar": "التوازن النفسي والسكينة الداخلية",
         "es": "El equilibrio psicológico y la tranquilidad interior"
+      }
+    },
+    {
+      "id": "islam-0083",
+      "number": 83,
+      "status": "published",
+      "titles": {
+        "ar": "الاعتدال في الإنفاق وترك الإسراف",
+        "es": "La moderación en el gasto y dejar el derroche"
+      }
+    },
+    {
+      "id": "islam-0084",
+      "number": 84,
+      "status": "published",
+      "titles": {
+        "ar": "أدب الاختلاف والحوار الهادئ",
+        "es": "La cortesía de la diferencia y el diálogo tranquilo"
+      }
+    },
+    {
+      "id": "islam-0085",
+      "number": 85,
+      "status": "published",
+      "titles": {
+        "ar": "الصحبة الصالحة والوفاء للأصدقاء",
+        "es": "La buena compañía y la lealtad a los amigos"
+      }
+    },
+    {
+      "id": "islam-0086",
+      "number": 86,
+      "status": "published",
+      "titles": {
+        "ar": "حسن الظن وترك التجسس وسوء الظن",
+        "es": "La buena opinión y dejar el espionaje y la mala sospecha"
+      }
+    },
+    {
+      "id": "islam-0087",
+      "number": 87,
+      "status": "published",
+      "titles": {
+        "ar": "رد الإساءة بالإحسان وضبط النفس",
+        "es": "Responder a la ofensa con bondad y dominar el alma"
       }
     }
   ]

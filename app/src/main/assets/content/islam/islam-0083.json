@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "id": "islam-0083",
+  "windowId": "islam",
+  "number": 83,
+  "status": "published",
+  "titles": {
+    "ar": "الاعتدال في الإنفاق وترك الإسراف",
+    "es": "La moderación en el gasto y dejar el derroche"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الاعتدال في الإنفاق أن يعطي الإنسان الواجبات ويترك الإسراف والتقتير، فيضع ماله بين النفقة والادخار والصدقة بتوازن. نتعرّف على القوام وضوابط الاستهلاك وترتيب الحقوق المالية."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La moderación en el gasto es que el ser humano dé lo obligatorio y deje el derroche y la tacañería, poniendo su dinero entre gasto, ahorro y limosna con equilibrio. Conocemos el término medio, las reglas del consumo y ordenar los derechos financieros."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الاعتدال في الإنفاق هو أن يعطي الإنسان ما يجب عليه، وينفق فيما ينفع، ويترك الإسراف والتبذير والتقتير المذموم، فيضع ماله في مواضعه الصحيحة. فالإسراف أن يتجاوز العبد حد الحاجة والكرم إلى الاستنزاف والتباهي، والتقتير أن يبخل حتى يترك واجبًا أو يضر أهله ومن يعول. أما القوام فهو طريق وسط يحفظ للإنسان رزقه، ويبقي له باب الصدقة والبر، ويصون بيته من الديون والندم. وفي هذا الدرس نتعرف على معنى القوام بين الإسراف والتقتير، وضوابط الإنفاق في البيت والاستهلاك والصدقة، وكيف يبني الاعتدال أسرة مطمئنة وقلبًا سخيًا بلا إفراط."
+        },
+        {
+          "t": "h2",
+          "x": "القوام طريق الوسط"
+        },
+        {
+          "t": "p",
+          "x": "وصف الله عباده الصالحين بأنهم إذا أنفقوا لم يسرفوا ولم يقتروا، فجعل الاعتدال صفة إيمانية لا مجرد مهارة مالية. فالمسرف يفسد على نفسه وأهله رزقهم بالتباهي وشراء ما لا يحتاج، والمقتر يفسد عليهم حياتهم بالبخل وحرمانهم من حاجاتهم المشروعة. أما المعتدل فيسد حاجات أهله بالمعروف، ويدخر لطارئ، ويتصدق بما فضل عن حاجته، ويترك الاستهلاك الذي لا ينفع. فبهذا التوازن يبقى البيت مستورًا ومطمئنًا، ويشعر الأولاد أن الكرامة لا تُقاس بالمظاهر، بل بحسن التدبير وسلامة الضمير. فالمال في الإسلام أمانة تُدار بالعدل بين الحاضر والمستقبل، وبين النفس والأهل والمحتاجين."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ إِذَآ أَنفَقُوا۟ لَمْ يُسْرِفُوا۟ وَلَمْ يَقْتُرُوا۟ وَكَانَ بَيْنَ ذَٰلِكَ قَوَامًۭا",
+          "ref": "الفرقان: 67"
+        },
+        {
+          "t": "p",
+          "x": "تمدح الآية عباد الرحمن بأنهم إذا أنفقوا لم يتجاوزوا الحد إلى الإسراف، ولم ينقصوا عنه إلى التقتير، بل كان إنفاقهم قوامًا بين ذلك. فالقوام هنا ليس رقمًا ثابتًا يناسب كل الناس، بل نسبة عادلة تراعي الدخل والحاجات والديون والالتزامات وحق الأهل والفقراء. فمن كان دخله واسعًا وسع على أهله بالمعروف وتصدق بالفضل، ومن كان دخله ضيقًا اقتصد في المباحات ولم يترك الواجبات. فالمعيار الشرعي ليس التقليد الأعمى للأغنياء ولا حرمان النفس من كل نافع، بل حفظ الحقوق وترتيب الأولويات. ومن هنا كان الاعتدال خلقًا تربويًا يُعلّم للأبناء من الصغر: أن المال يُكتسب بالحلال، ويُنفق بالمعروف، ويُدخر للحاجة، ويُشرك فيه المحتاج بقدر الاستطاعة."
+        },
+        {
+          "t": "h2",
+          "x": "ضوابط الإنفاق في البيت والاستهلاك"
+        },
+        {
+          "t": "p",
+          "x": "أول ضوابط الإنفاق أن يُبدأ بالواجبات: نفقة الأهل والسكن والغذاء والعلاج وتعليم الأولاد وسداد الديون والزكاة الواجبة، ثم يُنظر في الصدقات والنوافل والمباحات. فمن تصدق وترك أهله بلا نفقة، أو تبرع وبقي عليه دين واجب، لم يضع ماله في موضعه الشرعي الصحيح. وثانيها أن لا تُشترى الكماليات بالدين، فإن الاستهلاك الاستعراضي يسرق مستقبل الأسرة لأجل إعجاب الناس اليوم. وثالثها أن تُراجع المشتريات قبل دفع الثمن: هل أحتاج هذا الشيء فعلًا؟ وهل يناسب ميزانيتي؟ وماذا لو انتظرته شهرًا؟ فبهذه الأسئلة يقف المسلم أمام إغراء الإعلانات التي تصنع الحاجات الوهمية وتبيعها على أنها ضرورات. فالاعتدال حرية من عبودية العلامات التجارية والمظاهر."
+        },
+        {
+          "t": "list",
+          "items": [
+            "تقديم النفقة الواجبة والزكاة وسداد الديون على النوافل.",
+            "عدم شراء الكماليات بالدين أو لمجرد المباهاة.",
+            "مراجعة الحاجة الحقيقية قبل كل شراء جديد.",
+            "ادخار مبلغ للطوارئ وعدم استنزاف الراتب كله.",
+            "الصدقة من فضل المال بلا إضرار بالأهل والالتزامات."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "ومن الاعتدال أن يُفرّق الإنسان بين الكرم والتبذير، فالكرم أن يعطي من فضل ماله بعد أداء حقه وحقوق أهله، والتبذير أن يعطي ما سيحتاجه للدين أو نفقة أولاده ثم يندم. فبعض الناس يبذر في الولائم والهدايا والمناسبات ليُقال عنه كريم، ثم يقترض ويتأخر عن حقوق أسرته. وصورته عند الناس جميلة، لكن بيته يعاني في الخفاء. أما الكريم الحق فيحسب حسابه بالعدل، فيُطعم ضيفه بما يليق به من غير إسراف، ويهدي من يحب بقدر وسعه، ويتصدق على فقير بلا رياء. فبهذا يكون الكرم تربية للنفس لا استعراضًا أمام الناس. وليعلّم الوالدان أبناءهما أن السخاء الحقيقي يبدأ من البيت: أن لا يُحرم الأهل ثم يُكرم الغرباء بالمديح."
+        },
+        {
+          "t": "p",
+          "x": "ومن ثمرات الاعتدال أن ينام الإنسان مطمئنًا لأنه لم يُثقل كاهله بالديون، وأن يشعر أهله بالكرامة لأن حاجاتهم قُضيت بلا ذل، وأن يجد الفقير من فضل ماله نصيبًا بلا منّ منه. فالمال المعتدل يبني بيوتًا مستقرة، أما المال المبدد فيبني مظاهر خادعة وخرابًا داخليًا. وليحرص المسلم على دفتر أو تطبيق بسيط لتدوين دخله ومصروفاته، فإن الوعي بالأرقام يمنع التسرب الصامت للمال في مصروفات لا تُذكر. فكثير من الأموال تضيع في اشتراكات منسية ووجبات زائدة ومشتريات لحظية، لا في ضرورات مشروعة. فإذا عرف الإنسان أين يذهب ماله أمكنه أن يوجهه إلى ما يحبه الله. فبهذا الوعي المالي يتحول الاعتدال من شعار إلى عادة يومية تحفظ الرزق وتزيد البركة."
+        },
+        {
+          "t": "h2",
+          "x": "الإنفاق بين النفس والأهل والمحتاج"
+        },
+        {
+          "t": "p",
+          "x": "ليس الاعتدال أن يحرم الإنسان نفسه من كل طيب مباح، بل أن يعطي نفسه وأهله حاجتهم بالمعروف، ثم ينظر إلى المحتاج من حوله. فحبس المال عن النفس والأهل بحجة التوفير المفرط تقيير مذموم، وبذله كله في الترف تبذير مذموم. أما القوام فيترك للضرورة موضعها، وللحاجة موضعها، وللصدقة بابها، وللمستقبل ادخاره. فإذا جاء موسم خير أو حاجة قريب عرف الإنسان من فضل ماله ما يعطي بلا اضطراب في بيته. وإذا جاءت حاجة نفسه المشروعة لم يتردد في قضائها بلا إسراف. فبهذا التوازن يعيش الإنسان سخيًا بلا تبذير، ومقتصدًا بلا بخل، ومسؤولًا عن ماله أمام الله الذي سيسأله من أين اكتسبه وفيما أنفقه."
+        },
+        {
+          "t": "p",
+          "x": "وفي ختام الدرس، راجع ميزانية بيتك هذا الشهر: أين أنفقت؟ وما الذي كان واجبًا؟ وما الذي كان إسرافًا؟ ثم ضع لنفسك حدًا واضحًا للمباحات، وادخر منه للطوارئ، واجعل للصدقة نصيبًا ثابتًا من فضل رزقك. فبذلك تكون من عباد الرحمن الذين إذا أنفقوا لم يسرفوا ولم يقتروا وكان بين ذلك قوامًا. فاللهم ارزقنا مالًا حلالًا ننفقه بالمعروف، وقلوبًا سخية بلا تبذير، وبيوتًا مطمئنة بلا ديون ولا إسراف، ووفقنا لشكر نعمك في الغنى والفقر على السواء."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La moderación en el gasto es que el ser humano dé lo que debe, gaste en lo que aprovecha, y deje el derroche, el despilfarro y la tacañería reprochable, poniendo su dinero en sus lugares correctos. El derroche es que el siervo sobrepase el límite de la necesidad y la generosidad hacia el agotamiento y la ostentación, y la tacañería es que escatime hasta dejar una obligación o dañar a su familia y a quienes mantiene. El término medio es un camino intermedio que guarda al ser humano su sustento, le mantiene la puerta de la limosna y la bondad, y protege su casa de deudas y pesar. En esta lección conocemos el sentido del término medio entre el derroche y la tacañería, las reglas del gasto en casa, el consumo y la limosna, y cómo la moderación construye una familia tranquila y un corazón generoso sin exceso."
+        },
+        {
+          "t": "h2",
+          "x": "El término medio es el camino del centro"
+        },
+        {
+          "t": "p",
+          "x": "Alá describió a Sus siervos rectos de que cuando gastan no son extravagantes ni tacaños, e hizo de la moderación una cualidad de fe y no una mera habilidad financiera. El derrochador corrompe su sustento y el de su familia con la ostentación y comprar lo que no necesita, y el tacaño corrompe sus vidas con la avaricia y privándolos de sus necesidades legítimas. En cambio, el moderado cubre las necesidades de su familia con bondad, ahorra para una urgencia, da limosna de lo que sobra de su necesidad, y deja el consumo que no aprovecha. Con este equilibrio la casa permanece cubierta y tranquila, y los hijos sienten que la dignidad no se mide por las apariencias, sino por la buena gestión y la conciencia sana. El dinero en el islam es una confianza que se gestiona con justicia entre el presente y el futuro, y entre uno mismo, la familia y los necesitados."
+        },
+        {
+          "t": "q",
+          "x": "y los que, cuando gastan en los demás, no son ni extravagantes ni tacaños sino [recuerdan] que existe siempre un término medio entre esos [dos extremos];",
+          "ref": "Corán 25:67"
+        },
+        {
+          "t": "p",
+          "x": "La aleya alaba a los siervos del Misericordioso de que cuando gastan no sobrepasan el límite hacia el derroche, ni disminuyen de él hacia la tacañería, sino que su gasto es un término medio entre ambos. El término medio aquí no es una cifra fija que conviene a toda la gente, sino una proporción justa que considera el ingreso, las necesidades, las deudas, las obligaciones y el derecho de la familia y los pobres. Quien tiene un ingreso amplio ensancha a su familia con bondad y da limosna del sobrante, y quien tiene un ingreso estrecho economiza en lo permitido y no deja lo obligatorio. La regla legal no es imitar ciegamente a los ricos ni privar al alma de todo lo útil, sino guardar los derechos y ordenar las prioridades. De aquí que la moderación es una cualidad educativa que se enseña a los hijos desde pequeños: que el dinero se gana con lo lícito, se gasta con bondad, se ahorra para la necesidad, y participa en él el necesitado según capacidad."
+        },
+        {
+          "t": "h2",
+          "x": "Reglas del gasto en casa y el consumo"
+        },
+        {
+          "t": "p",
+          "x": "La primera regla del gasto es comenzar con las obligaciones: el gasto de la familia, la vivienda, la comida, el tratamiento, la educación de los hijos, pagar las deudas y el azaque obligatorio, y luego mirar las limosnas, lo preferible y lo permitido. Quien da limosna y deja a su familia sin gasto, o dona quedándole una deuda obligatoria, no ha puesto su dinero en su lugar legal correcto. La segunda es no comprar lujos con deuda, porque el consumo ostentoso roba el futuro de la familia por la admiración de la gente hoy. La tercera es revisar las compras antes de pagar el precio: ¿necesito realmente esta cosa? ¿Conviene a mi presupuesto? ¿Qué pasaría si esperara un mes? Con estas preguntas el musulmán se detiene ante la tentación de los anuncios que fabrican necesidades ilusorias y las venden como si fueran esenciales. La moderación es libertad de la esclavitud de las marcas comerciales y las apariencias."
+        },
+        {
+          "t": "list",
+          "items": [
+            "Anteponer el gasto obligatorio, el azaque y pagar las deudas a lo preferible.",
+            "No comprar lujos con deuda ni por mera ostentación.",
+            "Revisar la necesidad verdadera antes de cada compra nueva.",
+            "Ahorrar una cantidad para emergencias y no agotar todo el salario.",
+            "Dar limosna del sobrante del dinero sin dañar a la familia ni a las obligaciones."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Entre la moderación está distinguir entre generosidad y despilfarro: la generosidad es dar del sobrante de tu dinero después de cumplir tu derecho y los derechos de tu familia, y el despilfarro es dar lo que necesitarás para una deuda o el gasto de tus hijos y luego arrepentirte. Hay gente que derrocha en banquetes, regalos y ocasiones para que se diga de él generoso, luego se endeuda y se retrasa en los derechos de su familia. Su imagen ante la gente es hermosa, pero su casa sufre en secreto. En cambio, el generoso verdadero calcula su cuenta con justicia: alimenta a su invitado con lo que le conviene sin derroche, regala a quien ama según su capacidad, y da limosna a un pobre sin ostentación. Así la generosidad es educación del alma y no exhibición ante la gente. Que los padres enseñen a sus hijos que la verdadera generosidad comienza en casa: no privar a la familia y luego honrar a los extraños por la alabanza."
+        },
+        {
+          "t": "p",
+          "x": "Entre los frutos de la moderación está que el ser humano duerma tranquilo porque no cargó su espalda de deudas, que su familia sienta dignidad porque sus necesidades se atendieron sin humillación, y que el pobre halle del sobrante de su dinero una parte sin reproche. El dinero moderado construye casas estables, mientras que el dinero derrochado construye apariencias engañosas y ruina interior. Que el musulmán se esfuerce en un cuaderno o una aplicación sencilla para registrar sus ingresos y gastos, porque la conciencia de las cifras impide la fuga silenciosa del dinero en gastos que no se recuerdan. Mucho dinero se pierde en suscripciones olvidadas, comidas excedentes y compras instantáneas, y no en necesidades legítimas. Si el ser humano sabe adónde va su dinero, puede dirigirlo a lo que Alá ama. Con esta conciencia financiera la moderación pasa de ser un lema a un hábito diario que guarda el sustento y aumenta la bendición."
+        },
+        {
+          "t": "h2",
+          "x": "El gasto entre uno mismo, la familia y el necesitado"
+        },
+        {
+          "t": "p",
+          "x": "La moderación no es privar al ser humano de todo lo bueno permitido, sino dar a sí mismo y a su familia su necesidad con bondad, y luego mirar al necesitado de su entorno. Encerrar el dinero de uno mismo y de la familia alegando ahorro excesivo es tacañería reprochable, y entregarlo todo al lujo es despilfarro reprochable. En cambio, el término medio deja para la necesidad su lugar, para la necesidad su lugar, para la limosna su puerta, y para el futuro su ahorro. Si viene una temporada de bien o una necesidad de un pariente, el ser humano sabe del sobrante de su dinero qué dar sin trastorno en su casa. Y si viene su necesidad legítima no duda en atenderla sin derroche. Con este equilibrio el ser humano vive generoso sin despilfarro, economizado sin avaricia, y responsable de su dinero ante Alá, que le preguntará de dónde lo ganó y en qué lo gastó."
+        },
+        {
+          "t": "p",
+          "x": "Para concluir, revisa el presupuesto de tu casa este mes: ¿en qué gastaste? ¿Qué era obligatorio? ¿Qué era derroche? Luego pon para ti un límite claro para lo permitido, ahorra de él para emergencias, y reserva para la limosna una parte fija del sobrante de tu sustento. Así serás de los siervos del Misericordioso que cuando gastan no son extravagantes ni tacaños, sino que hay un término medio entre ambos. Alá, concédenos un dinero lícito que gastemos con bondad, corazones generosos sin despilfarro, casas tranquilas sin deudas ni derroche, y facilitanos agradecer Tus favores en la riqueza y en la pobreza por igual."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قدّم النفقة الواجبة وسداد الديون، ولا تشترِ الكماليات بالدين، وادخر للطوارئ وتصدق من فضل مالك، تكن من المعتدلين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Antepone el gasto obligatorio y pagar las deudas, no compres lujos con deuda, ahorra para emergencias y da limosna del sobrante de tu dinero, y serás de los moderados."
+        }
+      ]
+    }
+  }
+}
