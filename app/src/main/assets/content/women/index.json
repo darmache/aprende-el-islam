@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 45,
+  "count": 50,
   "lessons": [
     {
       "id": "women-0001",
@@ -406,6 +406,51 @@
       "titles": {
         "ar": "قراءة المرأة الحائض القرآن ومس المصحف وحفظه",
         "es": "Lectura del Corán por la mujer menstruante, tacto del mushaf y memorización"
+      }
+    },
+    {
+      "id": "women-0046",
+      "number": 46,
+      "status": "published",
+      "titles": {
+        "ar": "منع الحمل وتنظيم الأسرة بين الحاجة والاعتداء على النسل",
+        "es": "La anticoncepción y la planificación familiar entre la necesidad y la agresión contra la descendencia"
+      }
+    },
+    {
+      "id": "women-0047",
+      "number": 47,
+      "status": "published",
+      "titles": {
+        "ar": "لبس الحرير والذهب للمرأة وضوابط الزينة",
+        "es": "El uso de la seda y el oro por la mujer y las normas del adorno"
+      }
+    },
+    {
+      "id": "women-0048",
+      "number": 48,
+      "status": "published",
+      "titles": {
+        "ar": "وكالة المرأة في العقود والخصومات وحفظ الحقوق",
+        "es": "La representación de la mujer en contratos y litigios y la protección de los derechos"
+      }
+    },
+    {
+      "id": "women-0049",
+      "number": 49,
+      "status": "published",
+      "titles": {
+        "ar": "حماية المرأة من العنف الأسري وطلب النجدة",
+        "es": "La protección de la mujer frente a la violencia familiar y la búsqueda de auxilio"
+      }
+    },
+    {
+      "id": "women-0050",
+      "number": 50,
+      "status": "published",
+      "titles": {
+        "ar": "تعليم المرأة الشرعي وأمانة تصدرها لتعليم النساء",
+        "es": "La educación religiosa de la mujer y su responsabilidad al enseñar a las mujeres"
       }
     }
   ]
