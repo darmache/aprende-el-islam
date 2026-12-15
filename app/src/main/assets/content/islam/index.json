@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "islam",
-  "count": 52,
+  "count": 57,
   "lessons": [
     {
       "id": "islam-0001",
@@ -469,6 +469,51 @@
       "titles": {
         "ar": "اتّباع خطوات الشيطان",
         "es": "Seguir los pasos de Satán"
+      }
+    },
+    {
+      "id": "islam-0053",
+      "number": 53,
+      "status": "published",
+      "titles": {
+        "ar": "الورع عن المحرمات والشبهات",
+        "es": "La abstinencia frente a lo prohibido y lo dudoso"
+      }
+    },
+    {
+      "id": "islam-0054",
+      "number": 54,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان بالحلال والحرام وضوابطه",
+        "es": "Creer en lo lícito y lo ilícito y sus reglas"
+      }
+    },
+    {
+      "id": "islam-0055",
+      "number": 55,
+      "status": "published",
+      "titles": {
+        "ar": "حسن الخلق ثمرة الإيمان",
+        "es": "El buen carácter, fruto de la fe"
+      }
+    },
+    {
+      "id": "islam-0056",
+      "number": 56,
+      "status": "published",
+      "titles": {
+        "ar": "العدل في القول والعمل",
+        "es": "La justicia en la palabra y en la acción"
+      }
+    },
+    {
+      "id": "islam-0057",
+      "number": 57,
+      "status": "published",
+      "titles": {
+        "ar": "الأمانة وأداء الحقوق",
+        "es": "La fidelidad y la entrega de los derechos"
       }
     }
   ]
