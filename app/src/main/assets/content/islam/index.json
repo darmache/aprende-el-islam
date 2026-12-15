@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "islam",
-  "count": 112,
+  "count": 117,
   "lessons": [
     {
       "id": "islam-0001",
@@ -1009,6 +1009,51 @@
       "titles": {
         "ar": "أصحاب الكهف والثبات على الإيمان",
         "es": "Los Compañeros de la Caverna y la firmeza sobre la fe"
+      }
+    },
+    {
+      "id": "islam-0113",
+      "number": 113,
+      "status": "published",
+      "titles": {
+        "ar": "الخضر وموسى وسؤال العلم والتواضع",
+        "es": "Al-Khidr y Moisés y preguntar el conocimiento con humildad"
+      }
+    },
+    {
+      "id": "islam-0114",
+      "number": 114,
+      "status": "published",
+      "titles": {
+        "ar": "لقمان ووصية الابن في التوحيد والأخلاق",
+        "es": "Luqmán y su recomendación al hijo sobre el monoteísmo y el carácter"
+      }
+    },
+    {
+      "id": "islam-0115",
+      "number": 115,
+      "status": "published",
+      "titles": {
+        "ar": "ذو القرنين والتمكين بالعدل والخير",
+        "es": "Dhul-Qarnayn y la autoridad con justicia y bien"
+      }
+    },
+    {
+      "id": "islam-0116",
+      "number": 116,
+      "status": "published",
+      "titles": {
+        "ar": "أصحاب الأخدود والشهادة على التوحيد",
+        "es": "Los Compañeros del Foso y el testimonio por el monoteísmo"
+      }
+    },
+    {
+      "id": "islam-0117",
+      "number": 117,
+      "status": "published",
+      "titles": {
+        "ar": "سليمان عليه السلام بين الملك والشكر والعدل",
+        "es": "Salomón, la paz sea con él, entre el reino, la gratitud y la justicia"
       }
     }
   ]
