@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "islam",
-  "count": 97,
+  "count": 102,
   "lessons": [
     {
       "id": "islam-0001",
@@ -874,6 +874,51 @@
       "titles": {
         "ar": "الإخلاص وترك الرياء وحب الشهرة",
         "es": "La sinceridad pura y dejar la ostentación y el amor a la fama"
+      }
+    },
+    {
+      "id": "islam-0098",
+      "number": 98,
+      "status": "published",
+      "titles": {
+        "ar": "محاسبة النفس ومراقبة القلب",
+        "es": "Examinarse a sí mismo y vigilar el corazón"
+      }
+    },
+    {
+      "id": "islam-0099",
+      "number": 99,
+      "status": "published",
+      "titles": {
+        "ar": "خشوع الصلاة وحضور القلب فيها",
+        "es": "La reverencia en la oración y la presencia del corazón en ella"
+      }
+    },
+    {
+      "id": "islam-0100",
+      "number": 100,
+      "status": "published",
+      "titles": {
+        "ar": "قيام الليل والتهجد بذكر الله",
+        "es": "Levantarse de noche y velar recordando a Alá"
+      }
+    },
+    {
+      "id": "islam-0101",
+      "number": 101,
+      "status": "published",
+      "titles": {
+        "ar": "الصدقة الخفية وأثرها في إخلاص القلب",
+        "es": "La limosna oculta y su efecto en la sinceridad del corazón"
+      }
+    },
+    {
+      "id": "islam-0102",
+      "number": 102,
+      "status": "published",
+      "titles": {
+        "ar": "الاستعداد للموت وحسن الخاتمة",
+        "es": "Prepararse para la muerte y el buen final"
       }
     }
   ]

@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "id": "islam-0100",
+  "windowId": "islam",
+  "number": 100,
+  "status": "published",
+  "titles": {
+    "ar": "قيام الليل والتهجد بذكر الله",
+    "es": "Levantarse de noche y velar recordando a Alá"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قيام الليل صلاة وذكر ودعاء في جوف الليل يخلو فيه العبد بربه ويطلب المغفرة والفرج بهدوء وخشوع. نتعرّف على فضله وآدابه والتوازن بينه وبين النوم والعمل، وكيف يجعل المسلم لنفسه وردًا ليليًا ثابتًا ولو كان يسيرًا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Levantarse de noche es rezar, recordar y suplicar en el interior de la noche, cuando el siervo se aparta con su Señor y pide perdón y alivio con calma y reverencia. Conocemos su mérito y normas, y equilibrar entre él, el sueño y el trabajo, y cómo el musulmán se reserva una parte nocturna fija aunque sea pequeña."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قيام الليل هو أن يقوم العبد في جوف الليل فيصلي ويذكر ربه ويتلو القرآن ويدعو في وقت يسكن فيه الناس وتخلو القلوب لربها. فالليل موضع خلوة وصفاء تبتعد فيه الضوضاء وتقترب فيه النفوس من خالقها، فتكون المناجاة أصدق والعبادة أصفى. وقد أمر الله نبيه صلى الله عليه وسلم أن يقوم الليل، وأثنى على عباده الذين يبيتون لربهم سجدًا وقيامًا. وفي هذا الدرس نتعرف على فضل قيام الليل وآدابه، وكيف يوازن المسلم بينه وبين النوم والعمل، وكيف يجعل لنفسه وردًا ليليًا ثابتًا ينير قلبه ويقوي صلته بربه."
+        },
+        {
+          "t": "h2",
+          "x": "الليل موضع المناجاة"
+        },
+        {
+          "t": "p",
+          "x": "حين ينام الناس ويهدأ العالم، يجد العبد فرصة نادرة ليخلو بربه بلا مقاطعة من مشاغل الدنيا. فيرفع يديه في جوف الليل فيدعو بما في قلبه من حوائج وهموم، ويقرأ القرآن في وقت تستقر فيه الأعصاب ويحضر فيه القلب. فالعبادة في الليل ليست أصعب من عبادة النهار فقط، بل أصفى منها لأنها خالية من الرياء والظهور غالبًا. فمن قام الليل محبًا لمناجاة ربه وجد في قلبه نورًا وراحة لا يمنحها نوم طويل بلا ذكر. أما من نام الليل كله وترك قلبه بلا ورد فقد حرم نفسه خيرًا عظيمًا ولو صلى فروضه في النهار. فقيام الليل زاد للقلب كما الطعام زاد للبدن، يحتاجه المؤمن ليقوى على طاعة نهاره وهمومه. فمن ذاق حلاوة السحر عرف أن أجمل الأوقات ما كان بين العبد وربه في خلوة صادقة."
+        },
+        {
+          "t": "q",
+          "x": "قُمِ ٱلَّيْلَ إِلَّا قَلِيلًۭا",
+          "ref": "المزمل: 2"
+        },
+        {
+          "t": "p",
+          "x": "يأمر الله نبيه صلى الله عليه وسلم في أول السورة أن يقوم الليل إلا قليلًا، فيجعل قيام الليل عملًا أصليًا في حياة النبي صلى الله عليه وسلم وعبادة لازمة لرسالته. فالخطاب وإن ورد للنبي صلى الله عليه وسلم ابتداء، فهو يشرع للمؤمنين أن يجعلوا لليل نصيبًا من العبادة والذكر بحسب استطاعتهم. فليس المطلوب أن يسهر المؤمن كل الليل تاركًا نومه وعمله، بل أن يجعل لنفسه وقتًا ثابتًا ولو كان يسيرًا في آخر الليل يصلي فيه ويدعو ويستغفر. فبهذا القيام المأمور به يتعلم العبد أن الليل ليس للنوم وحده، بل هو ميدان للمناجاة والتقرب إلى الله. فمن داوم عليه وجد في قلبه قوة على طاعة النهار، ووجد في دعائه إجابة وبركة في رزقه وعمله."
+        },
+        {
+          "t": "h2",
+          "x": "آداب قيام الليل وترتيبه"
+        },
+        {
+          "t": "p",
+          "x": "من آداب قيام الليل أن ينام العبد مبكرًا بعد صلاة العشاء بنية القيام، وأن يترك الشاشات والأخبار المثيرة قبل نومه حتى يستقر قلبه. فمن ملأ ليله بالضجيج والمشاهدات ثم نام متثاقلًا، صعب عليه القيام لصلاة الفجر فضلًا عن قيام الليل. ومنها أن يستيقظ قبل الفجر بوقت يسير فيتوضأ ويصلي ركعات خفيفة ويدعو ويستغفر ويتلو من القرآن ما تيسر. وليبدأ بركعتين خفيفتين يخشع فيهما خير من ليال كثيرة بلا حضور. ومنها أن يوتر في آخر صلاته ليختم عبادته بالوتر كما شرع. فبهذا الترتيب يجمع بين راحة البدن وغذاء الروح. فمن داوم على هذا الورد ولو كان قليلًا صار ليله نورًا لا ظلام غفلة، ووجد في نهاره نشاطًا وبركة."
+        },
+        {
+          "t": "list",
+          "items": [
+            "النوم المبكر بنية القيام وترك الشاشات قبل النوم.",
+            "الوضوء وصلاة ركعات خفيفة ودعاء في جوف الليل.",
+            "إطالة السجود الخاشع والاستغفار والدعاء للأهل والإخوان.",
+            "الوتر في آخر الصلاة وتلاوة يسيرة من القرآن.",
+            "المداومة على القليل الثابت وعدم إرهاق البدن بالسهر."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "ومن ثمرات قيام الليل أن يجد العبد في قلبه انشراحًا عظيمًا لا يمنحه نوم طويل بلا ذكر. فالدعاء في السحر له أثر خاص، لأن الهموم التي أثقلت القلب في النهار تُفرغ في سجود صادق بين يدي الله. فمن دعا ربه في جوف الليل وجد أن مشكلته صارت أهون وقلبه أهدأ وإن لم تتغير ظروفه بعد. كما أن قيام الليل يربي الصبر على المشقة، لأن النفس تميل إلى النوم والدعة، فمن غلب هواه لأجل رضا ربه قوي إيمانه. فبهذه المجاهدة الليلية يتعلم المؤمن أن راحة الدنيا لا تُبنى على ترك العبادة، بل على موازنة الجسم بالراحة والروح بالذكر. فمن جمع بينهما عاش متوازنًا مطمئنًا. أما من أفرط في السهر بلا نوم فقد أضر ببدنه وعمله وربما ترك قيام الليل نفسه من الإرهاق. فالاعتدال في قيام الليل نصف نجاحه."
+        },
+        {
+          "t": "p",
+          "x": "ويجب أن يعلم القائم أن قيام الليل ليس تطوعًا يترك عند أول تعب، بل عبادة يُجاهد الإنسان نفسه عليها بصدق ورفق. فمن قام ليلة وترك أخرى فلا ييأس، بل يعود ويحاول من جديد بنية ثابتة وبدن مستعد. فالأعمال المحبوبة عند الله أدومها وإن قلّت، لأن المداومة تبني القلب على الثبات. وليجعل لنفسه حدًا واقعيًا يناسب عمله وصحته، فيقوم قبل الفجر بنصف ساعة مثلًا فيصلي ويدعو ثم ينام قليلًا إن احتاج. فبهذا الترتيب لا يتعارض قيام الليل مع صلاة الفجر ولا مع العمل النهاري. أما من سهر الليل كله في لهو ثم حاول القيام فقلبه مشبع بالغفلة وبدنه منهك، فلا يجد لذة المناجاة. فقيام الليل النافع يحتاج إلى نوم مبكر وقلب حاضر ونية خالصة. فبهذه الشروط يصير الليل مدرسة للروح تشحن القلب بالإيمان كل يوم."
+        },
+        {
+          "t": "h2",
+          "x": "مناجاة السحر تُنير النهار"
+        },
+        {
+          "t": "p",
+          "x": "حين يقوم العبد في السحر فيدعو ويستغفر ويتلو القرآن، يبدأ نهاره بقلب منشرح ونية خالصة. فيجد في عمله بركة، وفي كلامه لينًا، وفي تحمله للهموم صبرًا أجمل. فالدعاء في جوف الليل يعلّم العبد أن يلجأ إلى ربه قبل أن يلجأ إلى الناس، وأن يطلب العون من القادر وحده. فمن داوم على مناجاة السحر صار قلبه أكثر خشية وألسنه أصدق وأعماله أصفى. أما من نام الليل كله بلا ذكر فقد بدأ نهاره بقلب غافل يحتاج إلى وقت ليستيقظ، وربما غلبته هموم الدنيا قبل أن يستحضر ربه. فليجعل لنفسه في السحر وقفة يستغفر فيها عن ذنوبه ويدعو لإخوانه وأهله ويطلب الهداية في قراراته. فبهذه الوقفة يفتح الله له أبواب التوفيق في يومه كله. فمن ختم ليله بالمناجاة فتح الله له نهاره بالبركة."
+        },
+        {
+          "t": "p",
+          "x": "وفي ختام الدرس، ضع لنفسك وردًا ليليًا ثابتًا ولو كان ركعتين ودعاء قصيرًا قبل الفجر، ونم مبكرًا بنية القيام، واترك الشاشات قبل نومك حتى يصفو قلبك. فبذلك تكون من عباد الله الذين يبيتون لربهم سجدًا وقيامًا، وتنال في السحر ما لا يناله النائمون الغافلون. فاللهم ارزقنا قيام الليل بقلوب خاشعة، وألسنة ذاكرة، واجعل لنا في جوف الليل نورًا وفرجًا ورحمة، وثبتنا على طاعتك حتى نلقاك."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Levantarse de noche es que el siervo se levante en el interior de la noche, rece, recuerde a su Señor, recite el Corán y suplique en un tiempo en el que la gente se aquieta y los corazones se vacían para su Señor. La noche es lugar de soledad y pureza en el que el ruido se aleja y las almas se acercan a su Creador, y la conversación es más sincera y la adoración más pura. Alá ordenó a Su Profeta, que Alá lo bendiga y le conceda paz, levantarse de noche, y alabó a Sus siervos que pasan la noche para su Señor prosternándose y de pie. En esta lección conocemos el mérito de levantarse de noche y sus normas, y cómo el musulmán equilibra entre él, el sueño y el trabajo, y cómo se reserva una parte nocturna fija que ilumina su corazón y fortalece su conexión con su Señor."
+        },
+        {
+          "t": "h2",
+          "x": "La noche es lugar de conversación"
+        },
+        {
+          "t": "p",
+          "x": "Cuando la gente duerme y el mundo se aquieta, el siervo halla una oportunidad rara para apartarse con su Señor sin interrupción de las ocupaciones del mundo. Levanta las manos en el interior de la noche, suplica lo que hay en su corazón de necesidades y preocupaciones, y recita el Corán en un tiempo en el que los nervios se aquietan y el corazón está presente. La adoración en la noche no es solo más difícil que la adoración de día, sino más pura que ella porque está vacía de ostentación y aparición a menudo. Quien se levanta de noche amando conversar con su Señor halla en su corazón una luz y un descanso que no concede un sueño largo sin recuerdo. En cambio, quien duerme toda la noche y deja su corazón sin parte se priva de un gran bien aunque rece sus obligaciones de día. Levantarse de noche es provisión del corazón como la comida es provisión del cuerpo, la necesita el creyente para fortalecerse en la obediencia de su día y sus preocupaciones. Quien prueba la dulzura del tiempo antes del alba sabe que los momentos más hermosos son los que hay entre el siervo y su Señor en una soledad sincera."
+        },
+        {
+          "t": "q",
+          "x": "Mantente despierto [en oración] por la noche, salvo una pequeña parte",
+          "ref": "Corán 73:2"
+        },
+        {
+          "t": "p",
+          "x": "Alá ordena a Su Profeta, que Alá lo bendiga y le conceda paz, al comienzo de la sura, levantarse de noche salvo una pequeña parte, e hace de levantarse de noche una obra fundamental en la vida del Profeta, que Alá lo bendiga y le conceda paz, y una adoración inseparable de su misión. El discurso, aunque vino dirigido al Profeta, que Alá lo bendiga y le conceda paz, al comienzo, legisla para los creyentes que hagan de la noche una parte de adoración y recuerdo según su capacidad. No se requiere que el creyente vele toda la noche dejando su sueño y su trabajo, sino que se reserve un tiempo fijo aunque sea pequeño al final de la noche en el que rece, suplique y pida perdón. Con esta vigilia ordenada el siervo aprende que la noche no es solo para dormir, sino que es un campo de conversación y acercamiento a Alá. Quien continúa en ella halla en su corazón fuerza para obedecer de día, y halla en su súplica respuesta y bendición en su sustento y su trabajo."
+        },
+        {
+          "t": "h2",
+          "x": "Normas de levantarse de noche y su orden"
+        },
+        {
+          "t": "p",
+          "x": "Entre las normas de levantarse de noche está que el siervo duerma temprano tras la oración de la noche con intención de levantarse, y deje las pantallas y las noticias excitantes antes de dormir hasta que su corazón se aquiete. Quien llena su noche de ruido y visionados y luego duerme pesado, le es difícil levantarse para la oración del alba y menos para levantarse de noche. De ellas es despertarse antes del alba un tiempo pequeño, hacer la ablución, rezar unos ciclos ligeros, suplicar, pedir perdón y recitar del Corán lo que se facilite. Que comience con dos ciclos ligeros en los que tenga reverencia, mejor que muchas noches sin presencia. De ellas es terminar con el witr en el final de su oración para cerrar su adoración como se legisla. Con este orden une el descanso del cuerpo con el alimento del alma. Quien continúa esta parte aunque sea pequeña vuelve su noche luz y no tiniebla de desatención, y halla en su día energía y bendición."
+        },
+        {
+          "t": "list",
+          "items": [
+            "Dormir temprano con intención de levantarse y dejar las pantallas antes de dormir.",
+            "La ablución, rezar unos ciclos ligeros y suplicar en el interior de la noche.",
+            "Prolongar la prosternación reverente y pedir perdón y suplicar por la familia y los hermanos.",
+            "El witr al final de la oración y recitar una parte pequeña del Corán.",
+            "Continuidad en lo poco y constante sin agotar el cuerpo con desvelo."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Entre los frutos de levantarse de noche está que el siervo halle en su corazón un ensanchamiento inmenso que no concede un sueño largo sin recuerdo. La súplica antes del alba tiene un efecto especial, porque las preocupaciones que pesaron el corazón de día se vacían en una prosternación sincera ante Alá. Quien suplica a su Señor en el interior de la noche halla que su problema se volvió más fácil y su corazón más tranquilo aunque sus circunstancias no cambien todavía. También levantarse de noche educa la paciencia ante la dificultad, porque el alma se inclina al sueño y al reposo, y quien vence su capricho por el agrado de su Señor fortalece su fe. Con este esfuerzo nocturno el creyente aprende que el descanso del mundo no se construye dejando la adoración, sino equilibrando el cuerpo con descanso y el alma con recuerdo. Quien une ambos vive equilibrado y tranquilo. En cambio, quien exagera en desvelarse sin sueño daña su cuerpo y su trabajo, y quizá deja el mismo levantarse de noche por el agotamiento. La moderación al levantarse de noche es mitad de su éxito."
+        },
+        {
+          "t": "p",
+          "x": "Conviene que quien se levanta de noche sepa que levantarse no es una obra voluntaria que se deja en el primer cansancio, sino una adoración contra la que el ser humano lucha consigo mismo con sinceridad y suavidad. Quien se levanta una noche y deja otra no desespera, sino vuelve e intenta de nuevo con una intención firme y un cuerpo preparado. Las obras más amadas ante Alá son las más continuas aunque sean pocas, porque la continuidad construye el corazón sobre la firmeza. Que se imponga un límite realista acorde a su trabajo y su salud: se levanta antes del alba media hora por ejemplo, reza, suplica, luego duerme un poco si necesita. Con este orden levantarse de noche no contradice la oración del alba ni el trabajo diurno. En cambio, quien vela toda la noche en ocio y luego intenta levantarse, su corazón está saciado de desatención y su cuerpo agotado, y no halla el gusto de conversar. Levantarse de noche útil necesita sueño temprano, corazón presente e intención pura. Con estas condiciones la noche se vuelve una escuela del alma que carga al corazón de fe cada día."
+        },
+        {
+          "t": "h2",
+          "x": "Conversar antes del alba ilumina el día"
+        },
+        {
+          "t": "p",
+          "x": "Cuando el siervo se levanta antes del alba, suplica, pide perdón y recita el Corán, comienza su día con un corazón ensanchado y una intención pura. Halla en su trabajo bendición, en su palabra suavidad, y en su soportar las preocupaciones una paciencia más hermosa. Suplicar en el interior de la noche enseña al siervo a recurrir a su Señor antes de recurrir a la gente, y a pedir ayuda solo al Capaz. Quien continúa conversando antes del alba vuelve su corazón más temeroso reverencialmente, su lengua más sincera y sus obras más puras. En cambio, quien duerme toda la noche sin recuerdo comienza su día con un corazón desatento que necesita tiempo para despertarse, y quizá las preocupaciones del mundo lo dominan antes de recordar a su Señor. Que se reserve antes del alba una pausa en la que pida perdón por sus pecados, suplique por sus hermanos y su familia, y pida guía en sus decisiones. Con esta pausa Alá le abre las puertas de la facilitación en todo su día. Quien cierra su noche conversando, Alá le abre su día con bendición."
+        },
+        {
+          "t": "p",
+          "x": "Para concluir, pon para ti una parte nocturna fija aunque sean dos ciclos y una súplica corta antes del alba, duerme temprano con intención de levantarte, y deja las pantallas antes de dormir hasta que tu corazón se purifique. Así serás de los siervos de Alá que pasan la noche para su Señor prosternándose y de pie, y obtendrás antes del alba lo que no obtienen los dormidos desatentos. Alá, concédenos levantarnos de noche con corazones reverentes y lenguas que recuerdan, y haznos en el interior de la noche luz, alivio y misericordia, y afírmannos en Tu obediencia hasta que nos encontremos Contigo."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "نم مبكرًا بنية القيام، واترك الشاشات قبل نومك، وقم قبل الفجر ولو بركعتين ودعاء، وواظب على القليل الثابت، تنال نور السحر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Duerme temprano con intención de levantarte, deja las pantallas antes de dormir, y levántate antes del alba aunque sea con dos ciclos y una súplica, y continúa en lo poco y constante, y obtendrás la luz del tiempo antes del alba."
+        }
+      ]
+    }
+  }
+}
