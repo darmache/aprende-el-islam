@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 20,
+  "count": 25,
   "lessons": [
     {
       "id": "women-0001",
@@ -181,6 +181,51 @@
       "titles": {
         "ar": "زواج المرأة المسلمة من غير المسلم: حكمه وحكمته",
         "es": "El matrimonio de la mujer musulmana con un no musulmán: su fallo y sabiduría"
+      }
+    },
+    {
+      "id": "women-0021",
+      "number": 21,
+      "status": "published",
+      "titles": {
+        "ar": "العضل: منع الولي المرأة من النكاح بعد الفراق",
+        "es": "El impedimento injusto: que el tutor impida a la mujer casarse tras la separación"
+      }
+    },
+    {
+      "id": "women-0022",
+      "number": 22,
+      "status": "published",
+      "titles": {
+        "ar": "اعتكاف المرأة في المسجد: معناه وضوابطه",
+        "es": "El retiro de la mujer en la mezquita: su sentido y reglas"
+      }
+    },
+    {
+      "id": "women-0023",
+      "number": 23,
+      "status": "published",
+      "titles": {
+        "ar": "خطبة المعتدة والتعريض بالنكاح في العدة",
+        "es": "La proposición a la mujer en espera y la insinuación del matrimonio durante la espera"
+      }
+    },
+    {
+      "id": "women-0024",
+      "number": 24,
+      "status": "published",
+      "titles": {
+        "ar": "وقف المرأة وصدقتها الجارية",
+        "es": "La fundación piadosa de la mujer y su caridad perdurable"
+      }
+    },
+    {
+      "id": "women-0025",
+      "number": 25,
+      "status": "published",
+      "titles": {
+        "ar": "متعة المطلقة: حق المرأة عند الفراق",
+        "es": "La compensación honorable de la repudiada: derecho de la mujer tras la separación"
       }
     }
   ]
