@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 50,
+  "count": 55,
   "lessons": [
     {
       "id": "women-0001",
@@ -451,6 +451,51 @@
       "titles": {
         "ar": "تعليم المرأة الشرعي وأمانة تصدرها لتعليم النساء",
         "es": "La educación religiosa de la mujer y su responsabilidad al enseñar a las mujeres"
+      }
+    },
+    {
+      "id": "women-0051",
+      "number": 51,
+      "status": "published",
+      "titles": {
+        "ar": "إحداد المرأة على وفاة الزوج وأحكامه وآدابه",
+        "es": "El luto de la mujer por la muerte del esposo, sus normas y modales"
+      }
+    },
+    {
+      "id": "women-0052",
+      "number": 52,
+      "status": "published",
+      "titles": {
+        "ar": "تطوع المرأة في خدمة المجتمع وضوابط النفع العام",
+        "es": "El voluntariado de la mujer al servicio de la sociedad y sus normas"
+      }
+    },
+    {
+      "id": "women-0053",
+      "number": 53,
+      "status": "published",
+      "titles": {
+        "ar": "بر المرأة بوالديها ورعايتها للكبير عند الحاجة",
+        "es": "La bondad de la mujer con sus padres y el cuidado del mayor cuando lo necesita"
+      }
+    },
+    {
+      "id": "women-0054",
+      "number": 54,
+      "status": "published",
+      "titles": {
+        "ar": "مشاركة المرأة في الإصلاح الاجتماعي والشورى",
+        "es": "La participación de la mujer en la reforma social y la consulta"
+      }
+    },
+    {
+      "id": "women-0055",
+      "number": 55,
+      "status": "published",
+      "titles": {
+        "ar": "عيادة المرأة المريضة وتمريضها وآداب الزيارة",
+        "es": "La visita de la mujer enferma, su cuidado y los modales de la visita"
       }
     }
   ]
