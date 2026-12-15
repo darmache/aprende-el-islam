@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 85,
+  "count": 90,
   "lessons": [
     {
       "id": "women-0001",
@@ -766,6 +766,51 @@
       "titles": {
         "ar": "الفرق بين العناية بالنفس والتبرج",
         "es": "La diferencia entre el cuidado personal y el exhibicionismo"
+      }
+    },
+    {
+      "id": "women-0086",
+      "number": 86,
+      "status": "published",
+      "titles": {
+        "ar": "آداب الاستئذان وحفظ خصوصية البيوت",
+        "es": "Los modales de pedir permiso y proteger la intimidad del hogar"
+      }
+    },
+    {
+      "id": "women-0087",
+      "number": 87,
+      "status": "published",
+      "titles": {
+        "ar": "آداب المرأة مع أهل زوجها",
+        "es": "Los modales de la mujer con la familia de su esposo"
+      }
+    },
+    {
+      "id": "women-0088",
+      "number": 88,
+      "status": "published",
+      "titles": {
+        "ar": "أمانة المرأة في عملها ووظيفتها",
+        "es": "La fidelidad de la mujer en su trabajo y empleo"
+      }
+    },
+    {
+      "id": "women-0089",
+      "number": 89,
+      "status": "published",
+      "titles": {
+        "ar": "حفظ أسرار البيت بين الزوجين",
+        "es": "La protección de los secretos del hogar entre los cónyuges"
+      }
+    },
+    {
+      "id": "women-0090",
+      "number": 90,
+      "status": "published",
+      "titles": {
+        "ar": "الرفق بمن في العهدة من العاملات",
+        "es": "La bondad con quienes están bajo su cuidado entre las trabajadoras"
       }
     }
   ]

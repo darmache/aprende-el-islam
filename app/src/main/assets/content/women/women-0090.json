@@ -1,0 +1,433 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0090",
+  "windowId": "women",
+  "number": 90,
+  "status": "published",
+  "titles": {
+    "ar": "الرفق بمن في العهدة من العاملات",
+    "es": "La bondad con quienes están bajo su cuidado entre las trabajadoras"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس الرفق بمن في العهدة من العاملات في البيت، فهن أمانة وكرامة، لهن أجر وطعام وراحة وستر، لا مجرد خدمة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata la bondad con quienes están bajo su cuidado, las trabajadoras del hogar: son un depósito y una dignidad, con salario, comida, descanso y recato, no solo servicio."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "وَيُطْعِمُونَ ٱلطَّعَامَ عَلَىٰ حُبِّهِۦ مِسْكِينًۭا وَيَتِيمًۭا وَأَسِيرًا",
+          "ref": "الإنسان: 8"
+        },
+        {
+          "t": "p",
+          "x": "من تعمل في البيت أمانة وكرامة، فقد دخلت بيتك بعقد وثقة، ولا يجوز أن تُعامل كأداة بلا حق."
+        },
+        {
+          "t": "p",
+          "x": "وتعطى أجرها في وقته كاملًا، ولا يؤجل ولا ينقص بحجة الخطأ أو الحاجة، فالأجر حق وليس منة."
+        },
+        {
+          "t": "p",
+          "x": "ولا تحمل ما لا تطيق، فالراحة والطعام والنوم حقوق لها، ومن أطعمها مما يأكل وألبسها مما يلبس كان له أجر."
+        },
+        {
+          "t": "p",
+          "x": "ولا تفشي أسرارها ولا تتحدث عن حياتها أمام الضيوف، ولا تصورها ولا تنشر قصتها بلا إذن."
+        },
+        {
+          "t": "p",
+          "x": "وتعلمها وترفق بها عند الخطأ، فلا توبخها أمام الناس، وتشرح ما تريده بوضوح بدل الصراخ."
+        },
+        {
+          "t": "p",
+          "x": "ولا تحتجز وثائقها أو راتبها أو هاتفها، فذلك ظلم قد يمنعها من السفر أو العلاج أو الاتصال بأهلها."
+        },
+        {
+          "t": "p",
+          "x": "وتعينها على صلاتها وصيامها، وتوفر لها مكانًا تستريح فيه وتصلي، ولا تكلفها عملًا يشغلها عن العبادة."
+        },
+        {
+          "t": "p",
+          "x": "ولا تؤذيها بالكلام الجارح أو الاتهام بلا دليل، فحسن الظن واجب، والتشهير بلا بينة ظلم."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أرادت الرحيل، تترك لها حقوقها وتعينها على الانتقال بسلام، ولا تجعل خروجها عقابًا أو إذلالًا."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الإحسان إلى من في العهدة من أسباب الرحمة، وأن الظلم لا يبارك في البيت."
+        },
+        {
+          "t": "p",
+          "x": "وتكتب حقوقها وواجباتها في عقد واضح، فلا يكون الاتفاق كلامًا يُنسى، والوضوح يمنع النزاع ويحفظ الكرامة للطرفين."
+        },
+        {
+          "t": "p",
+          "x": "وتعاملها باسمها لا بوصف، وتشكرها على عملها، وتسألها عن حالها، فالكلمة الطيبة تكسر الحاجز وتجعل البيت أكثر راحة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا مرضت، عالجتها وأراحتها، ولا تلزمها بالعمل في مرضها، فإن فعلت ذلك أثمت، ولا يُكلف الله نفسًا إلا وسعها."
+        },
+        {
+          "t": "p",
+          "x": "وتوفر لها وقتًا للصلاة والصوم والراحة، وتعطيها يومًا في الأسبوع إن أمكن، ولا تجعلها تعمل ليلًا ونهارًا بلا حد."
+        },
+        {
+          "t": "p",
+          "x": "ولا تتحدث عن ملابسها أو أغراضها بسخرية، ولا تفتش حقيبتها، ولا تعطيها ثيابًا بالية على سبيل الصدقة عليها، فالإحسان لا يُذل."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أرادت أن تتعلم أو تتصل بأهلها، ساعدتها، ولا تمنعها من هاتفها أو زيارتها، فحبس الناس عن أهلهم ظلم."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أساءت في عملها، نصحتها في خاصتها، وذكرت لها الخطأ بوضوح، ولم تشتمها أو تصرخ في وجهها، فالناس يتعلمون بالرفق."
+        },
+        {
+          "t": "p",
+          "x": "ولا تجعل أولادها يسيئون إليها، بل تعلمهم أن يشكروها ويحترموها، وأن يعينوها في حدود أعمارهم، فاحترام الناس يبدأ في البيت."
+        },
+        {
+          "t": "p",
+          "x": "وإذا رحلت، تصفى حقوقها كاملة، وتكتب شهادة خبرة إن طلبت، وتدعو لها، فالباب الذي يُغلق بإحسان يبقى ذكرًا طيبًا."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الإحسان إلى من في العهدة من أسباب دخول الجنة، وأن الظلم فيها من أسباب الرد، فالميزان عند الله لا يضيع."
+        },
+        {
+          "t": "p",
+          "x": "وتسألها عن اسم بلدها وأهلها، وتذكر أن لها حياة قبل أن تعمل عندها، فلا تتعامل معها كأنها بلا ماضٍ."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت لا تعرف اللغة، علمتها الكلمات التي تحتاجها، ولم تسخر من لكنتها أو جهلها."
+        },
+        {
+          "t": "p",
+          "x": "وتوفر لها هاتفًا أو وقتًا لتتصل بأهلها، فالاتصال بأهلها يخفف غربتها ويجعل عملها أفضل."
+        },
+        {
+          "t": "p",
+          "x": "ولا تجعلها تعمل في وقت طعامها أو راحتها، وتحترم مواعيد نومها إن كانت تسكن في البيت."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت صائمة، خففت عنها العمل، وأخرت ما يمكن تأخيره إلى بعد الإفطار."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ ما تسمعه منها من أسرار بيتها، ولا تحكي قصتها للجارات على سبيل العبرة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أرادت الزواج أو السفر، ساعدتها في إتمام حقوقها، ولم تعرقلها بلا سبب."
+        },
+        {
+          "t": "p",
+          "x": "ولا تهددها بالطرد عند كل خطأ، فالتخويف الدائم يفسد العمل ويجعل البيت متوترًا."
+        },
+        {
+          "t": "p",
+          "x": "وتكتب لها ما تتفقان عليه من مهام ووقت راحة، فالاتفاق الواضح يحمي الطرفين."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت أمًا، راعت أن لها أولادًا تحتاجهم، ولم تمنعها من زيارتهم أو الاتصال بهم."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أولادها أن يقولوا لها شكرًا، وأن لا يدخلوا غرفتها بلا إذن، فاحترامها جزء من تربية الأولاد."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت مريضة بمرض معدٍ، راعت الوقاية دون أن تطردها أو تشهر بها."
+        },
+        {
+          "t": "p",
+          "x": "وتدفع لها أجرة العمل الإضافي إن طلبته، ولا تجعل الزيادة عادة بلا مقابل."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الناس في أعمالهم مختلفون، فمن أتقنت شكرت، ومن أخطأت عولج خطؤها لا شخصها."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو لها بالهداية والرزق، فالدعاء من الإحسان، وقد يكون سببًا في تغير حالها."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل عن دينها وعبادتها دون إجبار، وتترك لها الحرية في حدود العقد والسلامة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت جديدة في البيت، عرّفتها بالمطبخ والأدوات والمواعيد بلطف، ولم تتركها تتخبط."
+        },
+        {
+          "t": "p",
+          "x": "ولا تخصم من أجرها عند تعويض كسر أو خطأ بلا اتفاق واضح، فالأصل أن الخطأ يُنصح عليه لا يُغرم."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ مالها إن طلبت، ولا تفتح حسابًا باسمها بلا إذن."
+        },
+        {
+          "t": "p",
+          "x": "وإذا توفي أحد أهلها، أعطتها إجازة للسفر أو الحداد، فراعت إنسانيتها."
+        },
+        {
+          "t": "p",
+          "x": "وتشكرها أمام أهلها إن أحسنت، ولا تمدح نفسها بالإحسان عليها، فالله يعلم والمنّة تفسد."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ كرامتها أمام الضيوف، فلا تصحح خطأها بصوت عالٍ، ولا تكلفها خدمة فوق ما اتفقتما عليه، فمن حفظ كرامة الناس حفظ الله كرامته."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الأجر في الإحسان لا في التملك، وأن من أحسن إلى من في يده أحسن الله إليه."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل عن حاجتها قبل السفر أو الغياب، وتترك لها ما تحتاجه من طعام ومال، فلا تُترك بلا عون."
+        },
+        {
+          "t": "p",
+          "x": "وتكتب رقم هاتف للطوارئ وتعرفها بالطبيب القريب، فسلامتها جزء من أمانتها."
+        },
+        {
+          "t": "p",
+          "x": "بلا إذلال ولا تفريط."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أولادها احترامها وشكرها، فلا يسخروا منها أو يأمروها بجفاء، فالأخلاق تبدأ من البيت."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "y proveen de comida –sin importar cuan necesitados estén de ella -- al necesitado, al huérfano y al cautivo,",
+          "ref": "Corán 76:8"
+        },
+        {
+          "t": "p",
+          "x": "Quien trabaja en la casa es un depósito y una dignidad: entró con contrato y confianza, y no se la trata como instrumento sin derechos."
+        },
+        {
+          "t": "p",
+          "x": "Se le da su salario a tiempo y completo, sin retrasarlo ni reducirlo alegando errores o necesidad: el salario es un derecho, no un favor."
+        },
+        {
+          "t": "p",
+          "x": "No se le carga lo que no puede: descanso, comida y sueño son sus derechos; quien le da de comer de lo que come y de vestir de lo que viste tiene recompensa."
+        },
+        {
+          "t": "p",
+          "x": "No divulga sus secretos ni habla de su vida ante los invitados, ni la fotografía ni publica su historia sin permiso."
+        },
+        {
+          "t": "p",
+          "x": "Le enseña y es amable ante el error: no la reprende ante la gente y explica lo que quiere con claridad en lugar de gritar."
+        },
+        {
+          "t": "p",
+          "x": "No retiene sus documentos, su salario o su teléfono: es injusticia que puede impedirle viajar, tratarse o llamar a su familia."
+        },
+        {
+          "t": "p",
+          "x": "La ayuda en su oración y ayuno, le facilita un lugar para descansar y orar y no le exige trabajo que la aparte de la adoración."
+        },
+        {
+          "t": "p",
+          "x": "No la daña con palabras hirientes ni la acusa sin prueba: la buena suposición es obligatoria y la difamación sin evidencia es injusticia."
+        },
+        {
+          "t": "p",
+          "x": "Si desea irse, se le dejan sus derechos y se la ayuda a marcharse en paz, sin hacer de su salida castigo o humillación."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la bondad con quien está bajo su cuidado es causa de misericordia y que la injusticia no bendice el hogar."
+        },
+        {
+          "t": "p",
+          "x": "Escribe sus derechos y deberes en un contrato claro, para que el acuerdo no sea palabra olvidada: la claridad evita disputas y protege la dignidad de ambas partes."
+        },
+        {
+          "t": "p",
+          "x": "La trata por su nombre, no por descripción, le agradece su trabajo y pregunta por su estado: la palabra amable rompe la barrera y hace la casa más cómoda."
+        },
+        {
+          "t": "p",
+          "x": "Si enferma, la trata y la hace descansar, y no la obliga a trabajar enferma, pues hacerlo es pecado: Alá no carga a nadie sino según su capacidad."
+        },
+        {
+          "t": "p",
+          "x": "Le da tiempo para la oración, el ayuno y el descanso, y un día a la semana si es posible, sin hacerla trabajar noche y día sin límite."
+        },
+        {
+          "t": "p",
+          "x": "No habla de su ropa o sus cosas con burla, no registra su bolso y no le da ropa usada como caridad, pues la bondad no humilla."
+        },
+        {
+          "t": "p",
+          "x": "Si quiere aprender o llamar a su familia, la ayuda, y no le impide su teléfono o sus visitas: retener a la gente de su familia es injusticia."
+        },
+        {
+          "t": "p",
+          "x": "Si falla en su trabajo, la aconseja en privado, le explica el error con claridad y no la insulta ni le grita: la gente aprende con suavidad."
+        },
+        {
+          "t": "p",
+          "x": "No deja que sus hijos la maltraten, sino que les enseña a agradecerle, respetarla y ayudarla según su edad: el respeto a la gente empieza en casa."
+        },
+        {
+          "t": "p",
+          "x": "Si se marcha, se liquidan sus derechos completos, se le escribe un certificado si lo pide y se suplica por ella: la puerta que se cierra con bondad deja buen recuerdo."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la bondad con quien está bajo su cuidado es causa de entrar en el paraíso y que la injusticia con ella es causa de rechazo: la balanza de Alá no se pierde."
+        },
+        {
+          "t": "p",
+          "x": "Le pregunta por su país y su familia y recuerda que tuvo una vida antes de trabajar en su casa: no la trata como si no tuviera pasado."
+        },
+        {
+          "t": "p",
+          "x": "Si no sabe el idioma, le enseña las palabras que necesita y no se burla de su acento o su ignorancia."
+        },
+        {
+          "t": "p",
+          "x": "Le facilita un teléfono o un tiempo para llamar a su familia: la llamada alivia su nostalgia y mejora su trabajo."
+        },
+        {
+          "t": "p",
+          "x": "No la hace trabajar en su hora de comida o descanso y respeta sus horas de sueño si vive en la casa."
+        },
+        {
+          "t": "p",
+          "x": "Si ayuna, le aligera el trabajo y aplaza lo que pueda aplazarse hasta después del desayuno."
+        },
+        {
+          "t": "p",
+          "x": "Guarda lo que escucha de los secretos de su casa y no cuenta su historia a las vecinas como ejemplo."
+        },
+        {
+          "t": "p",
+          "x": "Si quiere casarse o viajar, la ayuda a completar sus derechos y no la obstaculiza sin motivo."
+        },
+        {
+          "t": "p",
+          "x": "No la amenaza con el despido por cada error: la amenaza constante corrompe el trabajo y tensa la casa."
+        },
+        {
+          "t": "p",
+          "x": "Le escribe lo acordado sobre tareas y tiempo de descanso: el acuerdo claro protege a ambas partes."
+        },
+        {
+          "t": "p",
+          "x": "Si es madre, considera que tiene hijos que la necesitan y no le impide visitarlos o llamarlos."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos a darle las gracias y a no entrar en su cuarto sin permiso: respetarla forma parte de educar a los hijos."
+        },
+        {
+          "t": "p",
+          "x": "Si padece una enfermedad contagiosa, toma precauciones sin expulsarla ni exponerla."
+        },
+        {
+          "t": "p",
+          "x": "Le paga el trabajo extra si lo pide y no hace de la hora adicional una costumbre sin contrapartida."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la gente difiere en su trabajo: a quien lo hace bien se le agradece, y el error se corrige sin atacar a la persona."
+        },
+        {
+          "t": "p",
+          "x": "Suplica por su guía y su sustento: la súplica es bondad y puede ser causa de cambiar su estado."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta por su religión y su adoración sin obligar y le deja libertad dentro de los límites del contrato y la seguridad."
+        },
+        {
+          "t": "p",
+          "x": "Si es nueva en la casa, le presenta la cocina, los utensilios y los horarios con suavidad y no la deja perdida."
+        },
+        {
+          "t": "p",
+          "x": "No descuenta de su salario por un objeto roto o un error sin acuerdo claro: lo normal es aconsejar sobre el error, no multar."
+        },
+        {
+          "t": "p",
+          "x": "Guarda su dinero si lo pide y no abre una cuenta a su nombre sin permiso."
+        },
+        {
+          "t": "p",
+          "x": "Si fallece un familiar suyo, le da permiso para viajar o guardar luto, respetando su humanidad."
+        },
+        {
+          "t": "p",
+          "x": "Le agradece ante su familia si hace bien y no se elogia a sí misma por tratarla bien: Alá sabe y el reproche corrompe."
+        },
+        {
+          "t": "p",
+          "x": "Protege su dignidad ante los invitados: no corrige su error en voz alta ni le exige un servicio mayor de lo acordado; quien guarda la dignidad ajena, Alá guarda la suya."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la recompensa está en la bondad, no en la posesión, y que quien trata bien a quien está en su mano, Alá lo trata bien."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta por lo que necesita antes de viajar o ausentarse y le deja comida y dinero suficientes: no se la deja sin ayuda."
+        },
+        {
+          "t": "p",
+          "x": "Escribe un teléfono de emergencia y le informa del médico cercano: su seguridad forma parte de la responsabilidad hacia ella."
+        },
+        {
+          "t": "p",
+          "x": "Sin humillación ni negligencia."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos a respetarla y agradecerle, sin burlas ni órdenes ásperas: los modales empiezan en casa."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "من في العهدة أمانة وكرامة. تعطى أجرها كاملًا في وقته، ولا تحمل ما لا تطيق، وتحفظ أسرارها ووثائقها، وترفق بها وتعينها على عبادتها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Quien está bajo su cuidado es depósito y dignidad. Se le da su salario completo a tiempo, no se le carga lo que no puede, se guardan sus secretos y documentos, se la trata con bondad y se la ayuda en su adoración."
+        }
+      ]
+    }
+  }
+}

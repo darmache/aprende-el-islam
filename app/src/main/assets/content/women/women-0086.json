@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0086",
+  "windowId": "women",
+  "number": 86,
+  "status": "published",
+  "titles": {
+    "ar": "آداب الاستئذان وحفظ خصوصية البيوت",
+    "es": "Los modales de pedir permiso y proteger la intimidad del hogar"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس آداب الاستئذان ودخول البيوت وحفظ العورات، وهي أحكام تحمي البيوت والأعراض وتعلم الأطفال حدود الخصوصية من صغرهم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata los modales de pedir permiso, entrar en las casas y proteger la intimidad: normas que protegen los hogares, el pudor y enseñan a los niños los límites de la privacidad desde pequeños."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لِيَسْتَـْٔذِنكُمُ ٱلَّذِينَ مَلَكَتْ أَيْمَٰنُكُمْ وَٱلَّذِينَ لَمْ يَبْلُغُوا۟ ٱلْحُلُمَ مِنكُمْ ثَلَٰثَ مَرَّٰتٍۢ ۚ مِّن قَبْلِ صَلَوٰةِ ٱلْفَجْرِ وَحِينَ تَضَعُونَ ثِيَابَكُم مِّنَ ٱلظَّهِيرَةِ وَمِنۢ بَعْدِ صَلَوٰةِ ٱلْعِشَآءِ ۚ ثَلَٰثُ عَوْرَٰتٍۢ لَّكُمْ ۚ لَيْسَ عَلَيْكُمْ وَلَا عَلَيْهِمْ جُنَاحٌۢ بَعْدَهُنَّ ۚ طَوَّٰفُونَ عَلَيْكُم بَعْضُكُمْ عَلَىٰ بَعْضٍۢ ۚ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمُ ٱلْءَايَٰتِ ۗ وَٱللَّهُ عَلِيمٌ حَكِيمٌۭ",
+          "ref": "النور: 58"
+        },
+        {
+          "t": "p",
+          "x": "الاستئذان حكم شرعي يحفظ حرمة البيوت، فلا يدخل أحد بيتًا حتى يستأذن أهله ويسلم عليهم. وهو أدب يسبق الكلام لا مجرد إجراء شكلي."
+        },
+        {
+          "t": "p",
+          "x": "ويستأذن الزائر ثلاث مرات، فإن لم يؤذن له رجع بلا غضب ولا إلحاح. والرفض حق لأهل البيت، وليس إهانة للزائر."
+        },
+        {
+          "t": "p",
+          "x": "ويعلم الأولاد أنهم يستأذنون قبل دخول غرفة الوالدين، خاصة في أوقات الراحة والنوم. قال الله تعالى في شأن الأطفال والخدم: أوقات ثلاث للاستئذان."
+        },
+        {
+          "t": "p",
+          "x": "ولا تدخل المرأة غرفة أمها أو أختها أو ابنتها بلا استئذان، فالخصوصية لا تسقط بالقرابة، وقد تكون في حال لا تحب أن يراها فيه أحد."
+        },
+        {
+          "t": "p",
+          "x": "وإذا اتصلت بها صديقة بالفيديو، لم تصور البيت أو من فيه بلا إذن، فالكاميرا باب جديد للاطلاع يجب سده بالأدب."
+        },
+        {
+          "t": "p",
+          "x": "ولا تفتح هاتف زوجها أو حاسوبه أو أوراقه الخاصة بلا علمه، فالثقة لا تعني إلغاء الخصوصية، والشك بلا دليل يفسد البيوت."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم الأبناء أن يطرقوا الباب ويقولوا السلام عليكم، وينتظروا الجواب، ولا يفتحوا الباب لمن لا يعرفون ولو كان لطيفًا في الكلام."
+        },
+        {
+          "t": "p",
+          "x": "وإذا زارت بيتًا، لم تنظر في الغرف ولا في الأدراج، ولم تنقل ما رأته من حال أهله إلى غيرهم، فما في البيوت أمانة."
+        },
+        {
+          "t": "p",
+          "x": "ولا تصور أهل البيت أو أطفالهم بلا إذن واضح، ولا تنشر الصورة ولو كانت جميلة، فصاحب الصورة يملكها قبل غيره."
+        },
+        {
+          "t": "p",
+          "x": "وإذا دخلت بيتًا فيه نساء، غضت الطرف عن كل ما لا يعنيه، ولم تسأل عن أمور خاصة إلا أن تُفتح لها."
+        },
+        {
+          "t": "p",
+          "x": "ويعلم الوالدان الطفل أن يستأذن قبل أخذ شيء من حقيبة غيره أو قراءة رسالة على هاتف أخيه، فالأمانة في الصغر تصير خلقًا في الكبر. ولا يفتح بابًا لشخص غريب ولو ادعى أنه صديق والده، بل يسأل والديه أولًا."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت المرأة في غرفة النوم أو الحمام، فلا تدخل حتى تسمع إذنًا واضحًا، ولا تفتح الباب على من يطرق بسرعة؛ فالفرصة للترتيب حق، والاستئذان يمنع الإحراج والخطأ."
+        },
+        {
+          "t": "p",
+          "x": "وتضع جدولًا لأوقات الراحة في البيت، تعلم فيه الأولاد ألا يزعجوا النائم، ولا يدخلوا عليه، ولا يرفعوا الصوت قربه، فذلك من الاستئذان المعنوي الذي يجهله كثير من الناس."
+        },
+        {
+          "t": "p",
+          "x": "وإذا استأذنت صديقة للدخول، فلا تُدخلها إلى غرفة فيها أشياء خاصة أو ضيوف بلا إذنهم، ولا تجعل بيتها مفتوحًا لكل طارق، فبعض البيوت لا تصلح لاستقبال كل أحد."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ مفتاح بيتها، ولا تعطيه إلا لمن تثق به، وتغلق الباب ليلًا، وتعلم أولادها ألا يخبروا الغرباء بعنوان البيت أو أسماء أهلهم أو مواعيد غيابهم."
+        },
+        {
+          "t": "p",
+          "x": "ولا تتجسس على جارتها أو قريبتها، ولا تفتح رسالة وصلت لغيرها بالخطأ، بل تردها مغلقة وتخبر صاحبها، فحفظ الغيب من كمال الأمانة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا زارت بيتًا، جلست حيث أجلسها أهل البيت، ولم تتجول في المكان بلا مرافقة، ولم تطلب ما لم يعرض عليها، فمن الأدب أن يكون الضيف خفيفًا."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم الأبناء أن الاستئذان يشمل الهاتف: لا يقرأون رسالة والدة أو والدهم، ولا يردون على مكالمة دون علمهم، فهذا من حدود البيت التي تحفظ الثقة."
+        },
+        {
+          "t": "p",
+          "x": "والاستئذان يختلف عن الشك، فمن يستأذن يحترم، ومن يتجسس يخون، والفرق بينهما في النية والطريقة، فالشرع يمنع التجسس ويأمر بالاستئذان."
+        },
+        {
+          "t": "p",
+          "x": "وإذا نسي أحد الأدب، نبهته المرأة بلطف ولم توبخه أمام الناس، فالتعليم بالرفق يثمر أكثر من التوبيخ، والبيت الذي يسوده الاحترام أهدأ وأسعد."
+        },
+        {
+          "t": "p",
+          "x": "وإذا دخلت البيت، سلمت على أهله بصوت مسموع، ولم تدخل صامتة تفاجئ من فيه، فالسلام إعلام بالدخول وأمان لمن في البيت."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أبناءها ألا يفتحوا رسائل البريد أو يقرأوا وثائق الكبار، وأن يعيدوا ما وجدوه إلى صاحبه، فحفظ الأمانة يبدأ من الأوراق الصغيرة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أقامت في بيت أهلها بعد الزواج، راعت خصوصية إخوتها وزوجاتهم، ولم تدخل غرفهم بلا إذن، فلكل أسرة صغيرة حرمتها."
+        },
+        {
+          "t": "p",
+          "x": "ولا تفتح باب الشرفة أو النافذة على الجيران لتنظر، ولا تعلق على حياتهم، فالنظر في البيوت من التجسس المحرم."
+        },
+        {
+          "t": "p",
+          "x": "وإذا سمعت صوتًا غريبًا في الليل، تحققت بهدوء وأخبرت زوجها، ولم تفتح الباب لمن يطرق مجهولًا، فالحذر لا ينافي التوكل."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ كلمات المرور ولا تكتبها في مكان يراه الضيوف، ولا تعطي هاتفها لطفل صغير يفتح كل شيء."
+        },
+        {
+          "t": "p",
+          "x": "وإذا استضافت ضيفة، أخبرتها بأماكن الجلوس والوضوء بلا إحراج، ولم تدخلها غرفة النوم، فحسن الضيافة يشمل حفظ الخصوصية."
+        },
+        {
+          "t": "p",
+          "x": "والاستئذان أدب القرآن، فمن تعلمه صغيرًا نشأ عليه كبيرًا، ومن علمه لأولاده أجر، والبيوت التي تحفظ أسرارها يعيش أهلها مطمئنين."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم الأبناء ألا يفتحوا الباب لموظف أو بائع بلا حضور أحد الكبار، ولا يخبروه أن البيت خالٍ."
+        },
+        {
+          "t": "p",
+          "x": "وإذا سافرت، أخبرت جارًا ثقة فقط، ولم تنشر موعد سفرها على وسائل التواصل."
+        },
+        {
+          "t": "p",
+          "x": "وإذا اختلط الضيوف بالأولاد، راقبتهم الأم دون صراخ، فالحذر هادئ لا مخيف."
+        },
+        {
+          "t": "p",
+          "x": "والبيوت حرمة، والاستئذان صيانة لها من الفجور والتجسس، فمن حفظ هذا الأدب حفظ نفسه وأهله ومن زار."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Que los que poseen vuestras diestras, y aquellos de entre vosotros que no hayan alcanzado aún la pubertad, os pidan permiso [antes de acceder a vuestra intimidad] en tres momentos: antes de la oración del amanecer, cuando os despojáis de vuestros vestidos en medio del día, y después de la oración de la noche: tres ocasiones en las que vuestra desnudez podría quedar al descubierto. Fuera de estas [ocasiones], ni vosotros ni ellos incurriréis en falta si se mueven [con libertad] en vuestro entorno, atendiendo unos a [las necesidades de] los otros.De este modo os aclara Dios Sus mensajes: ¡pues Dios es omnisciente, sabio!",
+          "ref": "Corán 24:58"
+        },
+        {
+          "t": "p",
+          "x": "Pedir permiso es una norma que protege la inviolabilidad del hogar: nadie entra en una casa sin permiso de sus dueños y sin saludar. Es un modo de ser que precede a la palabra, no un trámite."
+        },
+        {
+          "t": "p",
+          "x": "El visitante pide permiso hasta tres veces; si no se le autoriza, se retira sin enfado ni insistencia. Negar es derecho de los dueños y no una ofensa al visitante."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a los hijos a pedir permiso antes de entrar en la habitación de los padres, sobre todo en tiempos de descanso y sueño. La revelación menciona tres momentos de permiso para niños y servidores."
+        },
+        {
+          "t": "p",
+          "x": "La mujer no entra en la habitación de su madre, hermana o hija sin permiso: la intimidad no cae por el parentesco, pues puede estar en un estado que no desea que nadie vea."
+        },
+        {
+          "t": "p",
+          "x": "Si una amiga la llama por videollamada, no enfoca la casa ni a quienes están en ella sin permiso, pues la cámara es una nueva puerta de acceso que el respeto debe cerrar."
+        },
+        {
+          "t": "p",
+          "x": "No abre el teléfono, el ordenador o los papeles privados de su esposo sin su conocimiento: la confianza no anula la privacidad, y la sospecha sin prueba destruye los hogares."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a los hijos a llamar a la puerta, saludar y esperar respuesta, y a no abrir a quien no conocen aunque hable con amabilidad."
+        },
+        {
+          "t": "p",
+          "x": "Si visita una casa, no mira en las habitaciones ni en los cajones ni transmite a otros lo que vio del estado de sus dueños, pues lo que hay en las casas es un depósito."
+        },
+        {
+          "t": "p",
+          "x": "No fotografía a los dueños de la casa ni a sus hijos sin permiso claro ni difunde la imagen aunque sea bella; el dueño de la imagen tiene más derecho sobre ella."
+        },
+        {
+          "t": "p",
+          "x": "Si entra en una casa donde hay mujeres, aparta la mirada de lo que no le concierne y no pregunta por asuntos privados salvo que se los abran."
+        },
+        {
+          "t": "p",
+          "x": "Los padres enseñan al niño a pedir permiso antes de tomar algo del bolso ajeno o leer un mensaje en el teléfono de su hermano: la fidelidad en la infancia se vuelve carácter en la edad adulta. Y no abre la puerta a un extraño aunque diga ser amigo de su padre, sino que pregunta primero a sus padres."
+        },
+        {
+          "t": "p",
+          "x": "Si la mujer está en el dormitorio o el baño, no se entra hasta oír un permiso claro, y no se abre la puerta a quien llama rápido: la oportunidad de arreglarse es un derecho y el permiso evita vergüenza y error."
+        },
+        {
+          "t": "p",
+          "x": "Establece un horario de descanso en casa y enseña a los hijos a no molestar al que duerme, no entrar en su cuarto ni alzar la voz cerca: es el permiso moral que mucha gente ignora."
+        },
+        {
+          "t": "p",
+          "x": "Si una amiga pide entrar, no la introduce en una habitación con cosas privadas o invitados sin su permiso, ni hace de su casa una puerta abierta a todo el que llega: no todas las casas sirven para recibir a cualquiera."
+        },
+        {
+          "t": "p",
+          "x": "Guarda la llave de su casa, no la da sino a quien confía, cierra de noche y enseña a sus hijos a no informar a extraños de la dirección, los nombres de la familia o las horas de ausencia."
+        },
+        {
+          "t": "p",
+          "x": "No espía a su vecina o pariente ni abre un mensaje que llegó por error a otra persona, sino que lo devuelve cerrado y avisa a su dueño: guardar lo oculto es plenitud de fidelidad."
+        },
+        {
+          "t": "p",
+          "x": "Si visita una casa, se sienta donde le indican, no recorre el lugar sin compañía ni pide lo que no se le ofrece: forma parte de los modales que el invitado sea ligero."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a los hijos que el permiso incluye el teléfono: no leen mensajes de su madre o padre ni responden llamadas sin su conocimiento, pues son límites del hogar que protegen la confianza."
+        },
+        {
+          "t": "p",
+          "x": "Pedir permiso difiere de sospechar: quien pide respeta y quien espía traiciona; la diferencia está en la intención y el método, pues la Ley prohíbe espiar y ordena pedir permiso."
+        },
+        {
+          "t": "p",
+          "x": "Si alguien olvida el modo, la mujer se lo recuerda con suavidad y no lo reprende ante la gente: educar con dulzura da más fruto que el reproche, y la casa donde reina el respeto es más tranquila y feliz."
+        },
+        {
+          "t": "p",
+          "x": "Al entrar en la casa saluda en voz audible y no entra en silencio sorprendiendo a quienes están: el saludo anuncia la llegada y da seguridad a la casa."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos a no abrir el correo ni leer documentos de los mayores y a devolver lo que encuentren a su dueño: la fidelidad empieza en los papeles pequeños."
+        },
+        {
+          "t": "p",
+          "x": "Si vive en casa de sus padres tras el matrimonio, respeta la privacidad de sus hermanos y sus esposas y no entra en sus cuartos sin permiso: cada familia pequeña tiene su inviolabilidad."
+        },
+        {
+          "t": "p",
+          "x": "No abre la ventana o el balcón para mirar a los vecinos ni comenta su vida: mirar dentro de las casas es espionaje prohibido."
+        },
+        {
+          "t": "p",
+          "x": "Si oye un ruido extraño de noche, comprueba con calma y avisa a su esposo, y no abre a quien llama desconocido: la cautela no contradice la confianza en Alá."
+        },
+        {
+          "t": "p",
+          "x": "Guarda las contraseñas, no las escribe donde las vean los invitados y no entrega su teléfono a un niño pequeño que abra todo."
+        },
+        {
+          "t": "p",
+          "x": "Si recibe una invitada, le indica dónde sentarse y hacer la ablución sin incomodidad y no la introduce en el dormitorio: la buena hospitalidad incluye proteger la intimidad."
+        },
+        {
+          "t": "p",
+          "x": "Pedir permiso es el modo del Corán: quien lo aprendió de niño crece con él, enseñarlo a los hijos es recompensa, y las casas que guardan sus secretos viven tranquilas."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a los hijos a no abrir la puerta a un empleado o vendedor sin la presencia de un adulto y a no decirle que la casa está vacía."
+        },
+        {
+          "t": "p",
+          "x": "Si viaja, avisa solo a un vecino de confianza y no publica la fecha de su viaje en las redes sociales."
+        },
+        {
+          "t": "p",
+          "x": "Si los invitados se mezclan con los niños, la madre los vigila sin gritar: la cautela es serena, no aterradora."
+        },
+        {
+          "t": "p",
+          "x": "Los hogares son inviolables y pedir permiso los protege de la indecencia y el espionaje; quien guarda este modo de ser protege a sí mismo, a su familia y a sus visitados."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الاستئذان حكم يحفظ البيوت والأعراض. يستأذن الزائر ثلاثًا، ويستأذن الأطفال في أوقات الراحة، ولا يفتح هاتف أحد أو صوره بلا إذنه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Pedir permiso es una norma que protege los hogares y el pudor. El visitante pide hasta tres veces, los niños piden en los momentos de descanso y nadie abre el teléfono o las fotos de otro sin su permiso."
+        }
+      ]
+    }
+  }
+}
