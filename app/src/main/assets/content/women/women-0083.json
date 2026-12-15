@@ -1,0 +1,433 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0083",
+  "windowId": "women",
+  "number": 83,
+  "status": "published",
+  "titles": {
+    "ar": "كتمان سر المريض وعلاج المرأة",
+    "es": "La protección del secreto del paciente y el tratamiento de la mujer"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس كتمان سر المريض، فالمعلومة الطبية أمانة لا تُنشر إلا بإذن. وتراعي المرأة حاجتها إلى العلاج مع حفظ عرضها وسلامتها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata la protección del secreto del paciente: la información médica es una responsabilidad que no se difunde sin permiso. La mujer atiende su necesidad de tratamiento protegiendo su recato y su seguridad."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱجْتَنِبُوا۟ كَثِيرًۭا مِّنَ ٱلظَّنِّ إِنَّ بَعْضَ ٱلظَّنِّ إِثْمٌۭ ۖ وَلَا تَجَسَّسُوا۟ وَلَا يَغْتَب بَّعْضُكُم بَعْضًا ۚ أَيُحِبُّ أَحَدُكُمْ أَن يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًۭا فَكَرِهْتُمُوهُ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ تَوَّابٌۭ رَّحِيمٌۭ",
+          "ref": "الحجرات: 12"
+        },
+        {
+          "t": "p",
+          "x": "سر المريض أمانة، والاطلاع على المرض لا يبيح إفشاءه. تخرج المعلومة بقدر الحاجة الطبية أو بإذن صاحبة الحق، لا إشباعًا لفضول."
+        },
+        {
+          "t": "p",
+          "x": "وتختار المرأة الطبيبة إن أمكن، أو الطبيب المؤتمن، ويصحبها محرم أو مرافقة عند الفحص الحساس."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل عن التشخيص والبدائل والمخاطر بلغة تفهمها، ولا توقع موافقة على عملية قبل أن تعرف ما ستقدم عليه."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ تقاريرها وتحاليلها في مكان لا يطلع عليه من لا يلزمه، ولا تنشر نتيجة تحليل في مجموعة أو أمام زوار."
+        },
+        {
+          "t": "p",
+          "x": "وإذا رافقت مريضًا، سترت ما رأت، ولم تحك للزوار تفاصيل العملية أو شكل الجرح أو كلام المريض في لحظة ضعف."
+        },
+        {
+          "t": "p",
+          "x": "والتطبيب لا ينافي التوكل؛ فالأخذ بالأسباب عبادة، والدعاء مع ذلك مطلوب، والشفاء بيد الله وحده."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كان المرض معدياً، أخبرت من يخالطها بقدر الوقاية لا بقدر التشهير، فالحق في السلامة لا يعني إعلان التفاصيل."
+        },
+        {
+          "t": "p",
+          "x": "ولا تخبر الزوج أو الأهل بتفاصيل مرض صديقة إلا بإذنها، فالمريضة صاحبة الحق في معلومتها، والزوج ليس مالكًا لسرها."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الملف الطبي الإلكتروني بكلمة مرور، ولا تشاركه مع من يطلبه بدعوى الاطمئنان، فبيانات الصحة من أخص الخصوصيات."
+        },
+        {
+          "t": "p",
+          "x": "وإذا زارت مريضة، قصرت الزيارة، ولم تسأل عن كل تفصيل، ودعت لها، وقدمت ما ينفع من طعام خفيف أو مساعدة عملية."
+        },
+        {
+          "t": "p",
+          "x": "وتستعين بالرقية الشرعية الثابتة مع الدواء لا بدلًا منه، وتبتعد عن المشعوذين ومن يطلب أموالًا مقابل الشفاء."
+        },
+        {
+          "t": "p",
+          "x": "وتحرص على التطعيم والوقاية، وتتبع تعليمات الطبيبة في الجرعة والوقت، ولا تترك الدواء عندما تشعر بتحسن مفاجئ."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل عن تكلفة العلاج قبل البدء، وتطلب المساعدة من الجهات الخيرية إن عجزت، ولا تستدين بما لا تقدر على سداده."
+        },
+        {
+          "t": "p",
+          "x": "وإذا رافقت طفلًا مريضًا، طمأنته بصدق، وأخبرته بما يناسب عمره، ولم تكتم عنه ما يحتاج إلى معرفته."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الطبيبة عن كل دواء: لماذا وصفته، وكيف تستعمله، وما أعراضه، فالسؤال حق المريضة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا نصحت مريضة بمراجعة طبيب، لم تشخص لها من نفسها، ولا تقترح دواءً سمعت عنه."
+        },
+        {
+          "t": "p",
+          "x": "وتحترم رغبة المريضة في عدم إخبار بعض الأقارب، ولو كانوا كبارًا، فالمصلحة الطبية لا تبرر كل إفشاء."
+        },
+        {
+          "t": "p",
+          "x": "وتنتبه إلى أن بعض الأمراض تحتاج إبلاغًا رسميًا للوقاية، فتفعل ما يقتضيه النظام دون نشر تفاصيل."
+        },
+        {
+          "t": "p",
+          "x": "وتعين المريضة في مواعيدها وتذكيرها بالدواء، فهذا من التعاون على البر لا من التدخل في شؤونها."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ وصية المريضة إن أوصت بشيء، ولا تنشر ما قالته في لحظة ألم."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أن الدعاء للمريض سنة، فينبغي أن يكون حاضرًا في الزيارة والاتصال."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل عن الأعراض التي تستدعي العودة العاجلة إلى الطبيبة، وتكتبها، فلا تنتظر حتى يشتد الألم."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ مواعيد التحاليل والصور، ولا تكرر الفحص نفسه في مكانين بلا سبب، فالتكرار يضر ويستهلك."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كان المرض مزمنًا، نظمت جدولًا للدواء والغذاء والحركة، وتابعته مع مختص لا مع وصفات العامة."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أن بعض الأمراض لا تُشفى بل تُدار، فتقبل الواقع وتسأل عن أفضل طريقة للتعايش."
+        },
+        {
+          "t": "p",
+          "x": "وتحترم خصوصية من معها في غرفة المستشفى، فلا تصور أو تتحدث عن حاله، فالمرض يجمع الغرباء في مكان ضيق."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت مصابة بمرض قد ينتقل، أخبرت زوجها قبل الزواج أو المعاشرة، فالأمانة تحمي الطرفين."
+        },
+        {
+          "t": "p",
+          "x": "وتستعين بمن يترجم لها إن لم تفهم لغة الطبيب، وتتأكد من الفهم قبل الموافقة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ وصيتها الطبية إن أرادت، وتخبر من تثق به بمكان الوثائق."
+        },
+        {
+          "t": "p",
+          "x": "ولا تجعل المرض سببًا لقطع صلة الرحم، فالاتصال القصير يخفف الوحدة."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله بالشفاء وتأخذ بالأسباب، فالجمع بين الدعاء والعلاج هو هدي المؤمن."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ نتيجة التحليل في ملف خاص، ولا ترميها قبل أن تنتهي الحاجة إليها."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الطبيبة: هل هذا الدواء آمن مع الحمل أو الرضاعة؟ فبعض الأدوية تحتاج تعديلًا."
+        },
+        {
+          "t": "p",
+          "x": "ولا تأخذ دواءً وصف لغيرها، ولو تشابهت الأعراض، فالأجسام تختلف."
+        },
+        {
+          "t": "p",
+          "x": "وإذا شعرت بأثر جانبي، أخبرت الطبيبة ولم توقف الدواء من نفسها إلا في خطر واضح."
+        },
+        {
+          "t": "p",
+          "x": "وتستعد للزيارة بكتابة أسئلتها وأدويتها الحالية، فذلك يوفر الوقت ويمنع الخطأ."
+        },
+        {
+          "t": "p",
+          "x": "وتحرص على تحليل ما قبل الزواج وما قبل الحمل، فهو وقاية للأسرة لا تشاؤم."
+        },
+        {
+          "t": "p",
+          "x": "وإذا احتاجت عملية، سألت عن الشخص المسؤول والتخدير والتعافي، لا عن السعر وحده."
+        },
+        {
+          "t": "p",
+          "x": "وتعيد قراءة تعليمات الخروج من المستشفى، وتسأل عما لم تفهم قبل مغادرة الباب."
+        },
+        {
+          "t": "p",
+          "x": "وتترك رقمًا لمن يجب إبلاغه في الطوارئ، وتخبر من تثق به بمكان ملفها."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن حفظ سرها لا يعني كتمان المرض عن زوجها إن كان له حق في المعرفة، فتفرق بين السر والإخبار الواجب."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل عن البدائل الأقل تكلفة إن لم تقدر على الأصل، فكثير من العلاجات لها بديل معقول."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ مواعيد التطعيمات للأولاد، فالتقصير فيها يعرض الأسرة للأمراض."
+        },
+        {
+          "t": "p",
+          "x": "وتتعاون مع زوجها في تقسيم مرافقة المريض ورعاية البيت، فلا تحمل وحدها."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل عن أثر الدواء على عملها وقيادتها إن كانت تقود، فلا تبدأ علاجًا يعطلها دون علم."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ سر من رآها في العيادة، فلا تذكر أمام الناس أن فلانة كانت مريضة اليوم."
+        },
+        {
+          "t": "p",
+          "x": "والمؤمنة تراعي مشاعر المريضة، فتزورها بلا إطالة، وتدعو لها، وتسأل عما تحتاجه فعلًا لا عما يشبع فضولها."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Evitad la mayoría de las conjeturas [sobre otra gente] –pues, ciertamente, una parte de [esas] conjeturas es [en sí] pecado; y no os espiéis unos a otros, ni murmuréis unos de otros. ¿Le gustaría a alguno de vosotros comer la carne de su hermano muerto? ¡Os resultaría repugnante!Y sed conscientes de Dios. ¡Realmente, Dios acepta el arrepentimiento y es dispensador de gracia!",
+          "ref": "Corán 49:12"
+        },
+        {
+          "t": "p",
+          "x": "El secreto del paciente es una responsabilidad: conocer la enfermedad no autoriza a divulgarla. La información sale solo lo necesario para la atención médica o con permiso de quien tiene el derecho, no por curiosidad."
+        },
+        {
+          "t": "p",
+          "x": "La mujer elige a una médica si es posible, o a un médico digno de confianza, y la acompaña un familiar o una compañera en los exámenes delicados."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta por el diagnóstico, las alternativas y los riesgos en un lenguaje que entiende, y no firma el consentimiento de una cirugía antes de saber a qué se somete."
+        },
+        {
+          "t": "p",
+          "x": "Guarda sus informes y análisis donde no los vea quien no debe, y no publica un resultado en un grupo ni ante visitantes."
+        },
+        {
+          "t": "p",
+          "x": "Si acompaña a un enfermo, cubre lo que vio y no cuenta a los visitantes detalles de la operación, el aspecto de la herida o palabras dichas en un momento de debilidad."
+        },
+        {
+          "t": "p",
+          "x": "Tratarse no contradice la confianza en Alá: usar los medios es adoración, la súplica sigue siendo necesaria y la curación está solo en manos de Alá."
+        },
+        {
+          "t": "p",
+          "x": "Si la enfermedad es contagiosa, informa a quien convive con ella lo necesario para prevenir, no para difamar; el derecho a la seguridad no implica anunciar detalles."
+        },
+        {
+          "t": "p",
+          "x": "No cuenta al esposo o a la familia los detalles de la enfermedad de una amiga sin su permiso: la enferma es dueña de su información y el esposo no posee su secreto."
+        },
+        {
+          "t": "p",
+          "x": "Protege el expediente médico electrónico con contraseña y no lo comparte con quien lo pide alegando tranquilidad; los datos de salud son intimidad máxima."
+        },
+        {
+          "t": "p",
+          "x": "Si visita a una enferma, acorta la visita, no pregunta cada detalle, suplica por ella y ofrece algo útil: comida ligera o ayuda práctica."
+        },
+        {
+          "t": "p",
+          "x": "Usa la roqia legítima junto al tratamiento, no en su lugar, y se aleja de charlatanes que piden dinero a cambio de curación."
+        },
+        {
+          "t": "p",
+          "x": "Cuida la vacunación y la prevención, sigue las indicaciones de la médica en dosis y horario y no abandona el medicamento al sentir una mejoría repentina."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta el costo antes de empezar y solicita ayuda de entidades benéficas si no puede, sin endeudarse con lo que no podrá pagar."
+        },
+        {
+          "t": "p",
+          "x": "Si acompaña a un niño enfermo, lo tranquiliza con sinceridad, le informa según su edad y no le oculta lo que necesita saber."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta a la médica por cada medicamento: por qué lo recetó, cómo usarlo y sus efectos; preguntar es derecho de la paciente."
+        },
+        {
+          "t": "p",
+          "x": "Si aconseja a una enferma ver al médico, no le diagnostica por sí misma ni le sugiere un fármaco que oyó."
+        },
+        {
+          "t": "p",
+          "x": "Respeta el deseo de la enferma de no informar a algunos parientes, aunque sean mayores; el interés médico no justifica toda divulgación."
+        },
+        {
+          "t": "p",
+          "x": "Sabe que algunas enfermedades requieren notificación oficial para prevención; cumple lo que exige el sistema sin publicar detalles."
+        },
+        {
+          "t": "p",
+          "x": "Ayuda a la enferma con sus citas y el recuerdo del medicamento; es cooperación en la piedad, no intromisión en sus asuntos."
+        },
+        {
+          "t": "p",
+          "x": "Guarda el encargo de la enferma si dejó alguno y no divulga lo que dijo en un momento de dolor."
+        },
+        {
+          "t": "p",
+          "x": "Sabe que suplicar por el enfermo es sunna, y procura tenerlo presente en la visita y en la llamada."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta qué síntomas exigen volver urgente a la médica y los anota, para no esperar a que el dolor se agrave."
+        },
+        {
+          "t": "p",
+          "x": "Guarda las citas de análisis e imágenes y no repite el mismo examen en dos lugares sin motivo; repetir daña y consume."
+        },
+        {
+          "t": "p",
+          "x": "Si la enfermedad es crónica, organiza un plan de medicina, alimentación y movimiento, y lo sigue con un especialista, no con recetas populares."
+        },
+        {
+          "t": "p",
+          "x": "Sabe que algunas enfermedades no se curan sino que se administran; acepta la realidad y pregunta la mejor forma de convivir con ella."
+        },
+        {
+          "t": "p",
+          "x": "Respeta la privacidad de quien comparte habitación en el hospital: no fotografía ni habla de su estado, pues la enfermedad reúne extraños en un espacio estrecho."
+        },
+        {
+          "t": "p",
+          "x": "Si padece una enfermedad transmisible, informa a su esposo antes del matrimonio o de la intimidad; la fidelidad protege a ambos."
+        },
+        {
+          "t": "p",
+          "x": "Pide a alguien que traduzca si no entiende la lengua del médico y confirma la comprensión antes de aceptar."
+        },
+        {
+          "t": "p",
+          "x": "Guarda su voluntad médica si lo desea e informa a una persona de confianza del lugar de los documentos."
+        },
+        {
+          "t": "p",
+          "x": "No hace de la enfermedad motivo para cortar los lazos familiares; una llamada breve alivia la soledad."
+        },
+        {
+          "t": "p",
+          "x": "Suplica a Alá la curación y usa los medios: unir súplica y tratamiento es la guía del creyente."
+        },
+        {
+          "t": "p",
+          "x": "Guarda el resultado del análisis en un archivo aparte y no lo tira antes de que termine la necesidad."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta a la médica si el medicamento es seguro con el embarazo o la lactancia; algunos necesitan ajuste."
+        },
+        {
+          "t": "p",
+          "x": "No toma un fármaco recetado a otra persona, aunque los síntomas se parezcan, pues los cuerpos difieren."
+        },
+        {
+          "t": "p",
+          "x": "Si siente un efecto secundario, informa a la médica y no suspende el medicamento por sí misma salvo peligro claro."
+        },
+        {
+          "t": "p",
+          "x": "Se prepara para la visita anotando sus preguntas y medicinas actuales; eso ahorra tiempo y evita errores."
+        },
+        {
+          "t": "p",
+          "x": "Cuida el análisis prematrimonial y previo al embarazo, pues es prevención para la familia, no pesimismo."
+        },
+        {
+          "t": "p",
+          "x": "Si necesita cirugía, pregunta por el responsable, la anestesia y la recuperación, no solo por el precio."
+        },
+        {
+          "t": "p",
+          "x": "Relee las instrucciones de alta y pregunta lo que no entiende antes de salir de la puerta."
+        },
+        {
+          "t": "p",
+          "x": "Deja un número a quien deba avisarse en urgencias e informa a una persona de confianza del lugar de su archivo."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que guardar su secreto no significa ocultar la enfermedad a su esposo si tiene derecho a saber; distingue secreto de información obligatoria."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta por alternativas más económicas si no puede con la original; muchos tratamientos tienen sustituto razonable."
+        },
+        {
+          "t": "p",
+          "x": "Respeta las fechas de vacunación de los hijos; descuidarlas expone a la familia a enfermedades."
+        },
+        {
+          "t": "p",
+          "x": "Coopera con su esposo para repartir el acompañamiento del enfermo y el cuidado de la casa, y no carga sola."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta por el efecto del medicamento en su trabajo y en la conducción, y no empieza un tratamiento que la incapacite sin saberlo."
+        },
+        {
+          "t": "p",
+          "x": "Guarda el secreto de quien la vio en la consulta y no menciona ante la gente que tal mujer estaba enferma hoy."
+        },
+        {
+          "t": "p",
+          "x": "La creyente cuida los sentimientos de la enferma: la visita sin prolongarse, suplica por ella y pregunta lo que realmente necesita, no lo que sacia su curiosidad."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "كتمان سر المريض أمانة وشفقة. تختار المرأة طبيبة موثوقة، تحفظ عرضها، تسأل عن العلاج بوعي، ولا تنشر ما لم يؤذن لها به."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El secreto del paciente es fidelidad y compasión. La mujer elige un médico fiable, protege su recato, pregunta por el tratamiento con conciencia y no publica lo que no está autorizada a divulgar."
+        }
+      ]
+    }
+  }
+}

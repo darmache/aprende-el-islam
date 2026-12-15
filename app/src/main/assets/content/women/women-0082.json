@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0082",
+  "windowId": "women",
+  "number": 82,
+  "status": "published",
+  "titles": {
+    "ar": "صدقة جارية بتعليم النساء",
+    "es": "La caridad continua al enseñar a las mujeres"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس تعليم النساء صدقة جارية، فالعلم النافع يبقى بعد صاحبه وينتفع به الناس جيلًا بعد جيل. وهو عمل يجمع بين الرحمة والأمانة وحفظ الخصوصية."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata la enseñanza a las mujeres como caridad continua: el conocimiento útil permanece tras su dueña y beneficia a generaciones. Es una obra que une misericordia, fidelidad y protección de la privacidad."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "فَتَعَٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًۭا",
+          "ref": "طه: 114"
+        },
+        {
+          "t": "p",
+          "x": "العلم النافع من أفضل ما يبقى أثره، وتعليم النساء باب عظيم له. تبدأ المرأة بما تعرفه من قرآن أو قراءة أو حساب أو حرفة أو تدبير بيت، وتقدمه لمن تحتاجه بلا استعلاء."
+        },
+        {
+          "t": "p",
+          "x": "وتختار المجلس الآمن والوقت المناسب، وتراعي اختلاف المستويات، فتبدأ بالأساسيات وتتدرج، ولا تحمل المتعلمة فوق طاقتها."
+        },
+        {
+          "t": "p",
+          "x": "وإذا لم تكن مؤهلة في مسألة دينية، أحالت إلى أهل العلم ولم تفتِ بغير علم؛ فالتعليم أمانة، والخطأ فيه ينتشر بسرعة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أسرار المتعلمات، فلا تذكر قصة إحداهن في مجلس آخر، ولا تصور دفاترها أو اختباراتها، ولا تنشر اسمها بلا إذن."
+        },
+        {
+          "t": "p",
+          "x": "وقد تعلم أمية أو فتاة انقطعت عن الدراسة، فتعيد بلا ملل وتشجع بلا منّ، وتفرح بتقدمها الصغير قبل الكبير."
+        },
+        {
+          "t": "p",
+          "x": "وتستعمل وسائل العصر: رسالة صوتية، أو درسًا قصيرًا، أو مجموعة نسائية منظمة، مع ضبط الخصوصية وعدم إدخال الغرباء."
+        },
+        {
+          "t": "p",
+          "x": "وإذا طلبت أجرًا فلتكن الأجرة معلومة واضحة قبل البدء، وإن تبرعت فلتخفِ ذلك ولا تذكره على المستفيدات."
+        },
+        {
+          "t": "p",
+          "x": "وتختار مكانًا ساترًا هادئًا إن كان الدرس حضوريًا، وتتفق مع الأهل على الوقت، فتعليم النساء لا يبرر إهمال البيت أو الأبناء."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت المتعلمة كبيرة في السن، راعت حياءها وصبرها، ولم تصحح خطأها أمام الجميع، بل نبهتها على انفراد برفق."
+        },
+        {
+          "t": "p",
+          "x": "وتوفر مواد بسيطة: ورقة وقلمًا أو هاتفًا قديمًا، ولا تشترط أدوات مكلفة تعجز عنها الفقيرة."
+        },
+        {
+          "t": "p",
+          "x": "وتتابع تقدم كل امرأة بسؤال لطيف وواجب قصير، فالمتابعة تبني الثقة وتكشف ما يحتاج إلى إعادة."
+        },
+        {
+          "t": "p",
+          "x": "وتربط العلم بالعمل، فتسأل المتعلمة ماذا ستفعل بما تعلمت، وتشجعها على تطبيق خطوة واحدة في أسبوع."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم الحرفة والاستقلال المالي، فالمعرفة التي تفتح باب رزق حلال للمرأة نافعة كالعلم الشرعي."
+        },
+        {
+          "t": "p",
+          "x": "وتأخذ راحة بين الدروس وتترك وقتًا للصلاة والطعام، فالمداومة القليلة خير من الجهد المنقطع."
+        },
+        {
+          "t": "p",
+          "x": "وتشرح بلغة المستفيدة، فإن كانت لا تعرف الفصحى استعملت كلماتها المحلية، فالمقصود الفهم لا إظهار العلم."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع المتعلمة على السؤال، ولا تسخر من جهلها، فالجهل بداية الطريق لكل عالم."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ التوازن بين التعليم وبيتها، وتتفق مع زوجها أو أهلها على جدول واضح يرضي الجميع."
+        },
+        {
+          "t": "p",
+          "x": "وتفتح الباب لمن تخرجت لتعلم غيرها، فتكبر الدائرة ويستمر الخير بعدها."
+        },
+        {
+          "t": "p",
+          "x": "وتستشير من هو أعلم منها في المنهج والكتاب، ولا تعتمد على فهمها وحده في المسائل الدقيقة."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو لطالباتها بالعلم والصلاح، وتذكر أن الأجر من الله، والناس لا يملكون الثواب."
+        },
+        {
+          "t": "p",
+          "x": "وتحتفل بإنجاز المتعلمة احتفالًا بسيطًا، فالتقدير يثبت العلم ويشجع غيرها."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل المتعلمة عن هدفها من التعلم، فمن أرادت القراءة لتعليم أولادها تحتاج منهجًا غير من أرادت حفظ القرآن."
+        },
+        {
+          "t": "p",
+          "x": "وتقسم الدرس إلى أجزاء قصيرة، فتكرار القليل يثبت، والإطالة في المجلس تنفر المتعلمة المبتدئة."
+        },
+        {
+          "t": "p",
+          "x": "وتستعمل الأمثلة من حياتها اليومية: الطبخ، والميزانية، وتربية الأولاد، فتكون المعلومة قريبة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ حق المؤلف في المناهج والكتب، فلا تنسخ كتابًا محميًا وتنشره بلا إذن، فالأمانة تشمل العلم."
+        },
+        {
+          "t": "p",
+          "x": "ولا تجعل التعليم وسيلة للتفاخر بين النساء أو لتصدر المجالس، فالرياء يمحو الأجر."
+        },
+        {
+          "t": "p",
+          "x": "وإذا تعثرت متعلمة، شجعتها ولم تقارنها بغيرها، وذكرتها بأن التعلم يحتاج وقتًا."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم الأم ابنها أو ابنتها معها إن أمكن، فيصبح البيت بيت علم لا بيت شاشات."
+        },
+        {
+          "t": "p",
+          "x": "وتتواصل مع معلمات أخريات لتبادل الخبرة، فالتعاون يرفع مستوى الدرس."
+        },
+        {
+          "t": "p",
+          "x": "وتحتفظ بسجل بسيط لأسماء المستفيدات ومواعيد الدروس، مع حفظ البيانات وعدم إفشائها."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل نيتها تعليم الناس الخير ابتغاء وجه الله، فإن تغيرت النية راجعت قلبها."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل عن مستوى المتعلمة قبل البدء بسؤال بسيط، فمن تعرف الحروف لا تبدأ معها من الصفر."
+        },
+        {
+          "t": "p",
+          "x": "وتضع لكل درس هدفًا واحدًا واضحًا، فتكرار الأهداف يشتت ولا يثبت."
+        },
+        {
+          "t": "p",
+          "x": "وتستخدم التكرار والتلخيص في نهاية الدرس، فالمتعلمة تنسى ما لم تعده."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع المتعلمة على تعليم ما تعلمته لأخرى، فيثبت العلم بالتعليم."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ وقتها فلا تطيل الجلسة حتى الإرهاق، فالدرس القصير المنتظم أنفع."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت المتعلمة تعمل، راعت وقت فراغها ولم تطالبها بما يعطل عملها."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الجدال في المسائل الخلافية أمام المبتدئات، وتبدأ بما هو متفق عليه."
+        },
+        {
+          "t": "p",
+          "x": "وتكتب ملاحظاتها بعد الدرس: ما نجح، وما احتاج تبسيطًا، فتتحسن بمراجعة نفسها."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم المتعلمة كيف تسأل أهل العلم إن أشكل عليها، فلا تتوقف عند فهم معلمة واحدة."
+        },
+        {
+          "t": "p",
+          "x": "وتحمد الله على من تعلمت على يديها، وتدعو لها، فالدعاء يصلح القلب ويبارك العلم."
+        },
+        {
+          "t": "p",
+          "x": "وتستعمل الأسئلة القصيرة في نهاية كل جزء للتأكد من الفهم، فالسماع وحده لا يكفي."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع المتعلمة على تدوين ما تفهمه بكلماتها، فالكتابة تكشف مواضع الغموض."
+        },
+        {
+          "t": "p",
+          "x": "وتحترم وتيرة كل امرأة، فلا تعجل من تحتاج وقتًا ولا تحبس من تتقدم بسرعة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أسرار الأسرة التي تسمعها في الدرس، فقد تذكر المتعلمة مشكلة بيتها على سبيل السؤال."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل للدرس وقتًا ثابتًا في الأسبوع، فالثبات يبني عادة ويحفظ الاستمرار."
+        },
+        {
+          "t": "p",
+          "x": "وتفتح باب المراجعة لمن فاتها درس، فتعيد لها باختصار ما فات دون أن تشعرها بالتقصير."
+        },
+        {
+          "t": "p",
+          "x": "وتحمد الله إذا رأت أثر العلم في سلوك متعلمة، فذلك ثمرة أرجى من حفظ المعلومات."
+        },
+        {
+          "t": "p",
+          "x": "وتترك أثرًا طيبًا في نفوسهن."
+        },
+        {
+          "t": "p",
+          "x": "والعلم نور يقود صاحبه إلى الخير."
+        },
+        {
+          "t": "p",
+          "x": "والمعلمة الناجحة تتعلم أولًا، وتعمل بما تعلم، ثم تعلم؛ فالناس تأخذ بالقدوة قبل الكلام، وبالرحمة قبل المعلومة."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "[Sabe,] pues, [que] Dios está sublimemente exaltado, [es] el Supremo Rey, la Suprema Verdad: y [sabiendo esto,] no te precipites con el Qur’án, antes de que te sea revelado por entero, sino di [siempre]: “¡Oh Sustentador mío, auméntame en conocimiento!”",
+          "ref": "Corán 20:114"
+        },
+        {
+          "t": "p",
+          "x": "El conocimiento útil es de lo mejor que deja huella, y enseñar a las mujeres es una gran puerta para ello. Empieza por lo que sabe de Corán, lectura, cálculo, oficio o administración del hogar y lo ofrece a quien lo necesita sin soberbia."
+        },
+        {
+          "t": "p",
+          "x": "Elige un lugar seguro y un momento adecuado, considera los distintos niveles, comienza por lo básico y avanza gradualmente sin cargar a la alumna más de su capacidad."
+        },
+        {
+          "t": "p",
+          "x": "Si no está cualificada en una cuestión religiosa, remite a la gente de conocimiento y no emite juicios sin saber; enseñar es una responsabilidad y el error se difunde rápido."
+        },
+        {
+          "t": "p",
+          "x": "Protege los secretos de las alumnas: no cuenta la historia de una en otra reunión, no fotografía sus cuadernos o exámenes y no publica su nombre sin permiso."
+        },
+        {
+          "t": "p",
+          "x": "Puede enseñar a una mujer que no sabe leer o a una joven que interrumpió sus estudios; repite sin cansancio, anima sin reproche y se alegra por su progreso pequeño antes que por el grande."
+        },
+        {
+          "t": "p",
+          "x": "Usa los medios actuales: un mensaje de voz, una lección breve o un grupo de mujeres organizado, controlando la privacidad y sin admitir extraños."
+        },
+        {
+          "t": "p",
+          "x": "Si pide remuneración, que sea conocida y clara antes de empezar; si lo hace gratuitamente, que lo oculte y no lo recuerde a las beneficiarias."
+        },
+        {
+          "t": "p",
+          "x": "Elige un lugar recatado y tranquilo si la clase es presencial y acuerda el horario con la familia: enseñar no justifica descuidar el hogar o los hijos."
+        },
+        {
+          "t": "p",
+          "x": "Si la alumna es mayor, respeta su pudor y su paciencia, no corrige su error ante todas, sino en privado y con suavidad."
+        },
+        {
+          "t": "p",
+          "x": "Facilita materiales sencillos —papel y lápiz o un teléfono antiguo— y no exige instrumentos costosos que la pobre no puede permitirse."
+        },
+        {
+          "t": "p",
+          "x": "Sigue el progreso de cada mujer con una pregunta amable y una tarea breve; el seguimiento crea confianza y descubre lo que necesita repaso."
+        },
+        {
+          "t": "p",
+          "x": "Vincula el conocimiento con la práctica: pregunta qué hará con lo aprendido y la anima a aplicar un paso por semana."
+        },
+        {
+          "t": "p",
+          "x": "Enseña un oficio y la independencia económica; el conocimiento que abre un sustento lícito a la mujer es tan útil como el religioso."
+        },
+        {
+          "t": "p",
+          "x": "Descansa entre lecciones y deja tiempo para la oración y la comida; la constancia pequeña vale más que el esfuerzo interrumpido."
+        },
+        {
+          "t": "p",
+          "x": "Explica en el idioma de la alumna; si no entiende el árabe culto, usa sus palabras locales, pues lo buscado es comprender, no lucir conocimiento."
+        },
+        {
+          "t": "p",
+          "x": "Anima a preguntar y no se burla de la ignorancia; no saber es el inicio del camino de todo sabio."
+        },
+        {
+          "t": "p",
+          "x": "Equilibra la enseñanza con su hogar y acuerda con su esposo o familia un horario claro que satisfaga a todos."
+        },
+        {
+          "t": "p",
+          "x": "Abre la puerta a que la graduada enseñe a otra: el círculo crece y el bien continúa tras ella."
+        },
+        {
+          "t": "p",
+          "x": "Consulta a quien sabe más sobre el programa y el libro, y no se apoya solo en su comprensión en cuestiones delicadas."
+        },
+        {
+          "t": "p",
+          "x": "Suplica por sus alumnas con conocimiento y rectitud y recuerda que la recompensa es de Alá; la gente no otorga la recompensa."
+        },
+        {
+          "t": "p",
+          "x": "Celebra el logro de la alumna de forma sencilla; el reconocimiento fija el conocimiento y anima a las demás."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta a la alumna por su objetivo: quien quiere leer para enseñar a sus hijos necesita un programa distinto de quien quiere memorizar el Corán."
+        },
+        {
+          "t": "p",
+          "x": "Divide la lección en partes breves: repetir poco fija, y alargar la sesión ahuyenta a la alumna principiante."
+        },
+        {
+          "t": "p",
+          "x": "Usa ejemplos de su vida diaria —cocina, presupuesto, crianza— para que la información sea cercana."
+        },
+        {
+          "t": "p",
+          "x": "Respeta los derechos de autor en programas y libros: no copia un libro protegido y lo difunde sin permiso, pues la fidelidad incluye el conocimiento."
+        },
+        {
+          "t": "p",
+          "x": "No hace de la enseñanza medio de vanagloria entre mujeres o de liderar reuniones; la ostentación borra la recompensa."
+        },
+        {
+          "t": "p",
+          "x": "Si una alumna tropieza, la anima y no la compara con otras, y le recuerda que aprender requiere tiempo."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a su hijo o hija junto a ella si es posible, para que la casa sea casa de ciencia y no solo de pantallas."
+        },
+        {
+          "t": "p",
+          "x": "Se comunica con otras maestras para intercambiar experiencia; la cooperación eleva el nivel de la lección."
+        },
+        {
+          "t": "p",
+          "x": "Mantiene un registro sencillo de nombres y horarios, protegiendo los datos y sin divulgarlos."
+        },
+        {
+          "t": "p",
+          "x": "Pone su intención en enseñar el bien por la faz de Alá; si cambia la intención, revisa su corazón."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta el nivel de la alumna antes de empezar con una pregunta sencilla: quien conoce las letras no empieza desde cero."
+        },
+        {
+          "t": "p",
+          "x": "Fija para cada lección un objetivo claro y único; multiplicar objetivos dispersa y no fija."
+        },
+        {
+          "t": "p",
+          "x": "Usa la repetición y el resumen al final de la lección, pues la alumna olvida lo que no repasa."
+        },
+        {
+          "t": "p",
+          "x": "Anima a la alumna a enseñar lo aprendido a otra, y así el conocimiento se fija enseñando."
+        },
+        {
+          "t": "p",
+          "x": "Cuida su tiempo y no alarga la sesión hasta el agotamiento; la lección breve y regular es más útil."
+        },
+        {
+          "t": "p",
+          "x": "Si la alumna trabaja, respeta su tiempo libre y no le exige lo que interrumpe su labor."
+        },
+        {
+          "t": "p",
+          "x": "Evita discutir cuestiones controvertidas ante principiantes y comienza por lo acordado."
+        },
+        {
+          "t": "p",
+          "x": "Escribe sus notas tras la lección: qué funcionó y qué necesitó simplificación, y mejora revisándose."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a la alumna cómo preguntar a la gente de ciencia si algo se le confunde, para no detenerse en una sola maestra."
+        },
+        {
+          "t": "p",
+          "x": "Agradece a Alá por quien aprendió de su mano y suplica por ella; la súplica rectifica el corazón y bendice el conocimiento."
+        },
+        {
+          "t": "p",
+          "x": "Usa preguntas breves al final de cada parte para confirmar la comprensión; oír sin más no basta."
+        },
+        {
+          "t": "p",
+          "x": "Anima a la alumna a anotar lo que entiende con sus palabras; escribir revela los puntos oscuros."
+        },
+        {
+          "t": "p",
+          "x": "Respeta el ritmo de cada mujer: no apresura a quien necesita tiempo ni frena a quien avanza rápido."
+        },
+        {
+          "t": "p",
+          "x": "Guarda los secretos familiares que escucha en la lección, pues la alumna puede mencionar un problema de su casa al preguntar."
+        },
+        {
+          "t": "p",
+          "x": "Fija un horario semanal constante para la lección; la constancia crea hábito y mantiene la continuidad."
+        },
+        {
+          "t": "p",
+          "x": "Abre la puerta de la revisión a quien perdió una lección y le repite lo esencial sin hacerla sentir negligente."
+        },
+        {
+          "t": "p",
+          "x": "Agradece a Alá cuando ve el efecto del conocimiento en la conducta de una alumna, pues ese fruto es más esperanzador que memorizar datos."
+        },
+        {
+          "t": "p",
+          "x": "Y deja en ellas una huella amable."
+        },
+        {
+          "t": "p",
+          "x": "El conocimiento es una luz que guía a su dueño al bien."
+        },
+        {
+          "t": "p",
+          "x": "La buena maestra aprende primero, actúa según lo aprendido y luego enseña; la gente toma el ejemplo antes que la palabra y la misericordia antes que la información."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تعليم النساء صدقة جارية مستمرة، تقوم على العلم الصحيح والأمانة وحفظ الخصوصية. تتعلم المرأة، وتعلم أخرى، ويستمر النفع بعد غيابها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Enseñar a las mujeres es una caridad continua basada en conocimiento correcto, fidelidad y privacidad. La mujer aprende, enseña a otra y el beneficio continúa después de su ausencia."
+        }
+      ]
+    }
+  }
+}

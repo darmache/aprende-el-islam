@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 80,
+  "count": 85,
   "lessons": [
     {
       "id": "women-0001",
@@ -721,6 +721,51 @@
       "titles": {
         "ar": "التوازن بين عبادة المرأة وأسرتها ومسؤولياتها",
         "es": "El equilibrio de la mujer entre adoración, familia y responsabilidades"
+      }
+    },
+    {
+      "id": "women-0081",
+      "number": 81,
+      "status": "published",
+      "titles": {
+        "ar": "آداب الهاتف والمراسلات للمرأة",
+        "es": "Los modales del teléfono y la correspondencia de la mujer"
+      }
+    },
+    {
+      "id": "women-0082",
+      "number": 82,
+      "status": "published",
+      "titles": {
+        "ar": "صدقة جارية بتعليم النساء",
+        "es": "La caridad continua al enseñar a las mujeres"
+      }
+    },
+    {
+      "id": "women-0083",
+      "number": 83,
+      "status": "published",
+      "titles": {
+        "ar": "كتمان سر المريض وعلاج المرأة",
+        "es": "La protección del secreto del paciente y el tratamiento de la mujer"
+      }
+    },
+    {
+      "id": "women-0084",
+      "number": 84,
+      "status": "published",
+      "titles": {
+        "ar": "الرعاية النفسية للمرأة عند الحزن والضغط",
+        "es": "El cuidado psicológico de la mujer ante la tristeza y la presión"
+      }
+    },
+    {
+      "id": "women-0085",
+      "number": 85,
+      "status": "published",
+      "titles": {
+        "ar": "الفرق بين العناية بالنفس والتبرج",
+        "es": "La diferencia entre el cuidado personal y el exhibicionismo"
       }
     }
   ]
