@@ -27,7 +27,7 @@
       "ar": [
         {
           "t": "p",
-          "x": "خلق الله الإنسان لحكمة عظيمة، وجعل وجوده في هذه الحياة مرحلة اختبار ثم جزاء. فليس الإنسان خلق عبثًا، ولا ترك سدى، بل خُلق لغاية واضحة بينها القرآن."
+          "x": "خلق الله الإنسان لحكمة عظيمة، وجعل وجوده في هذه الحياة مرحلة اختبار ثم جزاء. فليس الإنسان خلق عبثًا، ولا ترك سدى، بل خُلق لغاية واضحة بينها القرآن. ومن فهم هذه الغاية استقامت حياته واطمأن قلبه."
         },
         {
           "t": "h2",
@@ -44,12 +44,20 @@
         },
         {
           "t": "p",
-          "x": "وليس المراد بالعبادة الصلاة والصوم فقط، بل تشمل الدعاء والخوف والرجاء والتوكل والذكر والإحسان إلى الناس وبر الوالدين."
+          "x": "تفسير الآية: أخبر الله أنه ما خلق الجن والإنس إلا لعبادته، واللام في «ليعبدون» لام التعليل، أي لأجل عبادته. والعبادة هنا تشمل توحيده وطاعته واتباع رسله، فهي غاية الخلق وسبب الجزاء."
+        },
+        {
+          "t": "p",
+          "x": "وليس المراد بالعبادة الصلاة والصوم فقط، بل تشمل الدعاء والخوف والرجاء والتوكل والذكر والإحسان إلى الناس وبر الوالدين، بل كل عمل صالح قصد به وجه الله."
         },
         {
           "t": "q",
           "x": "قُلْ إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ",
           "ref": "الأنعام: 162"
+        },
+        {
+          "t": "p",
+          "x": "تفسير الآية: أمر الله نبيه ﷺ أن يعلن أن صلاته وذبحه وحياته ومماته كلها لله رب العالمين. وفيها أن العبادة لا تقتصر على شعيرة واحدة، بل تشمل الحياة كلها إذا خلصت النية لله."
         },
         {
           "t": "h2",
@@ -65,6 +73,19 @@
           "ref": "البقرة: 30"
         },
         {
+          "t": "p",
+          "x": "تفسير الآية: أخبر الله الملائكة أنه سيجعل في الأرض خليفة يعمرها بالطاعة والعدل. والاستخلاف تكريم للإنسان وتكليف له في الوقت نفسه؛ فعليه أن يحسن استخدام ما استخلفه الله فيه من عقل وقوة ومال."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّا عَرَضْنَا الْأَمَانَةَ عَلَى السَّمَاوَاتِ وَالْأَرْضِ وَالْجِبَالِ فَأَبَيْنَ أَن يَحْمِلْنَهَا وَأَشْفَقْنَ مِنْهَا وَحَمَلَهَا الْإِنسَانُ",
+          "ref": "الأحزاب: 72"
+        },
+        {
+          "t": "p",
+          "x": "تفسير الآية: الأمانة هي التكاليف الشرعية والمسؤولية، وقد عظم شأنها حتى أشفقت منها المخلوقات العظيمة، فحملها الإنسان ليؤديها ويحاسب عليها. ومن أعظم الأمانة حفظ الدين والأهل والمال والوطن."
+        },
+        {
           "t": "h2",
           "x": "الابتلاء والامتحان"
         },
@@ -78,6 +99,19 @@
           "ref": "الملك: 2"
         },
         {
+          "t": "p",
+          "x": "تفسير الآية: خلق الله الموت والحياة ليختبر عباده، والاختبار يكون بحسن العمل لا بكثرته فقط؛ فالعمل الحسن ما كان خالصًا صوابًا. وفي الآية أن الموت غاية لا بد منها، وأن ما قبله فرصة للعمل."
+        },
+        {
+          "t": "q",
+          "x": "وَلَنَبْلُوَنَّكُم بِشَيْءٍ مِّنَ الْخَوْفِ وَالْجُوعِ وَنَقْصٍ مِّنَ الْأَمْوَالِ وَالْأَنفُسِ وَالثَّمَرَاتِ وَبَشِّرِ الصَّابِرِينَ",
+          "ref": "البقرة: 155"
+        },
+        {
+          "t": "p",
+          "x": "تفسير الآية: يبتلي الله الناس بأنواع من الشدائد ليظهر من يصبر ويرضى، ويبشر الصابرين بالثواب العظيم. فالمؤمن يتلقى البلاء بالصبر والدعاء، ويعلم أن مع العسر يسرًا."
+        },
+        {
           "t": "h2",
           "x": "المحاسبة والجزاء"
         },
@@ -89,6 +123,19 @@
           "t": "q",
           "x": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ ۝ وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ",
           "ref": "الزلزلة: 7-8"
+        },
+        {
+          "t": "p",
+          "x": "تفسير الآية: لا يضيع عند الله شيء، ولو كان مثقال ذرة من خير أو شر، فسيراه صاحبه في كتابه وجزائه. وهذا يزرع في القلب مراقبة الله والحرص على الخير ولو قلّ، والبعد عن الشر ولو صغر."
+        },
+        {
+          "t": "q",
+          "x": "كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ الْقِيَامَةِ",
+          "ref": "آل عمران: 185"
+        },
+        {
+          "t": "p",
+          "x": "تفسير الآية: كل نفس تموت، وإنما تُعطى أجورها كاملة يوم القيامة. فمن زحزح عن النار وأدخل الجنة فقد فاز، وما الحياة الدنيا إلا متاع الغرور."
         },
         {
           "t": "h2",
@@ -112,17 +159,57 @@
         },
         {
           "t": "p",
-          "x": "فمن عرف أنه خُلق لعبادة الله، وعمل لذلك بصدق واتباع، فقد فاز في الدنيا والآخرة. ومن أعرض عن ذكر ربه، فقد خسر نفسه وما أراد."
+          "x": "تفسير الحديث: مدار قبول العمل على النية؛ فمن عمل لله خالصًا قُبل عمله، ومن عمل لغير الله أو رياءً لم يقبله الله. ولهذا ينبغي للمسلم أن يستحضر نيته الصالحة في كل عمل، حتى يكون عادته وعبادته لله."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ إِنَّمَا أَنَا بَشَرٌ مِّثْلُكُمْ يُوحَىٰ إِلَيَّ أَنَّمَا إِلَٰهُكُمْ إِلَٰهٌ وَاحِدٌ فَمَن كَانَ يَرْجُو لِقَاءَ رَبِّهِ فَلْيَعْمَلْ عَمَلًا صَالِحًا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِ أَحَدًا",
+          "ref": "الكهف: 110"
         },
         {
           "t": "p",
-          "x": "فالغاية من الخلق ليست مجرد الأكل والتكاثر، بل عبادة الله وإعمار الأرض بالخير، والاستعداد للقاء الله والجزاء العادل."
+          "x": "تفسير الآية: أعلن النبي ﷺ أنه بشر يوحي إليه، وأن إلهكم إله واحد. ثم بشر من يرجو لقاء ربه بأن يعمل عملًا صالحًا موافقًا للسنة، ولا يشرك بعبادة ربه أحدًا. فالعمل الصالح والإخلاص شرطان لقبول العمل."
+        },
+        {
+          "t": "h2",
+          "x": "أخطاء في فهم الغاية"
+        },
+        {
+          "t": "p",
+          "x": "من الناس من يظن أن الغاية من الحياة مجرد تحصيل المال واللذات، فيغفل عن الآخرة ويظلم نفسه وغيره. ومنهم من يفهم العبادة فهمًا ضيقًا فيحصرها في الشعائر ويعطل الحياة والأخلاق. وأما المؤمن فيوازن بين حاجات الدنيا ومتطلبات الآخرة."
+        },
+        {
+          "t": "p",
+          "x": "ومن الأخطاء أيضًا اليأس من رحمة الله عند الذنب أو الكسل عن العمل لأن العبد لا يعلم حاله؛ والصواب أن يسارع إلى التوبة والاستقامة ولا يحتقر من الخير شيئًا ولا يستصغر من الشر شيئًا."
+        },
+        {
+          "t": "p",
+          "x": "فمن عرف أنه خُلق لعبادة الله، وعمل لذلك بصدق واتباع، فقد فاز في الدنيا والآخرة. ومن أعرض عن ذكر ربه، فقد خسر نفسه وما أراد."
+        },
+        {
+          "t": "h2",
+          "x": "برنامج عملي يومي"
+        },
+        {
+          "t": "list",
+          "items": [
+            "المحافظة على الصلوات الخمس في أوقاتها في جماعة إن أمكن.",
+            "قراءة ورد يومي من القرآن والتفكر في معانيه.",
+            "التزام الأذكار الصباحية والمسائية وذكر الله في الأوقات كلها.",
+            "بر الوالدين وصلة الأرحام وإدخال السرور على الناس.",
+            "الأمانة في العمل والمال والوقت.",
+            "محاسبة النفس في نهاية كل يوم على ما قدمت وما أخطأت فيه."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "فالغاية من الخلق ليست مجرد الأكل والتكاثر، بل عبادة الله وإعمار الأرض بالخير، والاستعداد للقاء الله والجزاء العادل. فمن عاش لهذه الغاية فقد عاش حياة مفعمة بالمعنى، وطوبى له بحسن العاقبة."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "Alá creó al ser humano con una gran sabiduría, e hizo de su existencia en esta vida una etapa de prueba y luego de retribución. El ser humano no fue creado en vano ni abandonado sin sentido, sino para un fin claro que el Corán explica."
+          "x": "Alá creó al ser humano con una gran sabiduría, e hizo de su existencia en esta vida una etapa de prueba y luego de retribución. El ser humano no fue creado en vano ni abandonado sin sentido, sino para un fin claro que el Corán explica. Quien entiende este fin, su vida se endereza y su corazón se aquieta."
         },
         {
           "t": "h2",
@@ -139,12 +226,20 @@
         },
         {
           "t": "p",
-          "x": "La adoración no se limita a la oración y al ayuno, sino que incluye la súplica, el temor, la esperanza, la confianza en Alá, el recuerdo de Alá, el buen trato a las personas y la bondad con los padres."
+          "x": "Comentario: Alá informa de que no creó a los genios y a los humanos sino para Su adoración; la partícula «para» indica la causa: la razon de su creación. La adoración incluye Su unicidad, la obediencia y seguir a Sus mensajeros; es el fin de la creación y la causa de la retribución."
+        },
+        {
+          "t": "p",
+          "x": "La adoración no se limita a la oración y al ayuno, sino que incluye la súplica, el temor, la esperanza, la confianza en Alá, el recuerdo de Alá, el buen trato a las personas y la bondad con los padres; en verdad, toda obra buena realizada buscando el rostro de Alá."
         },
         {
           "t": "q",
           "x": "Di: «En verdad, mi oración, mi sacrificio, mi vida y mi muerte pertenecen a Alá, el Señor de los mundos».",
           "ref": "Corán 6:162"
+        },
+        {
+          "t": "p",
+          "x": "Comentario: Alá ordena a Su Profeta ﷺ que declare que su oración, su sacrificio, su vida y su muerte son todos para Alá, el Señor de los mundos. Esto muestra que la adoración no se reduce a un solo rito, sino que abarca toda la vida cuando la intención es sincera para Alá."
         },
         {
           "t": "h2",
@@ -160,6 +255,19 @@
           "ref": "Corán 2:30"
         },
         {
+          "t": "p",
+          "x": "Comentario: Alá informó a los ángeles de que pondría en la tierra un sucesor que la pueble con obediencia y justicia. La sucesión es un honor para el ser humano y, a la vez, una responsabilidad; debe usar bien la razón, la fuerza y el dinero que Alá le ha confiado."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, ofrecimos la confianza a los cielos, a la tierra y a las montañas, y se negaron a cargar con ella y tuvieron miedo; pero el ser humano la cargó.",
+          "ref": "Corán 33:72"
+        },
+        {
+          "t": "p",
+          "x": "Comentario: la confianza son las obligaciones religiosas y la responsabilidad; su asunto es tan grave que las criaturas inmensas tuvieron miedo de ella, y el ser humano la cargó para cumplirla y rendir cuentas. Parte de esa confianza es cuidar la religión, la familia, el dinero y la patria."
+        },
+        {
           "t": "h2",
           "x": "La prueba y el examen"
         },
@@ -173,6 +281,19 @@
           "ref": "Corán 67:2"
         },
         {
+          "t": "p",
+          "x": "Comentario: Alá creó la muerte y la vida para probar a Sus siervos; la prueba se cumple con la mejor obra, no solo con la abundancia de obras. La obra mejor es la que se hace con sinceridad y según la Sunna. La muerte es un término inevitable, y lo anterior es una oportunidad para obrar."
+        },
+        {
+          "t": "q",
+          "x": "Y os probaremos con algo de miedo, de hambre, de pérdida de bienes, de vidas y de frutos; y da la buena nueva a los pacientes.",
+          "ref": "Corán 2:155"
+        },
+        {
+          "t": "p",
+          "x": "Comentario: Alá prueba a las personas con diversos tipos de dificultades para que se manifieste quien tiene paciencia y acepta, y anuncia a los pacientes una gran recompensa. El creyente recibe la prueba con paciencia y súplica, y sabe que con la dificultad viene la facilidad."
+        },
+        {
           "t": "h2",
           "x": "La rendición de cuentas y la retribución"
         },
@@ -184,6 +305,19 @@
           "t": "q",
           "x": "Así, quien haya hecho el peso de un átomo de bien lo verá, y quien haya hecho el peso de un átomo de mal lo verá.",
           "ref": "Corán 99:7-8"
+        },
+        {
+          "t": "p",
+          "x": "Comentario: nada se pierde ante Alá, aunque sea el peso de un átomo de bien o de mal; su dueño lo verá en su libro y en su recompensa. Esto siembra en el corazón la conciencia de que Alá nos ve, el afán por el bien aunque sea poco y el alejamiento del mal aunque sea pequeño."
+        },
+        {
+          "t": "q",
+          "x": "Toda alma probará la muerte, y solo el Día de la Resurrección recibiréis vuestras recompensas completas.",
+          "ref": "Corán 3:185"
+        },
+        {
+          "t": "p",
+          "x": "Comentario: toda alma muere, y solo el Día del Juicio se darán las recompensas completas. Quien sea alejado del Fuego y entre en el Paraíso habrá triunfado; la vida de este mundo no es sino un disfrute engañoso."
         },
         {
           "t": "h2",
@@ -207,11 +341,51 @@
         },
         {
           "t": "p",
-          "x": "Quien sabe que fue creado para adorar a Alá, y obra para ello con sinceridad y siguiendo la Sunna, triunfa en este mundo y en el último. Quien se aparta del recuerdo de su Señor pierde su propia alma y lo que desea."
+          "x": "Comentario: la aceptación de la obra depende de la intención; quien obra para Alá con sinceridad, Alá acepta su obra, y quien obra para otro o por ostentación, Alá no lo acepta. Por eso el musulmán debe renovar su buena intención en cada acto, para que su costumbre y su adoración sean para Alá."
+        },
+        {
+          "t": "q",
+          "x": "Di: «Solo soy un ser humano como vosotros; se me ha revelado que vuestro Dios es un Dios único. Quien espere el encuentro con su Señor, que obre con una obra buena y no asocie a nadie en la adoración de su Señor».",
+          "ref": "Corán 18:110"
         },
         {
           "t": "p",
-          "x": "El fin de la creación no es solo comer y multiplicarse, sino adorar a Alá, mejorar la tierra con el bien y prepararse para el encuentro con Alá y Su justa retribución."
+          "x": "Comentario: el Profeta ﷺ declara que es un ser humano a quien se revela, y que vuestro Dios es uno. Luego anuncia a quien espera el encuentro con su Señor que obre una obra buena conforme a la Sunna y no asocie a nadie en la adoración de su Señor. La obra buena y la sinceridad son condiciones para que la obra sea aceptada."
+        },
+        {
+          "t": "h2",
+          "x": "Errores en la comprensión del fin"
+        },
+        {
+          "t": "p",
+          "x": "Algunas personas creen que el fin de la vida es solo conseguir dinero y placeres, y descuidan el último mundo y se hacen injusticia a sí mismos y a los demás. Otras entienden la adoración de forma estrecha y la reducen a los ritos, descuidando la vida y la moral. El creyente, en cambio, equilibra las necesidades de este mundo y las exigencias del último."
+        },
+        {
+          "t": "p",
+          "x": "Otro error es desesperarse de la misericordia de Alá ante el pecado, o ser perezoso para obrar porque no sabe cuál será su final; lo correcto es apresurarse al arrepentimiento y a la rectitud, sin despreciar ninguna obra buena ni considerar pequeño ningún mal."
+        },
+        {
+          "t": "p",
+          "x": "Quien sabe que fue creado para adorar a Alá, y obra para ello con sinceridad y siguiendo la Sunna, triunfa en este mundo y en el último. Quien se aparta del recuerdo de su Señor pierde su propia alma y lo que desea."
+        },
+        {
+          "t": "h2",
+          "x": "Programa práctico diario"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Mantener las cinco oraciones en sus tiempos y en congregación cuando sea posible.",
+            "Leer una porción diaria del Corán y meditar en su significado.",
+            "Cumplir las súplicas de la mañana y de la tarde y recordar a Alá en todo momento.",
+            "Ser bueno con los padres, mantener los lazos familiares y alegrar a las personas.",
+            "Ser honesto en el trabajo, el dinero y el tiempo.",
+            "Hacer examen de conciencia al final de cada día por lo que hizo y en lo que falló."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "El fin de la creación no es solo comer y multiplicarse, sino adorar a Alá, mejorar la tierra con el bien y prepararse para el encuentro con Alá y Su justa retribución. Quien vive para este fin vive una vida llena de sentido; dichoso quien tenga un buen desenlace."
         }
       ]
     },
