@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 35,
+  "count": 40,
   "lessons": [
     {
       "id": "women-0001",
@@ -316,6 +316,51 @@
       "titles": {
         "ar": "صلاة المرأة في السفر: القصر والجمع وأحكام الطهارة",
         "es": "La oración de la mujer en el viaje: acortamiento, combinación y normas de pureza"
+      }
+    },
+    {
+      "id": "women-0036",
+      "number": 36,
+      "status": "published",
+      "titles": {
+        "ar": "الطيب والعطور للمرأة بين البيت والمجتمع وضوابط استعمالها",
+        "es": "El perfume para la mujer entre la casa y la sociedad y las reglas de su uso"
+      }
+    },
+    {
+      "id": "women-0037",
+      "number": 37,
+      "status": "published",
+      "titles": {
+        "ar": "تعديل الجسد والتجميل المحرم والمباح للمرأة",
+        "es": "Modificación corporal y cosmética prohibida y permitida para la mujer"
+      }
+    },
+    {
+      "id": "women-0038",
+      "number": 38,
+      "status": "published",
+      "titles": {
+        "ar": "نشوز المرأة وعلاج الخلاف الزوجي في القرآن",
+        "es": "La rebeldía de la esposa y el tratamiento coránico del conflicto conyugal"
+      }
+    },
+    {
+      "id": "women-0039",
+      "number": 39,
+      "status": "published",
+      "titles": {
+        "ar": "هجرة المرأة طلبًا للأمان والدين وعذر المستضعفات",
+        "es": "La migración de la mujer en busca de seguridad y religión y la excusa de las incapaces"
+      }
+    },
+    {
+      "id": "women-0040",
+      "number": 40,
+      "status": "published",
+      "titles": {
+        "ar": "آداب صوت المرأة والغناء والرقص وحدود الترفيه الصوتي",
+        "es": "Conductas de la voz de la mujer, el canto y la danza, y los límites del entretenimiento sonoro"
       }
     }
   ]
