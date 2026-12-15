@@ -27,7 +27,19 @@
       "ar": [
         {
           "t": "p",
-          "x": "الإسلام في اللغة يعني الانقياد والخضوع، وفي الاصطلاح يعني: أن تعرف الله وحده إلهاً، وتصدق بنبيه محمد ﷺ، وتطيع شرعه. فهو عقيدة وقول وعمل، لا يكفي فيه مجرد النطق بالكلمات، بل لا بد من تصديق القلب والعمل بالجوارح."
+          "x": "الإسلام دين الإنسان الأول، علّقه الله به رسله جميعاً منذ آدم عليه السلام حتى محمد ﷺ، وهو دين لا يتغير بتغير الأزمان ولا يتبدل بتبدل العصور. فهو يجمع بين معرفة الله ومحبته وعبادته، وبين إصلاح القلب واللسان والبدن، وبين الخضوع لله وحسن معاملة الناس. ومن دخل فيه دخل في نور يهديه في حياته كلها، ومن أعرض عنه عاش حائراً لا يعرف من أين يأتيه الخير ولا إلى أين يذهب بالشر."
+        },
+        {
+          "t": "h2",
+          "x": "ما معنى كلمة الإسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الإسلام في اللغة مشتق من الاستسلام والانقياد، ومعناه الخضوع والتسليم الكامل. وفي الاصطلاح يعني: أن تُسلم لله وحده بالتوحيد، وتطيع رسوله فيما أمر، وتبرأ مما حرّمه ونهى عنه. فكلمة الإسلام جامعة لمعنيين عظيمين: توحيدٌ يصحح عقيدتك، وطاعةٌ تصحح عملك. وبها تنتقل من عبادة المخلوقين إلى عبادة الخالق، ومن حيرة الأهواء إلى هدى الكتاب والسنة."
+        },
+        {
+          "t": "p",
+          "x": "وليس الإسلام كلمة تُقال مرة واحدة ثم تُنسى، بل هو عهدٌ يجدده العبد كل يوم بعمله وطاعته. فكلما زاد عملك زاد إسلامك، وكلما قصرت نقصت. ولهذا يسمى المسلم من سلم من الشرك والكفر، وليس من قال الشهادتين بلسانه فقط دون أن يصدق بقلبه."
         },
         {
           "t": "q",
@@ -36,19 +48,37 @@
         },
         {
           "t": "p",
-          "x": "في هذه الآية يخبرنا الله أن الدين المقبول عنده هو الإسلام، أي الانقياد له وحده بالتوحيد والطاعة. أي أن كل ما سواه من طرق ونحل لا يقبله الله، وأن الإسلام هو الطريق الصحيح الذي بعث الله به رسله. فالإسلام ليس اختراعاً بشرياً، بل وحي من عند الله."
+          "x": "تفسير الآية: أخبر الله عز وجل أن الدين المقبول عنده هو الإسلام، أي الانقياد له وحده بالتوحيد والطاعة، وأن كل ما سواه من مذاهب ونحل وطرق لا يقبله ولا يرضى به. فهناك فرق بين الإسلام الظاهر وبين ما يقر في القلب، وبين من يظهر الإسلام وبين من يدخل في رحمة الله الواسعة. ولهذا أجمع العلماء على أن الشهادة لا تنفع صاحبها إلا بعلم يفهم معناها، وصدق يصدّقها، وعمل يطابقها."
         },
         {
           "t": "h2",
-          "x": "ماذا يعني هذا لك كمسلم جديد؟"
+          "x": "الإسلام عقيدة وقول وعمل"
         },
         {
           "t": "p",
-          "x": "يعني أن دخولك في الإسلام ليس مجرد شعيرة، بل انتقال إلى نظام حياة كامل: تعرف ربك، وتعلّم عباداته، وتتدبّر كتابه، وتهتدي بأخلاق نبيه. وكل يوم يمكنك أن تزداد قرباً إليه بالعلم والعمل، دون أن تشعر بثقل أو ضيق."
+          "x": "عقيدتك أن تعرف الله وتصدق برسالته وتبشر بالجنة وتخاف النار، وقولك أن تشهد شهادة الحق وتصدق بكل ما أخبر به الرسول ﷺ، وعملك أن تقيم الصلاة وتؤتي الزكاة وتصوم رمضان وتحج البيت. فلا يصح أن تؤمن بقلبك وتقول بلسانك خلاف ما تعتقد، ولا أن تتكلم بالخير وتترك العمل به. فالدين يبدأ من القلب ثم ينتقل إلى اللسان ثم إلى الجوارح، ومن كملت ثلاثته فقد كمل إسلامه."
+        },
+        {
+          "t": "list",
+          "items": [
+            "تعلّم أصول العقيدة قبل التفاصيل، فالأساس يحفظ الباقي.",
+            "صلِّ في وقتها ولو كنت جديداً، فالاستمرار أهم من الكمال في البداية.",
+            "أحسن إلى الناس بقلبك ولسانك ويدك، فالكلمة الطيبة والصدقة الصغيرة صدقة.",
+            "اعتدل في أمورك كلها، فالوسطية أقرب إلى الحق.",
+            "اجتنب المعاصي ما استطعت، واستغفر الله دائماً فلا يتركك."
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "لماذا الإسلام دين الفطرة؟"
         },
         {
           "t": "p",
-          "x": "ويعني أيضاً أنك لست وحدك. فالإسلام دين عالمي، يأتيك من كل لون وبلد، ويجتمع فيه المسلمون في أصل واحد. فإن وجدت نفسك في البلد الواحد لا تعرف مسلماً آخر، فلا تحزن، فإن الله يعرف نيتك ويكافئك على صدق طلبك."
+          "x": "خلق الله الإنسان على فطرة تميل إلى الخير والعدل والتوحيد، والإسلام يوافق هذه الفطرة فلا يضادها ولا يعذّبها. ولهذا يجد القلب الطمأنينة عند سماع كلمة التوحيد، ويجد الراحة عند الصلاة، ويجد السعادة الإحسان إلى الناس. وكل ما عدا الإسلام أعوجاجٌ يبعد الإنسان عن فطرته، فتكثر شبهاته وتطغى شهوته ويغلى قلبه."
+        },
+        {
+          "t": "p",
+          "x": "ولذلك سُمّي الإسلام دين الفطرة: لأنه لا يحتاج إلى برهان خارجي ليجد القلب فيه الهدوء، بل يكفي أن يتأمل الإنسان في خلق السماوات والأرض وفي نفسه ليدرك أن هناك خالقاً حكيماً يستحق العبادة وحده. ومن ركب على هذه الفطرة سار في الحياة على بصيرة، ومن حاد عنها عاش في ضيق وقلق."
         },
         {
           "t": "h2",
@@ -57,10 +87,11 @@
         {
           "t": "list",
           "items": [
-            "أن تظن أن الإسلام عبادات فقط، ولا علاقة له بأخلاقك وسلوكك.",
-            "أن تنتظر أن تعرف كل شيء في أسبوع، ثم تيأس.",
-            "أن تقارن نفسك بمن سبقك في الالتزام.",
-            "أن تظن أن الخطأ يقفل عليك باب الإسلام."
+            "أن تظن أن الإسلام شعائر فقط ولا علاقة له بالأخلاق والمعاملة.",
+            "أن تنتظر أن تعرف كل شيء في أسبوع ثم تيأس من التعلم.",
+            "أن تقارن نفسك بمن سبقك في الالتزام فتشعر بالتأخر والقنوط.",
+            "أن تظن أن الخطأ الصغير يغلق بابك أمام الله نهائياً.",
+            "أن تهتم بالمظهر الظاهر وتغفل عن الصدق في القلب."
           ]
         },
         {
@@ -70,51 +101,72 @@
         {
           "t": "list",
           "items": [
-            "استحضر معنى الشهادتين وقلهما بقلبك.",
-            "تعلم الوضوء والصلاة، وصلِّ ما تعلمه ولو بسيطاً.",
-            "اقرأ كل يوم شيئاً من القرآن، ولو صفحة واحدة، وتفكر في معناها.",
-            "تعلم حكماً واحداً جديداً كل يوم.",
-            "اسأل أهل العلم عند الإشكال، ولا تستحِ من السؤال."
+            "استحضر معنى الشهادتين وقلهما بقلبك قبل لسانك.",
+            "تعلّم الوضوء والصلاة خطوة بخطوة مع مسلم صالح يساعدك.",
+            "اقرأ كل يوم صفحة من القرآن وتفكر في معناها ولو قليلاً.",
+            "تعلّم حكماً واحداً جديداً في دينك كل يوم.",
+            "اسأل أهل العلم عند الإشكال ولا تستحِ من السؤال فالدين يُتعلم.",
+            "اجعل لك رفيقاً صالحاً أو جماعة يعينونك على الاستمرار."
           ]
         },
         {
           "t": "h2",
-          "x": "ماذا تعني كلمة الإسلام عملياً؟"
+          "x": "علامات الإيمان في حياتك"
         },
         {
           "t": "p",
-          "x": "كلمة الإسلام مأخوذة من الاستسلام والسلام، أي السلامة من الشرك والكفر. وتعني في حياتك اليومية: أن تكون مطمئناً لأنك تعرف الله، وقائماً بأعمالك بنية صادقة، ومحباً للناس تحسن إليهم. فالمسلم لا يعيش في خوف ولا في حيرة، بل يسير على هداية واضحة: اعمل الخير، واتجنب الشر، وستجد سعادتك."
+          "x": "من علامات صدق إيمانك أن تجد في قلبك حباً لله ورسوله أكثر مما تحب المال والولد، وأن تجد راحة في الطاعة وضيقاً في المعصية، وأن يميل لسانك إلى الذكر فتجده وقوداً لحياتك. وهذه العلامات لا تتحقق في يوم وليلة، بل تنمو بالعمل المستمر: كلما قربت من الله زادت، وكلما أبعدك الشيطان نقصت. فلا تيأس إن لم تجد كل هذه العلامات في بداية طريقك، بل اطلبها واسع إليها."
         },
         {
           "t": "p",
-          "x": "وهذا يظهر في أمور بسيطة: تصدق ولو بالقليل، وتصل رحمك، وتحفظ لسانك عن الغيبة، وتؤدي صلاتك في وقتها. كل هذه أشياء صغيرة تبدو يومية، لكنها هي التي تبني إيمانك وتثبتك. فلا تنتظر حدثاً عظيماً ليبدأ تغيير حياتك، بل ابدأ من ما بين يديك."
+          "x": "ولأن الإسلام دين الفطرة، فإن من الناس من يدخل فيه دفعة واحدة فيجد قلبه معلقاً بين قديم وحديث فيحتاج وقتاً لتطهير قلبه من عادات الجاهلية، ومنهم من يدخل عليه الإسلام تدريجياً: يبدأ بالشهادة ثم الصلاة ثم يزداد التزاماً. وكلا الحالتين محمود، المهم أن تستمر على الطاعة ولا تتوقف. فإن الله يقبل من العبد ما قدمه، ويكرم من سعى إليه ولو كان بطيئاً."
         },
         {
-          "t": "h2",
-          "x": "هل الإسلام دين العرب فقط؟"
+          "t": "p",
+          "x": "واعلم أن الإسلام يشمل حياتك كلها: عقائدك وعبادتك وأخلاقك ومعاملاتك ومجامرك. فلا يكفي أن تصلي وتصوم بينما تظلم الناس أو تكذب أو تغتاب. بل الإيمان الواحد يجمع بين الخوف من الله والرحمة بعباده، وبين الصلاة في الليل والعدل في النهار. ومن جمعت له هذه الأوصاف فقد كمل إسلامه، ومن نقصت عليه فليكثر من التوبة والاستغفار."
         },
         {
           "t": "list",
           "items": [
-            "لا، الإسلام دين كل بشر، أرسله الله للعالمين.",
-            "لا يشترط لغة أو عرقاً أو جنسية، فالتوحيد لغة القلب.",
-            "أول من أسلم من الرجال عمر بن الخطاب رضي الله عنه، وأول من أسلم من النساء خديجة رضي الله عنها، ثم بلال وصهيب وزيد، فتنوع الصحابة دليل عالمية الدين.",
-            "اليوم يصل الإسلام إلى كل بلد، وتجد المسلمين في كل قارة."
+            "عند الضيق استحضر رحمة الله الواسعة فيمتلئ قلبك سعة.",
+            "اجعل لك ورداً يومياً من الذكر لا تتركه ولو قليلاً.",
+            "عند المعصية لا تيأس، بل عُد إلى الله فبابه مفتوح.",
+            "احسن إلى الناس بكلمة طيبة أو نظرة رحيمة، فذلك صدقة."
           ]
         },
         {
-          "t": "p",
-          "x": "فلا تظن أنك متأخر في الإسلام لأنك جديد، أو لأنك من بلد بعيد. البداية واحدة للجميع: توحيد الله وطاعة رسوله. ومن صدق في البداية جعل الله له الخير في كل شيء، وفتح له باب العلم والعمل والهداية."
+          "t": "h2",
+          "x": "ماذا تكسب حين تدخل الإسلام؟"
         },
         {
           "t": "p",
-          "x": "الإسلام دين يسر لا عسر، جاء ليخرج الإنسان من الظلمات إلى النور. فابدأ بما تستطيع، وزد قليلاً كل يوم، واعلم أن الله يفرح بخطوة صغيرة تصدقها، أكثر مما يفرح بعمل كبير يقطعه. وستجد أن الإسلام يغير حياتك بالتدريج إلى الأفضل."
+          "x": "حين تدخل الإسلام تكسب راحة لا يعطيها لك مال ولا جاه: تصبح لك غاية تعيش لها، ولهذا تهدأ حيرتك وتقل قلقك وتجد معنى لكل ما يصيبك. وتكسب أهلًا يحبونك لله: جماعة يصلون ويذكرون الله فتقوى نفسك على الطاعة. وتكسب نورًا يهديك: فتعرف الحلال من الحرام والحق من الباطل بغير مشورة أحد. وتكسب أملًا لا ينقطع: فما أصابك من مصيبة فلك فيه أجر وصبر، وما منعك من نعمة فلك فيه شكر. وبهذا يصير الإسلام مصدر قوتك لا قيودك، وتطوّرت حياتك بالخير كلما زاد إسلامك."
+        },
+        {
+          "t": "p",
+          "x": "ومن ثمرات الإيمان الصادق أن ترضى بقضاء الله: فتجد في كل مصيبة عزاء، وفي كل نعمة شكراً، ولا ترضى بالشكوى بل بالدعاء والصبر. وبهذا يصير قلبك مطمئناً لا قلقاً، وتجد في الدنيا سكينة تسبق السعادة، وتكون من عباد الله الذين إذا أصابتهم مصيبة قالوا إنا لله وإنا إليه راجعون."
+        },
+        {
+          "t": "p",
+          "x": "الإسلام دين يسر لا عسر، جاء ليخرج الناس من الظلمات إلى النور. فابدأ بما تستطيع وزد قليلاً كل يوم، واعلم أن الله يفرح بالعمل القليل الدائم أكثر من الكثير المنقطع. وستجد مع الأيام أن كلمتك تغيّرت وأخلاقك تحسنت وقلبك اطمأن، وهذا أثر الإسلام في قلبك، ودليلٌ على أنك على الطريق الصحيح. فاثبت ولا تقطع أملك، فإن الله مع الصابرين."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "El islam, en la lengua, significa sumisión y obediencia; en su sentido técnico significa: reconocer a Alá como único Dios, creer en Su mensajero Muhammad ﷺ y obedecer Su ley. Es creencia, palabra y obra: no basta con pronunciar palabras; hace falta la afirmación del corazón y la acción de los miembros."
+          "x": "El islam es la religión del primer ser humano; Alá la impuso a Sus mensajeros todos, desde Abraham hasta Muhammad ﷺ, y es una religión que no cambia con el paso de los tiempos ni se altera con las eras. Reúne el conocimiento de Alá, Su amor y Su adoración, la rectificación del corazón, la lengua y el cuerpo, la sumisión a Alá y el buen trato a las personas. Quien entra en ella entra en una luz que lo guía en toda su vida, y quien se aparta vive confundido, sin saber de dónde le llega el bien ni hacia dónde conduce el mal."
+        },
+        {
+          "t": "h2",
+          "x": "¿Qué significa la palabra islam?"
+        },
+        {
+          "t": "p",
+          "x": "La palabra islam en la lengua procede de someterse y entregarse, y significa la sumisión completa. En su sentido técnico significa: someterse solo a Alá con la unicidad, obedecer a Su Mensajero en lo que ordena y apartarse de lo que prohibió. La palabra islam reúne dos grandes sentidos: una unicidad que rectifica tu creencia y una obediencia que rectifica tus obras. Con ella pasas de adorar a las criaturas a adorar al Creador, y de la confusión de los deseos a la guía del Libro y la Sunna."
+        },
+        {
+          "t": "p",
+          "x": "El islam no es una palabra que se dice una vez y se olvida, sino un pacto que el siervo renueva cada día con su obediencia. Cuanto más aumentan tus obras, más aumenta tu islam; y cuando faltan, disminuye. Por eso se llama musulmán al que se salva del politeísmo y de la incredulidad, no al que solo pronuncia el testimonio con la lengua sin creerlo con el corazón."
         },
         {
           "t": "q",
@@ -123,19 +175,37 @@
         },
         {
           "t": "p",
-          "x": "En esta aleya Alá informa de que la religión aceptada ante Él es el islam, es decir, someterse solo a Él con la unicidad y la obediencia. Todo lo demás, las demás vías y sectas, no las acepta. El islam es el camino correcto con el que Alá envió a Sus mensajeros. No es un invento humano, sino una revelación de Alá."
+          "x": "Comentario: Alá informa de que la religión aceptada ante Él es el islam, es decir, someterse solo a Él con la unicidad y la obediencia, y que todas las demás doctrinas y sectas no las acepta ni se conforma con ellas. Hay diferencia entre el islam externo y lo que se asienta en el corazón, y entre quien manifiesta el islam y quien entra en la amplia misericordia de Alá. Por eso los sabios acordaron que el testimonio no beneficia a su dueño sin conocimiento de su significado, sinceridad al afirmarlo y obras que lo acompañen."
         },
         {
           "t": "h2",
-          "x": "¿Qué significa esto para ti como nuevo musulmán?"
+          "x": "El islam es creencia, palabra y obra"
         },
         {
           "t": "p",
-          "x": "Significa que entrar en el islam no es un simple rito, sino pasar a un proyecto de vida completo: conocer a tu Señor, aprender Sus adoraciones, meditar en Su Libro y orientarte por la moral de Su Profeta. Cada día puedes acercarte a Él con conocimiento y obra, sin sentir carga ni dificultad."
+          "x": "Tu creencia es conocer a Alá, creer en Su mensajero, anunciar el Paraíso y temer el Infierno; tu palabra es atestiguar la verdad y creer todo lo que informó el Profeta ﷺ; y tu obra es establecer la oración, entregar el zakat, ayunar Ramadán y peregrinar a la Casa. No es válido creer con el corazón y decir con la lengua lo contrario, ni hablar de bien y abandonar la obra. La religión empieza en el corazón, pasa a la lengua y llega a los miembros; quien los tres ha completado su islam."
+        },
+        {
+          "t": "list",
+          "items": [
+            "Aprende los principios de la creencia antes de los detalles, pues la base conserva el resto.",
+            "Reza en su tiempo aunque seas nuevo: la constancia importa más que la perfección al principio.",
+            "Sé bueno con la gente de corazón, lengua y mano: la palabra amable y la limosna pequeña son una limosna.",
+            "Sé equilibrado en todos tus asuntos, pues la moderación está más cerca de la verdad.",
+            "Evita los pecados lo que puedas y pide perdón constantemente a Alá, que no te abandona."
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "¿Por qué el islam es la religión natural?"
         },
         {
           "t": "p",
-          "x": "Significa también que no estás solo. El islam es universal: llega a ti de todos los colores y países, y los musulmanes comparten un mismo fundamento. Si sientes que en tu país no conoces a otro musulmán, no te entristezcas: Alá conoce tu intención y te recompensa por tu búsqueda sincera."
+          "x": "Alá creó al ser humano con una inclinación natural hacia el bien, la justicia y la unicidad, y el islam coincide con esa naturaleza sin contradecirla. Por eso el corazón encuentra tranquilidad al oír la palabra de la unicidad, descanso en la oración y felicidad en el bien con la gente. Todo lo que no sea el islam es una desviación que aleja al ser humano de su naturaleza: se multiplican sus dudas, se desbordan sus deseos y se endurece su corazón."
+        },
+        {
+          "t": "p",
+          "x": "Por eso se llamó al islam religión natural: no necesita una prueba externa para que el corazón encuentre en él la calma, pues basta que el ser humano contemple la creación de los cielos y la tierra y se observe a sí mismo para percibir que hay un Creador sabio que merece la adoración solo. Quien se mantenga en esta naturaleza caminará en la vida con claridad, y quien se desvíe vivirá en angustia y nervios."
         },
         {
           "t": "h2",
@@ -144,10 +214,11 @@
         {
           "t": "list",
           "items": [
-            "Creer que el islam son solo ritos, sin relación con tu moral y tu conducta.",
-            "Esperar saberlo todo en una semana y luego desanimarte.",
-            "Compararte con quien te precede en el compromiso.",
-            "Cree que un error cierra para siempre la puerta del islam."
+            "Creer que el islam son solo ritos, sin relación con la moral y el trato.",
+            "Esperar saberlo todo en una semana y luego desanimarse de aprender.",
+            "Compararte con quien te precede en el compromiso y sentirte rezagado.",
+            "Creer que un error pequeño cierra para siempre la puerta de Alá.",
+            "Preocuparte por la apariencia externa y descuidar la sinceridad del corazón."
           ]
         },
         {
@@ -157,45 +228,54 @@
         {
           "t": "list",
           "items": [
-            "Entiende el significado de los dos testimonios y dilo con el corazón.",
-            "Aprende la ablución y la oración, y reza lo que sepas, aunque sea sencillo.",
-            "Lee cada día algo del Corán, aunque sea una página, y medita su significado.",
-            "Aprende una norma nueva cada día.",
-            "Pregunta a la gente de conocimiento cuando algo te confunda; no te avergüences de preguntar."
+            "Entiende el significado de los dos testimonios y dilo con el corazón antes que con la lengua.",
+            "Aprende la ablución y la oración paso a paso con un musulmán que te ayude.",
+            "Lee cada día una página del Corán y medita su significado aunque sea poco.",
+            "Aprende una norma nueva de tu religión cada día.",
+            "Pregunta a la gente de conocimiento cuando algo te confunda; no te avergüences de preguntar.",
+            "Busca un compañero virtuoso o un grupo que te ayude a continuar."
           ]
         },
         {
           "t": "h2",
-          "x": "¿Qué significa la palabra islam en la práctica?"
+          "x": "Señales de la fe en tu vida"
         },
         {
           "t": "p",
-          "x": "La palabra islam viene de sumisión y paz, es decir, estar a salvo del politeísmo y de la incredulidad. En tu vida diaria significa estar tranquilo porque conoces a Alá, obrar con intención sincera y amar a la gente tratándola bien. El musulmán no vive con miedo ni con confusión, sino sobre una guía clara: haz el bien, evita el mal y encontrarás tu felicidad."
+          "x": "Entre las señales de la sinceridad de tu fe encuentras en tu corazón amor a Alá y a Su Profeta por encima del dinero y de los hijos, alegría en la obediencia y molestia en la desobediencia, y tu lengua inclinada al recuerdo como combustible de tu vida. Estas señales no se cumplen de la noche a la mañana, sino que crecen con la obra constante: cuanto más te acercas a Alá más aumentan, y cuanto más te aleja el demonio más disminuyen. No te desesperes si no encuentras todas ellas al comienzo de tu camino: pídelas y esfuérzate por ellas."
         },
         {
           "t": "p",
-          "x": "Esto se ve en cosas sencillas: dar limosna aunque sea poca, mantener los lazos familiares, guardar tu lengua de la murmuración y cumplir la oración en su tiempo. Parecen detalles cotidianos, pero son los que construyen tu fe y te sostienen. No esperes un gran suceso para cambiar tu vida: empieza por lo que tienes delante."
+          "x": "Y como el islam es la religión natural, hay quien entra en él de una vez y siente su corazón colgado entre lo antiguo y lo nuevo, y necesita tiempo para purificar su corazón de las costumbres de la ignorancia; y hay quien entra poco a poco: primero el testimonio, luego la oración, luego aumenta su compromiso. Ambos casos son loables; lo importante es continuar en la obediencia y no detenerte. Alá acepta lo que Su siervo le presenta y honra al que Lo busca, por lento que sea."
         },
         {
-          "t": "h2",
-          "x": "¿Es el islam una religión solo de los árabes?"
+          "t": "p",
+          "x": "Y sabe que el islam abarca toda tu vida: tu creencia, tu adoración, tu moral, tu trato y tus reuniones. No basta rezar y ayunar mientras oprimes a la gente, mientes o murmuras. Una sola fe reúne el temor a Alá y la misericordia con Sus siervos, la oración de la noche y la justicia en el día. Quien reúne estas cualidades ha completado su islam, y quien carece de ellas que multiplique el arrepentimiento y el perdón."
         },
         {
           "t": "list",
           "items": [
-            "No; el islam es religión de todo ser humano y fue revelado para el mundo.",
-            "No exige lengua, raza ni nacionalidad: el tawhid es el lenguaje del corazón.",
-            "El primer hombre en entrar en el islam fue Omar ibn al-Jattab, y la primera mujer, Jadiya; luego Bilal, Suhayb y Zayd; la diversidad de los Compañeros prueba su universalidad.",
-            "Hoy el islam llega a todos los países y hay musulmanes en todos los continentes."
+            "En la angustia recuerda la amplia misericordia de Alá y se llenará tu corazón de espacio.",
+            "Ten una porción diaria de recuerdo que no abandones, aunque sea breve.",
+            "Tras un pecado no te desesperes: vuelve a Alá que Su puerta está abierta.",
+            "Sé bueno con la gente con una palabra amable o una mirada misericordiosa: eso es limosna."
           ]
         },
         {
-          "t": "p",
-          "x": "No creas que vas tarde en el islam porque seas nuevo o vivas en un país lejano. El comienzo es el mismo para todos: la unicidad de Alá y la obediencia a Su Mensajero. Quien es sincero desde el principio, Alá le da el bien en todo, y le abre las puertas del conocimiento, la obra y la guía."
+          "t": "h2",
+          "x": "¿Qué ganas al entrar en el islam?"
         },
         {
           "t": "p",
-          "x": "El islam es una religión de facilidad, no de dificultad; vino para sacar al ser humano de las tinieblas a la luz. Empieza con lo que puedas, añade un poco cada día y sabe que Alá se alegra más con un paso pequeño sincero que con una gran obra interrumpida. Y verás cómo el islam cambia tu vida poco a poco para mejor."
+          "x": "Cuando entras en el islam ganas una tranquilidad que ni el dinero ni el rango te dan: tienes un fin para el que vives, y por eso se calma tu confusión, disminuye tu inquietud y encuentras sentido en todo lo que te ocurre. Ganas una familia que te ama por Alá: una comunidad que reza y recuerda a Alá y con ello se fortalece tu alma para la obediencia. Ganas una luz que te guía: conoces el lícito del ilícito y la verdad de la falsedad sin consultar a nadie. Ganas una esperanza que no se corta: toda desgracia que te alcanza es perdón y recompensa, y toda gracia que se te niega es una prueba. Así el islam se convierte en tu fortaleza, no en tus cadenas, y tu vida progresa en el bien cuanto más crece tu islam."
+        },
+        {
+          "t": "p",
+          "x": "Y del imán sincero se sigue estar satisfecho con el decreto de Alá: encuentras consuelo en cada desgracia y gratitud en cada bendición, y no te conformas con la queja sino con la súplica y la paciencia. Así tu corazón se vuelve sereno y no inquieto, encuentras en este mundo una calma que precede a la felicidad, y eres de los siervos de Alá que cuando les alcanza una desgracia dicen: pertenecemos a Alá y a Él volvemos."
+        },
+        {
+          "t": "p",
+          "x": "El islam es una religión de facilidad, no de dificultad; vino para sacar a la gente de las tinieblas a la luz. Empieza con lo que puedas, añade un poco cada día y sabe que Alá se alegra más con una obra pequeña constante que con mucha y abandonada. Con el tiempo notarás que tu palabra cambió, tu moral mejoró y tu corazón se serenó: eso es el efecto del islam en tu corazón y la prueba de que vas por el camino correcto. Mantente firme y no cortes tu esperanza, pues Alá está con los pacientes."
         }
       ]
     },
