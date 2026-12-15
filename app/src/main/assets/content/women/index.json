@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 10,
+  "count": 15,
   "lessons": [
     {
       "id": "women-0001",
@@ -91,6 +91,51 @@
       "titles": {
         "ar": "حج المرأة وعمرتها وضوابط سفرها وأمنها",
         "es": "La peregrinación mayor y menor de la mujer y las reglas de su viaje y seguridad"
+      }
+    },
+    {
+      "id": "women-0011",
+      "number": 11,
+      "status": "published",
+      "titles": {
+        "ar": "شهادة المرأة وروايتها وأمانة الأداء",
+        "es": "El testimonio de la mujer y la fidelidad en su narración"
+      }
+    },
+    {
+      "id": "women-0012",
+      "number": 12,
+      "status": "published",
+      "titles": {
+        "ar": "تعدد الزوجات وعدل الضرائر وحقوق البيوت",
+        "es": "La poligamia, la justicia entre coesposas y los derechos de los hogares"
+      }
+    },
+    {
+      "id": "women-0013",
+      "number": 13,
+      "status": "published",
+      "titles": {
+        "ar": "ذهاب المرأة إلى المسجد وضوابطه",
+        "es": "La asistencia de la mujer a la mezquita y sus reglas"
+      }
+    },
+    {
+      "id": "women-0014",
+      "number": 14,
+      "status": "published",
+      "titles": {
+        "ar": "إدارة المرأة مالها وتجارتها بالرشد والأمانة",
+        "es": "La administración de la mujer de su dinero y su comercio con madurez y fidelidad"
+      }
+    },
+    {
+      "id": "women-0015",
+      "number": 15,
+      "status": "published",
+      "titles": {
+        "ar": "تكريم البنت وذم وأد الإناث",
+        "es": "El honor de la niña y la censura del enterramiento de las niñas"
       }
     }
   ]
