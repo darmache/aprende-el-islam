@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "islam",
-  "count": 87,
+  "count": 92,
   "lessons": [
     {
       "id": "islam-0001",
@@ -784,6 +784,51 @@
       "titles": {
         "ar": "رد الإساءة بالإحسان وضبط النفس",
         "es": "Responder a la ofensa con bondad y dominar el alma"
+      }
+    },
+    {
+      "id": "islam-0088",
+      "number": 88,
+      "status": "published",
+      "titles": {
+        "ar": "محبة الله واتباع رسوله",
+        "es": "El amor a Alá y seguir a Su Mensajero"
+      }
+    },
+    {
+      "id": "islam-0089",
+      "number": 89,
+      "status": "published",
+      "titles": {
+        "ar": "التوكل على الله مع الأخذ بالأسباب",
+        "es": "Confiar en Alá tomando los medios"
+      }
+    },
+    {
+      "id": "islam-0090",
+      "number": 90,
+      "status": "published",
+      "titles": {
+        "ar": "الشكر العملي على النعم",
+        "es": "El agradecimiento práctico por los favores"
+      }
+    },
+    {
+      "id": "islam-0091",
+      "number": 91,
+      "status": "published",
+      "titles": {
+        "ar": "تدبر القرآن والعمل به",
+        "es": "Reflexionar el Corán y obrar con él"
+      }
+    },
+    {
+      "id": "islam-0092",
+      "number": 92,
+      "status": "published",
+      "titles": {
+        "ar": "الدعاء بإخلاص ويقين",
+        "es": "La súplica con sinceridad y certeza"
       }
     }
   ]
