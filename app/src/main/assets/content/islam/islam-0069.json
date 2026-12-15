@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "id": "islam-0069",
+  "windowId": "islam",
+  "number": 69,
+  "status": "published",
+  "titles": {
+    "ar": "آداب طلب العلم وتعليم الناس",
+    "es": "Normas de buscar el conocimiento y enseñar a la gente"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "طلب العلم النافع نور يقود إلى العمل إذا أخلصت فيه النية وتواضع الطالب واحترم المعلم وعمل بما علم. نتعرّف على آداب السؤال والتدريج وتعليم الناس وحفظ الأمانة في النقل."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Buscar el conocimiento útil es una luz que conduce a la obra si se purifica en él la intención, el estudiante es humilde, respeta al maestro y obra con lo que supo. Conocemos las normas de preguntar, la gradualidad, enseñar a la gente y guardar la fidelidad al transmitir."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "طلب العلم النافع من أعظم القربات، لأنه يهدي الإنسان إلى ربه، ويعرفه بحلاله وحرامه، ويصلح به دينه ودنياه، ويخدم به أهله ومجتمعه. فليس العلم حفظ كلمات كثيرة ولا جدالًا يغلب به الإنسان خصمه، بل نور يضيء القلب ويقود الجوارح إلى العمل. وقد أمر الله نبيه صلى الله عليه وسلم أن يسأل الزيادة من العلم، فدرسنا اليوم في آداب الطالب والمعلم: النية الخالصة، والتواضع، وحسن السؤال، والعمل بالمعلوم، وتعليم الناس ما ينفعهم. فبهذه الآداب يصير العلم شجرة مباركة تثمر عملًا صالحًا، وبدونها قد يصير حفظًا ثقيلًا لا يزيد صاحبه إلا كبرًا وجدالًا."
+        },
+        {
+          "t": "h2",
+          "x": "العلم نور يقود إلى العمل"
+        },
+        {
+          "t": "p",
+          "x": "قيمة العلم ليست في كثرته وحدها، بل في نفعه وصدقه وأثره في حياة صاحبه. فعلم يزيد القلب خشية، ويعلّم العبد حدود الله، ويهذب لسانه، ويقوم معاملاته، هو العلم المبارك الذي يُنتظر منه النور في الدنيا والآخرة. أما علم يُراد به الفخر على الناس أو الانتصار في الجدال أو جمع الشهادات للوجاهة، فقد ضاعت بركته وإن كثرت صفحاته. ولذلك كان أول أدب طالب العلم أن يخلص نيته لله، فيطلب العلم ليعبده ويعمل به وينفع خلقه، لا ليقال عنه عالم ولا ليُحمد في المجالس. فالنية الصادقة تحول الدرس إلى عبادة، والنية الفاسدة تحول العبادة إلى رياء خفي."
+        },
+        {
+          "t": "q",
+          "x": "فَتَعَٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًۭا",
+          "ref": "طه: 114"
+        },
+        {
+          "t": "p",
+          "x": "تأمر الآية النبي صلى الله عليه وسلم أن لا يعجل بتلقي الوحي قبل تمامه، وأن يقول: رب زدني علمًا، فاجتمعت فيها آداب العالم العامل: التثبت وعدم العجلة، وسؤال الله الزيادة، وحفظ ما يتلقاه بتدبر حتى يؤديه كاملًا. فالعجلة في طلب العلم قد توقع الطالب في الفهم الناقص والحكم المتسرع، أما التأني فيجمع له بين صحة الفهم وثبات الحفظ. وكما كان النبي صلى الله عليه وسلم مأمورًا بأن يسأل الله الزيادة مع مكانته العظمى، فكيف لا يسألها كل عبد وهو أحوج إلى الهداية والفهم؟ فالدعاء بطلب العلم علمنا أن العلم رزق يحتاج إلى سؤال وفعل معًا: سؤال الله التوفيق، وبذل الجهد في الدرس والمذاكرة والعمل."
+        },
+        {
+          "t": "h2",
+          "x": "أدب الطالب مع العلم والمعلم والكتاب"
+        },
+        {
+          "t": "p",
+          "x": "من أدب طالب العلم أن يبدأ بما فرض الله عليه قبل أن يتوسع في النوافل من العلم، فيتعلم صلاته وطهارته وصومه وحقوق والديه وأهله ما لا يسعه جهله. ثم يتدرج فيطلب ما ينفعه في دينه ودنياه من علوم شرعية وطبيعية وتجريبية بحسب حاجته وقدرته. ومن أدبه أن يحترم معلمه فيسمع قبل أن يعترض، ويسأل بأدب إذا لم يفهم، ويشكر من علمه ولو كان أصغر منه سنًا. ومن أدب الكتاب أن يحفظه من العبث، وأن يقابله بتدبر لا بتصفح عابر لينقل ما فيه إلى الناس. فالعلم أمانة توجب الأمانة في نقله، ومن خان في نقله أو حذفه أو زاد فيه بغير علم فقد خان الأمانة العلمية قبل أن يخون الثقة."
+        },
+        {
+          "t": "list",
+          "items": [
+            "إخلاص النية في طلب العلم للعمل به ونفع الناس.",
+            "التواضع للمعلم وحسن الإصغاء والسؤال بأدب.",
+            "التدرج من الفرائض إلى النوافع بحسب الحاجة.",
+            "العمل بالمعلوم قبل نشره وعدم الجدال للغلبة.",
+            "تعليم الناس ما ينفعهم وحفظ الأمانة في النقل."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "ومن آداب السؤال أن يقصد السائل الفهم لا إحراج المسؤول، وأن يعرض سؤاله بوضوح من غير إطالة ممجوجة، وأن يقبل الجواب إذا قامت حجته، وأن يستزيد بأدب إذا بقي عنده إشكال. فبعض المتعلمين يسأل للجدال لا للفهم، فيريد أن يظهر ذكيًا ولو صار السؤال سلاحًا للخصومة. أما طالب العلم الصادق فيسأل ليصل إلى الحق، ويشكر من دلّه عليه ولو خالف هواه. وليحرص الطالب على تدوين العلم ومراجعته، فإن العلم ينسى بسرعة إن لم يُربط بالمذاكرة والعمل. وليجعل لنفسه شيخًا أو كتابًا موثوقًا يرجع إليه، فإن التشتت بين مصادر متناقضة بلا ضابط يورث الحيرة ويضعف الثبات."
+        },
+        {
+          "t": "p",
+          "x": "والعلم النافع لا يقتصر على أحكام العبادة، بل يشمل ما يحتاجه الإنسان في دنياه من طب وهندسة وحساب ولغات وحرف ومهن، إذا قُصد به نفع الخلق وحفظ الضرورات. فتعلم الطب لعلاج الناس عبادة، وتعلم الهندسة لبناء المساكن النافعة خدمة، وتعلم اللغات لتبليغ الخير وفهم كلام الناس من أبواب العلم النافع. غير أن طالب العلم يوازن بين هذه العلوم وبين فرضه الديني، فلا ينشغل بفن دنيوي عن صلاته وواجباته، ولا يترك علمًا فرضيًا بحجة أنه منشغل بعمل مربح. فالتوازن بين العلم الدنيوي والديني يصنع إنسانًا متكاملًا، أما التطرف لأحدهما على حساب الآخر فيترك نقصًا لا يسد بغيره."
+        },
+        {
+          "t": "h2",
+          "x": "العالم الحق يتواضع ويعلّم"
+        },
+        {
+          "t": "p",
+          "x": "من علامة العالم الصادق أن يتواضع كلما ازداد علمًا، لأن العلم يريه قصر فهمه وعظم ما جهله، ومن علامة مدعي العلم أن يتكبر بمعلوماته ويحتقر من حوله ويرى نفسه أوثق من غيره بلا دليل. فالعلم الحقيقي يهذب النفس ويورثها الأناة والرحمة، أما العلم المغشوش فيجعل صاحبه شديد الجدال سريع الغضب يحب الظهور. وليس من أمانة العالم أن يكتم علمًا يحتاجه الناس خوفًا على مكانه أو رزقه، بل يعلمه بحسب الوسع والمقام. فتعليم الناس من أعظم الصدقات الجارية، لأن علمًا يُنتفع به يبقى أثره بعد موت صاحبه. فمن علّم خيرًا بصدق وأمانة كان شريكًا في أجر من عمل به إلى أن يرث الله الأرض ومن عليها."
+        },
+        {
+          "t": "p",
+          "x": "وفي ختام الدرس، اجعل لنفسك وردًا ثابتًا من العلم النافع مهما صغر، ولو صفحة من كتاب موثوق أو مجلس علم قصير، واعمل بما تعلمت قبل أن تطلبه لغيرك. واسأل الله الزيادة في العلم النافع الذي يقربك منه وينفعك في دينك ودنياك، وتب من علم قصدت به الرياء أو الغلبة. فبذلك تكون من أهل العلم العاملين الذين ينتفعون بالهداية وينفعون بها غيرهم. فاللهم زدنا علمًا نافعًا وخشية صادقة، واجعل ما نتعلمه حجة لنا لا علينا، ووفقنا لتعليم الناس الخير وخدمة عبادك بالعلم والعمل الصالح."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Buscar el conocimiento útil es de las mayores cercanías, porque guía al ser humano a su Señor, le enseña lo lícito y lo ilícito, corrige con él su religión y su mundo, y sirve con él a su familia y a su sociedad. El conocimiento no es memorizar muchas palabras ni disputar para vencer al adversario, sino una luz que ilumina el corazón y conduce a los miembros a la obra. Alá ordenó a Su Profeta, que Alá lo bendiga y le conceda paz, pedir aumento del conocimiento, y la lección de hoy trata de las normas del estudiante y del maestro: la intención pura, la humildad, la buena pregunta, obrar con lo sabido y enseñar a la gente lo que les beneficia. Con estas normas el conocimiento se vuelve un árbol bendito que da frutos de obras rectas, y sin ellas puede volverse una memorización pesada que solo aumenta a su dueño en orgullo y disputa."
+        },
+        {
+          "t": "h2",
+          "x": "El conocimiento es una luz que conduce a la obra"
+        },
+        {
+          "t": "p",
+          "x": "El valor del conocimiento no está solo en su abundancia, sino en su provecho, su veracidad y su efecto en la vida de su dueño. El conocimiento que aumenta el temor reverencial en el corazón, enseña al siervo los límites de Alá, educa su lengua y corrige sus tratos es el conocimiento bendito del que se espera la luz en este mundo y en el más allá. En cambio, el conocimiento buscado para presumir ante la gente, vencer en la disputa o juntar títulos por la posición ha perdido su bendición aunque abunden sus páginas. Por eso el primer respeto del estudiante del conocimiento es purificar su intención para Alá: busca el conocimiento para adorarlo, obrar con él y beneficiar a Sus criaturas, no para que se le diga sabio ni se le alabe en las reuniones. La intención sincera convierte la clase en adoración, y la intención corrompida convierte la adoración en ostentación oculta."
+        },
+        {
+          "t": "q",
+          "x": "[Sabe,] pues, [que] Dios está sublimemente exaltado, [es] el Supremo Rey, la Suprema Verdad: y [sabiendo esto,] no te precipites con el Qur’án, antes de que te sea revelado por entero, sino di [siempre]: “¡Oh Sustentador mío, auméntame en conocimiento!”",
+          "ref": "Corán 20:114"
+        },
+        {
+          "t": "p",
+          "x": "La aleya ordena al Profeta, que Alá lo bendiga y le conceda paz, no precipitarse a recibir la revelación antes de completarla, y decir: Señor mío, auméntame en conocimiento, de modo que se reúnen en ella las normas del sabio que obra: asegurarse y no apresurarse, pedir a Alá el aumento y guardar lo que recibe con reflexión hasta transmitirlo completo. La prisa al buscar el conocimiento puede hacer caer al estudiante en la comprensión incompleta y el juicio precipitado, mientras que la pausa le reúne la comprensión sana y la memorización firme. Y como el Profeta, que Alá lo bendiga y le conceda paz, fue ordenado a pedir a Alá el aumento con su inmenso rango, ¿cómo no lo pide cada siervo siendo más necesitado de guía y comprensión? Suplicar pidiendo conocimiento nos enseña que el conocimiento es un sustento que necesita súplica y acción a la vez: pedir a Alá la facilitación y esforzarse en la clase, el estudio y la obra."
+        },
+        {
+          "t": "h2",
+          "x": "Respeto del estudiante con el conocimiento, el maestro y el libro"
+        },
+        {
+          "t": "p",
+          "x": "Entre el respeto del estudiante del conocimiento está comenzar con lo que Alá le impuso antes de ampliarse en lo preferible del conocimiento, aprender su oración, su pureza, su ayuno y los derechos de sus padres y su familia, lo que no le es lícito ignorar. Luego avanza buscando lo que le beneficia en su religión y su mundo de ciencias legales, naturales y experimentales según su necesidad y capacidad. Entre su respeto está honrar a su maestro escuchando antes de objetar, preguntando con cortesía si no entiende y agradeciendo a quien le enseñó aunque sea menor que él en edad. Entre el respeto al libro está guardarlo del maltrato y enfrentarlo con reflexión y no con una hojeada pasajera para transmitir lo que hay en él a la gente. El conocimiento es una confianza que obliga a la fidelidad al transmitirlo, y quien traiciona al transmitirlo, omitirlo o añadirle sin conocimiento ha traicionado la confianza científica antes de traicionar la confianza."
+        },
+        {
+          "t": "list",
+          "items": [
+            "Purificar la intención al buscar el conocimiento para obrar con él y beneficiar a la gente.",
+            "Humildad ante el maestro, buena escucha y preguntar con cortesía.",
+            "Gradualidad desde las obligaciones a lo útil según la necesidad.",
+            "Obrar con lo sabido antes de difundirlo y no disputar para vencer.",
+            "Enseñar a la gente lo que les beneficia y guardar la fidelidad al transmitir."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Entre las normas de preguntar está que el que pregunta busque comprender y no avergonzar al responsable, que presente su pregunta con claridad sin prolijidad aburrida, que acepte la respuesta si su prueba se sostiene, y que pida más con cortesía si le queda una duda. Algunos aprendices preguntan para disputar y no para comprender: quieren mostrarse inteligentes aunque la pregunta se vuelva un arma de disputa. El estudiante sincero, en cambio, pregunta para llegar a la verdad y agradece a quien le guió aunque contradiga su capricho. Que el estudiante se esfuerce en registrar el conocimiento y repasarlo, porque el conocimiento se olvida rápido si no se liga al estudio y a la obra. Que se imponga un maestro o un libro fiable al que volver, porque dispersarse entre fuentes contradictorias sin criterio engendra confusión y debilita la firmeza."
+        },
+        {
+          "t": "p",
+          "x": "El conocimiento útil no se limita a las normas de la adoración, sino que incluye lo que el ser humano necesita en su mundo de medicina, ingeniería, cálculo, lenguas, oficios y profesiones, si se busca con ello beneficiar a las criaturas y guardar las necesidades esenciales. Aprender medicina para curar a la gente es adoración, aprender ingeniería para construir viviendas útiles es servicio, y aprender lenguas para transmitir el bien y comprender la palabra de la gente es de las puertas del conocimiento útil. Pero el estudiante del conocimiento equilibra entre estas ciencias y su obligación religiosa: no se ocupa de un arte mundano olvidando su oración y sus obligaciones, ni deja un conocimiento obligatorio alegando estar ocupado en un trabajo lucrativo. El equilibrio entre el conocimiento mundano y el religioso forma a un ser humano completo, mientras que el extremismo por uno a costa del otro deja una falta que nada más suple."
+        },
+        {
+          "t": "h2",
+          "x": "El verdadero sabio es humilde y enseña"
+        },
+        {
+          "t": "p",
+          "x": "Entre las señales del sabio sincero está humillarse cada vez que aumenta su conocimiento, porque el conocimiento le muestra la cortedad de su comprensión y la grandeza de lo que ignora, y entre las señales del que pretende conocimiento está engrandecerse con sus informaciones, despreciar a quienes lo rodean y creerse más fiable que otros sin prueba. El conocimiento verdadero educa al alma y le hereda la pausa y la misericordia, mientras que el conocimiento adulterado hace a su dueño muy disputador, rápido en la ira y amante de aparecer. No es fidelidad del sabio ocultar un conocimiento que la gente necesita temiendo por su lugar o su sustento, sino enseñarlo según amplitud y rango. Enseñar a la gente es de las mayores limosnas continuas, porque un conocimiento del que se beneficia permanece su efecto tras la muerte de su dueño. Quien enseña un bien con sinceridad y fidelidad es socio en la recompensa de quien obra con él hasta que Alá herede la tierra y a quienes están en ella."
+        },
+        {
+          "t": "p",
+          "x": "Para concluir, hazte una parte fija del conocimiento útil por pequeña que sea, aunque sea una página de un libro fiable o una reunión breve de conocimiento, y obra con lo que aprendiste antes de buscarlo para otros. Pide a Alá aumento en el conocimiento útil que te acerque a Él y te beneficie en tu religión y tu mundo, y arrepiéntete del conocimiento con el que buscaste ostentación o victoria. Así serás de la gente del conocimiento que obra, que se beneficia de la guía y beneficia con ella a otros. Alá, auméntanos en un conocimiento útil y un temor reverencial sincero, haz lo que aprendemos prueba a nuestro favor y no en nuestra contra, y facilitanos enseñar a la gente el bien y servir a Tus siervos con el conocimiento y la obra recta."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "اطلب العلم بإخلاص وتواضع، وابدأ بالفرائض، واسأل بأدب، واعمل بما تعلمت وعلّمه للناس بأمانة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Busca el conocimiento con sinceridad y humildad, comienza con las obligaciones, pregunta con cortesía, obra con lo que aprendiste y enséñalo a la gente con fidelidad."
+        }
+      ]
+    }
+  }
+}

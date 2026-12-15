@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "islam",
-  "count": 67,
+  "count": 72,
   "lessons": [
     {
       "id": "islam-0001",
@@ -604,6 +604,51 @@
       "titles": {
         "ar": "العمل الصالح وكسب الرزق الحلال",
         "es": "El trabajo recto y ganar el sustento lícito"
+      }
+    },
+    {
+      "id": "islam-0068",
+      "number": 68,
+      "status": "published",
+      "titles": {
+        "ar": "اغتنام الوقت وحفظ العمر",
+        "es": "Aprovechar el tiempo y guardar la vida"
+      }
+    },
+    {
+      "id": "islam-0069",
+      "number": 69,
+      "status": "published",
+      "titles": {
+        "ar": "آداب طلب العلم وتعليم الناس",
+        "es": "Normas de buscar el conocimiento y enseñar a la gente"
+      }
+    },
+    {
+      "id": "islam-0070",
+      "number": 70,
+      "status": "published",
+      "titles": {
+        "ar": "الشورى في اتخاذ القرار",
+        "es": "La consulta en la toma de decisiones"
+      }
+    },
+    {
+      "id": "islam-0071",
+      "number": 71,
+      "status": "published",
+      "titles": {
+        "ar": "رعاية الوالدين في الكبر وخدمة كبار السن",
+        "es": "El cuidado de los padres en la vejez y servir a los ancianos"
+      }
+    },
+    {
+      "id": "islam-0072",
+      "number": 72,
+      "status": "published",
+      "titles": {
+        "ar": "خدمة المجتمع والتطوع ونفع الناس",
+        "es": "Servir a la sociedad, el voluntariado y beneficiar a la gente"
       }
     }
   ]
