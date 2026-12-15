@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "id": "islam-0009",
+  "windowId": "islam",
+  "number": 9,
+  "status": "draft",
+  "titles": {
+    "ar": "الصوم: حكمته وأحكامه",
+    "es": "El ayuno: sabiduría y normas"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الصوم ركن من أركان الإسلام، فرضه الله في شهر رمضان. وهو امتناع عن الطعام والشراب والشهوات من الفجر إلى المغرب، بنية التقرب إلى الله، وتربية للنفس على الصبر والمراقبة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El ayuno es un pilar del islam que Alá impuso en Ramadán. Consiste en abstenerse de comida, bebida y deseos desde el alba hasta el ocaso, con la intención de acercarse a Alá, y educa el alma en la paciencia y la conciencia de Alá."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "فرض الله صوم رمضان على كل مسلم بالغ عاقل قادر مقيم. ويبدأ الصيام من طلوع الفجر الصادق وينتهي بغروب الشمس. وفي رمضان يمسك المسلم عن الطعام والشراب والجماع، ويجتنب ما يفسد صومه."
+        },
+        {
+          "t": "p",
+          "x": "الصوم ليس مجرد ترك الطعام؛ فلو كان كذلك لكان أسهل العبادات. الصوم الحقيقي أن تصوم الجوارح أيضاً عن الحرام: تصوم العين عن النظر المحرم، واللسان عن الغيبة والكذب، والأذن عن سماع ما لا يرضي الله."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 183"
+        },
+        {
+          "t": "p",
+          "x": "في الآية يخبرنا الله أنه كتب الصيام علينا كما كتبه على الأمم قبلنا، ويبين أن الغاية هي التقوى. فالصوم مدرسة للتقوى: تعلمك أن تراقب الله في السر، وأن تترك ما تشتهيه لأن الله أمرك، لا لأن أحداً يراك."
+        },
+        {
+          "t": "h2",
+          "x": "من الذي لا يجب عليه الصوم؟"
+        },
+        {
+          "t": "p",
+          "x": "هناك رخص شرعية للمرض والسفر والحمل والرضاعة والشيخوخة، ولكل حالة حكمها. من كان مريضاً مرضاً يضره الصوم أو مسافراً سفراً طويلاً يمكنه الفطر ثم القضاء. والحامل والمرضع إذا خافتا على نفسيهما أو على الطفل فلهما أحكام خاصة. وإذا كنت مريضاً مزمناً أو لا تستطيع الصيام فاستشر عالماً موثوقاً ليعرفك حكمك."
+        },
+        {
+          "t": "h2",
+          "x": "كيف تستفيد من رمضان؟"
+        },
+        {
+          "t": "list",
+          "items": [
+            "صم بنية صادقة، واستحضر أنك تترك الطعام لله لا للناس.",
+            "اقرأ كل يوم جزءاً من القرآن أو ما تستطيع، وتفكر في معناه.",
+            "حافظ على الصلوات الخمس، وزِد من النوافل بحسب استطاعتك.",
+            "اجتنب الغيبة والنميمة والكذب والغضب، فهي تفسد أثر الصوم.",
+            "تصدق ولو بالقليل، وشارك إفطار الصائمين إن استطعت.",
+            "الدعاء عند الإفطار وفي الثلث الأخير من الليل، فإن الله قريب."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "قد تشعر في الأيام الأولى بالجوع والعطش، وهذا طبيعي. لا تيأس، فالجسم يتكيف، والقلب يرقّ. وعندما تختم رمضان ستشعر أنك أقوى إرادة وأقرب إلى الله، وأن الصوم لم يكن حرماناً بل تحرراً من عبودية الشهوات."
+        },
+        {
+          "t": "h2",
+          "x": "أول رمضان لك"
+        },
+        {
+          "t": "p",
+          "x": "إذا كان هذا أول رمضان تصومه، فاستعد له قبل بدايته: نظّم نومك، وقلل الطعام الثقيل، وحدد ورداً صغيراً من القرآن، وابحث عن مسجد أو مجموعة تصوم معها. فالبيئة الصالحة تعينك على الاستمرار، والوحدة قد تجعلك تشعر بصعوبة أكبر."
+        },
+        {
+          "t": "p",
+          "x": "في الأيام الأولى قد تصاب بصداع أو تعب، فلا تفسر ذلك بأنك لا تستطيع الصوم. جرّب أن تنام مبكراً، وتقلل السكر والكافيين قبل رمضان، وتفطر على تمر وماء، ثم صلِّ المغرب قبل أن تأكل كثيراً. هذه الأمور تساعدك على التكيف."
+        },
+        {
+          "t": "p",
+          "x": "لا تقضِ كل يومك في النوم أو الهاتف، فإن رمضان فرصة لا تعوض. اجعل لك هدفاً واضحاً: أن تختم جزءاً من القرآن، أو تتعلم حكماً جديداً كل يوم، أو تترك خلقاً سيئاً. فالعبادة ليست فراغاً بل بناء."
+        },
+        {
+          "t": "h2",
+          "x": "ماذا لو أخطأت في الصوم؟"
+        },
+        {
+          "t": "p",
+          "x": "إذا أكلت أو شربت ناسياً وأنت صائم، فاكمل صومك، فإن الله أطعمك وسقاك. أما إذا تعمدت الإفطار بلا عذر، فتاب إلى الله واسأل عالماً عن كفارة الحالة، ولا تستهن بالأمر. والنسيان لا يُبطل الصوم، لكن العمد أمره عظيم."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كنت مريضاً أو مسافراً وأفطرت، فلك القضاء بعد رمضان. وإذا كانت لديك حالة خاصة كالحمل أو المرض المزمن، فاستشر طبيباً وعالماً لتجمع بين مصلحتك الدينية والصحية. والدين مبني على اليسر، لكنه لا يُترك بالتشهي."
+        },
+        {
+          "t": "h2",
+          "x": "بعد رمضان"
+        },
+        {
+          "t": "p",
+          "x": "لا تجعل رمضان موسم عبادة ثم تعود إلى ما كنت عليه. استمر على ما تعلمته من صيام تطوعي، وقراءة قرآن، وترك غيبة، وصلة رحم. فالقليل الدائم خير من الكثير المنقطع، والله يحب أن يُطاع فلا يُعصى."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الصوم ليس فقط في رمضان، بل Muslim يصوم أياماً تطوعية كالاثنين والخميس، ويصوم ثلاثة أيام من كل شهر إن استطاع. لكن لا تفرض على نفسك ما لا تطيق، فالله يحب الرفق في العبادة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أخطأت في يوم فبادر بالقضاء إن كان الخطأ يوجبه، ولا تستمر في الإحباط. فالله يحب التوابين، ورمضان فرصة للبداية من جديد كل يوم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Alá impuso el ayuno de Ramadán a todo musulmán adulto, cuerdo, capaz y residente. El ayuno comienza con el alba verdadera y termina con el ocaso. En Ramadán el musulmán se abstiene de comida, bebida y relaciones, y evita lo que invalida su ayuno."
+        },
+        {
+          "t": "p",
+          "x": "El ayuno no es solo dejar de comer; si lo fuera, sería la adoración más fácil. El ayuno verdadero es que los miembros también ayunen de lo ilícito: la vista se abstiene de lo prohibido, la lengua de la murmuración y la mentira, y el oído de escuchar lo que no agrada a Alá."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito el ayuno como se les prescribió a los que os precedieron, para que os mantengáis conscientes de Dios:",
+          "ref": "Corán 2:183"
+        },
+        {
+          "t": "p",
+          "x": "En la aleya Alá informa de que prescribió el ayuno como lo prescribió a las comunidades anteriores, y aclara que su fin es la piedad. El ayuno es una escuela de piedad: te enseña a ser consciente de Alá en secreto y a dejar lo que deseas porque Alá lo ordenó, no porque alguien te vea."
+        },
+        {
+          "t": "h2",
+          "x": "¿Quién no debe ayunar?"
+        },
+        {
+          "t": "p",
+          "x": "Hay facilidades legales para la enfermedad, el viaje, el embarazo, la lactancia y la ancianidad, y cada caso tiene su norma. Quien está enfermo con una enfermedad que el ayuno perjudica o viaja un viaje largo puede romper el ayuno y compensar después. La embarazada y la que amamanta, si temen por sí mismas o por el niño, tienen normas propias. Si tienes una enfermedad crónica o no puedes ayunar, consulta a un sabio de confianza para conocer tu caso."
+        },
+        {
+          "t": "h2",
+          "x": "¿Cómo aprovechas Ramadán?"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Ayuna con intención sincera y recuerda que dejas la comida por Alá, no por la gente.",
+            "Lee cada día una parte del Corán o lo que puedas, y medita su significado.",
+            "Mantén las cinco oraciones y aumenta los actos voluntarios según tu capacidad.",
+            "Evita la murmuración, la calumnia, la mentira y la ira, pues dañan el efecto del ayuno.",
+            "Da limosna aunque sea poco y comparte el iftar con los que ayunan si puedes.",
+            "Suplica al romper el ayuno y en el último tercio de la noche, pues Alá está cerca."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Puede que en los primeros días sientas hambre y sed; es normal. No te desesperes: el cuerpo se adapta y el corazón se enternece. Cuando termines Ramadán sentirás que tienes más fuerza de voluntad y estás más cerca de Alá, y que el ayuno no fue una privación sino una liberación de la esclavitud de los deseos."
+        },
+        {
+          "t": "h2",
+          "x": "Tu primer Ramadán"
+        },
+        {
+          "t": "p",
+          "x": "Si es tu primer Ramadán ayunando, prepárate antes de que empiece: ordena tu sueño, reduce la comida pesada, fija una pequeña porción de Corán y busca una mezquita o un grupo con el que ayunar. El buen entorno te ayuda a continuar, y la soledad puede hacer que lo sientas más difícil."
+        },
+        {
+          "t": "p",
+          "x": "Los primeros días puede que tengas dolor de cabeza o cansancio; no lo interpretes como que no puedes ayunar. Intenta dormir temprano, reducir el azúcar y la cafeína antes de Ramadán, romper el ayuno con dátiles y agua, y rezar el ocaso antes de comer mucho. Esto ayuda a adaptarte."
+        },
+        {
+          "t": "p",
+          "x": "No pases el día durmiendo o con el teléfono, pues Ramadán es una oportunidad que no se repite. Ten un objetivo claro: terminar una parte del Corán, aprender una norma nueva cada día o dejar una mala costumbre. La adoración no es un vacío, sino una construcción."
+        },
+        {
+          "t": "h2",
+          "x": "¿Y si te equivocas en el ayuno?"
+        },
+        {
+          "t": "p",
+          "x": "Si comes o bebes por olvido mientras ayunas, continúa tu ayuno, pues Alá te dio de comer y beber. Pero si rompes el ayuno deliberadamente sin excusa, arrepiéntete ante Alá y pregunta a un sabio sobre la expiación de tu caso, y no tomes el asunto a la ligera. El olvido no invalida el ayuno, pero la deliberación es grave."
+        },
+        {
+          "t": "p",
+          "x": "Si estás enfermo o de viaje y rompes el ayuno, debes compensar después de Ramadán. Si tienes una situación especial como embarazo o enfermedad crónica, consulta a un médico y a un sabio para unir tu interés religioso y tu salud. La religión se basa en la facilidad, pero no se abandona por capricho."
+        },
+        {
+          "t": "h2",
+          "x": "Después de Ramadán"
+        },
+        {
+          "t": "p",
+          "x": "No hagas de Ramadán una temporada de adoración y luego vuelvas a lo que eras. Continúa con lo que aprendiste: ayuno voluntario, lectura del Corán, dejar la murmuración y mantener los lazos familiares. Lo poco constante es mejor que lo mucho interrumpido, y Alá ama que se Le obedezca y no se Le desobedezca."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que el ayuno no es solo en Ramadán; el musulmán ayuna días voluntarios como los lunes y jueves, y tres días de cada mes si puede. Pero no te impongas lo que no puedes soportar, pues Alá ama la suavidad en la adoración."
+        },
+        {
+          "t": "p",
+          "x": "Si te equivocas algún día, apresúrate a compensar si el error lo exige y no te quedes en la frustración. Alá ama a los que se arrepienten, y Ramadán es una oportunidad para empezar de nuevo cada día."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الصوم فريضة في رمضان من الفجر إلى المغرب، وغايته التقوى. له رخص للمريض والمسافر والحامل والمرضع، ومن ثمراته الصبر وضبط النفس والقرب من الله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El ayuno es obligatorio en Ramadán desde el alba hasta el ocaso, y su fin es la piedad. Tiene facilidades para el enfermo, el viajero, la embarazada y la que amamanta, y entre sus frutos están la paciencia, el dominio del alma y la cercanía a Alá."
+        }
+      ]
+    }
+  }
+}

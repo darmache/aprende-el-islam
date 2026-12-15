@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "id": "islam-0004",
+  "windowId": "islam",
+  "number": 4,
+  "status": "draft",
+  "titles": {
+    "ar": "الإسلام والإيمان والإحسان",
+    "es": "El islam, el imán y el ihsan"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "ديننا يقوم على ثلاث درجات: الإسلام، ثم الإيمان، ثم الإحسان. وفهم هذه الدرجات يساعد المسلم الجديد على أن يعرف أين يبدأ، وكيف ينمو في دينه خطوة بخطوة دون إرهاق أو ملل."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Nuestra religión se apoya en tres grados: el islam, luego el imán y luego el ihsan. Entender estos grados ayuda al nuevo musulmán a saber por dónde empezar y cómo crecer en su religión paso a paso, sin agotarse ni aburrirse."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الإسلام هو أن تستسلم لله وحده، وتطيع أوامره، وتترك الشرك. ويظهر ذلك في الأعمال الظاهرة التي يقوم بها المسلم: النطق بالشهادتين، والصلاة، والزكاة، والصوم، والحج. وهذه هي البداية العملية لأي إنسان يدخل في هذا الدين."
+        },
+        {
+          "t": "p",
+          "x": "أما الإيمان فهو ما يستقر في القلب من تصديق بالله وملائكته وكتبه ورسله واليوم الآخر والقدر. فالإسلام عمل ظاهر، والإيمان اعتقاد باطن. وقد يظهر الإنسان الإسلام قبل أن يصل الإيمان إلى قرارة قلبه، ثم يقوى إيمانه بالعلم والعمل."
+        },
+        {
+          "t": "q",
+          "x": "۞ قَالَتِ ٱلْأَعْرَابُ ءَامَنَّا ۖ قُل لَّمْ تُؤْمِنُوا۟ وَلَٰكِن قُولُوٓا۟ أَسْلَمْنَا وَلَمَّا يَدْخُلِ ٱلْإِيمَٰنُ فِى قُلُوبِكُمْ ۖ وَإِن تُطِيعُوا۟ ٱللَّهَ وَرَسُولَهُۥ لَا يَلِتْكُم مِّنْ أَعْمَٰلِكُمْ شَيْـًٔا ۚ إِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌ",
+          "ref": "الحجرات: 14"
+        },
+        {
+          "t": "p",
+          "x": "في هذه الآية يعلّمنا الله درساً مهماً: مجرد قول «أسلمنا» لا يعني أن الإيمان اكتمل في القلب. فالإسلام باب ندخل منه، ثم يزداد القلب إيماناً بالمعرفة والعبادة والتأمل. فلا تحكم على نفسك بالكمال من أول يوم، ولا تيأس من تقصيرك، فإن الإيمان يزيد وينقص."
+        },
+        {
+          "t": "h2",
+          "x": "ما هو الإحسان؟"
+        },
+        {
+          "t": "p",
+          "x": "الإحسان هو أعلى الدرجات، ومعناه أن تعبد الله وكأنك تراه، فإن لم تكن تراه فإنه يراك. أي أن تعمل العمل بإتقان، وتستحضر مراقبة الله في السر والعلن. فالمحسن لا يصلي فقط لكي يسقط عنه الواجب، بل يصلي بخشوع وحضور قلب."
+        },
+        {
+          "t": "h2",
+          "x": "كيف تعيش هذه الدرجات في حياتك اليومية؟"
+        },
+        {
+          "t": "list",
+          "items": [
+            "ابدأ بالإسلام: تعلّم الشهادتين وقلها بقلبك، ثم تعلم الصلاة وأدّها في وقتها.",
+            "اعتنِ بالإيمان: اقرأ كل يوم شيئاً من القرآن وتفكر في معناه، وتعلم أسماء الله وصفاته.",
+            "ارتقِ إلى الإحسان: استحضر أن الله يراك في عملك وخلوتك، وأتقن ما تفعله.",
+            "لا تقارن نفسك بغيرك: كل إنسان يسير بخطاه، والمهم أن تتقدم لا أن تسبق.",
+            "اسأل أهل العلم عند الإشكال، ولا تستحِ من السؤال فالدين يُتعلم بالتدريج."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "الإسلام والإيمان والإحسان ليست أقساماً منفصلة، بل حياة واحدة تنمو: تبدأ بالعمل الظاهر، وتمتد إلى القلب، ثم تزهر في الإتقان والمراقبة. وكلما ازداد تعلقك بالله ازدادت حياتك استقراراً وطمأنينة."
+        },
+        {
+          "t": "h2",
+          "x": "لماذا هذه الدرجات الثلاث؟"
+        },
+        {
+          "t": "p",
+          "x": "لأن الإنسان مكوّن من جسد وقلب وعمل. فالجسد يحتاج إلى أعمال ظاهرة تحفظه وتنظم حياته، والقلب يحتاج إلى اعتقاد صادق يثمر الطمأنينة، والعمل يحتاج إلى إتقان ومراقبة حتى يكون خالصاً صواباً. فالإسلام يحفظ الجسد، والإيمان يحفظ القلب، والإحسان يجمع بينهما."
+        },
+        {
+          "t": "p",
+          "x": "مثال ذلك في الصلاة: المسلم يصلي لأنها فريضة، وهذا إسلام. ثم يستحضر عظمة الله ويرجو ثوابه، وهذا إيمان. ثم يصلي بخشوع وإتقان كأنه يرى الله، وهذا إحسان. فصلاته الواحدة قد تكون islamاً فقط، وقد ترتقي إلى إيمان، وقد تبلغ الإحسان بحسب حال قلبه."
+        },
+        {
+          "t": "h2",
+          "x": "أخطاء شائعة عند البداية"
+        },
+        {
+          "t": "p",
+          "x": "من الأخطاء أن يقارن المسلم الجديد نفسه بمن سبقه في الالتزام، فيشعر أنه متأخر كثيراً فييأس. والصواب أن يقارن نفسه بنفسه أمس: هل تعلمت حكماً؟ هل تركت ذنباً؟ هل صليت في وقتها؟ فالتقدم الحقيقي بطيء لكنه ثابت."
+        },
+        {
+          "t": "p",
+          "x": "ومن الأخطاء أيضاً أن يظن أن الدين مجرد شعائر يؤديها ثم يعود إلى ما كان عليه من أخلاق سيئة. فالدين يريد أن يغير قلبك وسلوكك، ولهذا قال النبي ﷺ: «إنما بعثت لأتمم مكارم الأخلاق». فاجعل أخلاقك دليلاً على صدق عبادتك."
+        },
+        {
+          "t": "p",
+          "x": "كيف تعرف أنك تتقدم؟ إذا كنت تصلي أكثر خشوعاً، وتغضب أقل، وتصدق أكثر، وتشتاق إلى القرآن، وتحب للناس ما تحب لنفسك، فأنت تتقدم ولو لم تشعر. وإذا تعثرت فارجع ولا تيأس، فالله يقبل التوبة ويحب المستغفرين."
+        },
+        {
+          "t": "p",
+          "x": "لا تظن أن المسلم الجديد مطالب بأن يعرف كل شيء في يوم واحد. الدين يُتعلم كما يتعلم الطفل المشي: خطوة بعد خطوة، وسقطة بعد سقطة، مع الاستمرار. والله يحب العمل القليل الدائم أكثر من العمل الكثير المنقطع."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El islam consiste en someterte solo a Alá, obedecer Sus órdenes y abandonar el politeísmo. Se manifiesta en las obras externas: pronunciar los dos testimonios, la oración, el zakat, el ayuno y la peregrinación. Es el comienzo práctico de toda persona que entra en esta religión."
+        },
+        {
+          "t": "p",
+          "x": "El imán es lo que se asienta en el corazón: creer en Alá, en Sus ángeles, en Sus libros, en Sus mensajeros, en el Último Día y en el decreto. El islam es obra externa, y el imán es creencia interna. A veces la persona manifiesta el islam antes de que el imán llegue al fondo de su corazón, y luego su fe crece con el conocimiento y la obra."
+        },
+        {
+          "t": "q",
+          "x": "LOS BEDUINOS dicen: “Hemos llegado a creer.”Di[-les, Oh Muhámmad]: “No habéis llegado [aún] a creer; decid, más bien: ‘Nos hemos sometido [externamente]’ –pues la [verdadera] fe no ha entrado aún en vuestros corazones. Pero si obedecéis [realmente] a Dios y a Su Enviado, Él no dejará que se pierda nada de vuestras obras: pues, ciertamente, Dios es indulgente, dispensador de gracia.”",
+          "ref": "Corán 49:14"
+        },
+        {
+          "t": "p",
+          "x": "En esta aleya Alá nos enseña una lección importante: decir «nos hemos sometido» no significa que el imán se haya completado en el corazón. El islam es una puerta por la que entramos, y después el corazón aumenta en fe con el conocimiento, la adoración y la reflexión. No te juzgues perfecto desde el primer día ni te desesperes por tus fallos: la fe aumenta y disminuye."
+        },
+        {
+          "t": "h2",
+          "x": "¿Qué es el ihsan?"
+        },
+        {
+          "t": "p",
+          "x": "El ihsan es el grado más alto: adorar a Alá como si Lo vieras, pues aunque tú no Lo veas, Él te ve. Es hacer las cosas con excelencia y mantener la conciencia de Alá en secreto y en público. Quien practica el ihsan no reza solo para cumplir, sino con humildad y corazón presente."
+        },
+        {
+          "t": "h2",
+          "x": "¿Cómo vives estos grados en tu día a día?"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Empieza por el islam: aprende los dos testimonios, pronúncialos con el corazón, aprende la oración y hazla en su tiempo.",
+            "Cuida el imán: lee cada día algo del Corán y medita su significado; aprende los nombres y atributos de Alá.",
+            "Sube hacia el ihsan: recuerda que Alá te ve en tu trabajo y en tu soledad, y haz las cosas bien.",
+            "No te compares con los demás: cada persona avanza a su ritmo; lo importante es progresar, no adelantar.",
+            "Pregunta a la gente de conocimiento cuando algo te confunda; no te avergüences de preguntar, la religión se aprende poco a poco."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "El islam, el imán y el ihsan no son partes separadas, sino una sola vida que crece: comienza en la obra externa, pasa al corazón y florece en la excelencia y la conciencia de Alá. Cuanto más te aferras a Alá, más estable y tranquila es tu vida."
+        },
+        {
+          "t": "h2",
+          "x": "¿Por qué estos tres grados?"
+        },
+        {
+          "t": "p",
+          "x": "Porque el ser humano está formado por cuerpo, corazón y obra. El cuerpo necesita obras externas que lo protejan y ordenen su vida; el corazón necesita una creencia sincera que produzca tranquilidad; y la obra necesita excelencia y conciencia para ser sincera y correcta. El islam protege el cuerpo, el imán protege el corazón y el ihsan une ambos."
+        },
+        {
+          "t": "p",
+          "x": "Un ejemplo en la oración: el musulmán reza porque es obligación, y esto es islam; luego recuerda la grandeza de Alá y espera Su recompensa, y esto es imán; luego reza con humildad y excelencia como si viera a Alá, y esto es ihsan. Una misma oración puede ser solo islam, puede elevarse a imán, o puede alcanzar el ihsan según el estado del corazón."
+        },
+        {
+          "t": "h2",
+          "x": "Errores comunes al comenzar"
+        },
+        {
+          "t": "p",
+          "x": "Uno de los errores es que el nuevo musulmán se compare con quien lo precede en el compromiso y sienta que va muy atrasado y se desanime. Lo correcto es compararse consigo mismo ayer: ¿aprendí una norma? ¿dejé un pecado? ¿recé a tiempo? El progreso real es lento pero firme."
+        },
+        {
+          "t": "p",
+          "x": "Otro error es creer que la religión son solo ritos que se cumplen y luego se vuelve a la misma mala moral. La religión quiere cambiar tu corazón y tu conducta; por eso dijo el Profeta ﷺ: «He sido enviado para completar las virtudes de la moral». Haz de tu moral una prueba de la sinceridad de tu adoración."
+        },
+        {
+          "t": "p",
+          "x": "¿Cómo sabes que avanzas? Si rezas con más humildad, te enojas menos, dices más la verdad, extrañas el Corán y deseas para los demás lo que deseas para ti, entonces avanzas aunque no lo sientas. Y si tropiezas, vuelve y no te desesperes, pues Alá acepta el arrepentimiento y ama a los que piden perdón."
+        },
+        {
+          "t": "p",
+          "x": "No creas que el nuevo musulmán debe saberlo todo en un día. La religión se aprende como el niño aprende a caminar: paso a paso, con caídas y con constancia. Alá ama la obra pequeña y constante más que la mucha y cortada."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الإسلام أعمال ظاهرة، والإيمان تصديق في القلب، والإحسان إتقان ومراقبة. ابدأ بما تستطيع، وزد قليلاً كل يوم، ولا تيأس من تعثرك."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El islam son obras externas, el imán es afirmación del corazón y el ihsan es excelencia y conciencia de Alá. Empieza con lo que puedas, aumenta un poco cada día y no te desesperes por tus tropiezos."
+        }
+      ]
+    }
+  }
+}

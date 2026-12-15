@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "id": "islam-0013",
+  "windowId": "islam",
+  "number": 13,
+  "status": "draft",
+  "titles": {
+    "ar": "خصائص الإسلام ووسطيته",
+    "es": "Características del islam y su moderación"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الإسلام دين رباني شامل، يتميز بالوسطية والاعتدال واليسر. ومعرفة خصائصه تساعد المسلم الجديد على فهم دينه كمنهج حياة متوازن، لا كمجموعة عادات متفرقة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El islam es una religión divina e integral, caracterizada por la moderación, el equilibrio y la facilidad. Conocer sus características ayuda al nuevo musulmán a entender su religión como un proyecto de vida equilibrado, no como un conjunto de costumbres dispersas."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الإسلام دين أنزله الله على محمد ﷺ، وأكمله وأتم به النعمة. وهو دين عالمي لا يختص بشعب ولا بلغة، ورسالته رحمة للعالمين. وقد جاء ليحرر الإنسان من عبادة المخلوقين إلى عبادة الله وحده."
+        },
+        {
+          "t": "q",
+          "x": "وَكَذَٰلِكَ جَعَلْنَٰكُمْ أُمَّةًۭ وَسَطًۭا لِّتَكُونُوا۟ شُهَدَآءَ عَلَى ٱلنَّاسِ وَيَكُونَ ٱلرَّسُولُ عَلَيْكُمْ شَهِيدًۭا ۗ وَمَا جَعَلْنَا ٱلْقِبْلَةَ ٱلَّتِى كُنتَ عَلَيْهَآ إِلَّا لِنَعْلَمَ مَن يَتَّبِعُ ٱلرَّسُولَ مِمَّن يَنقَلِبُ عَلَىٰ عَقِبَيْهِ ۚ وَإِن كَانَتْ لَكَبِيرَةً إِلَّا عَلَى ٱلَّذِينَ هَدَى ٱللَّهُ ۗ وَمَا كَانَ ٱللَّهُ لِيُضِيعَ إِيمَٰنَكُمْ ۚ إِنَّ ٱللَّهَ بِٱلنَّاسِ لَرَءُوفٌۭ رَّحِيمٌۭ",
+          "ref": "البقرة: 143"
+        },
+        {
+          "t": "p",
+          "x": "في الآية يخبرنا الله أنه جعل هذه الأمة وسطاً، أي عدولاً خياراً، لتكون شهداء على الناس. والوسطية تعني الاعتدال: لا غلو يخرج عن الحق، ولا تفريط يضيع الحق. وهي توازن بين الروح والمادة، وبين الدنيا والآخرة."
+        },
+        {
+          "t": "p",
+          "x": "من خصائص الإسلام: أنه دين يسر لا عسر، قال الله: «يريد الله بكم اليسر ولا يريد بكم العسر». ففيه رخص للمريض والمسافر، وتخفيف عند المشقة، ورفع للحرج. ومن خصائصه أيضاً أنه يحترم العقل ويدعو إلى التفكر، وأنه دين محفوظ تكفل الله بحفظه."
+        },
+        {
+          "t": "h2",
+          "x": "كيف تعيش الوسطية؟"
+        },
+        {
+          "t": "list",
+          "items": [
+            "لا تترك العبادة بحجة الانشغال، ولا تُرهق نفسك بما لا تستطيع.",
+            "وازن بين حق الله وحق أهلك وعملك ونفسك.",
+            "كن رحيماً بالناس وحازماً مع نفسك في الحق.",
+            "لا تغالِ في الدين فتُنفّر الناس، ولا تتساهل فتُضيع الواجبات.",
+            "تعلّم أحكام دينك بالتدريج، واعمل بما علمت، واسأل عما أشكل عليك.",
+            "اجعل القرآن والسنة مرجعك، ولا تتبع كل رأي يخالف النص."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "الوسطية ليست تمييعاً للدين ولا مزجاً بالباطل، بل هي العدل: أن تعطي كل ذي حق حقه، وأن تجمع بين التمسك بالدين والتعايش مع الناس. وقد وصف الله نبيه ﷺ بأنه يأمر بالمعروف وينهى عن المنكر ويحل الطيبات ويحرم الخبائث."
+        },
+        {
+          "t": "h2",
+          "x": "الوسطية في العبادة"
+        },
+        {
+          "t": "p",
+          "x": "بعض الناس يغالي في العبادة حتى يترك حق بدنه وأهله، وبعضهم يفرّط حتى يترك الواجبات. والوسطية أن تؤدي الفرائض كاملة، وتزيد من النوافل بما تطيق، وتعطي لجسدك وأهلك حقهم. فالنبي ﷺ نهى عن الغلو، وقال: «إن هذا الدين يسر، ولن يشاد الدين أحد إلا غلبه»."
+        },
+        {
+          "t": "p",
+          "x": "فإذا وجدت نفسك تنتقل من حماس شديد إلى انقطاع كامل، فراجع برنامجك. اجعل لك عملاً صغيراً ثابتاً: صفحة قرآن يومياً، أو صلاة نافلة، أو صدقة أسبوعية. فإن القليل الدائم يبني النفس، والكثير المنقطع يهدمها."
+        },
+        {
+          "t": "h2",
+          "x": "الوسطية في المعاملات والأخلاق"
+        },
+        {
+          "t": "p",
+          "x": "الوسطية في المعاملة أن تكون عادلاً لا ظالماً، ورحيماً لا ضعيفاً، وحازماً لا فظاً. فتعطي الحق، وتعتذر عند الخطأ، وتغفر إذا قدرة، وتطلب حقك بلا عدوان. وهذا هو العدل الذي أمر الله به."
+        },
+        {
+          "t": "p",
+          "x": "وفي طلب العلم، لا تحمل نفسك ما لا تطيق من الكتب والدروس حتى تنقطع، ولا تهمل التعلم بحجة الانشغال. خصص وقتاً يومياً ولو قصيراً، واستمر. فالعلم ينمو بالمداومة، والجهل يزول بالسؤال."
+        },
+        {
+          "t": "h2",
+          "x": "كيف تكتشف الغلو أو التفريط في نفسك؟"
+        },
+        {
+          "t": "p",
+          "x": "اسأل نفسك بصدق: هل أترك واجباً بحجة أنني لست كاملاً؟ هل أُرهق نفسي بما لم يوجبه الله عليّ؟ هل أنفر الناس بقسوتي أم أُحبّهم بديني؟ هل أُحلّل وأُحرّم من رأسي بلا علم؟ فإن وجدت خللاً فارجع إلى العلماء وإلى النصوص."
+        },
+        {
+          "t": "p",
+          "x": "واعلم أن الوسطية ليست رأياً شخصياً بين الآراء، بل هي اتباع الدليل بفهم صحيح. فليس معناها أن تختار ما يوافق هواك من كل مذهب، بل أن تتبع الحق حيث كان، وأن تسأل أهل العلم عند الاشتباه."
+        },
+        {
+          "t": "p",
+          "x": "فالإسلام دين متوازن: لا يطالبك بالكمال من أول يوم، ولا يرضى لك بالتقصير. سِر إلى الله بخطى ثابتة، وأصلح ما تستطيع، واستغفر عما قصّرت، وكن رحيماً بنفسك وبالناس، فإن الله رحيم بك."
+        },
+        {
+          "t": "p",
+          "x": "فالإسلام دين الفطرة والعقل، ودين الرحمة والعدل، ودين العمل والأمل. شباب المسلمين الجدد أحوج ما يكونون إلى فهم هذه الوسطية، ليعيشوا دينهم بثبات واعتدال، وليكونوا قدوة لغيرهم في أخلاقهم وتوازنهم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El islam es la religión que Alá reveló a Muhammad ﷺ, la completó y perfeccionó con ella Su gracia. Es una religión universal, no limitada a un pueblo ni a una lengua, y su mensaje es misericordia para los mundos. Vino para liberar al ser humano de la adoración de las criaturas y llevarlo a adorar solo a Alá."
+        },
+        {
+          "t": "q",
+          "x": "Y hemos hecho así de vosotros una comunidad intermedia, para que [con vuestras vidas] deis testimonio de la verdad ante toda la humanidad, y para que el Enviado de testimonio de ella ante vosotros. Y sólo pusimos [para esta comunidad] la dirección de la oración a la que antes te volvías [Oh Profeta], para distinguir a aquellos que siguen al Enviado de aquellos que le vuelven la espalda: pues, ciertamente, ha sido una dura prueba, salvo para aquellos a quienes Dios ha guiado rectamente. Pero, en verdad, Dios no va a descuidar vuestra fe --pues, ciertamente, Dios es muy compasivo con los hombres, dispensador de gracia.",
+          "ref": "Corán 2:143"
+        },
+        {
+          "t": "p",
+          "x": "En la aleya Alá informa de que hizo de esta comunidad una comunidad moderada, es decir, justa y elegida, para que sea testigo ante la gente. La moderación significa equilibrio: ni un exceso que salga de la verdad, ni una negligencia que la pierda. Es un equilibrio entre el espíritu y la materia, y entre este mundo y el último."
+        },
+        {
+          "t": "p",
+          "x": "Entre las características del islam: es una religión de facilidad, no de dificultad; Alá dijo: «Quiere para vosotros la facilidad y no quiere para vosotros la dificultad». Tiene facilidades para el enfermo y el viajero, alivia en la dificultad y quita el agobio. También respeta la razón, invita a reflexionar y es una religión protegida cuya conservación garantizó Alá."
+        },
+        {
+          "t": "h2",
+          "x": "¿Cómo vives la moderación?"
+        },
+        {
+          "t": "list",
+          "items": [
+            "No abandones la adoración por estar ocupado, ni te impongas lo que no puedes.",
+            "Equilibra el derecho de Alá con el de tu familia, tu trabajo y tú mismo.",
+            "Sé misericordioso con la gente y firme contigo mismo en la verdad.",
+            "No exageres en la religión hasta alejar a la gente, ni descuides las obligaciones.",
+            "Aprende las normas de tu religión poco a poco, obra según lo que sabes y pregunta lo que te confunde.",
+            "Ten el Corán y la Sunna como referencia y no sigas toda opinión que contradiga el texto."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "La moderación no es diluir la religión ni mezclarla con la falsedad, sino justicia: dar a cada uno su derecho y unir el apego a la religión con la convivencia con la gente. Alá describió a Su Profeta ﷺ como quien ordena el bien, prohíbe lo reprobable, hace lícitas las cosas buenas e ilícitas las malas."
+        },
+        {
+          "t": "h2",
+          "x": "La moderación en la adoración"
+        },
+        {
+          "t": "p",
+          "x": "Hay quienes exageran en la adoración hasta descuidar el derecho de su cuerpo y su familia, y quienes descuidan hasta abandonar las obligaciones. La moderación es cumplir los actos obligatorios completos, aumentar los voluntarios según tu capacidad y dar a tu cuerpo y a tu familia su derecho. El Profeta ﷺ prohibió el exceso y dijo: «Esta religión es facilidad, y nadie se impone en la religión sin que ella lo venza»."
+        },
+        {
+          "t": "p",
+          "x": "Si te encuentras pasando de un entusiasmo intenso a un corte total, revisa tu programa. Ten una obra pequeña y constante: una página de Corán al día, una oración voluntaria o una limosna semanal. Lo poco constante construye el alma, y lo mucho interrumpido la destruye."
+        },
+        {
+          "t": "h2",
+          "x": "La moderación en el trato y la moral"
+        },
+        {
+          "t": "p",
+          "x": "La moderación en el trato es ser justo sin oprimir, misericordioso sin debilidad, firme sin rudeza. Das el derecho, te disculpas cuando fallas, perdonas cuando puedes y reclamas tu derecho sin agresión. Esta es la justicia que Alá ordena."
+        },
+        {
+          "t": "p",
+          "x": "En la búsqueda del conocimiento, no te cargues con más libros y clases de lo que puedes hasta cortarte, ni descuides el aprendizaje por estar ocupado. Dedica un tiempo diario aunque sea breve y sé constante. El conocimiento crece con la constancia, y la ignorancia desaparece con la pregunta."
+        },
+        {
+          "t": "h2",
+          "x": "¿Cómo descubres el exceso o la negligencia en ti?"
+        },
+        {
+          "t": "p",
+          "x": "Pregúntate con sinceridad: ¿dejo una obligación con la excusa de que no soy perfecto? ¿me impongo lo que Alá no me obligó? ¿alejo a la gente con mi dureza o los atraigo con mi religión? ¿declaro lícito o ilícito por mi opinión sin conocimiento? Si encuentras un fallo, vuelve a los sabios y a los textos."
+        },
+        {
+          "t": "p",
+          "x": "Sabe que la moderación no es una opinión personal entre las opiniones, sino seguir la prueba con una comprensión correcta. No significa elegir lo que coincide con tu deseo de cada escuela, sino seguir la verdad donde esté y preguntar a la gente de conocimiento cuando haya duda."
+        },
+        {
+          "t": "p",
+          "x": "El islam es una religión equilibrada: no te exige la perfección desde el primer día ni se complace en tu negligencia. Camina hacia Alá con pasos firmes, corrige lo que puedas, pide perdón por lo que faltes y sé misericordioso contigo y con la gente, pues Alá es misericordioso contigo."
+        },
+        {
+          "t": "p",
+          "x": "El islam es la religión de la naturaleza y la razón, de la misericordia y la justicia, del trabajo y la esperanza. Los nuevos musulmanes necesitan especialmente entender esta moderación, para vivir su religión con firmeza y equilibrio, y ser ejemplo para los demás en su moral y su equilibrio."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الإسلام رباني شامل، يقوم على الوسطية واليسر والرحمة. وازن بين حق الله وحق نفسك والناس، وتعلم بالتدريج، ولا تغالِ ولا تفرّط."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El islam es divino e integral, basado en la moderación, la facilidad y la misericordia. Equilibra el derecho de Alá con el tuyo y el de la gente, aprende poco a poco y evita tanto el exceso como la negligencia."
+        }
+      ]
+    }
+  }
+}

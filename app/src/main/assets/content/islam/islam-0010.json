@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "id": "islam-0010",
+  "windowId": "islam",
+  "number": 10,
+  "status": "draft",
+  "titles": {
+    "ar": "الحج: مناسكه ومعانيه",
+    "es": "La peregrinación: ritos y significados"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الحج ركن من أركان الإسلام، فرضه الله مرة واحدة في العمر على المستطيع. وهو رحلة إيمانية إلى بيت الله الحرام، تجمع المسلمين من كل لون وبلد على عبادة واحدة ولباس واحد."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La peregrinación es un pilar del islam que Alá impuso una vez en la vida a quien puede. Es un viaje de fe a la Casa Sagrada de Alá, que reúne a musulmanes de todos los colores y países en una sola adoración y un solo vestido."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الحج هو قصد بيت الله الحرام في مكة لأداء المناسك في وقت معلوم. يجب على المسلم البالغ العاقل الحر المستطيع مرة واحدة في العمر، وما زاد فهو تطوع. والاستطاعة تشمل صحة البدن، وسعة المال، وأمن الطريق، والقدرة على تحمل السفر."
+        },
+        {
+          "t": "p",
+          "x": "الحج ليس واجباً على كل مسلم في كل عام، ولا على من لا يملك تكاليفه. فمن كان عليه دين أو لم يستطع مالياً أو بدنياً فلا حرج عليه، والله لا يكلف نفساً إلا وسعها. وإذا استطاع بعد ذلك حجّ."
+        },
+        {
+          "t": "q",
+          "x": "فِيهِ ءَايَٰتٌۢ بَيِّنَٰتٌۭ مَّقَامُ إِبْرَٰهِيمَ ۖ وَمَن دَخَلَهُۥ كَانَ ءَامِنًۭا ۗ وَلِلَّهِ عَلَى ٱلنَّاسِ حِجُّ ٱلْبَيْتِ مَنِ ٱسْتَطَاعَ إِلَيْهِ سَبِيلًۭا ۚ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ عَنِ ٱلْعَٰلَمِينَ",
+          "ref": "آل عمران: 97"
+        },
+        {
+          "t": "p",
+          "x": "في الآية يخبرنا الله أن حج البيت حق له على الناس، على من استطاع إليه سبيلاً. فالحج عبادة عظيمة ترجع في أصلها إلى إبراهيم عليه السلام، وفيها إعلان التوحيد وترك التعلق بالدنيا."
+        },
+        {
+          "t": "h2",
+          "x": "مناسك الحج باختصار"
+        },
+        {
+          "t": "list",
+          "items": [
+            "الإحرام من الميقات، وهو التجرد من المخيط للرجال ولباس محتشم للمرأة، مع التلبية.",
+            "الطواف حول الكعبة سبعة أشواط.",
+            "السعي بين الصفا والمروة.",
+            "الوقوف بعرفة يوم التاسع، وهو أعظم أركان الحج.",
+            "المبيت بمزدلفة، ثم رمي جمرة العقبة والحلق أو التقصير.",
+            "الهدي لمن وجب عليه، ثم طواف الإفاضة والسعي إن لزم.",
+            "المبيت بمنى ورمي الجمرات في أيام التشريق.",
+            "طواف الوداع عند مغادرة مكة."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "هذه المناسك تؤدى بترتيب ووفق تفاصيل يعلمها المرشدون، ولا يُترك المسلم وحده في جهله. فالحج عبادة تحتاج تعليماً ومتابعة، والسؤال عنها واجب على من أرادها."
+        },
+        {
+          "t": "h2",
+          "x": "ماذا نتعلم من الحج؟"
+        },
+        {
+          "t": "p",
+          "x": "الحج يذكرنا بالمساواة: الغني والفقير، والعربي والأعجمي، كلهم في لباس واحد وأمام رب واحد. ويذكرنا بالآخرة: الحشر، والوقوف بين يدي الله، والرجوع إلى الله بقلب خالٍ من الكبر. ويعلمنا الصبر على المشقة، والتعاون، وضبط النفس."
+        },
+        {
+          "t": "h2",
+          "x": "الحج ليس رحلة سياحية"
+        },
+        {
+          "t": "p",
+          "x": "الحج عبادة تحتاج إلى نية خالصة وإعداد روحي قبل السفر. فليس المقصود أن تزور مكة وتلتقط الصور فقط، بل أن تتجرد من التعلق بالدنيا، وتتواضع، وتصبر على الزحام والمشقة، وتستحضر أنك في ضيافة الله."
+        },
+        {
+          "t": "p",
+          "x": "قبل الحج، تعلّم مناسكه من مصدر موثوق، واكتب خطواتك، واصحب من يعرف الأحكام. ولا تعتمد على معلومات متفرقة من الإنترنت دون مراجعة. فالحج لا يُؤدى بالارتجال، والخطأ في المناسك قد يؤثر في صحته."
+        },
+        {
+          "t": "p",
+          "x": "ومن لم يستطع الحج الآن، فلا يحزن. فالحج واجب مرة في العمر عند الاستطاعة، والله يعلم نيتك. يمكنك أن تتصدق، وأن تدعو، وأن تستعد في المستقبل. ولا تجعل عدم قدرتك سبباً للتقصير في بقية الدين."
+        },
+        {
+          "t": "h2",
+          "x": "معاني المناسك"
+        },
+        {
+          "t": "p",
+          "x": "الإحرام يذكرك بالمساواة والتجرد: تترك لباسك المعتاد، وتقف مع الناس في لباس واحد. والطواف يذكرك بالدوران حول الله وحده، فقلبك يدور على طاعته. والسعي بين الصفا والمروة يذكرك بسعي هاجر عليها السلام وصبرها."
+        },
+        {
+          "t": "p",
+          "x": "والوقوف بعرفة هو أعظم أركان الحج، وفيه يقف الناس بين يدي الله يدعون ويستغفرون، فيشبهون أهل الموقف يوم القيامة. ورمي الجمرات يذكرك بمحاربة الشيطان ووساوسه، وبأنك ترمي كل ما يبعدك عن الله."
+        },
+        {
+          "t": "p",
+          "x": "بعد الحج، لا تعد إلى ما كنت عليه من المعاصي. فالحج يمحو الذنوب، لكن الاستقامة بعد الحج هي التي تحفظ الأثر. اجعل من حجك بداية جديدة، وكن أرفق بأهلك وأصدق في عملك وأقرب إلى الله."
+        },
+        {
+          "t": "p",
+          "x": "ومن حكمة الحج أنه يجمع المسلم من كل مكان على شعيرة واحدة، فيشعر بقوة الأمة ووحدتها. ولهذا كان الحج مؤتمراً سنوياً للمسلمين، يتبادلون فيه الخير والتعارف والتذكير."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La peregrinación consiste en dirigirse a la Casa Sagrada de Alá en La Meca para realizar los ritos en un tiempo determinado. Es obligatoria para el musulmán adulto, cuerdo, libre y capaz, una vez en la vida; lo que exceda es voluntario. La capacidad incluye la salud, el dinero suficiente, la seguridad del camino y la posibilidad de soportar el viaje."
+        },
+        {
+          "t": "p",
+          "x": "La peregrinación no es obligatoria para todo musulmán cada año, ni para quien no puede costearla. Quien tiene una deuda o no puede física o económicamente no incurre en falta, y Alá no impone a nadie más de lo que puede. Si después puede, peregrina."
+        },
+        {
+          "t": "q",
+          "x": "en donde hay mensajes claros. [Es] el lugar en el que Abraham se situaba; quien entra en él encuentra paz interior. Así, la peregrinación al Templo es un deber impuesto por Dios a todos aquellos que puedan realizarla. Y en cuanto a aquellos que niegan la verdad --ciertamente, Dios puede prescindir de todos los mundos.",
+          "ref": "Corán 3:97"
+        },
+        {
+          "t": "p",
+          "x": "En la aleya Alá informa de que la peregrinación a la Casa es un derecho Suyo sobre las personas, para quien pueda. Es una adoración inmensa que se remonta a Abraham, la paz sea con él, y en ella se declara el tawhid y se abandona el apego a este mundo."
+        },
+        {
+          "t": "h2",
+          "x": "Los ritos de la peregrinación en resumen"
+        },
+        {
+          "t": "list",
+          "items": [
+            "La consagración desde el límite sagrado: el hombre deja la ropa cosida y la mujer lleva ropa recatada, con la talbiya.",
+            "La circumvalación alrededor de la Kaaba, siete vueltas.",
+            "El recorrido entre Safa y Marwa.",
+            "La estancia en Arafat el día nueve, que es el mayor pilar de la peregrinación.",
+            "La noche en Muzdalifa, luego el apedreamiento de la gran Yamra y rasurarse o acortar el cabello.",
+            "El sacrificio para quien lo debe, luego la circumvalación de la llegada y el recorrido si corresponde.",
+            "La estancia en Mina y el apedreamiento de las Yamarat en los días de Tashriq.",
+            "La circumvalación de despedida al salir de La Meca."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Estos ritos se realizan en orden y con detalles que enseñan los guías; el musulmán no se deja solo en su ignorancia. La peregrinación es una adoración que requiere aprendizaje y acompañamiento, y preguntar sobre ella es un deber para quien la desea."
+        },
+        {
+          "t": "h2",
+          "x": "¿Qué aprendemos de la peregrinación?"
+        },
+        {
+          "t": "p",
+          "x": "Nos recuerda la igualdad: el rico y el pobre, el árabe y el no árabe, todos con un mismo vestido ante un solo Señor. Nos recuerda el último mundo: la reunión, la comparecencia ante Alá y el retorno a Él con un corazón libre de soberbia. Nos enseña la paciencia en la dificultad, la cooperación y el dominio del alma."
+        },
+        {
+          "t": "h2",
+          "x": "La peregrinación no es un viaje turístico"
+        },
+        {
+          "t": "p",
+          "x": "La peregrinación es una adoración que requiere intención sincera y preparación espiritual antes de viajar. No se trata solo de visitar La Meca y tomar fotos, sino de liberarte del apego a este mundo, ser humilde, tener paciencia con la multitud y la dificultad, y sentir que estás en la hospitalidad de Alá."
+        },
+        {
+          "t": "p",
+          "x": "Antes de peregrinar, aprende sus ritos de una fuente fiable, escribe tus pasos y acompáñate de quien conoce las normas. No te bases en informaciones dispersas de internet sin revisarlas. La peregrinación no se hace improvisando, y un error en los ritos puede afectar su validez."
+        },
+        {
+          "t": "p",
+          "x": "Quien no puede peregrinar ahora no debe entristecerse. La peregrinación es obligatoria una vez en la vida para quien puede, y Alá conoce tu intención. Puedes dar limosna, suplicar y prepararte para el futuro. No hagas de tu incapacidad una excusa para descuidar el resto de la religión."
+        },
+        {
+          "t": "h2",
+          "x": "Significados de los ritos"
+        },
+        {
+          "t": "p",
+          "x": "La consagración te recuerda la igualdad y el despojo: dejas tu ropa habitual y estás con la gente con un mismo vestido. La circumvalación te recuerda que giras en torno a Alá solo, y tu corazón gira en Su obediencia. El recorrido entre Safa y Marwa te recuerda el esfuerzo de Agar, la paz sea con ella, y su paciencia."
+        },
+        {
+          "t": "p",
+          "x": "La estancia en Arafat es el mayor pilar de la peregrinación: la gente está ante Alá suplicando y pidiendo perdón, semejante a la gente del Día del Juicio. El apedreamiento de las Yamarat te recuerda combatir al demonio y sus susurros, y que arrojas todo lo que te aleja de Alá."
+        },
+        {
+          "t": "p",
+          "x": "Después de la peregrinación, no vuelvas a los pecados de antes. La peregrinación borra los pecados, pero la rectitud posterior es la que conserva su efecto. Haz de tu peregrinación un nuevo comienzo: sé más amable con tu familia, más veraz en tu trabajo y más cercano a Alá."
+        },
+        {
+          "t": "p",
+          "x": "Una de sus sabidurías es reunir al musulmán de todo lugar en un solo rito, para que sienta la fuerza y la unidad de la comunidad. Por eso la peregrinación es una congregación anual de los musulmanes, en la que intercambian bien, se conocen y se recuerdan mutuamente."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الحج فريضة مرة في العمر على المستطيع، ومناسكه الإحرام والطواف والسعي وعرفة والرمي. يعلمنا المساواة والصبر والتجرد لله والوحدة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La peregrinación es obligatoria una vez en la vida para quien puede; sus ritos son la consagración, la circumvalación, el recorrido, Arafat y el apedreamiento. Nos enseña igualdad, paciencia, entrega a Alá y unidad."
+        }
+      ]
+    }
+  }
+}

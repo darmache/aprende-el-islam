@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "id": "islam-0007",
+  "windowId": "islam",
+  "number": 7,
+  "status": "draft",
+  "titles": {
+    "ar": "الصلاة: مكانتها وأحكامها",
+    "es": "La oración: su lugar y sus normas"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الصلاة هي عمود الإسلام، وأول ما يحاسب عليه المسلم يوم القيامة. وهي لقاء يومي بينك وبين ربك، تعيد ترتيب قلبك وتذكرك بغايتك في هذه الحياة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La oración es la columna del islam y lo primero por lo que el musulmán rendirá cuentas el Día del Juicio. Es un encuentro diario entre tú y tu Señor, que reordena tu corazón y te recuerda tu fin en esta vida."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "فرض الله على المسلم خمس صلوات في اليوم والليلة: الفجر، والظهر، والعصر، والمغرب، والعشاء. ولكل صلاة وقت محدد، وعدد ركعات معروف. والصلاة تبدأ بالنية والتكبير، وتنتهي بالتسليم."
+        },
+        {
+          "t": "p",
+          "x": "قبل الصلاة تحتاج إلى الطهارة، وستر العورة، واستقبال القبلة، ودخول الوقت. وإذا كنت جديداً في الإسلام ولا تعرف كل التفاصيل، فاطلب من أخ أو أخت مسلمة أن يعلمك خطوة بخطوة، وصلِّ بما تعلمت، ولا تؤجل الصلاة بحجة أنك لم تتقنها بعد."
+        },
+        {
+          "t": "q",
+          "x": "ٱتْلُ مَآ أُوحِىَ إِلَيْكَ مِنَ ٱلْكِتَٰبِ وَأَقِمِ ٱلصَّلَوٰةَ ۖ إِنَّ ٱلصَّلَوٰةَ تَنْهَىٰ عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ ۗ وَلَذِكْرُ ٱللَّهِ أَكْبَرُ ۗ وَٱللَّهُ يَعْلَمُ مَا تَصْنَعُونَ",
+          "ref": "العنكبوت: 45"
+        },
+        {
+          "t": "p",
+          "x": "في الآية يخبرنا الله أن الصلاة تنهى عن الفحشاء والمنكر. أي أن أثرها لا يبقى في المسجد فقط، بل يظهر في أخلاقك خارج الصلاة: تصدق، وتحفظ لسانك، وتبتعد عن الحرام، وتستحي من الله. فإذا لم تجد هذا الأثر فاسأل نفسك عن حضور قلبك في صلاتك."
+        },
+        {
+          "t": "h2",
+          "x": "كيف تجعل صلاتك حياة؟"
+        },
+        {
+          "t": "list",
+          "items": [
+            "استعد للصلاة قبل وقتها، ولا تؤخرها إلا لعذر شرعي.",
+            "توضأ بهدوء واستحضر أنك تستعد للقاء الله.",
+            "قف في مكان طاهر، واستقبل القبلة، واستحضر عظمة الله.",
+            "اقرأ الفاتحة بتدبر، وتذكر أنك تخاطب ربك.",
+            "اطمئن في الركوع والسجود، ولا تستعجل الحركات.",
+            "بعد السلام اجلس قليلاً واذكر الله، ثم انطلق إلى يومك بنية صالحة."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "قد تشعر في البداية أنك لا تخشع، أو أنك تنسى عدد الركعات. لا تقلق: الخشوع يزيد بالتدريب، والشيطان يحاول أن يثبطك. المهم أن تحافظ على الصلاة وتتعلم، وسيأتيك الأثر مع الوقت بإذن الله."
+        },
+        {
+          "t": "h2",
+          "x": "أول أيامك مع الصلاة"
+        },
+        {
+          "t": "p",
+          "x": "إذا كنت لا تعرف كيف تتوضأ أو تصلي، فاطلب من مسلم أو مسلمة أن يعلمك عملياً، أو شاهد درساً مبسطاً، ثم صلِّ. لا تنتظر أسابيع حتى «تتعلم كل شيء»، فإن ترك الصلاة ذنب أكبر من نقص في هيئتها وأنت تتعلم."
+        },
+        {
+          "t": "p",
+          "x": "ابدأ بتعلم الفاتحة ومعانيها، ثم حركات الصلاة: القيام، والركوع، والسجود، والتشهد. واجعل لك مكاناً هادئاً في البيت تصلي فيه، ووقتاً ثابتاً لكل صلاة، حتى تصبح الصلاة عادة قبل أن تكون شعوراً."
+        },
+        {
+          "t": "p",
+          "x": "وإذا فاتتك صلاة ناسياً أو نائماً، فصلِّها حين تتذكر، ولا تتركها. وإذا كنت في عمل أو دراسة، فابحث عن مكان هادئ أو مصلى، ولو كان قصيراً، فإن الله جعل الأرض مسجداً للمسلم."
+        },
+        {
+          "t": "h2",
+          "x": "الخشوع ليس شرطاً للصحة"
+        },
+        {
+          "t": "p",
+          "x": "قد تسمع عن الخشوع وتظن أن صلاتك باطلة لأنك تشرد. لا، الخشوع كمال وليس شرطاً لصحة الصلاة. اجتهد في حضور القلب، وإذا شردت فارجع إلى ذكر الله، ولا تدع الشيطان يقنعك بأن صلاتك لا تنفع."
+        },
+        {
+          "t": "p",
+          "x": "ومن أعظم أسباب الخشوع: أن تعرف معنى ما تقول، وأن تقف في مكان هادئ، وأن تتخيل أنك بين يدي الله. ومع الوقت يلين قلبك، وتصبح الصلاة راحة لك لا عبئاً."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كنت تمر بضيق أو قلق، فالجأ إلى الصلاة والدعاء. فالصلاة ليست مجرد واجب، بل ملجأ للقلب، وذكر الله طمأنينة للنفس. قال تعالى: «ألا بذكر الله تطمئن القلوب»."
+        },
+        {
+          "t": "p",
+          "x": "الصلاة أيضاً مدرسة للانضباط: تعلمك أن تتوقف عن عملك في وقت محدد، وتعيد ترتيب أولوياتك، وتذكرك أنك عبد لله لا لعملك أو هاتفك. ومن حافظ عليها حافظ الله عليه في أمره كله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Alá impuso al musulmán cinco oraciones al día y a la noche: el alba, el mediodía, la tarde, el ocaso y la noche. Cada una tiene un tiempo determinado y un número conocido de unidades. La oración comienza con la intención y el takbir, y termina con el saludo."
+        },
+        {
+          "t": "p",
+          "x": "Antes de la oración necesitas la pureza, cubrir el cuerpo, orientarte a la alquibla y entrar el tiempo. Si eres nuevo en el islam y no conoces todos los detalles, pide a un hermano o hermana musulmana que te enseñe paso a paso, reza con lo que sabes y no retrases la oración con la excusa de que aún no la dominas."
+        },
+        {
+          "t": "q",
+          "x": "TRANSMITE [a los demás] lo que te ha sido revelado de esta escritura divina, y sé constante en la oración: pues, ciertamente, la oración refrena [al hombre] de la acciones deshonestas y de cuanto atenta contra la razón; y el recuerdo de Dios es en verdad el mayor [bien]. Y Dios sabe todo lo que hacéis.",
+          "ref": "Corán 29:45"
+        },
+        {
+          "t": "p",
+          "x": "En la aleya Alá informa de que la oración impide la indecencia y lo reprobable. Su efecto no se queda en la mezquita, sino que aparece en tu moral fuera de la oración: dices la verdad, cuidas tu lengua, te alejas de lo ilícito y te avergüenzas ante Alá. Si no encuentras este efecto, pregúntate por la presencia de tu corazón en la oración."
+        },
+        {
+          "t": "h2",
+          "x": "¿Cómo haces de tu oración una vida?"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Prepárate para la oración antes de su tiempo y no la retrases salvo con una excusa legal.",
+            "Haz la ablución con calma y recuerda que te preparas para encontrarte con Alá.",
+            "Ponte en un lugar puro, orientado a la alquibla, y recuerda la grandeza de Alá.",
+            "Recita la Fatiha con meditación y recuerda que hablas con tu Señor.",
+            "Ten tranquilidad en la inclinación y la prosternación, sin apresurar los movimientos.",
+            "Tras el saludo, siéntate un poco y recuerda a Alá; luego sal a tu día con una intención buena."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Puede que al principio sientas que no tienes humildad o que olvidas el número de unidades. No te preocupes: la humildad crece con la práctica, y el demonio intenta desanimarte. Lo importante es mantener la oración y aprender; el efecto llegará con el tiempo, si Alá quiere."
+        },
+        {
+          "t": "h2",
+          "x": "Tus primeros días con la oración"
+        },
+        {
+          "t": "p",
+          "x": "Si no sabes cómo hacer la ablución o rezar, pide a un musulmán o musulmana que te lo enseñe en la práctica, o mira una lección sencilla, y luego reza. No esperes semanas hasta «aprenderlo todo»: abandonar la oración es un pecado mayor que un defecto en su forma mientras aprendes."
+        },
+        {
+          "t": "p",
+          "x": "Empieza aprendiendo la Fatiha y su significado, y luego los movimientos de la oración: la posición de pie, la inclinación, la prosternación y el testimonio. Ten un lugar tranquilo en casa para rezar y un tiempo fijo para cada oración, para que la oración se vuelva costumbre antes que sentimiento."
+        },
+        {
+          "t": "p",
+          "x": "Si se te pasa una oración por olvido o sueño, rézala cuando la recuerdes y no la abandones. Si estás en el trabajo o el estudio, busca un lugar tranquilo o un espacio de oración, aunque sea breve, pues Alá hizo para el musulmán toda la tierra lugar de oración."
+        },
+        {
+          "t": "h2",
+          "x": "La humildad no es condición de validez"
+        },
+        {
+          "t": "p",
+          "x": "Puede que oigas hablar de la humildad en la oración y creas que tu oración es inválida porque te distraes. No: la humildad es perfección, no condición de validez. Esfuérzate por la presencia del corazón; si te distraes, vuelve al recuerdo de Alá, y no dejes que el demonio te convenza de que tu oración no sirve."
+        },
+        {
+          "t": "p",
+          "x": "Una de las mayores causas de la humildad es conocer el significado de lo que dices, rezar en un lugar tranquilo y pensar que estás ante Alá. Con el tiempo tu corazón se enternece y la oración se vuelve descanso, no carga."
+        },
+        {
+          "t": "p",
+          "x": "Si atraviesas tristeza o ansiedad, refúgiate en la oración y la súplica. La oración no es solo una obligación, sino un refugio para el corazón, y el recuerdo de Alá da tranquilidad al alma. Dijo Alá: «¿Acaso no es con el recuerdo de Alá como se tranquilizan los corazones?»."
+        },
+        {
+          "t": "p",
+          "x": "La oración también es una escuela de disciplina: te enseña a detener tu trabajo en un momento concreto, a reordenar tus prioridades y a recordar que eres siervo de Alá, no de tu trabajo ni de tu teléfono. Quien la cuida, Alá cuida de todos sus asuntos."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الصلاة خمس فروض يومية، عمود الإسلام ولقاء مع الله. تحتاج طهارة ووقتاً وقبلة، وأثرها يظهر في أخلاقك. حافظ عليها وتعلمها بالتدريج ولا تؤجلها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La oración son cinco obligaciones diarias, la columna del islam y un encuentro con Alá. Necesita pureza, tiempo y alquibla, y su efecto aparece en tu moral. Cuídala, apréndela poco a poco y no la retrases."
+        }
+      ]
+    }
+  }
+}

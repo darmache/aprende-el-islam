@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "id": "islam-0008",
+  "windowId": "islam",
+  "number": 8,
+  "status": "draft",
+  "titles": {
+    "ar": "الزكاة: معناها وأثرها",
+    "es": "El zakat: significado y efecto"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الزكاة ركن من أركان الإسلام، وهي حق للفقراء في مال الأغنياء. ليست صدقة اختيارية ولا ضريبة ظالمة، بل طهرة للمال والنفس، وبناء لمجتمع يتكافل فيه الناس."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El zakat es un pilar del islam y un derecho de los pobres sobre el dinero de los ricos. No es una limosna opcional ni un impuesto injusto, sino una purificación del dinero y del alma, y la construcción de una sociedad solidaria."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الزكاة في اللغة تعني النماء والطهارة. وفي الشرع: مقدار واجب من المال يُخرجه المسلم إذا بلغ ماله النصاب وحال عليه الحول، ويُعطى لمستحقيه. وفي النقود والذهب والفضة مقدارها ربع العشر، أي اثنان ونصف بالمئة."
+        },
+        {
+          "t": "p",
+          "x": "ليست كل الأموال فيها زكاة، وليست على كل مسلم. فمن لم يملك النصاب، أو كان ماله أقل من حاجته الأساسية، لا زكاة عليه. والزكاة تجب في أموال معينة كالنقود وعروض التجارة والأنعام والزروع، ولكل نوع حسابه."
+        },
+        {
+          "t": "q",
+          "x": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ ۚ وَمَا تُقَدِّمُوا۟ لِأَنفُسِكُم مِّنْ خَيْرٍۢ تَجِدُوهُ عِندَ ٱللَّهِ ۗ إِنَّ ٱللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌۭ",
+          "ref": "البقرة: 110"
+        },
+        {
+          "t": "p",
+          "x": "في الآية يأمرنا الله بإقامة الصلاة وإيتاء الزكاة، ويطمئننا أن ما نقدمه من خير نجده عند الله. فالمال الذي تخرجه في الزكاة ليس ضائعاً، بل هو محفوظ عند الله ومضاعف، وهو في الوقت نفسه يطهر قلبك من الشح والتعلق بالدنيا."
+        },
+        {
+          "t": "h2",
+          "x": "كيف تعطي الزكاة؟"
+        },
+        {
+          "t": "list",
+          "items": [
+            "اعرف هل مالك بلغ النصاب، واسأل من يثق بعلمه إن لم تعرف.",
+            "احسب المبلغ الواجب، وفي النقود هو 2.5% من المال الذي حال عليه الحول.",
+            "أخرجها بنية الزكاة، لا بنية الصدقة أو الضريبة.",
+            "أعطها لمستحقيها من الفقراء والمساكين وغيرهم من الأصناف الثمانية.",
+            "يمكنك أن توكل من تثق به لتوصيلها، ولكن النية والمعرفة تبقى مسؤوليتك."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "للزكاة أثر عظيم في المجتمع: تخفف الفقر، وتقوي الأخوة، وتقلل الحسد، وتنشط الاقتصاد، وتذكر الغني بأن ماله أمانة من الله. وهي أيضاً تربية للنفس على الكرم، لأن الإنسان بطبعه يحب المال ويخشى الفقد."
+        },
+        {
+          "t": "p",
+          "x": "إذا كنت جديداً في الإسلام ولا تملك مالاً يبلغ النصاب، فلا زكاة عليك الآن، ولا تشعر بالذنب. لكن يمكنك أن تتصدق بما تستطيع من الصدقات التطوعية، فالله لا يكلف نفساً إلا وسعها، والصدقة الصغيرة مع الإخلاص عظيمة عند الله."
+        },
+        {
+          "t": "h2",
+          "x": "الزكاة ليست ضريبة"
+        },
+        {
+          "t": "p",
+          "x": "قد يأتي المسلم من بلد يرى فيه الضرائب مفروضة بغير رضاه، فيظن أن الزكاة مثلها. والفرق كبير: الزكاة عبادة، تُخرج بنية التقرب إلى الله، ومقدارها ثابت، ومصارفها محددة، ولا تذهب إلى خزينة دولة بل إلى فقراء محددين. فهي حق للفقير، لا مكسب للدولة."
+        },
+        {
+          "t": "p",
+          "x": "وليست الزكاة عقوبة على الغني، بل تطهير له. فالمال الذي تخرج زكاته يبارك الله فيه، والقلب الذي يخرج الزكاة يطهر من الشح. ولهذا كان الغني المؤدي للزكاة أقرب إلى الرحمة، والفقير الآخذ لها أقرب إلى الدعاء له."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كان مالك في البنك أو في أسهم أو تجارة، فلكل نوع حسابه، وربما احتجت إلى سؤال مختص. لا تتهاون في السؤال، ولا تُخرج تقديراً عشوائياً. والله لا يكلفك فوق طاقتك، لكنه يريد منك الصدق في معرفة حق الفقراء."
+        },
+        {
+          "t": "h2",
+          "x": "الصدقة التطوعية"
+        },
+        {
+          "t": "p",
+          "x": "إذا لم يجب عليك الزكاة الآن، فباب الصدقة مفتوح. تصدق بابتسامة، أو بكلمة طيبة، أو بمال قليل، أو بمساعدة محتاج. قال النبي ﷺ: «اتقوا النار ولو بشق تمرة». فالصدقة الصغيرة مع الإخلاص قد تكون عظيمة عند الله."
+        },
+        {
+          "t": "p",
+          "x": "والصدقة لا تنقص المال، بل تباركه. وقد وعد الله المنفقين بالخلف، وضرب لهم مثلاً بحبة تنبت سبع سنابل في كل سنبلة مئة حبة. فأخرج ما تستطيع بلا خوف، وثِق بأن الله يعوضك خيراً."
+        },
+        {
+          "t": "h2",
+          "x": "أثر الزكاة في قلبك"
+        },
+        {
+          "t": "p",
+          "x": "حين تخرج الزكاة تشعر أنك لست عبداً للمال، بل مالكه بيدك تؤدي حق الله فيه. وهذا يحررك من الخوف على الرزق، ويجعلك أكثر كرماً وطمأنينة. فالمعطي أسعد من الآخذ عندما يكون العطاء لله."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الفقير الذي تأخذ منه الزكاة ليس عدواً لك، بل أخ لك في الدين والإنسانية. فعامله بالاحترام، ولا تُذله بالمنّة، فإن الله يقبل الصدقة إذا خرجت من قلب سليم."
+        },
+        {
+          "t": "p",
+          "x": "واستحضر أن الزكاة ليست منّة على الفقير، بل حق أوجبه الله له. ومن أدّاها بقلب راضٍ بارك الله في ماله، وطهر قلبه، وجعل مجتمعه أقرب إلى الرحمة والعدل."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El zakat, en la lengua, significa crecimiento y pureza. En la ley es una cantidad obligatoria del dinero que el musulmán entrega cuando su riqueza alcanza el mínimo y pasa un año, y se da a sus destinatarios. En el dinero, el oro y la plata es un cuarenta, es decir, el 2,5 %."
+        },
+        {
+          "t": "p",
+          "x": "No todos los bienes tienen zakat ni todos los musulmanes lo deben. Quien no posee el mínimo o su dinero no supera sus necesidades básicas no debe zakat. El zakat se debe en bienes determinados como el dinero, los bienes de comercio, el ganado y los cultivos, y cada tipo tiene su cálculo."
+        },
+        {
+          "t": "q",
+          "x": "Y sed constantes en la oración y pagad el impuesto de purificación; pues, todo el bien que hagáis como adelanto para vosotros mismos, lo encontraréis junto a Dios: ciertamente, Dios ve todo lo que hacéis.",
+          "ref": "Corán 2:110"
+        },
+        {
+          "t": "p",
+          "x": "En la aleya Alá nos ordena establecer la oración y entregar el zakat, y nos tranquiliza: el bien que adelantamos lo encontramos ante Alá. El dinero que das en zakat no se pierde, sino que está guardado ante Alá y multiplicado; al mismo tiempo purifica tu corazón de la tacañería y del apego a este mundo."
+        },
+        {
+          "t": "h2",
+          "x": "¿Cómo das el zakat?"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Averigua si tu dinero alcanza el mínimo y pregunta a alguien de confianza y conocimiento si no lo sabes.",
+            "Calcula la cantidad debida; en el dinero es el 2,5 % del dinero que cumplió el año.",
+            "Entrégalo con la intención de zakat, no de limosna ni de impuesto.",
+            "Dalo a quienes lo merecen: los pobres, los necesitados y las demás categorías.",
+            "Puedes encargar a alguien de confianza que lo entregue, pero la intención y el conocimiento siguen siendo tu responsabilidad."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "El zakat tiene un gran efecto en la sociedad: alivia la pobreza, fortalece la fraternidad, reduce la envidia, activa la economía y recuerda al rico que su dinero es un depósito de Alá. También educa el alma en la generosidad, porque el ser humano por naturaleza ama el dinero y teme perderlo."
+        },
+        {
+          "t": "p",
+          "x": "Si eres nuevo en el islam y no posees el mínimo, no debes zakat ahora y no te sientas culpable. Pero puedes dar limosnas voluntarias según puedas; Alá no impone a nadie más de lo que puede, y una limosna pequeña con sinceridad es inmensa ante Alá."
+        },
+        {
+          "t": "h2",
+          "x": "El zakat no es un impuesto"
+        },
+        {
+          "t": "p",
+          "x": "Puede que el musulmán venga de un país donde los impuestos se imponen sin su consentimiento y crea que el zakat es igual. La diferencia es grande: el zakat es una adoración que se entrega con la intención de acercarse a Alá, su cantidad es fija, sus destinatarios están determinados y no va al tesoro de un Estado, sino a pobres concretos. Es un derecho del pobre, no una ganancia del Estado."
+        },
+        {
+          "t": "p",
+          "x": "El zakat no es un castigo para el rico, sino una purificación. Alá bendice el dinero del que da zakat, y el corazón que lo entrega se purifica de la tacañería. Por eso el rico que da zakat está más cerca de la misericordia, y el pobre que lo recibe está más cerca de suplicar por él."
+        },
+        {
+          "t": "p",
+          "x": "Si tu dinero está en el banco, en acciones o en comercio, cada tipo tiene su cálculo y quizá necesites preguntar a un especialista. No descuides la pregunta ni des una estimación al azar. Alá no te impone más de lo que puedes, pero quiere que seas sincero al conocer el derecho de los pobres."
+        },
+        {
+          "t": "h2",
+          "x": "La limosna voluntaria"
+        },
+        {
+          "t": "p",
+          "x": "Si aún no te corresponde el zakat, la puerta de la limosna está abierta. Da una sonrisa, una palabra amable, un poco de dinero o ayuda a un necesitado. Dijo el Profeta ﷺ: «Protegeos del Fuego aunque sea con medio dátil». Una limosna pequeña con sinceridad puede ser inmensa ante Alá."
+        },
+        {
+          "t": "p",
+          "x": "La limosna no disminuye el dinero, sino que lo bendice. Alá prometió recompensa a los que gastan y les puso el ejemplo de un grano que produce siete espigas, en cada una cien granos. Da lo que puedas sin miedo y confía en que Alá te compensará con bien."
+        },
+        {
+          "t": "h2",
+          "x": "Efecto del zakat en tu corazón"
+        },
+        {
+          "t": "p",
+          "x": "Cuando entregas el zakat sientes que no eres esclavo del dinero, sino su dueño, y que cumples el derecho de Alá sobre él. Esto te libera del miedo a la pobreza y te hace más generoso y tranquilo. El que da es más feliz que el que recibe cuando da por Alá."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que el pobre que recibe tu zakat no es tu enemigo, sino tu hermano en la religión y en la humanidad. Trátalo con respeto y no lo humilles con tu favor, pues Alá acepta la limosna cuando sale de un corazón sano."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que el zakat no es un favor al pobre, sino un derecho que Alá le otorgó. Quien lo entrega con el corazón contento, Alá bendice su dinero, purifica su corazón y hace su sociedad más cercana a la misericordia y la justicia."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الزكاة حق للفقراء في المال، تجب عند بلوغ النصاب وحولان الحول، ومقدارها 2.5% في النقود. تطهر المال والنفس وتبني التكافل. ومن لا يملك النصاب لا زكاة عليه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El zakat es un derecho de los pobres sobre el dinero; se debe al alcanzar el mínimo y pasar un año, y en el dinero es el 2,5 %. Purifica el dinero y el alma y construye la solidaridad. Quien no posee el mínimo no debe zakat."
+        }
+      ]
+    }
+  }
+}
