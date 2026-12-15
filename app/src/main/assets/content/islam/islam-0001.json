@@ -27,23 +27,207 @@
       "ar": [
         {
           "t": "p",
-          "x": "الإسلام رسالة لجميع البشر، لا تختص بشعب أو لغة. ويظهر أثره في العبادة والصدق والعدل والرحمة."
+          "x": "الإسلام في اللغة: الاستسلام والانقياد وترك المقاومة. وفي الشرع: الاستسلام لله تعالى بالتوحيد، والانقياد له بالطاعة، والبراءة من الشرك وأهله. فهو ليس مجرد اسم أو انتماء، بل عقيدة وقول وعمل."
+        },
+        {
+          "t": "h2",
+          "x": "الإسلام دين الأنبياء جميعًا"
+        },
+        {
+          "t": "p",
+          "x": "الإسلام هو الدين الذي دعا إليه كل الأنبياء والمرسلين: نوح وإبراهيم وموسى وعيسى عليهم السلام، وكلهم دعوا أقوامهم إلى عبادة الله وحده وترك عبادة ما سواه. قال الله تعالى:"
         },
         {
           "t": "q",
-          "x": "إِنَّ الدِّينَ عِندَ اللَّهِ الْإِسْلَامُ",
-          "ref": "آل عمران 19"
+          "x": "إِنَّ الدِّينَ عِندَ اللَّهِ الْإِسْلَامُ",
+          "ref": "آل عمران: 19"
+        },
+        {
+          "t": "p",
+          "x": "وقد أكمل الله هذا الدين وأتم به النعمة على عباده، فقال سبحانه:"
+        },
+        {
+          "t": "q",
+          "x": "الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الْإِسْلَامَ دِينًا",
+          "ref": "المائدة: 3"
+        },
+        {
+          "t": "h2",
+          "x": "الإسلام رسالة لجميع البشر"
+        },
+        {
+          "t": "p",
+          "x": "الإسلام لا يختص بشعب ولا بلغة ولا بزمن؛ فهو رسالة عامة للناس كافة، بعث الله بها نبيه محمدًا ﷺ رحمة للعالمين."
+        },
+        {
+          "t": "q",
+          "x": "وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ",
+          "ref": "الأنبياء: 107"
+        },
+        {
+          "t": "h2",
+          "x": "أركان الإسلام الخمسة"
+        },
+        {
+          "t": "p",
+          "x": "يقوم الإسلام على خمسة أركان عملية، لا يصح بناؤه إلا عليها:"
+        },
+        {
+          "t": "list",
+          "items": [
+            "الشهادتان: شهادة أن لا إله إلا الله وأن محمدًا رسول الله.",
+            "إقامة الصلاة المفروضة خمس مرات في اليوم.",
+            "إيتاء الزكاة لمن وجبت عليه.",
+            "صوم شهر رمضان.",
+            "حج بيت الله الحرام لمن استطاع إليه سبيلًا."
+          ]
+        },
+        {
+          "t": "h",
+          "x": "بُنِيَ الإسلامُ على خمسٍ: شهادةِ أن لا إله إلا الله وأن محمدًا رسولُ الله، وإقامِ الصلاةِ، وإيتاءِ الزكاةِ، وحَجِّ البيتِ، وصومِ رمضانَ.",
+          "ref": "صحيح البخاري: 8، صحيح مسلم: 16"
+        },
+        {
+          "t": "h2",
+          "x": "الإسلام منهج حياة شامل"
+        },
+        {
+          "t": "p",
+          "x": "الإسلام لا يقتصر على العبادات الفردية، بل ينظم حياة الإنسان كلها: العقيدة والعبادة والأخلاق والمعاملات والاقتصاد والأسرة والعلاقات الاجتماعية. ويظهر أثره في العبادة والصدق والعدل والرحمة والأمانة."
+        },
+        {
+          "t": "h2",
+          "x": "الإسلام والإيمان والإحسان"
+        },
+        {
+          "t": "p",
+          "x": "بيّن النبي ﷺ أن الدين درجات: الإسلام، ثم الإيمان، ثم الإحسان. فالإسلام ظاهر الأعمال، والإيمان تصديق القلب، والإحسان إتقان العمل ومراقبة الله."
+        },
+        {
+          "t": "h",
+          "x": "الإسلامُ أن تعبدَ اللهَ ولا تشركَ به شيئًا، وتقيمَ الصلاةَ المكتوبةَ، وتؤدِّيَ الزكاةَ المفروضةَ، وتصومَ رمضانَ، وتحجَّ البيتَ إن استطعتَ إليه سبيلًا...",
+          "ref": "صحيح مسلم: 8"
+        },
+        {
+          "t": "h2",
+          "x": "خصائص الإسلام"
+        },
+        {
+          "t": "list",
+          "items": [
+            "رباني المصدر: عقيدته وتشريعه من عند الله.",
+            "شامل: يغطي حياة الإنسان كلها.",
+            "وسط: بين الإفراط والتفريط.",
+            "سمح: يقوم على اليسر ورفع الحرج.",
+            "عالمي: لكل الناس في كل زمان ومكان."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "بهذا يتبين أن الإسلام عبادة الله وحده واتباع هدايته، وأنه دين عظيم جاء لسعادة الإنسان في الدنيا والآخرة."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "El islam es un mensaje para toda la humanidad, sin distinción de pueblo o idioma. Se refleja en la adoración, la sinceridad, la justicia y la misericordia."
+          "x": "El islam significa, en la lengua, someterse y abandonar toda resistencia. En la religión significa: someterse a Alá reconociendo Su unicidad, obedecerle y apartarse del politeísmo y de sus gentes. No es un simple nombre ni una pertenencia, sino creencia, palabra y obra."
+        },
+        {
+          "t": "h2",
+          "x": "El islam, religión de todos los profetas"
+        },
+        {
+          "t": "p",
+          "x": "El islam es la religión a la que llamaron todos los profetas y mensajeros: Noé, Abraham, Moisés y Jesús, que la paz sea con ellos. Todos invitaron a sus pueblos a adorar solo a Alá y a abandonar la adoración de otros fuera de Él. Dice Alá:"
         },
         {
           "t": "q",
           "x": "La religión ante Alá es el islam.",
           "ref": "Corán 3:19"
+        },
+        {
+          "t": "p",
+          "x": "Alá completó esta religión y perfeccionó con ella Su gracia sobre Sus siervos, cuando dijo:"
+        },
+        {
+          "t": "q",
+          "x": "Hoy he completado para vosotros vuestra religión, he perfeccionado Mi gracia sobre vosotros y he elegido para vosotros el islam como religión.",
+          "ref": "Corán 5:3"
+        },
+        {
+          "t": "h2",
+          "x": "El islam, mensaje para toda la humanidad"
+        },
+        {
+          "t": "p",
+          "x": "El islam no está limitado a un pueblo, a una lengua ni a una época; es un mensaje universal para todos los seres humanos. Alá envió con él a Su profeta Muhammad ﷺ como misericordia para los mundos."
+        },
+        {
+          "t": "q",
+          "x": "Y no te hemos enviado sino como misericordia para los mundos.",
+          "ref": "Corán 21:107"
+        },
+        {
+          "t": "h2",
+          "x": "Los cinco pilares del islam"
+        },
+        {
+          "t": "p",
+          "x": "El islam se apoya en cinco pilares prácticos, sin los cuales no se levanta:"
+        },
+        {
+          "t": "list",
+          "items": [
+            "La profesión de fe: atestiguar que no hay divinidad sino Alá y que Muhammad es el mensajero de Alá.",
+            "Establecer las cinco oraciones obligatorias.",
+            "Entregar el zakat a quien le corresponde.",
+            "Ayunar el mes de Ramadán.",
+            "Peregrinar a la Casa de Alá quien tenga posibilidad."
+          ]
+        },
+        {
+          "t": "h",
+          "x": "El islam se ha edificado sobre cinco: el testimonio de que no hay divinidad sino Alá y que Muhammad es el mensajero de Alá, establecer la oración, entregar el zakat, peregrinar a la Casa y ayunar Ramadán.",
+          "ref": "Sahih al-Bujari: 8, Sahih Muslim: 16"
+        },
+        {
+          "t": "h2",
+          "x": "El islam, un modo de vida completo"
+        },
+        {
+          "t": "p",
+          "x": "El islam no se limita a los actos de adoración individuales, sino que ordena toda la vida del ser humano: la creencia, la adoración, la moral, las relaciones, la economía, la familia y la convivencia. Su efecto se refleja en la adoración, la sinceridad, la justicia, la misericordia y la honestidad."
+        },
+        {
+          "t": "h2",
+          "x": "Islam, imán e ihsan"
+        },
+        {
+          "t": "p",
+          "x": "El Profeta ﷺ explicó que la religión tiene grados: el islam, luego el imán, luego el ihsan. El islam abarca las obras externas, el imán es la afirmación del corazón, y el ihsan es hacer las cosas con excelencia, sabiendo que Alá nos ve."
+        },
+        {
+          "t": "h",
+          "x": "El islam consiste en que adores a Alá sin asociarle nada, establezcas la oración prescrita, entregues el zakat, ayunes Ramadán y peregrines a la Casa si tienes posibilidad...",
+          "ref": "Sahih Muslim: 8"
+        },
+        {
+          "t": "h2",
+          "x": "Características del islam"
+        },
+        {
+          "t": "list",
+          "items": [
+            "De origen divino: su creencia y su legislación proceden de Alá.",
+            "Integral: abarca toda la vida humana.",
+            "Moderado: entre el exceso y la negligencia.",
+            "Tolerante: se basa en la facilidad y en evitar la dificultad.",
+            "Universal: para todas las personas, en todo tiempo y lugar."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Así se comprende que el islam consiste en adorar solo a Alá y seguir Su guía, y que es una religión inmensa que busca la felicidad del ser humano en este mundo y en el último."
         }
       ]
     },
