@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0079",
+  "windowId": "women",
+  "number": 79,
+  "status": "published",
+  "titles": {
+    "ar": "الاقتصاد المنزلي وترشيد نفقات المرأة",
+    "es": "La economía del hogar y la moderación de los gastos de la mujer"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس إدارة المرأة لنفقات البيت بوعي، مع حفظ حقها في مالها وحق الأسرة في التدبير. الاقتصاد ليس بخلًا، بل شراء مناسب، وحفظ للطعام، وتجنب للدين، وتعاون واضح بين من يشاركون في النفقة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata cómo la mujer administra los gastos del hogar con conciencia, protegiendo su derecho al dinero y el derecho de la familia a la buena gestión. Economizar no es avaricia: es comprar adecuadamente, conservar comida, evitar deudas y cooperar con quienes pagan."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلْمُبَذِّرِينَ كَانُوٓا۟ إِخْوَٰنَ ٱلشَّيَٰطِينِ ۖ وَكَانَ ٱلشَّيْطَٰنُ لِرَبِّهِۦ كَفُورًۭا",
+          "ref": "الإسراء: 27"
+        },
+        {
+          "t": "p",
+          "x": "قال الله تعالى: «وَلَا تَجْعَلْ يَدَكَ مَغْلُولَةً إِلَى عُنُقِكَ وَلَا تَبْسُطْهَا كُلَّ الْبَسْطِ»، فتتجنب المرأة البخل والإسراف. تضع ميزانية للضروريات والادخار والصدقة، وتراجعها عند تغير الدخل."
+        },
+        {
+          "t": "p",
+          "x": "وتقارن الأسعار والجودة، ولا تشتري لمجرد إعلان أو ضغط صديقة. تصلح ما يمكن إصلاحه، وتستعمل الباقي، وتشتري طعامًا يناسب عدد الأسرة حتى لا يفسد."
+        },
+        {
+          "t": "p",
+          "x": "وتفرق بين المال الخاص والمال المشترك، وتكتب القروض والهدايا والالتزامات. لا تأخذ من مال الزوج بلا رضاه، ولا يأخذ الزوج مالها بلا رضاها، والتعاون يكون باتفاق لا بالاستغلال."
+        },
+        {
+          "t": "p",
+          "x": "وتنظم المرأة وقتها ومسؤولياتها فتبدأ بالواجب، ولا تجعل عملًا مستحبًا سببًا لإهمال طفل أو علاج أو حق مالي."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الخصوصية فلا تنشر اسمًا أو صورة أو سؤالًا بغير إذن. الستر يحمي الأسرة، والعمل الصالح لا يحتاج إلى جمهور."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل أهل الخبرة عند الالتباس ولا تعتمد على رسالة مجهولة. الاعتراف بعدم العلم أمانة والسؤال الواضح يمنع الضرر."
+        },
+        {
+          "t": "p",
+          "x": "وتراعي الصحة والقدرة وحاجة الأسرة، فإذا ظهر ضرر أوقفت العمل أو غيرت طريقته. حفظ النفس مقدم على المستحب."
+        },
+        {
+          "t": "p",
+          "x": "وتكتب ما اتفق عليه في المال أو الرعاية وتحفظ نسخة آمنة. التوثيق يمنع النسيان والنزاع ولا يعني اتهام الأقارب."
+        },
+        {
+          "t": "p",
+          "x": "وتتعاون مع النساء وتدرب من بعدها، فلا يبقى الخير متعلقًا بشخص واحد. الفريق يستمر عند المرض والسفر."
+        },
+        {
+          "t": "p",
+          "x": "وتراجع نيتها، فإن أحبت المدح استغفرت وخففت الظهور. المقصود رضا الله ونفع الناس لا إثبات التفوق."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أبناءها بالفعل قبل الكلام، وتشرح سبب الصدق والرحمة. العادة الطيبة تنمو بالتكرار والرفق."
+        },
+        {
+          "t": "p",
+          "x": "وتسجل النتيجة بعد مدة وتسأل هل تحقق المقصود وهل ظهر ضرر جديد. إن احتاجت إلى تغيير الخطة فعلت بهدوء."
+        },
+        {
+          "t": "p",
+          "x": "وتحمي من تخدمه من الإحراج فلا تجعل قصته وسيلة لجمع المتابعين أو المال. الإعلان عند الحاجة يكون منظمًا."
+        },
+        {
+          "t": "p",
+          "x": "وتستريح عند التعب وتطلب المساعدة، فاستمرار الخير يحتاج إلى صحة وتوازن. طلب العون حسن تدبير."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر من تعاون معها وتنسب النجاح إلى الفريق، وتترك أثرًا نافعًا بعد غيابها. الاستمرار أصدق من الاندفاع."
+        },
+        {
+          "t": "p",
+          "x": "وتراعي اختلاف الأحوال فلا تفرض حلًا واحدًا. تسأل عن اللغة والصحة والمال والوقت وتختار الأيسر."
+        },
+        {
+          "t": "p",
+          "x": "وتراجع خطتها عند تغير الظروف، وتعدل الوسيلة لا الغاية. العمل النافع مرن، والعدل أهم من الصورة."
+        },
+        {
+          "t": "p",
+          "x": "وتختم بالدعاء والشكر وتبدأ من جديد إن قصرت. النفع المتواضع المستمر خير من حماس قصير."
+        },
+        {
+          "t": "p",
+          "x": "وتقدم النصيحة بلطف وتترك لصاحبة الشأن حق السؤال والاختيار. المساعدة التي تسلب القرار قد تبدو رحمة لكنها تترك جرحًا."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ اللسان من الغيبة والتشهير، فلا تنقل خلافًا خاصًا إلى مجلس عام. إذا احتاج الأمر جهة مختصة أبلغتها بالقدر الضروري."
+        },
+        {
+          "t": "p",
+          "x": "وتتعلم من أهل الخبرة وتشارك ما أتقنته دون ادعاء معرفة كل شيء. قول لا أعلم يحميها ويحمي الناس."
+        },
+        {
+          "t": "p",
+          "x": "وتحمد الله على فرصة النفع ولا تحتقر العمل الصغير أو الخفي. كلمة طيبة أو حفظ سر قد يكون سببًا في خير طويل."
+        },
+        {
+          "t": "p",
+          "x": "وتستعين بجدول واضح فتمنع تداخل الواجبات وضياع المواعيد. إذا وقع طارئ أعادت ترتيب الأولويات دون لوم."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الوثائق والأموال في مكان آمن، وتخبر من يلزم بما يحتاج إلى معرفته فقط. الوضوح يحمي الحقوق."
+        },
+        {
+          "t": "p",
+          "x": "وتراقب أثر العمل على قلبها وأسرتها، فإن ظهر إرهاق أو خصومة طلبت المساندة وخففت العبء. الاستمرار يحتاج توازنًا."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر صاحبة الحق أو من أعانها، ولا تجعل المعروف دينًا يطالب به الناس. العطاء الكريم يترك للمحتاج كرامته."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو بالهداية والصلاح وتترك ما لا تستطيع إلى الله. إذا قصرت أصلحت، وإذا نجحت تواضعت."
+        },
+        {
+          "t": "p",
+          "x": "وتكتب المرأة ما اتفقت عليه وتحفظ نسخة آمنة، فالتوثيق يمنع النسيان والنزاع ولا يعني اتهام الأقارب."
+        },
+        {
+          "t": "p",
+          "x": "وتراعي المرأة اختلاف الناس فلا تفرض طريقة واحدة، وتسأل عن القدرة واللغة والصحة والوقت، ثم تختار وسيلة تحفظ الكرامة وتحقق المقصود."
+        },
+        {
+          "t": "p",
+          "x": "وإذا احتاج الأمر مالًا فصلت المال المخصص عن مالها، وسجلت الداخل والخارج، وقدمت بيانًا مفهومًا لمن له حق المعرفة. لا تأخذ المال العام بحجة التعب."
+        },
+        {
+          "t": "p",
+          "x": "وتراجع النتيجة بعد مدة وتسأل هل ظهر ضرر جديد. إن احتاجت إلى تغيير الخطة فعلت بهدوء، فالعدل أهم من المحافظة على صورة قديمة."
+        },
+        {
+          "t": "p",
+          "x": "وتحمي من تخدمه من الإحراج، فلا تجعل قصته وسيلة لجمع المتابعين أو المال. الإعلان عند الحاجة يكون منظمًا، والستر هو الأصل."
+        },
+        {
+          "t": "p",
+          "x": "وتستريح عند التعب وتطلب المساعدة، فاستمرار الخير يحتاج إلى صحة وتوازن. لا تحمل نفسها ما لا تطيق، وطلب العون حسن تدبير."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أبناءها بالفعل قبل الكلام، وتشرح سبب الصدق والرحمة، فتتحول الأعمال الصغيرة إلى عادة عائلية نافعة."
+        },
+        {
+          "t": "p",
+          "x": "وتحمد المرأة الله على فرصة الإصلاح، ولا تحتقر دورها إذا كان صغيرًا أو خفيًا. قد تكون الكلمة الطيبة أو حفظ السر أو ترتيب موعد سببًا في خير طويل. تختار ما يناسب حالها، وتستمر بلا منّ ولا انتظار لمكافأة، وإذا احتاجت إلى ترك مهمة أبلغت المسؤول وسلمت ما لديها وحفظت الوثائق والمال. بهذا يجتمع الإخلاص مع الحكمة، ويصبح العمل نافعًا للمرأة وأسرتها ومن حولها."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الله على القليل، وتترك التنافس الذي يرهق الأسرة ويهدر المال."
+        },
+        {
+          "t": "p",
+          "x": "بلا إسراف أو تقصير."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أبناءها قيمة المال، فلا تجعلهم يطلبون كل جديد، ولا تحرمهم ما يحتاجون إليه. تشرح الفرق بين الحاجة والرغبة، وتكافئ حسن الحفظ والمشاركة."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "Ciertamente, quienes derrochan son hermanos de los satanes --ya que Satán se ha mostrado en verdad muy ingrato con su Sustentador.",
+          "ref": "Corán 17:27"
+        },
+        {
+          "t": "p",
+          "x": "Allah dijo: «No cierres tu mano al cuello ni la extiendas completamente». La mujer evita avaricia y derroche. Establece un presupuesto para necesidades, ahorro y caridad y lo revisa cuando cambia el ingreso."
+        },
+        {
+          "t": "p",
+          "x": "Compara precios y calidad y no compra por un anuncio o presión de una amiga. Repara lo que puede reparar, reutiliza lo restante y compra comida según el número de la familia para que no se estropee."
+        },
+        {
+          "t": "p",
+          "x": "Distingue dinero privado de dinero común y escribe préstamos, regalos y compromisos. No toma dinero del esposo sin consentimiento ni él toma el suyo; la cooperación se basa en acuerdo, no explotación."
+        },
+        {
+          "t": "p",
+          "x": "Organiza tiempo y responsabilidades y comienza por lo obligatorio. No convierte una obra voluntaria en razón para descuidar hijo, tratamiento o derecho económico."
+        },
+        {
+          "t": "p",
+          "x": "Protege la privacidad y no publica nombre, imagen o pregunta sin permiso. El recato protege a la familia y la obra recta no necesita público."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta a especialistas cuando hay duda y no depende de un mensaje anónimo. Reconocer la ignorancia es fidelidad y preguntar evita daño."
+        },
+        {
+          "t": "p",
+          "x": "Considera salud, capacidad y necesidad familiar; si aparece daño, detiene la obra o cambia el método. Proteger la vida está antes que lo voluntario."
+        },
+        {
+          "t": "p",
+          "x": "Escribe lo acordado sobre dinero o cuidado y guarda una copia segura. Documentar evita olvidos y disputas y no significa acusar a los parientes."
+        },
+        {
+          "t": "p",
+          "x": "Coopera con otras mujeres y forma a quien viene después. El equipo continúa ante enfermedad y viaje."
+        },
+        {
+          "t": "p",
+          "x": "Revisa su intención; si desea elogio, pide perdón y reduce la exposición. El propósito es agradar a Alá y beneficiar, no demostrar superioridad."
+        },
+        {
+          "t": "p",
+          "x": "Educa a sus hijos con el ejemplo y explica la razón de sinceridad y misericordia. El buen hábito crece con repetición y suavidad."
+        },
+        {
+          "t": "p",
+          "x": "Registra el resultado y pregunta si se logró el propósito o apareció daño. Si necesita cambiar el plan, lo hace con calma."
+        },
+        {
+          "t": "p",
+          "x": "Protege de la vergüenza a quien sirve y no convierte su historia en medio de reunir seguidores o dinero. El anuncio necesario se organiza."
+        },
+        {
+          "t": "p",
+          "x": "Descansa cuando se cansa y pide apoyo. La continuidad del bien necesita salud y equilibrio; pedir ayuda es buena administración."
+        },
+        {
+          "t": "p",
+          "x": "Agradece a quienes cooperaron, atribuye el éxito al equipo y deja un efecto útil después de su ausencia. La constancia es mejor que un impulso breve."
+        },
+        {
+          "t": "p",
+          "x": "Considera las diferencias y no impone una solución única. Pregunta por idioma, salud, dinero y tiempo y elige lo más fácil."
+        },
+        {
+          "t": "p",
+          "x": "Revisa el plan cuando cambian las circunstancias y modifica el medio, no el propósito. La obra útil es flexible y la justicia importa más que la imagen."
+        },
+        {
+          "t": "p",
+          "x": "Termina con súplica y agradecimiento y vuelve a comenzar si falla. Un beneficio humilde y constante es mejor que un entusiasmo corto."
+        },
+        {
+          "t": "p",
+          "x": "Aconseja con suavidad y deja a la interesada el derecho de preguntar y elegir. Una ayuda que quita la decisión puede parecer misericordia, pero deja una herida."
+        },
+        {
+          "t": "p",
+          "x": "Protege la lengua de murmuración y difamación y no lleva una disputa privada a una reunión pública. Si hace falta una entidad, informa solo lo necesario."
+        },
+        {
+          "t": "p",
+          "x": "Aprende de especialistas y comparte lo que domina sin pretender saberlo todo. Decir «no sé» la protege y protege a la gente."
+        },
+        {
+          "t": "p",
+          "x": "Agradece a Alá la oportunidad de beneficiar y no desprecia la obra pequeña u oculta. Una palabra amable o guardar un secreto puede producir bien duradero."
+        },
+        {
+          "t": "p",
+          "x": "Se ayuda con un horario claro para evitar mezclar obligaciones y perder citas. Si aparece una urgencia, reordena prioridades sin reproche."
+        },
+        {
+          "t": "p",
+          "x": "Protege documentos y dinero en un lugar seguro e informa a cada persona solo de lo necesario. La claridad protege derechos."
+        },
+        {
+          "t": "p",
+          "x": "Observa el efecto de la obra en corazón y familia; si aparece agotamiento o disputa, pide apoyo y reduce la carga. Continuar necesita equilibrio."
+        },
+        {
+          "t": "p",
+          "x": "Agradece a la dueña del derecho o a quien la ayudó y no convierte el favor en deuda. Dar con generosidad deja dignidad a la necesitada."
+        },
+        {
+          "t": "p",
+          "x": "Suplica por guía y rectitud y deja a Alá lo que no puede. Si falla, repara; si triunfa, se humilla."
+        },
+        {
+          "t": "p",
+          "x": "Escribe lo acordado y guarda una copia segura; documentar evita olvidos y disputas y no significa acusar a los parientes."
+        },
+        {
+          "t": "p",
+          "x": "Considera las diferencias y no impone un método único. Pregunta por capacidad, idioma, salud y tiempo y elige lo que protege dignidad y logra el propósito."
+        },
+        {
+          "t": "p",
+          "x": "Si hace falta dinero, separa los fondos destinados de su dinero, registra entradas y salidas y presenta un informe a quien tiene derecho. No toma fondos comunes por cansancio."
+        },
+        {
+          "t": "p",
+          "x": "Revisa el resultado después de un tiempo y pregunta si apareció daño nuevo. Si necesita cambiar el plan lo hace con calma; la justicia importa más que conservar una imagen."
+        },
+        {
+          "t": "p",
+          "x": "Protege de la vergüenza a quien sirve y no convierte su historia en medio de reunir seguidores o dinero. El anuncio necesario se organiza; el recato es el principio."
+        },
+        {
+          "t": "p",
+          "x": "Descansa cuando se cansa y pide ayuda; la continuidad necesita salud y equilibrio. No se carga con lo que no puede y pedir apoyo es buena administración."
+        },
+        {
+          "t": "p",
+          "x": "Educa a sus hijos con el ejemplo y explica la razón de sinceridad y misericordia, convirtiendo pequeñas obras en una costumbre familiar beneficiosa."
+        },
+        {
+          "t": "p",
+          "x": "Agradece a Alá la oportunidad de reformar y no desprecia su papel si es pequeño u oculto. Una palabra amable, guardar un secreto u ordenar una cita puede producir un bien duradero. Elige lo adecuado a su situación y continúa sin reproche ni esperar recompensa; si necesita dejar una tarea, informa al responsable, entrega lo que tiene y protege documentos y dinero. Así se unen sinceridad y sabiduría."
+        },
+        {
+          "t": "p",
+          "x": "Agradece a Alá lo poco y abandona la competencia que agota a la familia y desperdicia dinero."
+        },
+        {
+          "t": "p",
+          "x": "Sin derroche ni descuido."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos el valor del dinero: no les permite pedir todo lo nuevo ni les niega lo necesario. Explica diferencia entre necesidad y deseo y recompensa cuidado y cooperación."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الاقتصاد المنزلي اعتدال وشفافية، لا بخل ولا إسراف. تضع المرأة ميزانية، تحفظ الطعام، تفرق الأموال، وتعلم أبناءها الفرق بين الحاجة والرغبة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La economía del hogar es moderación y transparencia, no avaricia ni derroche. La mujer hace presupuesto, conserva comida, separa dineros y enseña a sus hijos necesidad y deseo."
+        }
+      ]
+    }
+  }
+}

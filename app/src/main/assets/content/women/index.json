@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 75,
+  "count": 80,
   "lessons": [
     {
       "id": "women-0001",
@@ -676,6 +676,51 @@
       "titles": {
         "ar": "إدارة الديون والمال المشترك بين الزوجين",
         "es": "La administración de deudas y bienes compartidos entre esposos"
+      }
+    },
+    {
+      "id": "women-0076",
+      "number": 76,
+      "status": "published",
+      "titles": {
+        "ar": "آداب المرأة في السؤال وطلب الفتوى",
+        "es": "Los modales de la mujer al preguntar y pedir una fatwa"
+      }
+    },
+    {
+      "id": "women-0077",
+      "number": 77,
+      "status": "published",
+      "titles": {
+        "ar": "حفظ المرأة وقتها ونومها وصحتها",
+        "es": "La protección del tiempo, sueño y salud de la mujer"
+      }
+    },
+    {
+      "id": "women-0078",
+      "number": 78,
+      "status": "published",
+      "titles": {
+        "ar": "أدب المرأة عند الخلاف الفكري واحترام المخالف",
+        "es": "Los modales de la mujer en la diferencia intelectual y el respeto al diferente"
+      }
+    },
+    {
+      "id": "women-0079",
+      "number": 79,
+      "status": "published",
+      "titles": {
+        "ar": "الاقتصاد المنزلي وترشيد نفقات المرأة",
+        "es": "La economía del hogar y la moderación de los gastos de la mujer"
+      }
+    },
+    {
+      "id": "women-0080",
+      "number": 80,
+      "status": "published",
+      "titles": {
+        "ar": "التوازن بين عبادة المرأة وأسرتها ومسؤولياتها",
+        "es": "El equilibrio de la mujer entre adoración, familia y responsabilidades"
       }
     }
   ]
