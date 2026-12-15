@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 30,
+  "count": 35,
   "lessons": [
     {
       "id": "women-0001",
@@ -271,6 +271,51 @@
       "titles": {
         "ar": "وصية المرأة لأولادها وأقاربها وحدودها الشرعية",
         "es": "El testamento de la mujer a favor de sus hijos y parientes y sus límites legales"
+      }
+    },
+    {
+      "id": "women-0031",
+      "number": 31,
+      "status": "published",
+      "titles": {
+        "ar": "الاستحاضة: الفرق بينها وبين الحيض وأحكام الطهارة والصلاة",
+        "es": "La hemorragia irregular: su diferencia con la menstruación y las normas de pureza y oración"
+      }
+    },
+    {
+      "id": "women-0032",
+      "number": 32,
+      "status": "published",
+      "titles": {
+        "ar": "إمامة المرأة للنساء في الصلاة وضوابطها",
+        "es": "La dirección de la oración por una mujer para las mujeres y sus reglas"
+      }
+    },
+    {
+      "id": "women-0033",
+      "number": 33,
+      "status": "published",
+      "titles": {
+        "ar": "كفالة اللقيط وتربية مجهول النسب في الإسلام",
+        "es": "El cuidado del niño abandonado de origen desconocido y su crianza en el islam"
+      }
+    },
+    {
+      "id": "women-0034",
+      "number": 34,
+      "status": "published",
+      "titles": {
+        "ar": "مسؤولية المرأة في العقوبات وضمانات العدل في المحاكمة",
+        "es": "La responsabilidad de la mujer en las penas y las garantías de justicia en el juicio"
+      }
+    },
+    {
+      "id": "women-0035",
+      "number": 35,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة المرأة في السفر: القصر والجمع وأحكام الطهارة",
+        "es": "La oración de la mujer en el viaje: acortamiento, combinación y normas de pureza"
       }
     }
   ]
