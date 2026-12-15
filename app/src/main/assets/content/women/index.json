@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 40,
+  "count": 45,
   "lessons": [
     {
       "id": "women-0001",
@@ -361,6 +361,51 @@
       "titles": {
         "ar": "آداب صوت المرأة والغناء والرقص وحدود الترفيه الصوتي",
         "es": "Conductas de la voz de la mujer, el canto y la danza, y los límites del entretenimiento sonoro"
+      }
+    },
+    {
+      "id": "women-0041",
+      "number": 41,
+      "status": "published",
+      "titles": {
+        "ar": "زيارة المرأة المقابر وحضور الجنازات وآدابها",
+        "es": "Visita de las tumbas por la mujer y asistencia a los funerales y sus reglas"
+      }
+    },
+    {
+      "id": "women-0042",
+      "number": 42,
+      "status": "published",
+      "titles": {
+        "ar": "التعليم الجامعي للمرأة وضوابط الاختلاط الأكاديمي",
+        "es": "La educación universitaria de la mujer y las reglas de la mezcla académica"
+      }
+    },
+    {
+      "id": "women-0043",
+      "number": 43,
+      "status": "published",
+      "titles": {
+        "ar": "مشاركة المرأة في دعم الجيوش المشروعة بالتمريض والسقاية والخدمة",
+        "es": "Participación de la mujer en apoyar a los ejércitos legítimos con enfermería, agua y servicio"
+      }
+    },
+    {
+      "id": "women-0044",
+      "number": 44,
+      "status": "published",
+      "titles": {
+        "ar": "الطلاق السني والبدعي وطلاق الثلاث وأحكامه",
+        "es": "El repudio conforme a la suna y el contrario a ella y el triple repudio"
+      }
+    },
+    {
+      "id": "women-0045",
+      "number": 45,
+      "status": "published",
+      "titles": {
+        "ar": "قراءة المرأة الحائض القرآن ومس المصحف وحفظه",
+        "es": "Lectura del Corán por la mujer menstruante, tacto del mushaf y memorización"
       }
     }
   ]
