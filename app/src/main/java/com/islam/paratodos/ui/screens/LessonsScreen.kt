@@ -49,6 +49,7 @@ import com.islam.paratodos.content.LessonCatalog
 import com.islam.paratodos.ui.homeSections
 import com.islam.paratodos.ui.theme.currentIconPrimary
 import com.islam.paratodos.ui.theme.currentIconSecondary
+import com.islam.paratodos.ui.latinDigits
 
 /**
  * Pestaña «الدروس» / «Lecciones»: las quince ventanas educativas con su
@@ -171,7 +172,7 @@ private fun WindowRowCard(item: WindowRow, done: Int, onClick: () -> Unit) {
                 text = if (total == 0) {
                     stringResource(R.string.lessons_window_empty)
                 } else {
-                    stringResource(R.string.lessons_progress, done, total)
+                    stringResource(R.string.lessons_progress, done, total).latinDigits()
                 },
                 fontSize = 12.sp,
                 color = scheme.onBackground.copy(alpha = 0.65f),

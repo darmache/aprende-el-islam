@@ -48,6 +48,7 @@ import com.islam.paratodos.content.LessonCatalog
 import com.islam.paratodos.content.SavedLesson
 import com.islam.paratodos.ui.LessonStore
 import com.islam.paratodos.ui.theme.currentIconPrimary
+import com.islam.paratodos.ui.latinDigits
 
 /**
  * Pestaña «المفضلة» / «Favoritos»: las lecciones marcadas con el corazón.
@@ -122,7 +123,7 @@ fun FavoritesScreen(onOpenLesson: (sectionIndex: Int, lessonIndex: Int) -> Unit)
                 )
                 Spacer(modifier = Modifier.height(4.dp))
                 Text(
-                    text = stringResource(R.string.favorites_count, favorites.size),
+                    text = stringResource(R.string.favorites_count, favorites.size).latinDigits(),
                     fontSize = 13.sp,
                     color = scheme.onBackground.copy(alpha = 0.65f),
                 )
@@ -175,7 +176,7 @@ private fun FavoriteRow(item: SavedLesson, onClick: () -> Unit, onRemove: () -> 
             )
             Spacer(modifier = Modifier.height(3.dp))
             Text(
-                text = stringResource(R.string.favorite_lesson_number, item.number),
+                text = stringResource(R.string.favorite_lesson_number, item.number).latinDigits(),
                 fontSize = 12.sp,
                 color = scheme.onBackground.copy(alpha = 0.65f),
             )

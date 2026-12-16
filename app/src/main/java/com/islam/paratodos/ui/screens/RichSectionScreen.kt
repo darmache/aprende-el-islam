@@ -74,6 +74,7 @@ import com.islam.paratodos.ui.lessons.LessonTitle
 import com.islam.paratodos.ui.theme.Rose
 import com.islam.paratodos.ui.theme.currentIconPrimary
 import com.islam.paratodos.ui.theme.currentIconSecondary
+import com.islam.paratodos.ui.latinDigits
 
 /**
  * Listado de la sección «¿Qué es el Islam?» con las 150 lecciones
@@ -368,7 +369,7 @@ private fun RichProgressCard(
             )
             Spacer(modifier = Modifier.weight(1f))
             Text(
-                text = "${(progress * 100).toInt()}%",
+                text = "${(progress * 100).toInt()}%".latinDigits(),
                 fontWeight = FontWeight.Bold,
                 fontSize = 15.sp,
                 color = currentIconPrimary(),
@@ -386,14 +387,14 @@ private fun RichProgressCard(
         )
         Spacer(modifier = Modifier.height(8.dp))
         Text(
-            text = stringResource(R.string.lessons_progress, done, available),
+            text = stringResource(R.string.lessons_progress, done, available).latinDigits(),
             fontSize = 13.sp,
             color = scheme.onBackground.copy(alpha = 0.72f),
         )
         if (available > 0) {
             Spacer(modifier = Modifier.height(3.dp))
             Text(
-                text = stringResource(R.string.lessons_plan, available, ContentDefaults.MAX_LESSONS_PER_WINDOW),
+                text = stringResource(R.string.lessons_plan, available, ContentDefaults.MAX_LESSONS_PER_WINDOW).latinDigits(),
                 fontSize = 12.sp,
                 color = scheme.onBackground.copy(alpha = 0.60f),
             )
