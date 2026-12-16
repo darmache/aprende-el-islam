@@ -5,8 +5,8 @@
   "number": 100,
   "status": "published",
   "titles": {
-    "ar": "دعاء السجود وأدعية أخرى",
-    "es": "Súplica en la postración y otras súplicas"
+    "ar": "دعاء قرآني: القَصَصِ 47 وأدعية أخرى",
+    "es": "Súplica coránica (28:47) y otras súplicas"
   },
   "parts": {
     "lesson": {
@@ -34,9 +34,9 @@
           "x": "الدعاء الأول"
         },
         {
-          "t": "h",
-          "x": "سبحان ربي الأعلى . فكان سجوده قريبا من قيامه . قال وفي حديث جرير من الزيادة فقال سمع الله لمن حمده ربنا لك الحمد",
-          "ref": "صحيح مسلم: 1814"
+          "t": "q",
+          "x": "وَلَوْلَآ أَن تُصِيبَهُم مُّصِيبَةٌۢ بِمَا قَدَّمَتْ أَيْدِيهِمْ فَيَقُولُوا۟ رَبَّنَا لَوْلَآ أَرْسَلْتَ إِلَيْنَا رَسُولًۭا فَنَتَّبِعَ ءَايَٰتِكَ وَنَكُونَ مِنَ ٱلْمُؤْمِنِينَ",
+          "ref": "القَصَصِ: 47"
         },
         {
           "t": "p",
@@ -52,8 +52,8 @@
         },
         {
           "t": "q",
-          "x": "وَإِذْ يَرْفَعُ إِبْرَٰهِۦمُ ٱلْقَوَاعِدَ مِنَ ٱلْبَيْتِ وَإِسْمَٰعِيلُ رَبَّنَا تَقَبَّلْ مِنَّآ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
-          "ref": "البَقَرَةِ: 127"
+          "x": "وَإِذَا يُتْلَىٰ عَلَيْهِمْ قَالُوٓا۟ ءَامَنَّا بِهِۦٓ إِنَّهُ ٱلْحَقُّ مِن رَّبِّنَآ إِنَّا كُنَّا مِن قَبْلِهِۦ مُسْلِمِينَ",
+          "ref": "القَصَصِ: 53"
         },
         {
           "t": "p",
@@ -69,8 +69,8 @@
         },
         {
           "t": "q",
-          "x": "رَبَّنَا وَٱجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةًۭ مُّسْلِمَةًۭ لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَآ ۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
-          "ref": "البَقَرَةِ: 128"
+          "x": "قَالَ ٱلَّذِينَ حَقَّ عَلَيْهِمُ ٱلْقَوْلُ رَبَّنَا هَٰٓؤُلَآءِ ٱلَّذِينَ أَغْوَيْنَآ أَغْوَيْنَٰهُمْ كَمَا غَوَيْنَا ۖ تَبَرَّأْنَآ إِلَيْكَ ۖ مَا كَانُوٓا۟ إِيَّانَا يَعْبُدُونَ",
+          "ref": "القَصَصِ: 63"
         },
         {
           "t": "p",
@@ -86,8 +86,8 @@
         },
         {
           "t": "q",
-          "x": "رَبَّنَا وَٱبْعَثْ فِيهِمْ رَسُولًۭا مِّنْهُمْ يَتْلُوا۟ عَلَيْهِمْ ءَايَٰتِكَ وَيُعَلِّمُهُمُ ٱلْكِتَٰبَ وَٱلْحِكْمَةَ وَيُزَكِّيهِمْ ۚ إِنَّكَ أَنتَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
-          "ref": "البَقَرَةِ: 129"
+          "x": "وَلَقَدْ ضَرَبْنَا لِلنَّاسِ فِى هَٰذَا ٱلْقُرْءَانِ مِن كُلِّ مَثَلٍۢ ۚ وَلَئِن جِئْتَهُم بِـَٔايَةٍۢ لَّيَقُولَنَّ ٱلَّذِينَ كَفَرُوٓا۟ إِنْ أَنتُمْ إِلَّا مُبْطِلُونَ",
+          "ref": "الرُّومِ: 58"
         },
         {
           "t": "p",
@@ -103,8 +103,8 @@
         },
         {
           "t": "q",
-          "x": "قُلْ أَتُحَآجُّونَنَا فِى ٱللَّهِ وَهُوَ رَبُّنَا وَرَبُّكُمْ وَلَنَآ أَعْمَٰلُنَا وَلَكُمْ أَعْمَٰلُكُمْ وَنَحْنُ لَهُۥ مُخْلِصُونَ",
-          "ref": "البَقَرَةِ: 139"
+          "x": "وَلَوْ تَرَىٰٓ إِذِ ٱلْمُجْرِمُونَ نَاكِسُوا۟ رُءُوسِهِمْ عِندَ رَبِّهِمْ رَبَّنَآ أَبْصَرْنَا وَسَمِعْنَا فَٱرْجِعْنَا نَعْمَلْ صَٰلِحًا إِنَّا مُوقِنُونَ",
+          "ref": "السَّجۡدَةِ: 12"
         },
         {
           "t": "p",
@@ -125,13 +125,13 @@
           "x": "Súplica primera"
         },
         {
-          "t": "h",
-          "x": "Gloria a mi Señor el Altísimo.",
-          "ref": "Sahih Muslim: 1814"
+          "t": "q",
+          "x": "y [te hemos enviado] no fueran a decir [en el Día del Juicio], cuando les sobrevenga la desgracia como consecuencia de lo que han obrado sus manos: \"¡Oh Sustentador nuestro, si tan sólo nos hubieras mandado un enviado, hubiéramos seguido Tus mensajes, y hubiéramos sido de los creyentes!\"",
+          "ref": "Corán 28:47"
         },
         {
           "t": "p",
-          "x": "Pronunciación árabe: subhana rabbiya al-a'la"
+          "x": "Pronunciación árabe: walaula an tusibahum mmusibaun bima qaddamat aidihim fayaqulua rabbana laula arsalta ilaina rasulana fanattabi'a 'ayatika wanakuna mina lmu'minina"
         },
         {
           "t": "p",
@@ -143,12 +143,12 @@
         },
         {
           "t": "q",
-          "x": "Y cuando Abraham e Ismail levantaban los cimientos del Templo, [imploraron]: “¡Oh Sustentador nuestro! ¡Acéptanos esto: pues, ciertamente, sólo Tú eres quien todo lo oye, quien todo lo sabe!",
-          "ref": "Corán 2:127"
+          "x": "y cuando les es transmitida [con claridad, no pueden menos que] declarar: \"¡Creemos en ella, pues, ciertamente, es la verdad venida de nuestro Sustentador --y, en verdad, ya antes de esto estábamos sometidos a Él!\"",
+          "ref": "Corán 28:53"
         },
         {
           "t": "p",
-          "x": "Pronunciación árabe: waid yarfa'u ibrahimu lqawa'ida mina lbaiti waisma'ilu rabbana taqabbal minna innaka anta lssami'u l'alimu"
+          "x": "Pronunciación árabe: waida yutla 'alaihim qalua 'amanna bihi innahu lhaqqu min rrabbina inna kunna min qablihi muslimina"
         },
         {
           "t": "p",
@@ -160,12 +160,12 @@
         },
         {
           "t": "q",
-          "x": "“¡Oh Sustentador nuestro! ¡Haz que estemos sometidos a Ti, haz de nuestra descendencia una comunidad sometida a Ti, muéstranos nuestros ritos de adoración y acepta nuestro arrepentimiento: pues, ciertamente, sólo Tú eres el Aceptador de Arrepentimiento, el Dispensador de Gracia!",
-          "ref": "Corán 2:128"
+          "x": "[entonces] aquellos contra los cuales aparecerá confirmada la palabra [verídica] exclamarán: \"¡Oh Sustentador nuestro! ¡Esos a los que tan gravemente hicimos errar, les hicimos errar sólo porque nosotros mismos estábamos en el error. Renegamos [ahora] de ellos ante Ti: no era a nosotros a quienes adoraban!\"",
+          "ref": "Corán 28:63"
         },
         {
           "t": "p",
-          "x": "Pronunciación árabe: rabbana way'alna muslimaini laka wamin durriiatina aummaan mmuslimaan llaka waarina manasikana watub 'alaina innaka anta lttauabu lrrahimu"
+          "x": "Pronunciación árabe: qala lladina haqqa 'alaihimu lqaulu rabbana ha'ula'i lladina agwaina agwainahum kama gawaina tabarrana ilaika ma kanua iiana ya'buduna"
         },
         {
           "t": "p",
@@ -177,12 +177,12 @@
         },
         {
           "t": "q",
-          "x": "“¡Oh Sustentador nuestro! ¡Suscita en nuestra descendencia a un profeta de entre ellos, que les transmita Tus mensajes, les imparta la revelación y la sabiduría, y les haga crecer en pureza: pues, ciertamente, solo Tú eres todopoderoso, sabio!”",
-          "ref": "Corán 2:129"
+          "x": "Y, EN VERDAD, hemos planteado a los hombres toda clase de parábolas en este Qur'án. Pero así es: si les presentas un mensaje [como este], los que están empeñados en negar la verdad seguro que dicen: \"¡No sois más que unos falsarios!\"",
+          "ref": "Corán 30:58"
         },
         {
           "t": "p",
-          "x": "Pronunciación árabe: rabbana wab'az fihim rasulana mminhum yatlua 'alaihim 'ayatika wayu'allimuhumu lkitaba walhikmaa wayuzakkihim innaka anta l'azizu lhakimu"
+          "x": "Pronunciación árabe: walaqad darabna lilnnasi fia hada lqur'ani min kulli mazalin wala'in yi'tahum biayain llayaqulanna lladina kafarua in antum illa mubtiluna"
         },
         {
           "t": "p",
@@ -194,12 +194,12 @@
         },
         {
           "t": "q",
-          "x": "Di [a los judíos y a los cristianos]: \"¿Vais a discutir con nosotros sobre Dios? Él es nuestro Sustentador y también vuestro Sustentador --nuestro será el fruto de nuestras acciones y vuestro el fruto de las vuestras; y a Él nos consagramos por entero.",
-          "ref": "Corán 2:139"
+          "x": "Si tan sólo pudierais ver [cómo será el Día del Juicio], cuando los que están hundidos en el pecado aparezcan cabizbajos ante su Sustentador, [y digan:] \"¡Oh Sustentador nuestro! ¡[Ahora] hemos visto y oído! ¡Devuélvenos, pues, [a nuestra vida terrenal] para que hagamos buenas obras: pues [ahora] estamos, ciertamente, convencidos [de la verdad]!\"",
+          "ref": "Corán 32:12"
         },
         {
           "t": "p",
-          "x": "Pronunciación árabe: qul atuhayyunana fia lllahi wahuwa rabbuna warabbukum walana a'maluna walakum a'malukum wanahnu lahu mujlisuna"
+          "x": "Pronunciación árabe: walau tara idi lmuyrimuna nakisua ru'usihim 'inda rabbihim rabbana absarna wasami'na faryi'na na'mal salihana inna muqinuna"
         },
         {
           "t": "p",

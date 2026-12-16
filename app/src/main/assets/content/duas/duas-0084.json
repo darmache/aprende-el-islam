@@ -5,8 +5,8 @@
   "number": 84,
   "status": "published",
   "titles": {
-    "ar": "دعاء الكرب وأدعية أخرى",
-    "es": "Súplica en la aflicción y otras súplicas"
+    "ar": "دعاء قرآني: طه 73 وأدعية أخرى",
+    "es": "Súplica coránica (20:73) y otras súplicas"
   },
   "parts": {
     "lesson": {
@@ -34,9 +34,9 @@
           "x": "الدعاء الأول"
         },
         {
-          "t": "h",
-          "x": "لا إله إلا الله العظيم الحليم، لا إله إلا الله رب السموات والأرض، رب العرش العظيم",
-          "ref": "صحيح البخاري: 6345"
+          "t": "q",
+          "x": "إِنَّآ ءَامَنَّا بِرَبِّنَا لِيَغْفِرَ لَنَا خَطَٰيَٰنَا وَمَآ أَكْرَهْتَنَا عَلَيْهِ مِنَ ٱلسِّحْرِ ۗ وَٱللَّهُ خَيْرٌۭ وَأَبْقَىٰٓ",
+          "ref": "طه: 73"
         },
         {
           "t": "p",
@@ -51,9 +51,9 @@
           "x": "الدعاء الثاني"
         },
         {
-          "t": "h",
-          "x": "أستخيرك بعلمك وأستقدرك بقدرتك، وأسألك من فضلك العظيم، فإنك تقدر ولا أقدر وتعلم ولا أعلم وأنت علام الغيوب، اللهم إن كنت تعلم أن هذا",
-          "ref": "صحيح البخاري: 1166"
+          "t": "q",
+          "x": "فَتَعَٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًۭا",
+          "ref": "طه: 114"
         },
         {
           "t": "p",
@@ -68,9 +68,9 @@
           "x": "الدعاء الثالث"
         },
         {
-          "t": "h",
-          "x": "من الخبث والخبائث . تابعه ابن عرعرة عن شعبة . وقال غندر عن شعبة إذا أتى الخلاء . وقال موسى عن حماد إذا دخل",
-          "ref": "صحيح البخاري: 142"
+          "t": "q",
+          "x": "وَلَوْ أَنَّآ أَهْلَكْنَٰهُم بِعَذَابٍۢ مِّن قَبْلِهِۦ لَقَالُوا۟ رَبَّنَا لَوْلَآ أَرْسَلْتَ إِلَيْنَا رَسُولًۭا فَنَتَّبِعَ ءَايَٰتِكَ مِن قَبْلِ أَن نَّذِلَّ وَنَخْزَىٰ",
+          "ref": "طه: 134"
         },
         {
           "t": "p",
@@ -85,9 +85,9 @@
           "x": "الدعاء الرابع"
         },
         {
-          "t": "h",
-          "x": "غفرانك ربنا وإليك المصير . قالوا سمعنا وأطعنا غفرانك ربنا وإليك المصير . فلما اقترأها القوم ذلت بها ألسنتهم فأنزل الله في إثرها {",
-          "ref": "صحيح مسلم: 329"
+          "t": "q",
+          "x": "قَٰلَ رَبِّ ٱحْكُم بِٱلْحَقِّ ۗ وَرَبُّنَا ٱلرَّحْمَٰنُ ٱلْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+          "ref": "الأَنبِيَاءِ: 112"
         },
         {
           "t": "p",
@@ -102,9 +102,9 @@
           "x": "الدعاء الخامس"
         },
         {
-          "t": "h",
-          "x": "بسم الله الرحمن الرحيم . من محمد عبد الله ورسوله إلى هرقل عظيم الروم . سلام على من اتبع الهدى، أما بعد فإني أدعوك",
-          "ref": "صحيح البخاري: 7"
+          "t": "q",
+          "x": "ٱلَّذِينَ أُخْرِجُوا۟ مِن دِيَٰرِهِم بِغَيْرِ حَقٍّ إِلَّآ أَن يَقُولُوا۟ رَبُّنَا ٱللَّهُ ۗ وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍۢ لَّهُدِّمَتْ صَوَٰمِعُ وَبِيَعٌۭ وَصَلَوَٰتٌۭ وَمَسَٰجِدُ يُذْكَرُ فِيهَا ٱسْمُ ٱللَّهِ كَثِيرًۭا ۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓ ۗ إِنَّ ٱللَّهَ لَقَوِىٌّ عَزِيزٌ",
+          "ref": "الحَجِّ: 40"
         },
         {
           "t": "p",
@@ -125,13 +125,13 @@
           "x": "Súplica primera"
         },
         {
-          "t": "h",
-          "x": "No hay dios sino Alá, el Grandioso, el Tolerante; no hay dios sino Alá, Señor del Trono Inmenso; no hay dios sino Alá, Señor de los cielos, de la tierra y del Trono Noble.",
-          "ref": "Sahih Bujari: 6345"
+          "t": "q",
+          "x": "En cuanto a nosotros, ciertamente, creemos en nuestro Sustentador, [esperando] que nos perdone nuestras faltas y toda esa magia a que nos has obligado: --pues Dios es mejor [como expectativa], y Aquel que es realmente perdurable.”",
+          "ref": "Corán 20:73"
         },
         {
           "t": "p",
-          "x": "Pronunciación árabe: la ilaha illa Allahu al-'azimu al-halim, la ilaha illa Allahu rabbu al-'arshi al-'azim, la ilaha illa Allahu rabbu as-samawati wa rabbu al-ardi wa rabbu al-'arshi al-karim"
+          "x": "Pronunciación árabe: inna 'amanna birabbina liyagfira lana jatayana wama akrahtana 'alaihi mina lssihri walllahu jairun waabqa"
         },
         {
           "t": "p",
@@ -142,13 +142,13 @@
           "x": "Súplica segunda"
         },
         {
-          "t": "h",
-          "x": "Oh Alá, te pido que me guíes con Tu conocimiento, que me des poder con Tu poder, y te pido de Tu favor inmenso.",
-          "ref": "Sahih Bujari: 1166"
+          "t": "q",
+          "x": "[Sabe,] pues, [que] Dios está sublimemente exaltado, [es] el Supremo Rey, la Suprema Verdad: y [sabiendo esto,] no te precipites con el Qur’án, antes de que te sea revelado por entero, sino di [siempre]: “¡Oh Sustentador mío, auméntame en conocimiento!”",
+          "ref": "Corán 20:114"
         },
         {
           "t": "p",
-          "x": "Pronunciación árabe: Allahumma inni astakhiruka bi'ilmika, wa astaqdiruka biqudratika, wa as'aluka min fadlika al-'azim"
+          "x": "Pronunciación árabe: fata'ala lllahu lmaliku lhaqqu wala ta'yal bilqur'ani min qabli an yuqda ilaika wahyuhu waqul rrabbi zidnia 'ilmana"
         },
         {
           "t": "p",
@@ -159,13 +159,13 @@
           "x": "Súplica tercera"
         },
         {
-          "t": "h",
-          "x": "Oh Alá, me refugio en Ti de los males masculinos y femeninos.",
-          "ref": "Sahih Bujari: 142"
+          "t": "q",
+          "x": "Pues [así es:] si les hubiéramos destruido por medio de un castigo antes de que esta [escritura divina fuera revelada], ciertamente habrían [podido] decir [en el Día del Juicio]: “¡Oh Sustentador nuestro! ¡Si tan sólo nos hubieras mandado un enviado, habríamos seguido Tus mensajes antes que vernos humillados y degradados [en el más allá]!”",
+          "ref": "Corán 20:134"
         },
         {
           "t": "p",
-          "x": "Pronunciación árabe: Allahumma inni a'udhu bika min al-khubuthi wal-khaba'ith"
+          "x": "Pronunciación árabe: walau anna ahlaknahum bi'adabin mmin qablihi laqalua rabbana laula arsalta ilaina rasulana fanattabi'a 'ayatika min qabli an nnadilla wanajza"
         },
         {
           "t": "p",
@@ -176,13 +176,13 @@
           "x": "Súplica cuarta"
         },
         {
-          "t": "h",
-          "x": "¡Perdón tuyo, oh Alá!",
-          "ref": "Sahih Muslim: 329"
+          "t": "q",
+          "x": "Di: \"¡Oh Sustentador mío! ¡Juzga Tú con la verdad!\" --y [di]: \"Nuestro Sustentador es el Más Misericordioso, Aquel cuya ayuda debe buscarse frente a todos vuestros [intentos por] definir[a Dios]!\"",
+          "ref": "Corán 21:112"
         },
         {
           "t": "p",
-          "x": "Pronunciación árabe: ghufranak"
+          "x": "Pronunciación árabe: qala rabbi hkum bilhaqqi warabbuna lrrahmanu lmusta'anu 'ala ma tasifuna"
         },
         {
           "t": "p",
@@ -193,13 +193,13 @@
           "x": "Súplica quinta"
         },
         {
-          "t": "h",
-          "x": "En el nombre de Alá.",
-          "ref": "Sahih Bujari: 7"
+          "t": "q",
+          "x": "aquellos que han sido expulsados de sus hogares, contra todo derecho, sólo por haber dicho: \"¡Nuestro Sustentador es Dios!\"Pues, si Dios no hubiera permitido que la gente se defendiera a sí misma unos contra otros, [todos] los monasterios, iglesias, sinagogas y mezquitas --en [todos] los cuales se menciona el nombre de Dios en abundancia-- habrían sido [ya] destruidos.Y Dios, sin duda, ha de auxiliar a quien auxilia a Su causa: pues, ciertamente, Dios es en verdad fuerte, todopoderoso,",
+          "ref": "Corán 22:40"
         },
         {
           "t": "p",
-          "x": "Pronunciación árabe: bismillah"
+          "x": "Pronunciación árabe: lladina aujriyua min diyarihim bigairi haqqin illa an yaqulua rabbuna lllahu walaula daf'u lllahi lnnasa ba'dahum biba'din llahuddimat sawami'u wabiya'un wasalawatun"
         },
         {
           "t": "p",
