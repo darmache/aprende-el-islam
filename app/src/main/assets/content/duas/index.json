@@ -1,6 +1,1087 @@
 {
   "schemaVersion": 1,
   "windowId": "duas",
-  "count": 0,
-  "lessons": []
+  "count": 120,
+  "lessons": [
+    {
+      "id": "duas-0001",
+      "number": 1,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء النوم",
+        "es": "Súplica antes de dormir"
+      }
+    },
+    {
+      "id": "duas-0002",
+      "number": 2,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء الاستيقاظ",
+        "es": "Súplica al despertar"
+      }
+    },
+    {
+      "id": "duas-0003",
+      "number": 3,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء الهم والحزن",
+        "es": "Súplica contra la angustia y la tristeza"
+      }
+    },
+    {
+      "id": "duas-0004",
+      "number": 4,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء الكرب",
+        "es": "Súplica en la aflicción"
+      }
+    },
+    {
+      "id": "duas-0005",
+      "number": 5,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء الاستخارة",
+        "es": "Súplica de la istijara"
+      }
+    },
+    {
+      "id": "duas-0006",
+      "number": 6,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء دخول الخلاء",
+        "es": "Súplica al entrar al baño"
+      }
+    },
+    {
+      "id": "duas-0007",
+      "number": 7,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء الخروج من الخلاء",
+        "es": "Súplica al salir del baño"
+      }
+    },
+    {
+      "id": "duas-0008",
+      "number": 8,
+      "status": "published",
+      "titles": {
+        "ar": "الدعاء قبل الطعام",
+        "es": "Súplica antes de comer"
+      }
+    },
+    {
+      "id": "duas-0009",
+      "number": 9,
+      "status": "published",
+      "titles": {
+        "ar": "الدعاء بعد الطعام",
+        "es": "Súplica después de comer"
+      }
+    },
+    {
+      "id": "duas-0010",
+      "number": 10,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء السفر",
+        "es": "Súplica del viaje"
+      }
+    },
+    {
+      "id": "duas-0011",
+      "number": 11,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء ركوب المركب",
+        "es": "Súplica al subir a un vehículo"
+      }
+    },
+    {
+      "id": "duas-0012",
+      "number": 12,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء دخول المسجد",
+        "es": "Súplica al entrar a la mezquita"
+      }
+    },
+    {
+      "id": "duas-0013",
+      "number": 13,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء الخروج من المسجد",
+        "es": "Súplica al salir de la mezquita"
+      }
+    },
+    {
+      "id": "duas-0014",
+      "number": 14,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء الاستفتاح",
+        "es": "Súplica de apertura de la oración"
+      }
+    },
+    {
+      "id": "duas-0015",
+      "number": 15,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء الاستسقاء",
+        "es": "Súplica de la lluvia"
+      }
+    },
+    {
+      "id": "duas-0016",
+      "number": 16,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء الريح",
+        "es": "Súplica del viento"
+      }
+    },
+    {
+      "id": "duas-0017",
+      "number": 17,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء دخول السوق",
+        "es": "Súplica al entrar al mercado"
+      }
+    },
+    {
+      "id": "duas-0018",
+      "number": 18,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء العطاس",
+        "es": "Súplica del estornudo"
+      }
+    },
+    {
+      "id": "duas-0019",
+      "number": 19,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء الركوع",
+        "es": "Súplica en la inclinación"
+      }
+    },
+    {
+      "id": "duas-0020",
+      "number": 20,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء السجود",
+        "es": "Súplica en la postración"
+      }
+    },
+    {
+      "id": "duas-0021",
+      "number": 21,
+      "status": "published",
+      "titles": {
+        "ar": "التعوذ قبل السلام",
+        "es": "Refugio antes del saludo final"
+      }
+    },
+    {
+      "id": "duas-0022",
+      "number": 22,
+      "status": "published",
+      "titles": {
+        "ar": "الدعاء بعد السلام",
+        "es": "Súplica tras el saludo final"
+      }
+    },
+    {
+      "id": "duas-0023",
+      "number": 23,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء الوضوء",
+        "es": "Súplica tras la ablución"
+      }
+    },
+    {
+      "id": "duas-0024",
+      "number": 24,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء الذهاب إلى الصلاة",
+        "es": "Súplica al ir a la oración"
+      }
+    },
+    {
+      "id": "duas-0025",
+      "number": 25,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء الحفظ من الشرور",
+        "es": "Súplica de protección"
+      }
+    },
+    {
+      "id": "duas-0026",
+      "number": 26,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء زيارة القبور",
+        "es": "Súplica al visitar los cementerios"
+      }
+    },
+    {
+      "id": "duas-0027",
+      "number": 27,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء الجنازة",
+        "es": "Súplica de la oración fúnebre"
+      }
+    },
+    {
+      "id": "duas-0028",
+      "number": 28,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء الصبر",
+        "es": "Súplica de la paciencia"
+      }
+    },
+    {
+      "id": "duas-0029",
+      "number": 29,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء الزواج",
+        "es": "Súplica del matrimonio"
+      }
+    },
+    {
+      "id": "duas-0030",
+      "number": 30,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: البَقَرَةِ 127",
+        "es": "Súplica coránica (2:127)"
+      }
+    },
+    {
+      "id": "duas-0031",
+      "number": 31,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: البَقَرَةِ 128",
+        "es": "Súplica coránica (2:128)"
+      }
+    },
+    {
+      "id": "duas-0032",
+      "number": 32,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: البَقَرَةِ 129",
+        "es": "Súplica coránica (2:129)"
+      }
+    },
+    {
+      "id": "duas-0033",
+      "number": 33,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: البَقَرَةِ 139",
+        "es": "Súplica coránica (2:139)"
+      }
+    },
+    {
+      "id": "duas-0034",
+      "number": 34,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: البَقَرَةِ 200",
+        "es": "Súplica coránica (2:200)"
+      }
+    },
+    {
+      "id": "duas-0035",
+      "number": 35,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: البَقَرَةِ 201",
+        "es": "Súplica coránica (2:201)"
+      }
+    },
+    {
+      "id": "duas-0036",
+      "number": 36,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: البَقَرَةِ 250",
+        "es": "Súplica coránica (2:250)"
+      }
+    },
+    {
+      "id": "duas-0037",
+      "number": 37,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: البَقَرَةِ 285",
+        "es": "Súplica coránica (2:285)"
+      }
+    },
+    {
+      "id": "duas-0038",
+      "number": 38,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: البَقَرَةِ 286",
+        "es": "Súplica coránica (2:286)"
+      }
+    },
+    {
+      "id": "duas-0039",
+      "number": 39,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: آلِ عِمۡرَانَ 7",
+        "es": "Súplica coránica (3:7)"
+      }
+    },
+    {
+      "id": "duas-0040",
+      "number": 40,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: آلِ عِمۡرَانَ 8",
+        "es": "Súplica coránica (3:8)"
+      }
+    },
+    {
+      "id": "duas-0041",
+      "number": 41,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: آلِ عِمۡرَانَ 9",
+        "es": "Súplica coránica (3:9)"
+      }
+    },
+    {
+      "id": "duas-0042",
+      "number": 42,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: آلِ عِمۡرَانَ 16",
+        "es": "Súplica coránica (3:16)"
+      }
+    },
+    {
+      "id": "duas-0043",
+      "number": 43,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: آلِ عِمۡرَانَ 38",
+        "es": "Súplica coránica (3:38)"
+      }
+    },
+    {
+      "id": "duas-0044",
+      "number": 44,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: آلِ عِمۡرَانَ 53",
+        "es": "Súplica coránica (3:53)"
+      }
+    },
+    {
+      "id": "duas-0045",
+      "number": 45,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: آلِ عِمۡرَانَ 147",
+        "es": "Súplica coránica (3:147)"
+      }
+    },
+    {
+      "id": "duas-0046",
+      "number": 46,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: آلِ عِمۡرَانَ 191",
+        "es": "Súplica coránica (3:191)"
+      }
+    },
+    {
+      "id": "duas-0047",
+      "number": 47,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: آلِ عِمۡرَانَ 192",
+        "es": "Súplica coránica (3:192)"
+      }
+    },
+    {
+      "id": "duas-0048",
+      "number": 48,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: آلِ عِمۡرَانَ 193",
+        "es": "Súplica coránica (3:193)"
+      }
+    },
+    {
+      "id": "duas-0049",
+      "number": 49,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: آلِ عِمۡرَانَ 194",
+        "es": "Súplica coránica (3:194)"
+      }
+    },
+    {
+      "id": "duas-0050",
+      "number": 50,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: النِّسَاءِ 75",
+        "es": "Súplica coránica (4:75)"
+      }
+    },
+    {
+      "id": "duas-0051",
+      "number": 51,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: النِّسَاءِ 77",
+        "es": "Súplica coránica (4:77)"
+      }
+    },
+    {
+      "id": "duas-0052",
+      "number": 52,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: المَائـِدَةِ 83",
+        "es": "Súplica coránica (5:83)"
+      }
+    },
+    {
+      "id": "duas-0053",
+      "number": 53,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: المَائـِدَةِ 84",
+        "es": "Súplica coránica (5:84)"
+      }
+    },
+    {
+      "id": "duas-0054",
+      "number": 54,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: المَائـِدَةِ 114",
+        "es": "Súplica coránica (5:114)"
+      }
+    },
+    {
+      "id": "duas-0055",
+      "number": 55,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: الأَنۡعَامِ 23",
+        "es": "Súplica coránica (6:23)"
+      }
+    },
+    {
+      "id": "duas-0056",
+      "number": 56,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: الأَنۡعَامِ 27",
+        "es": "Súplica coránica (6:27)"
+      }
+    },
+    {
+      "id": "duas-0057",
+      "number": 57,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: الأَنۡعَامِ 30",
+        "es": "Súplica coránica (6:30)"
+      }
+    },
+    {
+      "id": "duas-0058",
+      "number": 58,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: الأَنۡعَامِ 128",
+        "es": "Súplica coránica (6:128)"
+      }
+    },
+    {
+      "id": "duas-0059",
+      "number": 59,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: الأَعۡرَافِ 23",
+        "es": "Súplica coránica (7:23)"
+      }
+    },
+    {
+      "id": "duas-0060",
+      "number": 60,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: الأَعۡرَافِ 38",
+        "es": "Súplica coránica (7:38)"
+      }
+    },
+    {
+      "id": "duas-0061",
+      "number": 61,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: الأَعۡرَافِ 43",
+        "es": "Súplica coránica (7:43)"
+      }
+    },
+    {
+      "id": "duas-0062",
+      "number": 62,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: الأَعۡرَافِ 44",
+        "es": "Súplica coránica (7:44)"
+      }
+    },
+    {
+      "id": "duas-0063",
+      "number": 63,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: الأَعۡرَافِ 47",
+        "es": "Súplica coránica (7:47)"
+      }
+    },
+    {
+      "id": "duas-0064",
+      "number": 64,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: الأَعۡرَافِ 53",
+        "es": "Súplica coránica (7:53)"
+      }
+    },
+    {
+      "id": "duas-0065",
+      "number": 65,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: الأَعۡرَافِ 89",
+        "es": "Súplica coránica (7:89)"
+      }
+    },
+    {
+      "id": "duas-0066",
+      "number": 66,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: الأَعۡرَافِ 126",
+        "es": "Súplica coránica (7:126)"
+      }
+    },
+    {
+      "id": "duas-0067",
+      "number": 67,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: الأَعۡرَافِ 149",
+        "es": "Súplica coránica (7:149)"
+      }
+    },
+    {
+      "id": "duas-0068",
+      "number": 68,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: يُونُسَ 85",
+        "es": "Súplica coránica (10:85)"
+      }
+    },
+    {
+      "id": "duas-0069",
+      "number": 69,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: يُونُسَ 88",
+        "es": "Súplica coránica (10:88)"
+      }
+    },
+    {
+      "id": "duas-0070",
+      "number": 70,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: إِبۡرَاهِيمَ 37",
+        "es": "Súplica coránica (14:37)"
+      }
+    },
+    {
+      "id": "duas-0071",
+      "number": 71,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: إِبۡرَاهِيمَ 38",
+        "es": "Súplica coránica (14:38)"
+      }
+    },
+    {
+      "id": "duas-0072",
+      "number": 72,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: إِبۡرَاهِيمَ 40",
+        "es": "Súplica coránica (14:40)"
+      }
+    },
+    {
+      "id": "duas-0073",
+      "number": 73,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: إِبۡرَاهِيمَ 41",
+        "es": "Súplica coránica (14:41)"
+      }
+    },
+    {
+      "id": "duas-0074",
+      "number": 74,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: إِبۡرَاهِيمَ 44",
+        "es": "Súplica coránica (14:44)"
+      }
+    },
+    {
+      "id": "duas-0075",
+      "number": 75,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: إِبۡرَاهِيمَ 45",
+        "es": "Súplica coránica (14:45)"
+      }
+    },
+    {
+      "id": "duas-0076",
+      "number": 76,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: النَّحۡلِ 86",
+        "es": "Súplica coránica (16:86)"
+      }
+    },
+    {
+      "id": "duas-0077",
+      "number": 77,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: الإِسۡرَاءِ 108",
+        "es": "Súplica coránica (17:108)"
+      }
+    },
+    {
+      "id": "duas-0078",
+      "number": 78,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: الكَهۡفِ 10",
+        "es": "Súplica coránica (18:10)"
+      }
+    },
+    {
+      "id": "duas-0079",
+      "number": 79,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: الكَهۡفِ 11",
+        "es": "Súplica coránica (18:11)"
+      }
+    },
+    {
+      "id": "duas-0080",
+      "number": 80,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: الكَهۡفِ 14",
+        "es": "Súplica coránica (18:14)"
+      }
+    },
+    {
+      "id": "duas-0081",
+      "number": 81,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: طه 45",
+        "es": "Súplica coránica (20:45)"
+      }
+    },
+    {
+      "id": "duas-0082",
+      "number": 82,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: طه 50",
+        "es": "Súplica coránica (20:50)"
+      }
+    },
+    {
+      "id": "duas-0083",
+      "number": 83,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: طه 73",
+        "es": "Súplica coránica (20:73)"
+      }
+    },
+    {
+      "id": "duas-0084",
+      "number": 84,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: طه 114",
+        "es": "Súplica coránica (20:114)"
+      }
+    },
+    {
+      "id": "duas-0085",
+      "number": 85,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: طه 134",
+        "es": "Súplica coránica (20:134)"
+      }
+    },
+    {
+      "id": "duas-0086",
+      "number": 86,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: الأَنبِيَاءِ 112",
+        "es": "Súplica coránica (21:112)"
+      }
+    },
+    {
+      "id": "duas-0087",
+      "number": 87,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: الحَجِّ 40",
+        "es": "Súplica coránica (22:40)"
+      }
+    },
+    {
+      "id": "duas-0088",
+      "number": 88,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: المُؤۡمِنُونَ 97",
+        "es": "Súplica coránica (23:97)"
+      }
+    },
+    {
+      "id": "duas-0089",
+      "number": 89,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء قرآني: المُؤۡمِنُونَ 106",
+        "es": "Súplica coránica (23:106)"
+      }
+    },
+    {
+      "id": "duas-0090",
+      "number": 90,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا إِسْمَاعِيلُ، قَالَ",
+        "es": "Recuerdo profético (hadiz 90)"
+      }
+    },
+    {
+      "id": "duas-0091",
+      "number": 91,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: وَقَالَ لِي خَلِيفَةُ قَالَ مُعْتَمِرٌ",
+        "es": "Recuerdo profético (hadiz 91)"
+      }
+    },
+    {
+      "id": "duas-0092",
+      "number": 92,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا أَبُو مَعْمَرٍ، حَدَّثَنَا",
+        "es": "Recuerdo profético (hadiz 92)"
+      }
+    },
+    {
+      "id": "duas-0093",
+      "number": 93,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا أَبُو الْيَمَانِ، أَخْبَرَنَا",
+        "es": "Recuerdo profético (hadiz 93)"
+      }
+    },
+    {
+      "id": "duas-0094",
+      "number": 94,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا أَحْمَدُ بْنُ يُونُسَ،",
+        "es": "Recuerdo profético (hadiz 94)"
+      }
+    },
+    {
+      "id": "duas-0095",
+      "number": 95,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا إِسْحَاقُ، أَخْبَرَنَا",
+        "es": "Recuerdo profético (hadiz 95)"
+      }
+    },
+    {
+      "id": "duas-0096",
+      "number": 96,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ",
+        "es": "Recuerdo profético (hadiz 96)"
+      }
+    },
+    {
+      "id": "duas-0097",
+      "number": 97,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا",
+        "es": "Recuerdo profético (hadiz 97)"
+      }
+    },
+    {
+      "id": "duas-0098",
+      "number": 98,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا سَعِيدُ بْنُ الرَّبِيعِ،",
+        "es": "Recuerdo profético (hadiz 98)"
+      }
+    },
+    {
+      "id": "duas-0099",
+      "number": 99,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنِي مُوسَى بْنُ إِسْمَاعِيلَ،",
+        "es": "Recuerdo profético (hadiz 99)"
+      }
+    },
+    {
+      "id": "duas-0100",
+      "number": 100,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا عَبْدُ",
+        "es": "Recuerdo profético (hadiz 100)"
+      }
+    },
+    {
+      "id": "duas-0101",
+      "number": 101,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ",
+        "es": "Recuerdo profético (hadiz 101)"
+      }
+    },
+    {
+      "id": "duas-0102",
+      "number": 102,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ،",
+        "es": "Recuerdo profético (hadiz 102)"
+      }
+    },
+    {
+      "id": "duas-0103",
+      "number": 103,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ،",
+        "es": "Recuerdo profético (hadiz 103)"
+      }
+    },
+    {
+      "id": "duas-0104",
+      "number": 104,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا أَحْمَدُ بْنُ يُونُسَ،",
+        "es": "Recuerdo profético (hadiz 104)"
+      }
+    },
+    {
+      "id": "duas-0105",
+      "number": 105,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ عَبْدِ",
+        "es": "Recuerdo profético (hadiz 105)"
+      }
+    },
+    {
+      "id": "duas-0106",
+      "number": 106,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا مُحَمَّدُ بْنُ عَرْعَرَةَ،",
+        "es": "Recuerdo profético (hadiz 106)"
+      }
+    },
+    {
+      "id": "duas-0107",
+      "number": 107,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا يَزِيدُ",
+        "es": "Recuerdo profético (hadiz 107)"
+      }
+    },
+    {
+      "id": "duas-0108",
+      "number": 108,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا عَبْدَانُ، عَنْ أَبِي",
+        "es": "Recuerdo profético (hadiz 108)"
+      }
+    },
+    {
+      "id": "duas-0109",
+      "number": 109,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ،",
+        "es": "Recuerdo profético (hadiz 109)"
+      }
+    },
+    {
+      "id": "duas-0110",
+      "number": 110,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا عَلِيٌّ، حَدَّثَنَا مَالِكُ",
+        "es": "Recuerdo profético (hadiz 110)"
+      }
+    },
+    {
+      "id": "duas-0111",
+      "number": 111,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا عُثْمَانُ بْنُ أَبِي",
+        "es": "Recuerdo profético (hadiz 111)"
+      }
+    },
+    {
+      "id": "duas-0112",
+      "number": 112,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنِي إِسْحَاقُ، أَخْبَرَنَا",
+        "es": "Recuerdo profético (hadiz 112)"
+      }
+    },
+    {
+      "id": "duas-0113",
+      "number": 113,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ،",
+        "es": "Recuerdo profético (hadiz 113)"
+      }
+    },
+    {
+      "id": "duas-0114",
+      "number": 114,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا",
+        "es": "Recuerdo profético (hadiz 114)"
+      }
+    },
+    {
+      "id": "duas-0115",
+      "number": 115,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا مُسْلِمٌ، حَدَّثَنَا",
+        "es": "Recuerdo profético (hadiz 115)"
+      }
+    },
+    {
+      "id": "duas-0116",
+      "number": 116,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللَّهِ،",
+        "es": "Recuerdo profético (hadiz 116)"
+      }
+    },
+    {
+      "id": "duas-0117",
+      "number": 117,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا سَعِيدُ بْنُ الرَّبِيعِ،",
+        "es": "Recuerdo profético (hadiz 117)"
+      }
+    },
+    {
+      "id": "duas-0118",
+      "number": 118,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا عُثْمَانُ بْنُ أَبِي",
+        "es": "Recuerdo profético (hadiz 118)"
+      }
+    },
+    {
+      "id": "duas-0119",
+      "number": 119,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا حَفْصُ بْنُ عُمَرَ،",
+        "es": "Recuerdo profético (hadiz 119)"
+      }
+    },
+    {
+      "id": "duas-0120",
+      "number": 120,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر نبوي: حَدَّثَنَا يَحْيَى بْنُ مُحَمَّدِ بْنِ",
+        "es": "Recuerdo profético (hadiz 120)"
+      }
+    }
+  ]
 }
