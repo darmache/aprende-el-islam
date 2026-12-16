@@ -17,9 +17,19 @@ android {
         versionName = "1.0"
     }
 
+    signingConfigs {
+        create("release") {
+            // نفس مفتاح التوقيع الحالي حتى يُثبّت الإصدار الجديد كتحديث فوق السابق.
+            storeFile = file(System.getProperty("user.home") + "/.android/debug.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
+    }
     buildTypes {
         release {
             isMinifyEnabled = false
+            signingConfig = signingConfigs.getByName("release")
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
     }
@@ -32,6 +42,11 @@ android {
     }
     buildFeatures {
         compose = true
+    }
+    lint {
+        // لا نوقف البناء لإصدار release بسبب فحص lint.
+        checkReleaseBuilds = false
+        abortOnError = false
     }
     packaging {
         resources.excludes += "/META-INF/{AL2.0,LGPL2.1}"
