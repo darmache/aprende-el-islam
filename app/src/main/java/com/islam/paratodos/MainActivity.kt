@@ -1,6 +1,7 @@
 package com.islam.paratodos
 
 import android.content.Context
+import android.content.Intent
 import android.content.res.Configuration
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -31,6 +32,14 @@ import java.util.Locale
 
 class MainActivity : ComponentActivity() {
 
+    private var pendingDeepLink by mutableStateOf<String?>(null)
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        pendingDeepLink = intent.dataString
+    }
+
     companion object {
         private const val PREFS = "islam_para_todos_progress"
         private const val KEY_UI_LANGUAGE = "ui_language"
@@ -59,6 +68,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        pendingDeepLink = intent?.dataString
         enableEdgeToEdge()
 
         setContent {
@@ -224,6 +234,8 @@ class MainActivity : ComponentActivity() {
                         uiLanguage = lang
                     },
                     onWelcomeChanged = { onWelcome = it },
+                    deepLink = pendingDeepLink,
+                    onDeepLinkConsumed = { pendingDeepLink = null },
                 )
             }
             }

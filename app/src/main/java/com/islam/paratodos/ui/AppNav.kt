@@ -139,6 +139,8 @@ fun AppNav(
     onResetIconColors: () -> Unit,
     onSelectLanguage: (LessonLang) -> Unit,
     onWelcomeChanged: (Boolean) -> Unit,
+    deepLink: String? = null,
+    onDeepLinkConsumed: () -> Unit = {},
 ) {
     val navController = rememberNavController()
     val backStackEntry by navController.currentBackStackEntryAsState()
@@ -149,6 +151,35 @@ fun AppNav(
 
     LaunchedEffect(currentRoute) {
         onWelcomeChanged(currentRoute == Routes.WELCOME)
+    }
+
+    // Enlaces directos: islamparatodos://seccion/14 (Fqih), /12 (WhatsApp), /inicio...
+    LaunchedEffect(deepLink) {
+        val link = deepLink ?: return@LaunchedEffect
+        val target = run {
+            val raw = link.substringAfter("islamparatodos://", "").trim('/')
+            val parts = raw.split('/').filter { it.isNotBlank() }
+            when (parts.firstOrNull()?.lowercase()) {
+                "seccion", "section" -> {
+                    val index = parts.getOrNull(1)?.toIntOrNull()
+                        ?.coerceIn(0, homeSections.lastIndex)
+                    if (index != null) Routes.seccion(index) else Routes.INICIO
+                }
+                "whatsapp" -> Routes.seccion(12)
+                "ajustes", "settings" -> Routes.AJUSTES
+                "quran" -> Routes.QURAN_READER
+                "acerca", "about" -> Routes.ACERCA
+                else -> Routes.INICIO
+            }
+        }
+        onDeepLinkConsumed()
+        navController.navigate(Routes.INICIO) {
+            popUpTo(Routes.WELCOME) { inclusive = true }
+            launchSingleTop = true
+        }
+        if (target != Routes.INICIO) {
+            navController.navigate(target) { launchSingleTop = true }
+        }
     }
 
     fun navigateTo(route: String) {
