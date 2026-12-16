@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 95,
+  "count": 100,
   "lessons": [
     {
       "id": "women-0001",
@@ -856,6 +856,51 @@
       "titles": {
         "ar": "العناية بصحة الفم والأسنان للمرأة",
         "es": "El cuidado de la salud bucodental de la mujer"
+      }
+    },
+    {
+      "id": "women-0096",
+      "number": 96,
+      "status": "published",
+      "titles": {
+        "ar": "مواجهة التنمر والسخرية بكرامة",
+        "es": "Afrontar el acoso y la burla con dignidad"
+      }
+    },
+    {
+      "id": "women-0097",
+      "number": 97,
+      "status": "published",
+      "titles": {
+        "ar": "السلامة في البيت والوقاية من الحوادث",
+        "es": "La seguridad en el hogar y la prevención de accidentes"
+      }
+    },
+    {
+      "id": "women-0098",
+      "number": 98,
+      "status": "published",
+      "titles": {
+        "ar": "الادخار والتخطيط المالي للمستقبل",
+        "es": "El ahorro y la planificación financiera del futuro"
+      }
+    },
+    {
+      "id": "women-0099",
+      "number": 99,
+      "status": "published",
+      "titles": {
+        "ar": "العناية بالجلد والشعر",
+        "es": "El cuidado de la piel y el cabello"
+      }
+    },
+    {
+      "id": "women-0100",
+      "number": 100,
+      "status": "published",
+      "titles": {
+        "ar": "الصبر على الأذى وحسن معاملة المسيء",
+        "es": "La paciencia ante el daño y el buen trato al que ofende"
       }
     }
   ]

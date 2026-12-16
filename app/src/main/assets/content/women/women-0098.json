@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0098",
+  "windowId": "women",
+  "number": 98,
+  "status": "published",
+  "titles": {
+    "ar": "الادخار والتخطيط المالي للمستقبل",
+    "es": "El ahorro y la planificación financiera del futuro"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس الادخار والتخطيط المالي للمستقبل، فهو تدبير لا بخل، وحماية للأسرة من الحاجة، ووسيلة لأداء الحقوق والصدقة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata el ahorro y la planificación financiera del futuro: es buena gestión, no tacañería, protege a la familia de la necesidad y sirve para cumplir derechos y dar caridad."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "وَءَاتِ ذَا ٱلْقُرْبَىٰ حَقَّهُۥ وَٱلْمِسْكِينَ وَٱبْنَ ٱلسَّبِيلِ وَلَا تُبَذِّرْ تَبْذِيرًا",
+          "ref": "الإسراء: 26"
+        },
+        {
+          "t": "p",
+          "x": "الادخار تدبير لا بخل، وقد أمر الشرع بالاعتدال في الإنفاق، فالمسلم ينفق بقدر ولا يسرف ولا يضيق."
+        },
+        {
+          "t": "p",
+          "x": "وتكتب الأسرة ميزانية شهرية: الدخل، والمصروفات الثابتة، والمتغيرة، وتحدد مبلغًا للطوارئ."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ المرأة جزءًا من المال للمستقبل: للعلاج أو للتعليم أو لسداد دين، ولا تنتظر الحاجة لتبدأ."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الديون للكماليات، فإن استدانت لدين ضروري كتبت المبلغ والموعد وخططت للسداد."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أولادها قيمة الادخار، فتعطيهم حصالة أو حسابًا صغيرًا، وتشرح أن المال يُجمع بالصبر لا بالضغط."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من المشاريع التي تعد بأرباح خيالية، وتسأل أهل الخبرة قبل الاستثمار، فالمال أمانة لا تُخاطر به بلا علم."
+        },
+        {
+          "t": "p",
+          "x": "وتفرق بين التأمين التعاوني المباح والتأمين الربوي، وتسأل العلماء الثقات عن حكم ما تشتريه."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كان الزوج هو المسؤول بالنفقة، شاركته المرأة بالتخطيط لا بالمطالبة الزائدة، فالتشاور يبني الثقة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت تعمل، خصصت من راتبها حق البيت وحق نفسها وحق الصدقة، فالتوازن يحفظ المال والقلب."
+        },
+        {
+          "t": "p",
+          "x": "والتخطيط يشمل الوصية والوثائق المهمة، فتحفظ المرأة ما يلزم لأسرتها وتعرف من يلزم إبلاغه."
+        },
+        {
+          "t": "p",
+          "x": "وتحدد الأسرة هدفًا واضحًا للادخار: مسكنًا، أو تعليمًا، أو زواج ابنة، فالهدف يسهل الاستمرار."
+        },
+        {
+          "t": "p",
+          "x": "وتحسب المرأة كم تحتاج شهريًا للطوارئ، وتحاول الوصول إلى ثلاثة أشهر على الأقل."
+        },
+        {
+          "t": "p",
+          "x": "وتستعمل حسابًا منفصلًا للادخار، ولا تخلطه بحساب المصروف اليومي، فالخلط يسهل السحب بلا سبب."
+        },
+        {
+          "t": "p",
+          "x": "وتسجل كل دين لها أو عليها، وتحدد موعده، فالذاكرة لا تكفي في المال."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أرادت شراء ذهب، فرقت بين الزينة والادخار، وسألت عن الوزن والسعر، فبعض البيع يخفي نقصًا."
+        },
+        {
+          "t": "p",
+          "x": "وتتعلم أن الاستثمار يحتاج علمًا، فتقرأ وتسأل، ولا تضع مالها عند من يعدها بربح بلا مخاطرة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا تغيرت الظروف، راجعت الخطة بهدوء، وعدلت المبلغ، فالتخطيط ليس قيدًا بل أداة."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم الأبناء أن المال ليس غاية، وأن الوقت والصحة والأسرة أثمن، فالادخار وسيلة لا هدف."
+        },
+        {
+          "t": "p",
+          "x": "وتؤدي زكاة مالها إن بلغ النصاب وحال عليه الحول، وتحسبها بصدق، فالزكاة طهرة للمال."
+        },
+        {
+          "t": "p",
+          "x": "وتوصي بما يجب فعله بعدها: ديونها، وودائعها، وأسماء من يعرف، فيكون المال واضحًا لورثتها."
+        },
+        {
+          "t": "p",
+          "x": "وتقسم المرأة مالها إلى ثلاثة أجزاء: نفقة اليوم، وادخار الطوارئ، وحقوق الغد، فلا يطغى جزء على آخر."
+        },
+        {
+          "t": "p",
+          "x": "وإذا زاد المال، لم تسرع في الشراء، بل سألت نفسها: هل هذا يحتاجه البيت أم مجرد رغبة؟"
+        },
+        {
+          "t": "p",
+          "x": "وتسجل قيمة ما تملكه مرة كل ثلاثة أشهر، فتعرف أين تقف وتستطيع التخطيط بوضوح."
+        },
+        {
+          "t": "p",
+          "x": "وإذا تأخر دينها، ناقشت صاحبه بكرامة واقترحت جدولًا جديدًا بدل المماطلة أو الإنكار."
+        },
+        {
+          "t": "p",
+          "x": "وتتعلم أن الأرض أو العمل المدر للدخل أفضل من ترك المال ساكنا بلا نماء، بعد دراسة المخاطر."
+        },
+        {
+          "t": "p",
+          "x": "وتشاور زوجها في القرار المالي الكبير، ولا تنفرد بمال الأسرة دون علم، فالشورى تحمي الثقة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أخطأت في استثمار، أقرت بذلك وصححت، ولم تخف ما يضاعف الخسارة."
+        },
+        {
+          "t": "p",
+          "x": "وتدرب أبناءها على حساب بسيط: كم دخلهم، وكم أنفقوا، وكم ادخروا، مرة كل شهر."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن المال يجلبه الله، وأن الوسيلة سبب، فلا تنشغل بالحسابات حتى تنسى الصلاة والصدقة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ وصيتها مكتوبة وموقعة، وتخبر من يلزم بمكانها، فالخلاف بين الورثة يبدأ من الغموض."
+        },
+        {
+          "t": "p",
+          "x": "وتختار المرأة وقتًا ثابتًا كل شهر لمراجعة مصروفها، بعيدًا عن التعب والضغط، فتكتب بهدوء."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت مديرة مال البيت، وضعت قواعد بسيطة يعرفها الجميع، فالوضوح يمنع الخلاف واللوم."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من بطاقات الائتمان إلا عند الضرورة، وتسدد في موعدها، فالفوائد تأكل المال ببطء."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أرادت شراء شيء مكلف، انتظرت يومين قبل القرار، فكثير من الرغبات تزول بالانتظار."
+        },
+        {
+          "t": "p",
+          "x": "وتتعلم أن الزكاة لا تنقص المال، بل تنميه وتطهره، فلا تتردد في إخراجها."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع زوجها على الادخار دون ضغط، وتذكر أن الهدف المشترك يحتاج صبر الطرفين."
+        },
+        {
+          "t": "p",
+          "x": "وإذا تمرضت أو تعطل العمل، كان للادخار أثر في حماية الأسرة، فالقرار الصحيح يُشكر عليه."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الاحتيال الذي يأتي باسم الاستثمار أو الصدقة، وتتحقق من الجهة قبل الدفع."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أبناءها أن المال أمانة، فلا يأخذوا من محفظة البيت بلا إذن، ولا يخبروا الغرباء بما تملك الأسرة."
+        },
+        {
+          "t": "p",
+          "x": "وتجمع الوثائق في ملف واحد: عقودًا، وفواتير، وضمانات، وتخبر زوجها بمكانه."
+        },
+        {
+          "t": "p",
+          "x": "وتحدد المرأة أولوياتها المالية: الضروريات أولًا، ثم الحاجات، ثم الرغبات، فترتيب الأولويات يمنع الندم."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كان دخل الأسرة متغيرًا، ادخرت في الأشهر الجيدة أكثر، لتغطي الأشهر الضعيفة."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل عن عقد البيع قبل التوقيع، وتقرأ الشروط، فبعض العقود تخفي التزامات ثقيلة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من القروض السريعة التي تعد بلا ضمانات، فمعظمها يخفي فوائد مرتفعة."
+        },
+        {
+          "t": "p",
+          "x": "وتتعلم أن الصدقة لا تنقص المال، بل تباركه، فتجعل لها نصيبًا ثابتًا كل شهر."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كان لها مشروع صغير، حسبت التكاليف والأرباح بصدق، ولم تعتمد على الحماس وحده."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أبناءها الفرق بين الحاجة والرغبة، فيسألون أنفسهم قبل الشراء: هل أحتاج هذا فعلًا؟"
+        },
+        {
+          "t": "p",
+          "x": "وتجعل للأسرة صندوقًا مشتركًا للطوارئ، يشارك فيه الجميع بقدر استطاعتهم، فيشعر الجميع بالمسؤولية."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن القناعة غنى، فمن قنع بما رزقه الله لم يفقره نقص المال، ومن طمع لم يغنه كثيره."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الله البركة في الرزق، فالمال بيد الله، والتخطيط سبب لا يُغني عن الدعاء."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ المرأة سجلًا للمصاريف الصغيرة، فهي التي تستهلك الميزانية بلا شعور."
+        },
+        {
+          "t": "p",
+          "x": "والمستقبل بيد الله، والتخطيط أخذ بالأسباب، مع التوكل والدعاء وعدم القلق المفرط."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "Y da a los parientes lo que es suyo por derecho, así como al necesitado y al viajero, pero no derroches [tus bienes] sin sentido.",
+          "ref": "Corán 17:26"
+        },
+        {
+          "t": "p",
+          "x": "El ahorro es buena gestión, no tacañería: la Ley ordena moderación en el gasto, y el musulmán gasta con medida, sin derroche ni estrechez."
+        },
+        {
+          "t": "p",
+          "x": "La familia escribe un presupuesto mensual: ingresos, gastos fijos y variables, y fija una cantidad para emergencias."
+        },
+        {
+          "t": "p",
+          "x": "La mujer guarda parte del dinero para el futuro: tratamiento, educación o pago de deuda, y no espera la necesidad para empezar."
+        },
+        {
+          "t": "p",
+          "x": "Evita las deudas por lo superfluo; si se endeuda por una necesidad, anota la cantidad y el plazo y planifica el pago."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos el valor del ahorro: les da una hucha o cuenta pequeña y explica que el dinero se reúne con paciencia, no con presión."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de proyectos que prometen ganancias fantásticas y consulta a expertos antes de invertir: el dinero es depósito y no se arriesga sin conocimiento."
+        },
+        {
+          "t": "p",
+          "x": "Distingue el seguro cooperativo lícito del seguro con interés y pregunta a los sabios fiables por el juicio de lo que compra."
+        },
+        {
+          "t": "p",
+          "x": "Si el esposo es responsable del sustento, la mujer participa en la planificación sin exigencias excesivas: la consulta construye confianza."
+        },
+        {
+          "t": "p",
+          "x": "Si trabaja, destina de su salario el derecho de la casa, el suyo y el de la caridad: el equilibrio protege dinero y corazón."
+        },
+        {
+          "t": "p",
+          "x": "La planificación incluye el testamento y los documentos importantes: la mujer guarda lo necesario para su familia y sabe a quién informar."
+        },
+        {
+          "t": "p",
+          "x": "La familia fija una meta clara de ahorro: vivienda, educación o boda de una hija; la meta facilita la continuidad."
+        },
+        {
+          "t": "p",
+          "x": "La mujer calcula cuánto necesita cada mes para emergencias y procura llegar al menos a tres meses."
+        },
+        {
+          "t": "p",
+          "x": "Usa una cuenta separada para el ahorro y no la mezcla con la de gastos diarios, porque mezclar facilita retirar sin motivo."
+        },
+        {
+          "t": "p",
+          "x": "Anota todas las deudas a su favor y en su contra con su fecha: la memoria no basta para el dinero."
+        },
+        {
+          "t": "p",
+          "x": "Si quiere comprar oro, distingue adorno de ahorro y pregunta por peso y precio, pues parte de la venta puede ocultar pérdida."
+        },
+        {
+          "t": "p",
+          "x": "Aprende que invertir exige conocimiento: lee, pregunta y no entrega su dinero a quien promete ganancia sin riesgo."
+        },
+        {
+          "t": "p",
+          "x": "Si cambian las circunstancias, revisa el plan con calma y ajusta la cantidad: planificar no es una cadena, sino una herramienta."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a los hijos que el dinero no es fin, y que el tiempo, la salud y la familia valen más; ahorrar es medio, no objetivo."
+        },
+        {
+          "t": "p",
+          "x": "Paga el zakat si su dinero alcanza el umbral y pasa el año, y lo calcula con sinceridad: el zakat purifica el dinero."
+        },
+        {
+          "t": "p",
+          "x": "Deja indicado qué hacer después de ella: deudas, depósitos y nombres de quienes saben, para que el dinero quede claro para sus herederos."
+        },
+        {
+          "t": "p",
+          "x": "La mujer divide su dinero en tres partes: gasto diario, reserva de emergencia y derechos del mañana, y no deja que una parte domine a las demás."
+        },
+        {
+          "t": "p",
+          "x": "Si le sobra dinero, no corre a comprar, sino que se pregunta: ¿lo necesita la casa o es solo un deseo?"
+        },
+        {
+          "t": "p",
+          "x": "Registra el valor de lo que posee cada tres meses para saber dónde está y planificar con claridad."
+        },
+        {
+          "t": "p",
+          "x": "Si una deuda se retrasa, habla con su dueño con dignidad y propone un nuevo calendario, en lugar de dilatar o negar."
+        },
+        {
+          "t": "p",
+          "x": "Aprende que la tierra o un negocio que genera ingresos es mejor que dejar el dinero quieto, tras estudiar los riesgos."
+        },
+        {
+          "t": "p",
+          "x": "Consulta a su esposo antes de una decisión financiera grande y no dispone del dinero de la familia a solas: la consulta protege la confianza."
+        },
+        {
+          "t": "p",
+          "x": "Si se equivoca en una inversión, lo reconoce, corrige y no oculta lo que multiplicaría la pérdida."
+        },
+        {
+          "t": "p",
+          "x": "Entrena a sus hijos en una cuenta sencilla: cuánto entra, cuánto se gasta y cuánto se ahorra, una vez al mes."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que el dinero lo trae Alá y que el medio es solo causa: no se absorbe en cuentas hasta olvidar la oración y la caridad."
+        },
+        {
+          "t": "p",
+          "x": "Guarda su testamento escrito y firmado e informa a quien corresponda de su lugar: la disputa entre herederos empieza por la ambigüedad."
+        },
+        {
+          "t": "p",
+          "x": "La mujer elige una hora fija cada mes para revisar gastos, lejos del cansancio y la presión, y escribe con calma."
+        },
+        {
+          "t": "p",
+          "x": "Si administra el dinero de la casa, pone reglas sencillas que todos conocen: la claridad evita disputas y reproches."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de las tarjetas de crédito salvo necesidad y paga a tiempo, pues los intereses comen el dinero poco a poco."
+        },
+        {
+          "t": "p",
+          "x": "Si quiere comprar algo caro, espera dos días antes de decidir: muchos deseos desaparecen con la espera."
+        },
+        {
+          "t": "p",
+          "x": "Aprende que el zakat no disminuye el dinero, sino que lo multiplica y lo purifica, y no duda en pagarlo."
+        },
+        {
+          "t": "p",
+          "x": "Anima a su esposo a ahorrar sin presionar: la meta compartida necesita paciencia de ambos."
+        },
+        {
+          "t": "p",
+          "x": "Si enferma o el trabajo se interrumpe, el ahorro protege a la familia: la decisión correcta se agradece."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de la estafa que llega en nombre de inversión o caridad y verifica la entidad antes de pagar."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos que el dinero es depósito: no toman de la bolsa de casa sin permiso ni cuentan a extraños lo que la familia posee."
+        },
+        {
+          "t": "p",
+          "x": "Reúne los documentos en un archivo: contratos, facturas y garantías, e informa a su esposo de su lugar."
+        },
+        {
+          "t": "p",
+          "x": "La mujer fija sus prioridades financieras: lo esencial primero, luego las necesidades y después los deseos; ordenar prioridades evita el arrepentimiento."
+        },
+        {
+          "t": "p",
+          "x": "Si el ingreso familiar es variable, ahorra más en los meses buenos para cubrir los débiles."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta por el contrato antes de firmar y lee las condiciones: algunos contratos ocultan obligaciones pesadas."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de los préstamos rápidos que prometen sin garantías: la mayoría esconde intereses altos."
+        },
+        {
+          "t": "p",
+          "x": "Aprende que la caridad no disminuye el dinero, sino que lo bendice, y le asigna una parte fija cada mes."
+        },
+        {
+          "t": "p",
+          "x": "Si tiene un pequeño negocio, calcula costes y ganancias con sinceridad y no confía solo en el entusiasmo."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos la diferencia entre necesidad y deseo: se preguntan antes de comprar si de verdad lo necesitan."
+        },
+        {
+          "t": "p",
+          "x": "Hace un fondo común de emergencia para la familia, en el que todos participan según su capacidad, y todos sienten la responsabilidad."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que el contentamiento es riqueza: quien se contenta con lo que Alá le da no lo empobrece la falta de dinero, y quien codicia no lo enriquece la abundancia."
+        },
+        {
+          "t": "p",
+          "x": "Pide a Alá bendición en el sustento: el dinero está en manos de Alá, y planificar es causa que no sustituye la súplica."
+        },
+        {
+          "t": "p",
+          "x": "La mujer anota los gastos pequeños, pues son los que consumen el presupuesto sin darse cuenta."
+        },
+        {
+          "t": "p",
+          "x": "El futuro está en manos de Alá, y planificar es usar los medios, con confianza, súplica y sin ansiedad excesiva."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الادخار تدبير لا بخل. تكتب الأسرة ميزانية، وتحفظ للطوارئ، وتتجنب دين الكماليات، وتتعلم الأبناء الادخار، وتسأل الخبراء قبل الاستثمار."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El ahorro es gestión, no tacañería. La familia escribe un presupuesto, reserva para emergencias, evita deudas superfluas, enseña ahorro a los hijos y consulta expertos antes de invertir."
+        }
+      ]
+    }
+  }
+}

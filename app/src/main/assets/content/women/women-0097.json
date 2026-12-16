@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0097",
+  "windowId": "women",
+  "number": 97,
+  "status": "published",
+  "titles": {
+    "ar": "السلامة في البيت والوقاية من الحوادث",
+    "es": "La seguridad en el hogar y la prevención de accidentes"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس السلامة في البيت والوقاية من الحوادث، فحفظ النفس واجب، والتقصير في أسباب الأمان قد يورث ندمًا لا يُصلح."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata la seguridad en el hogar y la prevención de accidentes: proteger la vida es un deber, y descuidar las causas de seguridad puede dejar un arrepentimiento irreparable."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "وَأَنفِقُوا۟ فِى سَبِيلِ ٱللَّهِ وَلَا تُلْقُوا۟ بِأَيْدِيكُمْ إِلَى ٱلتَّهْلُكَةِ ۛ وَأَحْسِنُوٓا۟ ۛ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُحْسِنِينَ",
+          "ref": "البقرة: 195"
+        },
+        {
+          "t": "p",
+          "x": "حفظ النفس من مقاصد الشرع، والوقاية من الحوادث عبادة إذا احتسبت، فالمؤمن لا يلقي بنفسه وأهله إلى التهلكة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ المواد الخطرة: الأدوية والمنظفات والمواد الكيميائية، في مكان مرتفع مغلق بعيدًا عن الأطفال."
+        },
+        {
+          "t": "p",
+          "x": "وتفحص الأسلاك الكهربائية والأجهزة، ولا تستعمل جهازًا تالفًا، وتغلق المقابس التي لا تُستخدم بأغطية أمان."
+        },
+        {
+          "t": "p",
+          "x": "وتضع طفاية حريق في المطبخ، وتعلم الأسرة كيف تستعملها، وتغلق الغاز بعد الطهي وتتحقق قبل النوم."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من ماء السخان الحار، وتضبط درجة حرارة الماء للأطفال، وتبعد الأكواب الساخنة عن حافة الطاولة."
+        },
+        {
+          "t": "p",
+          "x": "وتضع حواجز على السلالم والنوافذ إن كان في البيت أطفال صغار، وتغلق أبواب الشرفات بإحكام."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أرقام الطوارئ: الإسعاف والدفاع المدني والشرطة، وتعلم أولادها كيف يطلبون المساعدة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا وقع حادث، تحفظ الهدوء، وتقدم الإسعاف الأولي إن عرفت، وتتصل بالطوارئ، ولا تعط الدواء بلا معرفة."
+        },
+        {
+          "t": "p",
+          "x": "وتمنع الأطفال من اللعب بأعواد الثقاب والولاعات، وتخبرهم أن النار ليست لعبة، وتشرف على استخدام المطبخ."
+        },
+        {
+          "t": "p",
+          "x": "ويعلم أهل البيت ألا يتركوا الطعام على النار بلا إشراف، وألا يملؤوا المقلاة بالزيت حتى الحافة، فالزيت الساخن يشتعل بسرعة."
+        },
+        {
+          "t": "p",
+          "x": "وتضع الأسرة خطة إخلاء بسيطة، ويعرف الأطفال أين يلتقون عند الخروج، فالترتيب المسبق يمنع الفوضى."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الأجهزة الرخيصة غير المطابقة للمواصفات، وتقرأ تعليمات الاستعمال، فالرخص قد يكلف صحة الإنسان."
+        },
+        {
+          "t": "p",
+          "x": "وتفصل المياه والكهرباء عن الأجهزة قبل إصلاحها، وتستدعي مختصًا بدل أن تلمس الأسلاك بيدها."
+        },
+        {
+          "t": "p",
+          "x": "وإذا انكسر زجاج، جمعت القطع بعناية ووضعتها في غلاف، حتى لا يجرح طفلًا حافي القدمين."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الأدوية في علبها الأصلية بأسمائها، ولا تخلطها في علبة واحدة، فالخلط يسبب جرعة خاطئة."
+        },
+        {
+          "t": "p",
+          "x": "ويعلم الزوجان الطفل ألا يلمس مقبسًا ولا سلكًا مكشوفًا، ويجعلان الكهرباء فوق مستوى يده."
+        },
+        {
+          "t": "p",
+          "x": "وتفحص المرأة منزلها قبل السفر: غازًا، وكهرباء، وماءً، ونوافذ، فالاطمئنان قبل الخروج يمنع كارثة بعده."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت في الطبخ وأطفالها حولها، أبعدتهم عن الموقد، واستخدمت المقابض الخلفية للقدور."
+        },
+        {
+          "t": "p",
+          "x": "وتتعلم الأسرة الإسعافات الأولية: إطفاء الحريق بطفاية، وتضميد الجرح، وتبريد الحرق بالماء، فالعلم يمنع الذعر."
+        },
+        {
+          "t": "p",
+          "x": "ويعلم الأهل الأطفال ألا يضعوا أيديهم في المقابس، وألا يلعبوا بالأسلاك، ويجعلون الغرف آمنة قبل أن يبدأ الطفل بالحركة."
+        },
+        {
+          "t": "p",
+          "x": "وتفحص المرأة الأدوية منتهية الصلاحية وتتخلص منها بأمان، ولا تعطي دواءً لطفلها من دواء أخيه أو صديقته."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت السخانة تعمل بالماء، ضبطت حرارتها، وتأكدت من وجود فتحة تهوية، فالغازات قد تتراكم بلا رائحة واضحة."
+        },
+        {
+          "t": "p",
+          "x": "وتتحقق الأم من إغلاق الباب والغاز قبل النوم، ولو كانت متعبة، فدقيقتان من الفحص توفران ساعات من القلق."
+        },
+        {
+          "t": "p",
+          "x": "وتضع في الحمام سجادة مضادة للانزلاق، وتبعد السلك عن الماء، فكثير من الحوادث تحدث في لحظة غفلة بسيطة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كان الطفل في سن المشي، أزالت الأشياء الحادة من متناوله وثبتت الأثاث الثقيل."
+        },
+        {
+          "t": "p",
+          "x": "وتعرف المرأة أين مفاتيح الغاز والكهرباء الرئيسية، وتعلم أولادها الكبار إغلاقها عند الحاجة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا نشت رائحة غاز، لم تشعل النور ولا قداحة، وفتحت النافذة وأغلقت المصدر وخرجت، ثم طلبت المختص."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ المرأة رقم الطبيب ومركز السموم، وتعرف ماذا تفعل إذا ابتلع الطفل منظفًا أو دواءً."
+        },
+        {
+          "t": "p",
+          "x": "والمسلم لا يعتمد على الحظ، بل يأخذ بالأسباب ويتوكل، فالوقاية من الحادث عبادة لأنها حفظ للنفس."
+        },
+        {
+          "t": "p",
+          "x": "ويتعلم الطفل أن يبتعد عن النار والقدور الساخنة، وتكرر الأم التحذير بلطف، فالتكرار يبني عادة السلامة."
+        },
+        {
+          "t": "p",
+          "x": "وتمنع الأطفال من ترك الألعاب على الدرج، فالسقطة البسيطة قد تؤدي إلى كسر."
+        },
+        {
+          "t": "p",
+          "x": "وتفحص المرأة الأثاث الثقيل وتثبته، فالأطفال يتسلقونه وقد يسقط عليهم."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت الأم تعمل في المطبخ، وضعت مقابض القدور للداخل، ولبست ملابس لا تتدلى في النار."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب ترك الهاتف أو الشاحن على السرير، فالشحن في الفراش يسبب حريقًا."
+        },
+        {
+          "t": "p",
+          "x": "وإذا خرجت من المنزل لوقت قصير، أغلقت الباب، فالسرقة تبدأ من الغفلة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ زوجها وأولادها رقمها، وتعلمهم ألا يفتحوا الباب لأحد بلا حضور كبير."
+        },
+        {
+          "t": "p",
+          "x": "وإذا سقط شيء على الأرض، نبهت من حولها، والتقطته بعناية، فالانزلاق يحدث في الثانية."
+        },
+        {
+          "t": "p",
+          "x": "وتؤمن المرأة أن أخذ الأسباب لا ينافي التوكل، فالنبي ﷺ كان يحذر ويأخذ بالحذر."
+        },
+        {
+          "t": "p",
+          "x": "وتضع الأم سدادة للأبواب التي تؤدي إلى السلالم، وتغلق باب المطبخ إن كان فيه خطر، فالمنع خير من العلاج."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كان في البيت مسنّ، أزالت السجاد المزلق من طريقه، ووضعت مقابض قريبة من سريره، فالرعاية تشمل الكبير كما تشمل الصغير."
+        },
+        {
+          "t": "p",
+          "x": "وتتأكد من تهوية الغرف التي فيها سخانات، فالاختناق بالغاز يحدث بلا صوت."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الأدوية في خزانة مقفلة إن كان في البيت أطفال، حتى لو كانت على رف مرتفع."
+        },
+        {
+          "t": "p",
+          "x": "وتفحص المرأة ألعاب أولادها، فتزيل الأجزاء الصغيرة التي قد يبتلعها الطفل الصغير."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أولادها أن يغلقوا صنبور الماء بعد الاستعمال، فالإسراف في الماء خطر على الجميع."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت الأسرة تسكن في طابق عالٍ، ثبتت النوافذ بحواجز، فسقوط الطفل من نافذة مأساة لا تُصلح."
+        },
+        {
+          "t": "p",
+          "x": "وتكتب قائمة بما يجب فعله عند الحريق، وتعلقها في المطبخ، فالذاكرة تخون وقت الخوف."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم الأسرة أن الاتصال بالطوارئ ليس عيبًا ولا مبالغة، بل تصرف عاقل عند الحاجة."
+        },
+        {
+          "t": "p",
+          "x": "وتؤمن أن الوقاية تدوم بالتعاون، فيشارك الجميع في الفحص، ولا يُترك الأمر على كاهل الأم وحدها."
+        },
+        {
+          "t": "p",
+          "x": "والسلامة مسؤولية الأسرة كلها، فيشارك الجميع في الفحص والتذكير، ولا يُترك عبؤها على الأم وحدها."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "Y gastad [de buen grado] en la causa de Dios, y que vuestras manos no os arrojen a la destrucción; y perseverad en hacer el bien: ciertamente, Dios ama a quienes hacen el bien.",
+          "ref": "Corán 2:195"
+        },
+        {
+          "t": "p",
+          "x": "Proteger la vida es un objetivo de la Ley, y prevenir accidentes es adoración si se busca la recompensa: el creyente no arroja a sí mismo ni a su familia a la perdición."
+        },
+        {
+          "t": "p",
+          "x": "Guarda las sustancias peligrosas —medicinas, limpiadores y productos químicos— en un lugar alto y cerrado, lejos de los niños."
+        },
+        {
+          "t": "p",
+          "x": "Revisa los cables y aparatos eléctricos, no usa un aparato dañado y cubre los enchufes sin uso con protectores."
+        },
+        {
+          "t": "p",
+          "x": "Coloca un extintor en la cocina, enseña a la familia a usarlo, cierra el gas tras cocinar y verifica antes de dormir."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida del agua caliente del calentador, ajusta la temperatura para los niños y aleja los vasos calientes del borde de la mesa."
+        },
+        {
+          "t": "p",
+          "x": "Pone barreras en escaleras y ventanas si hay niños pequeños y cierra bien las puertas de los balcones."
+        },
+        {
+          "t": "p",
+          "x": "Guarda los números de emergencia —ambulancia, bomberos y policía— y enseña a sus hijos cómo pedir ayuda."
+        },
+        {
+          "t": "p",
+          "x": "Si ocurre un accidente, mantiene la calma, presta primeros auxilios si sabe, llama a emergencias y no da medicamentos sin conocimiento."
+        },
+        {
+          "t": "p",
+          "x": "Impide que los niños jueguen con cerillas y encendedores, les dice que el fuego no es un juego y supervisa el uso de la cocina."
+        },
+        {
+          "t": "p",
+          "x": "Quienes viven en la casa no dejan la comida al fuego sin vigilancia ni llenan la sartén de aceite hasta el borde, pues el aceite caliente se inflama rápido."
+        },
+        {
+          "t": "p",
+          "x": "La familia hace un plan sencillo de evacuación y los niños saben dónde reunirse al salir: la preparación evita el desorden."
+        },
+        {
+          "t": "p",
+          "x": "Evita aparatos baratos que no cumplen normas y lee las instrucciones de uso: lo barato puede costar la salud."
+        },
+        {
+          "t": "p",
+          "x": "Separa el agua y la electricidad de los aparatos antes de repararlos, y llama a un especialista en lugar de tocar los cables con la mano."
+        },
+        {
+          "t": "p",
+          "x": "Si se rompe un cristal, recoge los pedazos con cuidado y los mete en una envoltura para que un niño descalzo no se hiera."
+        },
+        {
+          "t": "p",
+          "x": "Guarda los medicamentos en sus cajas originales con sus nombres, sin mezclarlos en una sola caja, pues la mezcla causa dosis equivocada."
+        },
+        {
+          "t": "p",
+          "x": "Los esposos enseñan al niño a no tocar enchufes ni cables expuestos y dejan la electricidad fuera de su alcance."
+        },
+        {
+          "t": "p",
+          "x": "La mujer revisa su casa antes de viajar: gas, electricidad, agua y ventanas; la tranquilidad antes de salir evita una tragedia después."
+        },
+        {
+          "t": "p",
+          "x": "Si cocina con sus hijos cerca, los aleja del fogón y usa las asas traseras de las ollas."
+        },
+        {
+          "t": "p",
+          "x": "La familia aprende primeros auxilios: apagar el fuego con extintor, vendar una herida y enfriar una quemadura con agua; el saber evita el pánico."
+        },
+        {
+          "t": "p",
+          "x": "Los padres enseñan a los niños a no meter las manos en enchufes ni jugar con cables, y hacen las habitaciones seguras antes de que el niño empiece a moverse."
+        },
+        {
+          "t": "p",
+          "x": "La mujer revisa los medicamentos caducados y se deshace de ellos con seguridad, y no da a su hijo una medicina de su hermano o amiga."
+        },
+        {
+          "t": "p",
+          "x": "Si el calentador funciona con agua, ajusta su temperatura y comprueba que haya ventilación: los gases pueden acumularse sin olor claro."
+        },
+        {
+          "t": "p",
+          "x": "La madre verifica antes de dormir que la puerta y el gas estén cerrados, aunque esté cansada: dos minutos de revisión evitan horas de angustia."
+        },
+        {
+          "t": "p",
+          "x": "Pone una alfombra antideslizante en el baño y aleja el cable del agua: muchos accidentes ocurren en un momento de distracción mínima."
+        },
+        {
+          "t": "p",
+          "x": "Si el niño anda, retira de su alcance los objetos cortantes y fija los muebles pesados."
+        },
+        {
+          "t": "p",
+          "x": "La mujer sabe dónde están las llaves generales de gas y electricidad y enseña a los hijos mayores a cerrarlas cuando haga falta."
+        },
+        {
+          "t": "p",
+          "x": "Si huele a gas, no enciende la luz ni un mechero, abre la ventana, cierra la fuente y sale, y luego llama al especialista."
+        },
+        {
+          "t": "p",
+          "x": "Guarda el número del médico y del centro de intoxicaciones y sabe qué hacer si el niño ingiere limpiador o medicamento."
+        },
+        {
+          "t": "p",
+          "x": "El musulmán no confía en la suerte, sino que usa los medios y confía: prevenir el accidente es adoración porque preserva la vida."
+        },
+        {
+          "t": "p",
+          "x": "El niño aprende a alejarse del fuego y de las ollas calientes, y la madre repite la advertencia con suavidad: la repetición construye el hábito de seguridad."
+        },
+        {
+          "t": "p",
+          "x": "Impide que los niños dejen juguetes en las escaleras, pues una caída leve puede terminar en fractura."
+        },
+        {
+          "t": "p",
+          "x": "La mujer revisa y fija los muebles pesados, ya que los niños trepan por ellos y pueden caer encima."
+        },
+        {
+          "t": "p",
+          "x": "Si cocina, coloca los mangos de las ollas hacia dentro y viste ropa que no cuelgue sobre el fuego."
+        },
+        {
+          "t": "p",
+          "x": "Evita dejar el móvil o el cargador sobre la cama: cargar en la cama provoca incendios."
+        },
+        {
+          "t": "p",
+          "x": "Si sale de casa aunque sea un momento, cierra la puerta: el robo empieza con el descuido."
+        },
+        {
+          "t": "p",
+          "x": "Guarda su número en el teléfono de su esposo e hijos y les enseña a no abrir la puerta a nadie sin un adulto."
+        },
+        {
+          "t": "p",
+          "x": "Si algo cae al suelo, avisa a quienes están cerca y lo recoge con cuidado: el resbalón ocurre en un segundo."
+        },
+        {
+          "t": "p",
+          "x": "La mujer cree que usar los medios no contradice la confianza: el Profeta ﷺ advertía y tomaba precauciones."
+        },
+        {
+          "t": "p",
+          "x": "La madre pone una barrera en las puertas que dan a la escalera y cierra la puerta de la cocina si hay peligro: prevenir es mejor que curar."
+        },
+        {
+          "t": "p",
+          "x": "Si en la casa vive una persona mayor, quita las alfombras resbaladizas de su camino y coloca asideros cerca de su cama: el cuidado incluye al grande como al pequeño."
+        },
+        {
+          "t": "p",
+          "x": "Comprueba la ventilación de las habitaciones con calentadores: la asfixia por gas ocurre sin ruido."
+        },
+        {
+          "t": "p",
+          "x": "Guarda los medicamentos en un armario con llave si hay niños, aunque estén en un estante alto."
+        },
+        {
+          "t": "p",
+          "x": "La mujer revisa los juguetes de sus hijos y retira las piezas pequeñas que el niño pequeño podría tragar."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos a cerrar el grifo tras usarlo: derrochar agua es un peligro para todos."
+        },
+        {
+          "t": "p",
+          "x": "Si la familia vive en un piso alto, fija las ventanas con barreras: la caída de un niño por una ventana es una tragedia irreparable."
+        },
+        {
+          "t": "p",
+          "x": "Escribe una lista de qué hacer en caso de incendio y la cuelga en la cocina: la memoria falla en el miedo."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a la familia que llamar a emergencias no es vergüenza ni exageración, sino actuar con sensatez."
+        },
+        {
+          "t": "p",
+          "x": "Cree que la prevención dura con la cooperación: todos participan en la revisión y no se deja el asunto solo a la madre."
+        },
+        {
+          "t": "p",
+          "x": "La seguridad es responsabilidad de toda la familia: todos participan en la revisión y el recuerdo, y no se deja su carga solo a la madre."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "حفظ النفس واجب. تحفظ المواد الخطرة، وتفحص الكهرباء والغاز، وتضع طفاية ووسائل أمان للأطفال، وتحفظ أرقام الطوارئ، وتتصرف بهدوء عند الحادث."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Proteger la vida es un deber. Se guardan las sustancias peligrosas, se revisan electricidad y gas, se coloca extintor y protectores para niños, se guardan números de emergencia y se actúa con calma en el accidente."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0099",
+  "windowId": "women",
+  "number": 99,
+  "status": "published",
+  "titles": {
+    "ar": "العناية بالجلد والشعر",
+    "es": "El cuidado de la piel y el cabello"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس العناية بالجلد والشعر، فهما من نعم الله التي تحتاج نظافة وترطيبًا ووقاية، لا إسرافًا في المنتجات ولا إهمالًا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata el cuidado de la piel y el cabello: son bendiciones de Alá que necesitan limpieza, hidratación y prevención, sin derroche en productos ni descuido."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا قُمْتُمْ إِلَى ٱلصَّلَوٰةِ فَٱغْسِلُوا۟ وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى ٱلْمَرَافِقِ وَٱمْسَحُوا۟ بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى ٱلْكَعْبَيْنِ ۚ وَإِن كُنتُمْ جُنُبًۭا فَٱطَّهَّرُوا۟ ۚ وَإِن كُنتُم مَّرْضَىٰٓ أَوْ عَلَىٰ سَفَرٍ أَوْ جَآءَ أَحَدٌۭ مِّنكُم مِّنَ ٱلْغَآئِطِ أَوْ لَٰمَسْتُمُ ٱلنِّسَآءَ فَلَمْ تَجِدُوا۟ مَآءًۭ فَتَيَمَّمُوا۟ صَعِيدًۭا طَيِّبًۭا فَٱمْسَحُوا۟ بِوُجُوهِكُمْ وَأَيْدِيكُم مِّنْهُ ۚ مَا يُرِيدُ ٱللَّهُ لِيَجْعَلَ عَلَيْكُم مِّنْ حَرَجٍۢ وَلَٰكِن يُرِيدُ لِيُطَهِّرَكُمْ وَلِيُتِمَّ نِعْمَتَهُۥ عَلَيْكُمْ لَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "المائدة: 6"
+        },
+        {
+          "t": "p",
+          "x": "الجلد والشعر من نعم الله، والعناية بهما نظافة وشكر، لا تكلف ولا مبالغة في الأسعار."
+        },
+        {
+          "t": "p",
+          "x": "تغسل المرأة وجهها بلطف بغسول مناسب، وترطبه، وتتجنب المواد القاسية التي تجففه أو تحرقه."
+        },
+        {
+          "t": "p",
+          "x": "وتستعمل واقي الشمس عند التعرض للشمس، فهو يحمي من التصبغات ويقي من أضرار الأشعة."
+        },
+        {
+          "t": "p",
+          "x": "وتغسل شعرها حسب حاجته، وتستخدم بلسمًا مناسبًا، وتتجنب الحرارة العالية والشد المستمر."
+        },
+        {
+          "t": "p",
+          "x": "ومن تعاني تساقطًا شديدًا أو قشرة أو حكة، راجعت الطبيبة، فقد يكون السبب نقص حديد أو غدة أو مرضًا جلديًا."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب المنتجات المجهولة التي تعد بتبييض فوري، فقد تحتوي مواد ضارة، والجمال الحقيقي صحة لا لون."
+        },
+        {
+          "t": "p",
+          "x": "وتشرب الماء وتنام جيدًا وتأكل خضارًا وفواكه، فالبشرة تتأثر بالتغذية والنوم أكثر من كثير من الكريمات."
+        },
+        {
+          "t": "p",
+          "x": "وتعتدل في استخدام المكياج، وتزيله قبل النوم، ولا تشارك أدوات التجميل مع غيرها."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من العلاجات المجهولة في الشبكات، وتسأل طبيبة الجلد قبل أي إجراء أو حقن."
+        },
+        {
+          "t": "p",
+          "x": "والعناية بالجسم تشمل اليدين والقدمين والأظافر، فالنظافة كاملة لا جزئية."
+        },
+        {
+          "t": "p",
+          "x": "ويختلف الجلد باختلاف الأعمار، فجلد الطفل يحتاج لطفًا، وجلد الكبير يحتاج ترطيبًا أكثر."
+        },
+        {
+          "t": "p",
+          "x": "وتستعمل المرأة كريمًا مناسبًا لنوع بشرتها، وتجربه على جزء صغير قبل استعماله كاملًا."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الاستحمام بماء شديد السخونة، فالحرارة تزيل الزيوت الطبيعية وتجفف الجلد."
+        },
+        {
+          "t": "p",
+          "x": "وإذا ظهرت بقعة متغيرة أو قرحة لا تلتئم، راجعت الطبيبة فورًا، فالفحص المبكر ينقذ."
+        },
+        {
+          "t": "p",
+          "x": "وتقص أظافرها بانتظام وتنظفها، فالأظافر الطويلة تجمع الأوساخ وتجرح الجلد."
+        },
+        {
+          "t": "p",
+          "x": "وتختار شامبو مناسبًا لشعرها، ولا تغسله يوميًا إن كان جافًا، فالغسل المفرط يضره."
+        },
+        {
+          "t": "p",
+          "x": "وتحمي شعرها من الشمس والرياح بغطاء مناسب، وتجففه بلطف لا بفرك عنيف."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت تعاني من قشرة مستمرة، استشرت الطبيبة، فبعض القشرة تحتاج دواءً موضعيًا."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الصبغات المتكررة والمواد الكيميائية القاسية، فتغيير لون الشعر لا يستوجب إتلافه."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الجمال الحقيقي في الصحة والنظافة وحسن الخلق، فلا تذل نفسها لأجل صورة."
+        },
+        {
+          "t": "p",
+          "x": "وتلاحظ المرأة بشرتها في الضوء الطبيعي، وتسأل الطبيبة إن ظهر لون غير معتاد، فبعض التغيرات تحتاج فحصًا."
+        },
+        {
+          "t": "p",
+          "x": "وتستعمل كريم الوقاية قبل الخروج بوقت كافٍ، وتجديده إن طالت المدة، فالشمس لا تؤذي فقط في الصيف."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب مشاركة الكريمات والفرش مع صديقاتها، فالجلد ينقل الجراثيم كما ينقل غيره."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت تضع حجابًا، ذكرت أن التعرق تحت الغطاء يحتاج غسلًا وتجفيفًا، فالرطوبة تسبب تهيجًا."
+        },
+        {
+          "t": "p",
+          "x": "وتختار ملابس قطنية مريحة، فبعض الأقمشة الصناعية تزيد التعرق والحساسية."
+        },
+        {
+          "t": "p",
+          "x": "وإذا ظهر شعرها يتساقط بعد الولادة، عرفت أن ذلك قد يكون طبيعيًا مؤقتًا، وراجعت الطبيبة إن طال."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب شد الشعر بقوة أو سحبه في الضفائر، فالشد المستمر يسبب الصداع وتساقط الشعر."
+        },
+        {
+          "t": "p",
+          "x": "وإذا استعملت زيوتًا، اختارت ما يناسب شعرها، وغسلته قبل النوم إن كان ثقيلًا."
+        },
+        {
+          "t": "p",
+          "x": "وتشرب الماء وتتجنب السهر، فأثر النوم والتغذية يظهر في الوجه والشعر قبل أي كريم."
+        },
+        {
+          "t": "p",
+          "x": "وتجد الجمال في الاعتدال، فلا تتبع كل إعلان، وتسأل نفسها: هل هذا ينفعني فعلًا أم يريد مني الشراء؟"
+        },
+        {
+          "t": "p",
+          "x": "وإذا استعملت كريمًا جديدًا وظهر احمرار، أوقفت فورًا وغسلته، وراجعت الطبيبة إن استمر."
+        },
+        {
+          "t": "p",
+          "x": "وتفرق بين الجلد الجاف والدهني، فلكل نوع عناية مختلفة، ولا ينفع تقليد غيرها في المنتجات."
+        },
+        {
+          "t": "p",
+          "x": "وتحمي يديها عند تنظيف البيت بالقفازات، فالمنظفات تجفف الجلد أكثر من الشمس."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت ترضع، تجنبت وضع الكريمات على الثدي إلا ما وصفته الطبيبة، فالطفل يتناولها."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب إزالة الشعر بطرق مؤذية، وتستعمل وسائل آمنة، وتسأل المختصة إن احتاجت."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كان الشعر متشابكًا، فكّته بلطف من الأطراف، لا من الجذور، حتى لا يتساقط."
+        },
+        {
+          "t": "p",
+          "x": "وتنتظر بين صبغة وأخرى وقتًا كافيًا، وتعتني بترطيب الشعر بعدها."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن لون البشرة وطبيعة الشعر لا يحددان القيمة، فالإنسان يُوزن بالتقوى والعمل."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل العناية بالجسد بابًا لشكر النعمة، فتعتني به بلا قلق ولا مقارنة."
+        },
+        {
+          "t": "p",
+          "x": "وتغسل المرأة وجهها مرتين يوميًا بلطف، فلا الإفراط في الغسل ينفع ولا الإهمال يليق."
+        },
+        {
+          "t": "p",
+          "x": "وتستعمل منديلًا نظيفًا لتجفيف الوجه، ولا تفرك بشرتها بقوة، فالرفق يحفظ نضارتها."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت بشرتها حساسة، اختارت منتجات بلا عطر قوي، وجربت الجديد على منطقة صغيرة أولًا."
+        },
+        {
+          "t": "p",
+          "x": "وتحمي شعرها من الحرارة عند التصفيف، وتستعمل واقيًا حراريًا إن لزم، وتقلل من المكواة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا لاحظت تغيرًا في لون الأظافر أو تقصفها، راجعت الطبيبة، فبعض التغيرات تدل على نقص غذائي."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب مشاركة المناشف وأدوات المكياج، فالأمراض الجلدية تنتقل بسهولة."
+        },
+        {
+          "t": "p",
+          "x": "وتنام ساعات كافية، فقلة النوم تظهر على الوجه قبل أي شيء آخر."
+        },
+        {
+          "t": "p",
+          "x": "وتشرب الماء بانتظام، لا دفعة واحدة عند العطش، فالجفاف يؤثر على الجلد والشعر معًا."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل العناية عادة يومية بسيطة، لا حملًا ثقيلًا يستهلك وقتها ومالها، فالاعتدال أبقى."
+        },
+        {
+          "t": "p",
+          "x": "وتتذكر أن الجمال الحقيقي في صفاء القلب وحسن الخلق، فالعناية بالظاهر لا تُغني عن طهارة الباطن."
+        },
+        {
+          "t": "p",
+          "x": "وتستعمل قبعة أو غطاءً يحمي شعرها من الشمس عند الخروج في الصيف."
+        },
+        {
+          "t": "p",
+          "x": "والاعتدال هو الأصل: لا إهمال يضر ولا إسراف يشغل، والجمال النافع ما جمع النظافة والصحة والقناعة."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Cuando os dispongáis a rezar, lavaos la cara, las manos y los brazos hasta los codos, y pasaos las manos [mojadas] ligeramente por la cabeza, y [lavaos] los pies hasta los tobillos. Y si estáis en un estado que requiera la ablución mayor, purificaos. Pero si estáis enfermos o de viaje, o acabáis de hacer vuestras necesidades, o habéis cohabitado con una mujer y no encontráis agua, recurrid a tierra limpia y pasáosla ligeramente por el rostro y las manos. Dios no quiere imponeros la dificultad, sino que quiere purificaros y concederos la medida completa de Sus bendiciones, para que esto os mueva a ser agradecidos.",
+          "ref": "Corán 5:6"
+        },
+        {
+          "t": "p",
+          "x": "La piel y el cabello son bendiciones de Alá, y cuidarlos es limpieza y gratitud, no afectación ni exceso de precios."
+        },
+        {
+          "t": "p",
+          "x": "La mujer lava su rostro con suavidad con un limpiador adecuado, lo hidrata y evita sustancias duras que lo secan o queman."
+        },
+        {
+          "t": "p",
+          "x": "Usa protector solar al exponerse al sol: protege de las manchas y previene el daño de los rayos."
+        },
+        {
+          "t": "p",
+          "x": "Lava su cabello según su necesidad, usa acondicionador adecuado y evita el calor alto y la tensión constante."
+        },
+        {
+          "t": "p",
+          "x": "Quien sufre caída intensa, caspa o picor consulta a la médica: puede deberse a falta de hierro, tiroides o enfermedad cutánea."
+        },
+        {
+          "t": "p",
+          "x": "Evita productos desconocidos que prometen blanqueamiento inmediato, pues pueden contener sustancias dañinas; la belleza real es salud, no color."
+        },
+        {
+          "t": "p",
+          "x": "Bebe agua, duerme bien y come verduras y frutas: la piel se afecta por la alimentación y el sueño más que por muchas cremas."
+        },
+        {
+          "t": "p",
+          "x": "Es moderada en el maquillaje, lo retira antes de dormir y no comparte utensilios de belleza con otras."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de tratamientos desconocidos en las redes y consulta a la dermatóloga antes de cualquier procedimiento o inyección."
+        },
+        {
+          "t": "p",
+          "x": "El cuidado del cuerpo incluye manos, pies y uñas: la limpieza es completa, no parcial."
+        },
+        {
+          "t": "p",
+          "x": "La piel difiere con la edad: la del niño necesita delicadeza y la de la persona mayor más hidratación."
+        },
+        {
+          "t": "p",
+          "x": "La mujer usa crema adecuada a su tipo de piel y la prueba en una parte pequeña antes de usarla por completo."
+        },
+        {
+          "t": "p",
+          "x": "Evita bañarse con agua muy caliente: el calor elimina los aceites naturales y reseca la piel."
+        },
+        {
+          "t": "p",
+          "x": "Si aparece una mancha cambiante o una llaga que no sana, consulta de inmediato a la médica: el examen temprano salva."
+        },
+        {
+          "t": "p",
+          "x": "Corta y limpia sus uñas con regularidad: las uñas largas acumulan suciedad y hieren la piel."
+        },
+        {
+          "t": "p",
+          "x": "Elige champú adecuado a su cabello y no lo lava a diario si es seco: el lavado excesivo lo daña."
+        },
+        {
+          "t": "p",
+          "x": "Protege su cabello del sol y el viento con una cubierta adecuada y lo seca con suavidad, sin frotar con violencia."
+        },
+        {
+          "t": "p",
+          "x": "Si sufre caspa persistente, consulta a la médica: algunos casos necesitan medicamento tópico."
+        },
+        {
+          "t": "p",
+          "x": "Evita teñir con frecuencia y productos químicos fuertes: cambiar el color del cabello no exige estropearlo."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la belleza verdadera está en la salud, la limpieza y el buen carácter: no se humilla por una imagen."
+        },
+        {
+          "t": "p",
+          "x": "La mujer observa su piel con luz natural y pregunta a la médica si aparece un color inusual, pues algunos cambios requieren examen."
+        },
+        {
+          "t": "p",
+          "x": "Usa crema protectora antes de salir con tiempo suficiente y la renueva si se alarga la exposición: el sol no daña solo en verano."
+        },
+        {
+          "t": "p",
+          "x": "Evita compartir cremas y cepillos con amigas, pues la piel transmite gérmenes como cualquier otra parte."
+        },
+        {
+          "t": "p",
+          "x": "Si usa velo, recuerda que la transpiración bajo la cubierta necesita lavado y secado, pues la humedad irrita."
+        },
+        {
+          "t": "p",
+          "x": "Elige ropa interior de algodón cómoda: algunos tejidos sintéticos aumentan la sudoración y la sensibilidad."
+        },
+        {
+          "t": "p",
+          "x": "Si nota que se le cae el cabello tras el parto, sabe que puede ser temporal y normal, y consulta a la médica si se prolonga."
+        },
+        {
+          "t": "p",
+          "x": "Evita tirar del cabello con fuerza en trenzas apretadas: la tensión continua causa dolor de cabeza y caída."
+        },
+        {
+          "t": "p",
+          "x": "Si usa aceites, elige el adecuado a su cabello y lo lava antes de dormir si es pesado."
+        },
+        {
+          "t": "p",
+          "x": "Bebe agua y evita el desvelo: el efecto del sueño y la alimentación se ve en rostro y cabello antes que en cualquier crema."
+        },
+        {
+          "t": "p",
+          "x": "Encuentra la belleza en la moderación: no sigue cada anuncio y se pregunta: ¿esto me beneficia realmente o solo quiere que compre?"
+        },
+        {
+          "t": "p",
+          "x": "Si usa una crema nueva y aparece enrojecimiento, la suspende de inmediato, la lava y consulta a la médica si continúa."
+        },
+        {
+          "t": "p",
+          "x": "Distingue entre piel seca y grasa: cada tipo requiere cuidado distinto y copiar a otra no sirve."
+        },
+        {
+          "t": "p",
+          "x": "Protege sus manos con guantes al limpiar, pues los limpiadores resecan la piel más que el sol."
+        },
+        {
+          "t": "p",
+          "x": "Si amamanta, evita poner cremas en el pecho salvo las recetadas, porque el niño las ingiere."
+        },
+        {
+          "t": "p",
+          "x": "Evita métodos dolorosos para depilar y usa medios seguros, y pregunta a una especialista si lo necesita."
+        },
+        {
+          "t": "p",
+          "x": "Si el cabello está enredado, lo desenreda con suavidad desde las puntas, no desde la raíz, para que no se caiga."
+        },
+        {
+          "t": "p",
+          "x": "Espera tiempo suficiente entre tinturas y cuida la hidratación del cabello después."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que el color de la piel y la naturaleza del cabello no determinan el valor: la persona se pesa por piedad y obra."
+        },
+        {
+          "t": "p",
+          "x": "Hace del cuidado del cuerpo una puerta de gratitud: lo cuida sin ansiedad ni comparación."
+        },
+        {
+          "t": "p",
+          "x": "La mujer lava su rostro dos veces al día con suavidad: ni el lavado excesivo beneficia ni el descuido es digno."
+        },
+        {
+          "t": "p",
+          "x": "Usa un paño limpio para secar el rostro y no frota su piel con fuerza: la suavidad conserva su frescura."
+        },
+        {
+          "t": "p",
+          "x": "Si su piel es sensible, elige productos sin perfume fuerte y prueba lo nuevo en una zona pequeña primero."
+        },
+        {
+          "t": "p",
+          "x": "Protege su cabello del calor al peinarlo, usa protector térmico si hace falta y reduce la plancha."
+        },
+        {
+          "t": "p",
+          "x": "Si nota un cambio en el color o fragilidad de las uñas, consulta a la médica: algunos cambios indican carencia nutricional."
+        },
+        {
+          "t": "p",
+          "x": "Evita compartir toallas y utensilios de maquillaje: las enfermedades de la piel se transmiten con facilidad."
+        },
+        {
+          "t": "p",
+          "x": "Duerme horas suficientes: la falta de sueño se ve en el rostro antes que nada."
+        },
+        {
+          "t": "p",
+          "x": "Bebe agua con regularidad, no de golpe al tener sed: la deshidratación afecta piel y cabello a la vez."
+        },
+        {
+          "t": "p",
+          "x": "Hace del cuidado una rutina diaria sencilla, no una carga que consuma tiempo y dinero: la moderación dura más."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la belleza verdadera está en la pureza del corazón y el buen carácter: cuidar lo exterior no sustituye la pureza interior."
+        },
+        {
+          "t": "p",
+          "x": "Usa sombrero o cubierta que protege su cabello del sol al salir en verano."
+        },
+        {
+          "t": "p",
+          "x": "La moderación es la base: ni descuido que dañe ni derroche que ocupe; la belleza útil une limpieza, salud y contentamiento."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الجلد والشعر نعمتان تحتاجان نظافة وترطيبًا ووقاية. تغسل المرأة وترطب، وتستعمل واقي الشمس، وتتجنب المنتجات الضارة، وتسأل الطبيبة عند المشكلة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La piel y el cabello son dos bendiciones que necesitan limpieza, hidratación y prevención. La mujer lava e hidrata, usa protector solar, evita productos dañinos y consulta a la médica ante un problema."
+        }
+      ]
+    }
+  }
+}
