@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 100,
+  "count": 105,
   "lessons": [
     {
       "id": "women-0001",
@@ -901,6 +901,51 @@
       "titles": {
         "ar": "الصبر على الأذى وحسن معاملة المسيء",
         "es": "La paciencia ante el daño y el buen trato al que ofende"
+      }
+    },
+    {
+      "id": "women-0101",
+      "number": 101,
+      "status": "published",
+      "titles": {
+        "ar": "الوقاية من هشاشة العظام وصحة العظام للمرأة",
+        "es": "La prevención de la osteoporosis y la salud de los huesos de la mujer"
+      }
+    },
+    {
+      "id": "women-0102",
+      "number": 102,
+      "status": "published",
+      "titles": {
+        "ar": "تعزيز ثقة البنت بنفسها وعدم مقارنتها بغيرها",
+        "es": "Fortalecer la confianza de la niña en sí misma y no compararla con otras"
+      }
+    },
+    {
+      "id": "women-0103",
+      "number": 103,
+      "status": "published",
+      "titles": {
+        "ar": "التغذية الصحية والاعتدال في الطعام للمرأة",
+        "es": "La alimentación saludable y la moderación en la comida de la mujer"
+      }
+    },
+    {
+      "id": "women-0104",
+      "number": 104,
+      "status": "published",
+      "titles": {
+        "ar": "الاستعداد لرمضان وتنظيم العبادة مع مسؤوليات البيت",
+        "es": "La preparación para Ramadán y la organización de la adoración con las responsabilidades del hogar"
+      }
+    },
+    {
+      "id": "women-0105",
+      "number": 105,
+      "status": "published",
+      "titles": {
+        "ar": "حماية المرأة من الاحتيال المالي والرقمي",
+        "es": "La protección de la mujer contra el fraude financiero y digital"
       }
     }
   ]

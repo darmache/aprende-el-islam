@@ -1,0 +1,513 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0104",
+  "windowId": "women",
+  "number": 104,
+  "status": "published",
+  "titles": {
+    "ar": "الاستعداد لرمضان وتنظيم العبادة مع مسؤوليات البيت",
+    "es": "La preparación para Ramadán y la organización de la adoración con las responsabilidades del hogar"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس الاستعداد لرمضان وتنظيم العبادة مع مسؤوليات البيت، فرمضان موسم لا يُدخل عليه فجأة، بل يُهيأ له القلب والبيت قبل قدومه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata la preparación para Ramadán y la organización de la adoración con las responsabilidades del hogar: Ramadán es una temporada que no se aborda de golpe, sino que se prepara el corazón y la casa antes de su llegada."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًۭى لِّلنَّاسِ وَبَيِّنَٰتٍۢ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "البقرة: 185"
+        },
+        {
+          "t": "p",
+          "x": "رمضان شهر القرآن والرحمة، والاستعداد له عبادة، فمن هيأ قلبه وبيته دخل الموسم بنشاط لا بإرهاق."
+        },
+        {
+          "t": "p",
+          "x": "ويبدأ الاستعداد بقضاء ما فات من صيام إن كان، وردّ المظالم، وطلب العفو من الناس قبل أن تُشغل الأيام."
+        },
+        {
+          "t": "p",
+          "x": "وتنظم المرأة وقتها: تحدد ساعة للتلاوة، وساعة للصلاة، وساعة للطبخ، فلا يطغى جانب على جانب."
+        },
+        {
+          "t": "p",
+          "x": "وتعد قائمة وجبات بسيطة للشهر، وتشتري الأساسيات قبل الزحام، فالتخطيط يخفف ضغط المطبخ."
+        },
+        {
+          "t": "p",
+          "x": "وتتفق مع أهل البيت على توزيع المهام: من يغسل الأطباق، ومن يوقظ الآخرين للسحور، فالعبادة تحتاج تعاونًا."
+        },
+        {
+          "t": "p",
+          "x": "وتقلل من الولائم الثقيلة، فالإسراف في الطعام يشغل عن الصلاة ويخالف حكمة الصيام."
+        },
+        {
+          "t": "p",
+          "x": "وتستعد نفسيًا بترك الغيبة والغضب قبل رمضان، فمن لم يتركها قبله صعب عليه تركها فيه."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أولادها معنى الصيام تدريجيًا، وتشجعهم على الصدقة ولو بالقليل، فيكبرون على حب الخير."
+        },
+        {
+          "t": "p",
+          "x": "وتضع خطة للعشر الأواخر: اعتكاف جزئي، وقيام، وصدقة، واعتذار، فلا تمر الليالي بلا أثر."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن رمضان فرصة لا تُعوض، فمن أدركه ولم يغفر له فقد خسر خيرًا كثيرًا."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يبلغها رمضان ويبارك لها فيه، فالدعاء يهيئ القلب أكثر من الترتيبات."
+        },
+        {
+          "t": "p",
+          "x": "وتستعد لرمضان بجدول أسبوعي فيه أوقات الصلاة والصيام والتلاوة والنوم، فالجدول يحمي الوقت من الضياع."
+        },
+        {
+          "t": "p",
+          "x": "وتحدد ختمة قرآن تناسب وقتها، ولو صفحة يوميًا، فالمداومة خير من العجلة."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أولادها الصيام بالتدريج، وتشجعهم على صلاة التراويح ولو في جزء منها."
+        },
+        {
+          "t": "p",
+          "x": "وتتفق مع جاراتها على تبادل الأطباق في بعض الأيام، فالتعاون يخفف العبء ويقوي الجوار."
+        },
+        {
+          "t": "p",
+          "x": "وتقلل من مقاطع الطبخ الطويلة أمام الهاتف، فتلك الساعات تضيع من وقت القيام والتلاوة."
+        },
+        {
+          "t": "p",
+          "x": "وتخصص صندوقًا للصدقة اليومية ولو بمبلغ صغير، فالرمضان شهر الجود."
+        },
+        {
+          "t": "p",
+          "x": "وتستعد لعيد الفطر قبل العشر الأواخر، فلا تشغل ليالي القيام بتنظيف البيت."
+        },
+        {
+          "t": "p",
+          "x": "وتضع قائمة أدعية تدعو بها لنفسها وأسرتها والمسلمين، فالدعاء في الشهر مستجاب."
+        },
+        {
+          "t": "p",
+          "x": "وتعتني بصحتها في الشهر: تنام قليلًا نهارًا، وتشرب ماءً كافيًا بين الإفطار والسحور."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب السهر الطويل بعد التراويح بما يمنع صلاة الفجر، فبركة اليوم في أوله."
+        },
+        {
+          "t": "p",
+          "x": "وتعتذر عن الولائم التي تشغلها عن العبادة بلطف، فالموازنة بين الحقوق مطلوبة."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك زوجها وأولادها في إعداد الإفطار، فيصبح البيت فريقًا لا خادمًا."
+        },
+        {
+          "t": "p",
+          "x": "وبعد رمضان تستمر في الصيام الست من شوال والتلاوة والصدقة، فلا تنقطع بعد الموسم."
+        },
+        {
+          "t": "p",
+          "x": "وتستعد قبل الشهر بإصلاح ذات البين، فردّ المظالم وطلب العفو يفتح أبواب القبول."
+        },
+        {
+          "t": "p",
+          "x": "وتضع قائمة بأدعية وأهداف روحية، فتذكرها في ليالي القيام بلا تشتت."
+        },
+        {
+          "t": "p",
+          "x": "وتتفق مع زوجها على توزيع الوقت، فبعض الليالي لها وبعضها له، فالعدل يحفظ الود."
+        },
+        {
+          "t": "p",
+          "x": "وتخفف الزيارات في العشر الأواخر، فالاعتكاف الجزئي يحتاج هدوءًا."
+        },
+        {
+          "t": "p",
+          "x": "وتعد لأولادها برنامجًا رمضانيًا بسيطًا: صيام جزئي، وصدقة، وحفظ سورة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من إسراف العزائم، فبعض البيوت تنشغل بالطبخ عن الصلاة."
+        },
+        {
+          "t": "p",
+          "x": "وتخصص وقتًا لصلة الرحم بالهاتف، فالصلة لا تنقطع بحجة العبادة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت عاملة، تنظم إجازتها لتدرك بعض ليالي القيام، فالتخطيط عبادة."
+        },
+        {
+          "t": "p",
+          "x": "وتذكي في البيت روح التعاون، فمن أعان أهله على الطاعة شاركهم الأجر."
+        },
+        {
+          "t": "p",
+          "x": "وبعد العيد تقيّم شهرها بصدق: ما الذي نجح؟ وما الذي يحتاج إصلاحًا؟"
+        },
+        {
+          "t": "p",
+          "x": "وتحدد نية صائمة قبل رمضان: صيام إيمانًا واحتسابًا، لا عادة يتبعها الناس."
+        },
+        {
+          "t": "p",
+          "x": "وتضع جدولًا لختم القرآن يقسم الأجزاء على الأيام بحسب طاقتها، ولا تكلف نفسها ما يعجزها."
+        },
+        {
+          "t": "p",
+          "x": "وتعد قائمة بأسماء من تدعو لهم، فتستثمر أوقات الإجابة بدل التشتت."
+        },
+        {
+          "t": "p",
+          "x": "وتخفف من متابعة الأخبار والمكالمات الطويلة في ليالي القيام، فالوقت ثمين."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم بناتها الصيام والصلاة بخشية لا بإرهاب، فالحب يثبت والرهبة تنفر."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك في إفطار جماعي مرة أو مرتين، فالأجر في تفطير الصائم."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ وقتًا لراحة جسدها، فالسهر المفرط يقطع العبادة في اليوم التالي."
+        },
+        {
+          "t": "p",
+          "x": "وتحاسب نفسها كل أسبوع على خطتها، فتصحح المسار قبل أن ينتهي الشهر."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو أن يتقبل الله صيامها وقيامها، فالعبادة تحتاج قبولًا لا إتمامًا فقط."
+        },
+        {
+          "t": "p",
+          "x": "وتجهز ملابس العيد وأغراضه مبكرًا، فلا تنشغل بها في أفضل الليالي."
+        },
+        {
+          "t": "p",
+          "x": "وتخفف الدعوات في العشر الأواخر، وتعتذر بلطف، فالفرصة لا تعود."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن رمضان فرصة لتغيير العادات لا لزيادة الأطباق، فالجود في العبادة قبل الطعام."
+        },
+        {
+          "t": "p",
+          "x": "وتستعين بجدول مكتوب على الحائط، فيتذكره الجميع بلا منازعة."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو لأولادها بالهداية في كل ليلة، فدعاء الوالدين مستجاب."
+        },
+        {
+          "t": "p",
+          "x": "وتضع خطة للعشر الأواخر قبل دخولها، فالفرصة لا تُدرك بالنية وحدها."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أسرتها أن الشهر فرصة للعفو، فتبدأ هي بالعفو عن من أساء."
+        },
+        {
+          "t": "p",
+          "x": "وتخفف من مواقع التواصل في الشهر، فتفرغ القلب للقرآن."
+        },
+        {
+          "t": "p",
+          "x": "وتعد قائمة بالأعمال الصالحة الصغيرة: صدقة، وذكر، وصلة رحم."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الله القبول في كل دعاء، فالعمل بلا قبول كجسد بلا روح."
+        },
+        {
+          "t": "p",
+          "x": "وتقرأ في كل يوم صفحة من تفسير بسيط، فيفهم أهل البيت معاني ما يقرؤون."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل لإفطارها دعاءً خاصًا، فتتذوق معنى العبادة لا مجرد الطعام."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل في بيتها دفترًا للصدقات، فيشارك الأولاد بأسمائهم ولو باليسير."
+        },
+        {
+          "t": "p",
+          "x": "وبعد الشهر تحافظ على ما اكتسبت، فلا يعود البيت إلى ما كان عليه، فالعبرة بالدوام لا بالموسم."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "El mes de Ramadán, en el que se hizo descender [por vez primera] el Qur’an como guía para la humanidad y una prueba evidente de esa guía, y el criterio por el que discernir lo verdadero de lo falso. Así pues, quien de vosotros presencie la llegada de este mes, deberá ayunarlo todo; pero el que esté enfermo o de viaje, [ayunará igual] número de otros días. Dios quiere para vosotros la facilidad y no quiere la dificultad; pero [quiere] que completéis el número [requerido de días] y que ensalcéis a Dios por haberos guiado rectamente, y que [Le] deis gracias.",
+          "ref": "Corán 2:185"
+        },
+        {
+          "t": "p",
+          "x": "Ramadán es el mes del Corán y de la misericordia, y prepararse es adoración: quien prepara su corazón y su casa entra en la temporada con energía, no con agotamiento."
+        },
+        {
+          "t": "p",
+          "x": "La preparación empieza por recuperar los ayunos pendientes, devolver lo ajeno y pedir perdón a la gente antes de que los días se ocupen."
+        },
+        {
+          "t": "p",
+          "x": "La mujer organiza su tiempo: fija una hora para la recitación, una para la oración y otra para cocinar, sin que una parte domine a las demás."
+        },
+        {
+          "t": "p",
+          "x": "Prepara una lista de comidas sencillas para el mes y compra lo básico antes de las aglomeraciones: planificar alivia la presión de la cocina."
+        },
+        {
+          "t": "p",
+          "x": "Acuerda con la familia el reparto de tareas: quién lava los platos y quién despierta a los demás para el suhur; la adoración necesita cooperación."
+        },
+        {
+          "t": "p",
+          "x": "Reduce los banquetes pesados: el exceso de comida distrae de la oración y contradice la sabiduría del ayuno."
+        },
+        {
+          "t": "p",
+          "x": "Se prepara espiritualmente dejando la murmuración y el enfado antes de Ramadán: quien no las dejó antes, difícilmente las dejará en él."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos el sentido del ayuno de forma gradual y los anima a dar caridad aunque sea poco, para que crezcan amando el bien."
+        },
+        {
+          "t": "p",
+          "x": "Traza un plan para los últimos diez días: retiro parcial, oración nocturna, caridad y disculpas, para que las noches no pasen sin fruto."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que Ramadán es una oportunidad irrepetible: quien lo alcanza y no es perdonado ha perdido mucho bien."
+        },
+        {
+          "t": "p",
+          "x": "Pide a Alá que le haga alcanzar Ramadán y le bendiga en él: la súplica prepara el corazón más que los preparativos."
+        },
+        {
+          "t": "p",
+          "x": "Se prepara para Ramadán con un horario semanal que incluye oración, ayuno, recitación y sueño: el horario protege el tiempo de la pérdida."
+        },
+        {
+          "t": "p",
+          "x": "Fija una lectura del Corán adecuada a su tiempo, aunque sea una página diaria: la continuidad es mejor que la prisa."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos el ayuno gradualmente y los anima a la oración nocturna, aunque sea en parte."
+        },
+        {
+          "t": "p",
+          "x": "Acuerda con sus vecinas intercambiar platos algunos días: la cooperación alivia la carga y fortalece la vecindad."
+        },
+        {
+          "t": "p",
+          "x": "Reduce las horas largas de cocina frente al móvil: esas horas se pierden del tiempo de oración y recitación."
+        },
+        {
+          "t": "p",
+          "x": "Destina una caja para la caridad diaria aunque sea poco: Ramadán es el mes de la generosidad."
+        },
+        {
+          "t": "p",
+          "x": "Prepara la fiesta de fin de Ramadán antes de los últimos diez días, para no ocupar las noches de oración limpiando la casa."
+        },
+        {
+          "t": "p",
+          "x": "Hace una lista de súplicas por sí misma, su familia y los musulmanes: la súplica en el mes es respondida."
+        },
+        {
+          "t": "p",
+          "x": "Cuida su salud en el mes: duerme algo de día y bebe agua suficiente entre el iftar y el suhur."
+        },
+        {
+          "t": "p",
+          "x": "Evita el desvelo largo tras la oración nocturna que impide la oración del alba: la bendición del día está en su inicio."
+        },
+        {
+          "t": "p",
+          "x": "Se excusa con amabilidad de los banquetes que la ocupan de la adoración: el equilibrio entre derechos es exigido."
+        },
+        {
+          "t": "p",
+          "x": "Participa con su esposo e hijos en preparar el iftar: la casa se vuelve equipo, no servidumbre."
+        },
+        {
+          "t": "p",
+          "x": "Tras Ramadán continúa con los seis días de Shawal, la recitación y la caridad: no se corta tras la temporada."
+        },
+        {
+          "t": "p",
+          "x": "Se prepara antes del mes reconciliando los corazones: devolver lo ajeno y pedir perdón abre las puertas de la aceptación."
+        },
+        {
+          "t": "p",
+          "x": "Hace una lista de súplicas y metas espirituales para recordarlas en las noches de oración sin distraerse."
+        },
+        {
+          "t": "p",
+          "x": "Acuerda con su esposo el reparto del tiempo: algunas noches para ella y otras para él; la justicia conserva el afecto."
+        },
+        {
+          "t": "p",
+          "x": "Reduce las visitas en los últimos diez días: el retiro parcial necesita calma."
+        },
+        {
+          "t": "p",
+          "x": "Prepara para sus hijos un programa sencillo de Ramadán: ayuno parcial, caridad y memorizar una sura."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida del derroche en invitaciones: algunas casas se ocupan de cocinar y dejan la oración."
+        },
+        {
+          "t": "p",
+          "x": "Reserva un tiempo para mantener el vínculo familiar por teléfono: el parentesco no se corta con la excusa de la adoración."
+        },
+        {
+          "t": "p",
+          "x": "Si trabaja, organiza sus vacaciones para alcanzar algunas noches de oración: planificar es adoración."
+        },
+        {
+          "t": "p",
+          "x": "Aviva en la casa el espíritu de cooperación: quien ayuda a su familia en la obediencia comparte su recompensa."
+        },
+        {
+          "t": "p",
+          "x": "Tras la fiesta evalúa su mes con sinceridad: ¿qué funcionó y qué necesita corrección?"
+        },
+        {
+          "t": "p",
+          "x": "Fija la intención de ayunar antes de Ramadán: ayuno de fe y búsqueda de recompensa, no costumbre que la gente sigue."
+        },
+        {
+          "t": "p",
+          "x": "Hace un plan para terminar el Corán repartiendo las partes según los días y su capacidad, sin imponerse lo que no puede."
+        },
+        {
+          "t": "p",
+          "x": "Prepara una lista de nombres por quienes suplica: aprovecha los momentos de respuesta en lugar de distraerse."
+        },
+        {
+          "t": "p",
+          "x": "Reduce el seguimiento de noticias y las llamadas largas en las noches de oración: el tiempo es valioso."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijas el ayuno y la oración con temor reverente, no con terror: el amor afianza y el miedo aleja."
+        },
+        {
+          "t": "p",
+          "x": "Participa en un iftar comunitario una o dos veces: hay recompensa en dar de comer al ayunante."
+        },
+        {
+          "t": "p",
+          "x": "Reserva un tiempo para descansar el cuerpo: el desvelo excesivo corta la adoración del día siguiente."
+        },
+        {
+          "t": "p",
+          "x": "Se evalúa cada semana en su plan y corrige el rumbo antes de que acabe el mes."
+        },
+        {
+          "t": "p",
+          "x": "Suplica que Alá acepte su ayuno y su oración: la adoración necesita aceptación, no solo realización."
+        },
+        {
+          "t": "p",
+          "x": "Prepara la ropa y los enseres del Eid con antelación, para no ocuparse de ellos en las mejores noches."
+        },
+        {
+          "t": "p",
+          "x": "Reduce las invitaciones en los últimos diez días y se excusa con amabilidad: la oportunidad no vuelve."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que Ramadán es ocasión para cambiar hábitos, no para aumentar platos: la generosidad está en la adoración antes que en la comida."
+        },
+        {
+          "t": "p",
+          "x": "Se ayuda de un horario escrito en la pared: toda la familia lo recuerda sin discusión."
+        },
+        {
+          "t": "p",
+          "x": "Suplica por sus hijos la guía cada noche: la súplica de los padres es respondida."
+        },
+        {
+          "t": "p",
+          "x": "Traza un plan para los últimos diez días antes de entrar en ellos: la oportunidad no se alcanza solo con intención."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda a su familia que el mes es ocasión de perdón, y empieza ella perdonando a quien la ofendió."
+        },
+        {
+          "t": "p",
+          "x": "Reduce las redes sociales en el mes: el corazón se libera para el Corán."
+        },
+        {
+          "t": "p",
+          "x": "Hace una lista de obras buenas pequeñas: caridad, recuerdo de Alá y vínculo familiar."
+        },
+        {
+          "t": "p",
+          "x": "Pide a Alá la aceptación en cada súplica: la obra sin aceptación es cuerpo sin alma."
+        },
+        {
+          "t": "p",
+          "x": "Lee cada día una página de una explicación sencilla, y la familia entiende el sentido de lo que recita."
+        },
+        {
+          "t": "p",
+          "x": "Hace de su iftar una súplica propia, para saborear el sentido de la adoración y no solo la comida."
+        },
+        {
+          "t": "p",
+          "x": "Pone en casa un cuaderno de caridades, y los hijos participan con su nombre aunque sea poco."
+        },
+        {
+          "t": "p",
+          "x": "Tras el mes conserva lo ganado y no vuelve la casa a lo anterior: lo importante es la continuidad, no la temporada."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "رمضان موسم يُهيأ له القلب والبيت. تنظم المرأة وقتها بين التلاوة والطبخ، وتعد وجبات بسيطة، وتوزع المهام، وتترك الغيبة قبل الشهر، وتخطط للعشر الأواخر، وتدعو أن يبلغها إياه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Ramadán es una temporada para la que se preparan corazón y casa. La mujer organiza su tiempo entre recitación y cocina, prepara comidas sencillas, reparte tareas, deja la murmuración antes del mes, planifica los últimos diez días y suplica alcanzarlo."
+        }
+      ]
+    }
+  }
+}

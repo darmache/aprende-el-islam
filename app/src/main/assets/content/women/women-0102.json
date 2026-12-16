@@ -1,0 +1,497 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0102",
+  "windowId": "women",
+  "number": 102,
+  "status": "published",
+  "titles": {
+    "ar": "تعزيز ثقة البنت بنفسها وعدم مقارنتها بغيرها",
+    "es": "Fortalecer la confianza de la niña en sí misma y no compararla con otras"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس بناء ثقة البنت بنفسها، فالثقة ليست غرورًا بل معرفة بقيمتها التي منحها الله إياها، وعدم إذابة نفسها في مقارنات الآخرين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata la construcción de la confianza de la niña en sí misma: la confianza no es soberbia, sino conocer el valor que Alá le dio, sin disolverse en las comparaciones con los demás."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِىٓ أَحْسَنِ تَقْوِيمٍۢ",
+          "ref": "التين: 4"
+        },
+        {
+          "t": "p",
+          "x": "خلق الله الإنسان في أحسن تقويم، فقيمته ليست في شكل أنفه ولا في علاماتها ولا في عدد المعجبين بصفحتها."
+        },
+        {
+          "t": "p",
+          "x": "والمقارنة الدائمة تسرق الفرح، فالفتاة التي تنظر دائمًا إلى ما عند غيرها تنسى ما بين يديها."
+        },
+        {
+          "t": "p",
+          "x": "وتبدأ الثقة بالكلام: تسمع البنت من أمها كلمة تقدير صادقة على جهدها لا على جمالها فقط."
+        },
+        {
+          "t": "p",
+          "x": "ولا تقارن الأم ابنتها بأختها ولا بابنة الجيران، فالمقارنة القسرية تزرع الحسد وتكسر العلاقة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أخطأت البنت، عولج الخطأ دون وصفها بالغباء، فالكلمة الجارحة تبقى في الذاكرة سنوات."
+        },
+        {
+          "t": "p",
+          "x": "وتكلف البنت بمهام تناسب سنها، فإتمام عمل صغير يبني ثقة أكبر من مئة مدحة."
+        },
+        {
+          "t": "p",
+          "x": "وتعلمها أن تفشل وتتعلم، فالخطأ طريق التعلم لا دليل النقص، ومن لم يخطئ لم يجرب."
+        },
+        {
+          "t": "p",
+          "x": "وتحدد البنت أهدافها بنفسها، وتسأل: ماذا أريد أن أتعلم هذا العام؟ فالسؤال يوقظ الإرادة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر الأم من المقارنة بالصور المزيفة في وسائل التواصل، فما ينشر غالبًا صورة مختارة لا حياة كاملة."
+        },
+        {
+          "t": "p",
+          "x": "وتشجعها على القراءة والرياضة والمهارة، فالإنجاز الحقيقي أقوى من المظهر في بناء الثقة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا تعرضت لسخرية، علمتها أن الرد الهادئ والانسحاب بكرامة أفضل من الدفاع المتوتر."
+        },
+        {
+          "t": "p",
+          "x": "وتمدح الأم جهد ابنتها لا نتيجتها فقط، فتقول: أعجبني اجتهادك، ولا تقول: أختك أذكى منك."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل البنت عن رأيها في أمور البيت الصغيرة، فالمشاركة تعلمها أن كلمتها مسموعة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا اختارت ملابسها أو تخصصها، نوقشت معها الأسباب، ولم تُفرض الرغبة فرضًا يجعلها تشك في ذوقها."
+        },
+        {
+          "t": "p",
+          "x": "وتعلمها أن تعتذر عند الخطأ، فمن يعرف الاعتذار يثق بنفسه ولا يخاف من النقص."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر الأم من جعل الجمال شرطًا للقبول، فلا تربط هدية الابنة بجمالها أو وزنها."
+        },
+        {
+          "t": "p",
+          "x": "وتشجعها على نشاط واحد تحبه: رياضة أو رسم أو خط أو حفظ، فالمهارة تمنحها هوية نافعة."
+        },
+        {
+          "t": "p",
+          "x": "وتشرح لها أن من يسخر منها يعبر عن نقصه هو، لا عن قيمتها هي."
+        },
+        {
+          "t": "p",
+          "x": "وتعرض عليها قصص نساء صالحات عالمات مجاهدات، فترى نماذج للثقة بالنفس في العلم والخدمة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا فشلت في اختبار، ذكرتها بنجاحاتها السابقة، وساعدتها في خطة جديدة بدل اللوم."
+        },
+        {
+          "t": "p",
+          "x": "وتحدد البنت مع أمها عادة يومية صغيرة تنجح فيها، فالنجاحات الصغيرة تبني الثقة الكبيرة."
+        },
+        {
+          "t": "p",
+          "x": "وتعلمها أن تقول لا بلا خجل فيما لا يرضي الله، فالثقة تشمل حدودها لا كلامها فقط."
+        },
+        {
+          "t": "p",
+          "x": "وتشجعها على خدمة غيرها، فالعطاء يشعرها بقيمتها أكثر من المديح."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر الأم أن القدوة أقوى من الكلام، فابنتها تراقب ثقتها هي بالله وبالنفس."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كبرت البنت، بقي باب الحوار مفتوحًا بلا استجواب، فالثقة تُحفظ بالاحترام لا بالرقابة."
+        },
+        {
+          "t": "p",
+          "x": "وتشرح الأم أن الحياء لا ينافي الثقة، فالمتحجبة الواثقة تجمع بين الستر والقوة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا انتقدها قريب بكلمة جارحة، علمتها أن تفرق بين النصيحة والانتقاص، فتقبل الأولى وتترك الثانية."
+        },
+        {
+          "t": "p",
+          "x": "وتكتب البنت قائمة بإنجازاتها الصغيرة كل شهر، فتراها مكتوبة حين تنسى نفسها."
+        },
+        {
+          "t": "p",
+          "x": "وتتدرب على الكلام أمام الأسرة، فينمو صوتها ويزول خوفها من الناس."
+        },
+        {
+          "t": "p",
+          "x": "وتشجعها الأم على تعلم مهارة تفيد غيرها، كالإسعاف أو الخياطة أو الحاسوب، فالنفع يمنح ثقة راسخة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا قارنت نفسها بمن في الشبكات، ذكرتها أن المقارنة بصور مختارة ظلم للنفس."
+        },
+        {
+          "t": "p",
+          "x": "وتعلمها أن تعتني بجسدها وصحتها من باب الأمانة، لا من باب إرضاء النظرات."
+        },
+        {
+          "t": "p",
+          "x": "وتخبرها أن الفشل في أمر لا يعني فشلها في الحياة، فكل عالم أخطأ قبل أن يعلم."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو لها في صلاتها، فدعاء الأم سر من أسرار الثبات."
+        },
+        {
+          "t": "p",
+          "x": "وتبقى الأم قدوة في الاعتذار والاعتراف بالخطأ، فالبيت الذي يعتذر فيه الكبير واثق لا مهدد."
+        },
+        {
+          "t": "p",
+          "x": "وتعلمها الأم أن الحياء ليس خوفًا من الناس، بل احترام لنفسها ولربها، والواثقة لا تحتاج إثباتًا بصوت عالٍ."
+        },
+        {
+          "t": "p",
+          "x": "وإذا سخر منها أحد في المدرسة، علمتها أن تخبر المعلمة وتطلب الحماية، لا أن تصمت وتتظاهر بالقوة."
+        },
+        {
+          "t": "p",
+          "x": "وتشجعها على الصداقات الطيبة، فالصديقة الصالحة تعكس ثقتها وتدعمها عند الضعف."
+        },
+        {
+          "t": "p",
+          "x": "وتنمي فيها عادة القراءة اليومية، فمن تقرأ تعرف أن الناس مختلفون ولا تخاف الاختلاف."
+        },
+        {
+          "t": "p",
+          "x": "وإذا نقدها أحد نقدًا صحيحًا، علمتها أن تشكره، فالنقد الصادق هدية لا إهانة."
+        },
+        {
+          "t": "p",
+          "x": "وتعلمها أن تعتني بمظهرها بلا هوس، فالنظافة والترتيب جزء من الاحترام لا من التباهي."
+        },
+        {
+          "t": "p",
+          "x": "وتذكرها أن الثقة تُبنى بالأفعال المتكررة، لا بكلمة واحدة تقال في يوم."
+        },
+        {
+          "t": "p",
+          "x": "وتحذرها من تقليد كل ما تراه في الشبكات، فالتقليد الأعمى يذيب الشخصية."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو لها أن يثبتها الله على دينها، فمن ثبت قلبه ثبتت نفسه."
+        },
+        {
+          "t": "p",
+          "x": "وتعلمها أن تقارن نفسها بنفسها أمس، لا بغيرها اليوم، فالتقدم الشخصي مقياس عادل."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أخطأت في حق صديقة، شجعتها على المبادرة بالاعتذار، فالعلاقة الصادقة تُبنى بالصدق."
+        },
+        {
+          "t": "p",
+          "x": "وتخبرها أن من حولها قد يخطئون في وصفها، فلا تجعل كلامهم حكمًا على قيمتها."
+        },
+        {
+          "t": "p",
+          "x": "وتدربها على إنجاز مهمة كاملة وحدها، كإعداد طبق أو ترتيب غرفة، فالإتمام يمنح ثقة حقيقية."
+        },
+        {
+          "t": "p",
+          "x": "وتذكرها أن الدعاء والتوكل يريحان القلب من ثقل المقارنة."
+        },
+        {
+          "t": "p",
+          "x": "وتعلمها الأم أن تعتذر عن الخطأ بلا خوف، فالاعتذار قوة لا ضعف."
+        },
+        {
+          "t": "p",
+          "x": "وتشجعها على تعلم مهارة جديدة كل عام، فالمهارة تثبت الثقة أكثر من المديح."
+        },
+        {
+          "t": "p",
+          "x": "وتذكرها أن الله خلقها في أحسن تقويم، فلا تحتاج موافقة أحد على قيمتها."
+        },
+        {
+          "t": "p",
+          "x": "وليس المطلوب من البنت أن تكون نسخة من أحد، بل أن تعرف موهبتها وتنمّيها بصبر."
+        },
+        {
+          "t": "p",
+          "x": "وإذا تعثرت في أمر، ذكرتها بأن التعثر جزء من الطريق، لا نهاية له."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الأم لابنتها بالثبات والصلاح، فالثقة الحقيقية ثقة بالله أولًا ثم بالنفس."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "En verdad, creamos al hombre en la mejor constitución,",
+          "ref": "Corán 95:4"
+        },
+        {
+          "t": "p",
+          "x": "Alá creó al ser humano en la mejor constitución: su valor no está en la forma de su nariz, ni en sus notas, ni en los seguidores de su página."
+        },
+        {
+          "t": "p",
+          "x": "La comparación constante roba la alegría: la joven que siempre mira lo que tienen otras olvida lo que tiene en sus manos."
+        },
+        {
+          "t": "p",
+          "x": "La confianza empieza con la palabra: la niña oye de su madre un reconocimiento sincero por su esfuerzo, no solo por su belleza."
+        },
+        {
+          "t": "p",
+          "x": "La madre no compara a su hija con su hermana ni con la hija del vecino: la comparación forzada siembra envidia y rompe la relación."
+        },
+        {
+          "t": "p",
+          "x": "Si la niña se equivoca, se corrige el error sin llamarla tonta: la palabra hiriente permanece en la memoria años."
+        },
+        {
+          "t": "p",
+          "x": "Se le encargan tareas adecuadas a su edad: terminar un trabajo pequeño construye más confianza que cien elogios."
+        },
+        {
+          "t": "p",
+          "x": "Se le enseña a fallar y aprender: el error es camino de aprendizaje, no prueba de defecto, y quien nunca se equivocó no intentó."
+        },
+        {
+          "t": "p",
+          "x": "La joven fija sus metas por sí misma y pregunta: ¿qué quiero aprender este año? La pregunta despierta la voluntad."
+        },
+        {
+          "t": "p",
+          "x": "La madre advierte contra compararse con las imágenes falsas de las redes: lo publicado suele ser una foto elegida, no una vida completa."
+        },
+        {
+          "t": "p",
+          "x": "La anima a leer, hacer deporte y aprender una habilidad: el logro real es más fuerte que la apariencia para construir confianza."
+        },
+        {
+          "t": "p",
+          "x": "Si sufre burlas, le enseña que la respuesta serena y retirarse con dignidad es mejor que defenderse con tensión."
+        },
+        {
+          "t": "p",
+          "x": "La madre elogia el esfuerzo de su hija y no solo el resultado: dice «me gustó tu empeño», no «tu hermana es más lista»."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta a la joven su opinión en asuntos pequeños de la casa: participar le enseña que su palabra es escuchada."
+        },
+        {
+          "t": "p",
+          "x": "Si elige su ropa o su especialidad, se discuten las razones con ella, sin imponer un deseo que la haga dudar de su criterio."
+        },
+        {
+          "t": "p",
+          "x": "Le enseña a disculparse al equivocarse: quien sabe pedir perdón confía en sí mismo y no teme la falta."
+        },
+        {
+          "t": "p",
+          "x": "La madre evita hacer de la belleza condición de aceptación: no liga el regalo a la hija con su belleza o su peso."
+        },
+        {
+          "t": "p",
+          "x": "La anima a una actividad que ame —deporte, dibujo, caligrafía o memorización—: la habilidad le da una identidad útil."
+        },
+        {
+          "t": "p",
+          "x": "Le explica que quien se burla de ella expresa su propia carencia, no su valor."
+        },
+        {
+          "t": "p",
+          "x": "Le presenta historias de mujeres rectas, sabias y luchadoras: ve modelos de confianza en el conocimiento y el servicio."
+        },
+        {
+          "t": "p",
+          "x": "Si fracasa en un examen, le recuerda sus logros anteriores y la ayuda con un plan nuevo en lugar de reprochar."
+        },
+        {
+          "t": "p",
+          "x": "La joven fija con su madre un pequeño hábito diario en el que triunfa: los éxitos pequeños construyen la confianza grande."
+        },
+        {
+          "t": "p",
+          "x": "Le enseña a decir «no» sin vergüenza en lo que no agrada a Alá: la confianza incluye sus límites, no solo sus palabras."
+        },
+        {
+          "t": "p",
+          "x": "La anima a servir a otros: dar le hace sentir su valor más que la alabanza."
+        },
+        {
+          "t": "p",
+          "x": "La madre recuerda que el ejemplo es más fuerte que la palabra: su hija observa su confianza en Alá y en sí misma."
+        },
+        {
+          "t": "p",
+          "x": "Cuando crece, la puerta del diálogo sigue abierta sin interrogatorio: la confianza se guarda con respeto, no con vigilancia."
+        },
+        {
+          "t": "p",
+          "x": "La madre explica que la modestia no contradice la confianza: la joven velada y segura une recato y fuerza."
+        },
+        {
+          "t": "p",
+          "x": "Si un pariente la critica con palabra hiriente, le enseña a distinguir consejo de menosprecio: acepta el primero y deja el segundo."
+        },
+        {
+          "t": "p",
+          "x": "La joven escribe cada mes una lista de sus pequeños logros y los ve escritos cuando se olvida de sí misma."
+        },
+        {
+          "t": "p",
+          "x": "Practica hablar ante la familia: su voz crece y desaparece el miedo a la gente."
+        },
+        {
+          "t": "p",
+          "x": "La madre la anima a aprender una habilidad útil para otros, como primeros auxilios, costura o informática: servir da confianza firme."
+        },
+        {
+          "t": "p",
+          "x": "Si se compara con quien aparece en las redes, le recuerda que compararse con fotos elegidas es injusticia consigo misma."
+        },
+        {
+          "t": "p",
+          "x": "Le enseña a cuidar su cuerpo y su salud por deber de custodia, no para complacer miradas."
+        },
+        {
+          "t": "p",
+          "x": "Le dice que fracasar en algo no es fracasar en la vida: todo sabio se equivocó antes de saber."
+        },
+        {
+          "t": "p",
+          "x": "Suplica por ella en su oración: la súplica de la madre es un secreto de firmeza."
+        },
+        {
+          "t": "p",
+          "x": "La madre sigue siendo ejemplo al disculparse y reconocer el error: la casa donde el grande se disculpa es segura, no amenazada."
+        },
+        {
+          "t": "p",
+          "x": "La madre le enseña que la modestia no es miedo a la gente, sino respeto a sí misma y a su Señor; la segura no necesita demostrarse con voz alta."
+        },
+        {
+          "t": "p",
+          "x": "Si alguien se burla de ella en la escuela, le enseña a avisar a la maestra y pedir protección, no a callar y fingir fuerza."
+        },
+        {
+          "t": "p",
+          "x": "La anima a amistades buenas: la amiga recta refleja su confianza y la sostiene en la debilidad."
+        },
+        {
+          "t": "p",
+          "x": "Le cultiva la lectura diaria: quien lee sabe que las personas difieren y no teme la diferencia."
+        },
+        {
+          "t": "p",
+          "x": "Si alguien la critica con razón, le enseña a agradecerlo: la crítica sincera es un regalo, no una ofensa."
+        },
+        {
+          "t": "p",
+          "x": "Le enseña a cuidar su apariencia sin obsesión: la limpieza y el orden son parte del respeto, no de la vanidad."
+        },
+        {
+          "t": "p",
+          "x": "Le recuerda que la confianza se construye con actos repetidos, no con una palabra dicha un día."
+        },
+        {
+          "t": "p",
+          "x": "Le advierte de imitar todo lo que ve en redes: la imitación ciega disuelve la personalidad."
+        },
+        {
+          "t": "p",
+          "x": "Suplica que Alá la afirme en su religión: quien afirma su corazón afirma su alma."
+        },
+        {
+          "t": "p",
+          "x": "Le enseña a compararse con su yo de ayer, no con otras hoy: el progreso personal es una medida justa."
+        },
+        {
+          "t": "p",
+          "x": "Si se equivoca con una amiga, la anima a adelantarse a disculparse: la amistad sincera se construye con sinceridad."
+        },
+        {
+          "t": "p",
+          "x": "Le dice que quienes la rodean pueden equivocarse al describirla: no hace de sus palabras un juicio sobre su valor."
+        },
+        {
+          "t": "p",
+          "x": "La entrena en terminar sola una tarea completa —preparar un plato o ordenar una habitación—: completar da confianza real."
+        },
+        {
+          "t": "p",
+          "x": "Le recuerda que la súplica y la confianza alivian el corazón del peso de la comparación."
+        },
+        {
+          "t": "p",
+          "x": "La madre le enseña a disculparse por el error sin miedo: disculparse es fuerza, no debilidad."
+        },
+        {
+          "t": "p",
+          "x": "La anima a aprender una habilidad nueva cada año: la habilidad fija la confianza más que el elogio."
+        },
+        {
+          "t": "p",
+          "x": "Le recuerda que Alá la creó en la mejor constitución: no necesita la aprobación de nadie sobre su valor."
+        },
+        {
+          "t": "p",
+          "x": "No se pide a la joven ser copia de nadie, sino conocer su talento y desarrollarlo con paciencia."
+        },
+        {
+          "t": "p",
+          "x": "Si tropieza en algo, le recuerda que tropezar es parte del camino, no su final."
+        },
+        {
+          "t": "p",
+          "x": "La madre suplica por su hija firmeza y rectitud: la confianza verdadera es primero en Alá y luego en sí misma."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الثقة ليست غرورًا، بل معرفة بالقيمة التي منحها الله. تسمع البنت التقدير على جهدها، ولا تقارن بأحد، وتتعلم من الخطأ، وتضع أهدافها، وتحذر من صور الشبكات."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La confianza no es soberbia, sino conocer el valor dado por Alá. La niña oye reconocimiento por su esfuerzo, no se compara con nadie, aprende del error, fija sus metas y se cuida de las imágenes de las redes."
+        }
+      ]
+    }
+  }
+}

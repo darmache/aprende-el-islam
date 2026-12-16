@@ -1,0 +1,497 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0105",
+  "windowId": "women",
+  "number": 105,
+  "status": "published",
+  "titles": {
+    "ar": "حماية المرأة من الاحتيال المالي والرقمي",
+    "es": "La protección de la mujer contra el fraude financiero y digital"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس الحماية من الاحتيال المالي والرقمي، فالمال أمانة، والاحتيال أكل للمال بالباطل، والمرأة تحتاج وعيًا يحميها قبل أن تخسر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata la protección contra el fraude financiero y digital: el dinero es depósito, el fraude es comer bienes ajenos con falsedad, y la mujer necesita conciencia que la proteja antes de perder."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "وَلَا تَأْكُلُوٓا۟ أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ وَتُدْلُوا۟ بِهَآ إِلَى ٱلْحُكَّامِ لِتَأْكُلُوا۟ فَرِيقًۭا مِّنْ أَمْوَٰلِ ٱلنَّاسِ بِٱلْإِثْمِ وَأَنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 188"
+        },
+        {
+          "t": "p",
+          "x": "أكل مال الناس بالباطل محرم، ومن صوره الاحتيال والخداع والوعود الكاذبة بالأرباح السريعة."
+        },
+        {
+          "t": "p",
+          "x": "ومن اتصل يقول إنه من البنك ويطلب رمز التحقق، فهو محتال، فالبنك لا يسأل عن كلمة السر أبدًا."
+        },
+        {
+          "t": "p",
+          "x": "ولا تفتح المرأة روابط مجهولة تصلك برسالة تهدد بإغلاق حسابها، فالنقر عليها قد يسرق بياناتها."
+        },
+        {
+          "t": "p",
+          "x": "وتتحقق من أي جهة تطلب تبرعًا أو صدقة، فبعض الحملات مزيفة تستغل الرحمة."
+        },
+        {
+          "t": "p",
+          "x": "ولا تشارك صور بطاقتها ولا وثائقها مع من تعرفت عليه عبر الإنترنت، فالهوية المسروقة تُستعمل في جرائم."
+        },
+        {
+          "t": "p",
+          "x": "وإذا عرض عليها شخص زواجًا سريعًا ثم طلب مالًا للتذاكر أو العلاج، فهو غالبًا محتال، فالحب لا يبدأ بطلب حوالة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الاستثمار الذي يعد بربح مضمون، فكل استثمار فيه مخاطرة، والضمان الكاذب علامة نصب."
+        },
+        {
+          "t": "p",
+          "x": "وإذا وقعت في احتيال، أبلغت البنك فورًا، وحفظت الأدلة، وأخبرت الجهة المختصة، فالتأخير يضيع فرصة الاسترجاع."
+        },
+        {
+          "t": "p",
+          "x": "وتتعلم كيف تحمي حساباتها: كلمة سر قوية، وتحقق بخطوتين، وعدم استخدام شبكة عامة للبنك."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أولادها ألا يعطوا معلوماتهم لأحد، وأن يخبروها بأي طلب غريب، فالوعي المبكر يحميهم."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الطمع باب الاحتيال، فمن طمع في ربح سريع خسر ماله الأصلي."
+        },
+        {
+          "t": "p",
+          "x": "ولا تصدق المرأة رسالة تقول إن جائزة كبيرة بانتظارها مقابل رسوم بسيطة، فالجوائز الحقيقية لا تطلب دفعًا."
+        },
+        {
+          "t": "p",
+          "x": "وإذا اتصل من يدعي أنه قريب لها في محنة يحتاج مالًا، تحققت من رقمه بصوت معروف قبل التحويل."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من عروض العمل التي تطلب دفع رسوم تسجيل أو تدريب قبل التوظيف، فالعمل لا يُشترى."
+        },
+        {
+          "t": "p",
+          "x": "ولا ترسل صورة وثيقة هويتها لأحد على واتساب، فوثيقتها مفتاح لحساباتها ومستقبلها."
+        },
+        {
+          "t": "p",
+          "x": "وتفعل التحقق بخطوتين على البريد والبنك والواتساب، فهو حصن بسيط ضد السرقة."
+        },
+        {
+          "t": "p",
+          "x": "وتغير كلمة السر إن شكت في تسريبها، ولا تكررها في أكثر من حساب."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ بيانات الاحتيال: رقم المتصل، والرسالة، والحساب المحول إليه، فالدليل يوقف المحتال."
+        },
+        {
+          "t": "p",
+          "x": "وتعلن لبنكها فورًا إن سحب مبلغ غير معروف، فالإبلاغ السريع قد يوقف التحويل."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من صفحات تتشبه بالجهات الرسمية وتطلب تحديث بياناتك، فالجهة الرسمية لا تطلبها برابط."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل أهل الخبرة قبل أي تعامل مالي كبير، فالشورى تحمي من الاستعجال."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الاحتيال يبدأ بالطمع أو الخوف، فمن لم يطمع ولم يخف فكر بوضوح."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم صديقاتها ما تعلمت، فالمعرفة المشتركة تحمي المجتمع كله."
+        },
+        {
+          "t": "p",
+          "x": "ولا تخفي عن زوجها أو أهلها وقوعها في احتيال خوفًا من اللوم، فالإخفاء يضاعف الخسارة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من روابط التتبع التي تصل باسم شركات الشحن، فتتبع الشحنة يكون من الموقع الرسمي لا من رابط غريب."
+        },
+        {
+          "t": "p",
+          "x": "وإذا طلب منها بائع إلكتروني الدفع خارج المنصة، رفضت، فالخروج عن المنصة يلغي الحماية."
+        },
+        {
+          "t": "p",
+          "x": "وتتحقق من رقم حساب الجمعية الخيرية عبر موقعها الرسمي، لا عبر رسالة مجهولة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ كلمات سرها في مكان آمن، ولا تكتبها في ملاحظات الهاتف المفتوح."
+        },
+        {
+          "t": "p",
+          "x": "وتغلق الجلسات على الأجهزة المشتركة، فتسجيل الخروج يحمي حسابها من العبث."
+        },
+        {
+          "t": "p",
+          "x": "وتنتبه إلى تطبيقات تطلب صلاحيات لا تحتاجها، فبعضها يقرأ رسائلها."
+        },
+        {
+          "t": "p",
+          "x": "وإذا تعرضت لتهديد بنشر صور، لم تدفع ولم ترسل المزيد، وأبلغت فورًا."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم بناتها أن الصورة لا تعود إذا انتشرت، فلا يرسلن صورهن لمن لا يُؤتمن."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل البنك عن حد السحب اليومي، وتخفضه إن أمكن، فتحد الخسارة."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الحيطة لا تنافي التوكل، فالنبي ﷺ أمر بإغلاق الأبواب وإطفاء النار قبل النوم."
+        },
+        {
+          "t": "p",
+          "x": "وتتأكد من اسم الموقع في شريط العنوان قبل إدخال بياناتها، فالحرف الواحد يكفي للتصيّد."
+        },
+        {
+          "t": "p",
+          "x": "ولا تحفظ بيانات بطاقتها في المواقع إلا عند الحاجة، وتستخدم وسيلة دفع آمنة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا وصلها اتصال يطلب منها تثبيت تطبيق لدعم فني، رفضت، فالتطبيقات الغريبة تسرق."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من عروض القمار والتداول السريع، فما بُني على المخاطرة المحرمة لا بركة فيه."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل ابنتها عن أي شخص يطلب صورًا أو مالًا في تطبيق، وتفتح الحوار بلا صراخ."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أرقام الجهات الرسمية للتبليغ، ولا تعتمد على أرقام تصل في رسائل."
+        },
+        {
+          "t": "p",
+          "x": "وإذا وقعت في خطأ مالي، كتبت ما حدث بالتفصيل، فالتوثيق يعينها على المتابعة."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك تجربتها مع النساء الأخريات، فالتجربة المشتركة تصنع وعيًا جماعيًا."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن حفظ المال من مقاصد الشرع، فالحيطة عبادة إذا صحت النية."
+        },
+        {
+          "t": "p",
+          "x": "وتتحقق من صحة الرابط بحذف أي زيادة غريبة في آخره، فالمحتال يضيف حروفًا تخدع العين."
+        },
+        {
+          "t": "p",
+          "x": "ولا ترد على رسائل تطلب تأكيد الحساب من خلال رابط، فالبنك لا يعمل هكذا."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل زوجها أو أخاها عند الشك، فلا تستحي من السؤال في أمر مالي."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ نسخة من محادثاتها مع البائع قبل الحذف، فقد تكون دليلًا."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الصدق في البيع والشراء يحفظ المجتمع، فالغش يبدأ صغيرًا وينتهي كبيرًا."
+        },
+        {
+          "t": "p",
+          "x": "وتتعلم أن المحتال يستعجل الضحية، فالتأني وقاية."
+        },
+        {
+          "t": "p",
+          "x": "ولا ترسل رمز التحقق لأي متصل، ولو قال إنه موظف رسمي."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أرقام الطوارئ البنكية في ورقة داخل البيت، فقد ينقطع الهاتف."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الصبر عن الطمع يحفظ المال، والقناعة كنز لا يفنى."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل عن أي عرض مالي غريب قبل الموافقة، فالسؤال مجانًا والخسارة غالية."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن حفظ السر المالي عن الغرباء من أسباب السلامة."
+        },
+        {
+          "t": "p",
+          "x": "والصدق في المعاملة يحفظ البركة، فالمال الذي جُمع بالخداع لا يبقى ولا ينفع."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "NO OS DEVORÉIS la hacienda injustamente unos a otros, ni empleéis artimañas legales tratando de devorar injusta y deliberadamente lo que por derecho pertenece a otros.",
+          "ref": "Corán 2:188"
+        },
+        {
+          "t": "p",
+          "x": "Comer el dinero ajeno con falsedad está prohibido, y una de sus formas es el fraude, el engaño y las promesas falsas de ganancias rápidas."
+        },
+        {
+          "t": "p",
+          "x": "Quien llama diciendo ser del banco y pide el código de verificación es un estafador: el banco nunca pregunta la contraseña."
+        },
+        {
+          "t": "p",
+          "x": "La mujer no abre enlaces desconocidos que llegan por mensaje amenazando con cerrar su cuenta: pulsarlos puede robar sus datos."
+        },
+        {
+          "t": "p",
+          "x": "Verifica cualquier entidad que pida donación o caridad: algunas campañas son falsas y explotan la compasión."
+        },
+        {
+          "t": "p",
+          "x": "No comparte fotos de su tarjeta ni sus documentos con quien conoció por internet: la identidad robada se usa en delitos."
+        },
+        {
+          "t": "p",
+          "x": "Si alguien le propone un matrimonio rápido y luego pide dinero para billetes o tratamiento, suele ser un estafador: el amor no empieza pidiendo una transferencia."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de la inversión que promete ganancia garantizada: toda inversión tiene riesgo, y la garantía falsa es señal de estafa."
+        },
+        {
+          "t": "p",
+          "x": "Si cae en un fraude, avisa de inmediato al banco, guarda las pruebas e informa a la autoridad: el retraso pierde la oportunidad de recuperar."
+        },
+        {
+          "t": "p",
+          "x": "Aprende a proteger sus cuentas: contraseña fuerte, verificación en dos pasos y no usar red pública para la banca."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos a no dar sus datos a nadie y a contarle cualquier petición extraña: la conciencia temprana los protege."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la codicia es la puerta del fraude: quien codicia una ganancia rápida pierde su dinero original."
+        },
+        {
+          "t": "p",
+          "x": "La mujer no cree el mensaje que dice que un gran premio la espera a cambio de una tasa pequeña: los premios reales no piden pago."
+        },
+        {
+          "t": "p",
+          "x": "Si alguien llama diciendo ser un pariente en apuro que necesita dinero, verifica su número con una voz conocida antes de transferir."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de las ofertas de trabajo que piden tasas de registro o formación antes de contratar: el trabajo no se compra."
+        },
+        {
+          "t": "p",
+          "x": "No envía foto de su documento de identidad a nadie por WhatsApp: su documento es la llave de sus cuentas y su futuro."
+        },
+        {
+          "t": "p",
+          "x": "Activa la verificación en dos pasos en correo, banco y WhatsApp: una fortaleza sencilla contra el robo."
+        },
+        {
+          "t": "p",
+          "x": "Cambia la contraseña si sospecha que se filtró y no la repite en más de una cuenta."
+        },
+        {
+          "t": "p",
+          "x": "Guarda los datos del fraude: número del que llamó, mensaje y cuenta a la que transfirió; la prueba detiene al estafador."
+        },
+        {
+          "t": "p",
+          "x": "Avisa de inmediato a su banco si se retira un importe desconocido: la denuncia rápida puede detener la transferencia."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de páginas que imitan a las entidades oficiales y piden actualizar tus datos: la entidad oficial no lo pide por un enlace."
+        },
+        {
+          "t": "p",
+          "x": "Consulta a gente experta antes de cualquier operación financiera grande: la consulta protege de la prisa."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que el fraude empieza por la codicia o el miedo: quien no codicia ni teme piensa con claridad."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus amigas lo que aprendió: el conocimiento compartido protege a toda la sociedad."
+        },
+        {
+          "t": "p",
+          "x": "No oculta a su esposo o familia que cayó en un fraude por miedo al reproche: ocultarlo multiplica la pérdida."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de los enlaces de seguimiento que llegan con nombre de empresas de envío: el seguimiento se hace desde la web oficial, no desde un enlace extraño."
+        },
+        {
+          "t": "p",
+          "x": "Si un vendedor electrónico le pide pagar fuera de la plataforma, se niega: salir de la plataforma anula la protección."
+        },
+        {
+          "t": "p",
+          "x": "Verifica el número de cuenta de la asociación benéfica en su web oficial, no por un mensaje desconocido."
+        },
+        {
+          "t": "p",
+          "x": "Guarda sus contraseñas en un lugar seguro y no las escribe en notas del teléfono abierto."
+        },
+        {
+          "t": "p",
+          "x": "Cierra las sesiones en dispositivos compartidos: cerrar sesión protege su cuenta de la manipulación."
+        },
+        {
+          "t": "p",
+          "x": "Se fija en las aplicaciones que piden permisos que no necesitan: algunas leen sus mensajes."
+        },
+        {
+          "t": "p",
+          "x": "Si sufre amenaza de publicar fotos, no paga ni envía más, y denuncia de inmediato."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijas que la foto no vuelve si se difunde: no envían sus imágenes a quien no es de confianza."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta al banco por el límite diario de retirada y lo reduce si puede, limitando la pérdida."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la precaución no contradice la confianza: el Profeta ﷺ ordenó cerrar puertas y apagar el fuego antes de dormir."
+        },
+        {
+          "t": "p",
+          "x": "Comprueba el nombre del sitio en la barra de direcciones antes de introducir sus datos: una sola letra basta para el phishing."
+        },
+        {
+          "t": "p",
+          "x": "No guarda los datos de su tarjeta en los sitios salvo necesidad y usa un medio de pago seguro."
+        },
+        {
+          "t": "p",
+          "x": "Si recibe una llamada que pide instalar una aplicación para soporte técnico, se niega: las apps extrañas roban."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de las ofertas de apuestas y trading rápido: lo construido sobre riesgo ilícito no tiene bendición."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta a su hija por cualquier persona que pida fotos o dinero en una aplicación, y abre el diálogo sin gritos."
+        },
+        {
+          "t": "p",
+          "x": "Guarda los números oficiales para denunciar y no se fía de números que llegan en mensajes."
+        },
+        {
+          "t": "p",
+          "x": "Si comete un error financiero, escribe lo ocurrido con detalle: la documentación la ayuda en el seguimiento."
+        },
+        {
+          "t": "p",
+          "x": "Comparte su experiencia con otras mujeres: la experiencia compartida crea conciencia colectiva."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que proteger el dinero es un objetivo de la Ley: la precaución es adoración si la intención es recta."
+        },
+        {
+          "t": "p",
+          "x": "Comprueba la validez del enlace eliminando cualquier añadido extraño al final: el estafador añade letras que engañan a la vista."
+        },
+        {
+          "t": "p",
+          "x": "No responde a mensajes que piden confirmar la cuenta mediante un enlace: el banco no funciona así."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta a su esposo o hermano cuando duda: no se avergüenza de preguntar en un asunto de dinero."
+        },
+        {
+          "t": "p",
+          "x": "Guarda una copia de sus conversaciones con el vendedor antes de borrarlas: pueden ser prueba."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la sinceridad en la compraventa protege a la sociedad: el engaño empieza pequeño y acaba grande."
+        },
+        {
+          "t": "p",
+          "x": "Aprende que el estafador apresura a la víctima: la calma es prevención."
+        },
+        {
+          "t": "p",
+          "x": "No envía el código de verificación a ningún desconocido, aunque diga ser empleado oficial."
+        },
+        {
+          "t": "p",
+          "x": "Guarda los números de emergencia del banco en un papel dentro de casa: el teléfono puede fallar."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la paciencia frente a la codicia protege el dinero, y el contentamiento es un tesoro que no se agota."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta por cualquier oferta financiera extraña antes de aceptar: preguntar es gratis y la pérdida es cara."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que guardar el secreto financiero de los extraños es causa de seguridad."
+        },
+        {
+          "t": "p",
+          "x": "La honestidad en el trato conserva la bendición: el dinero reunido con engaño no permanece ni beneficia."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "المال أمانة والاحتيال محرم. لا تعطي المرأة رمز التحقق لأحد، ولا تفتح روابط مجهولة، وتتحقق من المتبرع، وتحذر من الربح المضمون، وتبلغ فورًا عند وقوع الاحتيال."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El dinero es depósito y el fraude está prohibido. La mujer no da el código de verificación a nadie, no abre enlaces desconocidos, verifica al donante, se cuida de la ganancia garantizada y avisa de inmediato si sufre fraude."
+        }
+      ]
+    }
+  }
+}

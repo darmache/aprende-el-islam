@@ -33,6 +33,7 @@ class MainActivity : ComponentActivity() {
         private const val KEY_UI_LANGUAGE = "ui_language"
         private const val KEY_DARK_MODE = "dark_mode"
         private const val KEY_ACCENT = "accent_index"
+        private const val KEY_ICON_APPLIED = "accent_icon_applied"
         private const val KEY_ICON_PRIMARY = "icon_primary"
         private const val KEY_ICON_SECONDARY = "icon_secondary"
         private const val KEY_ICON_ONE_COLOR = "icon_one_color"
@@ -73,13 +74,22 @@ class MainActivity : ComponentActivity() {
 
             // El icono exterior sigue al tema elegido.
             LaunchedEffect(accent) {
-                LauncherIcons.apply(this@MainActivity, accent)
-                // Notifica sin cerrar la aplicación ni reiniciarla.
-                Toast.makeText(
+                val launchedFrom = intent?.component?.className
+                LauncherIcons.apply(
                     this@MainActivity,
-                    getString(R.string.settings_icon_applied),
-                    Toast.LENGTH_SHORT,
-                ).show()
+                    accent,
+                    protectedComponent = launchedFrom.takeIf { LauncherIcons.isAlias(it) },
+                )
+                // Avisa solo cuando el icono cambió de verdad, no en cada arranque.
+                val applied = prefs.getInt(KEY_ICON_APPLIED, -1)
+                if (applied != accentIndex) {
+                    prefs.edit().putInt(KEY_ICON_APPLIED, accentIndex).apply()
+                    Toast.makeText(
+                        this@MainActivity,
+                        getString(R.string.settings_icon_applied),
+                        Toast.LENGTH_SHORT,
+                    ).show()
+                }
             }
 
             var fontChoice by remember {

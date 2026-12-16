@@ -68,7 +68,7 @@ import com.islam.paratodos.content.ContentProgressStore
 import com.islam.paratodos.content.LessonCatalog
 import com.islam.paratodos.ui.CardTone
 import com.islam.paratodos.ui.LessonStore
-import com.islam.paratodos.ui.components.IconBadge3D
+import com.islam.paratodos.ui.components.NumberBadge3D
 import com.islam.paratodos.ui.lessons.LessonLang
 import com.islam.paratodos.ui.lessons.LessonTitle
 import com.islam.paratodos.ui.theme.Rose
@@ -259,7 +259,6 @@ fun RichSectionScreen(
                     index = item.number - 1,
                     title = item.title,
                     lang = lang,
-                    icon = icons.getOrElse((item.number - 1) % icons.size) { icons.first() },
                     completed = if (item.id.isNotBlank()) {
                         item.id in contentCompleted
                     } else {
@@ -407,7 +406,6 @@ private fun RichLessonRow(
     index: Int,
     title: String,
     lang: LessonLang,
-    icon: ImageVector,
     completed: Boolean,
     isDark: Boolean,
     onClick: () -> Unit,
@@ -440,8 +438,8 @@ private fun RichLessonRow(
             .padding(14.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        IconBadge3D(
-            icon = icon,
+        NumberBadge3D(
+            number = index + 1,
             tone = tone,
             size = androidx.compose.ui.unit.Dp(46f),
         )

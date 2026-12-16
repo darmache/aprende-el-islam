@@ -1,0 +1,521 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0103",
+  "windowId": "women",
+  "number": 103,
+  "status": "published",
+  "titles": {
+    "ar": "التغذية الصحية والاعتدال في الطعام للمرأة",
+    "es": "La alimentación saludable y la moderación en la comida de la mujer"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس التغذية الصحية والاعتدال في الطعام، فالطعام قوت وعبادة إذا صحت النية، والإسراف فيه يضر بالجسد ويورث الكسل."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata la alimentación saludable y la moderación en la comida: el alimento es sustento y adoración si la intención es recta, y el exceso daña el cuerpo y deja pereza."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلنَّاسُ كُلُوا۟ مِمَّا فِى ٱلْأَرْضِ حَلَٰلًۭا طَيِّبًۭا وَلَا تَتَّبِعُوا۟ خُطُوَٰتِ ٱلشَّيْطَٰنِ ۚ إِنَّهُۥ لَكُمْ عَدُوٌّۭ مُّبِينٌ",
+          "ref": "البقرة: 168"
+        },
+        {
+          "t": "p",
+          "x": "أباح الله الطيبات وأمر بالاعتدال، فالمسلمة تأكل ما ينفع جسدها وتترك ما يضره، بلا حرمان ولا شراهة."
+        },
+        {
+          "t": "p",
+          "x": "والفطور المتوازن يبدأ بالبروتين والخضار والحبوب الكاملة، لا بالحلويات والمعجنات كل صباح."
+        },
+        {
+          "t": "p",
+          "x": "وتشرب الماء بانتظام، وتقلل المشروبات الغازية والعصائر المحلاة، فالسكر المخفي أكبر سبب لزيادة الوزن."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل نصف طبقها خضارًا، وربعه بروتينًا، وربعه نشويات، فهذه قاعدة بسيطة تغني عن الحسابات المعقدة."
+        },
+        {
+          "t": "p",
+          "x": "وتأكل ببطء وتتوقف قبل الامتلاء، فقد أمر النبي ﷺ بثلث للطعام وثلث للشراب وثلث للنفس."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الحميات القاسية التي تعد بإنقاص سريع، فغالبها يعود بالوزن وبضرر أكبر."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أولادها أن الطعام نعمة لا يُرمى، فتعلمهم أخذ قدر الحاجة وعدم الإسراف في الأطباق."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت مريضة بالسكري أو الضغط، اتبعت نصيحة الطبيبة بدقة، فالتغذية جزء من العلاج لا رفاهية."
+        },
+        {
+          "t": "p",
+          "x": "وتعتدل في القهوة والشاي، وتتجنب السهر مع الأكل الثقيل، فالمعدة والنوم يؤثران في المزاج والعبادة."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الطعام لا يشترى بالمال وحده، بل بالصحة والوقت، فالإسراف في الشراء إسراف في النعمتين."
+        },
+        {
+          "t": "p",
+          "x": "وتشرك بناتها في إعداد الطعام، فيتعلمن الاختيار الصحي والاعتدال في الكمية معًا."
+        },
+        {
+          "t": "p",
+          "x": "وإذا دُعيت إلى طعام، أكلت مما قدم بلا تكلف، وأثنت على صاحبة البيت، فالشكر من تمام النعمة."
+        },
+        {
+          "t": "p",
+          "x": "وتبدأ يومها بتمر أو فاكهة وكوب ماء قبل الطعام الثقيل، فالمعدة تحتاج رفقًا في أول النهار."
+        },
+        {
+          "t": "p",
+          "x": "وتضيف البروتين إلى كل وجبة: بيضًا أو سمكًا أو عدسًا أو لحمًا، فالشبع يدوم والجسم يقوى."
+        },
+        {
+          "t": "p",
+          "x": "وتكثر من الألياف: خبزًا كاملًا وحبوبًا وخضارًا، فهي تحمي الهضم وتقلل الكوليسترول."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من المشروبات الرياضية والحلويات المخبأة، فالسعرات السائلة لا تشعر بالشبع."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت تعاني فقر الدم، أكثرت من العدس والسبانخ واللحم الأحمر مع فيتامين ج، وراجعت الطبيبة."
+        },
+        {
+          "t": "p",
+          "x": "وتوزع وجباتها على ثلاث وجبات ووجبة خفيفة، فلا تترك نفسها للجوع الشديد الذي يدفع للإسراف."
+        },
+        {
+          "t": "p",
+          "x": "وتأكل مع أسرتها على مائدة واحدة، فالاجتماع على الطعام يربي الاعتدال ويقوي الصلة."
+        },
+        {
+          "t": "p",
+          "x": "وتستخدم الشوي والسلق أكثر من القلي، وتقلل الزيت والملح في الطبخ اليومي."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الطعام في أوعية نظيفة وتلتزم بمواعيد الصلاحية، فالطعام الفاسد مرض لا شجاعة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أكلت خارج البيت، اختارت الحجم المعتدل، ولم تجعل الخروج حجة للإسراف."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الأكل عند الغضب أو الحزن، فكثير من النساء يأكلن مشاعرهن لا جوعهن."
+        },
+        {
+          "t": "p",
+          "x": "وتشرب كوب ماء قبل كل وجبة، فهي عادة بسيطة تقلل الكمية بلا حرمان."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أولادها أن الخضار جزء من الطبق لا زينة، وأن الحلوى مناسبة لا عادة."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن النبي ﷺ كان يحب الطعام الطيب ويأكل ما وجد ولا يعيب، فالتوازن في الطعام خلق نبوي."
+        },
+        {
+          "t": "p",
+          "x": "وتحضر طبق السلطة بألوان مختلفة، فتنوع الألوان يعني تنوع الفيتامينات."
+        },
+        {
+          "t": "p",
+          "x": "وتستخدم الأعشاب والليمون بدل الملح الزائد، فيستقيم الطعم بلا ضرر."
+        },
+        {
+          "t": "p",
+          "x": "وتشتري الخضار والفاكهة الموسمية، فهي أرخص وأطيب وأكثر فائدة."
+        },
+        {
+          "t": "p",
+          "x": "وتقرأ بطاقة المكونات قبل الشراء، وتتجنب ما كثرت فيه الإضافات والسكر."
+        },
+        {
+          "t": "p",
+          "x": "وإذا صامت تطوعًا، اعتدلت في الإفطار، فالإسراف بعد الصيام يضر أكثر من الإفطار المعتدل."
+        },
+        {
+          "t": "p",
+          "x": "وتحتفظ بوجبة خفيفة صحية في حقيبتها: مكسرات أو فاكهة، فلا تلجأ إلى الوجبات السريعة."
+        },
+        {
+          "t": "p",
+          "x": "وتعتني بغذاء الأطفال في المدرسة، فتحضر لهم وجبات خفيفة بسيطة أفضل من النقود لشراء الحلويات."
+        },
+        {
+          "t": "p",
+          "x": "وتشرب الشاي بعد الطعام بوقت، فشربه مع الأكل يعوق امتصاص الحديد."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الطعام الحلال شرط، فما اشترته بمال حرام لا بركة فيه ولو كان نافعًا."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل الدعاء قبل الطعام وبعده عادة، فيتعلم الأولاد أن النعمة من الله."
+        },
+        {
+          "t": "p",
+          "x": "وتعد قائمة شراء أسبوعية قبل الذهاب إلى السوق، فتشتري ما تحتاجه وتتجنب الشراء العشوائي."
+        },
+        {
+          "t": "p",
+          "x": "وتحضر الطعام في البيت أكثر من شرائه جاهزًا، فتعرف مكوناته وتقلل التكلفة."
+        },
+        {
+          "t": "p",
+          "x": "وتضع نصف الطبق خضارًا في كل وجبة رئيسية، فالعادة تصبح أسهل من القرار."
+        },
+        {
+          "t": "p",
+          "x": "وتتقاسم مع جارتها تجارب الطبخ الصحي، فتتعلم وصفات جديدة بلا تكلفة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من مشروبات الطاقة، فما فيها من منبهات يضر القلب والنوم."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت ترضع، أكثرت من السوائل والبروتين، فغذاؤها غذاء طفلها."
+        },
+        {
+          "t": "p",
+          "x": "وتعتني بفطور أولادها قبل المدرسة، فالجوع يضعف التركيز ويزيد العصبية."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الأكل أمام الشاشة، فالأكل بلا انتباه يزيد الكمية بلا شعور."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل الماء بديلًا عن العصير في معظم الأوقات، فتقي أسرتها السكر الزائد."
+        },
+        {
+          "t": "p",
+          "x": "وتستخدم التوابل الطبيعية بدل النكهات الصناعية، فالطعم يتحسن والصحة تسلم."
+        },
+        {
+          "t": "p",
+          "x": "وتغسل الخضار جيدًا قبل الأكل، وتنقع الورقيات لتزيل ما علق بها."
+        },
+        {
+          "t": "p",
+          "x": "وتحضر وجبة خفيفة للأطفال بعد المدرسة، فتجنبهم رقائق وشرابًا سكريًا."
+        },
+        {
+          "t": "p",
+          "x": "وتقلل اللحوم المصنعة، وتستبدلها باللحم الطازج أو البقول."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الاعتدال سنة، فمن أكل ما أحل الله بلا إسراف نال الأجر والعافية."
+        },
+        {
+          "t": "p",
+          "x": "وتعد شوربة العدس أو الخضار في الشتاء، فهي غذاء دافئ ورخيص ومغذٍ."
+        },
+        {
+          "t": "p",
+          "x": "وتضع الفاكهة في متناول الأولاد بدل الحلوى، فيعتادون الخيار الصحي."
+        },
+        {
+          "t": "p",
+          "x": "وتقلل الملح في طعام الأطفال، فيعتادون طعمًا أخف منذ الصغر."
+        },
+        {
+          "t": "p",
+          "x": "وتشرب الماء بعد الاستيقاظ، فالجسم يحتاجه بعد ساعات النوم."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل في بيتها صحن فاكهة ظاهرًا، فيأكل منه الجميع بلا طلب."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أولادها أن الشبع ليس امتلاء المعدة، بل كفايتها عن الطعام."
+        },
+        {
+          "t": "p",
+          "x": "وتستعمل الزبادي الطبيعي بدل الصلصات الجاهزة، فهو أخف وأكثر نفعًا."
+        },
+        {
+          "t": "p",
+          "x": "والاعتدال في الطعام يخفف الجسد للعبادة، فالجسم الثقيل بالطعام يتعب في الصلاة والصيام والخدمة."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "¡OH GENTES! Comed de lo lícito y bueno que hay en la tierra, y no sigáis los pasos de Satán: pues, ciertamente, él es enemigo declarado vuestro,",
+          "ref": "Corán 2:168"
+        },
+        {
+          "t": "p",
+          "x": "Alá permitió las cosas buenas y ordenó la moderación: la musulmana come lo que beneficia a su cuerpo y deja lo que le daña, sin privación ni gula."
+        },
+        {
+          "t": "p",
+          "x": "El desayuno equilibrado empieza con proteína, verduras y cereales integrales, no con dulces y bollería cada mañana."
+        },
+        {
+          "t": "p",
+          "x": "Bebe agua con regularidad y reduce los refrescos y zumos azucarados: el azúcar oculta es la mayor causa de aumento de peso."
+        },
+        {
+          "t": "p",
+          "x": "Hace que la mitad de su plato sea verdura, un cuarto proteína y un cuarto hidratos: una regla sencilla que evita cálculos complejos."
+        },
+        {
+          "t": "p",
+          "x": "Come despacio y se detiene antes de llenarse: el Profeta ﷺ ordenó un tercio para comida, un tercio para bebida y un tercio para el aire."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de las dietas duras que prometen pérdida rápida: casi siempre el peso vuelve con mayor daño."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos que la comida es bendición que no se tira: les enseña a tomar lo que necesitan y no llenar platos de más."
+        },
+        {
+          "t": "p",
+          "x": "Si padece diabetes o hipertensión, sigue con precisión el consejo médico: la alimentación es parte del tratamiento, no un lujo."
+        },
+        {
+          "t": "p",
+          "x": "Se modera en café y té y evita el desvelo con comidas pesadas: el estómago y el sueño afectan al ánimo y a la adoración."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la comida no se compra solo con dinero, sino con salud y tiempo: el derroche al comprar es derroche en dos bendiciones."
+        },
+        {
+          "t": "p",
+          "x": "Comparte con sus hijas la preparación de la comida: aprenden juntas la elección sana y la moderación en la cantidad."
+        },
+        {
+          "t": "p",
+          "x": "Si la invitan a comer, come de lo ofrecido sin afectación y agradece a la anfitriona: la gratitud completa la bendición."
+        },
+        {
+          "t": "p",
+          "x": "Empieza el día con dátiles o fruta y un vaso de agua antes de la comida pesada: el estómago necesita suavidad al inicio."
+        },
+        {
+          "t": "p",
+          "x": "Añade proteína a cada comida —huevo, pescado, lentejas o carne—: la saciedad dura y el cuerpo se fortalece."
+        },
+        {
+          "t": "p",
+          "x": "Abunda en fibra —pan integral, cereales y verduras—: protege la digestión y reduce el colesterol."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de las bebidas deportivas y los dulces escondidos: las calorías líquidas no sacian."
+        },
+        {
+          "t": "p",
+          "x": "Si sufre anemia, aumenta lentejas, espinaca y carne roja con vitamina C, y consulta a la médica."
+        },
+        {
+          "t": "p",
+          "x": "Reparte su comida en tres comidas y una merienda, y no se deja llevar por el hambre extrema que empuja al exceso."
+        },
+        {
+          "t": "p",
+          "x": "Come con su familia en una sola mesa: reunirse en la comida educa la moderación y fortalece el vínculo."
+        },
+        {
+          "t": "p",
+          "x": "Usa más la parrilla y el hervido que la fritura, y reduce aceite y sal en la cocina diaria."
+        },
+        {
+          "t": "p",
+          "x": "Guarda la comida en recipientes limpios y respeta las fechas de caducidad: la comida podrida es enfermedad, no valentía."
+        },
+        {
+          "t": "p",
+          "x": "Si come fuera de casa, elige la ración moderada y no hace de la salida excusa para el exceso."
+        },
+        {
+          "t": "p",
+          "x": "Evita comer con ira o tristeza: muchas mujeres comen sus emociones, no su hambre."
+        },
+        {
+          "t": "p",
+          "x": "Bebe un vaso de agua antes de cada comida: un hábito sencillo que reduce la cantidad sin privación."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos que la verdura es parte del plato y no adorno, y que el dulce es ocasión, no costumbre."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que el Profeta ﷺ amaba la comida buena, comía lo que había y no criticaba: la moderación en la comida es carácter profético."
+        },
+        {
+          "t": "p",
+          "x": "Prepara la ensalada con colores distintos: la variedad de colores significa variedad de vitaminas."
+        },
+        {
+          "t": "p",
+          "x": "Usa hierbas y limón en lugar del exceso de sal: el sabor se endereza sin daño."
+        },
+        {
+          "t": "p",
+          "x": "Compra verduras y frutas de temporada: son más baratas, sabrosas y beneficiosas."
+        },
+        {
+          "t": "p",
+          "x": "Lee la etiqueta de ingredientes antes de comprar y evita lo que abunda en aditivos y azúcar."
+        },
+        {
+          "t": "p",
+          "x": "Si ayuna voluntariamente, modera el iftar: el exceso tras el ayuno daña más que un iftar moderado."
+        },
+        {
+          "t": "p",
+          "x": "Guarda en su bolso una merienda sana —frutos secos o fruta— y no recurre a la comida rápida."
+        },
+        {
+          "t": "p",
+          "x": "Cuida la comida de los niños en la escuela: prepara bocadillos sencillos, mejores que el dinero para dulces."
+        },
+        {
+          "t": "p",
+          "x": "Toma el té un tiempo después de comer: beberlo con la comida dificulta la absorción del hierro."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la comida lícita es condición: lo comprado con dinero ilícito no tiene bendición aunque sea útil."
+        },
+        {
+          "t": "p",
+          "x": "Hace de la súplica antes y después de comer una costumbre: los hijos aprenden que la bendición viene de Alá."
+        },
+        {
+          "t": "p",
+          "x": "Prepara una lista de compra semanal antes de ir al mercado: compra lo que necesita y evita la compra impulsiva."
+        },
+        {
+          "t": "p",
+          "x": "Cocina en casa más que comprar hecho: conoce los ingredientes y reduce el coste."
+        },
+        {
+          "t": "p",
+          "x": "Pone medio plato de verdura en cada comida principal: la costumbre resulta más fácil que la decisión."
+        },
+        {
+          "t": "p",
+          "x": "Comparte con su vecina experiencias de cocina sana: aprende recetas nuevas sin gasto."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de las bebidas energéticas: sus estimulantes dañan el corazón y el sueño."
+        },
+        {
+          "t": "p",
+          "x": "Si amamanta, aumenta líquidos y proteína: su comida es la comida de su hijo."
+        },
+        {
+          "t": "p",
+          "x": "Cuida el desayuno de sus hijos antes de la escuela: el hambre debilita la concentración y aumenta la irritabilidad."
+        },
+        {
+          "t": "p",
+          "x": "Evita comer frente a la pantalla: comer sin atención aumenta la cantidad sin darse cuenta."
+        },
+        {
+          "t": "p",
+          "x": "Hace del agua el sustituto del zumo la mayoría de las veces: protege a su familia del exceso de azúcar."
+        },
+        {
+          "t": "p",
+          "x": "Usa especias naturales en lugar de aromas artificiales: el sabor mejora y la salud se salva."
+        },
+        {
+          "t": "p",
+          "x": "Lava bien las verduras antes de comer y remoja las de hoja para quitar lo adherido."
+        },
+        {
+          "t": "p",
+          "x": "Prepara una merienda para los niños tras la escuela: les evita las patatas fritas y las bebidas azucaradas."
+        },
+        {
+          "t": "p",
+          "x": "Reduce las carnes procesadas y las sustituye por carne fresca o legumbres."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la moderación es sunna: quien come lo que Alá permitió sin exceso gana recompensa y salud."
+        },
+        {
+          "t": "p",
+          "x": "Prepara sopa de lentejas o de verduras en invierno: alimento caliente, barato y nutritivo."
+        },
+        {
+          "t": "p",
+          "x": "Pone la fruta al alcance de los hijos en lugar de dulces: se acostumbran a la opción sana."
+        },
+        {
+          "t": "p",
+          "x": "Reduce la sal en la comida de los niños: se acostumbran a un sabor más suave desde pequeños."
+        },
+        {
+          "t": "p",
+          "x": "Bebe agua al despertar: el cuerpo la necesita tras horas de sueño."
+        },
+        {
+          "t": "p",
+          "x": "Pone un plato de fruta a la vista en casa, y todos comen de él sin pedirlo."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos que la saciedad no es llenar el estómago, sino bastarle la comida."
+        },
+        {
+          "t": "p",
+          "x": "Usa yogur natural en lugar de salsas preparadas: es más ligero y beneficioso."
+        },
+        {
+          "t": "p",
+          "x": "La moderación en la comida aligera el cuerpo para la adoración: un cuerpo cargado de comida se cansa en la oración, el ayuno y el servicio."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الطعام قوت وعبادة. تعتدل المرأة في الكمية، وتبدأ فطورها بالبروتين والخضار، وتقلل السكر المخفي، وتأكل ببطء، وتتجنب الحميات القاسية، وتعلم أولادها شكر النعمة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La comida es sustento y adoración. La mujer se modera en la cantidad, empieza el desayuno con proteína y verdura, reduce el azúcar oculto, come despacio, evita dietas duras y enseña a sus hijos a agradecer la bendición."
+        }
+      ]
+    }
+  }
+}

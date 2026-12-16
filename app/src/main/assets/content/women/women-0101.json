@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0101",
+  "windowId": "women",
+  "number": 101,
+  "status": "published",
+  "titles": {
+    "ar": "الوقاية من هشاشة العظام وصحة العظام للمرأة",
+    "es": "La prevención de la osteoporosis y la salud de los huesos de la mujer"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس صحة العظام والوقاية من الهشاشة، فالعظم نعمة تحمل الجسد وتحتاج غذاءً وحركة وشمساً وفحصاً، لا انتظاراً حتى يقع الكسر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata la salud de los huesos y la prevención de la osteoporosis: el hueso es una bendición que sostiene el cuerpo y necesita alimento, movimiento, sol y revisión, no esperar a que ocurra la fractura."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h",
+          "x": "الْمُؤْمِنُ الْقَوِيُّ خَيْرٌ وَأَحَبُّ إِلَى اللَّهِ مِنَ الْمُؤْمِنِ الضَّعِيفِ، وَفِي كُلٍّ خَيْرٌ",
+          "ref": "صحيح مسلم: 2664"
+        },
+        {
+          "t": "p",
+          "x": "العظام نعمة من الله تحمل الجسد وتمكنه من الحركة والعبادة، والمحافظة عليها شكر عملي لا كلام فقط."
+        },
+        {
+          "t": "p",
+          "x": "والهشاشة مرض صامت يفقد العظم كثافته بلا ألم، فينكسر عند سقطة بسيطة، ولهذا سمي بالمرض الصامت."
+        },
+        {
+          "t": "p",
+          "x": "وتبنى العظام في الصغر، فتعوّد البنت على الحليب واللبن والجبن والخضار الورقية والبقول، فهي رصيد سنواتها القادمة."
+        },
+        {
+          "t": "p",
+          "x": "وفيتامين د يحتاجه العظم ليمتص الكالسيوم، وأفضله ما تصنعه البشرة من شمس معتدلة، مع تجنب حروق الشمس الطويلة."
+        },
+        {
+          "t": "p",
+          "x": "والحركة تحفظ كثافة العظم، فالمشي اليومي وحمل الأثقال الخفيفة والتمارين المقاومة أفضل من الراحة الدائمة."
+        },
+        {
+          "t": "p",
+          "x": "وتقلل المرأة الملح الزائد والقهوة المفرطة والتدخين، فكلها تسحب الكالسيوم من العظم أو تعوق بناءه."
+        },
+        {
+          "t": "p",
+          "x": "وبعد انقطاع الطمث يسرع فقدان العظم، فيلزم فحص كثافة العظام عند الطبيبة بحسب العمر والتاريخ العائلي."
+        },
+        {
+          "t": "p",
+          "x": "والسقوط سبب أكثر الكسور، فتحسن إضاءة البيت، وتزيل السجاد المزلق، وتلبس حذاءً ثابتًا، وتضع مقابض في الحمام."
+        },
+        {
+          "t": "p",
+          "x": "ولا تتناول المرأة مكملات الكالسيوم وفيتامين د بلا استشارة، فزيادة الجرعة قد تضر بالكلى أو تسبب حصى."
+        },
+        {
+          "t": "p",
+          "x": "وإذا وصف الطبيب دواءً للعظام، التزمت بالموعد والجرعة، ولم توقفه لأنها شعرت بتحسن، فالتوقف المفاجئ يعيد الخطر."
+        },
+        {
+          "t": "p",
+          "x": "وتنتبه إلى آلام الظهر المفاجئة أو نقص الطول، فبعض كسور العمود الفقري تحدث بلا سبب واضح."
+        },
+        {
+          "t": "p",
+          "x": "والتغذية المتوازنة والوزن المعتدل يحفظان العظم، فالنحافة الشديدة والبدانة المفرطة كلتاهما تضر."
+        },
+        {
+          "t": "p",
+          "x": "والكالسيوم يوجد في الحليب واللبن والجبن والسمسم واللوز والخضار الورقية كالسبانخ والجرجير، وتستفيد منه المرأة بتنويعه لا بالاعتماد على مصدر واحد."
+        },
+        {
+          "t": "p",
+          "x": "ومنتجات الألبان قليلة الدسم تحفظ الكالسيوم مع تقليل الدهون، ومن لا يتحمل الحليب يجد بدائل مدعمة بالكالسيوم."
+        },
+        {
+          "t": "p",
+          "x": "وتتعرض المرأة للشمس دقائق معدودة في الصباح أو العصر، فالوقت الطويل في الشمس الحارقة يضر الجلد ولا يزيد الفائدة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا ظهر نقص فيتامين د في التحليل، التزمت بالجرعة التي يحددها الطبيب، فالجسم لا يصنعه بلا سبب."
+        },
+        {
+          "t": "p",
+          "x": "وتمارين المقاومة بالأثقال الخفيفة أو المطاط تبني العظم، وتبدأ المرأة ببطء وتزيد تدريجيًا مع مختص."
+        },
+        {
+          "t": "p",
+          "x": "والمشي نصف ساعة يوميًا يحسن التوازن وقوة العضلات، فيقلل خطر السقوط والكسر معًا."
+        },
+        {
+          "t": "p",
+          "x": "وتمتنع عن الرجيم القاسي الذي يفقده وزنًا سريعًا، فنقص الوزن المفاجئ يضعف العظم ويزيد الهشاشة."
+        },
+        {
+          "t": "p",
+          "x": "والتدخين يضر بالعظم أكثر مما تظن كثير من النساء، وتركه في أي عمر ينفع."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت تتناول أدوية الكورتيزون أو مضادات الحموضة لفترات طويلة، سألت طبيبها عن أثرها على العظم."
+        },
+        {
+          "t": "p",
+          "x": "وبعد سن الخمسين تراجع كثافة عظامها كل سنتين إن أوصى الطبيب، فالفحص المبكر يمنع الكسر قبل وقوعه."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الأدوية الشعبية التي تعد بعلاج الهشاشة بالأعشاب، فبعضها يضر الكبد أو يتعارض مع الدواء."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل غذاءها غنيًا بالبروتين، فاللحم والبيض والبقول تبني العضلات التي تحمي العظم من السقوط."
+        },
+        {
+          "t": "p",
+          "x": "وإذا سقطت وساءت حركتها أو طال ألمها، راجعت الطبيبة فورًا، فالكسر الصامت يحتاج تشخيصًا لا صبرًا."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم بناتها أن العناية بالعظم تبدأ قبل الزواج والحمل، فالحمل والرضاعة يستهلكان مخزون الأم."
+        },
+        {
+          "t": "p",
+          "x": "والماء والحركة والنوم المنتظم تكمل مثلث صحة العظام، فلا تغني واحدة عن الأخرى."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت المرأة ترضع أو حملت مرات متتابعة، احتاجت عناية أكبر بالكالسيوم والبروتين والنوم، فالجسم يعطي الطفل من مخزونها."
+        },
+        {
+          "t": "p",
+          "x": "وتقلل المشروبات الغازية الداكنة، فقد ارتبطت بضعف العظم إذا أكثرت منها مع قلة الكالسيوم."
+        },
+        {
+          "t": "p",
+          "x": "وتضبط وزنها بالتدريج، فالسمنة تزيد الحمل على المفاصل، والنحافة تزيد هشاشة العظم."
+        },
+        {
+          "t": "p",
+          "x": "وتنتبه لكبار السن في بيتها، فتسهل طرقهم، وتضع إضاءة ليلية، وتقدم لهم الطعام الغني بالكالسيوم."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كسرت ساقها أو يدها، اتبعت برنامج إعادة التأهيل، فالحركة بعد الكسر تحفظ قوة العظم والعضلة."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل طبيبها قبل السفر الطويل أو الحج عن دواء العظم وموعده، فلا تترك جرعة بسبب الزحام."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الوقوف الطويل على أرضية صلبة بلا حذاء مريح، فالقدم والركبة أول ما يتأثر."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل في مطبخها زيت الزيتون والمكسرات والحبوب، فهي غذاء متوازن لا مكمل غالٍ."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الوقاية أرخص من العلاج، فدقيقة من المشي اليوم توفر سنوات من الألم."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع صديقاتها على الفحص، فما تعلمته ينفع غيرها إذا نشرته بلا حرج."
+        },
+        {
+          "t": "p",
+          "x": "والمعرفة بالمرض تحمي من الخوف، فتقدر المرأة أن الهشاشة تُدار بالغذاء والدواء والحركة، ولا تعني عجزًا محتومًا."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل طبيبها عن التمارين المناسبة لحالتها إن كان لديها كسر قديم أو ألم في الظهر."
+        },
+        {
+          "t": "p",
+          "x": "وتحمل الأشياء الثقيلة بقرب جسدها وبثني الركبتين، لا بثني الظهر وحدها."
+        },
+        {
+          "t": "p",
+          "x": "وإذا سافرت إلى بلد قليل الشمس، تعرضت للشمس عند السفر، أو التزمت بما يصفه الطبيب من فيتامين د."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الأحذية العالية المزعزعة للتوازن في المشي الطويل، فالوقاية من السقوط أهم من الزينة."
+        },
+        {
+          "t": "p",
+          "x": "وتجعلكبار السن في البيت يتناولون البروتين والكالسيوم، فالشيخوخة تحتاج بناءً لا حرمانًا."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الجسم أمانة ستُسأل عنها، فالعناية بالعظم من العناية التي أمر الله بها."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ مواعيد التحليل والدواء في الهاتف، فلا يضيع موعد بين انشغالات البيت."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك زوجها وأولادها في وجبات صحية، فيتعاون البيت على الوقاية لا على العلاج فقط."
+        },
+        {
+          "t": "p",
+          "x": "وإذا شعرت بدوار عند الوقوف، راجعت الطبيبة، فقد يكون سببه نقصًا أو دواءً يحتاج تعديلًا."
+        },
+        {
+          "t": "p",
+          "x": "وتحرص على وجبة خفيفة غنية بالكالسيوم مساءً، فامتصاصه ليلًا أفضل."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع بناتها على الرياضة قبل البلوغ، فالبناء المبكر أعظم فائدة من العلاج المتأخر."
+        },
+        {
+          "t": "p",
+          "x": "والصحة عبادة تُعين على الطاعة، فالعظم القوي يحمل المرأة على الصلاة والصيام وخدمة أسرتها بلا شكوى."
+        }
+      ],
+      "es": [
+        {
+          "t": "h",
+          "x": "El creyente fuerte es mejor y más amado por Alá que el creyente débil, y en ambos hay bien.",
+          "ref": "Sahih Muslim: 2664"
+        },
+        {
+          "t": "p",
+          "x": "La osamenta es una bendición de Alá que sostiene el cuerpo y le permite moverse y adorar; cuidarla es gratitud práctica, no solo palabras."
+        },
+        {
+          "t": "p",
+          "x": "La osteoporosis es una enfermedad silenciosa que reduce la densidad del hueso sin dolor, y se rompe con una caída leve; por eso se llama la enfermedad silenciosa."
+        },
+        {
+          "t": "p",
+          "x": "Los huesos se construyen en la infancia: la niña se acostumbra a la leche, el yogur, el queso, las verduras de hoja y las legumbres, que son el ahorro de sus años futuros."
+        },
+        {
+          "t": "p",
+          "x": "La vitamina D hace falta para absorber el calcio, y la mejor es la que produce la piel con sol moderado, evitando las quemaduras por exposición larga."
+        },
+        {
+          "t": "p",
+          "x": "El movimiento conserva la densidad ósea: caminar a diario, las pesas ligeras y los ejercicios de resistencia son mejores que el reposo permanente."
+        },
+        {
+          "t": "p",
+          "x": "La mujer reduce el exceso de sal, el café excesivo y el tabaco, pues todos restan calcio al hueso o frenan su formación."
+        },
+        {
+          "t": "p",
+          "x": "Tras la menopausia se acelera la pérdida ósea, y conviene una densitometría según la edad y los antecedentes familiares."
+        },
+        {
+          "t": "p",
+          "x": "La caída causa la mayoría de fracturas: mejora la iluminación, quita alfombras resbaladizas, usa calzado firme y coloca asideros en el baño."
+        },
+        {
+          "t": "p",
+          "x": "No toma suplementos de calcio y vitamina D sin consulta, pues el exceso puede dañar los riñones o causar cálculos."
+        },
+        {
+          "t": "p",
+          "x": "Si el médico receta un fármaco para los huesos, respeta la hora y la dosis y no lo suspende porque se sienta mejor: dejarlo de golpe devuelve el riesgo."
+        },
+        {
+          "t": "p",
+          "x": "Presta atención al dolor súbito de espalda o a la pérdida de estatura: algunas fracturas vertebrales ocurren sin causa clara."
+        },
+        {
+          "t": "p",
+          "x": "La alimentación equilibrada y el peso moderado protegen el hueso: tanto la delgadez extrema como la obesidad excesiva dañan."
+        },
+        {
+          "t": "p",
+          "x": "El calcio está en la leche, el yogur, el queso, el sésamo, la almendra y las verduras de hoja como espinaca y rúcula; la mujer lo aprovecha variando las fuentes, no con una sola."
+        },
+        {
+          "t": "p",
+          "x": "Los lácteos bajos en grasa conservan el calcio con menos grasa, y quien no tolera la leche encuentra alternativas enriquecidas con calcio."
+        },
+        {
+          "t": "p",
+          "x": "La mujer se expone al sol unos minutos por la mañana o al atardecer: mucho tiempo bajo el sol fuerte daña la piel sin aumentar el beneficio."
+        },
+        {
+          "t": "p",
+          "x": "Si el análisis muestra falta de vitamina D, cumple la dosis que fija el médico, pues el cuerpo no la produce sin causa."
+        },
+        {
+          "t": "p",
+          "x": "Los ejercicios de resistencia con pesas ligeras o bandas construyen hueso; la mujer empieza despacio y aumenta poco a poco con un especialista."
+        },
+        {
+          "t": "p",
+          "x": "Caminar media hora al día mejora el equilibrio y la fuerza muscular, y reduce a la vez el riesgo de caída y fractura."
+        },
+        {
+          "t": "p",
+          "x": "Evita la dieta dura que hace perder peso rápido: la pérdida brusca debilita el hueso y aumenta la fragilidad."
+        },
+        {
+          "t": "p",
+          "x": "El tabaco daña el hueso más de lo que muchas mujeres creen, y dejarlo beneficia a cualquier edad."
+        },
+        {
+          "t": "p",
+          "x": "Si toma cortisona o antiácidos durante largos periodos, pregunta a su médico por su efecto sobre el hueso."
+        },
+        {
+          "t": "p",
+          "x": "Tras los cincuenta revisa su densidad ósea cada dos años si el médico lo indica: el examen temprano evita la fractura antes de ocurrir."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de los remedios populares que prometen curar la osteoporosis con hierbas: algunos dañan el hígado o interfieren con el fármaco."
+        },
+        {
+          "t": "p",
+          "x": "Hace su comida rica en proteína: carne, huevo y legumbres construyen los músculos que protegen el hueso de la caída."
+        },
+        {
+          "t": "p",
+          "x": "Si cae y empeora su movimiento o el dolor se prolonga, consulta de inmediato: la fractura silenciosa necesita diagnóstico, no paciencia."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijas que el cuidado del hueso empieza antes del matrimonio y del embarazo, pues embarazo y lactancia consumen la reserva de la madre."
+        },
+        {
+          "t": "p",
+          "x": "Agua, movimiento y sueño regular completan el triángulo de la salud ósea, y ninguna sustituye a otra."
+        },
+        {
+          "t": "p",
+          "x": "Si la mujer amamanta o tuvo embarazos seguidos, necesita más cuidado de calcio, proteína y sueño: el cuerpo da al niño de su reserva."
+        },
+        {
+          "t": "p",
+          "x": "Reduce las bebidas gaseosas oscuras, asociadas a hueso débil si se abusa de ellas con poco calcio."
+        },
+        {
+          "t": "p",
+          "x": "Ajusta su peso gradualmente: la obesidad aumenta la carga sobre las articulaciones y la delgadez aumenta la fragilidad ósea."
+        },
+        {
+          "t": "p",
+          "x": "Atiende a los mayores de la casa: facilita sus caminos, coloca luz nocturna y les ofrece comida rica en calcio."
+        },
+        {
+          "t": "p",
+          "x": "Si se rompe una pierna o un brazo, sigue el programa de rehabilitación: moverse tras la fractura conserva la fuerza del hueso y el músculo."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta a su médico antes de un viaje largo o del hayy sobre el fármaco del hueso y su horario, y no deja una dosis por la aglomeración."
+        },
+        {
+          "t": "p",
+          "x": "Evita estar de pie mucho tiempo sobre suelo duro sin calzado cómodo: el pie y la rodilla son los primeros afectados."
+        },
+        {
+          "t": "p",
+          "x": "Pone en su cocina aceite de oliva, frutos secos y cereales: alimento equilibrado, no suplemento caro."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que prevenir es más barato que curar: un minuto de caminata diaria ahorra años de dolor."
+        },
+        {
+          "t": "p",
+          "x": "Anima a sus amigas a revisarse: lo que aprendió beneficia a otras si lo difunde sin vergüenza."
+        },
+        {
+          "t": "p",
+          "x": "El conocimiento de la enfermedad protege del miedo: la mujer entiende que la osteoporosis se maneja con comida, fármaco y movimiento, y no significa incapacidad inevitable."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta a su médico por los ejercicios adecuados a su caso si tiene una fractura antigua o dolor de espalda."
+        },
+        {
+          "t": "p",
+          "x": "Levanta objetos pesados cerca del cuerpo y doblando las rodillas, no solo doblando la espalda."
+        },
+        {
+          "t": "p",
+          "x": "Si viaja a un país con poco sol, se expone al sol durante el viaje o cumple lo que el médico recete de vitamina D."
+        },
+        {
+          "t": "p",
+          "x": "Evita los tacones altos que desestabilizan al caminar mucho: prevenir la caída importa más que el adorno."
+        },
+        {
+          "t": "p",
+          "x": "Hace que los mayores de la casa tomen proteína y calcio: la vejez necesita construcción, no privación."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que el cuerpo es depósito del que se le pedirá cuenta: cuidar el hueso es parte del cuidado que Alá ordenó."
+        },
+        {
+          "t": "p",
+          "x": "Guarda las citas de análisis y medicación en el teléfono, para que ninguna se pierda entre las tareas de la casa."
+        },
+        {
+          "t": "p",
+          "x": "Comparte con su esposo e hijos comidas sanas: la casa coopera en la prevención, no solo en el tratamiento."
+        },
+        {
+          "t": "p",
+          "x": "Si siente mareo al ponerse de pie, consulta a la médica: puede deberse a una carencia o a un fármaco que necesita ajuste."
+        },
+        {
+          "t": "p",
+          "x": "Toma una merienda rica en calcio por la noche: su absorción nocturna es mejor."
+        },
+        {
+          "t": "p",
+          "x": "Anima a sus hijas a hacer deporte antes de la pubertad: construir temprano beneficia más que tratar tarde."
+        },
+        {
+          "t": "p",
+          "x": "La salud es adoración que ayuda a obedecer: un hueso fuerte sostiene a la mujer en la oración, el ayuno y el servicio a su familia sin queja."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الهشاشة مرض صامت، والوقاية تبدأ من الصغر بالغذاء والشمس والحركة. تقلل المرأة الملح والقهوة والتدخين، وتفحص عظامها بعد انقطاع الطمث، وتقي من السقوط، ولا تتناول المكملات بلا استشارة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La osteoporosis es silenciosa y su prevención empieza en la infancia con alimento, sol y movimiento. La mujer reduce sal, café y tabaco, revisa sus huesos tras la menopausia, previene caídas y no toma suplementos sin consulta."
+        }
+      ]
+    }
+  }
+}
