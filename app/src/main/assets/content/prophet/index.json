@@ -1,6 +1,1087 @@
 {
   "schemaVersion": 1,
   "windowId": "prophet",
-  "count": 0,
-  "lessons": []
+  "count": 120,
+  "lessons": [
+    {
+      "id": "prophet-0001",
+      "number": 1,
+      "status": "published",
+      "titles": {
+        "ar": "أهمية السيرة النبوية ومصادرها",
+        "es": "Importancia de la biografía del Profeta y sus fuentes"
+      }
+    },
+    {
+      "id": "prophet-0002",
+      "number": 2,
+      "status": "published",
+      "titles": {
+        "ar": "جزيرة العرب قبل البعثة: الحالة الدينية",
+        "es": "Arabia antes de la misión: la situación religiosa"
+      }
+    },
+    {
+      "id": "prophet-0003",
+      "number": 3,
+      "status": "published",
+      "titles": {
+        "ar": "الحالة الاجتماعية والاقتصادية قبل البعثة",
+        "es": "La situación social y económica antes de la misión"
+      }
+    },
+    {
+      "id": "prophet-0004",
+      "number": 4,
+      "status": "published",
+      "titles": {
+        "ar": "نسب النبي ﷺ وحسبه",
+        "es": "El linaje y la nobleza del Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophet-0005",
+      "number": 5,
+      "status": "published",
+      "titles": {
+        "ar": "والدا النبي ﷺ وجده عبد المطلب",
+        "es": "Los padres del Profeta ﷺ y su abuelo Abd al-Muttalib"
+      }
+    },
+    {
+      "id": "prophet-0006",
+      "number": 6,
+      "status": "published",
+      "titles": {
+        "ar": "مولد النبي ﷺ ونشأته في بني سعد",
+        "es": "Nacimiento del Profeta ﷺ y su crianza entre los Banu Saad"
+      }
+    },
+    {
+      "id": "prophet-0007",
+      "number": 7,
+      "status": "published",
+      "titles": {
+        "ar": "حادثة شق الصدر",
+        "es": "El episodio de la apertura del pecho"
+      }
+    },
+    {
+      "id": "prophet-0008",
+      "number": 8,
+      "status": "published",
+      "titles": {
+        "ar": "وفاة أمه وكفالة جده ثم عمه",
+        "es": "La muerte de su madre y la tutela de su abuelo y su tío"
+      }
+    },
+    {
+      "id": "prophet-0009",
+      "number": 9,
+      "status": "published",
+      "titles": {
+        "ar": "رعي الغنم واشتغاله بالتجارة",
+        "es": "El pastoreo y el comercio"
+      }
+    },
+    {
+      "id": "prophet-0010",
+      "number": 10,
+      "status": "published",
+      "titles": {
+        "ar": "زواجه بخديجة رضي الله عنها",
+        "es": "Su matrimonio con Khadija, que Alá esté complacido con ella"
+      }
+    },
+    {
+      "id": "prophet-0011",
+      "number": 11,
+      "status": "published",
+      "titles": {
+        "ar": "حرب الفجار وحلف الفضول",
+        "es": "La guerra del Fiyar y el pacto de Al-Fudul"
+      }
+    },
+    {
+      "id": "prophet-0012",
+      "number": 12,
+      "status": "published",
+      "titles": {
+        "ar": "بناء الكعبة وتحكيمه ﷺ في وضع الحجر الأسود",
+        "es": "La reconstrucción de la Kaaba y su arbitraje sobre la Piedra Negra"
+      }
+    },
+    {
+      "id": "prophet-0013",
+      "number": 13,
+      "status": "published",
+      "titles": {
+        "ar": "التحنث في غار حراء",
+        "es": "La retirada espiritual en la cueva de Hira"
+      }
+    },
+    {
+      "id": "prophet-0014",
+      "number": 14,
+      "status": "published",
+      "titles": {
+        "ar": "بدء الوحي: اقرأ",
+        "es": "El inicio de la revelación: Lee"
+      }
+    },
+    {
+      "id": "prophet-0015",
+      "number": 15,
+      "status": "published",
+      "titles": {
+        "ar": "فترة الوحي وحديث جبريل",
+        "es": "El intervalo de la revelación y el encuentro con Gabriel"
+      }
+    },
+    {
+      "id": "prophet-0016",
+      "number": 16,
+      "status": "published",
+      "titles": {
+        "ar": "الدعوة إلى الأهل والأقربين",
+        "es": "La llamada a la familia y los allegados"
+      }
+    },
+    {
+      "id": "prophet-0017",
+      "number": 17,
+      "status": "published",
+      "titles": {
+        "ar": "أوائل المسلمين",
+        "es": "Los primeros musulmanes"
+      }
+    },
+    {
+      "id": "prophet-0018",
+      "number": 18,
+      "status": "published",
+      "titles": {
+        "ar": "الدعوة السرية ودار الأرقم",
+        "es": "La predicación secreta y la casa de Al-Arqam"
+      }
+    },
+    {
+      "id": "prophet-0019",
+      "number": 19,
+      "status": "published",
+      "titles": {
+        "ar": "الجهر بالدعوة على الصفا",
+        "es": "La llamada pública desde Al-Safa"
+      }
+    },
+    {
+      "id": "prophet-0020",
+      "number": 20,
+      "status": "published",
+      "titles": {
+        "ar": "مواجهة قريش وافتراءاتها",
+        "es": "La confrontación con Quraysh y sus calumnias"
+      }
+    },
+    {
+      "id": "prophet-0021",
+      "number": 21,
+      "status": "published",
+      "titles": {
+        "ar": "إيذاء المستضعفين",
+        "es": "El maltrato a los débiles"
+      }
+    },
+    {
+      "id": "prophet-0022",
+      "number": 22,
+      "status": "published",
+      "titles": {
+        "ar": "صبر النبي ﷺ على الأذى",
+        "es": "La paciencia del Profeta ﷺ ante el daño"
+      }
+    },
+    {
+      "id": "prophet-0023",
+      "number": 23,
+      "status": "published",
+      "titles": {
+        "ar": "الهجرة إلى الحبشة الأولى",
+        "es": "La primera emigración a Abisinia"
+      }
+    },
+    {
+      "id": "prophet-0024",
+      "number": 24,
+      "status": "published",
+      "titles": {
+        "ar": "مهاجرو الحبشة",
+        "es": "Los emigrantes de Abisinia"
+      }
+    },
+    {
+      "id": "prophet-0025",
+      "number": 25,
+      "status": "published",
+      "titles": {
+        "ar": "النجاشي وملك الحبشة",
+        "es": "El rey de Abisinia"
+      }
+    },
+    {
+      "id": "prophet-0026",
+      "number": 26,
+      "status": "published",
+      "titles": {
+        "ar": "هجرة الحبشة الثانية",
+        "es": "La segunda emigración a Abisinia"
+      }
+    },
+    {
+      "id": "prophet-0027",
+      "number": 27,
+      "status": "published",
+      "titles": {
+        "ar": "إسلام عمر بن الخطاب",
+        "es": "La conversión de Umar ibn Al-Jattab"
+      }
+    },
+    {
+      "id": "prophet-0028",
+      "number": 28,
+      "status": "published",
+      "titles": {
+        "ar": "إسلام حمزة بن عبد المطلب",
+        "es": "La conversión de Hamza ibn Abd al-Muttalib"
+      }
+    },
+    {
+      "id": "prophet-0029",
+      "number": 29,
+      "status": "published",
+      "titles": {
+        "ar": "مقاطعة قريش لبني هاشم",
+        "es": "El boicot de Quraysh a los Banu Hashim"
+      }
+    },
+    {
+      "id": "prophet-0030",
+      "number": 30,
+      "status": "published",
+      "titles": {
+        "ar": "عام الحزن: وفاة خديجة وأبي طالب",
+        "es": "El año del dolor: la muerte de Khadija y Abu Talib"
+      }
+    },
+    {
+      "id": "prophet-0031",
+      "number": 31,
+      "status": "published",
+      "titles": {
+        "ar": "رحلة الطائف",
+        "es": "El viaje a Taif"
+      }
+    },
+    {
+      "id": "prophet-0032",
+      "number": 32,
+      "status": "published",
+      "titles": {
+        "ar": "الإسراء والمعراج",
+        "es": "El viaje nocturno y la ascensión"
+      }
+    },
+    {
+      "id": "prophet-0033",
+      "number": 33,
+      "status": "published",
+      "titles": {
+        "ar": "فرض الصلوات الخمس",
+        "es": "La prescripción de las cinco oraciones"
+      }
+    },
+    {
+      "id": "prophet-0034",
+      "number": 34,
+      "status": "published",
+      "titles": {
+        "ar": "عرض الإسلام على القبائل",
+        "es": "La presentación del islam a las tribus"
+      }
+    },
+    {
+      "id": "prophet-0035",
+      "number": 35,
+      "status": "published",
+      "titles": {
+        "ar": "بيعة العقبة الأولى",
+        "es": "La primera promesa de Al-Aqaba"
+      }
+    },
+    {
+      "id": "prophet-0036",
+      "number": 36,
+      "status": "published",
+      "titles": {
+        "ar": "بيعة العقبة الثانية",
+        "es": "La segunda promesa de Al-Aqaba"
+      }
+    },
+    {
+      "id": "prophet-0037",
+      "number": 37,
+      "status": "published",
+      "titles": {
+        "ar": "الإذن بالهجرة ودار الندوة",
+        "es": "La autorización de emigrar y la casa del consejo"
+      }
+    },
+    {
+      "id": "prophet-0038",
+      "number": 38,
+      "status": "published",
+      "titles": {
+        "ar": "الهجرة إلى المدينة: في الغار",
+        "es": "La emigración a Medina: en la cueva"
+      }
+    },
+    {
+      "id": "prophet-0039",
+      "number": 39,
+      "status": "published",
+      "titles": {
+        "ar": "الهجرة: سراقة بن مالك",
+        "es": "La emigración: Suraqa ibn Malik"
+      }
+    },
+    {
+      "id": "prophet-0040",
+      "number": 40,
+      "status": "published",
+      "titles": {
+        "ar": "الهجرة: وصول النبي ﷺ إلى قباء",
+        "es": "La emigración: llegada del Profeta ﷺ a Quba"
+      }
+    },
+    {
+      "id": "prophet-0041",
+      "number": 41,
+      "status": "published",
+      "titles": {
+        "ar": "أول مسجد: مسجد قباء",
+        "es": "El primer templo: la mezquita de Quba"
+      }
+    },
+    {
+      "id": "prophet-0042",
+      "number": 42,
+      "status": "published",
+      "titles": {
+        "ar": "دخول النبي ﷺ المدينة",
+        "es": "La entrada del Profeta ﷺ en Medina"
+      }
+    },
+    {
+      "id": "prophet-0043",
+      "number": 43,
+      "status": "published",
+      "titles": {
+        "ar": "بناء المسجد النبوي",
+        "es": "La construcción de la Mezquita Profética"
+      }
+    },
+    {
+      "id": "prophet-0044",
+      "number": 44,
+      "status": "published",
+      "titles": {
+        "ar": "المؤاخاة بين المهاجرين والأنصار",
+        "es": "La hermandad entre emigrantes y auxiliares"
+      }
+    },
+    {
+      "id": "prophet-0045",
+      "number": 45,
+      "status": "published",
+      "titles": {
+        "ar": "وثيقة المدينة",
+        "es": "El documento de Medina"
+      }
+    },
+    {
+      "id": "prophet-0046",
+      "number": 46,
+      "status": "published",
+      "titles": {
+        "ar": "الأذان وتشريع الشعائر",
+        "es": "El llamamiento a la oración y las normas del culto"
+      }
+    },
+    {
+      "id": "prophet-0047",
+      "number": 47,
+      "status": "published",
+      "titles": {
+        "ar": "تحويل القبلة",
+        "es": "El cambio de la alquibla"
+      }
+    },
+    {
+      "id": "prophet-0048",
+      "number": 48,
+      "status": "published",
+      "titles": {
+        "ar": "فرض الصيام والزكاة",
+        "es": "La prescripción del ayuno y la limosna"
+      }
+    },
+    {
+      "id": "prophet-0049",
+      "number": 49,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة بدر: أسبابها",
+        "es": "La batalla de Badr: sus causas"
+      }
+    },
+    {
+      "id": "prophet-0050",
+      "number": 50,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة بدر: الاستعداد",
+        "es": "La batalla de Badr: los preparativos"
+      }
+    },
+    {
+      "id": "prophet-0051",
+      "number": 51,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة بدر: المعركة والنصر",
+        "es": "La batalla de Badr: combate y victoria"
+      }
+    },
+    {
+      "id": "prophet-0052",
+      "number": 52,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة بدر: دروس وعبر",
+        "es": "La batalla de Badr: lecciones"
+      }
+    },
+    {
+      "id": "prophet-0053",
+      "number": 53,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة بني قينقاع",
+        "es": "La batalla de los Banu Qaynuqa"
+      }
+    },
+    {
+      "id": "prophet-0054",
+      "number": 54,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة أحد: أسبابها",
+        "es": "La batalla de Uhud: sus causas"
+      }
+    },
+    {
+      "id": "prophet-0055",
+      "number": 55,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة أحد: الخطة والخيانة",
+        "es": "La batalla de Uhud: el plan y la traición"
+      }
+    },
+    {
+      "id": "prophet-0056",
+      "number": 56,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة أحد: الهزيمة المؤقتة",
+        "es": "La batalla de Uhud: la derrota temporal"
+      }
+    },
+    {
+      "id": "prophet-0057",
+      "number": 57,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة أحد: شهادة حمزة ومصعب",
+        "es": "La batalla de Uhud: el martirio de Hamza y Musab"
+      }
+    },
+    {
+      "id": "prophet-0058",
+      "number": 58,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة أحد: دروس وعبر",
+        "es": "La batalla de Uhud: lecciones"
+      }
+    },
+    {
+      "id": "prophet-0059",
+      "number": 59,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة حمراء الأسد",
+        "es": "La expedición de Hamra al-Asad"
+      }
+    },
+    {
+      "id": "prophet-0060",
+      "number": 60,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة بني النضير",
+        "es": "La batalla de los Banu Al-Nadir"
+      }
+    },
+    {
+      "id": "prophet-0061",
+      "number": 61,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة ذات الرقاع",
+        "es": "La expedición de Dhat al-Riqa"
+      }
+    },
+    {
+      "id": "prophet-0062",
+      "number": 62,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة بدر الموعد",
+        "es": "La batalla de Badr al-Mawid"
+      }
+    },
+    {
+      "id": "prophet-0063",
+      "number": 63,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة الخندق: التخطيط",
+        "es": "La batalla del Foso: la planificación"
+      }
+    },
+    {
+      "id": "prophet-0064",
+      "number": 64,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة الخندق: حفر الخندق",
+        "es": "La batalla del Foso: excavar el foso"
+      }
+    },
+    {
+      "id": "prophet-0065",
+      "number": 65,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة الخندق: الحصار والريح",
+        "es": "La batalla del Foso: el asedio y el viento"
+      }
+    },
+    {
+      "id": "prophet-0066",
+      "number": 66,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة الخندق: دروس وعبر",
+        "es": "La batalla del Foso: lecciones"
+      }
+    },
+    {
+      "id": "prophet-0067",
+      "number": 67,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة بني قريظة",
+        "es": "La batalla de los Banu Qurayza"
+      }
+    },
+    {
+      "id": "prophet-0068",
+      "number": 68,
+      "status": "published",
+      "titles": {
+        "ar": "صلح الحديبية: الرؤيا والعمرة",
+        "es": "La tregua de Al-Hudaybiyya: la visión y la peregración"
+      }
+    },
+    {
+      "id": "prophet-0069",
+      "number": 69,
+      "status": "published",
+      "titles": {
+        "ar": "صلح الحديبية: المفاوضات",
+        "es": "La tregua de Al-Hudaybiyya: las negociaciones"
+      }
+    },
+    {
+      "id": "prophet-0070",
+      "number": 70,
+      "status": "published",
+      "titles": {
+        "ar": "صلح الحديبية: شروط الصلح",
+        "es": "La tregua de Al-Hudaybiyya: condiciones"
+      }
+    },
+    {
+      "id": "prophet-0071",
+      "number": 71,
+      "status": "published",
+      "titles": {
+        "ar": "صلح الحديبية: الفتح المبين",
+        "es": "La tregua de Al-Hudaybiyya: la apertura clara"
+      }
+    },
+    {
+      "id": "prophet-0072",
+      "number": 72,
+      "status": "published",
+      "titles": {
+        "ar": "بيعة الرضوان",
+        "es": "La promesa del agrado divino"
+      }
+    },
+    {
+      "id": "prophet-0073",
+      "number": 73,
+      "status": "published",
+      "titles": {
+        "ar": "فتح خيبر",
+        "es": "La conquista de Jaybar"
+      }
+    },
+    {
+      "id": "prophet-0074",
+      "number": 74,
+      "status": "published",
+      "titles": {
+        "ar": "العمرة القضية",
+        "es": "La peregración menor compensatoria"
+      }
+    },
+    {
+      "id": "prophet-0075",
+      "number": 75,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة مؤتة",
+        "es": "La batalla de Mu'ta"
+      }
+    },
+    {
+      "id": "prophet-0076",
+      "number": 76,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة ذات السلاسل",
+        "es": "La expedición de Dhat al-Salasil"
+      }
+    },
+    {
+      "id": "prophet-0077",
+      "number": 77,
+      "status": "published",
+      "titles": {
+        "ar": "فتح مكة: الأسباب",
+        "es": "La conquista de La Meca: antecedentes"
+      }
+    },
+    {
+      "id": "prophet-0078",
+      "number": 78,
+      "status": "published",
+      "titles": {
+        "ar": "فتح مكة: الدخول",
+        "es": "La conquista de La Meca: la entrada"
+      }
+    },
+    {
+      "id": "prophet-0079",
+      "number": 79,
+      "status": "published",
+      "titles": {
+        "ar": "فتح مكة: العفو",
+        "es": "La conquista de La Meca: el perdón"
+      }
+    },
+    {
+      "id": "prophet-0080",
+      "number": 80,
+      "status": "published",
+      "titles": {
+        "ar": "هدم الأصنام",
+        "es": "La destrucción de los ídolos"
+      }
+    },
+    {
+      "id": "prophet-0081",
+      "number": 81,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة حنين",
+        "es": "La batalla de Hunayn"
+      }
+    },
+    {
+      "id": "prophet-0082",
+      "number": 82,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة الطائف",
+        "es": "La expedición a Taif"
+      }
+    },
+    {
+      "id": "prophet-0083",
+      "number": 83,
+      "status": "published",
+      "titles": {
+        "ar": "غزوة تبوك",
+        "es": "La expedición de Tabuk"
+      }
+    },
+    {
+      "id": "prophet-0084",
+      "number": 84,
+      "status": "published",
+      "titles": {
+        "ar": "وفد نجران والمباهلة",
+        "es": "La delegación de Najran y la mubahala"
+      }
+    },
+    {
+      "id": "prophet-0085",
+      "number": 85,
+      "status": "published",
+      "titles": {
+        "ar": "حجة الوداع: التحضير",
+        "es": "El adiós del peregrinaje: los preparativos"
+      }
+    },
+    {
+      "id": "prophet-0086",
+      "number": 86,
+      "status": "published",
+      "titles": {
+        "ar": "حجة الوداع: خطبة عرفة",
+        "es": "El discurso del día de Arafat"
+      }
+    },
+    {
+      "id": "prophet-0087",
+      "number": 87,
+      "status": "published",
+      "titles": {
+        "ar": "وفاة النبي ﷺ",
+        "es": "La muerte del Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophet-0088",
+      "number": 88,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة المسلمين عليه ودفنه",
+        "es": "El rezo de los musulmen y su entierro"
+      }
+    },
+    {
+      "id": "prophet-0089",
+      "number": 89,
+      "status": "published",
+      "titles": {
+        "ar": "شخصية النبي ﷺ وأخلاقه",
+        "es": "La persona y el carácter del Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophet-0090",
+      "number": 90,
+      "status": "published",
+      "titles": {
+        "ar": "رحمة النبي ﷺ للعالمين",
+        "es": "La misericordia del Profeta ﷺ para todos"
+      }
+    },
+    {
+      "id": "prophet-0091",
+      "number": 91,
+      "status": "published",
+      "titles": {
+        "ar": "تواضع النبي ﷺ",
+        "es": "La humildad del Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophet-0092",
+      "number": 92,
+      "status": "published",
+      "titles": {
+        "ar": "زهد النبي ﷺ",
+        "es": "La austeridad del Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophet-0093",
+      "number": 93,
+      "status": "published",
+      "titles": {
+        "ar": "شجاعة النبي ﷺ",
+        "es": "El valor del Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophet-0094",
+      "number": 94,
+      "status": "published",
+      "titles": {
+        "ar": "حلم النبي ﷺ وعفوه",
+        "es": "La clemencia y el perdón del Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophet-0095",
+      "number": 95,
+      "status": "published",
+      "titles": {
+        "ar": "صدق النبي ﷺ وأمانته",
+        "es": "La veracidad y la honestidad del Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophet-0096",
+      "number": 96,
+      "status": "published",
+      "titles": {
+        "ar": "كرم النبي ﷺ وجوده",
+        "es": "La generosidad del Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophet-0097",
+      "number": 97,
+      "status": "published",
+      "titles": {
+        "ar": "وفاء النبي ﷺ",
+        "es": "La fidelidad del Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophet-0098",
+      "number": 98,
+      "status": "published",
+      "titles": {
+        "ar": "مزاح النبي ﷺ",
+        "es": "El buen humor del Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophet-0099",
+      "number": 99,
+      "status": "published",
+      "titles": {
+        "ar": "عبادة النبي ﷺ وقيامه",
+        "es": "La adoración y la oración nocturna del Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophet-0100",
+      "number": 100,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء النبي ﷺ",
+        "es": "Las súplicas del Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophet-0101",
+      "number": 101,
+      "status": "published",
+      "titles": {
+        "ar": "معجزات النبي ﷺ",
+        "es": "Los milagros del Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophet-0102",
+      "number": 102,
+      "status": "published",
+      "titles": {
+        "ar": "زوجاته أمهات المؤمنين (1)",
+        "es": "Las esposas del Profeta, madres de los creyentes (1)"
+      }
+    },
+    {
+      "id": "prophet-0103",
+      "number": 103,
+      "status": "published",
+      "titles": {
+        "ar": "زوجاته أمهات المؤمنين (2)",
+        "es": "Las esposas del Profeta, madres de los creyentes (2)"
+      }
+    },
+    {
+      "id": "prophet-0104",
+      "number": 104,
+      "status": "published",
+      "titles": {
+        "ar": "أبناء النبي ﷺ وبناته",
+        "es": "Los hijos e hijas del Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophet-0105",
+      "number": 105,
+      "status": "published",
+      "titles": {
+        "ar": "أصحابه: الخلفاء الراشدون",
+        "es": "Sus compañeros: los califas ortodoxos"
+      }
+    },
+    {
+      "id": "prophet-0106",
+      "number": 106,
+      "status": "published",
+      "titles": {
+        "ar": "أصحابه: العشرة المبشرون بالجنة",
+        "es": "Sus compañeros: los diez anunciados con el Paraíso"
+      }
+    },
+    {
+      "id": "prophet-0107",
+      "number": 107,
+      "status": "published",
+      "titles": {
+        "ar": "أصحابه: أهل الصفة",
+        "es": "Sus compañeros: la gente de la Sufa"
+      }
+    },
+    {
+      "id": "prophet-0108",
+      "number": 108,
+      "status": "published",
+      "titles": {
+        "ar": "أصحابه: النساء الصحابيات",
+        "es": "Sus compañeras: las mujeres sahabiyyat"
+      }
+    },
+    {
+      "id": "prophet-0109",
+      "number": 109,
+      "status": "published",
+      "titles": {
+        "ar": "تعامله ﷺ مع غير المسلمين",
+        "es": "El trato del Profeta ﷺ con los no musulmanes"
+      }
+    },
+    {
+      "id": "prophet-0110",
+      "number": 110,
+      "status": "published",
+      "titles": {
+        "ar": "تعامله ﷺ مع الأطفال والخدم",
+        "es": "Su trato con los niños y los sirvientes"
+      }
+    },
+    {
+      "id": "prophet-0111",
+      "number": 111,
+      "status": "published",
+      "titles": {
+        "ar": "تعامله ﷺ مع الحيوان والبيئة",
+        "es": "Su trato con los animales y el entorno"
+      }
+    },
+    {
+      "id": "prophet-0112",
+      "number": 112,
+      "status": "published",
+      "titles": {
+        "ar": "رسائل النبي ﷺ إلى الملوك",
+        "es": "Las cartas del Profeta ﷺ a los reyes"
+      }
+    },
+    {
+      "id": "prophet-0113",
+      "number": 113,
+      "status": "published",
+      "titles": {
+        "ar": "خصائص النبي ﷺ وشمائله",
+        "es": "Los rasgos y cualidades del Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophet-0114",
+      "number": 114,
+      "status": "published",
+      "titles": {
+        "ar": "محبته ﷺ واتباع سنته",
+        "es": "El amor al Profeta ﷺ y seguir su Sunna"
+      }
+    },
+    {
+      "id": "prophet-0115",
+      "number": 115,
+      "status": "published",
+      "titles": {
+        "ar": "الصلاة والسلام على النبي ﷺ",
+        "es": "La oración y el saludo por el Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophet-0116",
+      "number": 116,
+      "status": "published",
+      "titles": {
+        "ar": "شفاعة النبي ﷺ",
+        "es": "La intercesión del Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophet-0117",
+      "number": 117,
+      "status": "published",
+      "titles": {
+        "ar": "حوض النبي ﷺ",
+        "es": "El estanque del Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophet-0118",
+      "number": 118,
+      "status": "published",
+      "titles": {
+        "ar": "ما يجب على المسلم تجاه النبي ﷺ",
+        "es": "Los deberes del musulmán hacia el Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophet-0119",
+      "number": 119,
+      "status": "published",
+      "titles": {
+        "ar": "دروس من السيرة للحياة المعاصرة",
+        "es": "Lecciones de la sira para la vida actual"
+      }
+    },
+    {
+      "id": "prophet-0120",
+      "number": 120,
+      "status": "published",
+      "titles": {
+        "ar": "خلاصة السيرة النبوية",
+        "es": "Resumen de la biografía profética"
+      }
+    }
+  ]
 }

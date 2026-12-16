@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "prophet-0001",
+  "windowId": "prophet",
+  "number": 1,
+  "status": "published",
+  "titles": {
+    "ar": "أهمية السيرة النبوية ومصادرها",
+    "es": "Importancia de la biografía del Profeta y sus fuentes"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "السيرة النبوية هي سجل حياة النبي محمد ﷺ من مولده إلى وفاته، وهي مفتاح لفهم الإسلام وتطبيقه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La biografía profética (sira) es el registro de la vida del Profeta Muhammad ﷺ desde su nacimiento hasta su muerte, y es la llave para entender y practicar el islam."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "السيرة النبوية علم جليل يُعنى بحياة النبي ﷺ: نسبه ومولده، ونشأته، وبعثته، ودعوته، وهجرته، وغزواته، وأخلاقه، وأصحابه، إلى وفاته. وقد أمرنا الله باتباعه والتأسي به، ولا يمكن الاقتداء به إلا بمعرفة سيرته."
+        },
+        {
+          "t": "h2",
+          "x": "مصادر السيرة"
+        },
+        {
+          "t": "p",
+          "x": "تَستقي السيرة من القرآن الكريم الذي هو أوثق المصادر، ومن كتب الحديث الصحيحة كصحيح البخاري وصحيح مسلم، ومن كتب السيرة كسيرة ابن هشام والطبري، ومن كتب الشمائل والدلائل. وقد اعتنى العلماء بنقد الروايات وتمييز صحيحها من ضعيفها."
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَانَ لَكُمْ فِى رَسُولِ ٱللَّهِ أُسْوَةٌ حَسَنَةٌۭ لِّمَن كَانَ يَرْجُوا۟ ٱللَّهَ وَٱلْيَوْمَ ٱلْءَاخِرَ وَذَكَرَ ٱللَّهَ كَثِيرًۭا",
+          "ref": "الأحزاب: 21"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La biografía profética es una ciencia noble que estudia la vida del Profeta ﷺ: su linaje, nacimiento, crianza, misión, llamada, emigración, campañas, carácter y compañeros hasta su fallecimiento. Alá nos ordenó seguirlo y tomar ejemplo de él, y no se puede imitar sin conocer su vida."
+        },
+        {
+          "t": "h2",
+          "x": "Fuentes de la sira"
+        },
+        {
+          "t": "p",
+          "x": "La sira bebe del Corán, que es la fuente más fiable, de los libros de hadiz auténticos como Sahih Bujari y Sahih Muslim, de obras de sira como la de Ibn Hisham y la de Tabari, y de los libros de virtudes y signos proféticos. Los eruditos examinaron las narraciones distinguiendo las auténticas de las débiles."
+        },
+        {
+          "t": "q",
+          "x": "VERDADERAMENTE, en el Enviado de Dios tenéis un buen ejemplo para todo aquel que tiene puesta su esperanza [con anhelo y temor] en Dios y en el Último Día, y que recuerda mucho a Dios.",
+          "ref": "Corán 33:21"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "السيرة النبوية نور يهتدي به المسلم في عقيدته وعبادته وأخلاقه، ومصادرها الأصلية القرآن والسنة الصحيحة وكتب السيرة المعتمدة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La sira ilumina al musulmán en su credo, adoración y carácter; sus fuentes principales son el Corán, la Sunna auténtica y las obras de sira reconocidas."
+        }
+      ]
+    }
+  }
+}

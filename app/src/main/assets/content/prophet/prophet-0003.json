@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "prophet-0003",
+  "windowId": "prophet",
+  "number": 3,
+  "status": "published",
+  "titles": {
+    "ar": "الحالة الاجتماعية والاقتصادية قبل البعثة",
+    "es": "La situación social y económica antes de la misión"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "عاشت الجزيرة العربية قبل الإسلام في تفكك قبلي وخصومات، وعادات جاهلية قاسية، مع تجارة رابحة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La Arabia preislámica vivía en la división tribal y las disputas, con costumbres crueles y un comercio floreciente."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "كانت العصبية القبلية والثأر والغزو سمة بارزة، حتى عُرفت الحروب الطويلة كحرب البسوس وداحس والغبراء. وكانت المرأة تُحرم من الميراث ويُوأد بعضهم البنات خوفاً من العار، وكان الرق والاستعباد منتشراً."
+        },
+        {
+          "t": "h2",
+          "x": "الاقتصاد في مكة"
+        },
+        {
+          "t": "p",
+          "x": "كانت مكة مركزاً تجارياً مهماً على طريق القوافل بين الشام واليمن والحبشة، وكانت قريش أهل تجارة ورحلات الشتاء والصيف. وكانت أسواق عكاظ والمجنة وذي المجاز منتديات للشعر والتجارة."
+        },
+        {
+          "t": "p",
+          "x": "ومع هذا الفساد فقد بقيت في العرب خصال كالكرم والوفاء والشجاعة، وكانوا يفتخرون بالفصاحة والبلاغة، وقد مهّد ذلك لاستقبال الرسالة الخاتمة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El tribalismo, la venganza y las incursiones marcaban la vida, con guerras prolongadas como la de Basus y la de Dahis y Ghabra. La mujer era privada de la herencia y algunas enterraban vivas a sus hijas por miedo a la deshonra; la esclavitud estaba extendida."
+        },
+        {
+          "t": "h2",
+          "x": "La economía en La Meca"
+        },
+        {
+          "t": "p",
+          "x": "La Meca era un centro comercial en la ruta de caravanas entre Siria, Yemen y Abisinia; los coraish comerciaban en los viajes de invierno y verano. Los mercados de Ukaz, Majanna y Dhu al-Majaz eran foros de poesía y comercio."
+        },
+        {
+          "t": "p",
+          "x": "Pese a la corrupción, conservaban virtudes como la generosidad, la lealtad y el valor, y se enorgullecían de la elocuencia, lo que preparó la recepción del mensaje final."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "كان المجتمع الجاهلي يعاني التفكك والظلم والخرافات، فجاء الإسلام ليصلح العقيدة والأسرة والمجتمع ويحرر الإنسان."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La sociedad preislámica sufría división, injusticia y superstición; el islam llegó para reformar el credo, la familia y la sociedad y liberar al ser humano."
+        }
+      ]
+    }
+  }
+}
