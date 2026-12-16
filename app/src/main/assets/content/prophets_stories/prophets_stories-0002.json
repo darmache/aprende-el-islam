@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "prophets_stories-0002",
+  "windowId": "prophets_stories",
+  "number": 2,
+  "status": "published",
+  "titles": {
+    "ar": "وحدة دعوة الأنبياء وخصائصها",
+    "es": "La unidad del mensaje de los profetas y sus características"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "كل الأنبياء بعثوا بالتوحيد: لا إله إلا الله، واتفقوا في أصول الدعوة واختلفت شرائعهم بحسب الأقوام والأزمان."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Todos los profetas fueron enviados con el monoteísmo: no hay dios sino Alá; coincidieron en los fundamentos y sus leyes variaron según los pueblos y tiempos."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "من أعظم ما تقرره قصص الأنبياء أن رسالتهم واحدة في أصلها وجوهرها، وهو الدعوة إلى عبادة الله وحده لا شريك له، ونبذ ما سواه من الأصنام والأنداد، قال تعالى: وما أرسلنا من قبلك من رسول إلا نوحي إليه أنه لا إله إلا أنا فاعبدون. وقد أخبر الله أن الأنبياء إخوة لعلات، دينهم واحد وشرائعهم متعددة."
+        },
+        {
+          "t": "h2",
+          "x": "خصائص الدعوة"
+        },
+        {
+          "t": "p",
+          "x": "تشترك دعوة الأنبياء في: التوحيد، والإيمان باليوم الآخر، ومكارم الأخلاق، وإقامة العدل، والتحذير من الظلم والفساد. وتختلف الشرائع في تفاصيل العبادات والمعاملات بحسب ما تقتضيه حكمة الله في كل أمة، ثم ختم الله الشرائع بشريعة محمد ﷺ العامة الخالدة."
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ أَرْسَلْنَا مِن قَبْلِكَ مِن رَّسُولٍ إِلَّا نُوحِىٓ إِلَيْهِ أَنَّهُۥ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعْبُدُونِ",
+          "ref": "الأنبياء: 25"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Una de las mayores enseñanzas de las historias proféticas es que su mensaje es uno en su origen y esencia: llamar a adorar solo a Alá sin asociados y rechazar ídolos. Dijo Alá: no enviamos antes de ti mensajero sin revelarle que no hay dios sino yo, adoradme. Los profetas son hermanos de padre distinto: su religión es una y sus leyes varias."
+        },
+        {
+          "t": "h2",
+          "x": "Características de la llamada"
+        },
+        {
+          "t": "p",
+          "x": "Coinciden en: monoteísmo, fe en el último día, virtudes morales, justicia y advertencia contra la opresión y la corrupción. Las leyes difieren en detalles de adoración y tratos según la sabiduría de Alá en cada pueblo; luego Alá selló las leyes con la sharia de Muhammad ﷺ, universal y eterna."
+        },
+        {
+          "t": "q",
+          "x": "y [esto a pesar de que ya] antes de ti no mandamos a ningún enviado sin haberle revelado que no hay más deidad que Yo, [y que,] por lo tanto, habréis de adorarme [sólo] a Mí.",
+          "ref": "Corán 21:25"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "بعث الله الأنبياء جميعاً بالتوحيد والأخلاق والعدل والإيمان بالآخرة، واختلفت شرائعهم في الفروع ثم ختمت بشريعة محمد ﷺ."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Alá envió a todos los profetas con el monoteísmo, la moral, la justicia y la fe en el más allá; sus leyes variaron en lo secundario y fueron selladas con la sharia de Muhammad ﷺ."
+        }
+      ]
+    }
+  }
+}

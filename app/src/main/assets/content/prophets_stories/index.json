@@ -1,6 +1,1087 @@
 {
   "schemaVersion": 1,
   "windowId": "prophets_stories",
-  "count": 0,
-  "lessons": []
+  "count": 120,
+  "lessons": [
+    {
+      "id": "prophets_stories-0001",
+      "number": 1,
+      "status": "published",
+      "titles": {
+        "ar": "أهمية قصص الأنبياء في القرآن",
+        "es": "La importancia de las historias de los profetas en el Corán"
+      }
+    },
+    {
+      "id": "prophets_stories-0002",
+      "number": 2,
+      "status": "published",
+      "titles": {
+        "ar": "وحدة دعوة الأنبياء وخصائصها",
+        "es": "La unidad del mensaje de los profetas y sus características"
+      }
+    },
+    {
+      "id": "prophets_stories-0003",
+      "number": 3,
+      "status": "published",
+      "titles": {
+        "ar": "منهج القرآن في عرض القصص",
+        "es": "El método del Corán al narrar las historias"
+      }
+    },
+    {
+      "id": "prophets_stories-0004",
+      "number": 4,
+      "status": "published",
+      "titles": {
+        "ar": "خلق آدم عليه السلام",
+        "es": "La creación de Adán, la paz sea con él"
+      }
+    },
+    {
+      "id": "prophets_stories-0005",
+      "number": 5,
+      "status": "published",
+      "titles": {
+        "ar": "تعليم آدم الأسماء وفضل العلم",
+        "es": "La enseñanza de los nombres a Adán y el valor del saber"
+      }
+    },
+    {
+      "id": "prophets_stories-0006",
+      "number": 6,
+      "status": "published",
+      "titles": {
+        "ar": "سجود الملائكة وإباء إبليس",
+        "es": "La postración de los ángeles y la negativa de Iblís"
+      }
+    },
+    {
+      "id": "prophets_stories-0007",
+      "number": 7,
+      "status": "published",
+      "titles": {
+        "ar": "آدم وحواء في الجنة وفتنة الشيطان",
+        "es": "Adán y Eva en el Paraíso y la tentación del demonio"
+      }
+    },
+    {
+      "id": "prophets_stories-0008",
+      "number": 8,
+      "status": "published",
+      "titles": {
+        "ar": "التوبة والهبوط إلى الأرض",
+        "es": "El arrepentimiento y el descenso a la tierra"
+      }
+    },
+    {
+      "id": "prophets_stories-0009",
+      "number": 9,
+      "status": "published",
+      "titles": {
+        "ar": "قصة ابني آدم والدرس من الحسد",
+        "es": "La historia de los dos hijos de Adán y la lección de la envidia"
+      }
+    },
+    {
+      "id": "prophets_stories-0010",
+      "number": 10,
+      "status": "published",
+      "titles": {
+        "ar": "إدريس عليه السلام: الصدق والصبر ورفعة المكان",
+        "es": "Idris: veracidad, paciencia y elevación de rango"
+      }
+    },
+    {
+      "id": "prophets_stories-0011",
+      "number": 11,
+      "status": "published",
+      "titles": {
+        "ar": "إدريس عليه السلام: العلم والدعوة",
+        "es": "Idris: el conocimiento y la llamada"
+      }
+    },
+    {
+      "id": "prophets_stories-0012",
+      "number": 12,
+      "status": "published",
+      "titles": {
+        "ar": "نوح عليه السلام والرسالة الأولى",
+        "es": "Noé y la primera misión a su pueblo"
+      }
+    },
+    {
+      "id": "prophets_stories-0013",
+      "number": 13,
+      "status": "published",
+      "titles": {
+        "ar": "دعوة نوح قومه ليلاً ونهاراً",
+        "es": "La llamada de Noé a su pueblo día y noche"
+      }
+    },
+    {
+      "id": "prophets_stories-0014",
+      "number": 14,
+      "status": "published",
+      "titles": {
+        "ar": "استكبار الملأ واستهزاؤهم بنوح",
+        "es": "La soberbia de los notables y su burla de Noé"
+      }
+    },
+    {
+      "id": "prophets_stories-0015",
+      "number": 15,
+      "status": "published",
+      "titles": {
+        "ar": "صناعة السفينة والسخرية",
+        "es": "La construcción del arca y la burla"
+      }
+    },
+    {
+      "id": "prophets_stories-0016",
+      "number": 16,
+      "status": "published",
+      "titles": {
+        "ar": "الطوفان ونجاة المؤمنين",
+        "es": "El diluvio y la salvación de los creyentes"
+      }
+    },
+    {
+      "id": "prophets_stories-0017",
+      "number": 17,
+      "status": "published",
+      "titles": {
+        "ar": "ابن نوح والتحذير من القرابة بلا إيمان",
+        "es": "El hijo de Noé y la advertencia sobre el parentesco sin fe"
+      }
+    },
+    {
+      "id": "prophets_stories-0018",
+      "number": 18,
+      "status": "published",
+      "titles": {
+        "ar": "هود عليه السلام إلى قوم عاد",
+        "es": "Hud enviado al pueblo de Ad"
+      }
+    },
+    {
+      "id": "prophets_stories-0019",
+      "number": 19,
+      "status": "published",
+      "titles": {
+        "ar": "قوة عاد وغرورها",
+        "es": "La fuerza de Ad y su soberbia"
+      }
+    },
+    {
+      "id": "prophets_stories-0020",
+      "number": 20,
+      "status": "published",
+      "titles": {
+        "ar": "دعوة هود: التوحيد والاستغفار",
+        "es": "La llamada de Hud: monoteísmo y arrepentimiento"
+      }
+    },
+    {
+      "id": "prophets_stories-0021",
+      "number": 21,
+      "status": "published",
+      "titles": {
+        "ar": "الريح العقيم وهلاك عاد ونجاة هود",
+        "es": "El viento estéril, la ruina de Ad y la salvación de Hud"
+      }
+    },
+    {
+      "id": "prophets_stories-0022",
+      "number": 22,
+      "status": "published",
+      "titles": {
+        "ar": "صالح عليه السلام إلى ثمود",
+        "es": "Salih enviado a Zamud"
+      }
+    },
+    {
+      "id": "prophets_stories-0023",
+      "number": 23,
+      "status": "published",
+      "titles": {
+        "ar": "قوم ثمود والناقة آية",
+        "es": "El pueblo de Zamud y la camella como signo"
+      }
+    },
+    {
+      "id": "prophets_stories-0024",
+      "number": 24,
+      "status": "published",
+      "titles": {
+        "ar": "عقر الناقة وعتو ثمود",
+        "es": "El degüello de la camella y la rebeldía de Zamud"
+      }
+    },
+    {
+      "id": "prophets_stories-0025",
+      "number": 25,
+      "status": "published",
+      "titles": {
+        "ar": "الصيحة وهلاك ثمود ونجاة صالح",
+        "es": "El grito, la ruina de Zamud y la salvación de Salih"
+      }
+    },
+    {
+      "id": "prophets_stories-0026",
+      "number": 26,
+      "status": "published",
+      "titles": {
+        "ar": "إبراهيم عليه السلام ونشأته في قوم وثنيين",
+        "es": "El origen de Abraham en un pueblo idólatra"
+      }
+    },
+    {
+      "id": "prophets_stories-0027",
+      "number": 27,
+      "status": "published",
+      "titles": {
+        "ar": "إبراهيم وبرهانه على وحدانية الله",
+        "es": "La prueba de Abraham sobre la unicidad de Alá"
+      }
+    },
+    {
+      "id": "prophets_stories-0028",
+      "number": 28,
+      "status": "published",
+      "titles": {
+        "ar": "تحطيم الأصنام وحجة إبراهيم",
+        "es": "La destrucción de los ídolos y el argumento de Abraham"
+      }
+    },
+    {
+      "id": "prophets_stories-0029",
+      "number": 29,
+      "status": "published",
+      "titles": {
+        "ar": "الإلقاء في النار ونجاة إبراهيم",
+        "es": "El lanzamiento al fuego y la salvación de Abraham"
+      }
+    },
+    {
+      "id": "prophets_stories-0030",
+      "number": 30,
+      "status": "published",
+      "titles": {
+        "ar": "هجرة إبراهيم إلى ربه",
+        "es": "La emigración de Abraham por su Señor"
+      }
+    },
+    {
+      "id": "prophets_stories-0031",
+      "number": 31,
+      "status": "published",
+      "titles": {
+        "ar": "إبراهيم ولوط والملائكة والبشارة",
+        "es": "Abraham, Lot, los ángeles y la buena nueva"
+      }
+    },
+    {
+      "id": "prophets_stories-0032",
+      "number": 32,
+      "status": "published",
+      "titles": {
+        "ar": "إبراهيم يستغفر لأبيه",
+        "es": "Abraham pide perdón por su padre"
+      }
+    },
+    {
+      "id": "prophets_stories-0033",
+      "number": 33,
+      "status": "published",
+      "titles": {
+        "ar": "إبراهيم والمناسك: رفع القواعد والنداء بالحج",
+        "es": "Abraham y los ritos: levantar las bases y la llamada a la peregrinación"
+      }
+    },
+    {
+      "id": "prophets_stories-0034",
+      "number": 34,
+      "status": "published",
+      "titles": {
+        "ar": "ابتلاء إبراهيم بذبح إسماعيل والفداء",
+        "es": "La prueba del sacrificio de Ismael y el rescate"
+      }
+    },
+    {
+      "id": "prophets_stories-0035",
+      "number": 35,
+      "status": "published",
+      "titles": {
+        "ar": "وفاء إبراهيم ووصيته لبنيه",
+        "es": "La fidelidad de Abraham y su consejo a sus hijos"
+      }
+    },
+    {
+      "id": "prophets_stories-0036",
+      "number": 36,
+      "status": "published",
+      "titles": {
+        "ar": "لوط عليه السلام وقوم سدوم",
+        "es": "Lot y el pueblo de Sodoma"
+      }
+    },
+    {
+      "id": "prophets_stories-0037",
+      "number": 37,
+      "status": "published",
+      "titles": {
+        "ar": "فاحشة قوم لوط وإنذارهم",
+        "es": "La obscenidad del pueblo de Lot y su advertencia"
+      }
+    },
+    {
+      "id": "prophets_stories-0038",
+      "number": 38,
+      "status": "published",
+      "titles": {
+        "ar": "الملائكة ونجاة لوط وعذاب القوم",
+        "es": "Los ángeles, la salvación de Lot y el castigo del pueblo"
+      }
+    },
+    {
+      "id": "prophets_stories-0039",
+      "number": 39,
+      "status": "published",
+      "titles": {
+        "ar": "إسماعيل عليه السلام الغلام الحليم",
+        "es": "Ismael, el muchacho paciente"
+      }
+    },
+    {
+      "id": "prophets_stories-0040",
+      "number": 40,
+      "status": "published",
+      "titles": {
+        "ar": "إسماعيل والذبح والفداء",
+        "es": "Ismael, el sacrificio y el rescate"
+      }
+    },
+    {
+      "id": "prophets_stories-0041",
+      "number": 41,
+      "status": "published",
+      "titles": {
+        "ar": "إسماعيل وبناء الكعبة مع أبيه",
+        "es": "Ismael y la construcción de la Kaaba con su padre"
+      }
+    },
+    {
+      "id": "prophets_stories-0042",
+      "number": 42,
+      "status": "published",
+      "titles": {
+        "ar": "إسماعيل والأمر بالصلاة والصدق",
+        "es": "Ismael, la oración y la veracidad"
+      }
+    },
+    {
+      "id": "prophets_stories-0043",
+      "number": 43,
+      "status": "published",
+      "titles": {
+        "ar": "إسحاق عليه السلام والبشارة به",
+        "es": "Isaac y la buena nueva de su nacimiento"
+      }
+    },
+    {
+      "id": "prophets_stories-0044",
+      "number": 44,
+      "status": "published",
+      "titles": {
+        "ar": "إسحاق وبركة الله على ذريته",
+        "es": "Isaac y la bendición de Alá sobre su descendencia"
+      }
+    },
+    {
+      "id": "prophets_stories-0045",
+      "number": 45,
+      "status": "published",
+      "titles": {
+        "ar": "إسحاق والأنبياء من ذريته",
+        "es": "Isaac y los profetas de su descendencia"
+      }
+    },
+    {
+      "id": "prophets_stories-0046",
+      "number": 46,
+      "status": "published",
+      "titles": {
+        "ar": "يعقوب عليه السلام وذريته",
+        "es": "Jacob y su descendencia"
+      }
+    },
+    {
+      "id": "prophets_stories-0047",
+      "number": 47,
+      "status": "published",
+      "titles": {
+        "ar": "نعمة الله على يعقوب وآله",
+        "es": "La gracia de Alá sobre Jacob y su familia"
+      }
+    },
+    {
+      "id": "prophets_stories-0048",
+      "number": 48,
+      "status": "published",
+      "titles": {
+        "ar": "يعقوب وصيته لبنيه بالتوحيد",
+        "es": "El consejo de Jacob a sus hijos: el monoteísmo"
+      }
+    },
+    {
+      "id": "prophets_stories-0049",
+      "number": 49,
+      "status": "published",
+      "titles": {
+        "ar": "يعقوب والصبر على فقد يوسف",
+        "es": "Jacob y la paciencia ante la pérdida de José"
+      }
+    },
+    {
+      "id": "prophets_stories-0050",
+      "number": 50,
+      "status": "published",
+      "titles": {
+        "ar": "يوسف عليه السلام ورؤياه",
+        "es": "José y su sueño"
+      }
+    },
+    {
+      "id": "prophets_stories-0051",
+      "number": 51,
+      "status": "published",
+      "titles": {
+        "ar": "إخوة يوسف وكيدهم له",
+        "es": "Los hermanos de José y su trama"
+      }
+    },
+    {
+      "id": "prophets_stories-0052",
+      "number": 52,
+      "status": "published",
+      "titles": {
+        "ar": "يوسف في الجب ونجاته",
+        "es": "José en el pozo y su salvación"
+      }
+    },
+    {
+      "id": "prophets_stories-0053",
+      "number": 53,
+      "status": "published",
+      "titles": {
+        "ar": "يوسف في بيت العزيز وامرأة العزيز",
+        "es": "José en la casa del Aziz y la esposa de su señor"
+      }
+    },
+    {
+      "id": "prophets_stories-0054",
+      "number": 54,
+      "status": "published",
+      "titles": {
+        "ar": "يوسف في السجن وتأويل الرؤيا",
+        "es": "José en la cárcel y la interpretación de los sueños"
+      }
+    },
+    {
+      "id": "prophets_stories-0055",
+      "number": 55,
+      "status": "published",
+      "titles": {
+        "ar": "يوسف على خزائن الأرض",
+        "es": "José al frente de las despensas de la tierra"
+      }
+    },
+    {
+      "id": "prophets_stories-0056",
+      "number": 56,
+      "status": "published",
+      "titles": {
+        "ar": "لقاء يوسف بإخوته وعفوه",
+        "es": "El encuentro de José con sus hermanos y su perdón"
+      }
+    },
+    {
+      "id": "prophets_stories-0057",
+      "number": 57,
+      "status": "published",
+      "titles": {
+        "ar": "جمع شمل الأسرة ودخولهم على يوسف",
+        "es": "La reunión de la familia ante José"
+      }
+    },
+    {
+      "id": "prophets_stories-0058",
+      "number": 58,
+      "status": "published",
+      "titles": {
+        "ar": "أيوب عليه السلام وابتلاؤه",
+        "es": "Job y su prueba"
+      }
+    },
+    {
+      "id": "prophets_stories-0059",
+      "number": 59,
+      "status": "published",
+      "titles": {
+        "ar": "صبر أيوب ودعاؤه ربه",
+        "es": "La paciencia de Job y su súplica a su Señor"
+      }
+    },
+    {
+      "id": "prophets_stories-0060",
+      "number": 60,
+      "status": "published",
+      "titles": {
+        "ar": "كشف الضر وعودة النعمة لأيوب",
+        "es": "El fin de la prueba y el retorno del bien a Job"
+      }
+    },
+    {
+      "id": "prophets_stories-0061",
+      "number": 61,
+      "status": "published",
+      "titles": {
+        "ar": "شعيب عليه السلام إلى مدين",
+        "es": "Shuayb enviado a Madián"
+      }
+    },
+    {
+      "id": "prophets_stories-0062",
+      "number": 62,
+      "status": "published",
+      "titles": {
+        "ar": "دعوة شعيب: التوحيد وإيفاء الكيل والميزان",
+        "es": "La llamada de Shuayb: monoteísmo y pesaje justo"
+      }
+    },
+    {
+      "id": "prophets_stories-0063",
+      "number": 63,
+      "status": "published",
+      "titles": {
+        "ar": "تهديد أصحاب الأيكة وهلاكهم",
+        "es": "La amenaza del pueblo del bosque y su ruina"
+      }
+    },
+    {
+      "id": "prophets_stories-0064",
+      "number": 64,
+      "status": "published",
+      "titles": {
+        "ar": "موسى عليه السلام ونشأته في قصر فرعون",
+        "es": "Moisés y su crianza en el palacio del faraón"
+      }
+    },
+    {
+      "id": "prophets_stories-0065",
+      "number": 65,
+      "status": "published",
+      "titles": {
+        "ar": "موسى وقتله القبطي وهربه إلى مدين",
+        "es": "Moisés mata a un egipcio y huye a Madián"
+      }
+    },
+    {
+      "id": "prophets_stories-0066",
+      "number": 66,
+      "status": "published",
+      "titles": {
+        "ar": "موسى في مدين والعمل والرحيل",
+        "es": "Moisés en Madián: trabajo y partida"
+      }
+    },
+    {
+      "id": "prophets_stories-0067",
+      "number": 67,
+      "status": "published",
+      "titles": {
+        "ar": "نداء الوادي المقدس وتكليف موسى",
+        "es": "La llamada del valle sagrado y la misión de Moisés"
+      }
+    },
+    {
+      "id": "prophets_stories-0068",
+      "number": 68,
+      "status": "published",
+      "titles": {
+        "ar": "معجزات العصا واليد ومواجهة السحرة",
+        "es": "Los milagros de la vara y la mano frente a los magos"
+      }
+    },
+    {
+      "id": "prophets_stories-0069",
+      "number": 69,
+      "status": "published",
+      "titles": {
+        "ar": "موسى وفرعون: الدعوة والاستكبار",
+        "es": "Moisés y el faraón: la llamada y la soberbia"
+      }
+    },
+    {
+      "id": "prophets_stories-0070",
+      "number": 70,
+      "status": "published",
+      "titles": {
+        "ar": "خروج موسى ببني إسرائيل وانفلاق البحر",
+        "es": "La salida de Moisés con los hijos de Israel y la apertura del mar"
+      }
+    },
+    {
+      "id": "prophets_stories-0071",
+      "number": 71,
+      "status": "published",
+      "titles": {
+        "ar": "غرق فرعون وإيمانه عند الغرق",
+        "es": "El ahogamiento del faraón y su fe al morir"
+      }
+    },
+    {
+      "id": "prophets_stories-0072",
+      "number": 72,
+      "status": "published",
+      "titles": {
+        "ar": "بنو إسرائيل بعد النجاة والعجل",
+        "es": "Los hijos de Israel tras la salvación y el becerro"
+      }
+    },
+    {
+      "id": "prophets_stories-0073",
+      "number": 73,
+      "status": "published",
+      "titles": {
+        "ar": "موسى وميقات الأربعين ليلة",
+        "es": "Moisés y el plazo de cuarenta noches"
+      }
+    },
+    {
+      "id": "prophets_stories-0074",
+      "number": 74,
+      "status": "published",
+      "titles": {
+        "ar": "قصة الخضر وموسى: العلم والصبر",
+        "es": "La historia de Khidr y Moisés: saber y paciencia"
+      }
+    },
+    {
+      "id": "prophets_stories-0075",
+      "number": 75,
+      "status": "published",
+      "titles": {
+        "ar": "موسى وقارون: المال والغرور",
+        "es": "Moisés y Qarun: riqueza y soberbia"
+      }
+    },
+    {
+      "id": "prophets_stories-0076",
+      "number": 76,
+      "status": "published",
+      "titles": {
+        "ar": "هارون عليه السلام أخو موسى ووزيره",
+        "es": "Aarón, hermano de Moisés y su ministro"
+      }
+    },
+    {
+      "id": "prophets_stories-0077",
+      "number": 77,
+      "status": "published",
+      "titles": {
+        "ar": "هارون والخوف من قومه",
+        "es": "Aarón y el temor por su pueblo"
+      }
+    },
+    {
+      "id": "prophets_stories-0078",
+      "number": 78,
+      "status": "published",
+      "titles": {
+        "ar": "هارون والبراءة من العجل",
+        "es": "Aarón y su rechazo del becerro"
+      }
+    },
+    {
+      "id": "prophets_stories-0079",
+      "number": 79,
+      "status": "published",
+      "titles": {
+        "ar": "ذو الكفل عليه السلام من الصابرين",
+        "es": "Dhul-Kifl, de los pacientes"
+      }
+    },
+    {
+      "id": "prophets_stories-0080",
+      "number": 80,
+      "status": "published",
+      "titles": {
+        "ar": "ذو الكفل والدعوة إلى الصبر والإحسان",
+        "es": "Dhul-Kifl y la llamada a la paciencia y la bondad"
+      }
+    },
+    {
+      "id": "prophets_stories-0081",
+      "number": 81,
+      "status": "published",
+      "titles": {
+        "ar": "داود عليه السلام وقتال جالوت",
+        "es": "David y el combate contra Goliat"
+      }
+    },
+    {
+      "id": "prophets_stories-0082",
+      "number": 82,
+      "status": "published",
+      "titles": {
+        "ar": "داود والملك والحكمة والزبور",
+        "es": "David, el reino, la sabiduría y los Salmos"
+      }
+    },
+    {
+      "id": "prophets_stories-0083",
+      "number": 83,
+      "status": "published",
+      "titles": {
+        "ar": "داود وصيامه وقيامه وعبادته",
+        "es": "El ayuno, la oración nocturna y la adoración de David"
+      }
+    },
+    {
+      "id": "prophets_stories-0084",
+      "number": 84,
+      "status": "published",
+      "titles": {
+        "ar": "داود وسليمان في الخصومة",
+        "es": "David y Salomón en un litigio"
+      }
+    },
+    {
+      "id": "prophets_stories-0085",
+      "number": 85,
+      "status": "published",
+      "titles": {
+        "ar": "داود والتسبيح مع الجبال والطير",
+        "es": "David y la glorificación con las montañas y las aves"
+      }
+    },
+    {
+      "id": "prophets_stories-0086",
+      "number": 86,
+      "status": "published",
+      "titles": {
+        "ar": "سليمان عليه السلام ونبوته وملكه",
+        "es": "Salomón: profecía y reino"
+      }
+    },
+    {
+      "id": "prophets_stories-0087",
+      "number": 87,
+      "status": "published",
+      "titles": {
+        "ar": "سليمان والريح والنمل والطير",
+        "es": "Salomón, el viento, la hormiga y las aves"
+      }
+    },
+    {
+      "id": "prophets_stories-0088",
+      "number": 88,
+      "status": "published",
+      "titles": {
+        "ar": "سليمان والهدهد وملكة سبأ",
+        "es": "Salomón, la abubilla y la reina de Saba"
+      }
+    },
+    {
+      "id": "prophets_stories-0089",
+      "number": 89,
+      "status": "published",
+      "titles": {
+        "ar": "سليمان والبلقيس ودخولها الإسلام",
+        "es": "Salomón y la reina de Saba: su entrada en el islam"
+      }
+    },
+    {
+      "id": "prophets_stories-0090",
+      "number": 90,
+      "status": "published",
+      "titles": {
+        "ar": "سليمان وابتلاؤه بالتوبة والرجوع إلى الله",
+        "es": "La prueba de Salomón: arrepentimiento y vuelta a Alá"
+      }
+    },
+    {
+      "id": "prophets_stories-0091",
+      "number": 91,
+      "status": "published",
+      "titles": {
+        "ar": "إلياس عليه السلام والدعوة إلى التقوى",
+        "es": "Elías y la llamada a la piedad"
+      }
+    },
+    {
+      "id": "prophets_stories-0092",
+      "number": 92,
+      "status": "published",
+      "titles": {
+        "ar": "إلياس والتكذيب وحسن العاقبة",
+        "es": "Elías, el desmentido y el buen final"
+      }
+    },
+    {
+      "id": "prophets_stories-0093",
+      "number": 93,
+      "status": "published",
+      "titles": {
+        "ar": "اليسع عليه السلام من الأبرار",
+        "es": "Eliseo, de los justos"
+      }
+    },
+    {
+      "id": "prophets_stories-0094",
+      "number": 94,
+      "status": "published",
+      "titles": {
+        "ar": "اليسع والإصلاح والذكر",
+        "es": "Eliseo, la reforma y el recuerdo"
+      }
+    },
+    {
+      "id": "prophets_stories-0095",
+      "number": 95,
+      "status": "published",
+      "titles": {
+        "ar": "يونس عليه السلام وقومه وركوب الفلك",
+        "es": "Jonás, su pueblo y el embarque en la nave"
+      }
+    },
+    {
+      "id": "prophets_stories-0096",
+      "number": 96,
+      "status": "published",
+      "titles": {
+        "ar": "يونس في الظلمات ودعاؤه ونجاته",
+        "es": "Jonás en las tinieblas: su súplica y salvación"
+      }
+    },
+    {
+      "id": "prophets_stories-0097",
+      "number": 97,
+      "status": "published",
+      "titles": {
+        "ar": "إيمان قوم يونس وعاقبتهم",
+        "es": "La fe del pueblo de Jonás y su final"
+      }
+    },
+    {
+      "id": "prophets_stories-0098",
+      "number": 98,
+      "status": "published",
+      "titles": {
+        "ar": "زكريا عليه السلام وطلب الولد",
+        "es": "Zacarías y la petición de descendencia"
+      }
+    },
+    {
+      "id": "prophets_stories-0099",
+      "number": 99,
+      "status": "published",
+      "titles": {
+        "ar": "البشارة بيحيى وآية زكريا",
+        "es": "La buena nueva de Juan y el signo de Zacarías"
+      }
+    },
+    {
+      "id": "prophets_stories-0100",
+      "number": 100,
+      "status": "published",
+      "titles": {
+        "ar": "يحيى عليه السلام: الحكم والكتاب والحنان",
+        "es": "Juan: el juicio, el Libro y la ternura"
+      }
+    },
+    {
+      "id": "prophets_stories-0101",
+      "number": 101,
+      "status": "published",
+      "titles": {
+        "ar": "يحيى عليه السلام: البر والتقوى والخشوع",
+        "es": "Juan: bondad, piedad y humildad"
+      }
+    },
+    {
+      "id": "prophets_stories-0102",
+      "number": 102,
+      "status": "published",
+      "titles": {
+        "ar": "عيسى عليه السلام والولادة المعجزة",
+        "es": "Jesús y el nacimiento milagroso"
+      }
+    },
+    {
+      "id": "prophets_stories-0103",
+      "number": 103,
+      "status": "published",
+      "titles": {
+        "ar": "عيسى عليه السلام والكلام في المهد",
+        "es": "Jesús y su palabra en la cuna"
+      }
+    },
+    {
+      "id": "prophets_stories-0104",
+      "number": 104,
+      "status": "published",
+      "titles": {
+        "ar": "عيسى عليه السلام ورسالته والإنجيل",
+        "es": "Jesús, su misión y el Evangelio"
+      }
+    },
+    {
+      "id": "prophets_stories-0105",
+      "number": 105,
+      "status": "published",
+      "titles": {
+        "ar": "عيسى عليه السلام والرفع إلى الله",
+        "es": "Jesús y su elevación a Alá"
+      }
+    },
+    {
+      "id": "prophets_stories-0106",
+      "number": 106,
+      "status": "published",
+      "titles": {
+        "ar": "عيسى عليه السلام والحواريون",
+        "es": "Jesús y sus discípulos"
+      }
+    },
+    {
+      "id": "prophets_stories-0107",
+      "number": 107,
+      "status": "published",
+      "titles": {
+        "ar": "عيسى والبشارة بمحمد ﷺ",
+        "es": "Jesús y el anuncio de Muhammad ﷺ"
+      }
+    },
+    {
+      "id": "prophets_stories-0108",
+      "number": 108,
+      "status": "published",
+      "titles": {
+        "ar": "عقيدة المسلمين في عيسى عليه السلام",
+        "es": "La creencia de los musulmanes sobre Jesús"
+      }
+    },
+    {
+      "id": "prophets_stories-0109",
+      "number": 109,
+      "status": "published",
+      "titles": {
+        "ar": "محمد ﷺ خاتم الأنبياء",
+        "es": "Muhammad ﷺ, sello de los profetas"
+      }
+    },
+    {
+      "id": "prophets_stories-0110",
+      "number": 110,
+      "status": "published",
+      "titles": {
+        "ar": "مولد النبي ﷺ ونشأته",
+        "es": "El nacimiento y la crianza del Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophets_stories-0111",
+      "number": 111,
+      "status": "published",
+      "titles": {
+        "ar": "بعثة النبي ﷺ وبدء الوحي",
+        "es": "La misión del Profeta ﷺ y el inicio de la revelación"
+      }
+    },
+    {
+      "id": "prophets_stories-0112",
+      "number": 112,
+      "status": "published",
+      "titles": {
+        "ar": "دعوة النبي ﷺ في مكة",
+        "es": "La llamada del Profeta ﷺ en La Meca"
+      }
+    },
+    {
+      "id": "prophets_stories-0113",
+      "number": 113,
+      "status": "published",
+      "titles": {
+        "ar": "صبر النبي ﷺ على الأذى",
+        "es": "La paciencia del Profeta ﷺ ante el daño"
+      }
+    },
+    {
+      "id": "prophets_stories-0114",
+      "number": 114,
+      "status": "published",
+      "titles": {
+        "ar": "الإسراء والمعراج",
+        "es": "El viaje nocturno y la ascensión"
+      }
+    },
+    {
+      "id": "prophets_stories-0115",
+      "number": 115,
+      "status": "published",
+      "titles": {
+        "ar": "هجرة النبي ﷺ إلى المدينة",
+        "es": "La emigración del Profeta ﷺ a Medina"
+      }
+    },
+    {
+      "id": "prophets_stories-0116",
+      "number": 116,
+      "status": "published",
+      "titles": {
+        "ar": "غزوات النبي ﷺ والدروس منها",
+        "es": "Las campañas del Profeta ﷺ y sus lecciones"
+      }
+    },
+    {
+      "id": "prophets_stories-0117",
+      "number": 117,
+      "status": "published",
+      "titles": {
+        "ar": "فتح مكة والعفو النبوي",
+        "es": "La conquista de La Meca y el perdón profético"
+      }
+    },
+    {
+      "id": "prophets_stories-0118",
+      "number": 118,
+      "status": "published",
+      "titles": {
+        "ar": "أخلاق النبي ﷺ",
+        "es": "El carácter del Profeta ﷺ"
+      }
+    },
+    {
+      "id": "prophets_stories-0119",
+      "number": 119,
+      "status": "published",
+      "titles": {
+        "ar": "حجة الوداع وخطبة عرفة",
+        "es": "La peregrinación de despedida y el sermón de Arafat"
+      }
+    },
+    {
+      "id": "prophets_stories-0120",
+      "number": 120,
+      "status": "published",
+      "titles": {
+        "ar": "وفاة النبي ﷺ وخلاصة قصص الأنبياء",
+        "es": "La muerte del Profeta ﷺ y el resumen de las historias proféticas"
+      }
+    }
+  ]
 }

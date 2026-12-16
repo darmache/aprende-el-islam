@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "prophets_stories-0003",
+  "windowId": "prophets_stories",
+  "number": 3,
+  "status": "published",
+  "titles": {
+    "ar": "منهج القرآن في عرض القصص",
+    "es": "El método del Corán al narrar las historias"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يعرض القرآن القصص بالحق والاختصار والتركيز على العبرة، ويحذف ما لا فائدة دينية فيه، ولا يقص إلا ما صحّ."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán narra las historias con verdad, concisión y atención a la lección, omite lo que no aporta y solo cuenta lo verdadero."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "للقرآن منهج بديع في عرض القصص: فهو يخبر بالحق الذي لا يأتيه الباطل، ولا يذكر من التفاصيل إلا ما فيه عبرة وعظة، ويرد القصة في مواضع بأسلوب متنوع، ويركز على مقاصدها من التوحيد والبعث والجزاء والأخلاق. قال تعالى: لقد كان في قصصهم عبرة لأولي الألباب ما كان حديثاً يفترى."
+        },
+        {
+          "t": "h2",
+          "x": "عدم اختراع التفاصيل"
+        },
+        {
+          "t": "p",
+          "x": "من هذا المنهج أن القرآن لم يقصّ كل ما وقع، بل ترك كثيراً من التفاصيل، وقال تعالى: ورسلاً قد قصصناهم عليك من قبل ورسلاً لم نقصصهم عليك. فلا يجوز للمسلم أن يخترع أحداثاً أو ينسب إلى الأنبياء ما لم يثبت في القرآن أو السنة الصحيحة، بل يقتصر على الثابت ويعتبر بما قص الله."
+        },
+        {
+          "t": "q",
+          "x": "وَرُسُلًۭا قَدْ قَصَصْنَٰهُمْ عَلَيْكَ مِن قَبْلُ وَرُسُلًۭا لَّمْ نَقْصُصْهُمْ عَلَيْكَ ۚ وَكَلَّمَ ٱللَّهُ مُوسَىٰ تَكْلِيمًۭا",
+          "ref": "النساء: 164"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán sigue un método admirable: informa de la verdad sin falsedad, no menciona detalles sino los que contienen lección, repite la historia con estilos variados y se centra en sus fines: monoteísmo, resurrección, retribución y moral. Dijo Alá: en sus historias hay lección para los hombres de entendimiento; no es un relato inventado."
+        },
+        {
+          "t": "h2",
+          "x": "No inventar detalles"
+        },
+        {
+          "t": "p",
+          "x": "De este método: el Corán no cuenta todo lo ocurrido y deja muchos detalles; dijo Alá: hay mensajeros que te hemos contado antes y mensajeros que no te hemos contado. No es lícito inventar sucesos ni atribuir a los profetas lo que no consta en el Corán o la Sunna auténtica; basta lo transmitido y la lección."
+        },
+        {
+          "t": "q",
+          "x": "e [inspiramos a otros] enviados que ya te hemos mencionado; así como a enviados que no te hemos mencionado; y Dios habló a Moisés directamente:",
+          "ref": "Corán 4:164"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يعرض القرآن القصص بالحق والاختصار والعبرة، ويترك التفاصيل التي لا فائدة فيها، فلا يشرع اختراع أحداث للأنبياء."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán narra con verdad, concisión y lección, omite detalles innecesarios, y no es lícito inventar sucesos sobre los profetas."
+        }
+      ]
+    }
+  }
+}
