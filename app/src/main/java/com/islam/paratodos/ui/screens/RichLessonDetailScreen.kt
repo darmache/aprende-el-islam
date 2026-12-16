@@ -105,6 +105,40 @@ fun RichLessonDetailScreen(
     val isDark = scheme.background.luminance() < 0.5f
     val tts = rememberLessonTts()
 
+    // التلاوة الحقيقية للآيات: تُشغَّل من الشبكة عبر QuranAudio كما في قارئ القرآن.
+    val quranAudio = remember { QuranAudio(context.applicationContext) }
+    var quranSurahs by remember { mutableStateOf<List<QuranSurah>>(emptyList()) }
+    LaunchedEffect(Unit) {
+        quranSurahs = QuranRepository.load(context.applicationContext)
+    }
+    DisposableEffect(Unit) {
+        onDispose { quranAudio.release() }
+    }
+
+    // يشغّل تلاوة حقيقية لآية إن عُرفت، وإلا يرجع إلى النطق الآلي.
+    fun speakBlock(block: LessonBlock, lang: LessonLang) {
+        if (block.type == BlockType.QURAN) {
+            val ref = block.reference.trim()
+            val cut = ref.lastIndexOf(':')
+            if (cut > 0) {
+                val name = ref.substring(0, cut).trim()
+                val ayahNum = ref.substring(cut + 1).trim().toIntOrNull()
+                val surah = quranSurahs.firstOrNull { it.nameAr.trim() == name }
+                val ayah = surah?.ayahs?.firstOrNull { it.n == ayahNum }
+                if (surah != null && ayah != null && ayah.g > 0) {
+                    quranAudio.play(
+                        "lesson-${ayah.g}",
+                        quranAudio.ayahUrl(ayah.g),
+                        1,
+                        quranAudio.ayahFile(surah.n, ayah.n),
+                    )
+                    return
+                }
+            }
+        }
+        speakWithTts(context, tts, block.text, lang)
+    }
+
     var lang by remember { mutableStateOf(LessonStore.lessonLanguage(context)) }
     val lesson: RichLesson? = remember(lessonNumber, lang, sectionIndex) {
         LessonCatalog.load(context, lessonNumber, lang, sectionIndex)
@@ -268,7 +302,7 @@ fun RichLessonDetailScreen(
                             section = section,
                             lang = lesson.lang,
                             isDark = isDark,
-                            onSpeak = { speakWithTts(context, tts, it, lesson.lang) },
+                            onSpeak = { speakBlock(it, lesson.lang) },
                         )
                     }
                 }
@@ -628,7 +662,7 @@ private fun RichSectionBlock(
     section: LessonSection,
     lang: LessonLang,
     isDark: Boolean,
-    onSpeak: (String) -> Unit,
+    onSpeak: (LessonBlock) -> Unit,
 ) {
     val scheme = MaterialTheme.colorScheme
     val labelColor = if (isDark) {
@@ -729,7 +763,7 @@ private fun RichBlock(
     lang: LessonLang,
     isDark: Boolean,
     accent: Color,
-    onSpeak: (String) -> Unit,
+    onSpeak: (LessonBlock) -> Unit,
 ) {
     val scheme = MaterialTheme.colorScheme
     val align = if (lang.rtl) TextAlign.End else TextAlign.Start
@@ -879,7 +913,7 @@ private fun RichBlock(
                     )
                     Spacer(modifier = Modifier.weight(1f))
                     IconButton(
-                        onClick = { onSpeak(block.text) },
+                        onClick = { onSpeak(block) },
                         modifier = Modifier.size(34.dp),
                     ) {
                         Icon(
