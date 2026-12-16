@@ -2,9 +2,7 @@ package com.islam.paratodos
 
 import android.content.Context
 import android.content.res.Configuration
-import android.graphics.Color
 import android.os.Bundle
-import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
@@ -15,6 +13,7 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import android.graphics.Color
 import androidx.compose.ui.graphics.Color as ComposeColor
 import com.islam.paratodos.ui.AppNav
 import com.islam.paratodos.ui.LessonStore
@@ -23,7 +22,6 @@ import com.islam.paratodos.ui.theme.AppAccent
 import com.islam.paratodos.ui.theme.AppFont
 import com.islam.paratodos.ui.theme.IconColors
 import com.islam.paratodos.ui.theme.IslamParaTodosTheme
-import com.islam.paratodos.ui.theme.LauncherIcons
 import java.util.Locale
 
 class MainActivity : ComponentActivity() {
@@ -72,26 +70,6 @@ class MainActivity : ComponentActivity() {
             }
             val accent = AppAccent.entries.getOrElse(accentIndex) { AppAccent.ROSE }
 
-            // El icono exterior sigue al tema elegido.
-            LaunchedEffect(accent) {
-                val launchedFrom = intent?.component?.className
-                LauncherIcons.apply(
-                    this@MainActivity,
-                    accent,
-                    protectedComponent = launchedFrom.takeIf { LauncherIcons.isAlias(it) },
-                )
-                // Avisa solo cuando el icono cambió de verdad, no en cada arranque.
-                val applied = prefs.getInt(KEY_ICON_APPLIED, -1)
-                if (applied != accentIndex) {
-                    prefs.edit().putInt(KEY_ICON_APPLIED, accentIndex).apply()
-                    Toast.makeText(
-                        this@MainActivity,
-                        getString(R.string.settings_icon_applied),
-                        Toast.LENGTH_SHORT,
-                    ).show()
-                }
-            }
-
             var fontChoice by remember {
                 mutableStateOf(
                     AppFont.entries.getOrElse(prefs.getInt(KEY_FONT, 0)) { AppFont.SANS },
@@ -127,6 +105,7 @@ class MainActivity : ComponentActivity() {
 
             var onWelcome by remember { mutableStateOf(true) }
 
+            // Guardar ajustes de tema al cambiar, sin reiniciar la aplicación.
             LaunchedEffect(darkMode, accentIndex) {
                 prefs.edit()
                     .putBoolean(KEY_DARK_MODE, darkMode)
@@ -134,6 +113,26 @@ class MainActivity : ComponentActivity() {
                     .apply()
             }
 
+            LaunchedEffect(fontChoice, fontPercent) {
+                prefs.edit()
+                    .putInt(KEY_FONT, fontChoice.ordinal)
+                    .putInt(KEY_FONT_SCALE, fontPercent)
+                    .apply()
+            }
+
+            LaunchedEffect(iconPrimary, iconSecondary, iconOneColor) {
+                prefs.edit()
+                    .putLong(KEY_ICON_PRIMARY, iconPrimary?.value?.toLong() ?: -1L)
+                    .putLong(KEY_ICON_SECONDARY, iconSecondary?.value?.toLong() ?: -1L)
+                    .putBoolean(KEY_ICON_ONE_COLOR, iconOneColor)
+                    .apply()
+            }
+
+            LaunchedEffect(uiLanguage) {
+                prefs.edit().putString(KEY_UI_LANGUAGE, uiLanguage.code).apply()
+            }
+
+            // Aplicar barra de estado y navegación según el modo claro/oscuro, inmediatamente.
             LaunchedEffect(darkMode, onWelcome) {
                 val dark = darkMode || onWelcome
                 this@MainActivity.enableEdgeToEdge(
@@ -178,43 +177,28 @@ class MainActivity : ComponentActivity() {
                     fontPercent = fontPercent,
                     onFontChange = { chosen ->
                         fontChoice = chosen
-                        prefs.edit().putInt(KEY_FONT, chosen.ordinal).apply()
                     },
                     onFontScaleChange = { percent ->
                         fontPercent = percent
-                        prefs.edit().putInt(KEY_FONT_SCALE, percent).apply()
                     },
                     onIconPrimaryChange = { color ->
                         iconPrimary = color
-                        prefs.edit()
-                            .putLong(KEY_ICON_PRIMARY, color?.value?.toLong() ?: -1L)
-                            .apply()
                     },
                     onIconSecondaryChange = { color ->
                         iconSecondary = color
-                        prefs.edit()
-                            .putLong(KEY_ICON_SECONDARY, color?.value?.toLong() ?: -1L)
-                            .apply()
                     },
                     onIconOneColorChange = { enabled ->
                         iconOneColor = enabled
-                        prefs.edit().putBoolean(KEY_ICON_ONE_COLOR, enabled).apply()
                     },
                     onResetIconColors = {
                         iconPrimary = null
                         iconSecondary = null
                         iconOneColor = false
-                        prefs.edit()
-                            .putLong(KEY_ICON_PRIMARY, -1L)
-                            .putLong(KEY_ICON_SECONDARY, -1L)
-                            .putBoolean(KEY_ICON_ONE_COLOR, false)
-                            .apply()
                     },
                     onSelectLanguage = { lang ->
                         prefs.edit().putString(KEY_UI_LANGUAGE, lang.code).apply()
                         LessonStore.setLessonLanguage(this@MainActivity, lang)
                         uiLanguage = lang
-                        recreate()
                     },
                     onWelcomeChanged = { onWelcome = it },
                 )
