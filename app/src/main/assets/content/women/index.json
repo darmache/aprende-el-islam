@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 105,
+  "count": 110,
   "lessons": [
     {
       "id": "women-0001",
@@ -946,6 +946,51 @@
       "titles": {
         "ar": "حماية المرأة من الاحتيال المالي والرقمي",
         "es": "La protección de la mujer contra el fraude financiero y digital"
+      }
+    },
+    {
+      "id": "women-0106",
+      "number": 106,
+      "status": "published",
+      "titles": {
+        "ar": "الوقاية من سرطان الثدي والفحص المبكر",
+        "es": "La prevención del cáncer de mama y el diagnóstico temprano"
+      }
+    },
+    {
+      "id": "women-0107",
+      "number": 107,
+      "status": "published",
+      "titles": {
+        "ar": "إدارة الغضب والانفعال في حياة المرأة",
+        "es": "El manejo de la ira y el enfado en la vida de la mujer"
+      }
+    },
+    {
+      "id": "women-0108",
+      "number": 108,
+      "status": "published",
+      "titles": {
+        "ar": "الحوار مع الأبناء المراهقين وبناء الثقة",
+        "es": "El diálogo con los hijos adolescentes y la construcción de la confianza"
+      }
+    },
+    {
+      "id": "women-0109",
+      "number": 109,
+      "status": "published",
+      "titles": {
+        "ar": "العفة وغض البصر في حياة المرأة",
+        "es": "La castidad y bajar la mirada en la vida de la mujer"
+      }
+    },
+    {
+      "id": "women-0110",
+      "number": 110,
+      "status": "published",
+      "titles": {
+        "ar": "اكتئاب ما بعد الولادة ورعاية الأم النفسية",
+        "es": "La depresión posparto y el cuidado psicológico de la madre"
       }
     }
   ]

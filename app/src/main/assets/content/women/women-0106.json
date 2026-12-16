@@ -1,0 +1,505 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0106",
+  "windowId": "women",
+  "number": 106,
+  "status": "published",
+  "titles": {
+    "ar": "الوقاية من سرطان الثدي والفحص المبكر",
+    "es": "La prevención del cáncer de mama y el diagnóstico temprano"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس الوقاية من سرطان الثدي والفحص المبكر، فالمعرفة والفحص يحفظان الحياة، والخوف من الكشف لا يمنع المرض بل يؤخّر علاجه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata la prevención del cáncer de mama y el diagnóstico temprano: el conocimiento y la revisión salvan vidas, y el miedo a explorarse no impide la enfermedad, sino que retrasa su tratamiento."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h",
+          "x": "تَدَاوَوْا عِبَادَ اللَّهِ، فَإِنَّ اللَّهَ لَمْ يَضَعْ دَاءً إِلَّا وَضَعَ لَهُ دَوَاءً، إِلَّا دَاءً وَاحِدًا: الشَّيْخُوخَةَ",
+          "ref": "سنن أبي داود: 3855"
+        },
+        {
+          "t": "p",
+          "x": "الصحة نعمة وأمانة، والفحص المبكر من الأخذ بالأسباب الذي أمر به الشرع، لا من قلة التوكل."
+        },
+        {
+          "t": "p",
+          "x": "وتبدأ المرأة بالفحص الذاتي الشهري بعد نهاية الحيض، تتلمس أي كتلة أو تغير في الجلد أو الحلمة، وتعود نفسها على ذلك بانتظام."
+        },
+        {
+          "t": "p",
+          "x": "وإذا وجدت كتلة، فلا تفزع ولا تؤجل، فمعظم الكتل حميدة، لكن الفحص هو الذي يطمئن."
+        },
+        {
+          "t": "p",
+          "x": "وبعد الأربعين، أو قبلها عند وجود تاريخ عائلي، تجري الماموغرام بحسب نصيحة الطبيبة، فهو يكشف ما لا تلمسه اليد."
+        },
+        {
+          "t": "p",
+          "x": "والتاريخ العائلي مهم، فمن كان في أهلها إصابة، أخبرت طبيبتها وناقشت معها موعد الفحص وطريقته."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الكتل التي تصحبها إفرازات دموية أو تغير في حجم الثدي أو انسحاب الحلمة أو تقرح الجلد، فكلها تستدعي زيارة عاجلة."
+        },
+        {
+          "t": "p",
+          "x": "ولا تصدق وصفات الأعشاب التي تعد بعلاج الكتل بلا فحص، فالتشخيص لا يُبنى على الظن."
+        },
+        {
+          "t": "p",
+          "x": "والفحص ليس عيبًا ولا سببًا للخجل، بل حق للمرأة في معرفة حال جسدها."
+        },
+        {
+          "t": "p",
+          "x": "وتخفف من عوامل الخطر: تقلل التدخين والكحول، وتحافظ على وزن معتدل، وتمارس المشي، وتكثر من الخضار."
+        },
+        {
+          "t": "p",
+          "x": "والرضاعة الطبيعية والعناية بالصحة العامة من أسباب الوقاية التي يسرها الله."
+        },
+        {
+          "t": "p",
+          "x": "وإذا ثبت المرض، فهو ابتلاء يحتاج صبرًا وعلاجًا ودعمًا، لا وصمة ولا عزلًا."
+        },
+        {
+          "t": "p",
+          "x": "ويقف الزوج والأهل معها بالكلمة الطيبة والمرافقة في المواعيد، فالدعم النفسي جزء من العلاج."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الطبيبة عن كل ما يقلقها بلغة صريحة، ولا تخفي ألمًا خوفًا من الجواب."
+        },
+        {
+          "t": "p",
+          "x": "ويبدأ الوعي في البيت: تعلم الأم بناتها أن الفحص عادة صحية لا حديث عيب، منذ سن الشباب."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الطبيبة عن الفرق بين الكتل الحميدة والخبيثة، وعن الفحوص اللازمة، فالمعلومة الصحيحة تقلل القلق."
+        },
+        {
+          "t": "p",
+          "x": "وإذا اكتشفت كتلة، لم تؤجل الموعد بسبب الخوف أو الانشغال، فالأيام قد تفرق بين علاج سهل وصعب."
+        },
+        {
+          "t": "p",
+          "x": "وتحضر معها أختها أو صديقتها في الفحص، فالصحبة تخفف التوتر."
+        },
+        {
+          "t": "p",
+          "x": "وإذا احتاجت خزعة أو تصويرًا، سألت عن الخطوات قبلها وبعدها، فالمعرفة تزيل الخوف من المجهول."
+        },
+        {
+          "t": "p",
+          "x": "وتعتني بغذائها بعد العلاج: بروتين وخضار وماء، فالجسم يحتاج بناءً لا حرمانًا."
+        },
+        {
+          "t": "p",
+          "x": "وتمارس الحركة المسموحة بعد استشارة الطبيبة، فالحركة تقلل التعب وتحسن المزاج."
+        },
+        {
+          "t": "p",
+          "x": "وتتقبل تغير جسدها بعد الجراحة بلا انهيار، فقيمتها ليست في عضو منها."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك في مجموعات دعم النساء المصابات، فالتجربة المشتركة تخفف الوحدة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من المنتجات التي تعد بعلاج السرطان بلا دليل، فبعضها يضر ويؤخر العلاج النافع."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أولادها أن المرض ابتلاء لا عقوبة، وأن الدعاء والعلاج يسيران معًا."
+        },
+        {
+          "t": "p",
+          "x": "وتوصي بفحص الأقارب من النساء، فتاريخ العائلة يهم الطبيبة في تحديد البداية."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الشفاء بيد الله، وأن الطبيب سبب، فلا تيأس من رحمة الله مهما طال الطريق."
+        },
+        {
+          "t": "p",
+          "x": "وتعرف المرأة أن الكشف المبكر يرفع فرص الشفاء كثيرًا، فالتأخير أخطر من المرض نفسه أحيانًا."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كانت ترضع، أجريت التصوير بالطريقة التي تنصح بها الطبيبة، فلا تؤجل الفحص بحجة الرضاعة."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل عن ألم الثدي المتكرر، فمعظمه غير خطير، لكنه يحتاج تفسيرًا لا إهمالًا."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب مزيلات العرق القاسية على الجلد المتشقق، وتعنى بنظافة المنطقة وترطيبها."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ نتائج فحوصها في ملف، فالمقارنة بين صورة وأخرى تكشف التغير الصغير."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل عن تاريخ العائلة الدقيق: من؟ وفي أي عمر؟ فالمعلومة توجّه الطبيبة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كان عندها جين وراثي محتمل، ناقشت مع المختص الخيارات بلا استعجال."
+        },
+        {
+          "t": "p",
+          "x": "وتدعم صديقتها المريضة بالزيارة والمساعدة في البيت، فالمريضة تحتاج يدًا لا خطبة."
+        },
+        {
+          "t": "p",
+          "x": "ولا تنسى نفسها في زحام الرعاية، فتخصص وقتًا للراحة والفحص الدوري."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الدعاء والصدقة من أسباب الشفاء التي يرجوها المؤمن."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم بناتها أن العناية بالثدي جزء من النظافة العامة، لا موضوع محرج يُسكت عنه."
+        },
+        {
+          "t": "p",
+          "x": "وتستعمل لغة واضحة مع الطبيبة: تصف الكتلة ومكانها ومدة وجودها وأي ألم."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل عن الفحص بالموجات فوق الصوتية إن كانت شابة، فهو أدق من التصوير الشعاعي في نسيج الثدي الكثيف."
+        },
+        {
+          "t": "p",
+          "x": "وتعرف أن معظم الكتل حميدة، لكن الطمأنينة لا تكون إلا بعد التقييم لا قبله."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب التدخين السلبي في البيت، فضرره لا يقتصر على الرئة."
+        },
+        {
+          "t": "p",
+          "x": "وتشرب الماء وتقلل السكر، فالسمنة عامل خطر معروف في بعض أنواع السرطان."
+        },
+        {
+          "t": "p",
+          "x": "وتعتني بصحتها النفسية، فالتوتر المزمن يضعف المناعة ويؤخر الشفاء."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الفحص الدوري عادة سنوية، لا قرارًا يُتخذ مرة واحدة ثم يُنسى."
+        },
+        {
+          "t": "p",
+          "x": "وتنتبه إلى أي تغير في الحلمة أو الجلد، فالتغير الصغير أحيانًا أول إشارة."
+        },
+        {
+          "t": "p",
+          "x": "وتطلب من طبيبتها تفسير كل نتيجة بلغة مفهومة، فلا تخرج من العيادة بقلق أكبر."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع جاراتها على الفحص في الحملات المجانية، فالتوعية صدقة نافعة."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن القلق وحده لا يقي ولا يشفي، والعمل هو الذي يطمئن."
+        },
+        {
+          "t": "p",
+          "x": "وتتعلم أن الفحص ليس حكمًا بالموت، بل فرصة للعلاج المبكر."
+        },
+        {
+          "t": "p",
+          "x": "وتحث بناتها على عدم الخوف من الطبيبة، فالكشف عادة صحية."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الله على نعمة الصحة، وتستعملها في طاعته."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل عن موعد الفحص القادم قبل خروجها من العيادة، فلا تنساه في زحام الحياة."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل الفحص عادة سنوية مثل زيارة الأسنان، فلا تحتاج قرارًا كل مرة."
+        },
+        {
+          "t": "p",
+          "x": "وتتذكر أن الله يشفي من يشاء، وأن الأخذ بالأسباب من التوكل."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الصحة تاج لا يعرفه إلا من فقدها."
+        },
+        {
+          "t": "p",
+          "x": "وتنشر الوعي بين النساء بلطف، فكلمة عن الفحص قد تنقذ حياة امرأة."
+        }
+      ],
+      "es": [
+        {
+          "t": "h",
+          "x": "¡Sanad, siervos de Alá! Alá no ha puesto enfermedad sin ponerle cura, salvo una: la vejez.",
+          "ref": "Sunan Abi Dawud: 3855"
+        },
+        {
+          "t": "p",
+          "x": "La salud es bendición y depósito, y la revisión temprana es usar los medios que la Ley ordena, no falta de confianza en Alá."
+        },
+        {
+          "t": "p",
+          "x": "La mujer empieza con el autoexamen mensual tras la menstruación: palpa cualquier bulto o cambio en la piel o el pezón, y se acostumbra a hacerlo con regularidad."
+        },
+        {
+          "t": "p",
+          "x": "Si encuentra un bulto, no se asusta ni lo aplaza: la mayoría de los bultos son benignos, pero es la revisión la que tranquiliza."
+        },
+        {
+          "t": "p",
+          "x": "Tras los cuarenta, o antes si hay antecedentes familiares, se hace la mamografía según el consejo médico: descubre lo que la mano no palpa."
+        },
+        {
+          "t": "p",
+          "x": "Los antecedentes familiares importan: quien tiene casos en su familia lo comunica a su médica y habla con ella del momento y la forma de la revisión."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de los bultos acompañados de secreción sanguinolenta, cambio de tamaño del pecho, retracción del pezón o úlcera en la piel: todo ello exige visita urgente."
+        },
+        {
+          "t": "p",
+          "x": "No cree en recetas de hierbas que prometen curar bultos sin revisión: el diagnóstico no se construye sobre suposiciones."
+        },
+        {
+          "t": "p",
+          "x": "La revisión no es vergüenza ni motivo de pudor, sino derecho de la mujer a conocer el estado de su cuerpo."
+        },
+        {
+          "t": "p",
+          "x": "Reduce los factores de riesgo: menos tabaco y alcohol, peso moderado, caminata y más verduras."
+        },
+        {
+          "t": "p",
+          "x": "La lactancia materna y el cuidado de la salud general son causas de prevención que Alá facilita."
+        },
+        {
+          "t": "p",
+          "x": "Si se confirma la enfermedad, es una prueba que necesita paciencia, tratamiento y apoyo, no estigma ni aislamiento."
+        },
+        {
+          "t": "p",
+          "x": "El esposo y la familia la acompañan con palabra amable y compañía en las citas: el apoyo psicológico es parte del tratamiento."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta a la médica todo lo que le preocupa con lenguaje claro y no oculta un dolor por miedo a la respuesta."
+        },
+        {
+          "t": "p",
+          "x": "El conocimiento empieza en casa: la madre enseña a sus hijas que revisarse es costumbre sana y no tema vergonzoso desde la juventud."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta a la médica la diferencia entre bultos benignos y malignos y las pruebas necesarias: la información correcta reduce la angustia."
+        },
+        {
+          "t": "p",
+          "x": "Si descubre un bulto, no aplaza la cita por miedo u ocupación: los días pueden separar un tratamiento fácil de uno difícil."
+        },
+        {
+          "t": "p",
+          "x": "Va con su hermana o amiga a la revisión: la compañía alivia la tensión."
+        },
+        {
+          "t": "p",
+          "x": "Si necesita biopsia o imagen, pregunta por los pasos antes y después: conocer elimina el miedo a lo desconocido."
+        },
+        {
+          "t": "p",
+          "x": "Cuida su alimento tras el tratamiento: proteína, verduras y agua, pues el cuerpo necesita construir, no privarse."
+        },
+        {
+          "t": "p",
+          "x": "Practica el movimiento permitido tras consultar a la médica: el movimiento reduce el cansancio y mejora el ánimo."
+        },
+        {
+          "t": "p",
+          "x": "Acepta el cambio de su cuerpo tras la cirugía sin derrumbe: su valor no está en un órgano suyo."
+        },
+        {
+          "t": "p",
+          "x": "Participa en grupos de apoyo de mujeres afectadas: la experiencia compartida alivia la soledad."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de productos que prometen curar el cáncer sin prueba: algunos dañan y retrasan el tratamiento útil."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos que la enfermedad es prueba y no castigo, y que la súplica y el tratamiento van juntos."
+        },
+        {
+          "t": "p",
+          "x": "Recomienda la revisión a las mujeres de su familia: los antecedentes importan a la médica para fijar el inicio."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la curación está en manos de Alá y el médico es causa: no desespera de la misericordia de Alá por largo que sea el camino."
+        },
+        {
+          "t": "p",
+          "x": "La mujer sabe que el diagnóstico temprano eleva mucho las posibilidades de curación: a veces el retraso es más peligroso que la enfermedad."
+        },
+        {
+          "t": "p",
+          "x": "Si amamanta, se hace la imagen como indica la médica y no aplaza la revisión con la excusa de la lactancia."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta por el dolor mamario recurrente: la mayoría no es grave, pero necesita explicación y no descuido."
+        },
+        {
+          "t": "p",
+          "x": "Evita los desodorantes agresivos sobre la piel agrietada y cuida la limpieza e hidratación de la zona."
+        },
+        {
+          "t": "p",
+          "x": "Guarda los resultados de sus pruebas en un archivo: comparar una imagen con otra revela el cambio pequeño."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta por el historial familiar exacto: ¿quién? ¿a qué edad? La información orienta a la médica."
+        },
+        {
+          "t": "p",
+          "x": "Si tiene un posible gen hereditario, discute las opciones con el especialista sin prisa."
+        },
+        {
+          "t": "p",
+          "x": "Apoya a su amiga enferma con la visita y la ayuda en casa: la enferma necesita una mano, no un sermón."
+        },
+        {
+          "t": "p",
+          "x": "No se olvida de sí misma entre el cuidado de otros: reserva tiempo para el descanso y la revisión periódica."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la súplica y la caridad son causas de curación que el creyente espera."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijas que cuidar el pecho es parte de la higiene general, no un tema vergonzoso que se silencia."
+        },
+        {
+          "t": "p",
+          "x": "Usa un lenguaje claro con la médica: describe el bulto, su lugar, su duración y cualquier dolor."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta por la ecografía si es joven: es más precisa que la radiografía en el tejido mamario denso."
+        },
+        {
+          "t": "p",
+          "x": "Sabe que la mayoría de los bultos son benignos, pero la tranquilidad solo llega después de la evaluación, no antes."
+        },
+        {
+          "t": "p",
+          "x": "Evita el tabaquismo pasivo en casa: su daño no se limita al pulmón."
+        },
+        {
+          "t": "p",
+          "x": "Bebe agua y reduce el azúcar: la obesidad es un factor de riesgo conocido en algunos cánceres."
+        },
+        {
+          "t": "p",
+          "x": "Cuida su salud mental: el estrés crónico debilita la defensa y retrasa la curación."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la revisión periódica es una costumbre anual, no una decisión que se toma una vez y se olvida."
+        },
+        {
+          "t": "p",
+          "x": "Atiende a cualquier cambio en el pezón o la piel: el cambio pequeño es a veces la primera señal."
+        },
+        {
+          "t": "p",
+          "x": "Pide a su médica que explique cada resultado en lenguaje comprensible, y no sale de la consulta con más angustia."
+        },
+        {
+          "t": "p",
+          "x": "Anima a sus vecinas a revisarse en las campañas gratuitas: la conciencia es caridad útil."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la angustia sola no previene ni cura, y el trabajo es lo que tranquiliza."
+        },
+        {
+          "t": "p",
+          "x": "Aprende que la revisión no es sentencia de muerte, sino oportunidad de tratamiento temprano."
+        },
+        {
+          "t": "p",
+          "x": "Anima a sus hijas a no temer a la médica: explorarse es costumbre sana."
+        },
+        {
+          "t": "p",
+          "x": "Agradece a Alá la bendición de la salud y la usa en Su obediencia."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta por la próxima cita antes de salir de la consulta, para no olvidarla entre las tareas de la vida."
+        },
+        {
+          "t": "p",
+          "x": "Hace de la revisión una costumbre anual como la visita al dentista, y no necesita decidirla cada vez."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que Alá cura a quien quiere, y usar los medios es parte de la confianza."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la salud es una corona que solo conoce quien la perdió."
+        },
+        {
+          "t": "p",
+          "x": "Difunde la conciencia entre las mujeres con suavidad: una palabra sobre la revisión puede salvar la vida de una mujer."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الفحص المبكر أخذ بالأسباب. تفحص المرأة نفسها شهريًا، وتجري الماموغرام بحسب نصيحة الطبيبة، وتبلغ عن أي كتلة أو تغير، وتقلل عوامل الخطر، وتطلب الدعم عند المرض."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La revisión temprana es usar los medios. La mujer se explora cada mes, se hace la mamografía según el consejo médico, informa de cualquier bulto o cambio, reduce factores de riesgo y pide apoyo ante la enfermedad."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,521 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0108",
+  "windowId": "women",
+  "number": 108,
+  "status": "published",
+  "titles": {
+    "ar": "الحوار مع الأبناء المراهقين وبناء الثقة",
+    "es": "El diálogo con los hijos adolescentes y la construcción de la confianza"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس الحوار مع الأبناء في سن المراهقة، فهي مرحلة تغيّر لا مرحلة عداء، وتحتاج أبوين يسمعان أكثر مما يعظان."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata el diálogo con los hijos en la adolescencia: es una etapa de cambio, no de enemistad, y necesita padres que escuchen más de lo que sermonean."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ قُوٓا۟ أَنفُسَكُمْ وَأَهْلِيكُمْ نَارًۭا وَقُودُهَا ٱلنَّاسُ وَٱلْحِجَارَةُ عَلَيْهَا مَلَٰٓئِكَةٌ غِلَاظٌۭ شِدَادٌۭ لَّا يَعْصُونَ ٱللَّهَ مَآ أَمَرَهُمْ وَيَفْعَلُونَ مَا يُؤْمَرُونَ",
+          "ref": "التحريم: 6"
+        },
+        {
+          "t": "p",
+          "x": "المراهقة مرحلة انتقال في الجسد والنفس، والابن فيها يحتاج أمانًا أكثر من تحكم."
+        },
+        {
+          "t": "p",
+          "x": "والحوار يبدأ بالاستماع: تجلس الأم وتسمع بلا مقاطعة، ولو خالفها الرأي، فالشعور بأنه مسموع يفتح باب الكلام."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الاستجواب المتتابع، فأسئلة كمن؟ وأين؟ ولماذا؟ بلا توقف تجعل الابن يغلق الباب."
+        },
+        {
+          "t": "p",
+          "x": "وتحترم خصوصيته في حدود الأمان: لا تفتش هاتفه كل يوم، لكن تتفق معه على قواعد واضحة للاستخدام."
+        },
+        {
+          "t": "p",
+          "x": "وتتفق الأسرة على قواعد قليلة ومعلومة، فالكثرة تُنسى والقلة تُحترم."
+        },
+        {
+          "t": "p",
+          "x": "وتبدأ الأم بنفسها: إن أرادت منه الصدق، صدقت معه، وإن أرادت منه الهدوء، هدأت أمامه."
+        },
+        {
+          "t": "p",
+          "x": "وتستثمر الأوقات الهادئة: المشي أو ركوب السيارة أو إعداد الطعام، فالكلام في هذه اللحظات أسهل من مجلس رسمي."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أخطأ الابن، نوقش الفعل لا الشخص، فيقال: هذا التصرف خطأ، لا: أنت فاشل."
+        },
+        {
+          "t": "p",
+          "x": "وتشرح الأم أسباب القواعد بدل فرضها، فمن فهم سبب القاعدة التزم بها عن قناعة."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك الأب في الحوار، فلا يبقى العبء على الأم وحدها، ولا يصبح الأب سلطة بعيدة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من المقارنة بإخوته أو بأبناء الجيران، فالمقارنة تزرع العداوة ولا تصلح السلوك."
+        },
+        {
+          "t": "p",
+          "x": "وتنتبه إلى علامات الخطر: العزلة المفاجئة، وتغير النوم، وترك الدراسة، فتحتاج هذه العلامات حوارًا ومساعدة."
+        },
+        {
+          "t": "p",
+          "x": "وتعلمه أن يستأذن ويحترم البيت، وأن يعتذر، وأن يتحمل نتيجة اختياره بلا صراخ."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو له في صلاتها، فدعاء الأم للابن المراهق سلاح لا يعرفه الابن نفسه."
+        },
+        {
+          "t": "p",
+          "x": "والمراهق يحتاج أن يعرف أن مكانته في البيت ثابتة، حتى لو أخطأ، فالأمان يسبق التصحيح."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الأم عن يومه بلا تحقيق، فتقول: كيف كان يومك؟ وتنتظر بلا استعجال."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الحكم على أصدقائه قبل معرفتهم، فالحكم المتسرع يجعله يدافع عنهم ويخفي عنك."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أراد أن يجرب شيئًا مباحًا، تركته يجرب تحت المراقبة، فالتجربة المحسوبة تعلمه المسؤولية."
+        },
+        {
+          "t": "p",
+          "x": "وتوضح الأم حدودها بهدوء: أنا لا أسمح بهذا، وأحبك، فالحد بلا حب يصير عداء."
+        },
+        {
+          "t": "p",
+          "x": "وتشرح للابن أن الحرية مسؤولية، وأن كل اختيار له نتيجة، فيتعلم قبل أن يخطئ."
+        },
+        {
+          "t": "p",
+          "x": "وتشجعه على عمل نافع: رياضة أو تطوع أو مهارة، فالطاقة تحتاج مصرفًا حلالًا."
+        },
+        {
+          "t": "p",
+          "x": "ولا تصفه أمام الناس بعيوبه، فالفضيحة أمام الأقارب تكسر جسر الثقة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا اكتشفت خطأً كبيرًا، تناقشه في الخلوة وبهدوء، وتسأل عن السبب قبل العقاب."
+        },
+        {
+          "t": "p",
+          "x": "وتتفق معه على عقوبة واضحة مسبقة، فالعقوبة المفاجئة في الغضب ظلم."
+        },
+        {
+          "t": "p",
+          "x": "وتبقي باب التوبة مفتوحًا، فلا تقفل عليه العودة باللوم الدائم."
+        },
+        {
+          "t": "p",
+          "x": "وتستعين بمن يثق به من الأقارب إن احتاج الأمر، فبعض الكلام يسمعه من غير الأم."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الرفق يبلغ ما لا يبلغه العنف، وأن الكلمة الطيبة تفتح القلوب المغلقة."
+        },
+        {
+          "t": "p",
+          "x": "ويعرف المراهق أن البيت مكان يعود إليه بعد الخطأ، لا محكمة يصدر فيها الحكم."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الأم عن رأيه في قرار عائلي صغير، فالمشاركة تعلمه المسؤولية."
+        },
+        {
+          "t": "p",
+          "x": "وتشرح له أن الهاتف أداة لا حياة، وتتفق معه على ساعات استخدام واضحة."
+        },
+        {
+          "t": "p",
+          "x": "وتتابع دراسته بلا صراخ، وتسأل عن الصعب قبل السهل، فالعون خير من اللوم."
+        },
+        {
+          "t": "p",
+          "x": "وتحدثه عن أمانة الكلمة والصورة، فما ينشره يبقى ويُسأل عنه."
+        },
+        {
+          "t": "p",
+          "x": "وإذا صادق من لا ترضاه، استمعت أولًا، ثم شرحت بلا قطع فوري للعلاقة."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل له مساحة للخطأ المحسوب، فيتعلم أن الاختيار مسؤولية."
+        },
+        {
+          "t": "p",
+          "x": "وتشجعه على صلاة الجماعة والعمل التطوعي، فالمجتمع الصالح يربي كما يربي البيت."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الحديث عن مشاكله أمام إخوته، فالخجل يدفعه إلى الكذب."
+        },
+        {
+          "t": "p",
+          "x": "وإذا نجح، احتفلت بنجاحه ولو كان صغيرًا، فالتقدير يدفعه للمزيد."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن المراهق يختبر حدود الكبار، فالثبات الهادئ يعلمه الأمان."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو أن يجعله الله من الصالحين، فالدعاء يعمل حيث تعجز الكلمات."
+        },
+        {
+          "t": "p",
+          "x": "وتبدأ الأم بالحوار قبل أن يبدأ الخطأ، فالمحادثة الهادئة في وقت الرخاء تجعل وقت الشدة أسهل."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل المدرسة عن سلوكه، فالتنسيق بين البيت والمدرسة يكشف ما يخفيه المراهق."
+        },
+        {
+          "t": "p",
+          "x": "وتعلمه إدارة المال ولو بمصروف بسيط، فيتعلم القيمة قبل أن يكبر."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من السخرية من أحلامه، فمن يجد في بيته سخرية يبحث عن التقدير خارج البيت."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل له قدوة من السيرة، فيرى في النبي ﷺ شابًا راعيًا أمينًا قبل النبوة."
+        },
+        {
+          "t": "p",
+          "x": "وتصبر على تقلبه بين الرغبة والتردد، فالمراهقة موج لا يستقر إلا بالصبر."
+        },
+        {
+          "t": "p",
+          "x": "وتستمع لصديقه المقرب بلا حكم، فقد يكون مصدرًا مهمًا لفهم ابنها."
+        },
+        {
+          "t": "p",
+          "x": "وتخبره أنها تثق به، فالثقة المعلنة تجعله يحرص عليها."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ له سرًا صغيرًا، فيتعلم أن البيت يحفظ لا يفشي."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يحفظه من رفقاء السوء، فالصحبة خطر أو أمان."
+        },
+        {
+          "t": "p",
+          "x": "وتشرح له أن الثقة تُبنى بالأفعال لا بالوعود، وأن الصدق معها يزيد حريته."
+        },
+        {
+          "t": "p",
+          "x": "وتذكره بمسؤولية الكلمة أمام الله، فمن راقب الله في سره استقام في علنه."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو أن يجعله قرة عين لها، فالدعاء يبلغ ما لا تبلغه التربية وحدها."
+        },
+        {
+          "t": "p",
+          "x": "وتعلمه أن يعتذر لأخيه إن أخطأ، فالأسرة مدرسة العلاقات الأولى."
+        },
+        {
+          "t": "p",
+          "x": "وتحتفظ بوقت أسبوعي له وحده، فيشعر أن له مكانًا لا ينازعه فيه أحد."
+        },
+        {
+          "t": "p",
+          "x": "وتشرح له أن النجاح يحتاج صبرًا، وأن التعثر لا يعني الفشل."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الحوار الطويل أفضل من الصمت الطويل، فالكلام يفتح ما يغلقه الغضب."
+        },
+        {
+          "t": "p",
+          "x": "وتصبر، فالصبر مفتاح القلوب."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الزرع يحتاج وقتًا، فمن صبر على مراهقة ابنه رآه رجلًا يذكره بخير."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Guardaos vosotros y a aquellos próximos a vosotros de ese fuego [del más allá] cuyo combustible son los seres humanos y las piedras: [velando] sobre él hay poderes angélicos, duros [y] severos, que no desobedecen a Dios en lo que les ordena, sino que ejecutan [siempre] lo que se les ordena hacer.",
+          "ref": "Corán 66:6"
+        },
+        {
+          "t": "p",
+          "x": "La adolescencia es una etapa de transición física y psíquica, y el hijo necesita en ella seguridad más que control."
+        },
+        {
+          "t": "p",
+          "x": "El diálogo empieza por escuchar: la madre se sienta y escucha sin interrumpir, aunque no comparta la opinión; sentirse escuchado abre la puerta de la palabra."
+        },
+        {
+          "t": "p",
+          "x": "Evita el interrogatorio seguido: preguntas de ¿con quién?, ¿dónde?, ¿por qué? sin pausa hacen que el hijo cierre la puerta."
+        },
+        {
+          "t": "p",
+          "x": "Respeta su intimidad dentro de la seguridad: no revisa su teléfono cada día, pero acuerda con él reglas claras de uso."
+        },
+        {
+          "t": "p",
+          "x": "La familia acuerda pocas reglas y conocidas: muchas se olvidan y pocas se respetan."
+        },
+        {
+          "t": "p",
+          "x": "La madre empieza por sí misma: si quiere de él sinceridad, es sincera con él; si quiere calma, se calma delante de él."
+        },
+        {
+          "t": "p",
+          "x": "Aprovecha los momentos tranquilos —caminar, el coche o preparar la comida—: hablar en esos instantes es más fácil que en una reunión formal."
+        },
+        {
+          "t": "p",
+          "x": "Si el hijo se equivoca, se habla del acto, no de la persona: se dice «esto está mal», no «eres un fracaso»."
+        },
+        {
+          "t": "p",
+          "x": "La madre explica las razones de las reglas en lugar de imponerlas: quien entiende la razón de la norma la cumple por convicción."
+        },
+        {
+          "t": "p",
+          "x": "Comparte el diálogo con el padre: la carga no queda solo en la madre ni el padre se vuelve autoridad distante."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de compararlo con sus hermanos o con los hijos del vecino: la comparación siembra enemistad y no corrige la conducta."
+        },
+        {
+          "t": "p",
+          "x": "Atiende a las señales de peligro —aislamiento súbito, cambio de sueño, abandono del estudio—: necesitan diálogo y ayuda."
+        },
+        {
+          "t": "p",
+          "x": "Le enseña a pedir permiso y respetar la casa, a disculparse y a asumir el resultado de su elección sin gritos."
+        },
+        {
+          "t": "p",
+          "x": "Suplica por él en su oración: la súplica de la madre por el hijo adolescente es un arma que el hijo no conoce."
+        },
+        {
+          "t": "p",
+          "x": "El adolescente necesita saber que su lugar en la casa es firme aunque se equivoque: la seguridad precede a la corrección."
+        },
+        {
+          "t": "p",
+          "x": "La madre pregunta por su día sin interrogar: «¿cómo fue tu día?», y espera sin prisa."
+        },
+        {
+          "t": "p",
+          "x": "Evita juzgar a sus amigos antes de conocerlos: el juicio precipitado le hace defenderlos y ocultártelos."
+        },
+        {
+          "t": "p",
+          "x": "Si quiere probar algo lícito, le deja intentarlo bajo supervisión: la experiencia calculada le enseña responsabilidad."
+        },
+        {
+          "t": "p",
+          "x": "La madre explica sus límites con calma: «no lo permito, y te quiero»; el límite sin amor se vuelve enemistad."
+        },
+        {
+          "t": "p",
+          "x": "Explica al hijo que la libertad es responsabilidad y que cada elección tiene consecuencia, para aprender antes de equivocarse."
+        },
+        {
+          "t": "p",
+          "x": "Lo anima a una ocupación útil —deporte, voluntariado o habilidad—: la energía necesita un cauce lícito."
+        },
+        {
+          "t": "p",
+          "x": "No describe sus defectos delante de la gente: exponerlo ante los parientes rompe el puente de la confianza."
+        },
+        {
+          "t": "p",
+          "x": "Si descubre un error grave, lo habla en privado y con calma, y pregunta la causa antes del castigo."
+        },
+        {
+          "t": "p",
+          "x": "Acuerda con él de antemano un castigo claro: el castigo sorpresa en el enfado es injusticia."
+        },
+        {
+          "t": "p",
+          "x": "Mantiene abierta la puerta del arrepentimiento y no le cierra el retorno con reproche permanente."
+        },
+        {
+          "t": "p",
+          "x": "Se apoya en un pariente de confianza si hace falta: algunas palabras las escucha de otro que de la madre."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la suavidad alcanza lo que no alcanza la violencia, y que la palabra amable abre corazones cerrados."
+        },
+        {
+          "t": "p",
+          "x": "El adolescente sabe que la casa es un lugar al que vuelve tras el error, no un tribunal que dicta sentencia."
+        },
+        {
+          "t": "p",
+          "x": "La madre le pregunta su opinión sobre una decisión familiar pequeña: participar le enseña responsabilidad."
+        },
+        {
+          "t": "p",
+          "x": "Le explica que el teléfono es una herramienta y no una vida, y acuerda con él horarios claros de uso."
+        },
+        {
+          "t": "p",
+          "x": "Sigue sus estudios sin gritos y pregunta por lo difícil antes que por lo fácil: ayudar es mejor que reprochar."
+        },
+        {
+          "t": "p",
+          "x": "Le habla de la honestidad de la palabra y la imagen: lo que publica permanece y se le pedirá cuenta."
+        },
+        {
+          "t": "p",
+          "x": "Si se hace amigo de quien no le agrada, escucha primero y luego explica sin cortar la relación de inmediato."
+        },
+        {
+          "t": "p",
+          "x": "Le deja espacio para el error calculado: aprende que la elección es responsabilidad."
+        },
+        {
+          "t": "p",
+          "x": "Lo anima a la oración en comunidad y al voluntariado: la sociedad recta educa como educa la casa."
+        },
+        {
+          "t": "p",
+          "x": "Evita hablar de sus problemas delante de sus hermanos: la vergüenza lo empuja a mentir."
+        },
+        {
+          "t": "p",
+          "x": "Si triunfa, celebra su éxito aunque sea pequeño: el reconocimiento lo impulsa a más."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que el adolescente prueba los límites de los adultos: la firmeza serena le enseña seguridad."
+        },
+        {
+          "t": "p",
+          "x": "Suplica que Alá lo haga de los rectos: la súplica actúa donde fallan las palabras."
+        },
+        {
+          "t": "p",
+          "x": "La madre empieza el diálogo antes de que llegue el error: la conversación serena en la calma hace más fácil el momento difícil."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta en la escuela por su conducta: la coordinación entre casa y escuela revela lo que el adolescente esconde."
+        },
+        {
+          "t": "p",
+          "x": "Le enseña a manejar el dinero, aunque sea con una paga pequeña: aprende el valor antes de crecer."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de burlarse de sus sueños: quien encuentra burla en su casa busca reconocimiento fuera."
+        },
+        {
+          "t": "p",
+          "x": "Le da un modelo de la biografía: ve en el Profeta ﷺ un joven pastor honesto antes de la profecía."
+        },
+        {
+          "t": "p",
+          "x": "Tiene paciencia con su vaivén entre deseo y duda: la adolescencia es ola que solo se calma con paciencia."
+        },
+        {
+          "t": "p",
+          "x": "Escucha a su amigo cercano sin juzgar: puede ser una fuente importante para entender a su hijo."
+        },
+        {
+          "t": "p",
+          "x": "Le dice que confía en él: la confianza declarada le hace cuidarla."
+        },
+        {
+          "t": "p",
+          "x": "Guarda un secreto pequeño suyo: aprende que la casa guarda y no divulga."
+        },
+        {
+          "t": "p",
+          "x": "Suplica a Alá que lo proteja de malas compañías: la compañía es peligro o seguridad."
+        },
+        {
+          "t": "p",
+          "x": "Le explica que la confianza se construye con actos y no con promesas, y que la sinceridad con ella aumenta su libertad."
+        },
+        {
+          "t": "p",
+          "x": "Le recuerda la responsabilidad de la palabra ante Alá: quien vigila a Alá en secreto es recto en público."
+        },
+        {
+          "t": "p",
+          "x": "Suplica que lo haga consuelo de sus ojos: la súplica alcanza lo que la educación sola no alcanza."
+        },
+        {
+          "t": "p",
+          "x": "Le enseña a disculparse con su hermano si se equivoca: la familia es la primera escuela de relaciones."
+        },
+        {
+          "t": "p",
+          "x": "Reserva un tiempo semanal solo para él: siente que tiene un lugar que nadie le disputa."
+        },
+        {
+          "t": "p",
+          "x": "Le explica que el éxito necesita paciencia y que tropezar no significa fracasar."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que un diálogo largo es mejor que un silencio largo: la palabra abre lo que el enfado cierra."
+        },
+        {
+          "t": "p",
+          "x": "Tiene paciencia: la paciencia es la llave de los corazones."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la siembra necesita tiempo: quien tiene paciencia con la adolescencia de su hijo lo verá adulto que la recuerda con bien."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "المراهقة مرحلة تغير لا عداء. تسمع الأم أكثر مما تعظ، وتحترم الخصوصية بقواعد واضحة، وتناقش الفعل لا الشخص، وتشارك الأب، وتتجنب المقارنة، وتدعو لولدها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La adolescencia es cambio, no enemistad. La madre escucha más de lo que sermonea, respeta la intimidad con reglas claras, habla del acto y no de la persona, comparte con el padre, evita comparar y suplica por su hijo."
+        }
+      ]
+    }
+  }
+}

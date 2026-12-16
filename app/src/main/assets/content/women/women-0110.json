@@ -1,0 +1,561 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0110",
+  "windowId": "women",
+  "number": 110,
+  "status": "published",
+  "titles": {
+    "ar": "اكتئاب ما بعد الولادة ورعاية الأم النفسية",
+    "es": "La depresión posparto y el cuidado psicológico de la madre"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس اكتئاب ما بعد الولادة، فهو حالة صحية حقيقية لا ضعف في الإيمان، وتحتاج اعترافًا وطلب مساعدة ورعاية من الأسرة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata la depresión posparto: es una condición de salud real, no debilidad de fe, y necesita reconocimiento, petición de ayuda y cuidado de la familia."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "p",
+          "x": "بعد الولادة تتغير الهرمونات والنوم والمسؤوليات، فتشعر الأم بحزن أو قلق أو تعب قد يفاجئها."
+        },
+        {
+          "t": "p",
+          "x": "والحزن العابر في الأيام الأولى شائع، لكن استمراره أسبوعين أو أكثر مع فقدان المتعة يحتاج تقييمًا طبيًا."
+        },
+        {
+          "t": "p",
+          "x": "ومن علاماته: البكاء بلا سبب، والأرق، وفقدان الشهية، والشعور بالذنب، والخوف من إيذاء الطفل أو النفس."
+        },
+        {
+          "t": "p",
+          "x": "وهذه الأعراض ليست ضعف إيمان ولا قلة شكر، بل مرض يحتاج علاجًا كأي مرض جسدي."
+        },
+        {
+          "t": "p",
+          "x": "وتخبر الأم زوجها أو أمها أو صديقة موثوقة بما تشعر، فالكتمان يضاعف الثقل."
+        },
+        {
+          "t": "p",
+          "x": "وتطلب موعدًا مع الطبيبة أو المختص النفسي بلا خجل، فالعلاج النفسي والدوائي مباح عند الحاجة."
+        },
+        {
+          "t": "p",
+          "x": "ويساعد الزوج في الليل والنهار، ويشارك في رعاية الطفل، فالمسؤولية ليست على الأم وحدها."
+        },
+        {
+          "t": "p",
+          "x": "وتنام الأم قدر ما تستطيع، وتطلب من الأهل إعانتها في الطعام والبيت."
+        },
+        {
+          "t": "p",
+          "x": "ولا تبق وحدها طويلًا، فالعزلة تغذي الأفكار السوداء، والصحبة الطيبة تخفف."
+        },
+        {
+          "t": "p",
+          "x": "وإذا راودتها أفكار إيذاء نفسها أو طفلها، أخبرت من حولها فورًا وطلبت مساعدة عاجلة، فسلامتها وسلامة الطفل أولًا."
+        },
+        {
+          "t": "p",
+          "x": "وتخفف التوقعات الكاملة: البيت ليس مضطرًا أن يكون مثاليًا، والطفل يكفيه حبها ورعايتها."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الأجر على الصبر، وأن طلب المساعدة جزء من التوكل لا نقيضه."
+        },
+        {
+          "t": "p",
+          "x": "والأسرة تحتاج أن تعرف علامات الخطر، فالتغير المفاجئ في الأم ليس طبعًا ولا دلعًا."
+        },
+        {
+          "t": "p",
+          "x": "وإذا رفضت الأم الأكل أو النوم أو رعاية الطفل، فهذا نداء استغاثة لا عقاب."
+        },
+        {
+          "t": "p",
+          "x": "ويسألها زوجها بصدق: كيف حالك حقًا؟ ويستمع بلا استعجال ولا حكم."
+        },
+        {
+          "t": "p",
+          "x": "وتخفف الأسرة الزيارات الثقيلة في الأسابيع الأولى، فالزائرة الكثيرة تزيد العبء أحيانًا."
+        },
+        {
+          "t": "p",
+          "x": "وتساعد الأم في الطبخ والتنظيف من غير أن تُطلب، فالمبادرة أخف من الطلب."
+        },
+        {
+          "t": "p",
+          "x": "وتشجعها على الخروج قليلًا في الهواء الطلق، فالضوء والهواء يحسنان المزاج."
+        },
+        {
+          "t": "p",
+          "x": "وإذا احتاجت دواءً، التزمت بالجرعة والمدة، ولم توقفه عند التحسن الأول."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن العلاج النفسي ليس عيبًا في مجتمع يعرف الطب، بل هو مثل علاج الضغط والسكري."
+        },
+        {
+          "t": "p",
+          "x": "وتتقبل الأم أن الأيام الأولى قد تكون صعبة، وأنها ليست وحدها في هذا الشعور."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الطبيبة عن الرضاعة والأدوية معًا، فبعض الأدوية تحتاج تعديلًا مع الإرضاع."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كان لديها أفكار مؤلمة متكررة، كتبتها وأخبرت بها مختصًا، فالكتابة تكشف ما يخيف."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن طلبها للمساعدة شجاعة، وأن صبرها مع الدعاء والعلاج طريق العافية."
+        },
+        {
+          "t": "p",
+          "x": "وتعرف الأم أن الحمل والولادة يستهلكان الجسد والنفس، فلا تلوم نفسها على التعب."
+        },
+        {
+          "t": "p",
+          "x": "وتطلب من الزوج أن يشارك في الليل، ولو مرة، فالنوم المتصل يعيد التوازن."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب المقارنة بأمهات يظهرن سعيدات دائمًا، فما يُنشر ليس الحقيقة كاملة."
+        },
+        {
+          "t": "p",
+          "x": "وتحضر مواعيد متابعة النفاس، وتصف ما تشعر به بصدق بلا تجميل."
+        },
+        {
+          "t": "p",
+          "x": "وإذا شعرت بأنها لا تستطيع رعاية الطفل، طلبت من يبقى معها، فطلب العون مسؤولية."
+        },
+        {
+          "t": "p",
+          "x": "وتساعدها أمها أو أختها في الطبخ أسبوعًا، فالعون العملي يخفف القلق."
+        },
+        {
+          "t": "p",
+          "x": "وتقلل الزيارات والاتصالات المزعجة في الشهر الأول، فالراحة حق."
+        },
+        {
+          "t": "p",
+          "x": "وإذا احتاجت علاجًا نفسيًا، استمرت عليه حتى تتحسن، ولا توقفه بلا استشارة."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أن حزنها لا ينقص أجرها، وأن الله يعلم ضعفها."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الطفل يحتاج أمًا معتنى بها، فالعناية بها عناية به."
+        },
+        {
+          "t": "p",
+          "x": "وتتحدث مع امرأة مرت بتجربة مشابهة، فالتجربة تشجع أكثر من النصيحة."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو بالشفاء والعافية، وتشكر الله على كل حال."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أن اكتئاب ما بعد الولادة يصيب نساء كثيرات، فلا تعتقد أنها وحدها في هذا الشعور."
+        },
+        {
+          "t": "p",
+          "x": "وتطلب من زوجها أن يخفف عنها الزيارات والكلام الثقيل في الشهر الأول."
+        },
+        {
+          "t": "p",
+          "x": "وتأكل بانتظام ولو بلا شهية، فالطعام القليل المتوازن يعين على التحمل."
+        },
+        {
+          "t": "p",
+          "x": "وتخرج قليلًا في الشمس، فالضوء الطبيعي يحسن المزاج ويصلح النوم."
+        },
+        {
+          "t": "p",
+          "x": "وتكتب ما تشعر به في دفتر، فقد يظهر النمط الذي يحتاج علاجًا."
+        },
+        {
+          "t": "p",
+          "x": "وإذا تحسنت، عرفت أن الشدة تزول، وتشجع غيرها من الأمهات."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الله لا يحمل نفسًا فوق طاقتها، وأن التوكل مع الأخذ بالأسباب راحة."
+        },
+        {
+          "t": "p",
+          "x": "وتطلب من طبيبتها أن تسألها عن مزاجها في موعد النفاس، فالسؤال بداية العلاج."
+        },
+        {
+          "t": "p",
+          "x": "وتتقبل أن الرضاعة قد تكون صعبة في البداية، وتسأل المختصة."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الأخبار الحزينة في الشهر الأول، فالنفس تحتاج هدوءًا."
+        },
+        {
+          "t": "p",
+          "x": "وتضع قائمة بأشياء صغيرة تسعدها، وتفعل واحدة كل يوم."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أنها ليست وحدها، وأن الله يسمع دعاءها."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر زوجها على كل عون، فالشكر يزيد التعاون."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الطبيبة عن الفرق بين حزن النفاس والاكتئاب، فالتشخيص يريح."
+        },
+        {
+          "t": "p",
+          "x": "وتطلب من صديقتها أن تتصل بها كل يومين، فالاطمئنان يقطع الوحدة."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب لوم نفسها على البكاء، فالدموع تفريغ لا ضعف."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن العناية بطفلها تبدأ بعنايتها بنفسها."
+        },
+        {
+          "t": "p",
+          "x": "وتطلب من زوجها أن يطمئن عليها كل يوم بكلمة، فالكلمة الطيبة دواء."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أن الشفاء يحتاج وقتًا، فلا تستعجل النتيجة."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر كل من ساعدها، فالشكر يجلب العون."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب العزلة الطويلة، فالصحبة الطيبة تحمل نصف الثقل."
+        },
+        {
+          "t": "p",
+          "x": "وتطلب من الله العافية، فهو الذي يشفي ويرحم."
+        },
+        {
+          "t": "p",
+          "x": "وتقبل مساعدة الآخرين بلا خجل، فطلب العون لا ينقص من قدرها."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الأجر على قدر المشقة، وأن بعد العسر يسرًا."
+        },
+        {
+          "t": "p",
+          "x": "وتثق أن الله مع الصابرين، وأنه يسمع دعاء المضطر."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن رحمة الله أقرب إليها من كل ضيق."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يجبرها ويعافيها، فالدعاء مع الأخذ بالأسباب راحة للقلب."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "p",
+          "x": "Tras el parto cambian las hormonas, el sueño y las responsabilidades, y la madre siente tristeza, ansiedad o cansancio que puede sorprenderla."
+        },
+        {
+          "t": "p",
+          "x": "La tristeza pasajera en los primeros días es común, pero si se prolonga dos semanas o más con pérdida de placer necesita evaluación médica."
+        },
+        {
+          "t": "p",
+          "x": "Entre sus signos: llanto sin causa, insomnio, pérdida de apetito, sentimiento de culpa y miedo a dañar al niño o a sí misma."
+        },
+        {
+          "t": "p",
+          "x": "Estos síntomas no son debilidad de fe ni falta de gratitud, sino enfermedad que necesita tratamiento como cualquier enfermedad física."
+        },
+        {
+          "t": "p",
+          "x": "La madre cuenta a su esposo, su madre o una amiga de confianza lo que siente: ocultarlo multiplica el peso."
+        },
+        {
+          "t": "p",
+          "x": "Pide cita con la médica o el especialista en salud mental sin vergüenza: el tratamiento psicológico y farmacológico es lícito cuando hace falta."
+        },
+        {
+          "t": "p",
+          "x": "El esposo ayuda de noche y de día y participa en el cuidado del niño: la responsabilidad no es solo de la madre."
+        },
+        {
+          "t": "p",
+          "x": "La madre duerme lo que puede y pide a la familia ayuda con la comida y la casa."
+        },
+        {
+          "t": "p",
+          "x": "No se queda sola mucho tiempo: el aislamiento alimenta los pensamientos oscuros y la buena compañía alivia."
+        },
+        {
+          "t": "p",
+          "x": "Si le vienen pensamientos de dañarse a sí misma o a su hijo, avisa de inmediato a quienes la rodean y pide ayuda urgente: su seguridad y la del niño son lo primero."
+        },
+        {
+          "t": "p",
+          "x": "Reduce las expectativas perfectas: la casa no tiene que ser ideal y al niño le basta su amor y su cuidado."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que hay recompensa en la paciencia y que pedir ayuda es parte de la confianza en Alá, no su contrario."
+        },
+        {
+          "t": "p",
+          "x": "La familia necesita conocer las señales de peligro: el cambio súbito en la madre no es carácter ni capricho."
+        },
+        {
+          "t": "p",
+          "x": "Si la madre rechaza comer, dormir o cuidar al niño, es una llamada de auxilio, no un castigo."
+        },
+        {
+          "t": "p",
+          "x": "El esposo le pregunta con sinceridad: «¿cómo estás de verdad?», y escucha sin prisa ni juicio."
+        },
+        {
+          "t": "p",
+          "x": "La familia reduce las visitas pesadas en las primeras semanas: la visitante excesiva a veces aumenta la carga."
+        },
+        {
+          "t": "p",
+          "x": "Se ayuda a la madre en cocina y limpieza sin que lo pida: adelantarse es más ligero que pedir."
+        },
+        {
+          "t": "p",
+          "x": "Se la anima a salir un poco al aire libre: la luz y el aire mejoran el ánimo."
+        },
+        {
+          "t": "p",
+          "x": "Si necesita medicación, cumple la dosis y la duración y no la suspende a la primera mejora."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que el tratamiento psicológico no es defecto en una sociedad que conoce la medicina: es como tratar la tensión o la diabetes."
+        },
+        {
+          "t": "p",
+          "x": "La madre acepta que los primeros días pueden ser difíciles y que no está sola en ese sentimiento."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta a la médica por lactancia y medicación juntas: algunos fármacos requieren ajuste con la lactancia."
+        },
+        {
+          "t": "p",
+          "x": "Si tiene pensamientos dolorosos repetidos, los escribe y los comunica a un especialista: escribir revela lo que asusta."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que pedir ayuda es valentía, y que su paciencia con súplica y tratamiento es camino de sanación."
+        },
+        {
+          "t": "p",
+          "x": "La madre sabe que el embarazo y el parto consumen cuerpo y alma, y no se culpa por el cansancio."
+        },
+        {
+          "t": "p",
+          "x": "Pide a su esposo participar en la noche, aunque sea una vez: el sueño continuo devuelve el equilibrio."
+        },
+        {
+          "t": "p",
+          "x": "Evita compararse con madres que siempre parecen felices: lo publicado no es la verdad completa."
+        },
+        {
+          "t": "p",
+          "x": "Asiste a las citas de seguimiento del puerperio y describe lo que siente con sinceridad, sin adornos."
+        },
+        {
+          "t": "p",
+          "x": "Si siente que no puede cuidar al niño, pide que alguien se quede con ella: pedir ayuda es responsabilidad."
+        },
+        {
+          "t": "p",
+          "x": "Su madre o su hermana la ayudan con la cocina una semana: la ayuda práctica reduce la ansiedad."
+        },
+        {
+          "t": "p",
+          "x": "Reduce las visitas y llamadas molestas en el primer mes: el descanso es un derecho."
+        },
+        {
+          "t": "p",
+          "x": "Si necesita tratamiento psicológico, lo continúa hasta mejorar y no lo suspende sin consulta."
+        },
+        {
+          "t": "p",
+          "x": "Sabe que su tristeza no disminuye su recompensa y que Alá conoce su debilidad."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que el niño necesita una madre cuidada: cuidarla a ella es cuidarlo a él."
+        },
+        {
+          "t": "p",
+          "x": "Habla con una mujer que pasó por una experiencia similar: la experiencia anima más que el consejo."
+        },
+        {
+          "t": "p",
+          "x": "Suplica la curación y la salud, y agradece a Alá en toda situación."
+        },
+        {
+          "t": "p",
+          "x": "Sabe que la depresión posparto afecta a muchas mujeres y no cree que esté sola en ese sentimiento."
+        },
+        {
+          "t": "p",
+          "x": "Pide a su esposo que aligere las visitas y las palabras duras en el primer mes."
+        },
+        {
+          "t": "p",
+          "x": "Come con regularidad aunque no tenga apetito: la comida poca y equilibrada ayuda a resistir."
+        },
+        {
+          "t": "p",
+          "x": "Sale un poco al sol: la luz natural mejora el ánimo y ordena el sueño."
+        },
+        {
+          "t": "p",
+          "x": "Escribe lo que siente en un cuaderno: puede revelar el patrón que necesita tratamiento."
+        },
+        {
+          "t": "p",
+          "x": "Si mejora, sabe que la dureza pasa, y anima a otras madres."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que Alá no carga a un alma por encima de su capacidad, y que la confianza con el uso de los medios es descanso."
+        },
+        {
+          "t": "p",
+          "x": "Pide a su médica que le pregunte por su ánimo en la cita del puerperio: la pregunta es el inicio del tratamiento."
+        },
+        {
+          "t": "p",
+          "x": "Acepta que la lactancia puede ser difícil al principio y consulta a la especialista."
+        },
+        {
+          "t": "p",
+          "x": "Evita las noticias tristes en el primer mes: el alma necesita calma."
+        },
+        {
+          "t": "p",
+          "x": "Hace una lista de cosas pequeñas que la alegran y hace una cada día."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que no está sola y que Alá escucha su súplica."
+        },
+        {
+          "t": "p",
+          "x": "Agradece a su esposo cada ayuda: la gratitud aumenta la cooperación."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta a la médica la diferencia entre tristeza puerperal y depresión: el diagnóstico alivia."
+        },
+        {
+          "t": "p",
+          "x": "Pide a su amiga que la llame cada dos días: la cercanía corta la soledad."
+        },
+        {
+          "t": "p",
+          "x": "Evita culparse por llorar: las lágrimas desahogan, no son debilidad."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que cuidar a su hijo empieza por cuidarse a sí misma."
+        },
+        {
+          "t": "p",
+          "x": "Pide a su esposo que la tranquilice cada día con una palabra: la palabra amable es medicina."
+        },
+        {
+          "t": "p",
+          "x": "Sabe que la curación necesita tiempo y no apresura el resultado."
+        },
+        {
+          "t": "p",
+          "x": "Agradece a cada persona que la ayudó: la gratitud atrae la ayuda."
+        },
+        {
+          "t": "p",
+          "x": "Evita el aislamiento largo: la buena compañía lleva la mitad del peso."
+        },
+        {
+          "t": "p",
+          "x": "Pide a Alá la salud: Él es quien cura y tiene misericordia."
+        },
+        {
+          "t": "p",
+          "x": "Acepta la ayuda de otros sin vergüenza: pedir apoyo no reduce su valor."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la recompensa va con la dificultad y que tras la estrechez viene la facilidad."
+        },
+        {
+          "t": "p",
+          "x": "Confía en que Alá está con los pacientes y escucha la súplica del afligido."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la misericordia de Alá está más cerca de ella que cualquier estrechez."
+        },
+        {
+          "t": "p",
+          "x": "Suplica a Alá que la repare y la cure: la súplica con el uso de los medios es descanso del corazón."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "اكتئاب ما بعد الولادة مرض حقيقي لا ضعف إيمان. تخبر الأم من تثق به، وتطلب الطبيب والمختص، ويعينها الزوج والأهل، وتنام وتتجنب العزلة، وتطلب مساعدة عاجلة عند الأفكار المؤذية."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La depresión posparto es una enfermedad real, no debilidad de fe. La madre informa a quien confía, pide médico y especialista, y su esposo y familia la apoyan; duerme, evita el aislamiento y pide ayuda urgente ante pensamientos dañinos."
+        }
+      ]
+    }
+  }
+}

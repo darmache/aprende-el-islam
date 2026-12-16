@@ -1,0 +1,577 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0109",
+  "windowId": "women",
+  "number": 109,
+  "status": "published",
+  "titles": {
+    "ar": "العفة وغض البصر في حياة المرأة",
+    "es": "La castidad y bajar la mirada en la vida de la mujer"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس العفة وغض البصر، فالعفة ليست قيدًا على المرأة بل حماية لقلبها وكرامتها، وغض البصر عبادة قلبية قبل أن تكون حركة عين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata la castidad y bajar la mirada: la castidad no es una cadena para la mujer, sino protección de su corazón y su dignidad, y bajar la mirada es adoración del corazón antes que movimiento del ojo."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ هُمْ لِفُرُوجِهِمْ حَٰفِظُونَ",
+          "ref": "المؤمنون: 5"
+        },
+        {
+          "t": "p",
+          "x": "العفة حفظ للنفس عن الحرام، وهي خلق يخص الرجال والنساء، وليست وصمة تُلصق بالمرأة وحدها."
+        },
+        {
+          "t": "p",
+          "x": "وغض البصر لا يعني كراهية الجمال، بل صرف النظر عن ما لا يحل، فالعين باب القلب."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر المرأة من المحتوى الذي يعرض في الشاشات بلا اختيار، فما يدخل العين يبقى في الخيال."
+        },
+        {
+          "t": "p",
+          "x": "وتضبط متابعة الحسابات التي تهيج الغرائز أو تدعو إلى التبرج، فالإدمان على التصفح يضعف القلب."
+        },
+        {
+          "t": "p",
+          "x": "وتلبس ما يستر ويصف الجمال بلا إثارة، فاللباس المحتشم لا يمنع الأناقة."
+        },
+        {
+          "t": "p",
+          "x": "ولا تختلي بغير محرم، ولا تسافر بلا محرم، فالقواعد تحمي ولا تقيد بلا حكمة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أحبت، جعلت الحب في إطار الزواج، لا في علاقة سرية تُهدر الكرامة."
+        },
+        {
+          "t": "p",
+          "x": "ومن تأخر زواجها، صامت ودعت واشتغلت بما ينفع، فالصبر مع الطاعة يفتح أبوابًا."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الصداقات الإلكترونية التي تبدأ بكلام لطيف وتنتهي بابتزاز، فالغريب لا يُؤتمن."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم بناتها أن العفة قوة لا ضعف، وأن الستر كرامة لا تخلف."
+        },
+        {
+          "t": "p",
+          "x": "ولا تستهين بالنظرة الأولى، فالنظرة الثانية قد تجر إلى ما لا تحمد عقباه."
+        },
+        {
+          "t": "p",
+          "x": "وإذا وقعت في ذنب، لم تقنط، بل تابت واستغفرت، فباب التوبة مفتوح."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل الحياء خلقًا في الكلام والحركة، فالحياء لا يمنع الحق ولا يمنع العلم."
+        },
+        {
+          "t": "p",
+          "x": "والعفة تشمل اللسان والبصر والسمع، فمن حفظ جوارحه حفظ قلبه."
+        },
+        {
+          "t": "p",
+          "x": "وتضبط المرأة هاتفها: تحذف ما يهيج، وتغلق ما يفتن، وتضع وقتًا محددًا للتصفح."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الصور التي تنشرها، فبعضها يبقى سنوات ويُستعمل بلا إذنها."
+        },
+        {
+          "t": "p",
+          "x": "وتختار صديقات يعنّها على الخير، فالصحبة الصالحة تحفظ والعكس صحيح."
+        },
+        {
+          "t": "p",
+          "x": "وإذا وقعت في محادثة محرمة، قطعت الطريق فورًا بلا تبرير طويل، فالتبرير يفتح باب الشيطان."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أن الزواج ستر ورحمة، فتعين على تيسيره ولا تبالغ في الشروط."
+        },
+        {
+          "t": "p",
+          "x": "وإذا تأخر الزواج، ملأت وقتها بالعلم والعمل والعبادة، فلا تنتظر الفراغ ليفكر لها الشيطان."
+        },
+        {
+          "t": "p",
+          "x": "وتستر عورتها أمام من لا يحل، وتعلم أولادها حدود النظر واللمس."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الخلوة بالغريب ولو كان زميلًا في العمل، فالشيطان ثالثهما."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن العفة لا تنقص من أنوثتها، بل تزيدها وقارًا واحترامًا."
+        },
+        {
+          "t": "p",
+          "x": "وإذا ابتليت بنظرة، استغفرت وصرفت بصرها، فالتوبة تمحو الأثر."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل الدعاء سلاحها: اللهم اصرف عني الفتنة ما ظهر منها وما بطن."
+        },
+        {
+          "t": "p",
+          "x": "والعفة في النظر تشمل ما نراه في الأفلام والمسلسلات، فما لا يحل النظر إليه لا يحل مشاهدته."
+        },
+        {
+          "t": "p",
+          "x": "وتضع في هاتفها حاجزًا يمنع المواقع الضارة، وتطلب من زوجها أو أخيها المساعدة في الإعداد."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ عينها في الأماكن المزدحمة، فلا تتبع النظرات هنا وهناك."
+        },
+        {
+          "t": "p",
+          "x": "وتلبس ما يستر عند الخروج، وتعتدل في الزينة، فالجمال لا يحتاج إثارة."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الكلام اللين مع الغرباء، فاللين في القول قد يفتح بابًا لا يُغلق."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أن الاختلاط في العمل له ضوابط: كلام في الحاجة، بلا خلوة ولا ملامسة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا عرض عليها أحد علاقة محرمة، رفضت بحسم ولم تجامل، فالكرامة أغلى من المجاملة."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الصوم يخفف الشهوة، وأن الدعاء يثبت القلب عند الفتنة."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع بناتها على الحياء بلا عنف، فمن أحبت الستر التزمته."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من التصوير بلا إذن، فكشف الصور عورة وظلم."
+        },
+        {
+          "t": "p",
+          "x": "وإذا سمعت غيبة أو فحشًا، غيرت الموضوع أو انصرفت، فحفظ السمع من العفة."
+        },
+        {
+          "t": "p",
+          "x": "وتستغفر عند الزلة، فباب الله مفتوح للتائبين."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أن العفة في اللباس لا تعني القبح، فالمسلمة تعتني بنظافتها وترتيبها وريحها."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ حدودها في العمل: لا خلوة، ولا كلام في غير حاجة، ولا ملامسة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا سمعت كلمة فاحشة، لم تشارك فيها ولم تضحك، فالسكوت مشاركة."
+        },
+        {
+          "t": "p",
+          "x": "وتضبط متابعة المؤثرين الذين يزينون التبرج، فما تراه العين يضعف القلب."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم بناتها أن الستر عند الله قبل الناس، فلا تلبس للرضا فحسب."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو: اللهم استرني فوق الأرض وتحت الأرض ويوم العرض عليك."
+        },
+        {
+          "t": "p",
+          "x": "وتستعين بالصوم عند شدة الرغبة، فالصوم وقاية نبوية."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن من ترك شيئًا لله عوضه خيرًا، فالعفة باب من أبواب السعادة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ عينها عن الصور الفاضحة، ولو كانت في إعلان عابر."
+        },
+        {
+          "t": "p",
+          "x": "وتعتذر عن حضور مجلس فيه فحش، فالكرامة أولى من المجاملة."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أن الحياء في الكلام جزء من العفة، فلا تمزح بما يستحيا منه."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الله العفاف والقناعة، فمن سأل الله أعطاه."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع أخواتها على اللباس المحتشم بلطف، فالنصيحة بلا تعيير."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الستر في الدنيا سبب للستر في الآخرة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ عينها في الطريق، فلا تطيل النظر إلى ما لا يحل."
+        },
+        {
+          "t": "p",
+          "x": "وتلبس ما لا يصف ولا يشف، وتعتدل في الطيب أمام الأجانب."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن من ترك نظرة محرمة لله وجد حلاوة في قلبه."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو بالثبات على الطاعة، فالقلوب تتقلب."
+        },
+        {
+          "t": "p",
+          "x": "وتتعلم أن تغض بصرها عن محارم الآخرين في الشاشات، فالعفة عين أيضًا."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ سرها عن الغرباء، فلا يصل إليها من لا يُؤتمن."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل الحياء في المشي والكلام، فكل ذلك من العفة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ جوارحها في الخلوة، فالله يراقبها حيث لا يراها أحد."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو أن يجعل الله قلبها سليمًا، فالقلب السليم يرى الفتنة ولا ينجرف."
+        },
+        {
+          "t": "p",
+          "x": "وتستعين بالله على نفسها، فالنفس أمارة بالسوء إلا ما رحم الله."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن العفة سبب لطيب الحياة وبركة البيت."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل بينها وبين الحرام سدًّا من الذكر والصحبة الصالحة."
+        },
+        {
+          "t": "p",
+          "x": "وتستحي من الله في الخلوة كما تستحي من الناس في العلن."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الله يعلم السر وأخفى، فمن حفظ نفسه في الخلوة حفظه الله في العلن."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "y los que guardan su castidad,",
+          "ref": "Corán 23:5"
+        },
+        {
+          "t": "p",
+          "x": "La castidad es preservar el alma de lo ilícito, un carácter propio de hombres y mujeres, y no una marca que se atribuya solo a la mujer."
+        },
+        {
+          "t": "p",
+          "x": "Bajar la mirada no significa odiar la belleza, sino apartar la vista de lo que no es lícito: el ojo es la puerta del corazón."
+        },
+        {
+          "t": "p",
+          "x": "La mujer se cuida del contenido que aparece en las pantallas sin elección: lo que entra por el ojo permanece en la imaginación."
+        },
+        {
+          "t": "p",
+          "x": "Controla el seguimiento de cuentas que excitan los instintos o llaman al exhibicionismo: la adicción a desplazar la pantalla debilita el corazón."
+        },
+        {
+          "t": "p",
+          "x": "Viste lo que cubre y muestra la belleza sin provocación: la ropa recatada no impide la elegancia."
+        },
+        {
+          "t": "p",
+          "x": "No se queda a solas con quien no es pariente cercano ni viaja sin acompañante legal: las normas protegen y no limitan sin sabiduría."
+        },
+        {
+          "t": "p",
+          "x": "Si ama, sitúa el amor en el marco del matrimonio, no en una relación secreta que derrocha la dignidad."
+        },
+        {
+          "t": "p",
+          "x": "Quien se retrasa en casarse ayuna, suplica y se ocupa de lo útil: la paciencia con obediencia abre puertas."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de amistades electrónicas que empiezan con palabras dulces y acaban en extorsión: el extraño no es de fiar."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijas que la castidad es fuerza, no debilidad, y que el recato es dignidad, no atraso."
+        },
+        {
+          "t": "p",
+          "x": "No menosprecia la primera mirada: la segunda puede arrastrar a lo que no tiene buen final."
+        },
+        {
+          "t": "p",
+          "x": "Si cae en un pecado, no desespera: se arrepiente y pide perdón, pues la puerta del arrepentimiento está abierta."
+        },
+        {
+          "t": "p",
+          "x": "Hace del pudor un carácter en la palabra y el movimiento: el pudor no impide el derecho ni el conocimiento."
+        },
+        {
+          "t": "p",
+          "x": "La castidad incluye lengua, vista y oído: quien guarda sus miembros guarda su corazón."
+        },
+        {
+          "t": "p",
+          "x": "La mujer controla su teléfono: borra lo que excita, cierra lo que tienta y fija un tiempo concreto para navegar."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de las fotos que publica: algunas permanecen años y se usan sin su permiso."
+        },
+        {
+          "t": "p",
+          "x": "Elige amigas que la ayuden al bien: la buena compañía protege, y lo contrario también."
+        },
+        {
+          "t": "p",
+          "x": "Si cae en una conversación ilícita, corta el camino de inmediato sin largas justificaciones: justificar abre la puerta del demonio."
+        },
+        {
+          "t": "p",
+          "x": "Aprende que el matrimonio es protección y misericordia: facilita su camino y no exagera en condiciones."
+        },
+        {
+          "t": "p",
+          "x": "Si el matrimonio se retrasa, llena su tiempo de conocimiento, trabajo y adoración, y no espera el vacío para que el demonio le aconseje."
+        },
+        {
+          "t": "p",
+          "x": "Cubre su cuerpo ante quien no es lícito y enseña a sus hijos los límites de la mirada y el tacto."
+        },
+        {
+          "t": "p",
+          "x": "Evita quedarse a solas con un extraño aunque sea compañero de trabajo: el demonio es el tercero."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la castidad no reduce su feminidad, sino que aumenta su dignidad y respeto."
+        },
+        {
+          "t": "p",
+          "x": "Si se ve sorprendida por una mirada, pide perdón y aparta la vista: el arrepentimiento borra el efecto."
+        },
+        {
+          "t": "p",
+          "x": "Hace de la súplica su arma: «Oh Alá, aparta de mí la tentación, lo que aparece y lo que se oculta»."
+        },
+        {
+          "t": "p",
+          "x": "La castidad en la mirada incluye lo que vemos en películas y series: lo que no es lícito mirar no es lícito ver."
+        },
+        {
+          "t": "p",
+          "x": "Pone en su teléfono un filtro que bloquea sitios dañinos y pide a su esposo o hermano ayuda para configurarlo."
+        },
+        {
+          "t": "p",
+          "x": "Guarda su mirada en los lugares concurridos y no sigue las miradas de aquí y allá."
+        },
+        {
+          "t": "p",
+          "x": "Viste lo que cubre al salir y modera el adorno: la belleza no necesita provocación."
+        },
+        {
+          "t": "p",
+          "x": "Evita la palabra dulce con extraños: la suavidad en el decir puede abrir una puerta que no se cierra."
+        },
+        {
+          "t": "p",
+          "x": "Aprende que la mezcla en el trabajo tiene normas: hablar en la necesidad, sin quedarse a solas ni tocar."
+        },
+        {
+          "t": "p",
+          "x": "Si alguien le propone una relación ilícita, rechaza con firmeza sin complacer: la dignidad vale más que la cortesía."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que el ayuno reduce el deseo y que la súplica afirma el corazón ante la tentación."
+        },
+        {
+          "t": "p",
+          "x": "Anima a sus hijas al pudor sin violencia: quien ama el recato lo mantiene."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de ser fotografiada sin permiso: revelar fotos es desnudez e injusticia."
+        },
+        {
+          "t": "p",
+          "x": "Si oye murmuración u obscenidad, cambia de tema o se retira: guardar el oído es parte de la castidad."
+        },
+        {
+          "t": "p",
+          "x": "Pide perdón cuando tropieza: la puerta de Alá está abierta a los arrepentidos."
+        },
+        {
+          "t": "p",
+          "x": "Aprende que la castidad en el vestir no significa fealdad: la musulmana cuida su limpieza, su orden y su perfume."
+        },
+        {
+          "t": "p",
+          "x": "Guarda sus límites en el trabajo: sin quedarse a solas, sin hablar sin necesidad y sin tocar."
+        },
+        {
+          "t": "p",
+          "x": "Si oye una palabra obscena, no participa ni se ríe: callar es participar."
+        },
+        {
+          "t": "p",
+          "x": "Controla el seguimiento de influencers que embellecen el exhibicionismo: lo que ve el ojo debilita el corazón."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijas que el recato es ante Alá antes que ante la gente, y no viste solo por aprobación."
+        },
+        {
+          "t": "p",
+          "x": "Suplica: «Oh Alá, cúbreme sobre la tierra, bajo la tierra y el día de la presentación ante Ti»."
+        },
+        {
+          "t": "p",
+          "x": "Se ayuda del ayuno cuando el deseo se intensifica: el ayuno es prevención profética."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que quien deja algo por Alá, Él le compensa con algo mejor: la castidad es una puerta de felicidad."
+        },
+        {
+          "t": "p",
+          "x": "Guarda su mirada de las imágenes obscenas, aunque sea en un anuncio pasajero."
+        },
+        {
+          "t": "p",
+          "x": "Se excusa de asistir a una reunión con obscenidad: la dignidad vale más que la cortesía."
+        },
+        {
+          "t": "p",
+          "x": "Aprende que el pudor en la palabra es parte de la castidad, y no bromea con lo que da vergüenza."
+        },
+        {
+          "t": "p",
+          "x": "Pide a Alá la castidad y el contentamiento: quien pide a Alá, Él le da."
+        },
+        {
+          "t": "p",
+          "x": "Anima a sus hermanas al vestir recatado con suavidad: el consejo sin reproche."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que el recato en este mundo es causa de protección en el otro."
+        },
+        {
+          "t": "p",
+          "x": "Guarda su mirada en el camino y no alarga la vista hacia lo que no es lícito."
+        },
+        {
+          "t": "p",
+          "x": "Viste lo que no transparenta ni marca, y modera el perfume ante extraños."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que quien deja una mirada ilícita por Alá encuentra dulzura en su corazón."
+        },
+        {
+          "t": "p",
+          "x": "Suplica la firmeza en la obediencia: los corazones cambian."
+        },
+        {
+          "t": "p",
+          "x": "Aprende a bajar la mirada de lo prohibido de otros en las pantallas: la castidad también es del ojo."
+        },
+        {
+          "t": "p",
+          "x": "Guarda su secreto de los extraños: no llega a ella quien no es de confianza."
+        },
+        {
+          "t": "p",
+          "x": "Hace del pudor un rasgo en el caminar y el hablar: todo ello es parte de la castidad."
+        },
+        {
+          "t": "p",
+          "x": "Guarda sus miembros en la soledad: Alá la observa donde nadie la ve."
+        },
+        {
+          "t": "p",
+          "x": "Suplica que Alá haga su corazón sano: el corazón sano ve la tentación y no se arrastra."
+        },
+        {
+          "t": "p",
+          "x": "Se apoya en Alá frente a sí misma: el alma incita al mal salvo a quien Alá tiene misericordia."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la castidad es causa de vida buena y bendición del hogar."
+        },
+        {
+          "t": "p",
+          "x": "Pone entre ella y lo ilícito un muro de recuerdo de Alá y buena compañía."
+        },
+        {
+          "t": "p",
+          "x": "Se avergüenza ante Alá en privado como se avergüenza de la gente en público."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que Alá conoce lo secreto y lo más oculto: quien guarda su alma en privado, Alá lo guarda en público."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "العفة حماية للقلب والكرامة، وهي للرجال والنساء. تغض المرأة بصرها عن المحرمات، وتضبط شاشتها، وتلتزم الستر والحدود، وتجعل الحب في إطار الزواج، وتتوب إن زلت."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La castidad protege el corazón y la dignidad, y es para hombres y mujeres. La mujer baja la mirada de lo ilícito, controla su pantalla, respeta el recato y los límites, sitúa el amor en el matrimonio y se arrepiente si tropieza."
+        }
+      ]
+    }
+  }
+}
