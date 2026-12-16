@@ -1,6 +1,1087 @@
 {
   "schemaVersion": 1,
   "windowId": "aqeedah",
-  "count": 0,
-  "lessons": []
+  "count": 120,
+  "lessons": [
+    {
+      "id": "aqeedah-0001",
+      "number": 1,
+      "status": "published",
+      "titles": {
+        "ar": "تعريف العقيدة الإسلامية وأهميتها",
+        "es": "Definición e importancia de la creencia islámica"
+      }
+    },
+    {
+      "id": "aqeedah-0002",
+      "number": 2,
+      "status": "published",
+      "titles": {
+        "ar": "مصادر العقيدة الإسلامية",
+        "es": "Las fuentes de la creencia islámica"
+      }
+    },
+    {
+      "id": "aqeedah-0003",
+      "number": 3,
+      "status": "published",
+      "titles": {
+        "ar": "أركان الإيمان الستة",
+        "es": "Los seis pilares de la fe"
+      }
+    },
+    {
+      "id": "aqeedah-0004",
+      "number": 4,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان بالله: معناه ومقتضاه",
+        "es": "La fe en Alá: significado y exigencia"
+      }
+    },
+    {
+      "id": "aqeedah-0005",
+      "number": 5,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان بالله: أدلته وثمراته",
+        "es": "La fe en Alá: pruebas y frutos"
+      }
+    },
+    {
+      "id": "aqeedah-0006",
+      "number": 6,
+      "status": "published",
+      "titles": {
+        "ar": "الفطرة والتوحيد",
+        "es": "La naturaleza innata y el monoteísmo"
+      }
+    },
+    {
+      "id": "aqeedah-0007",
+      "number": 7,
+      "status": "published",
+      "titles": {
+        "ar": "أنواع التوحيد: الربوبية والألوهية والأسماء والصفات",
+        "es": "Tipos de monoteísmo: señorío, divinidad y nombres y atributos"
+      }
+    },
+    {
+      "id": "aqeedah-0008",
+      "number": 8,
+      "status": "published",
+      "titles": {
+        "ar": "الشرك: تعريفه وأنواعه",
+        "es": "El politeísmo: definición y tipos"
+      }
+    },
+    {
+      "id": "aqeedah-0009",
+      "number": 9,
+      "status": "published",
+      "titles": {
+        "ar": "الكفر: تعريفه وأقسامه",
+        "es": "La incredulidad: definición y tipos"
+      }
+    },
+    {
+      "id": "aqeedah-0010",
+      "number": 10,
+      "status": "published",
+      "titles": {
+        "ar": "البدعة في الدين وخطرها",
+        "es": "La innovación en la religión y su peligro"
+      }
+    },
+    {
+      "id": "aqeedah-0011",
+      "number": 11,
+      "status": "published",
+      "titles": {
+        "ar": "توحيد الربوبية: الله الخالق المالك المدبر",
+        "es": "El señorío de Alá: Creador, Dueño y Gobernador"
+      }
+    },
+    {
+      "id": "aqeedah-0012",
+      "number": 12,
+      "status": "published",
+      "titles": {
+        "ar": "الخلق والرزق والتدبير",
+        "es": "La creación, el sustento y el gobierno"
+      }
+    },
+    {
+      "id": "aqeedah-0013",
+      "number": 13,
+      "status": "published",
+      "titles": {
+        "ar": "توحيد الألوهية: العبادة لله وحده",
+        "es": "La divinidad: adoración solo a Alá"
+      }
+    },
+    {
+      "id": "aqeedah-0014",
+      "number": 14,
+      "status": "published",
+      "titles": {
+        "ar": "الدعاء عبادة",
+        "es": "La súplica es adoración"
+      }
+    },
+    {
+      "id": "aqeedah-0015",
+      "number": 15,
+      "status": "published",
+      "titles": {
+        "ar": "الخوف والرجاء والمحبة",
+        "es": "El temor, la esperanza y el amor"
+      }
+    },
+    {
+      "id": "aqeedah-0016",
+      "number": 16,
+      "status": "published",
+      "titles": {
+        "ar": "التوكل على الله",
+        "es": "La confianza en Alá"
+      }
+    },
+    {
+      "id": "aqeedah-0017",
+      "number": 17,
+      "status": "published",
+      "titles": {
+        "ar": "الإخلاص والرياء",
+        "es": "La sinceridad y la ostentación"
+      }
+    },
+    {
+      "id": "aqeedah-0018",
+      "number": 18,
+      "status": "published",
+      "titles": {
+        "ar": "الاستعانة والاستعاذة بالله",
+        "es": "Buscar ayuda y refugio en Alá"
+      }
+    },
+    {
+      "id": "aqeedah-0019",
+      "number": 19,
+      "status": "published",
+      "titles": {
+        "ar": "الطاعة والتحاكم إلى شرع الله",
+        "es": "La obediencia y el juicio según la ley de Alá"
+      }
+    },
+    {
+      "id": "aqeedah-0020",
+      "number": 20,
+      "status": "published",
+      "titles": {
+        "ar": "محبة الله ورسوله",
+        "es": "El amor a Alá y a su Mensajero"
+      }
+    },
+    {
+      "id": "aqeedah-0021",
+      "number": 21,
+      "status": "published",
+      "titles": {
+        "ar": "منهج أهل السنة في أسماء الله وصفاته",
+        "es": "El método de la gente de la Sunna sobre los nombres y atributos de Alá"
+      }
+    },
+    {
+      "id": "aqeedah-0022",
+      "number": 22,
+      "status": "published",
+      "titles": {
+        "ar": "ليس كمثله شيء",
+        "es": "No hay nada como Él"
+      }
+    },
+    {
+      "id": "aqeedah-0023",
+      "number": 23,
+      "status": "published",
+      "titles": {
+        "ar": "أسماء الله الحسنى",
+        "es": "Los nombres más bellos de Alá"
+      }
+    },
+    {
+      "id": "aqeedah-0024",
+      "number": 24,
+      "status": "published",
+      "titles": {
+        "ar": "صفة العلم",
+        "es": "El atributo del conocimiento"
+      }
+    },
+    {
+      "id": "aqeedah-0025",
+      "number": 25,
+      "status": "published",
+      "titles": {
+        "ar": "صفة القدرة والإرادة",
+        "es": "Los atributos de poder y voluntad"
+      }
+    },
+    {
+      "id": "aqeedah-0026",
+      "number": 26,
+      "status": "published",
+      "titles": {
+        "ar": "صفة الحياة والسمع والبصر",
+        "es": "Los atributos de vida, oído y vista"
+      }
+    },
+    {
+      "id": "aqeedah-0027",
+      "number": 27,
+      "status": "published",
+      "titles": {
+        "ar": "صفة الكلام",
+        "es": "El atributo de la palabra"
+      }
+    },
+    {
+      "id": "aqeedah-0028",
+      "number": 28,
+      "status": "published",
+      "titles": {
+        "ar": "العلو والاستواء على العرش",
+        "es": "La elevación y el establecimiento sobre el trono"
+      }
+    },
+    {
+      "id": "aqeedah-0029",
+      "number": 29,
+      "status": "published",
+      "titles": {
+        "ar": "صفة الرحمة والمغفرة",
+        "es": "Los atributos de misericordia y perdón"
+      }
+    },
+    {
+      "id": "aqeedah-0030",
+      "number": 30,
+      "status": "published",
+      "titles": {
+        "ar": "صفة العدل والحكمة",
+        "es": "Los atributos de justicia y sabiduría"
+      }
+    },
+    {
+      "id": "aqeedah-0031",
+      "number": 31,
+      "status": "published",
+      "titles": {
+        "ar": "الرحمن الرحيم",
+        "es": "El Compasivo, el Misericordioso"
+      }
+    },
+    {
+      "id": "aqeedah-0032",
+      "number": 32,
+      "status": "published",
+      "titles": {
+        "ar": "الملك القدوس السلام",
+        "es": "El Rey, el Santo, la Paz"
+      }
+    },
+    {
+      "id": "aqeedah-0033",
+      "number": 33,
+      "status": "published",
+      "titles": {
+        "ar": "الغفور الودود",
+        "es": "El Perdonador, el Amoroso"
+      }
+    },
+    {
+      "id": "aqeedah-0034",
+      "number": 34,
+      "status": "published",
+      "titles": {
+        "ar": "اللطيف الخبير",
+        "es": "El Bondadoso, el Conocedor"
+      }
+    },
+    {
+      "id": "aqeedah-0035",
+      "number": 35,
+      "status": "published",
+      "titles": {
+        "ar": "الحي القيوم",
+        "es": "El Vivo, el que se mantiene"
+      }
+    },
+    {
+      "id": "aqeedah-0036",
+      "number": 36,
+      "status": "published",
+      "titles": {
+        "ar": "الأول والآخر والظاهر والباطن",
+        "es": "El Primero, el Último, el Manifiesto, el Oculto"
+      }
+    },
+    {
+      "id": "aqeedah-0037",
+      "number": 37,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان بالملائكة",
+        "es": "La fe en los ángeles"
+      }
+    },
+    {
+      "id": "aqeedah-0038",
+      "number": 38,
+      "status": "published",
+      "titles": {
+        "ar": "خلق الملائكة وصفاتهم",
+        "es": "La creación y cualidades de los ángeles"
+      }
+    },
+    {
+      "id": "aqeedah-0039",
+      "number": 39,
+      "status": "published",
+      "titles": {
+        "ar": "أعمال الملائكة",
+        "es": "Las funciones de los ángeles"
+      }
+    },
+    {
+      "id": "aqeedah-0040",
+      "number": 40,
+      "status": "published",
+      "titles": {
+        "ar": "جبريل والروح الأمين",
+        "es": "Gabriel y el Espíritu fiel"
+      }
+    },
+    {
+      "id": "aqeedah-0041",
+      "number": 41,
+      "status": "published",
+      "titles": {
+        "ar": "ميكائيل وإسرافيل وملك الموت",
+        "es": "Miguel, Israfil y el ángel de la muerte"
+      }
+    },
+    {
+      "id": "aqeedah-0042",
+      "number": 42,
+      "status": "published",
+      "titles": {
+        "ar": "الحفظة الكرام الكاتبون",
+        "es": "Los custodios nobles que escriben"
+      }
+    },
+    {
+      "id": "aqeedah-0043",
+      "number": 43,
+      "status": "published",
+      "titles": {
+        "ar": "منكر ونكير وسؤال القبر",
+        "es": "Munkar y Nakir y el interrogatorio de la tumba"
+      }
+    },
+    {
+      "id": "aqeedah-0044",
+      "number": 44,
+      "status": "published",
+      "titles": {
+        "ar": "حملة العرش وخزنة الجنة والنار",
+        "es": "Los portadores del trono y los guardianes del Paraíso y del Fuego"
+      }
+    },
+    {
+      "id": "aqeedah-0045",
+      "number": 45,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان بالكتب السماوية",
+        "es": "La fe en los libros revelados"
+      }
+    },
+    {
+      "id": "aqeedah-0046",
+      "number": 46,
+      "status": "published",
+      "titles": {
+        "ar": "القرآن الكريم كلام الله",
+        "es": "El Corán, palabra de Alá"
+      }
+    },
+    {
+      "id": "aqeedah-0047",
+      "number": 47,
+      "status": "published",
+      "titles": {
+        "ar": "التوراة والإنجيل والزبور",
+        "es": "La Torá, el Evangelio y los Salmos"
+      }
+    },
+    {
+      "id": "aqeedah-0048",
+      "number": 48,
+      "status": "published",
+      "titles": {
+        "ar": "تحريف الكتب السابقة ونسيانها",
+        "es": "La alteración y el olvido de los libros anteriores"
+      }
+    },
+    {
+      "id": "aqeedah-0049",
+      "number": 49,
+      "status": "published",
+      "titles": {
+        "ar": "آداب تلاوة القرآن",
+        "es": "Etiqueta de la recitación del Corán"
+      }
+    },
+    {
+      "id": "aqeedah-0050",
+      "number": 50,
+      "status": "published",
+      "titles": {
+        "ar": "مكانة السنة النبوية",
+        "es": "El lugar de la Sunna profética"
+      }
+    },
+    {
+      "id": "aqeedah-0051",
+      "number": 51,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان بالرسل",
+        "es": "La fe en los mensajeros"
+      }
+    },
+    {
+      "id": "aqeedah-0052",
+      "number": 52,
+      "status": "published",
+      "titles": {
+        "ar": "الفرق بين النبي والرسول",
+        "es": "Diferencia entre profeta y mensajero"
+      }
+    },
+    {
+      "id": "aqeedah-0053",
+      "number": 53,
+      "status": "published",
+      "titles": {
+        "ar": "عصمة الأنبياء",
+        "es": "La infalibilidad de los profetas"
+      }
+    },
+    {
+      "id": "aqeedah-0054",
+      "number": 54,
+      "status": "published",
+      "titles": {
+        "ar": "تبليغ الأنبياء ونصحهم لأممهم",
+        "es": "La transmisión de los profetas y su consejo a sus pueblos"
+      }
+    },
+    {
+      "id": "aqeedah-0055",
+      "number": 55,
+      "status": "published",
+      "titles": {
+        "ar": "وحدة دعوة الأنبياء",
+        "es": "La unidad de la llamada de los profetas"
+      }
+    },
+    {
+      "id": "aqeedah-0056",
+      "number": 56,
+      "status": "published",
+      "titles": {
+        "ar": "أولو العزم من الرسل",
+        "es": "Los mensajeros de firme voluntad"
+      }
+    },
+    {
+      "id": "aqeedah-0057",
+      "number": 57,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان بمن سمي من الرسل",
+        "es": "La fe en los mensajeros nombrados"
+      }
+    },
+    {
+      "id": "aqeedah-0058",
+      "number": 58,
+      "status": "published",
+      "titles": {
+        "ar": "عدم التفريق بين الرسل",
+        "es": "No distinguir entre los mensajeros"
+      }
+    },
+    {
+      "id": "aqeedah-0059",
+      "number": 59,
+      "status": "published",
+      "titles": {
+        "ar": "الأنبياء بشر لا يُعبدون",
+        "es": "Los profetas son humanos y no se adoran"
+      }
+    },
+    {
+      "id": "aqeedah-0060",
+      "number": 60,
+      "status": "published",
+      "titles": {
+        "ar": "معجزات الأنبياء",
+        "es": "Los milagros de los profetas"
+      }
+    },
+    {
+      "id": "aqeedah-0061",
+      "number": 61,
+      "status": "published",
+      "titles": {
+        "ar": "محمد ﷺ خاتم النبيين",
+        "es": "Muhammad ﷺ, sello de los profetas"
+      }
+    },
+    {
+      "id": "aqeedah-0062",
+      "number": 62,
+      "status": "published",
+      "titles": {
+        "ar": "عالمية الرسالة المحمدية",
+        "es": "La universalidad del mensaje de Muhammad"
+      }
+    },
+    {
+      "id": "aqeedah-0063",
+      "number": 63,
+      "status": "published",
+      "titles": {
+        "ar": "نسب النبي ﷺ ونشأته",
+        "es": "El linaje y la infancia del Profeta"
+      }
+    },
+    {
+      "id": "aqeedah-0064",
+      "number": 64,
+      "status": "published",
+      "titles": {
+        "ar": "بعثة النبي ﷺ ومراحل الدعوة",
+        "es": "La misión del Profeta y las etapas de la llamada"
+      }
+    },
+    {
+      "id": "aqeedah-0065",
+      "number": 65,
+      "status": "published",
+      "titles": {
+        "ar": "الهجرة النبوية",
+        "es": "La emigración del Profeta"
+      }
+    },
+    {
+      "id": "aqeedah-0066",
+      "number": 66,
+      "status": "published",
+      "titles": {
+        "ar": "غزوات النبي ﷺ",
+        "es": "Las expediciones militares del Profeta"
+      }
+    },
+    {
+      "id": "aqeedah-0067",
+      "number": 67,
+      "status": "published",
+      "titles": {
+        "ar": "فتح مكة وحجة الوداع",
+        "es": "La conquista de La Meca y la peregrinación de despedida"
+      }
+    },
+    {
+      "id": "aqeedah-0068",
+      "number": 68,
+      "status": "published",
+      "titles": {
+        "ar": "وفاة النبي ﷺ",
+        "es": "La muerte del Profeta"
+      }
+    },
+    {
+      "id": "aqeedah-0069",
+      "number": 69,
+      "status": "published",
+      "titles": {
+        "ar": "خصائص النبي ﷺ",
+        "es": "Las cualidades propias del Profeta"
+      }
+    },
+    {
+      "id": "aqeedah-0070",
+      "number": 70,
+      "status": "published",
+      "titles": {
+        "ar": "حقوق النبي ﷺ على أمته",
+        "es": "Los derechos del Profeta sobre su comunidad"
+      }
+    },
+    {
+      "id": "aqeedah-0071",
+      "number": 71,
+      "status": "published",
+      "titles": {
+        "ar": "الإسراء والمعراج",
+        "es": "El viaje nocturno y la ascensión"
+      }
+    },
+    {
+      "id": "aqeedah-0072",
+      "number": 72,
+      "status": "published",
+      "titles": {
+        "ar": "الصلاة على النبي ﷺ",
+        "es": "La bendición sobre el Profeta"
+      }
+    },
+    {
+      "id": "aqeedah-0073",
+      "number": 73,
+      "status": "published",
+      "titles": {
+        "ar": "اتباع السنة وترك البدع",
+        "es": "Seguir la Sunna y dejar las innovaciones"
+      }
+    },
+    {
+      "id": "aqeedah-0074",
+      "number": 74,
+      "status": "published",
+      "titles": {
+        "ar": "محبة آل البيت",
+        "es": "El amor a la familia del Profeta"
+      }
+    },
+    {
+      "id": "aqeedah-0075",
+      "number": 75,
+      "status": "published",
+      "titles": {
+        "ar": "محبة الصحابة والترضي عنهم",
+        "es": "El amor a los compañeros y la satisfacción con ellos"
+      }
+    },
+    {
+      "id": "aqeedah-0076",
+      "number": 76,
+      "status": "published",
+      "titles": {
+        "ar": "الخلفاء الراشدون",
+        "es": "Los califas bien guiados"
+      }
+    },
+    {
+      "id": "aqeedah-0077",
+      "number": 77,
+      "status": "published",
+      "titles": {
+        "ar": "العشرة المبشرون بالجنة",
+        "es": "Los diez anunciados con el Paraíso"
+      }
+    },
+    {
+      "id": "aqeedah-0078",
+      "number": 78,
+      "status": "published",
+      "titles": {
+        "ar": "أمهات المؤمنين",
+        "es": "Las madres de los creyentes"
+      }
+    },
+    {
+      "id": "aqeedah-0079",
+      "number": 79,
+      "status": "published",
+      "titles": {
+        "ar": "المهاجرون والأنصار",
+        "es": "Los emigrantes y los auxiliares"
+      }
+    },
+    {
+      "id": "aqeedah-0080",
+      "number": 80,
+      "status": "published",
+      "titles": {
+        "ar": "منزلة العلماء وفضلهم",
+        "es": "El rango y mérito de los sabios"
+      }
+    },
+    {
+      "id": "aqeedah-0081",
+      "number": 81,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان باليوم الآخر",
+        "es": "La fe en el último día"
+      }
+    },
+    {
+      "id": "aqeedah-0082",
+      "number": 82,
+      "status": "published",
+      "titles": {
+        "ar": "الموت وحقيقة ما بعده",
+        "es": "La muerte y lo que viene después"
+      }
+    },
+    {
+      "id": "aqeedah-0083",
+      "number": 83,
+      "status": "published",
+      "titles": {
+        "ar": "حياة البرزخ",
+        "es": "La vida del barzaj"
+      }
+    },
+    {
+      "id": "aqeedah-0084",
+      "number": 84,
+      "status": "published",
+      "titles": {
+        "ar": "أشراط الساعة الصغرى",
+        "es": "Las señales menores de la Hora"
+      }
+    },
+    {
+      "id": "aqeedah-0085",
+      "number": 85,
+      "status": "published",
+      "titles": {
+        "ar": "أشراط الساعة الكبرى",
+        "es": "Las señales mayores de la Hora"
+      }
+    },
+    {
+      "id": "aqeedah-0086",
+      "number": 86,
+      "status": "published",
+      "titles": {
+        "ar": "البعث والنشور",
+        "es": "La resurrección y el retorno"
+      }
+    },
+    {
+      "id": "aqeedah-0087",
+      "number": 87,
+      "status": "published",
+      "titles": {
+        "ar": "الحشر والحساب",
+        "es": "La reunión y el juicio"
+      }
+    },
+    {
+      "id": "aqeedah-0088",
+      "number": 88,
+      "status": "published",
+      "titles": {
+        "ar": "الميزان",
+        "es": "La balanza"
+      }
+    },
+    {
+      "id": "aqeedah-0089",
+      "number": 89,
+      "status": "published",
+      "titles": {
+        "ar": "الصراط",
+        "es": "El puente"
+      }
+    },
+    {
+      "id": "aqeedah-0090",
+      "number": 90,
+      "status": "published",
+      "titles": {
+        "ar": "الشفاعة",
+        "es": "La intercesión"
+      }
+    },
+    {
+      "id": "aqeedah-0091",
+      "number": 91,
+      "status": "published",
+      "titles": {
+        "ar": "الحوض والكوثر",
+        "es": "El estanque y la Abundancia"
+      }
+    },
+    {
+      "id": "aqeedah-0092",
+      "number": 92,
+      "status": "published",
+      "titles": {
+        "ar": "الجنة ونعيمها",
+        "es": "El Paraíso y su deleite"
+      }
+    },
+    {
+      "id": "aqeedah-0093",
+      "number": 93,
+      "status": "published",
+      "titles": {
+        "ar": "النار وعذابها",
+        "es": "El Infierno y su castigo"
+      }
+    },
+    {
+      "id": "aqeedah-0094",
+      "number": 94,
+      "status": "published",
+      "titles": {
+        "ar": "رؤية الله في الآخرة",
+        "es": "La visión de Alá en el más allá"
+      }
+    },
+    {
+      "id": "aqeedah-0095",
+      "number": 95,
+      "status": "published",
+      "titles": {
+        "ar": "القضاء والقدر",
+        "es": "El decreto y el destino"
+      }
+    },
+    {
+      "id": "aqeedah-0096",
+      "number": 96,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان بالقدر خيره وشره",
+        "es": "La fe en el destino bueno y malo"
+      }
+    },
+    {
+      "id": "aqeedah-0097",
+      "number": 97,
+      "status": "published",
+      "titles": {
+        "ar": "أفعال العباد ومسؤوليتهم",
+        "es": "Los actos de los siervos y su responsabilidad"
+      }
+    },
+    {
+      "id": "aqeedah-0098",
+      "number": 98,
+      "status": "published",
+      "titles": {
+        "ar": "التوفيق والخذلان",
+        "es": "El éxito divino y el abandono"
+      }
+    },
+    {
+      "id": "aqeedah-0099",
+      "number": 99,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان بالغيبيات",
+        "es": "La fe en lo oculto"
+      }
+    },
+    {
+      "id": "aqeedah-0100",
+      "number": 100,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان باليوم الآخر وأثره في السلوك",
+        "es": "La fe en el último día y su efecto en la conducta"
+      }
+    },
+    {
+      "id": "aqeedah-0101",
+      "number": 101,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان بالجن",
+        "es": "La fe en los genios"
+      }
+    },
+    {
+      "id": "aqeedah-0102",
+      "number": 102,
+      "status": "published",
+      "titles": {
+        "ar": "الشياطين وعداوتهم للإنسان",
+        "es": "Los demonios y su enemistad con el ser humano"
+      }
+    },
+    {
+      "id": "aqeedah-0103",
+      "number": 103,
+      "status": "published",
+      "titles": {
+        "ar": "السحر وحكمه",
+        "es": "La magia y su juicio"
+      }
+    },
+    {
+      "id": "aqeedah-0104",
+      "number": 104,
+      "status": "published",
+      "titles": {
+        "ar": "الكهانة والعرافة",
+        "es": "La adivinación y la videncia"
+      }
+    },
+    {
+      "id": "aqeedah-0105",
+      "number": 105,
+      "status": "published",
+      "titles": {
+        "ar": "العين والحسد",
+        "es": "El mal de ojo y la envidia"
+      }
+    },
+    {
+      "id": "aqeedah-0106",
+      "number": 106,
+      "status": "published",
+      "titles": {
+        "ar": "الكرامات وأولياء الله",
+        "es": "Los prodigios y los aliados de Alá"
+      }
+    },
+    {
+      "id": "aqeedah-0107",
+      "number": 107,
+      "status": "published",
+      "titles": {
+        "ar": "التوسل المشروع والممنوع",
+        "es": "La mediación lícita e ilícita"
+      }
+    },
+    {
+      "id": "aqeedah-0108",
+      "number": 108,
+      "status": "published",
+      "titles": {
+        "ar": "زيارة القبور",
+        "es": "La visita a las tumbas"
+      }
+    },
+    {
+      "id": "aqeedah-0109",
+      "number": 109,
+      "status": "published",
+      "titles": {
+        "ar": "الروح وحقيقتها",
+        "es": "El alma y su realidad"
+      }
+    },
+    {
+      "id": "aqeedah-0110",
+      "number": 110,
+      "status": "published",
+      "titles": {
+        "ar": "الفوز برضا الله والجنة",
+        "es": "Alcanzar el agrado de Alá y el Paraíso"
+      }
+    },
+    {
+      "id": "aqeedah-0111",
+      "number": 111,
+      "status": "published",
+      "titles": {
+        "ar": "البدع في الاعتقاد وخطرها",
+        "es": "Las innovaciones en la creencia y su peligro"
+      }
+    },
+    {
+      "id": "aqeedah-0112",
+      "number": 112,
+      "status": "published",
+      "titles": {
+        "ar": "الفرق المنحرفة",
+        "es": "Las sectas desviadas"
+      }
+    },
+    {
+      "id": "aqeedah-0113",
+      "number": 113,
+      "status": "published",
+      "titles": {
+        "ar": "أهل السنة والجماعة",
+        "es": "La gente de la Sunna y la comunidad"
+      }
+    },
+    {
+      "id": "aqeedah-0114",
+      "number": 114,
+      "status": "published",
+      "titles": {
+        "ar": "التكفير وضوابطه",
+        "es": "La declaración de incredulidad y sus reglas"
+      }
+    },
+    {
+      "id": "aqeedah-0115",
+      "number": 115,
+      "status": "published",
+      "titles": {
+        "ar": "الولاء والبراء",
+        "es": "La lealtad y el distanciamiento"
+      }
+    },
+    {
+      "id": "aqeedah-0116",
+      "number": 116,
+      "status": "published",
+      "titles": {
+        "ar": "حسن الخاتمة وسوء الخاتمة",
+        "es": "El buen final y el mal final"
+      }
+    },
+    {
+      "id": "aqeedah-0117",
+      "number": 117,
+      "status": "published",
+      "titles": {
+        "ar": "الأخلاق الإيمانية",
+        "es": "La moral de la fe"
+      }
+    },
+    {
+      "id": "aqeedah-0118",
+      "number": 118,
+      "status": "published",
+      "titles": {
+        "ar": "التوبة والإنابة",
+        "es": "El arrepentimiento y el retorno a Alá"
+      }
+    },
+    {
+      "id": "aqeedah-0119",
+      "number": 119,
+      "status": "published",
+      "titles": {
+        "ar": "الثبات على الدين في الفتن",
+        "es": "La firmeza en la religión ante las pruebas"
+      }
+    },
+    {
+      "id": "aqeedah-0120",
+      "number": 120,
+      "status": "published",
+      "titles": {
+        "ar": "خاتمة: الأمة الوسط وواجب المسلم نحو عقيدته",
+        "es": "Conclusión: la comunidad moderada y el deber del musulmán hacia su creencia"
+      }
+    }
+  ]
 }

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "aqeedah-0002",
+  "windowId": "aqeedah",
+  "number": 2,
+  "status": "published",
+  "titles": {
+    "ar": "مصادر العقيدة الإسلامية",
+    "es": "Las fuentes de la creencia islámica"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "مصدر العقيدة هو الوحي: القرآن الكريم والسنة الصحيحة، ولا تؤخذ العقيدة من الرأي والهوى والأحلام والخرافات."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La fuente de la creencia es la revelación: el Corán y la Sunna auténtica; no se toma de opiniones, pasiones, sueños ni supersticiones."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "العقيدة الإسلامية توقيفية، أي أنها تؤخذ من الوحي وحده، قال تعالى: قل إنما أتبع ما يوحى إلي من ربي. فمصدرها الأول القرآن الكريم كلام الله المحفوظ، ومصدرها الثاني السنة النبوية الصحيحة التي تبين القرآن وتفسره. وما صح من أخبار الآحاد في العقيدة يُقبل إذا ثبت، وما لم يثبت لا يُبنى عليه اعتقاد."
+        },
+        {
+          "t": "h2",
+          "x": "الرجوع إلى العلماء"
+        },
+        {
+          "t": "p",
+          "x": "ومن منهج أهل السنة الرجوع في فهم النصوص إلى فهم الصحابة والتابعين وأئمة السلف، قال تعالى: والسابقون الأولون من المهاجرين والأنصار والذين اتبعوهم بإحسان رضي الله عنهم ورضوا عنه. ويُرد ما خالف الكتاب والسنة من آراء الفلاسفة وأهل الكلام والخرافات، قال تعالى: فإن تنازعتم في شيء فردوه إلى الله والرسول. فالعقل السليم يوافق الوحي ولا يعارضه."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ إِنَّمَآ أُنذِرُكُم بِٱلْوَحْىِ ۚ وَلَا يَسْمَعُ ٱلصُّمُّ ٱلدُّعَآءَ إِذَا مَا يُنذَرُونَ",
+          "ref": "الأنبياء: 45"
+        },
+        {
+          "t": "h2",
+          "x": "الرد إلى الكتاب والسنة"
+        },
+        {
+          "t": "p",
+          "x": "إذا اختلف الناس في أمر وجب ردّه إلى كتاب الله وسنة رسوله ﷺ، وفهمهما بفهم السلف الصالح، لا إلى الأهواء والآراء. قال تعالى: يا أيها الذين آمنوا أطيعوا الله وأطيعوا الرسول وأولي الأمر منكم فإن تنازعتم في شيء فردوه إلى الله والرسول إن كنتم تؤمنون بالله واليوم الآخر. فبهذا يظهر الحق وتجتمع الكلمة."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَطِيعُوا۟ ٱللَّهَ وَأَطِيعُوا۟ ٱلرَّسُولَ وَأُو۟لِى ٱلْأَمْرِ مِنكُمْ ۖ فَإِن تَنَٰزَعْتُمْ فِى شَىْءٍۢ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ إِن كُنتُمْ تُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ ۚ ذَٰلِكَ خَيْرٌۭ وَأَحْسَنُ تَأْوِيلًا",
+          "ref": "النساء: 59"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La creencia islámica se recibe de la revelación, pues dijo Alá: di: solo sigo lo que se me revela de mi Señor. Su primera fuente es el Corán, palabra de Alá preservada, y la segunda la Sunna auténtica del Profeta, que explica el Corán. Los relatos auténticos transmitidos por una o pocas cadenas se aceptan si constan; lo no probado no sirve de base de creencia."
+        },
+        {
+          "t": "h2",
+          "x": "Volver a los sabios"
+        },
+        {
+          "t": "p",
+          "x": "Del método de la gente de la Sunna es entender los textos como los compañeros, los seguidores y los primeros sabios. Dijo Alá: los primeros emigrantes y auxiliares y quienes los siguieron con excelencia, Alá está satisfecho de ellos y ellos de Él. Se rechaza lo que contradice el Libro y la Sunna, como opiniones de filósofos, teólogos y supersticiones. Dijo Alá: si discrepáis en algo, remitidlo a Alá y al Mensajero. La razón sana coincide con la revelación y no se le opone."
+        },
+        {
+          "t": "q",
+          "x": "DI [a todos los hombres]: “¡Os advierto sólo conforme a la revelación divina!”Pero los sordos [de corazón] no atienden a esta llamada por más que se les advierta.",
+          "ref": "Corán 21:45"
+        },
+        {
+          "t": "h2",
+          "x": "Remitir al Libro y a la Sunna"
+        },
+        {
+          "t": "p",
+          "x": "Si la gente discrepa en un asunto, debe remitirlo al Libro de Alá y a la Sunna de su Mensajero ﷺ, entendidos como los primeros sabios, no a pasiones y opiniones. Dijo Alá: creed, obedeced a Alá, obedeced al Mensajero y a los que tienen autoridad; si discrepáis en algo, remitidlo a Alá y al Mensajero si creéis en Alá y el último día. Así aparece la verdad y se une la palabra."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Obedeced a Dios, obedeced al Enviado y a aquellos de vosotros a quienes se ha dado autoridad; y si discrepáis en algo, referidlo a Dios y al Enviado, si [en verdad] creéis en Dios y en el Último Día. Esto es lo mejor [para vosotros], y lo mejor en definitiva.",
+          "ref": "Corán 4:59"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "مصدر العقيدة القرآن والسنة الصحيحة، وتُفهم النصوص بفهم السلف الصالح، ويُرد ما خالف الوحي من الآراء والخرافات، والعقل السليم يوافق النقل."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las fuentes de la creencia son el Corán y la Sunna auténtica, entendidos como los primeros sabios; se rechaza lo que contradice la revelación y la razón sana coincide con ella."
+        }
+      ]
+    }
+  }
+}
