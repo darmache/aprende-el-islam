@@ -1,0 +1,737 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0116",
+  "windowId": "women",
+  "number": 116,
+  "status": "published",
+  "titles": {
+    "ar": "نظافة البيت وسلامة الغذاء في حياة المرأة",
+    "es": "La limpieza del hogar y la seguridad alimentaria en la vida de la mujer"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس نظافة البيت وسلامة الغذاء، فالطهارة نصف الإيمان، والبيت النظيف بيت صحة، والمطبخ المعتنى به يحفظ الأسرة من مرض يمكن تفاديه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata la limpieza del hogar y la seguridad alimentaria: la puridad es media fe, la casa limpia es casa sana, y la cocina cuidada protege a la familia de una enfermedad evitable."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h",
+          "x": "الطُّهُورُ شَطْرُ الإِيمَانِ، وَالْحَمْدُ لِلَّهِ تَمْلَأُ الْمِيزَانَ",
+          "ref": "صحيح مسلم: 223"
+        },
+        {
+          "t": "p",
+          "x": "النظافة من الإيمان كما أخبر النبي ﷺ، فالمسلمة تجعلها عادة لا تعبًا."
+        },
+        {
+          "t": "p",
+          "x": "وتحل المطبخ بعد كل وجبة، فبقايا الطعام تسرع النمو البكتيري في ساعات قليلة."
+        },
+        {
+          "t": "p",
+          "x": "وتعصر الثمار جيدًا، وتغسل الخضار تحت الماء الجاري، وتنقع ما يحتاج نقعًا."
+        },
+        {
+          "t": "p",
+          "x": "وتفصل بين اللحم النيء والخضار في التخزين والقطّاعة، فالانتقال المشترك ينقل الميكروبات."
+        },
+        {
+          "t": "p",
+          "x": "وتغسل يديها بالماء والصابون قبل الطعام وبعده، وقبل تغيير الحفاض أو معالجة الجرح."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الأدوية والمنظفات بعيدًا عن متناول الأطفال، فالفضول لدى الصغار سريع."
+        },
+        {
+          "t": "p",
+          "x": "وتلقي ما تبقّى من الطعام إذا شك في سلامته، فالشك في التلف خير من ألم المعدة."
+        },
+        {
+          "t": "p",
+          "x": "وتهوية غرفة النوم والستائر، فالهواء النقي يقلل الغبار والجراثيم."
+        },
+        {
+          "t": "p",
+          "x": "وتشطف الأدوات بعد كل استعمال وتجففها، فالرطوبة بيئة لنمو الفطريات."
+        },
+        {
+          "t": "p",
+          "x": "وتنتبه إلى انتهاء الصلاحية على العبوات، فالمؤرخ ليس زينة."
+        },
+        {
+          "t": "p",
+          "x": "وتحتاج العناية بالبيت إلى نظام: ساعة يوميًا أنظف فيها ما تراكم، فالتراكم يشق النفس."
+        },
+        {
+          "t": "p",
+          "x": "وتشترك الأسرة في التنظيف، فالتربية بالمشاركة أفضل من الأمر المتكرر."
+        },
+        {
+          "t": "p",
+          "x": "وتعتني بحشرات البيت بوسائل آمنة، فبعض المبيدات ضارة على الطعام والطفل."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن صحة الأسرة تبدأ من يد المرأة المعتنية، وأن أجرها على نفعهم."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل النظافة يومية لا أسبوعية، فالتأخر يتراكم الأوساخ."
+        },
+        {
+          "t": "p",
+          "x": "وتغسل اليدين قبل الطعام وبعده، فاليدين تنقل الجراثيم."
+        },
+        {
+          "t": "p",
+          "x": "وتفصل بين اللحم النيء والخضار في المطبخ، فالاختلاط ينقل الميكروبات."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ المنتجات المنتهية الصلاحية بعيداً، فلا تستخدم منتهية."
+        },
+        {
+          "t": "p",
+          "x": "وتهوي غرفة النوم يومياً، فالجديد الهواء يقلل العفن."
+        },
+        {
+          "t": "p",
+          "x": "وتغسل الخضار جيداً قبل الأكل، فالتراب يحمل بيض الحشرات."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أدوات المطبخ جافة، فالرطوبة تنمو الفطريات."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أبناءها غسل اليدين بعد الحمام، فالعادة تصنع الصحة."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب ترك الطعام مكشوفاً، فالذباب ينقل الأمراض."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الله على بيت نظيف وصحة الأهل، فالنعمة محتاجة شكر."
+        },
+        {
+          "t": "p",
+          "x": "وترتب الخزانة مرة في الشهر، فالتطريج يريح النفس."
+        },
+        {
+          "t": "p",
+          "x": "وتستخدم منظفات آمنة للأطفال، فالطفل يزول كل شيء بفمه."
+        },
+        {
+          "t": "p",
+          "x": "وتزيل الغبار عن الأثاث أسبوعياً، فالغبار يسبب الحساسية."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الأدوية في خزانة مرتفعة، فالأطفال يصلون إلى كل شيء."
+        },
+        {
+          "t": "p",
+          "x": "وتغسل الأواني فور الاستخدام، فالอาหาร المتبقي يجذب الحشرات."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل النظافة يومية لا أسبوعية، فالتأخر يتراكم الأوساخ."
+        },
+        {
+          "t": "p",
+          "x": "وتغسل اليدين قبل الطعام وبعده، فاليدين تنقل الجراثيم."
+        },
+        {
+          "t": "p",
+          "x": "وتفصل بين اللحم النيء والخضار في المطبخ، فالاختلاط ينقل الميكروبات."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ المنتجات المنتهية الصلاحية بعيداً، فلا تستخدم منتهية."
+        },
+        {
+          "t": "p",
+          "x": "وتهوي غرفة النوم يومياً، فالجديد الهواء يقلل العفن."
+        },
+        {
+          "t": "p",
+          "x": "وتغسل الخضار جيداً قبل الأكل، فالتراب يحمل بيض الحشرات."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أدوات المطبخ جافة، فالرطوبة تنمو الفطريات."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أبناءها غسل اليدين بعد الحمام، فالعادة تصنع الصحة."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب ترك الطعام مكشوفاً، فالذباب ينقل الأمراض."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الله على بيت نظيف وصحة الأهل، فالنعمة محتاجة شكر."
+        },
+        {
+          "t": "p",
+          "x": "وترتب الخزانة مرة في الشهر، فالتطريج يريح النفس."
+        },
+        {
+          "t": "p",
+          "x": "وتستخدم منظفات آمنة للأطفال، فالطفل يزول كل شيء بفمه."
+        },
+        {
+          "t": "p",
+          "x": "وتزيل الغبار عن الأثاث أسبوعياً، فالغبار يسبب الحساسية."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الأدوية في خزانة مرتفعة، فالأطفال يصلون إلى كل شيء."
+        },
+        {
+          "t": "p",
+          "x": "وتغسل الأواني فور الاستخدام، فالอาหาร المتبقي يجذب الحشرات."
+        },
+        {
+          "t": "p",
+          "x": "وترتب دولاب المطبخ أسبوعيًا، فالترتيب يريح النفس."
+        },
+        {
+          "t": "p",
+          "x": "وتغسل الفواكه قبل الأكل، فالتراب يحمل ميكروبات."
+        },
+        {
+          "t": "p",
+          "x": "وتفصل بين اللحم والخضار في التخزين، فالاختلاط ينقل الأمراض."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الأدوية بعيدًا عن الأطفال، فالطفل فضولي."
+        },
+        {
+          "t": "p",
+          "x": "وتهوي البيت يوميًا، الهواء النقي يقلل العفن."
+        },
+        {
+          "t": "p",
+          "x": "وتغسل الخضار جيدًا، التربة تحمل بيض الحشرات."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أدوات المطبخ جافة، الرطوبة تنمو الفطريات."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أولادها غسل اليدين بعد الحمام، العادة تصنع الصحة."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب ترك الطعام مكشوفًا، الذباب ينقل الأمراض."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الله على بيت نظيف وصحة أهلها، النعمة تحتاج شكرًا."
+        },
+        {
+          "t": "p",
+          "x": "وترتب الخزانة مرة في الشهر، الترتيب يريح النفس."
+        },
+        {
+          "t": "p",
+          "x": "وتستخدم منظفات آمنة للأطفال، الطفل يضع كل شيء بفمه."
+        },
+        {
+          "t": "p",
+          "x": "وتزيل الغبار عن الأثاث أسبوعيًا، الغبار يسبب الحساسية."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الأدوية في خزانة مرتفعة، الأطفال يصلون إلى كل شيء."
+        },
+        {
+          "t": "p",
+          "x": "وتغسل الأواني فور الاستخدام، الطعام المتبقي يجذب الحشرات."
+        },
+        {
+          "t": "p",
+          "x": "وتنظف الحمام يوميًا، الحمام مصدر الجراثيم."
+        },
+        {
+          "t": "p",
+          "x": "وتطهير الأسطح التي تلمسها الأيدي، اللمس ينقل الميكروبات."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الطعام في الثلاجة بشكل صحيح، الحرارة تتلف الطعام."
+        },
+        {
+          "t": "p",
+          "x": "وتغسل يديها بعد لمس الحيوانات، الحيوانات تحمل ميكروبات."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب استخدام الإسفنجة القديمة، الإسفنجة تنمو فيها الجراثيم."
+        },
+        {
+          "t": "p",
+          "x": "وترتب دولاب المطبخ أسبوعيًا، فالترتيب يريح النفس."
+        },
+        {
+          "t": "p",
+          "x": "وتغسل الفواكه قبل الأكل، فالتراب يحمل ميكروبات."
+        },
+        {
+          "t": "p",
+          "x": "وتفصل بين اللحم والخضار في التخزين، فالاختلاط ينقل الأمراض."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الأدوية بعيدًا عن الأطفال، فالطفل فضولي."
+        },
+        {
+          "t": "p",
+          "x": "وتهوي البيت يوميًا، الهواء النقي يقلل العفن."
+        },
+        {
+          "t": "p",
+          "x": "وتغسل الخضار جيدًا، التربة تحمل بيض الحشرات."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أدوات المطبخ جافة، الرطوبة تنمو الفطريات."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أولادها غسل اليدين بعد الحمام، العادة تصنع الصحة."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب ترك الطعام مكشوفًا، الذباب ينقل الأمراض."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الله على بيت نظيف وصحة أهلها، النعمة تحتاج شكرًا."
+        },
+        {
+          "t": "p",
+          "x": "وترتب الخزانة مرة في الشهر، الترتيب يريح النفس."
+        },
+        {
+          "t": "p",
+          "x": "وتستخدم منظفات آمنة للأطفال، الطفل يضع كل شيء بفمه."
+        },
+        {
+          "t": "p",
+          "x": "وتزيل الغبار عن الأثاث أسبوعيًا، الغبار يسبب الحساسية."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الأدوية في خزانة مرتفعة، الأطفال يصلون إلى كل شيء."
+        },
+        {
+          "t": "p",
+          "x": "وتغسل الأواني فور الاستخدام، الطعام المتبقي يجذب الحشرات."
+        },
+        {
+          "t": "p",
+          "x": "وتنظف الحمام يوميًا، الحمام مصدر الجراثيم."
+        },
+        {
+          "t": "p",
+          "x": "وتطهير الأسطح التي تلمسها الأيدي، اللمس ينقل الميكروبات."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الطعام في الثلاجة بشكل صحيح، الحرارة تتلف الطعام."
+        },
+        {
+          "t": "p",
+          "x": "وتغسل يديها بعد لمس الحيوانات، الحيوانات تحمل ميكروبات."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب استخدام الإسفنجة القديمة، الإسفنجة تنمو فيها الجراثيم."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الله العافية، فما وقاه الله فهو حفظ، وما عافي فأعان على الطاعة."
+        }
+      ],
+      "es": [
+        {
+          "t": "h",
+          "x": "La pureza es media fe, y la alabanza a Alá llena la balanza",
+          "ref": "Sahih Muslim: 223"
+        },
+        {
+          "t": "p",
+          "x": "La limpieza es parte de la fe según informó el Profeta ﷺ, y la musulmana la hace costumbre, no carga."
+        },
+        {
+          "t": "p",
+          "x": "Limpia la cocina tras cada comida: las sobras aceleran el crecimiento bacteriano en pocas horas."
+        },
+        {
+          "t": "p",
+          "x": "Frota bien las frutas, lava las verduras bajo el agua corriente y remoja lo que lo necesita."
+        },
+        {
+          "t": "p",
+          "x": "Separa la carne cruda de las verduras en el almacenamiento y en la tabla: la superficie compartida transmite microbios."
+        },
+        {
+          "t": "p",
+          "x": "Lava sus manos con agua y jabón antes y después de comer, y antes de cambiar un pañal o curar una herida."
+        },
+        {
+          "t": "p",
+          "x": "Guarda medicamentos y productos de limpieza fuera del alcance de los niños: la curiosidad de los pequeños es rápida."
+        },
+        {
+          "t": "p",
+          "x": "Desecha lo que sobra si duda de su salubridad: dudar de la corrupción es mejor que un dolor de estómago."
+        },
+        {
+          "t": "p",
+          "x": "Ventila el dormitorio y las cortinas: el aire limpio reduce polvo y gérmenes."
+        },
+        {
+          "t": "p",
+          "x": "Enjuaga los utensilios tras cada uso y sécalos: la humedad es ambiente para los hongos."
+        },
+        {
+          "t": "p",
+          "x": "Atiende a la fecha de caducidad de los envases: la fecha no es adorno."
+        },
+        {
+          "t": "p",
+          "x": "Cuidar la casa necesita orden: una hora al día para lo acumulado, porque acumular cansa el alma."
+        },
+        {
+          "t": "p",
+          "x": "La familia comparte la limpieza: educar participando vale más que ordenar una y otra vez."
+        },
+        {
+          "t": "p",
+          "x": "Cuida las plagas de la casa con medios seguros: algunos plaguicidas dañan la comida y al niño."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la salud de la familia empieza en la mano de la mujer que cuida, y su recompensa va con el bien que hace."
+        },
+        {
+          "t": "p",
+          "x": "Haga la limpieza diaria, no semanal: el retraso acumula suciedad."
+        },
+        {
+          "t": "p",
+          "x": "Lávese las manos antes y después de comer: las manos transmiten gérmenes."
+        },
+        {
+          "t": "p",
+          "x": "Separe la carne cruda de las verduras en la cocina: la mezcla transmite microbios."
+        },
+        {
+          "t": "p",
+          "x": "Guarde los productos caducados lejos y no los use caducados."
+        },
+        {
+          "t": "p",
+          "x": "Ventile el dormitorio a diario: el aire fresco reduce el moho."
+        },
+        {
+          "t": "p",
+          "x": "Lave bien las verduras antes de comer: la tierra lleva huevos de insectos."
+        },
+        {
+          "t": "p",
+          "x": "Mantenga los utensilios de cocina secos: la humedad crece hongos."
+        },
+        {
+          "t": "p",
+          "x": "Enseñe a sus hijos a lavarse las manos después del baño: el hábito forma la salud."
+        },
+        {
+          "t": "p",
+          "x": "Evite dejar la comida descubierta: las moscas transmiten enfermedades."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a Alá por una casa limpia y salud familiar: la bendición necesita agradecimiento."
+        },
+        {
+          "t": "p",
+          "x": "Ordene el armario una vez al mes: el orden alivia el alma."
+        },
+        {
+          "t": "p",
+          "x": "Use productos de limpieza seguros para niños: el niño se lleva todo a la boca."
+        },
+        {
+          "t": "p",
+          "x": "Quite el polvo de los muebles semanalmente: el polvo causa alergia."
+        },
+        {
+          "t": "p",
+          "x": "Guarde los medicamentos en un armario alto: los niños alcanzan todo."
+        },
+        {
+          "t": "p",
+          "x": "Lave los platos justo después de usarlos: los restos atraen insectos."
+        },
+        {
+          "t": "p",
+          "x": "Haga la limpieza diaria, no semanal: el retraso acumula suciedad."
+        },
+        {
+          "t": "p",
+          "x": "Lávese las manos antes y después de comer: las manos transmiten gérmenes."
+        },
+        {
+          "t": "p",
+          "x": "Separe la carne cruda de las verduras en la cocina: la mezcla transmite microbios."
+        },
+        {
+          "t": "p",
+          "x": "Guarde los productos caducados lejos y no los use caducados."
+        },
+        {
+          "t": "p",
+          "x": "Ventile el dormitorio a diario: el aire fresco reduce el moho."
+        },
+        {
+          "t": "p",
+          "x": "Lave bien las verduras antes de comer: la tierra lleva huevos de insectos."
+        },
+        {
+          "t": "p",
+          "x": "Mantenga los utensilios de cocina secos: la humedad crece hongos."
+        },
+        {
+          "t": "p",
+          "x": "Enseñe a sus hijos a lavarse las manos después del baño: el hábito forma la salud."
+        },
+        {
+          "t": "p",
+          "x": "Evite dejar la comida descubierta: las moscas transmiten enfermedades."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a Alá por una casa limpia y salud familiar: la bendición necesita agradecimiento."
+        },
+        {
+          "t": "p",
+          "x": "Ordene el armario una vez al mes: el orden alivia el alma."
+        },
+        {
+          "t": "p",
+          "x": "Use productos de limpieza seguros para niños: el niño se lleva todo a la boca."
+        },
+        {
+          "t": "p",
+          "x": "Quite el polvo de los muebles semanalmente: el polvo causa alergia."
+        },
+        {
+          "t": "p",
+          "x": "Guarde los medicamentos en un armario alto: los niños alcanzan todo."
+        },
+        {
+          "t": "p",
+          "x": "Lave los platos justo después de usarlos: los restos atraen insectos."
+        },
+        {
+          "t": "p",
+          "x": "Ordene la despensa de la cocina semanalmente: el orden alivia el alma."
+        },
+        {
+          "t": "p",
+          "x": "Lave las frutas antes de comer: la tierra lleva microbios."
+        },
+        {
+          "t": "p",
+          "x": "Separe la carne y las verduras en el almacenamiento: la mezcla transmite enfermedades."
+        },
+        {
+          "t": "p",
+          "x": "Guarde los medicamentos lejos de los niños: el niño es curioso."
+        },
+        {
+          "t": "p",
+          "x": "Ventile la casa a diario: el aire fresco reduce el moho."
+        },
+        {
+          "t": "p",
+          "x": "Lave bien las verduras: la tierra lleva huevos de insectos."
+        },
+        {
+          "t": "p",
+          "x": "Mantenga los utensilios de cocina secos: la humedad crece hongos."
+        },
+        {
+          "t": "p",
+          "x": "Enseñe a sus hijos a lavarse las manos tras el baño: el hábito forma la salud."
+        },
+        {
+          "t": "p",
+          "x": "Evite dejar la comida descubierta: las moscas transmiten enfermedades."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a Alá por una casa limpia y salud de su familia: la bendición necesita agradecimiento."
+        },
+        {
+          "t": "p",
+          "x": "Ordene el armario una vez al mes: el orden alivia el alma."
+        },
+        {
+          "t": "p",
+          "x": "Use productos de limpieza seguros para niños: el niño se lleva todo a la boca."
+        },
+        {
+          "t": "p",
+          "x": "Quite el polvo de los muebles semanalmente: el polvo causa alergia."
+        },
+        {
+          "t": "p",
+          "x": "Guarde los medicamentos en un armario alto: los niños alcanzan todo."
+        },
+        {
+          "t": "p",
+          "x": "Lave los platos justo después de usarlos: los restos atraen insectos."
+        },
+        {
+          "t": "p",
+          "x": "Limpie el baño a diario: el baño es fuente de gérmenes."
+        },
+        {
+          "t": "p",
+          "x": "Desinfecte las superficies que tocan las manos: el tacto transmite microbios."
+        },
+        {
+          "t": "p",
+          "x": "Guarde la comida en la nevera correctamente: el calor estropea la comida."
+        },
+        {
+          "t": "p",
+          "x": "Lávese las manos tras tocar animales: los animales llevan microbios."
+        },
+        {
+          "t": "p",
+          "x": "Evite usar esponjas viejas: en ellas crecen los gérmenes."
+        },
+        {
+          "t": "p",
+          "x": "Ordene la despensa de la cocina semanalmente: el orden alivia el alma."
+        },
+        {
+          "t": "p",
+          "x": "Lave las frutas antes de comer: la tierra lleva microbios."
+        },
+        {
+          "t": "p",
+          "x": "Separe la carne y las verduras en el almacenamiento: la mezcla transmite enfermedades."
+        },
+        {
+          "t": "p",
+          "x": "Guarde los medicamentos lejos de los niños: el niño es curioso."
+        },
+        {
+          "t": "p",
+          "x": "Ventile la casa a diario: el aire fresco reduce el moho."
+        },
+        {
+          "t": "p",
+          "x": "Lave bien las verduras: la tierra lleva huevos de insectos."
+        },
+        {
+          "t": "p",
+          "x": "Mantenga los utensilios de cocina secos: la humedad crece hongos."
+        },
+        {
+          "t": "p",
+          "x": "Enseñe a sus hijos a lavarse las manos tras el baño: el hábito forma la salud."
+        },
+        {
+          "t": "p",
+          "x": "Evite dejar la comida descubierta: las moscas transmiten enfermedades."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a Alá por una casa limpia y salud de su familia: la bendición necesita agradecimiento."
+        },
+        {
+          "t": "p",
+          "x": "Ordene el armario una vez al mes: el orden alivia el alma."
+        },
+        {
+          "t": "p",
+          "x": "Use productos de limpieza seguros para niños: el niño se lleva todo a la boca."
+        },
+        {
+          "t": "p",
+          "x": "Quite el polvo de los muebles semanalmente: el polvo causa alergia."
+        },
+        {
+          "t": "p",
+          "x": "Guarde los medicamentos en un armario alto: los niños alcanzan todo."
+        },
+        {
+          "t": "p",
+          "x": "Lave los platos justo después de usarlos: los restos atraen insectos."
+        },
+        {
+          "t": "p",
+          "x": "Limpie el baño a diario: el baño es fuente de gérmenes."
+        },
+        {
+          "t": "p",
+          "x": "Desinfecte las superficies que tocan las manos: el tacto transmite microbios."
+        },
+        {
+          "t": "p",
+          "x": "Guarde la comida en la nevera correctamente: el calor estropea la comida."
+        },
+        {
+          "t": "p",
+          "x": "Lávese las manos tras tocar animales: los animales llevan microbios."
+        },
+        {
+          "t": "p",
+          "x": "Evite usar esponjas viejas: en ellas crecen los gérmenes."
+        },
+        {
+          "t": "p",
+          "x": "Pide a Alá la salud: lo que Alá protege es guarda, y lo que sana ayuda a la obediencia."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الطهارة نصف الإيمان. تحل المطبخ بعد الوجبة، وتفصل النيء عن المطبوخ، وغسل اليدين عادة، والأدوية بعيدًا عن الأطفال، وانتهاء الصلاحية ملاحظ، والتنظيف بنظام ومشاركة الأسرة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La pureza es media fe. La mujer limpia la cocina tras cada comida, separa lo crudo de lo cocido, lava las manos por costumbre, guarda los medicamentos fuera del alcance de los niños, vigila las caducidades y limpia con orden y participación familiar."
+        }
+      ]
+    }
+  }
+}

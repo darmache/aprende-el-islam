@@ -1,0 +1,761 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0118",
+  "windowId": "women",
+  "number": 118,
+  "status": "published",
+  "titles": {
+    "ar": "حسن الجوار وأدب التعامل مع الناس",
+    "es": "La buena vecindad y el trato cortés con la gente"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس حسن الجوار، فالجار حق، والكلمة الطيبة صدقة، وبيت فيه أدب يدوم وبيت فيه سوء جوار يضيق."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata la buena vecindad y el trato cortés: el vecino tiene derecho, la palabra amable es caridad, y una casa con educación perdura mientras una casa de mala vecindad se estrecha."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "وَإِذَا حُيِّيتُم بِتَحِيَّةٍۢ فَحَيُّوا۟ بِأَحْسَنَ مِنْهَآ أَوْ رُدُّوهَآ ۗ إِنَّ ٱللَّهَ كَانَ عَلَىٰ كُلِّ شَىْءٍ حَسِيبًا",
+          "ref": "النساء: 86"
+        },
+        {
+          "t": "p",
+          "x": "التحية سنة مأثورة، ومن حيّي بتحية فحيّ بأحسن منها أو ردّها."
+        },
+        {
+          "t": "p",
+          "x": "وتحية الجار تبدأ من بابها، والكلمة اللطيفة تفتح ما يغلقه التوتر."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أسرار جيرانها، فلا تعرف بيته أسراره في المجالس."
+        },
+        {
+          "t": "p",
+          "x": "وتساعد جارتها بالقليل: قدر من الطعام، أو نظرة على بيتها، فالمعروف يزيد الود."
+        },
+        {
+          "t": "p",
+          "x": "وتعتذر إذا أخطأ أحد أبنائها تجاه الجار، فالاعتذار يمنع تفاقم الخلاف."
+        },
+        {
+          "t": "p",
+          "x": "وتتحمل أصوات الأطفال وأخطاءهم في حدود المعروف، فالجار يحتاج بعض المشقة."
+        },
+        {
+          "t": "p",
+          "x": "وإذا وقع نزاع، بادرت بالصلح، فالتي هي أحسن نجع مع كل أحد."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الجار الطيب وتشيعه بالكلمة الحسنة، فالثناء يجذب الخير."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من إثارة العداوة بالكلام المستفز، فالكلمة قد تطول سنوات."
+        },
+        {
+          "t": "p",
+          "x": "وتؤدي حق الله في الصلاة والزكاة، ثم حق الجار في البر والرفق."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو أن يجعل الله جيرانها خيرًا لها، فالدعاء يغير الأجواء."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أولادها أدب الجوار: لا ضجيج مزعج ولا تخريب لحائطه."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من بيتها مكانًا للكلمة الطيبة، فالبيت المنور ينور عليه جيرانه."
+        },
+        {
+          "t": "p",
+          "x": "وتصبر على المشقة في الجوار، فالأجر على ما يُشق على النفس."
+        },
+        {
+          "t": "p",
+          "x": "وتحيي الجار بابتسامة، والابتسامة صدقة."
+        },
+        {
+          "t": "p",
+          "x": "وتساعد الجار في حمل الأغراض، فالمساعدة تربط القلوب."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب إزعاج الجار بالصوت العالي، فالاحترام أساس الجوار."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أسرار الجار، فلا تتحدث عن بيته مع الآخرين."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك الجار في الأعياد، والمشاركة تزيد الألفة."
+        },
+        {
+          "t": "p",
+          "x": "وتعتذر إذا أخطأ أحد أبنائها تجاه الجار، والاعتذار يصالح."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الغيبة عن الجار، فالغيبة تدمر الجوار."
+        },
+        {
+          "t": "p",
+          "x": "وتزور الجار المريض، وزيارته تزيل الوحدة."
+        },
+        {
+          "t": "p",
+          "x": "وتتسامح مع خطأ الجار، فالصفح يرفع الدرجة."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الجار له حق على المسلم، فالجوار حق الله."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يجعل جيرانها صالحين، والصالح عون."
+        },
+        {
+          "t": "p",
+          "x": "وتحيي الجار بابتسامة، والابتسامة صدقة."
+        },
+        {
+          "t": "p",
+          "x": "وتساعد الجار في حمل الأغراض، فالمساعدة تربط القلوب."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب إزعاج الجار بالصوت العالي، فالاحترام أساس الجوار."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أسرار الجار، فلا تتحدث عن بيته مع الآخرين."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك الجار في الأعياد، والمشاركة تزيد الألفة."
+        },
+        {
+          "t": "p",
+          "x": "وتعتذر إذا أخطأ أحد أبنائها تجاه الجار، والاعتذار يصالح."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الغيبة عن الجار، فالغيبة تدمر الجوار."
+        },
+        {
+          "t": "p",
+          "x": "وتزور الجار المريض، وزيارته تزيل الوحدة."
+        },
+        {
+          "t": "p",
+          "x": "وتتسامح مع خطأ الجار، فالصفح يرفع الدرجة."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الجار له حق على المسلم، فالجوار حق الله."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يجعل جيرانها صالحين، والصالح عون."
+        },
+        {
+          "t": "p",
+          "x": "وتحيي الجار بابتسامة، الابتسامة صدقة."
+        },
+        {
+          "t": "p",
+          "x": "وتساعد الجار في حمل الأغراض، المساعدة تربط القلوب."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب إزعاج الجار بالصوت العالي، الاحترام أساس الجوار."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أسرار الجار، فلا تتحدث عن بيته مع الآخرين."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك الجار في الأعياد، المشاركة تزيد الألفة."
+        },
+        {
+          "t": "p",
+          "x": "وتعتذر إذا أخطأ أحد أبنائها تجاه الجار، الاعتذار يصالح."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الغيبة عن الجار، الغيبة تدمر الجوار."
+        },
+        {
+          "t": "p",
+          "x": "وتزور الجار المريض، زيارته تزيل الوحدة."
+        },
+        {
+          "t": "p",
+          "x": "وتتسامح مع خطأ الجار، الصفح يرفع الدرجة."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الجار له حق على المسلم، الجوار حق الله."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يجعل جيرانها صالحين، الصالح عون."
+        },
+        {
+          "t": "p",
+          "x": "وتقدم للجار هدية بسيطة، الهدية تزيد المودة."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك الجار في الأفراح والأتراح، المشاركة تقوي العلاقات."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الإضرار بممتلكات الجار، الإضرار محرم."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب النظر إلى بيت الجار باستمرار، النظر يحرج."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن خير الجيران عند الله خيرهم لجيرانهم، والخير يأتي بالخير."
+        },
+        {
+          "t": "p",
+          "x": "وتساعد الجار الأرمل أو الأرملة، المساعدة على الأرملة مثوبة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من التسبب في إزعاج الجار، الإزعاج يكرهه الله."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو لجيرانها بالهداية، الدعاء يغير القلوب."
+        },
+        {
+          "t": "p",
+          "x": "وتحيي الجار بابتسامة، الابتسامة صدقة."
+        },
+        {
+          "t": "p",
+          "x": "وتساعد الجار في حمل الأغراض، المساعدة تربط القلوب."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب إزعاج الجار بالصوت العالي، الاحترام أساس الجوار."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أسرار الجار، فلا تتحدث عن بيته مع الآخرين."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك الجار في الأعياد، المشاركة تزيد الألفة."
+        },
+        {
+          "t": "p",
+          "x": "وتعتذر إذا أخطأ أحد أبنائها تجاه الجار، الاعتذار يصالح."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الغيبة عن الجار، الغيبة تدمر الجوار."
+        },
+        {
+          "t": "p",
+          "x": "وتزور الجار المريض، زيارته تزيل الوحدة."
+        },
+        {
+          "t": "p",
+          "x": "وتتسامح مع خطأ الجار، الصفح يرفع الدرجة."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الجار له حق على المسلم، الجوار حق الله."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يجعل جيرانها صالحين، الصالح عون."
+        },
+        {
+          "t": "p",
+          "x": "وتقدم للجار هدية بسيطة، الهدية تزيد المودة."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك الجار في الأفراح والأتراح، المشاركة تقوي العلاقات."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الإضرار بممتلكات الجار، الإضرار محرم."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب النظر إلى بيت الجار باستمرار، النظر يحرج."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن خير الجيران عند الله خيرهم لجيرانهم، والخير يأتي بالخير."
+        },
+        {
+          "t": "p",
+          "x": "وتساعد الجار الأرمل أو الأرملة، المساعدة على الأرملة مثوبة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من التسبب في إزعاج الجار، الإزعاج يكرهه الله."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو لجيرانها بالهداية، الدعاء يغير القلوب."
+        },
+        {
+          "t": "p",
+          "x": "وتقدم للجار هدية بسيطة، فالهدية تزيد المودة."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك الجار في الأفراح والأتراح، فالمشاركة تقوي العلاقات."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الإضرار بممتلكات الجار، فالإضرار محرم."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب النظر إلى بيت الجار باستمرار، فالنظر يحرج."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن خير الجيران عند الله خيرهم لجيرانهم، والخير يأتي بالخير."
+        },
+        {
+          "t": "p",
+          "x": "وتساعد الجار الأرمل أو الأرملة، فالمساعدة على الأرملة مثوبة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من التسبب في إزعاج الجار، فالإزعاج يكرهه الله."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو لجيرانك بالهداية، فالدعاء يغير القلوب."
+        },
+        {
+          "t": "p",
+          "x": "وتزور الجار المسن بانتظام، فزيارة المسن تفرح قلبه."
+        },
+        {
+          "t": "p",
+          "x": "واتجنب أخذ أمر الجار دون إذنه، فالأخذ دون إذن اعتداء."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن كرامة الجار من كرامة البيت، والبيت المكرم ينعم."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من ذكر عيوب الجار للآخرين، فذكر العيوب يغضب الله."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يصلح شأن جيرانها، فإصلاح الحال من الله."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الله على جار صالح، فهو من نعمه التي لا تُعد."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "Si os saludan con un saludo [de paz], corresponded con un saludo aún mejor, o [al menos] con otro igual. Ciertamente, Dios lleva cuenta en verdad de todas las cosas.",
+          "ref": "Corán 4:86"
+        },
+        {
+          "t": "p",
+          "x": "El saludo es práctica recomendable: quien es saludado responde de la mejor manera o lo devuelve."
+        },
+        {
+          "t": "p",
+          "x": "El saludo al vecino empieza en su puerta, y la palabra amable abre lo que la tensión cierra."
+        },
+        {
+          "t": "p",
+          "x": "Guarda los secretos de sus vecinos: lo que ocurre en su casa no se comenta en reuniones."
+        },
+        {
+          "t": "p",
+          "x": "Ayuda a su vecina con poco —una porción de comida o una mirada a su casa—: el bien aumenta el afecto."
+        },
+        {
+          "t": "p",
+          "x": "Se disculpa si alguno de sus hijos falló con el vecino: disculparse evita que el conflicto crezca."
+        },
+        {
+          "t": "p",
+          "x": "Soporta los ruidos y errores de los niños dentro de lo razonable: el vecino pide cierta dificuldad."
+        },
+        {
+          "t": "p",
+          "x": "Si surge una disputa, se adelanta a la reconciliación: lo mejor funciona con cualquiera."
+        },
+        {
+          "t": "p",
+          "x": "Agradece al buen vecino y lo menciona con palabra amable: el elogio atrae el bien."
+        },
+        {
+          "t": "p",
+          "x": "Evita provocar enemistad con palabras hirientes: una palabra puede alargar años de conflicto."
+        },
+        {
+          "t": "p",
+          "x": "Cumple con Alá en la oración y la limosna, y luego con el vecino en bondad y suavidad."
+        },
+        {
+          "t": "p",
+          "x": "Suplica que Alá haga de sus vecinos un bien para ella: la súplica cambia el ambiente."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos el comportamiento vecinal: ni ruido molesto ni daño en su muro."
+        },
+        {
+          "t": "p",
+          "x": "Hace de su casa un lugar de palabra amable: la casa iluminada alumbra a sus vecinos."
+        },
+        {
+          "t": "p",
+          "x": "Tiene paciencia con la dificultad de la vecindad: la recompensa va con lo que cuesta."
+        },
+        {
+          "t": "p",
+          "x": "Salude al vecino con una sonrisa: la sonrisa es caridad."
+        },
+        {
+          "t": "p",
+          "x": "Ayude al vecino a cargar cosas: la ayuda une corazones."
+        },
+        {
+          "t": "p",
+          "x": "Evite molestar al vecino con ruido alto: el respeto es la base de la vecindad."
+        },
+        {
+          "t": "p",
+          "x": "Guarde los secretos del vecino: no hable de su casa con otros."
+        },
+        {
+          "t": "p",
+          "x": "Comparta con el vecino en las fiestas: el compartir aumenta la cercanía."
+        },
+        {
+          "t": "p",
+          "x": "Pida disculpas si alguno de sus hijos falló con el vecino: disculparse reconcilia."
+        },
+        {
+          "t": "p",
+          "x": "Evite la murmuración sobre el vecino: la murmuración destruye la vecindad."
+        },
+        {
+          "t": "p",
+          "x": "Visite al vecino enfermo: la visita quita la soledad."
+        },
+        {
+          "t": "p",
+          "x": "Sea indulgente con el error del vecino: el perdón eleva el rango."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que el vecino tiene derecho sobre el musulmán: la vecindad es derecho de Alá."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que haga de sus vecinos buenos vecinos: el buen vecino es ayuda."
+        },
+        {
+          "t": "p",
+          "x": "Salude al vecino con una sonrisa: la sonrisa es caridad."
+        },
+        {
+          "t": "p",
+          "x": "Ayude al vecino a cargar cosas: la ayuda une corazones."
+        },
+        {
+          "t": "p",
+          "x": "Evite molestar al vecino con ruido alto: el respeto es la base de la vecindad."
+        },
+        {
+          "t": "p",
+          "x": "Guarde los secretos del vecino: no hable de su casa con otros."
+        },
+        {
+          "t": "p",
+          "x": "Comparta con el vecino en las fiestas: el compartir aumenta la cercanía."
+        },
+        {
+          "t": "p",
+          "x": "Pida disculpas si alguno de sus hijos falló con el vecino: disculparse reconcilia."
+        },
+        {
+          "t": "p",
+          "x": "Evite la murmuración sobre el vecino: la murmuración destruye la vecindad."
+        },
+        {
+          "t": "p",
+          "x": "Visite al vecino enfermo: la visita quita la soledad."
+        },
+        {
+          "t": "p",
+          "x": "Sea indulgente con el error del vecino: el perdón eleva el rango."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que el vecino tiene derecho sobre el musulmán: la vecindad es derecho de Alá."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que haga de sus vecinos buenos vecinos: el buen vecino es ayuda."
+        },
+        {
+          "t": "p",
+          "x": "Salude al vecino con una sonrisa: la sonrisa es caridad."
+        },
+        {
+          "t": "p",
+          "x": "Ayude al vecino a cargar cosas: la ayuda une corazones."
+        },
+        {
+          "t": "p",
+          "x": "Evite molestar al vecino con ruido alto: el respeto es la base de la vecindad."
+        },
+        {
+          "t": "p",
+          "x": "Guarde los secretos del vecino: no hable de su casa con otros."
+        },
+        {
+          "t": "p",
+          "x": "Comparta con el vecino en las fiestas: el compartir aumenta la cercanía."
+        },
+        {
+          "t": "p",
+          "x": "Pida disculpas si alguno de sus hijos falló con el vecino: disculparse reconcilia."
+        },
+        {
+          "t": "p",
+          "x": "Evite la murmuración sobre el vecino: la murmuración destruye la vecindad."
+        },
+        {
+          "t": "p",
+          "x": "Visite al vecino enfermo: la visita quita la soledad."
+        },
+        {
+          "t": "p",
+          "x": "Sea indulgente con el error del vecino: el perdón eleva el rango."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que el vecino tiene derecho sobre el musulmán: la vecindad es derecho de Alá."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que haga de sus vecinos buenos vecinos: el buen vecino es ayuda."
+        },
+        {
+          "t": "p",
+          "x": "Ofrezca al vecino un regalo sencillo: el regalo aumenta el afecto."
+        },
+        {
+          "t": "p",
+          "x": "Comparta con el vecino las alegrías y las tristezas: el compartir fortalece las relaciones."
+        },
+        {
+          "t": "p",
+          "x": "Evite dañar las propiedades del vecino: dañar es ilícito."
+        },
+        {
+          "t": "p",
+          "x": "Evite mirar la casa del vecino constantemente: mirar avergüenza."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que los mejores vecinos ante Alá son los mejores con sus vecinos: el bien trae el bien."
+        },
+        {
+          "t": "p",
+          "x": "Ayude al vecino viudo o viuda: ayudar a la viuda es recompensado."
+        },
+        {
+          "t": "p",
+          "x": "Evite causar molestias al vecino: la molestia es detestada por Alá."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá la guía para sus vecinos: la súplica cambia los corazones."
+        },
+        {
+          "t": "p",
+          "x": "Salude al vecino con una sonrisa: la sonrisa es caridad."
+        },
+        {
+          "t": "p",
+          "x": "Ayude al vecino a cargar cosas: la ayuda une corazones."
+        },
+        {
+          "t": "p",
+          "x": "Evite molestar al vecino con ruido alto: el respeto es la base de la vecindad."
+        },
+        {
+          "t": "p",
+          "x": "Guarde los secretos del vecino: no hable de su casa con otros."
+        },
+        {
+          "t": "p",
+          "x": "Comparta con el vecino en las fiestas: el compartir aumenta la cercanía."
+        },
+        {
+          "t": "p",
+          "x": "Pida disculpas si alguno de sus hijos falló con el vecino: disculparse reconcilia."
+        },
+        {
+          "t": "p",
+          "x": "Evite la murmuración sobre el vecino: la murmuración destruye la vecindad."
+        },
+        {
+          "t": "p",
+          "x": "Visite al vecino enfermo: la visita quita la soledad."
+        },
+        {
+          "t": "p",
+          "x": "Sea indulgente con el error del vecino: el perdón eleva el rango."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que el vecino tiene derecho sobre el musulmán: la vecindad es derecho de Alá."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que haga de sus vecinos buenos vecinos: el buen vecino es ayuda."
+        },
+        {
+          "t": "p",
+          "x": "Ofrezca al vecino un regalo sencillo: el regalo aumenta el afecto."
+        },
+        {
+          "t": "p",
+          "x": "Comparta con el vecino las alegrías y las tristezas: el compartir fortalece las relaciones."
+        },
+        {
+          "t": "p",
+          "x": "Evite dañar las propiedades del vecino: dañar es ilícito."
+        },
+        {
+          "t": "p",
+          "x": "Evite mirar la casa del vecino constantemente: mirar avergüenza."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que los mejores vecinos ante Alá son los mejores con sus vecinos: el bien trae el bien."
+        },
+        {
+          "t": "p",
+          "x": "Ayude al vecino viudo o viuda: ayudar a la viuda es recompensado."
+        },
+        {
+          "t": "p",
+          "x": "Evite causar molestias al vecino: la molestia es detestada por Alá."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá la guía para sus vecinos: la súplica cambia los corazones."
+        },
+        {
+          "t": "p",
+          "x": "Ofrezca al vecino un regalo sencillo: el regalo aumenta el afecto."
+        },
+        {
+          "t": "p",
+          "x": "Comparta con el vecino las alegrías y las tristezas: el compartir fortalece las relaciones."
+        },
+        {
+          "t": "p",
+          "x": "Evite dañar las propiedades del vecino: dañar es ilícito."
+        },
+        {
+          "t": "p",
+          "x": "Evite mirar la casa del vecino constantemente: mirar avergüenza."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que los mejores vecinos ante Alá son los mejores con sus vecinos: el bien trae el bien."
+        },
+        {
+          "t": "p",
+          "x": "Ayude al vecino viudo o viuda: ayudar a la viuda es recompensado."
+        },
+        {
+          "t": "p",
+          "x": "Evite causar molestias al vecino: la molestia es detestada por Alá."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá la guía para sus vecinos: la súplica cambia los corazones."
+        },
+        {
+          "t": "p",
+          "x": "Visita al anciano vecino con regularidad: visitar al anciano alegra su corazón."
+        },
+        {
+          "t": "p",
+          "x": "Evite tomar algo del vecino sin permiso: tomar sin permiso es agresión."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que la dignidad del vecino es la dignidad del hogar: el hogar honrado es bendecido."
+        },
+        {
+          "t": "p",
+          "x": "Evite mencionar los defectos del vecino a otros: mencionar defectos enfada a Alá."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que arregle el asunto de sus vecinos: arreglar la situación es de Alá."
+        },
+        {
+          "t": "p",
+          "x": "Agradece a Alá por un buen vecino: es de sus bendiciones que no se pueden contar."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الجار حق والتحية سنة. تحفظ المرأة أسرار جيرانها وتساعدهم بالقليل، وتعتذر عن أخطاء أولادها، وتبادر إلى الصلح، وترد التحيّة بأحسن منها، وتدعو الله لخير جيرانها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El vecino tiene derecho y el saludo es práctica recomendable. La mujer guarda los secretos de sus vecinos, los ayuda con poco, se disculpa por los errores de sus hijos, se adelanta a reconciliar, devuelve el saludo de la mejor manera y suplica por buenos vecinos."
+        }
+      ]
+    }
+  }
+}

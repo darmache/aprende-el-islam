@@ -1,0 +1,793 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0115",
+  "windowId": "women",
+  "number": 115,
+  "status": "published",
+  "titles": {
+    "ar": "متابعة الحمل وصحة الحامل",
+    "es": "El seguimiento del embarazo y la salud de la madre gestante"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس متابعة الحمل وصحة الحامل، فالحمل مسؤولية مشتركة بين الأم والطبيب، والفحص المبكر يحفظ الأم ويحفظ الجنين من تعب لا يُصلح."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata el seguimiento del embarazo y la salud de la madre gestante: el embarazo es responsabilidad compartida entre la madre y el médico, y la revisión temprana protege a la madre y al feto de un cansancio irreparable."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "ٱللَّهُ يَعْلَمُ مَا تَحْمِلُ كُلُّ أُنثَىٰ وَمَا تَغِيضُ ٱلْأَرْحَامُ وَمَا تَزْدَادُ ۖ وَكُلُّ شَىْءٍ عِندَهُۥ بِمِقْدَارٍ",
+          "ref": "الرعد: 8"
+        },
+        {
+          "t": "p",
+          "x": "الحمل نعمة وأمانة، وعلم الله بما تحمل كل أنثى، فالعناية به طاعة."
+        },
+        {
+          "t": "p",
+          "x": "وتحضر مواعيد الفحص بانتظام، فكل موعد يكشف ما لا تشعر به الحامل."
+        },
+        {
+          "t": "p",
+          "x": "وتصف أعراضها بصدق: الدوخة، والسخونة، والألم، والانتفاخ، فلا تخفي شيئًا من الطبيبة."
+        },
+        {
+          "t": "p",
+          "x": "وتأخذ الأدوية والمكملات بوصفة لا باستشارة صديقة، فبعض الأدوية خطيرة على الجنين."
+        },
+        {
+          "t": "p",
+          "x": "وتعتني بتغذيتها: بروتين وخضار وفواكه وماء، وتقلل السكر والملح."
+        },
+        {
+          "t": "p",
+          "x": "وتمشي يوميًا إن سمح الطبيب، فالحركة تقلل الانتفاخ وتحسن النوم."
+        },
+        {
+          "t": "p",
+          "x": "وتنام على جنبها الأيسر إن نصح الطبيب، وتكثر من وسائد الراحة."
+        },
+        {
+          "t": "p",
+          "x": "وتتوقف عن التدخين وجميع المشروبات الممنوعة، وتقرأ ما تحمل على الهاتف بانتباه."
+        },
+        {
+          "t": "p",
+          "x": "وتعرف علامات الخطر: نزيف، وصداع شديد، وانتفاخ الوجه واليدين، ونقص حركة الجنين، فتصل بالطوارئ فورًا."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع زوجها على حضور المواعيد، فالرعاية المشتركة تخفف الوحدة."
+        },
+        {
+          "t": "p",
+          "x": "وتخطط للولادة: المستشفى، والأمتعة، ومواعيد الطوارئ، فالتحضير يمنع الذعر."
+        },
+        {
+          "t": "p",
+          "x": "وتهيأ نفسًا للولادة بالدعاء وبالكلام الهادئ من الطبيبة، فالخوف يزيد الألم."
+        },
+        {
+          "t": "p",
+          "x": "وتتذكر أن الله يحفظها وولدها، وأن الدعاء والفحص يسيران معًا."
+        },
+        {
+          "t": "p",
+          "x": "تبدأ المتابعة المبكرة بمجرد معرفة الحمل، فلا تؤجل الزيارة الأولى."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الطبيبة عن الفحوص اللازمة لكل مرحلة، وعن مواعيدها."
+        },
+        {
+          "t": "p",
+          "x": "وتكتب أسئلتها قبل الموعد، فالقلق ينسى التفاصيل."
+        },
+        {
+          "t": "p",
+          "x": "تأخذ حمض الفوليك والحديد بحسب وصفة الطبيبة، لا بحسب تجارب الناس."
+        },
+        {
+          "t": "p",
+          "x": "تشرب ماءً كافيًا، وتقلل الكافيين والأطعمة عالية الملح."
+        },
+        {
+          "t": "p",
+          "x": "تأكل وجبات صغيرة متكررة إذا ضايقها الغثيان."
+        },
+        {
+          "t": "p",
+          "x": "تتجنب رفع الأشياء الثقيلة والوقوف الطويل بلا راحة."
+        },
+        {
+          "t": "p",
+          "x": "تستريح حين يتعب جسدها، فالراحة جزء من رعاية الجنين."
+        },
+        {
+          "t": "p",
+          "x": "تراقب حركة الجنين في الأشهر الأخيرة وتراجع الطبيبة عند أي نقص واضح."
+        },
+        {
+          "t": "p",
+          "x": "تنتبه لعلامات الطوارئ: نزيف، ألم شديد، صداع مع زغللة، تورم مفاجئ، حمى."
+        },
+        {
+          "t": "p",
+          "x": "تجهز حقيبة الولادة مبكرًا، وأرقام الطوارئ، وطريق المستشفى."
+        },
+        {
+          "t": "p",
+          "x": "تتناقش مع الطبيبة عن خطة الولادة والرضاعة المبكرة."
+        },
+        {
+          "t": "p",
+          "x": "تطلب دعم الأسرة في البيت، فلا تحمل كل شيء وحدها."
+        },
+        {
+          "t": "p",
+          "x": "تطمئن نفسها بالدعاء والذكر، فالقلق الزائد يرهقها."
+        },
+        {
+          "t": "p",
+          "x": "تلتزم بمواعيد متابعة الحمل ولو شعرت أنها بخير."
+        },
+        {
+          "t": "p",
+          "x": "تسأل الطبيبة عن أي عرض غير معتاد ولا تتأخر."
+        },
+        {
+          "t": "p",
+          "x": "تحرص على نوم كافٍ واستراحة أثناء النهار."
+        },
+        {
+          "t": "p",
+          "x": "تأكل طعامًا متوازنًا غنيًا بالحديد والبروتين والخضار."
+        },
+        {
+          "t": "p",
+          "x": "تشرب ماءً كافيًا وتقلل المشروبات الغازية."
+        },
+        {
+          "t": "p",
+          "x": "تمشي مشيًا خفيفًا إذا سمحت الطبيبة بذلك."
+        },
+        {
+          "t": "p",
+          "x": "تبتعد عن التدخين ودخانه وكل ما يضر الجنين."
+        },
+        {
+          "t": "p",
+          "x": "تتناول المكملات التي أوصت بها الطبيبة فقط."
+        },
+        {
+          "t": "p",
+          "x": "تتابع وزنها وزيادته الطبيعية مع المختصة."
+        },
+        {
+          "t": "p",
+          "x": "تعرف علامات الخطر: نزيف، ألم شديد، صداع حاد، نقص حركة الجنين."
+        },
+        {
+          "t": "p",
+          "x": "تجهز حقيبة الولادة مبكرًا لتقلل التوتر."
+        },
+        {
+          "t": "p",
+          "x": "تتعلم تمارين التنفس والاسترخاء للولادة."
+        },
+        {
+          "t": "p",
+          "x": "تطلب دعم الزوج والأسرة بدل كتمان التعب."
+        },
+        {
+          "t": "p",
+          "x": "تحافظ على الطمأنينة بالدعاء وقراءة القرآن."
+        },
+        {
+          "t": "p",
+          "x": "وتحضر دروس الحامل في المركز الصحي، فالمعرفة وقاية."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الطبيبة عن التمارين المناسبة للحمل، والحركة تخفف."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الأطعمة النيئة غير الموثوقة، والسلامة أولًا."
+        },
+        {
+          "t": "p",
+          "x": "وتنّام على جانبها الأيسر إن نصحت، فالراحة للجنين."
+        },
+        {
+          "t": "p",
+          "x": "وتشرب الحليب واللبن للعظام، والكالسيوم مهم."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الإجهاد الزائد في العمل المنزلي، والقليل يكفي."
+        },
+        {
+          "t": "p",
+          "x": "وتستمع إلى القرآن في غرفة النوم، والذكر يطمئن."
+        },
+        {
+          "t": "p",
+          "x": "وتحضر حقيبة الولادة قبل موعدها، والاستعداد يمنع الفزع."
+        },
+        {
+          "t": "p",
+          "x": "وتتحدث مع زوجها عن مخاوفها، والمشاركة تخفف."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الله على كل يوم يمر بسلام، والشكر من الإيمان."
+        },
+        {
+          "t": "p",
+          "x": "وتتابع وزن الجنين مع الطبيبة، فالنمط السليم ينمو."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الأطعمة المحرمة أو المشبوهة، فالحلال يحمي الجنين."
+        },
+        {
+          "t": "p",
+          "x": "وتنام مبكراً قبل منتصف الليل، فالنوم المبكر صحي."
+        },
+        {
+          "t": "p",
+          "x": "وتشرب ماءً نظيفاً كافياً، فالجفاف يضر الأم والجنين."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الأعمال الثقيلة في الشهور الأخيرة، فالحمل يحتاج الراحة."
+        },
+        {
+          "t": "p",
+          "x": "وتحضر دروس الولادة الطبيعية، فالمعرفة تقلل الخوف."
+        },
+        {
+          "t": "p",
+          "x": "وتتحدث مع أمها عن تجربة الولادة، فالتجربة تطمئن."
+        },
+        {
+          "t": "p",
+          "x": "وتحضر حقيبة المستشفى قبل الشهر التاسع، فلا تضطער وقت الولادة."
+        },
+        {
+          "t": "p",
+          "x": "وتصلي ركعتين شكراً عند كل تقدم في الحمل، فالشكر يزيد النعمة."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الله يحفظ الأم والجنين، فالرعاية والأمان من الله."
+        },
+        {
+          "t": "p",
+          "x": "وتتابع وزن الجنين مع الطبيبة، فالنمط السليم ينمو."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الأطعمة المحرمة أو المشبوهة، فالحلال يحمي الجنين."
+        },
+        {
+          "t": "p",
+          "x": "وتنام مبكراً قبل منتصف الليل، فالنوم المبكر صحي."
+        },
+        {
+          "t": "p",
+          "x": "وتشرب ماءً نظيفاً كافياً، فالجفاف يضر الأم والجنين."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الأعمال الثقيلة في الشهور الأخيرة، فالحمل يحتاج الراحة."
+        },
+        {
+          "t": "p",
+          "x": "وتحضر دروس الولادة الطبيعية، فالمعرفة تقلل الخوف."
+        },
+        {
+          "t": "p",
+          "x": "وتتحدث مع أمها عن تجربة الولادة، فالتجربة تطمئن."
+        },
+        {
+          "t": "p",
+          "x": "وتحضر حقيبة المستشفى قبل الشهر التاسع، فلا تضطער وقت الولادة."
+        },
+        {
+          "t": "p",
+          "x": "وتصلي ركعتين شكراً عند كل تقدم في الحمل، فالشكر يزيد النعمة."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الله يحفظ الأم والجنين، فالرعاية والأمان من الله."
+        },
+        {
+          "t": "p",
+          "x": "وتحضر دروس الحوامل في المركز، فالمعرفة تطمئن."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الطبيبة عن أي عرض غريب، ولا تتجاهل."
+        },
+        {
+          "t": "p",
+          "x": "وتنام على جانبها الأيسر إن نصحها الطبيب، فالراحة للجنين."
+        },
+        {
+          "t": "p",
+          "x": "وتشرب ماءً كافيًا يوميًا، فالجفاف يضر."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الأطعمة النيئة غير الموثوقة، والسلامة أولًا."
+        },
+        {
+          "t": "p",
+          "x": "وتحضر دروس الحوامل في المركز، فالمعرفة تطمئن."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الطبيبة عن أي عرض غريب، ولا تتجاهل."
+        },
+        {
+          "t": "p",
+          "x": "وتنام على جانبها الأيسر إن نصحها الطبيب، فالراحة للجنين."
+        },
+        {
+          "t": "p",
+          "x": "وتشرب ماءً كافيًا يوميًا، فالجفاف يضر."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الأطعمة النيئة غير الموثوقة، والسلامة أولًا."
+        },
+        {
+          "t": "p",
+          "x": "وتحضر دروس الحوامل في المركز الصحي، فالمعرفة وقاية."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الطبيبة عن التمارين المناسبة للحمل، والحركة تخفف."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الأطعمة النيئة غير الموثوقة، والسلامة أولًا."
+        },
+        {
+          "t": "p",
+          "x": "وتنّام على جانبها الأيسر إن نصحت، فالراحة للجنين."
+        },
+        {
+          "t": "p",
+          "x": "وتشرب الحليب واللبن للعظام، والكالسيوم مهم."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الإجهاد الزائد في العمل المنزلي، والقليل يكفي."
+        },
+        {
+          "t": "p",
+          "x": "وتستمع إلى القرآن في غرفة النوم، والذكر يطمئن."
+        },
+        {
+          "t": "p",
+          "x": "وتحضر حقيبة الولادة قبل موعدها، والاستعداد يمنع الفزع."
+        },
+        {
+          "t": "p",
+          "x": "وتتحدث مع زوجها عن مخاوفها، والمشاركة تخفف."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الله على كل يوم يمر بسلام، والشكر من الإيمان."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الله على كل تحسن، وتخفف التوقعات الكاملة."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "Dios sabe lo que cada hembra lleva [en sus vientre], y en cuanto se quedan cortos los úteros [en la gestación], y en cuanto exceden [el promedio]: pues con Él todo es [creado] de acuerdo a su ámbito y a su propósito.",
+          "ref": "Corán 13:8"
+        },
+        {
+          "t": "p",
+          "x": "El embarazo es bendición y depósito, y Alá sabe lo que lleva toda mujer: cuidarlo es obediencia."
+        },
+        {
+          "t": "p",
+          "x": "Asiste puntualmente a las citas de control: cada cita descubre lo que la gestante no siente."
+        },
+        {
+          "t": "p",
+          "x": "Describe sus síntomas con sinceridad —mareo, calor, dolor, hinchazón— y no esconde nada de la médica."
+        },
+        {
+          "t": "p",
+          "x": "Toma medicamentos y suplementos con receta, no con consejo de amiga: algunos son peligrosos para el feto."
+        },
+        {
+          "t": "p",
+          "x": "Cuida su alimentación: proteína, verduras, frutas y agua; reduce el azúcar y la sal."
+        },
+        {
+          "t": "p",
+          "x": "Camina a diario si el médico lo permite: el movimiento reduce la hinchazón y mejora el sueño."
+        },
+        {
+          "t": "p",
+          "x": "Duerme de lado izquierdo si el médico lo indica y multiplica las almohadas de apoyo."
+        },
+        {
+          "t": "p",
+          "x": "Deja el tabaco y todas las bebidas prohibidas y lee con atención lo que la embarazada debe evitar."
+        },
+        {
+          "t": "p",
+          "x": "Conoce las señales de peligro —sangrado, dolor de cabeza intenso, hinchazón de cara y manos, disminución de movimientos del feto— y llega a urgencias de inmediato."
+        },
+        {
+          "t": "p",
+          "x": "Anima a su esposo a asistir a las citas: el cuidado compartido alivia la soledad."
+        },
+        {
+          "t": "p",
+          "x": "Planifica el parto —hospital, maletín, números de urgencias—: preparar evita el pánico."
+        },
+        {
+          "t": "p",
+          "x": "Se prepara mentalmente para el parto con súplica y palabras serenas de la médica: el miedo aumenta el dolor."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que Alá la protege a ella y a su hijo, y que la súplica y la revisión van juntas."
+        },
+        {
+          "t": "p",
+          "x": "Empieza el seguimiento temprano apenas sabe del embarazo y no retrasa la primera visita."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta a la médica por las pruebas necesarias en cada etapa y sus fechas."
+        },
+        {
+          "t": "p",
+          "x": "Escribe sus preguntas antes de la cita: la ansiedad hace olvidar detalles."
+        },
+        {
+          "t": "p",
+          "x": "Toma ácido fólico y hierro según receta médica, no según experiencias ajenas."
+        },
+        {
+          "t": "p",
+          "x": "Bebe suficiente agua y reduce cafeína y alimentos muy salados."
+        },
+        {
+          "t": "p",
+          "x": "Come comidas pequeñas y frecuentes si la náusea la molesta."
+        },
+        {
+          "t": "p",
+          "x": "Evita levantar cosas pesadas y estar de pie mucho tiempo sin descanso."
+        },
+        {
+          "t": "p",
+          "x": "Descansa cuando su cuerpo se cansa: descansar es parte de cuidar al feto."
+        },
+        {
+          "t": "p",
+          "x": "Observa el movimiento del feto en los últimos meses y consulta ante cualquier disminución clara."
+        },
+        {
+          "t": "p",
+          "x": "Atiende a señales de urgencia: sangrado, dolor fuerte, dolor de cabeza con visión borrosa, hinchazón repentina, fiebre."
+        },
+        {
+          "t": "p",
+          "x": "Prepara la bolsa del parto con anticipación, números de emergencia y ruta al hospital."
+        },
+        {
+          "t": "p",
+          "x": "Habla con la médica sobre el plan de parto y la lactancia temprana."
+        },
+        {
+          "t": "p",
+          "x": "Pide apoyo de la familia en casa y no carga con todo sola."
+        },
+        {
+          "t": "p",
+          "x": "Se tranquiliza con súplica y recuerdo: la ansiedad excesiva la agota."
+        },
+        {
+          "t": "p",
+          "x": "Cumple las citas de seguimiento del embarazo aunque te sientas bien."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta a la médica por cualquier síntoma raro y no te retrases."
+        },
+        {
+          "t": "p",
+          "x": "Procura dormir suficiente y descansar durante el día."
+        },
+        {
+          "t": "p",
+          "x": "Come comida equilibrada rica en hierro, proteína y verduras."
+        },
+        {
+          "t": "p",
+          "x": "Bebe suficiente agua y reduce las bebidas gaseosas."
+        },
+        {
+          "t": "p",
+          "x": "Camina suave si la médica lo permite."
+        },
+        {
+          "t": "p",
+          "x": "Aléjate del tabaco, de su humo y de todo lo que daña al feto."
+        },
+        {
+          "t": "p",
+          "x": "Toma solo los suplementos que indicó la médica."
+        },
+        {
+          "t": "p",
+          "x": "Sigue tu peso y su aumento normal con la especialista."
+        },
+        {
+          "t": "p",
+          "x": "Conoce señales de peligro: sangrado, dolor fuerte, dolor de cabeza intenso, menos movimiento del feto."
+        },
+        {
+          "t": "p",
+          "x": "Prepara la bolsa del parto con anticipación para reducir tensión."
+        },
+        {
+          "t": "p",
+          "x": "Aprende ejercicios de respiración y relajación para el parto."
+        },
+        {
+          "t": "p",
+          "x": "Pide apoyo del esposo y la familia en vez de ocultar el cansancio."
+        },
+        {
+          "t": "p",
+          "x": "Cuida tu tranquilidad con súplica y lectura del Corán."
+        },
+        {
+          "t": "p",
+          "x": "Asista a clases para embarazadas en el centro de salud: el conocimiento previene."
+        },
+        {
+          "t": "p",
+          "x": "Pregunte a la médica por ejercicios adecuados al embarazo: el movimiento alivia."
+        },
+        {
+          "t": "p",
+          "x": "Evite alimentos crudos no confiables: la seguridad primero."
+        },
+        {
+          "t": "p",
+          "x": "Duerma de lado izquierdo si se lo indica: el descanso es para el feto."
+        },
+        {
+          "t": "p",
+          "x": "Beba leche y consuma lácteos para los huesos: el calcio es importante."
+        },
+        {
+          "t": "p",
+          "x": "Evite el esfuerzo excesivo en las tareas del hogar: poco basta."
+        },
+        {
+          "t": "p",
+          "x": "Escuche el Corán en el dormitorio: el recuerdo tranquiliza."
+        },
+        {
+          "t": "p",
+          "x": "Prepare la bolsa del parto antes de la fecha: la preparación evita el pánico."
+        },
+        {
+          "t": "p",
+          "x": "Hable con su esposo sobre sus miedos: compartir alivia."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a Alá por cada día que pasa en paz: la gratitud es fe."
+        },
+        {
+          "t": "p",
+          "x": "Siga el peso del feto con la médica: el crecimiento adecuado se desarrolla."
+        },
+        {
+          "t": "p",
+          "x": "Evite alimentos prohibidos o sospechosos: lo lícito protege al feto."
+        },
+        {
+          "t": "p",
+          "x": "Durma temprano antes de medianoche: el sueño temprano es saludurable."
+        },
+        {
+          "t": "p",
+          "x": "Beba agua limpia suficiente: la deshidratación daña a la madre y al feto."
+        },
+        {
+          "t": "p",
+          "x": "Evite el esfuerzo excesivo en los últimos meses: el embarazo necesita descanso."
+        },
+        {
+          "t": "p",
+          "x": "Asista a clases de parto natural: el conocimiento reduce el miedo."
+        },
+        {
+          "t": "p",
+          "x": "Hable con su madre sobre su experiencia de parto: la experiencia tranquiliza."
+        },
+        {
+          "t": "p",
+          "x": "Prepare la bolsa del hospital antes del noveno mes: no se asuste al momento del parto."
+        },
+        {
+          "t": "p",
+          "x": " rece dos rak'at de agradecimiento por cada avance en el embarazo: la gratitud aumenta la bendición."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que Alá protege a la madre y al feto: el cuidado y la seguridad vienen de Alá."
+        },
+        {
+          "t": "p",
+          "x": "Siga el peso del feto con la médica: el crecimiento adecuado se desarrolla."
+        },
+        {
+          "t": "p",
+          "x": "Evite alimentos prohibidos o sospechosos: lo lícito protege al feto."
+        },
+        {
+          "t": "p",
+          "x": "Durma temprano antes de medianoche: el sueño temprano es saludurable."
+        },
+        {
+          "t": "p",
+          "x": "Beba agua limpia suficiente: la deshidratación daña a la madre y al feto."
+        },
+        {
+          "t": "p",
+          "x": "Evite el esfuerzo excesivo en los últimos meses: el embarazo necesita descanso."
+        },
+        {
+          "t": "p",
+          "x": "Asista a clases de parto natural: el conocimiento reduce el miedo."
+        },
+        {
+          "t": "p",
+          "x": "Hable con su madre sobre su experiencia de parto: la experiencia tranquiliza."
+        },
+        {
+          "t": "p",
+          "x": "Prepare la bolsa del hospital antes del noveno mes: no se asuste al momento del parto."
+        },
+        {
+          "t": "p",
+          "x": " rece dos rak'at de agradecimiento por cada avance en el embarazo: la gratitud aumenta la bendición."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que Alá protege a la madre y al feto: el cuidado y la seguridad vienen de Alá."
+        },
+        {
+          "t": "p",
+          "x": "Asista a clases para embarazadas en el centro: el conocimiento tranquiliza."
+        },
+        {
+          "t": "p",
+          "x": "Pregunte a la médica por cualquier síntoma extraño y no lo ignore."
+        },
+        {
+          "t": "p",
+          "x": "Duerma de lado izquierdo si se lo indica el médico: el descanso es para el feto."
+        },
+        {
+          "t": "p",
+          "x": "Beba suficiente agua a diario: la deshidratación daña."
+        },
+        {
+          "t": "p",
+          "x": "Evite alimentos crudos no confiables: la seguridad primero."
+        },
+        {
+          "t": "p",
+          "x": "Asista a clases para embarazadas en el centro: el conocimiento tranquiliza."
+        },
+        {
+          "t": "p",
+          "x": "Pregunte a la médica por cualquier síntoma extraño y no lo ignore."
+        },
+        {
+          "t": "p",
+          "x": "Duerma de lado izquierdo si se lo indica el médico: el descanso es para el feto."
+        },
+        {
+          "t": "p",
+          "x": "Beba suficiente agua a diario: la deshidratación daña."
+        },
+        {
+          "t": "p",
+          "x": "Evite alimentos crudos no confiables: la seguridad primero."
+        },
+        {
+          "t": "p",
+          "x": "Asista a clases para embarazadas en el centro de salud: el conocimiento previene."
+        },
+        {
+          "t": "p",
+          "x": "Pregunte a la médica por ejercicios adecuados al embarazo: el movimiento alivia."
+        },
+        {
+          "t": "p",
+          "x": "Evite alimentos crudos no confiables: la seguridad primero."
+        },
+        {
+          "t": "p",
+          "x": "Duerma de lado izquierdo si se lo indica: el descanso es para el feto."
+        },
+        {
+          "t": "p",
+          "x": "Beba leche y consuma lácteos para los huesos: el calcio es importante."
+        },
+        {
+          "t": "p",
+          "x": "Evite el esfuerzo excesivo en las tareas del hogar: poco basta."
+        },
+        {
+          "t": "p",
+          "x": "Escuche el Corán en el dormitorio: el recuerdo tranquiliza."
+        },
+        {
+          "t": "p",
+          "x": "Prepare la bolsa del parto antes de la fecha: la preparación evita el pánico."
+        },
+        {
+          "t": "p",
+          "x": "Hable con su esposo sobre sus miedos: compartir alivia."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a Alá por cada día que pasa en paz: la gratitud es fe."
+        },
+        {
+          "t": "p",
+          "x": "Agradece a Alá cada mejora y reduce las expectativas perfectas."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الحمل نعمة تحتاج متابعة. تحضر الحامل مواعيد الفحص وتصف أعراضها ولا تأخذ دواءً بلا وصفة، وتعتني بالتغذية والحركة والنوم، وتعرف علامات الخطر وتهيأ للولادة بالدعاء."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El embarazo es bendición que necesita seguimiento. La gestante acude a las citas, describe sus síntomas y no toma medicamento sin receta, cuida alimentación, movimiento y sueño, conoce las señales de peligro y se prepara para el parto con súplica."
+        }
+      ]
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "women",
-  "count": 110,
+  "count": 120,
   "lessons": [
     {
       "id": "women-0001",
@@ -991,6 +991,96 @@
       "titles": {
         "ar": "اكتئاب ما بعد الولادة ورعاية الأم النفسية",
         "es": "La depresión posparto y el cuidado psicológico de la madre"
+      }
+    },
+    {
+      "id": "women-0111",
+      "number": 111,
+      "status": "published",
+      "titles": {
+        "ar": "حفظ القرآن وتدبره في حياة المرأة",
+        "es": "Memorizar y meditar el Corán en la vida de la mujer"
+      }
+    },
+    {
+      "id": "women-0112",
+      "number": 112,
+      "status": "published",
+      "titles": {
+        "ar": "القناعة وحسن الظن بالله في مال المرأة",
+        "es": "La contentamiento y la buena opinión de Alá en el dinero de la mujer"
+      }
+    },
+    {
+      "id": "women-0113",
+      "number": 113,
+      "status": "published",
+      "titles": {
+        "ar": "استخدام المرأة للتقنية بوعي وأمان",
+        "es": "El uso consciente y seguro de la tecnología por la mujer"
+      }
+    },
+    {
+      "id": "women-0114",
+      "number": 114,
+      "status": "published",
+      "titles": {
+        "ar": "أدب اللسان عند المرأة: الصدق وترك الغيبة",
+        "es": "El buen uso de la lengua en la mujer: veracidad y no murmurar"
+      }
+    },
+    {
+      "id": "women-0115",
+      "number": 115,
+      "status": "published",
+      "titles": {
+        "ar": "متابعة الحمل وصحة الحامل",
+        "es": "El seguimiento del embarazo y la salud de la madre gestante"
+      }
+    },
+    {
+      "id": "women-0116",
+      "number": 116,
+      "status": "published",
+      "titles": {
+        "ar": "نظافة البيت وسلامة الغذاء في حياة المرأة",
+        "es": "La limpieza del hogar y la seguridad alimentaria en la vida de la mujer"
+      }
+    },
+    {
+      "id": "women-0117",
+      "number": 117,
+      "status": "published",
+      "titles": {
+        "ar": "الأمانات والصدق في عمل المرأة",
+        "es": "La honestidad en el trabajo de la mujer"
+      }
+    },
+    {
+      "id": "women-0118",
+      "number": 118,
+      "status": "published",
+      "titles": {
+        "ar": "حسن الجوار وأدب التعامل مع الناس",
+        "es": "La buena vecindad y el trato cortés con la gente"
+      }
+    },
+    {
+      "id": "women-0119",
+      "number": 119,
+      "status": "published",
+      "titles": {
+        "ar": "التطوع وخدمة المجتمع في حياة المرأة",
+        "es": "El voluntariado y el servicio a la comunidad en la vida de la mujer"
+      }
+    },
+    {
+      "id": "women-0120",
+      "number": 120,
+      "status": "published",
+      "titles": {
+        "ar": "خلاصة الطريق: الاستمرار على الطاعة بعد النافذة",
+        "es": "Conclusión: persistir en la obediencia después de la ventana"
       }
     }
   ]

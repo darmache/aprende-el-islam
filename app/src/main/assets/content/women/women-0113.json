@@ -1,0 +1,721 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0113",
+  "windowId": "women",
+  "number": 113,
+  "status": "published",
+  "titles": {
+    "ar": "استخدام المرأة للتقنية بوعي وأمان",
+    "es": "El uso consciente y seguro de la tecnología por la mujer"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس استخدام المرأة للتقنية بوعي، فالهاتف أداة نافعة قد تصير فتنة إن ضُبط بلا حكمة، والوعي أقوى حصين من الفلاتر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata el uso consciente y seguro de la tecnología por la mujer: el teléfono es un instrumento útil que puede volverse tentación si se controla sin sabiduría, y la conciencia es una fortaleza más fuerte que los filtros."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِۦ عِلْمٌ ۚ إِنَّ ٱلسَّمْعَ وَٱلْبَصَرَ وَٱلْفُؤَادَ كُلُّ أُو۟لَٰٓئِكَ كَانَ عَنْهُ مَسْـُٔولًۭا",
+          "ref": "الإسراء: 36"
+        },
+        {
+          "t": "p",
+          "x": "التقنية نعمة من الله، ومن حمد الله على النعمة استعملها في طاعته، ومن كفر بها استعملها في معصيته."
+        },
+        {
+          "t": "p",
+          "x": "وتحدد المرأة وقتًا محددًا للجوال، فلا تفتحه بلا هدف كل ساعة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذف الحسابات التي تشغّلها وتستهلك وقتها دون منفعة، فالمتابعة الكثيرة تسرق الخاطر."
+        },
+        {
+          "t": "p",
+          "x": "وتستخدم الجوال في الخير: تعلم، وتقرأ، وتصلي، وتؤدي عملاً نافعًا."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الأسرار ولا ترسل صورها لأي جهة، فما انتشر مرة لا يعود."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الحديث الطويل مع مجهول، فالصوت الودود قد يكون ابتزازًا."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ بيانات البطاقات والحسابات ولا تكتبها في ملاحظة مفتوحة."
+        },
+        {
+          "t": "p",
+          "x": "وتحترم الخصوصية فلا تصور من في بيته ولا تنشر ما لا يخصها."
+        },
+        {
+          "t": "p",
+          "x": "وتلاحظ أثر الشاشة على نومها ونظرها، فتقيّد الاستخدام قبل النوم."
+        },
+        {
+          "t": "p",
+          "x": "وتهرب من المقارنة بمن يظهر مثاليًا، فما يُنشر صورة مختارة."
+        },
+        {
+          "t": "p",
+          "x": "وتعلّم أولادها استخدام الجوال باتفاقيات واضحة، وتعرف ما يشاهدون."
+        },
+        {
+          "t": "p",
+          "x": "وإذا تعرضت لسخرية أو تهديد، لم ترد ولا تدفع، وحفظت الدليل وأبلغت."
+        },
+        {
+          "t": "p",
+          "x": "وتتذكر أن الله يعلم السر وأخفى، وأن الحساب يوم القيامة."
+        },
+        {
+          "t": "p",
+          "x": "وتضع للجوال مكانًا في البيت خارج غرفة النوم، فالبعد يحفظ الطمأنينة."
+        },
+        {
+          "t": "p",
+          "x": "وتبدأ يومها بذكر الله لا بفتح الإشعارات، فبداية اليوم تحدد مزاجه."
+        },
+        {
+          "t": "p",
+          "x": "وتغلق الإشعارات غير الضرورية، فكل صوت يسحب الانتباه."
+        },
+        {
+          "t": "p",
+          "x": "وتخصص مكانًا للشحن خارج غرفة النوم، لتنام بلا تصفح متأخر."
+        },
+        {
+          "t": "p",
+          "x": "وتراجع إعدادات الخصوصية في حساباتها، فلا تجعل صورها للعامة بلا حاجة."
+        },
+        {
+          "t": "p",
+          "x": "ولا تقبل طلبات من مجهولين، ولا تدخل مجموعات مشبوهة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من نشر موقع بيتها أو جدول سفرها، فبعض المعلومات خطرها في جمعها."
+        },
+        {
+          "t": "p",
+          "x": "وإذا رأت محتوى يضر قلبها، حظرته فورًا دون جدال مع نفسها."
+        },
+        {
+          "t": "p",
+          "x": "وتستخدم كلمة مرور قوية وتفعيلًا بخطوتين، فالحماية مسؤولية."
+        },
+        {
+          "t": "p",
+          "x": "ولا ترسل رمز التحقق لأحد، ولو ادعى أنه دعم فني."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أبناءها قاعدة: لا صور، لا عنوان، لا أسرار، مع أي غريب."
+        },
+        {
+          "t": "p",
+          "x": "وتجلس مع ولدها يشرح لها ما يشاهده، فالحوار خير من التجسس وحده."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل وقتًا بلا شاشات في البيت، فيعود الكلام والنظر الحقيقي."
+        },
+        {
+          "t": "p",
+          "x": "وتستخدم التقنية لتعلم مهارة أو حفظ قرآن أو عمل نافع."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل نفسها كل أسبوع: هل الجوال خادمي أم سائدي؟"
+        },
+        {
+          "t": "p",
+          "x": "تضع كلمة مرور قوية مختلفة لكل حساب مهم."
+        },
+        {
+          "t": "p",
+          "x": "تفعّل التحقق بخطوتين في البريد والتطبيقات المالية."
+        },
+        {
+          "t": "p",
+          "x": "لا تضغط الروابط المجهولة في الرسائل، ولو بدت عاجلة."
+        },
+        {
+          "t": "p",
+          "x": "تتحقق من الرقم أو الحساب قبل تحويل أي مبلغ."
+        },
+        {
+          "t": "p",
+          "x": "تحدث هاتفها ونظامها لتسد الثغرات الأمنية."
+        },
+        {
+          "t": "p",
+          "x": "تستخدم شبكة آمنة ولا تدخل بياناتها على واي فاي عام."
+        },
+        {
+          "t": "p",
+          "x": "تحفظ نسخة من ملفاتها المهمة في مكان آمن."
+        },
+        {
+          "t": "p",
+          "x": "لا تشارك صور أطفالها أو عنوان بيتها مع الجمهور."
+        },
+        {
+          "t": "p",
+          "x": "تضبط خصوصية القصص والمنشورات لأقرب الناس فقط."
+        },
+        {
+          "t": "p",
+          "x": "تراقب وقت الشاشة الأسبوعي وتقلله تدريجيًا."
+        },
+        {
+          "t": "p",
+          "x": "تخصص ساعة بلا هاتف قبل النوم لتحسن نومها."
+        },
+        {
+          "t": "p",
+          "x": "تضع الهاتف بعيدًا وقت الأكل والجلوس مع أهلها."
+        },
+        {
+          "t": "p",
+          "x": "تتعلم مهارة جديدة عبر التقنية بدل التصفح العشوائي."
+        },
+        {
+          "t": "p",
+          "x": "تبلغ عن الحسابات المسيئة أو المحتالة ولا تجادلها."
+        },
+        {
+          "t": "p",
+          "x": "وتراجع تطبيقات الهاتف كل شهر، وتحذف ما لا يستخدم."
+        },
+        {
+          "t": "p",
+          "x": "وتضع قاعدة: لا هاتف على مائدة الطعام، فالوقت العائلي ثمين."
+        },
+        {
+          "t": "p",
+          "x": "وتختار محتوى مفيدًا: علم، دين، تطوير ذات."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من المقارنة بمن يظهرون حياة مثالية، فالصورة منتقاة."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أبناءها أن يحموا أنفسهم على الإنترنت، والحماية قبل الاستخدام."
+        },
+        {
+          "t": "p",
+          "x": "وتستخدم كلمة مرور قوية ولا تشاركها مع أحد."
+        },
+        {
+          "t": "p",
+          "x": "وتتحقق من صحة الأخبار قبل مشاركتها، والنشر النافع."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل وقت الشاشة معقولًا، فالحقيقة خارج الشاشة."
+        },
+        {
+          "t": "p",
+          "x": "وتتحدث مع أهلها عن مخاطر الإنترنت، والتوعية وقاية."
+        },
+        {
+          "t": "p",
+          "x": "وتستيقظ دون هاتف، فبداية اليوم بالذكر."
+        },
+        {
+          "t": "p",
+          "x": "وتضع الهاتف في غرفة أخرى وقت الصلاة، فالتقرب لله أول."
+        },
+        {
+          "t": "p",
+          "x": "وتراجع تطبيقات التواصل كل أسبوع، وتحذف ما يضيع الوقت."
+        },
+        {
+          "t": "p",
+          "x": "وتختار متابعة من يقدم علمًا أو دينًا مفيدًا."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من إعطاء البيانات الشخصية لمواقع غير موثوقة."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أبناءها قاعدة: لا صورًا خاصة، لا عناوين، لا أسرارًا."
+        },
+        {
+          "t": "p",
+          "x": "وتستيقظ لصلاة الفجر قبل النظر للهاتف، فبداية اليوم بالصلاة."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل وقت الشاشة محددًا بمؤقت، فالانضباط ينظم الحياة."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الجدال في مجموعات واتساب، فالجدال يزيد التوتر."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك في مجموعات تعلم النافع، فالمجموعة النافعة تفيد."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الهاتف خادم لا السيد، والسيد الله وحده."
+        },
+        {
+          "t": "p",
+          "x": "وتضع الهاتف في غرفة أخرى وقت الصلاة، فالتقرب لله أول."
+        },
+        {
+          "t": "p",
+          "x": "وتراجع تطبيقات التواصل كل أسبوع، وتحذف ما يضيع الوقت."
+        },
+        {
+          "t": "p",
+          "x": "وتختار متابعة من يقدم علمًا أو دينًا مفيدًا."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من إعطاء البيانات الشخصية لمواقع غير موثوقة."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أبناءها قاعدة: لا صورًا خاصة، لا عناوين، لا أسرارًا."
+        },
+        {
+          "t": "p",
+          "x": "وتستيقظ لصلاة الفجر قبل النظر للهاتف، فبداية اليوم بالصلاة."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل وقت الشاشة محددًا بمؤقت، فالانضباط ينظم الحياة."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب الجدال في مجموعات واتساب، فالجدال يزيد التوتر."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك في مجموعات تعلم النافع، فالمجموعة النافعة تفيد."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الهاتف خادم لا السيد، والسيد الله وحده."
+        },
+        {
+          "t": "p",
+          "x": "وتحمي عينيها من الشاشات ليلاً، فالضوء الأزرق يؤذي النظر."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع أسرتها على قراءة القرآن في البيت، فالبيت الذي يقرأ يملأه السكينة."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب مداخل من مواقع مجهولة، والحذر."
+        },
+        {
+          "t": "p",
+          "x": "وتخصص ساعة أسبوعيًا للتعلم عبر الإنترنت، التعلم ينفع."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الله على التقنية التي تنفع، ولا تُستخدم في الضار."
+        },
+        {
+          "t": "p",
+          "x": "وتحمي عينيها من الشاشات ليلاً، فالضوء الأزرق يؤذي النظر."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع أسرتها على قراءة القرآن في البيت، فالبيت الذي يقرأ يملأه السكينة."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب مداخل من مواقع مجهولة، والحذر."
+        },
+        {
+          "t": "p",
+          "x": "وتخصص ساعة أسبوعيًا للتعلم عبر الإنترنت، التعلم ينفع."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الله على التقنية التي تنفع، ولا تُستخدم في الضار."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أن أفضل استعمال ما يقرب من الله، وأن الفراغ والكسل أبواب الشيطان."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "Y no te ocupes de aquello de lo que no tienes conocimiento: ¡en verdad, el oído, la vista y el corazón --todos ellos-- habrán de responder por ello [en el Día del Juicio]!",
+          "ref": "Corán 17:36"
+        },
+        {
+          "t": "p",
+          "x": "La tecnología es bendición de Alá: quien agradece la usa en obediencia, y quien no agradece la usa en desobediencia."
+        },
+        {
+          "t": "p",
+          "x": "La mujer fija un tiempo concreto para el móvil y no lo abre sin propósito cada hora."
+        },
+        {
+          "t": "p",
+          "x": "Elimina las cuentas que la ocupan sin beneficio: el exceso de seguimiento roba la atención."
+        },
+        {
+          "t": "p",
+          "x": "Usa el móvil para el bien: aprender, leer, orar y cumplir una obra útil."
+        },
+        {
+          "t": "p",
+          "x": "Guarda sus secretos y no envía sus fotos a nadie: lo que se difundió una vez no vuelve."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de la charla larga con desconocido: la voz amable puede ser chantaje."
+        },
+        {
+          "t": "p",
+          "x": "Guarda los datos de sus tarjetas y cuentas y no los escribe en una nota abierta."
+        },
+        {
+          "t": "p",
+          "x": "Respeta la intimidad y no graba a quien está en su casa ni publica lo que no le concierne."
+        },
+        {
+          "t": "p",
+          "x": "Observa el efecto de la pantalla en su sueño y su vista: limita el uso antes de dormir."
+        },
+        {
+          "t": "p",
+          "x": "Evita compararse con quien aparenta ser perfecto: lo publicado es una foto elegida."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos el uso del móvil con acuerdos claros y sabe qué ven."
+        },
+        {
+          "t": "p",
+          "x": "Si sufre burla o amenaza, no responde ni paga, guarda la prueba y denuncia."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que Alá conoce lo secreto y más oculto, y que habrá rendición de cuentas el Día del Juicio."
+        },
+        {
+          "t": "p",
+          "x": "Coloca el móvil en un lugar de la casa fuera del dormitorio: la distancia conserva la tranquilidad."
+        },
+        {
+          "t": "p",
+          "x": "Empieza su día con el recuerdo de Alá, no abriendo notificaciones: el inicio marca el ánimo."
+        },
+        {
+          "t": "p",
+          "x": "Apaga las notificaciones innecesarias: cada sonido roba atención."
+        },
+        {
+          "t": "p",
+          "x": "Deja el cargador fuera del dormitorio para dormir sin navegación tardía."
+        },
+        {
+          "t": "p",
+          "x": "Revisa la privacidad de sus cuentas y no deja sus fotos públicas sin necesidad."
+        },
+        {
+          "t": "p",
+          "x": "No acepta solicitudes de desconocidos ni entra en grupos sospechosos."
+        },
+        {
+          "t": "p",
+          "x": "Evita publicar la ubicación de su casa o su horario de viaje: algunas informaciones son peligrosas juntas."
+        },
+        {
+          "t": "p",
+          "x": "Si ve contenido que daña su corazón, lo bloquea de inmediato sin discutir consigo misma."
+        },
+        {
+          "t": "p",
+          "x": "Usa contraseña fuerte y verificación en dos pasos: protegerse es responsabilidad."
+        },
+        {
+          "t": "p",
+          "x": "No envía códigos de verificación a nadie, aunque diga ser soporte técnico."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos la regla: ni fotos, ni dirección, ni secretos con desconocidos."
+        },
+        {
+          "t": "p",
+          "x": "Se sienta con su hijo para que le explique qué ve: el diálogo es mejor que solo vigilar."
+        },
+        {
+          "t": "p",
+          "x": "Fija un tiempo sin pantallas en casa para que vuelva la palabra y la mirada real."
+        },
+        {
+          "t": "p",
+          "x": "Usa la tecnología para aprender una habilidad, memorizar Corán o hacer un trabajo útil."
+        },
+        {
+          "t": "p",
+          "x": "Se pregunta cada semana: ¿el móvil me sirve a mí o yo le sirvo a él?"
+        },
+        {
+          "t": "p",
+          "x": "Usa una contraseña fuerte y distinta para cada cuenta importante."
+        },
+        {
+          "t": "p",
+          "x": "Activa la verificación en dos pasos en correo y apps financieras."
+        },
+        {
+          "t": "p",
+          "x": "No pulses enlaces desconocidos en mensajes, aunque parezcan urgentes."
+        },
+        {
+          "t": "p",
+          "x": "Verifica número o cuenta antes de transferir dinero."
+        },
+        {
+          "t": "p",
+          "x": "Actualiza el teléfono y el sistema para cerrar fallos de seguridad."
+        },
+        {
+          "t": "p",
+          "x": "Usa redes seguras y no ingreses tus datos en wifi público."
+        },
+        {
+          "t": "p",
+          "x": "Guarda copia de tus archivos importantes en un lugar seguro."
+        },
+        {
+          "t": "p",
+          "x": "No compartas fotos de tus hijos ni la dirección de tu casa con el público."
+        },
+        {
+          "t": "p",
+          "x": "Ajusta la privacidad de historias y publicaciones solo a personas cercanas."
+        },
+        {
+          "t": "p",
+          "x": "Revisa el tiempo de pantalla semanal y redúcelo poco a poco."
+        },
+        {
+          "t": "p",
+          "x": "Reserva una hora sin teléfono antes de dormir para mejorar el sueño."
+        },
+        {
+          "t": "p",
+          "x": "Aleja el teléfono en la comida y al sentarte con tu familia."
+        },
+        {
+          "t": "p",
+          "x": "Aprende una habilidad nueva con la tecnología en vez de navegar al azar."
+        },
+        {
+          "t": "p",
+          "x": "Denuncia cuentas abusivas o fraudulentas y no discutas con ellas."
+        },
+        {
+          "t": "p",
+          "x": "Revise sus aplicaciones cada mes y borre las que no use."
+        },
+        {
+          "t": "p",
+          "x": "Fije una regla: no hay teléfono en la mesa de comer; el tiempo familiar es valioso."
+        },
+        {
+          "t": "p",
+          "x": "Elija contenido útil: conocimiento, religión, desarrollo personal."
+        },
+        {
+          "t": "p",
+          "x": "Evite compararse con quienes aparentan vida perfecta: la imagen está seleccionada."
+        },
+        {
+          "t": "p",
+          "x": "Enseñe a sus hijos a protegerse en internet: la protección antes que el uso."
+        },
+        {
+          "t": "p",
+          "x": "Use contraseña fuerte y no la comparta con nadie."
+        },
+        {
+          "t": "p",
+          "x": "Verifique la veracidad de las noticias antes de compartirlas: publicar responsablemente."
+        },
+        {
+          "t": "p",
+          "x": "Haga el tiempo de pantalla razonable: la verdad está fuera de la pantalla."
+        },
+        {
+          "t": "p",
+          "x": "Hable con su familia sobre los riesgos de internet: la conciencia previene."
+        },
+        {
+          "t": "p",
+          "x": "Despierte sin teléfono: comience el día con el dhikr."
+        },
+        {
+          "t": "p",
+          "x": "Ponga el teléfono en otra habitación al rezar: acercarse a Alá es primero."
+        },
+        {
+          "t": "p",
+          "x": "Revise las aplicaciones de comunicación cada semana y borre las que pierden tiempo."
+        },
+        {
+          "t": "p",
+          "x": "Siga a quien ofrece ciencia o religión útil."
+        },
+        {
+          "t": "p",
+          "x": "Evite dar datos personales a sitios no confiables."
+        },
+        {
+          "t": "p",
+          "x": "Enseñe a sus hijos la regla: ni imágenes privadas, ni direcciones, ni secretos."
+        },
+        {
+          "t": "p",
+          "x": "Despierte para la oración del alba antes de mirar el teléfono: empiece el día con la oración."
+        },
+        {
+          "t": "p",
+          "x": "Fije el tiempo de pantalla con un temporizador: la disciplina organiza la vida."
+        },
+        {
+          "t": "p",
+          "x": "Evite discutir en grupos de WhatsApp: la discusión aumenta la tensión."
+        },
+        {
+          "t": "p",
+          "x": "Participe en grupos que enseñan lo útil: el grupo útil beneficia."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que el teléfono es sirviente, no señor; el señor es solo Alá."
+        },
+        {
+          "t": "p",
+          "x": "Ponga el teléfono en otra habitación al rezar: acercarse a Alá es primero."
+        },
+        {
+          "t": "p",
+          "x": "Revise las aplicaciones de comunicación cada semana y borre las que pierden tiempo."
+        },
+        {
+          "t": "p",
+          "x": "Siga a quien ofrece ciencia o religión útil."
+        },
+        {
+          "t": "p",
+          "x": "Evite dar datos personales a sitios no confiables."
+        },
+        {
+          "t": "p",
+          "x": "Enseñe a sus hijos la regla: ni imágenes privadas, ni direcciones, ni secretos."
+        },
+        {
+          "t": "p",
+          "x": "Despierte para la oración del alba antes de mirar el teléfono: empiece el día con la oración."
+        },
+        {
+          "t": "p",
+          "x": "Fije el tiempo de pantalla con un temporizador: la disciplina organiza la vida."
+        },
+        {
+          "t": "p",
+          "x": "Evite discutir en grupos de WhatsApp: la discusión aumenta la tensión."
+        },
+        {
+          "t": "p",
+          "x": "Participe en grupos que enseñan lo útil: el grupo útil beneficia."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que el teléfono es sirviente, no señor; el señor es solo Alá."
+        },
+        {
+          "t": "p",
+          "x": "Proteja sus ojos de las pantallas por la noche: la luz azul daña la vista."
+        },
+        {
+          "t": "p",
+          "x": "Anime a su familia a leer el Corán en casa: la casa que lee se llena de serenidad."
+        },
+        {
+          "t": "p",
+          "x": "Evite entrar a sitios desconocidos: el cuidado es la fuente."
+        },
+        {
+          "t": "p",
+          "x": "Dedique una hora semanal a aprender por internet: aprender beneficia."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a Alá por la tecnología que beneficia, y no se use para lo dañino."
+        },
+        {
+          "t": "p",
+          "x": "Proteja sus ojos de las pantallas por la noche: la luz azul daña la vista."
+        },
+        {
+          "t": "p",
+          "x": "Anime a su familia a leer el Corán en casa: la casa que lee se llena de serenidad."
+        },
+        {
+          "t": "p",
+          "x": "Evite entrar a sitios desconocidos: el cuidado es la fuente."
+        },
+        {
+          "t": "p",
+          "x": "Dedique una hora semanal a aprender por internet: aprender beneficia."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a Alá por la tecnología que beneficia, y no se use para lo dañino."
+        },
+        {
+          "t": "p",
+          "x": "Aprende que el mejor uso es el que acerca a Alá, y que el vacío y la pereza son puertas del demonio."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التقنية نعمة تحتاج وعيًا. تحدد المرأة وقت الجوال وتحذف ما لا ينفع وتحفظ أسرارها وتتحقق من مجهول، وتحترم الخصوصية، وتقيّد الشاشة قبل النوم، وتعلّم أولادها باتفاقيات واضحة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La tecnología es bendición que necesita conciencia. La mujer fija tiempo para el móvil, elimina lo inútil, guarda sus secretos, verifica a los desconocidos, respeta la intimidad, limita la pantalla antes de dormir y enseña a sus hijos con acuerdos claros."
+        }
+      ]
+    }
+  }
+}

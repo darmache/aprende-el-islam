@@ -1,0 +1,769 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0119",
+  "windowId": "women",
+  "number": 119,
+  "status": "published",
+  "titles": {
+    "ar": "التطوع وخدمة المجتمع في حياة المرأة",
+    "es": "El voluntariado y el servicio a la comunidad en la vida de la mujer"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس التطوع وخدمة المجتمع، فالمرأة قوة اجتماعية، وتطوعها يفتح أبوابًا لا تُفتح بالمال وحده."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata el voluntariado y el servicio a la comunidad: la mujer es una fuerza social, y su trabajo voluntario abre puertas que el dinero solo no abre."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "ٱلَّذِى يُؤْتِى مَالَهُۥ يَتَزَكَّىٰ",
+          "ref": "الليل: 18"
+        },
+        {
+          "t": "p",
+          "x": "التطوع عمل صالح لا ينقصه نقص المال، بل يزيده أجرًا وبركة."
+        },
+        {
+          "t": "p",
+          "x": "وتطوع المرأة يبدأ من بيتها: مساعدة جارة، وتعليم طفل، وصلة رحم."
+        },
+        {
+          "t": "p",
+          "x": "وتشترك في مبادرات الحي أو المدرسة أو المسجد، فالمساهمة بالجهد تُحسب."
+        },
+        {
+          "t": "p",
+          "x": "وتعمل عملًا تطوعيًا بقدر وقتها المتاح، فلا تكلف نفسها ما يعجزها."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ عهد العمل التطوعي، فمن قطع ما بدأ إلا بعذر فكأنه طمع في الثواب بلا بذل."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك في جمع تبرعات بشفافية، فالمال في يد الأمين أمانة."
+        },
+        {
+          "t": "p",
+          "x": "وتطعم الجائع وتعز المحزون، فأكل الطعام عن ظهر غائب من صدقة."
+        },
+        {
+          "t": "p",
+          "x": "وتكون قدوة لأولادها في العطاء، فالطفل الذي يرى يتعلم."
+        },
+        {
+          "t": "p",
+          "x": "وتعمل ما يناسب مهارتها: تعليم، أو رعاية، أو خياطة، أو رقمي، فالمهارة صدقة."
+        },
+        {
+          "t": "p",
+          "x": "وتحتاج المبادرات إلى تنظيم، فتصلح المخيم وتوزع المهام بلا تشتت."
+        },
+        {
+          "t": "p",
+          "x": "وتتعرض للنقد في التطوع، فتسمع ما ينفع وتجاهل ما يؤذي."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يقبل عملها، فالقبول من الله أهم من الظهور."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر من ساعدها، فالشكر يعين على المواصلة."
+        },
+        {
+          "t": "p",
+          "x": "وتتذكر أن خير الناس أنفعهم للناس، وأنها من ذلك."
+        },
+        {
+          "t": "p",
+          "x": "وتتطوع في تعليم الأطفال القراءة، فالتعلم يدوم."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك في حملات التبرع بالدم، فالتبرع ينقذ الحياة."
+        },
+        {
+          "t": "p",
+          "x": "وتساعد الجار الكبير فيالتسوق، والمساعدة ترحم الكبير."
+        },
+        {
+          "t": "p",
+          "x": "وتتطوع في تنظيف الحي، والنظافة جزء من الإيمان."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع بناتها على التطوع، فالبنت المتطوعة نافعة."
+        },
+        {
+          "t": "p",
+          "x": "وتتطوع في مسجد الحي، والمشاركة في بيت الله ثواب."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من التطوع لما يضر الدين، فالإسلام أول."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من التطوع عادة سنوية، والعادة تستمر."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر من يساعدها في التطوع، والشكر يزيد العون."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الأجر على النية، والنية الصادقة مقبولة."
+        },
+        {
+          "t": "p",
+          "x": "وتتطوع في تعليم الأطفال القراءة، فالتعلم يدوم."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك في حملات التبرع بالدم، فالتبرع ينقذ الحياة."
+        },
+        {
+          "t": "p",
+          "x": "وتساعد الجار الكبير فيالتسوق، والمساعدة ترحم الكبير."
+        },
+        {
+          "t": "p",
+          "x": "وتتطوع في تنظيف الحي، والنظافة جزء من الإيمان."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع بناتها على التطوع، فالبنت المتطوعة نافعة."
+        },
+        {
+          "t": "p",
+          "x": "وتتطوع في مسجد الحي، والمشاركة في بيت الله ثواب."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من التطوع لما يضر الدين، فالإسلام أول."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من التطوع عادة سنوية، والعادة تستمر."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر من يساعدها في التطوع، والشكر يزيد العون."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الأجر على النية، والنية الصادقة مقبولة."
+        },
+        {
+          "t": "p",
+          "x": "وتتطوع في تعليم الأطفال القراءة، التعلم يدوم."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك في حملات التبرع بالدم، التبرع ينقذ الحياة."
+        },
+        {
+          "t": "p",
+          "x": "وتساعد الجار الكبير في التسوق، المساعدة ترحم الكبير."
+        },
+        {
+          "t": "p",
+          "x": "وتتطوع في تنظيف الحي، النظافة جزء من الإيمان."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع بناتها على التطوع، البنت المتطوعة نافعة."
+        },
+        {
+          "t": "p",
+          "x": "وتتطوع في مسجد الحي، المشاركة في بيت الله ثواب."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من التطوع لما يضر الدين، الإسلام أول."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من التطوع عادة سنوية، العادة تستمر."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر من يساعدها في التطوع، الشكر يزيد العون."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الأجر على النية، النية الصادقة مقبولة."
+        },
+        {
+          "t": "p",
+          "x": "وتتطوع في زيارة المرضى، الزيارة تزيل الوحدة."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك في توزيع التبرعات، التوزيع ينظم العون."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من استغلال الحاجة في التطوع، الاستغلال حرام."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن خير الناس أنفعهم للناس، والخير يأتي بالخير."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يقبل عملها، القبول من الله أهم من الظهور."
+        },
+        {
+          "t": "p",
+          "x": "وتتطوع في تعليم الأطفال القراءة، التعلم يدوم."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك في حملات التبرع بالدم، التبرع ينقذ الحياة."
+        },
+        {
+          "t": "p",
+          "x": "وتساعد الجار الكبير في التسوق، المساعدة ترحم الكبير."
+        },
+        {
+          "t": "p",
+          "x": "وتتطوع في تنظيف الحي، النظافة جزء من الإيمان."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع بناتها على التطوع، البنت المتطوعة نافعة."
+        },
+        {
+          "t": "p",
+          "x": "وتتطوع في مسجد الحي، المشاركة في بيت الله ثواب."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من التطوع لما يضر الدين، الإسلام أول."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من التطوع عادة سنوية، العادة تستمر."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر من يساعدها في التطوع، الشكر يزيد العون."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الأجر على النية، النية الصادقة مقبولة."
+        },
+        {
+          "t": "p",
+          "x": "وتتطوع في زيارة المرضى، الزيارة تزيل الوحدة."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك في توزيع التبرعات، التوزيع ينظم العون."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من استغلال الحاجة في التطوع، الاستغلال حرام."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن خير الناس أنفعهم للناس، والخير يأتي بالخير."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يقبل عملها، القبول من الله أهم من الظهور."
+        },
+        {
+          "t": "p",
+          "x": "وتتطوع في زيارة المرضى، فالزيارة تزيل الوحدة."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك في توزيع التبرعات، فالتوزيع ينظم العون."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من استغلال الحاجة في التطوع، فالاستغلال حرام."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن خير الناس أنفعهم للناس، والخير يأتي بالخير."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يقبل عملك، فالقبول من الله أهم من الظهور."
+        },
+        {
+          "t": "p",
+          "x": "وتتطوع في تعليم النساء، فالتعلم يدوم."
+        },
+        {
+          "t": "p",
+          "x": "وتتطوع في حملات التبرع، والتبرع ينفع."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك في بناء المدرسة، والبناء ينفع الأجيال."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الرياء في التطوع، فالرياء يبطل الأجر."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن النية الصادقة مقبولة عند الله."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يجعل عملها في ميزان الحسنات، والميزان يوزن يوم القيامة."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك في تعليم كبار السن، والتعليم ينور العقل."
+        },
+        {
+          "t": "p",
+          "x": "وتتطوع في رعاية الأيتام، والرعاية على اليتيم مثوبة."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن عون المسلم لأخيه صدقة، والعون يقوي الروابط."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الكسل في التطوع، والكسل يذهب بالبركة."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من التطوع نهجًا في حياتها، والنهج يستمر."
+        },
+        {
+          "t": "p",
+          "x": "وتتطوع في تنظيم الفعاليات الخيرية، والتنظيم ينفع."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك في رعاية الأرامل، والرعاية على الأرملة مثوبة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الانتظار حتى يُطلب منها، فالسرعة في الخير أولياء."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الله قريب من المحسنين."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من التطوع عادة في أيام الجمعة، والجمعة يوم البركة."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع أختها على التطوع، فالأخت المتطوعة نافعة."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الأجر على قدر المشقة، والمشقة ترفع الدرجة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الرياء في العمل، فالرياء يبطل الأجر."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ نشاطها في حدود بيتها ودينها، فالخدمة لا تُفعل بمعصية."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "aquel que gasta sus bienes [en los demás] con ánimo de purificarse –",
+          "ref": "Corán 92:18"
+        },
+        {
+          "t": "p",
+          "x": "El voluntariado es obra buena que no disminuye por falta de dinero: aumenta recompensa y bendición."
+        },
+        {
+          "t": "p",
+          "x": "El voluntariado de la mujer empieza en su casa: ayudar a una vecina, enseñar a un niño y mantener el vínculo familiar."
+        },
+        {
+          "t": "p",
+          "x": "Participa en iniciativas del barrio, la escuela o la mezquita: aportar esfuerzo se computa."
+        },
+        {
+          "t": "p",
+          "x": "Hace voluntariado según su tiempo disponible y no se impone lo que no puede."
+        },
+        {
+          "t": "p",
+          "x": "Cumple su compromiso voluntario: quien deja lo que empezó sin excusa parece buscar recompensa sin dar."
+        },
+        {
+          "t": "p",
+          "x": "Participa en la recaudación con transparencia: el dinero en manos del honesto es un depósito."
+        },
+        {
+          "t": "p",
+          "x": "Da de comer al hambriento y consuela al afligido: alimentar a quien no está a la vista es caridad."
+        },
+        {
+          "t": "p",
+          "x": "Es ejemplo de dar para sus hijos: el niño que ve, aprende."
+        },
+        {
+          "t": "p",
+          "x": "Elige lo que se ajusta a su habilidad —enseñanza, cuidado, costura o lo digital—: la habilidad es caridad."
+        },
+        {
+          "t": "p",
+          "x": "Las iniciativas necesitan orden: organiza el campamento y reparte tareas sin dispersión."
+        },
+        {
+          "t": "p",
+          "x": "Sufre críticas en el voluntariado: escucha lo útil y deja lo dañoso."
+        },
+        {
+          "t": "p",
+          "x": "Suplica que Alá acepte su obra: la aceptación de Alá importa más que la aparición pública."
+        },
+        {
+          "t": "p",
+          "x": "Agradece a quien la ayuda: la gratitud ayuda a continuar."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que los mejores personas son los más útiles a la gente, y que ella es de ellos."
+        },
+        {
+          "t": "p",
+          "x": "Sea voluntaria enseñando lectura a niños: el aprendizaje perdura."
+        },
+        {
+          "t": "p",
+          "x": "Participe en campañas de donación de sangre: la donación salva vidas."
+        },
+        {
+          "t": "p",
+          "x": "Ayude al vecino mayor a hacer compras: la ayuda compadece al anciano."
+        },
+        {
+          "t": "p",
+          "x": "Sea voluntaria en la limpieza del barrio: la limpieza es parte de la fe."
+        },
+        {
+          "t": "p",
+          "x": "Anime a sus hijas al voluntariado: la hija voluntaria es útil."
+        },
+        {
+          "t": "p",
+          "x": "Sea voluntaria en la mezquita del barrio: participar en la casa de Alá es recompensa."
+        },
+        {
+          "t": "p",
+          "x": "Evite ser voluntaria en lo que daña la religión: el islam es primero."
+        },
+        {
+          "t": "p",
+          "x": "Haga del voluntariado una costumbre anual: la costumbre continúa."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a quien la ayuda en el voluntariado: el agradecimiento aumenta la ayuda."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que la recompensa está en la intención: la intención sincera es aceptada."
+        },
+        {
+          "t": "p",
+          "x": "Sea voluntaria enseñando lectura a niños: el aprendizaje perdura."
+        },
+        {
+          "t": "p",
+          "x": "Participe en campañas de donación de sangre: la donación salva vidas."
+        },
+        {
+          "t": "p",
+          "x": "Ayude al vecino mayor a hacer compras: la ayuda compadece al anciano."
+        },
+        {
+          "t": "p",
+          "x": "Sea voluntaria en la limpieza del barrio: la limpieza es parte de la fe."
+        },
+        {
+          "t": "p",
+          "x": "Anime a sus hijas al voluntariado: la hija voluntaria es útil."
+        },
+        {
+          "t": "p",
+          "x": "Sea voluntaria en la mezquita del barrio: participar en la casa de Alá es recompensa."
+        },
+        {
+          "t": "p",
+          "x": "Evite ser voluntaria en lo que daña la religión: el islam es primero."
+        },
+        {
+          "t": "p",
+          "x": "Haga del voluntariado una costumbre anual: la costumbre continúa."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a quien la ayuda en el voluntariado: el agradecimiento aumenta la ayuda."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que la recompensa está en la intención: la intención sincera es aceptada."
+        },
+        {
+          "t": "p",
+          "x": "Sea voluntaria enseñando lectura a niños: el aprendizaje perdura."
+        },
+        {
+          "t": "p",
+          "x": "Participe en campañas de donación de sangre: la donación salva vidas."
+        },
+        {
+          "t": "p",
+          "x": "Ayude al vecino mayor a hacer compras: la ayuda compadece al anciano."
+        },
+        {
+          "t": "p",
+          "x": "Sea voluntaria en la limpieza del barrio: la limpieza es parte de la fe."
+        },
+        {
+          "t": "p",
+          "x": "Anime a sus hijas al voluntariado: la hija voluntaria es útil."
+        },
+        {
+          "t": "p",
+          "x": "Sea voluntaria en la mezquita del barrio: participar en la casa de Alá es recompensa."
+        },
+        {
+          "t": "p",
+          "x": "Evite ser voluntaria en lo que daña la religión: el islam es primero."
+        },
+        {
+          "t": "p",
+          "x": "Haga del voluntariado una costumbre anual: la costumbre continúa."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a quien la ayuda en el voluntariado: el agradecimiento aumenta la ayuda."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que la recompensa está en la intención: la intención sincera es aceptada."
+        },
+        {
+          "t": "p",
+          "x": "Sea voluntaria en visitas a enfermos: la visita quita la soledad."
+        },
+        {
+          "t": "p",
+          "x": "Participe en la distribución de donaciones: la distribución organiza la ayuda."
+        },
+        {
+          "t": "p",
+          "x": "Evite aprovechar la necesidad en el voluntariado: aprovecharse es ilícito."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que las mejores personas son las más útiles a la gente: el bien trae el bien."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que acepte su obra: la aceptación de Alá importa más que la aparición."
+        },
+        {
+          "t": "p",
+          "x": "Sea voluntaria enseñando lectura a niños: el aprendizaje perdura."
+        },
+        {
+          "t": "p",
+          "x": "Participe en campañas de donación de sangre: la donación salva vidas."
+        },
+        {
+          "t": "p",
+          "x": "Ayude al vecino mayor a hacer compras: la ayuda compadece al anciano."
+        },
+        {
+          "t": "p",
+          "x": "Sea voluntaria en la limpieza del barrio: la limpieza es parte de la fe."
+        },
+        {
+          "t": "p",
+          "x": "Anime a sus hijas al voluntariado: la hija voluntaria es útil."
+        },
+        {
+          "t": "p",
+          "x": "Sea voluntaria en la mezquita del barrio: participar en la casa de Alá es recompensa."
+        },
+        {
+          "t": "p",
+          "x": "Evite ser voluntaria en lo que daña la religión: el islam es primero."
+        },
+        {
+          "t": "p",
+          "x": "Haga del voluntariado una costumbre anual: la costumbre continúa."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a quien la ayuda en el voluntariado: el agradecimiento aumenta la ayuda."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que la recompensa está en la intención: la intención sincera es aceptada."
+        },
+        {
+          "t": "p",
+          "x": "Sea voluntaria en visitas a enfermos: la visita quita la soledad."
+        },
+        {
+          "t": "p",
+          "x": "Participe en la distribución de donaciones: la distribución organiza la ayuda."
+        },
+        {
+          "t": "p",
+          "x": "Evite aprovechar la necesidad en el voluntariado: aprovecharse es ilícito."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que las mejores personas son las más útiles a la gente: el bien trae el bien."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que acepte su obra: la aceptación de Alá importa más que la aparición."
+        },
+        {
+          "t": "p",
+          "x": "Sea voluntaria en visitas a enfermos: la visita quita la soledad."
+        },
+        {
+          "t": "p",
+          "x": "Participe en la distribución de donaciones: la distribución organiza la ayuda."
+        },
+        {
+          "t": "p",
+          "x": "Evite aprovecharse de la necesidad en el voluntariado: aprovecharse es ilícito."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que las mejores personas son las más útiles a la gente: el bien trae el bien."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que acepte su obra: la aceptación de Alá importa más que la aparición."
+        },
+        {
+          "t": "p",
+          "x": "Sea voluntaria en enseñar a mujeres: aprender perdura."
+        },
+        {
+          "t": "p",
+          "x": "Sea voluntaria en campañas de donación: la donación beneficia."
+        },
+        {
+          "t": "p",
+          "x": "Participe en construir la escuela: construir beneficia a las generaciones."
+        },
+        {
+          "t": "p",
+          "x": "Evite la riya en el voluntariado: la riya anula la recompensa."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que la intención sincera es aceptada ante Alá."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que haga su obra en la balanza de las buenas obras: la balanza se pesa el Día del Juicio."
+        },
+        {
+          "t": "p",
+          "x": "Participe en enseñar a los mayores: enseñar ilumina la mente."
+        },
+        {
+          "t": "p",
+          "x": "Sea voluntaria en el cuidado de huérfanos: cuidar al huérfano es recompensado."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que la ayuda del musulmán a su hermano es caridad: la ayuda fortalece los lazos."
+        },
+        {
+          "t": "p",
+          "x": "Evite la pereza en el voluntariado: la pereza quita la bendición."
+        },
+        {
+          "t": "p",
+          "x": "Haga del voluntariado un enfoque en su vida: el enfoque continúa."
+        },
+        {
+          "t": "p",
+          "x": "Sea voluntaria en organizar eventos benéficos: organizar beneficia."
+        },
+        {
+          "t": "p",
+          "x": "Participe en cuidar viudas: cuidar viudas es recompensado."
+        },
+        {
+          "t": "p",
+          "x": "Evite esperar hasta que se le pida: la prisa en el bien es primero."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que Alá está cerca de los bienhechores."
+        },
+        {
+          "t": "p",
+          "x": "Haga del voluntariado una costumbre los viernes: el viernes es día de bendición."
+        },
+        {
+          "t": "p",
+          "x": "Anime a su hermana a ser voluntaria: la hermana voluntaria es útil."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que la recompensa va con la dificultad y la dificultad eleva el rango."
+        },
+        {
+          "t": "p",
+          "x": "Evite la riya en el trabajo: la riya anula la recompensa."
+        },
+        {
+          "t": "p",
+          "x": "Su actividad se mantiene dentro de su hogar y su religión: no se sirve desobedeciendo."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التطوع عمل صالح بلا نقص مال. تبدأ المرأة من بيتها ومساعدتها لجاراتها، وتشترك في مبادرات الحي بمهارتها ووقتها المتاح، وتحفظ عهدها وشفافية جمعها، وتكون قدوة لأولادها وتسأل الله قبول عملها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El voluntariado es obra buena sin falta de dinero. La mujer empieza en su casa ayudando a sus vecinas, participa en iniciativas del barrio con su habilidad y su tiempo, cumple su compromiso y mantiene la transparencia, es ejemplo para sus hijos y pide a Alá la aceptación de su obra."
+        }
+      ]
+    }
+  }
+}

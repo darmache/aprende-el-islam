@@ -1,0 +1,745 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0111",
+  "windowId": "women",
+  "number": 111,
+  "status": "published",
+  "titles": {
+    "ar": "حفظ القرآن وتدبره في حياة المرأة",
+    "es": "Memorizar y meditar el Corán en la vida de la mujer"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس حفظ القرآن وتدبره، فالقرآن حياة لا يُقاس بالسرعة بل بالحضور، وحفظه أمر يصلح به كل عصر، وتدبره يزيل الظلمة من القلب."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata memorizar y meditar el Corán: el Corán es vida que no se mide por velocidad sino por presencia; memorizarlo es algo que se puede en cada época, y meditarlo alumbra el corazón."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍۢ",
+          "ref": "القمر: 17"
+        },
+        {
+          "t": "p",
+          "x": "حفظ القرآن نور في الظلام وصحة في القلب، وكلما ذكرته المؤمنة تجد حلاوة لا توصف."
+        },
+        {
+          "t": "p",
+          "x": "وقد يسر الله الحفظ لمن اهتدى به، فمن بدأت بقليل ثم أتقنته نجحت، ومن تعجل النهاية انقطع."
+        },
+        {
+          "t": "p",
+          "x": "وتبدأ المرأة بخطة واقعية: سورة أو صفحة يوميًا في وقت ثابت، بعيدًا عن انشغال البيت."
+        },
+        {
+          "t": "p",
+          "x": "وتراجع ما حفظته قبل النوم، فالنوم بعد المراجعة يثبت الحفظ أكثر من التعلم بلا مراجعة."
+        },
+        {
+          "t": "p",
+          "x": "وتشغل نفسها بتلاوته في السفر والانتظار، فكل وقت فراغ فرصة لا وقت ضياع."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ مع أسباب النزول، فتعرف سياق الآية وترى حكمها في حياتها."
+        },
+        {
+          "t": "p",
+          "x": "وتدبر معانيها بكتاب تفسير ميسّر، ولا تكتفي بالصوت الجميل دون فهم."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل أهل العلم عما لم تفهمه، فالسؤال وسيلة إلى الثقة لا سبب للخجل."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع بناتها على الحفظ بحب لا بإرهاب، فالحب يثبت ما تخيفه الرهبة."
+        },
+        {
+          "t": "p",
+          "x": "وتتعلم آيًا تتناسب مع مشكلتها، فتجدها علاجًا حين تعيان الكلمة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ القلب بذكر الله، فحفظ القرآن وذكر الله يتعاندان."
+        },
+        {
+          "t": "p",
+          "x": "وتعمل ختمة شهريًا مع القراءة، فتجمع بين الإتقان والدراية."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الله الفهم والقبول، فالحفظ بلا فهم كالشجرة بلا ثمر."
+        },
+        {
+          "t": "p",
+          "x": "وتضع وردًا يوميًا لا يزيد عن صفحة، فالصفحة المثبتة أفضل من عشر صفحات مضطربة."
+        },
+        {
+          "t": "p",
+          "x": "وتختار وقت الفجر أو بعده للحفظ، فالعقل صافٍ والبيت هادئ."
+        },
+        {
+          "t": "p",
+          "x": "وتردد الآية عشر مرات بالنظر ثم عشرًا من حفظها، فالتكرار يبني الطمأنينة."
+        },
+        {
+          "t": "p",
+          "x": "وتربط الآيات بمعناها، فمن فهم السورة حفظها كأنه يرى قصة."
+        },
+        {
+          "t": "p",
+          "x": "وتستمع لقارئ متقن قبل الحفظ، فالأذن تصحح اللسان."
+        },
+        {
+          "t": "p",
+          "x": "وتكتب ما حفظته في دفتر صغير، فالكتابة تثبت كما تثبت القراءة."
+        },
+        {
+          "t": "p",
+          "x": "وتراجع مع صديقة أو ابنة، فالمراجعة الجماعية تكشف الخطأ بسرعة."
+        },
+        {
+          "t": "p",
+          "x": "ولا تحزن إن نسيت، فالنسيان طبيعي، والمراجعة تعيده."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل للحفظ علامة في المصحف، فترى تقدمها وتشكر الله."
+        },
+        {
+          "t": "p",
+          "x": "وتدبر آية واحدة كل يوم: ما الذي تأمرني به؟ ماذا تنهي عنه؟ ماذا تعدني؟"
+        },
+        {
+          "t": "p",
+          "x": "وتقرأ تفسيرًا مختصرًا موثوقًا، ولا تأخذ المعنى من منشور مجهول."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل معلمة أو عالمة عما أشكل عليها، فالقرآن يُؤخذ بالتلقي."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل القرآن حاضرًا في بيتها: تلاوة مسموعة، ومصحف مفتوح، وكلمة من آية في يومها."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو: اللهم اجعل القرآن ربيع قلبي ونور صدري وجلاء حزني."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل لنفسها ختمة تدبر لا ختمة سرعة فقط، فتقرأ ببطء وتفهم."
+        },
+        {
+          "t": "p",
+          "x": "وتختار تفسيرًا واحدًا معتمدًا لتثبّت الفهم، لا تنقل بين عشرات الشروح."
+        },
+        {
+          "t": "p",
+          "x": "وتسجل سؤالًا واحدًا من كل صفحة لتسأله لاحقًا."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك ما فهمته مع ابنتها أو أختها، فالتعليم يثبت العلم."
+        },
+        {
+          "t": "p",
+          "x": "وتربط الحفظ بالصلاة: تردد ما حفظته في النوافل."
+        },
+        {
+          "t": "p",
+          "x": "وتصبر على بطء الحفظ، فبعض القلوب تحتاج وقتًا أطول."
+        },
+        {
+          "t": "p",
+          "x": "وتحافظ على ورد مراجعة ثابت ولو كانت الآيات قليلة."
+        },
+        {
+          "t": "p",
+          "x": "وتبتعد عن مقارنة سرعتها بسرعات الآخرين، فكل قلب له مفتاح."
+        },
+        {
+          "t": "p",
+          "x": "وتستعيد نشاطها بنوم كافٍ، فالعقل المتعب لا يحفظ جيدًا."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل المصحف قريبًا من مكان جلوسها اليومي."
+        },
+        {
+          "t": "p",
+          "x": "وتقرأ بصوت مسموع أحيانًا، فالسمع يعين الحفظ."
+        },
+        {
+          "t": "p",
+          "x": "وإذا انقطعت أيامًا، تعود بلا جلد ذات، فالعودة أهم من الكمال."
+        },
+        {
+          "t": "p",
+          "x": "وتحتفل بختم سورة صغيرة، فالتشجيع يصنع الاستمرار."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الله الثبات: يا مقلب القلوب ثبت قلبي على دينك."
+        },
+        {
+          "t": "p",
+          "x": "وتختار يوم الأسبوع للمراجعة العامة، فترجع إلى كل ما حفظته في ذلك اليوم."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الأدوية التي توصف للحفظ مثل التربة والبلح كصدقة جارية."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع زوجها على سماع تلاوتها، فالسماع مشاركة."
+        },
+        {
+          "t": "p",
+          "x": "وتخصص جزءًا من الجمعة لختم جزء، فالجمعة يوم البركة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ اسم سورة وعدد آياتها، فالمعلومة تثبت الاسم والمضمون."
+        },
+        {
+          "t": "p",
+          "x": "وترجم معنى الآية إلى كلمات بسيطة لترويها لابنتها."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الطبيبة إن كان هناك مانع من حفظها وهي حامل، فالراحة تهم."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أمثلة من السيرة في الصبر، فالمثال يوضح المعنى."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من الحفظ صلة بين الأجيال، فالجدة تحفظ للحفيدة."
+        },
+        {
+          "t": "p",
+          "x": "وتحث على حفظ قسم صغير، فالقسم يذكر بالهدف."
+        },
+        {
+          "t": "p",
+          "x": "وترابط الآيات مع سبب النزول، فسياق الآية يوضح حكمها."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ سورة قصيرة كاملة في أسبوع، فالمعقول من العمل أفضل من المستحيل."
+        },
+        {
+          "t": "p",
+          "x": "وتسجل الجرعة اليومية في جدول، فالرؤية تحفز الاستمرار."
+        },
+        {
+          "t": "p",
+          "x": "وتستمع إلى تلاوة قبل النوم، فالأذن تستوعب في الهدوء."
+        },
+        {
+          "t": "p",
+          "x": "وتردد في النافلة ما حفظته من القرآن، فالذكر يثبت."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم بناتها سورة الفاتحة سورة سورة، فالأم أول معلمة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ معاني الكلمات الصعبة في مفكرة صغيرة، والمعنى يثبت اللفظ."
+        },
+        {
+          "t": "p",
+          "x": "وتخصص وقتًا للقراءة في يوم العيد، فاليوم الخاص له ذكر خاص."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يجعل القرآن شفيعًا لها يوم القيامة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من حفظ الآية بلا فهم، فالفهم هو الغاية من القراءة."
+        },
+        {
+          "t": "p",
+          "x": "وتربط الحفظ بالدعاء، فتقول بعد كل صفحة: اللهم اجعلني من أهل القرآن."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ سورة الملك لقراءتها قبل النوم، فهي حماية من عذاب القبر."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل المصحف في مكان مرئي في بيتها، لتذكر نفسها بالقراءة."
+        },
+        {
+          "t": "p",
+          "x": "وتقرأ مع ابنتها سورة قصيرة كل يوم، فتجتماع الأم والبنت على القرآن بركة."
+        },
+        {
+          "t": "p",
+          "x": "وتستمع إلى تفسير موثوق في السيارة، فوقت الطريق لا يضيع."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أسماء الله الحسنى مع الآيات، فمعرفة الأسماء تزيد الخشوع."
+        },
+        {
+          "t": "p",
+          "x": "وتخصص يوماً لكل جزء من القرآن، فتنجز الختمة في أشهر."
+        },
+        {
+          "t": "p",
+          "x": "وتدبر آية الكرسي كل صباح، فهي تحرس اليوم."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الضحك على القرآن، فاحترام المصحف واجب."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من تلاوة القرآن صدقة جارية لمن تعلمته."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الله الثبات على الحفظ حتى الممات."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الأجر على الحفظ في الدارين، والآخرة آخرتها."
+        },
+        {
+          "t": "p",
+          "x": "وتربط الحفظ بالدعاء، فتقول بعد كل صفحة: اللهم اجعلني من أهل القرآن."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ سورة الملك لقراءتها قبل النوم، فهي حماية من عذاب القبر."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل المصحف في مكان مرئي في بيتها، لتذكر نفسها بالقراءة."
+        },
+        {
+          "t": "p",
+          "x": "وتقرأ مع ابنتها سورة قصيرة كل يوم، فتجتماع الأم والبنت على القرآن بركة."
+        },
+        {
+          "t": "p",
+          "x": "وتستمع إلى تفسير موثوق في السيارة، فوقت الطريق لا يضيع."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أسماء الله الحسنى مع الآيات، فمعرفة الأسماء تزيد الخشوع."
+        },
+        {
+          "t": "p",
+          "x": "وتخصص يوماً لكل جزء من القرآن، فتنجز الختمة في أشهر."
+        },
+        {
+          "t": "p",
+          "x": "وتدبر آية الكرسي كل صباح، فهي تحرس اليوم."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الضحك على القرآن، فاحترام المصحف واجب."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من تلاوة القرآن صدقة جارية لمن تعلمته."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الله الثبات على الحفظ حتى الممات."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الأجر على الحفظ في الدارين، والآخرة آخرتها."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن المداومة على قليل خير من الكثير المنقطع."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "Por eso, hemos hecho en verdad este Qur’án fácil de tener presente: ¿quién, pues, está dispuesto a dejarse amonestar?",
+          "ref": "Corán 54:17"
+        },
+        {
+          "t": "p",
+          "x": "Memorizar el Corán es luz en la oscuridad y salud en el corazón: cada vez que la creyente lo recuerda encuentra una dulzura indescriptible."
+        },
+        {
+          "t": "p",
+          "x": "Alá ha facilitado la memorización a quien se guía por él: quien empieza con poco y lo perfecciona triunfa, y quien apresura el final se corta."
+        },
+        {
+          "t": "p",
+          "x": "La mujer empieza con un plan realista: una sura o una página al día en un horario fijo, lejos de las tareas de la casa."
+        },
+        {
+          "t": "p",
+          "x": "Revisa lo memorizado antes de dormir: dormir tras la revisión fija más que aprender sin repasar."
+        },
+        {
+          "t": "p",
+          "x": "Lo recita en el viaje y la espera: todo hueco es oportunidad, no tiempo perdido."
+        },
+        {
+          "t": "p",
+          "x": "Guarda las circunstancias de revelación: conoce el contexto de la aye y ve su juicio en su vida."
+        },
+        {
+          "t": "p",
+          "x": "Medita sus significados con un libro de exégesis accesible y no se limita a la voz bonita sin comprender."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta a los sabios lo que no comprende: preguntar es camino a la confianza, no motivo de vergüenza."
+        },
+        {
+          "t": "p",
+          "x": "Anima a sus hijas a memorizar con amor y no con terror: el amor afirma lo que el miedo ahuyenta."
+        },
+        {
+          "t": "p",
+          "x": "Aprende versículos que se ajusten a su problema: los encuentra como remedio cuando la palabra pesa."
+        },
+        {
+          "t": "p",
+          "x": "Cuida el corazón con el recuerdo de Alá: memorizar el Corán y recordar a Alá se complementan."
+        },
+        {
+          "t": "p",
+          "x": "Hace una recitación completa cada mes con lectura: reúne la precisión y el conocimiento."
+        },
+        {
+          "t": "p",
+          "x": "Pide a Alá comprensión y aceptación: la memorización sin comprensión es árbol sin fruto."
+        },
+        {
+          "t": "p",
+          "x": "Fija una lectura diaria que no pase de una página: una página firme es mejor que diez páginas inquietas."
+        },
+        {
+          "t": "p",
+          "x": "Elige el tiempo del alba o después para memorizar: la mente está clara y la casa tranquila."
+        },
+        {
+          "t": "p",
+          "x": "Repite la aleya diez veces mirando y diez de memoria: la repetición construye seguridad."
+        },
+        {
+          "t": "p",
+          "x": "Vincula los versículos con su sentido: quien entiende la sura la memoriza como quien ve una historia."
+        },
+        {
+          "t": "p",
+          "x": "Escucha a un recitador preciso antes de memorizar: el oído corrige la lengua."
+        },
+        {
+          "t": "p",
+          "x": "Escribe lo memorizado en un cuaderno pequeño: escribir fija como fija la lectura."
+        },
+        {
+          "t": "p",
+          "x": "Revisa con una amiga o una hija: la revisión conjunta descubre el error rápido."
+        },
+        {
+          "t": "p",
+          "x": "No se entristece si olvida: el olvido es natural y la revisión lo devuelve."
+        },
+        {
+          "t": "p",
+          "x": "Pone una marca en el mushaf: ve su avance y agradece a Alá."
+        },
+        {
+          "t": "p",
+          "x": "Medita una aleya al día: ¿qué me ordena? ¿qué me prohíbe? ¿qué me promete?"
+        },
+        {
+          "t": "p",
+          "x": "Lee una exégesis breve y confiable, y no toma el sentido de una publicación desconocida."
+        },
+        {
+          "t": "p",
+          "x": "Pregunta a una maestra o sabia lo que le resulta difícil: el Corán se recibe con transmisión."
+        },
+        {
+          "t": "p",
+          "x": "Hace que el Corán esté presente en su casa: recitación audible, mushaf abierto y una palabra de aleya en su día."
+        },
+        {
+          "t": "p",
+          "x": "Suplica: «Oh Alá, haz del Corán la primavera de mi corazón, la luz de mi pecho y el alivio de mi tristeza»."
+        },
+        {
+          "t": "p",
+          "x": "Haz una lectura de reflexión, no solo de velocidad: lee despacio y comprende."
+        },
+        {
+          "t": "p",
+          "x": "Elige un solo tafsir confiable para fijar el sentido, no saltes entre decenas."
+        },
+        {
+          "t": "p",
+          "x": "Anota una pregunta por página para consultarla después."
+        },
+        {
+          "t": "p",
+          "x": "Comparte lo entendido con tu hija o hermana: enseñar fija el conocimiento."
+        },
+        {
+          "t": "p",
+          "x": "Une la memorización a la oración: repite lo memorizado en las oraciones voluntarias."
+        },
+        {
+          "t": "p",
+          "x": "Ten paciencia con la lentitud: algunos corazones necesitan más tiempo."
+        },
+        {
+          "t": "p",
+          "x": "Mantén una revisión fija aunque sean pocos versículos."
+        },
+        {
+          "t": "p",
+          "x": "No compares tu velocidad con la de otros: cada corazón tiene su llave."
+        },
+        {
+          "t": "p",
+          "x": "Recupera energía con sueño suficiente: la mente cansada no memoriza bien."
+        },
+        {
+          "t": "p",
+          "x": "Deja el mushaf cerca de tu lugar diario."
+        },
+        {
+          "t": "p",
+          "x": "Lee en voz audible a veces: el oído ayuda a la memoria."
+        },
+        {
+          "t": "p",
+          "x": "Si te interrumpes unos días, vuelve sin castigarte: volver importa más que la perfección."
+        },
+        {
+          "t": "p",
+          "x": "Celebra terminar una sura pequeña: el ánimo sostiene la constancia."
+        },
+        {
+          "t": "p",
+          "x": "Pide firmeza a Alá: oh Tú que cambias los corazones, afirma mi corazón en Tu religión."
+        },
+        {
+          "t": "p",
+          "x": "Elige un día de la semana para repasar todo lo memorizado."
+        },
+        {
+          "t": "p",
+          "x": "Considera los versículos recitados como sadaqa yariya."
+        },
+        {
+          "t": "p",
+          "x": "Anima a su esposo a escuchar su recitación: escuchar es participar."
+        },
+        {
+          "t": "p",
+          "x": "Reserva parte del viernes para terminar una parte: el viernes es día de bendición."
+        },
+        {
+          "t": "p",
+          "x": "Memoriza el nombre de la sura y el número de versículos: fija título y contenido."
+        },
+        {
+          "t": "p",
+          "x": "Traduce el sentido del aleya a palabras sencillas para contárselo a su hija."
+        },
+        {
+          "t": "p",
+          "x": "Pregunte a la médica si hay algún impedimento por estar embarazada: el descanso importa."
+        },
+        {
+          "t": "p",
+          "x": "Guarda ejemplos de paciencia de la sira: el ejemplo aclara el sentido."
+        },
+        {
+          "t": "p",
+          "x": "Hace de la memorización un puente entre generaciones: la abuela memoriza para la nieta."
+        },
+        {
+          "t": "p",
+          "x": "Incentiva memorizar un segmento: el segmento recuerda el propósito."
+        },
+        {
+          "t": "p",
+          "x": "Relacione las aleyas con su causa de revelación: el contexto explica la norma."
+        },
+        {
+          "t": "p",
+          "x": "Memorice una sura corta completa en una semana: lo razonable supera lo imposible."
+        },
+        {
+          "t": "p",
+          "x": "Registre la dosis diaria en una tabla: ver el avance motiva."
+        },
+        {
+          "t": "p",
+          "x": "Escuche una recitación antes de dormir: el oído asimila en la calma."
+        },
+        {
+          "t": "p",
+          "x": "Repita en la oración voluntaria lo memorizado del Corán: el recuerdo fija."
+        },
+        {
+          "t": "p",
+          "x": "Enseñe a sus hijas la sura Al-Fatiha poco a poco: la madre es la primera maestra."
+        },
+        {
+          "t": "p",
+          "x": "Guarde el significado de palabras difíciles en una libreta: el sentido fija la palabra."
+        },
+        {
+          "t": "p",
+          "x": "Dedique tiempo a leer en el día de Eid: el día especial tiene recuerdo especial."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que haga del Corán intercesor por ella el Día del Juicio."
+        },
+        {
+          "t": "p",
+          "x": "Evite memorizar un aleya sin comprenderla: la comprensión es la meta de la lectura."
+        },
+        {
+          "t": "p",
+          "x": "Une la memorización con la súplica: después de cada página dice: «Oh Alá, hazme de los del Corán»."
+        },
+        {
+          "t": "p",
+          "x": "Memoriza la sura Al-Mulk para leerla antes de dormir: protege del castigo de la tumba."
+        },
+        {
+          "t": "p",
+          "x": "Pone el mushaf en lugar visible en su casa: así se recuerda de leer."
+        },
+        {
+          "t": "p",
+          "x": "Lee con su hija una sura corta cada día: el encuentro de madre e hija sobre el Corán es bendición."
+        },
+        {
+          "t": "p",
+          "x": "Escucha un tafsir confiable en el coche: el tiempo del camino no se pierde."
+        },
+        {
+          "t": "p",
+          "x": "Memoriza los nombres de Alá con las aleyas: conocer los nombres aumenta la humildad."
+        },
+        {
+          "t": "p",
+          "x": "Dedica un día a cada parte del Corán: termina el khatm en meses."
+        },
+        {
+          "t": "p",
+          "x": "Medita el Áyatu-l-Kursi cada mañana: guarda el día."
+        },
+        {
+          "t": "p",
+          "x": "Evita reírse del Corán: respetar el mushaf es obligatorio."
+        },
+        {
+          "t": "p",
+          "x": "Hace de la recitación del Corán sadaqa yariya para quien lo enseñó."
+        },
+        {
+          "t": "p",
+          "x": "Pide a Alá la firmeza en la memorización hasta la muerte."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la recompensa de memorizar es en ambos mundos, y el mundo es el último."
+        },
+        {
+          "t": "p",
+          "x": "Une la memorización con la súplica: después de cada página dice: «Oh Alá, hazme de los del Corán»."
+        },
+        {
+          "t": "p",
+          "x": "Memoriza la sura Al-Mulk para leerla antes de dormir: protege del castigo de la tumba."
+        },
+        {
+          "t": "p",
+          "x": "Pone el mushaf en lugar visible en su casa: así se recuerda de leer."
+        },
+        {
+          "t": "p",
+          "x": "Lee con su hija una sura corta cada día: el encuentro de madre e hija sobre el Corán es bendición."
+        },
+        {
+          "t": "p",
+          "x": "Escucha un tafsir confiable en el coche: el tiempo del camino no se pierde."
+        },
+        {
+          "t": "p",
+          "x": "Memoriza los nombres de Alá con las aleyas: conocer los nombres aumenta la humildad."
+        },
+        {
+          "t": "p",
+          "x": "Dedica un día a cada parte del Corán: termina el khatm en meses."
+        },
+        {
+          "t": "p",
+          "x": "Medita el Áyatu-l-Kursi cada mañana: guarda el día."
+        },
+        {
+          "t": "p",
+          "x": "Evita reírse del Corán: respetar el mushaf es obligatorio."
+        },
+        {
+          "t": "p",
+          "x": "Hace de la recitación del Corán sadaqa yariya para quien lo enseñó."
+        },
+        {
+          "t": "p",
+          "x": "Pide a Alá la firmeza en la memorización hasta la muerte."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la recompensa de memorizar es en ambos mundos, y el mundo es el último."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que la constancia en poco vale más que el mucho interrumpido."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "حفظ القرآن نور وصحة. تبدأ المرأة بخطة واقعية وتراجع قبل النوم وتأمل معانيها، وتسأل أهل العلم وتشجع بناتها، وتجمع بين التحفيظ والتلاوة، وتسأل الله الفهم والقبول."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Memorizar el Corán es luz y salud. La mujer empieza con plan realista, revisa antes de dormir, medita sus significados, pregunta a los sabios, anima a sus hijas, une memorización y recitación y pide comprensión y aceptación."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,753 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0117",
+  "windowId": "women",
+  "number": 117,
+  "status": "published",
+  "titles": {
+    "ar": "الأمانات والصدق في عمل المرأة",
+    "es": "La honestidad en el trabajo de la mujer"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس الأمانات والصدق، فالأمانة ركن من أركان الإسلام، ومن حفظها في عملها حفظ دينها وعرضها ورزقها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata la honestidad y la verdad: la confianza es un pilar del Islam, y quien la guarda en su trabajo guarda su religión, su honor y su sustento."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ هُمْ لِأَمَٰنَٰتِهِمْ وَعَهْدِهِمْ رَٰعُونَ",
+          "ref": "المؤمنون: 8"
+        },
+        {
+          "t": "p",
+          "x": "الأمانة في المال والكلمة والوسيلة، ومن نقص في الأمانة نقصت رتبته عند الله."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ ما يُعطى لها من أدوات أو مال أو بيانات، فلا تستخدمه لغير ما أُذن لها."
+        },
+        {
+          "t": "p",
+          "x": "وتعمل بأمانة ولو لا يراها صاحب العمل، فالله يعلم السر وأخفى."
+        },
+        {
+          "t": "p",
+          "x": "وتصدق بفائض الأمانة ولا تأكله، فمن أكل أمانة بات كافرًا."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أسرار عملها ولا تفشيها، فالكلمة في المجالس قد تهدم بيتًا."
+        },
+        {
+          "t": "p",
+          "x": "وتصوم عن الكذب في الرد، فلسانها يعود بالصدق قبل أن يتكلم."
+        },
+        {
+          "t": "p",
+          "x": "وتعدل في الوزن والميزان، والغش في البضاعة محرّم وله عاقبة."
+        },
+        {
+          "t": "p",
+          "x": "وتعطي وقت عملها كاملًا، فالتأخر المتكرر خلل في الأمانة."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر من صدقه، وتحذر من الكذب حتى في المزاح، فالهزل قد يصير حدًّا."
+        },
+        {
+          "t": "p",
+          "x": "وإذا أخطأ في عملها، اعترفت به قبل أن يُكتشف، فالاعتراف يرفعها."
+        },
+        {
+          "t": "p",
+          "x": "وتزكي رزقها بالصدق والصلاة، فالبركة في الرزق من الصدق."
+        },
+        {
+          "t": "p",
+          "x": "وتتذكر أن الله يحب إذا عمل أحدكم عملًا أن يتقنه."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ بيتها بالرزق الحلال، فالمال الحرام يقلل البركة."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم بناتها الأمانة منذ الصغر، فالعادة قبل المهنة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الأمانة في العمل الصغير كما في الكبير، فالله يراقب."
+        },
+        {
+          "t": "p",
+          "x": "وتؤدي عملها بإتقان، فالإتقان من الإيمان."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الغش في الوزن أو الكيل، فالغش يحرم البركة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أسرار مكان عملها، فلا تنقل ما لا يخصها."
+        },
+        {
+          "t": "p",
+          "x": "وتعترف بخطأها في العمل فوراً، فالاعتراف يصحح."
+        },
+        {
+          "t": "p",
+          "x": "وتحترم وقت العمل ولا تتأخر، فالوقت أمانة."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك زملاءها بشيء من الخير، والمشاركة تنشر المحبة."
+        },
+        {
+          "t": "p",
+          "x": "وتحرص على الصدق في الحديث مع الزبائن، فالصدق يجلب الزبائن."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الرزق الحلال أطيب، والحرام يملأ البيت ضيقاً."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يبارك في رزقها، والبركة لا تُرى بالعين."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كسبت ربحًا حلالًا، شكرت الله، والشكر يزيد."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من أخذ ما ليس لها، فالسرقة طريق إلى النار."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الأمانة في العمل الصغير كما في الكبير، فالله يراقب."
+        },
+        {
+          "t": "p",
+          "x": "وتؤدي عملها بإتقان، فالإتقان من الإيمان."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الغش في الوزن أو الكيل، فالغش يحرم البركة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أسرار مكان عملها، فلا تنقل ما لا يخصها."
+        },
+        {
+          "t": "p",
+          "x": "وتعترف بخطأها في العمل فوراً، فالاعتراف يصحح."
+        },
+        {
+          "t": "p",
+          "x": "وتحترم وقت العمل ولا تتأخر، فالوقت أمانة."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك زملاءها بشيء من الخير، والمشاركة تنشر المحبة."
+        },
+        {
+          "t": "p",
+          "x": "وتحرص على الصدق في الحديث مع الزبائن، فالصدق يجلب الزبائن."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الرزق الحلال أطيب، والحرام يملأ البيت ضيقاً."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يبارك في رزقها، والبركة لا تُرى بالعين."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كسبت ربحًا حلالًا، شكرت الله، والشكر يزيد."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من أخذ ما ليس لها، فالسرقة طريق إلى النار."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الأمانة في العمل الكبير والصغير، الله يراقب."
+        },
+        {
+          "t": "p",
+          "x": "وتؤدي عملها بإتقان، الإتقان من الإيمان."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الغش في الوزن أو الكيل، الغش يحرم البركة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أسرار عملها، فلا تنقل ما لا يخصها."
+        },
+        {
+          "t": "p",
+          "x": "وتعترف بخطأها في العمل فورًا، الاعتراف يصحح."
+        },
+        {
+          "t": "p",
+          "x": "وتحترم وقت العمل ولا تتأخر، الوقت أمانة."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك زملاءها بالخير، المشاركة تنشر المحبة."
+        },
+        {
+          "t": "p",
+          "x": "وتحرص على الصدق مع الزبائن، الصدق يجلب الزبائن."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الرزق الحلال أطيب، والحرام يملأ البيت ضيقًا."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يبارك في رزقها، البركة لا تُرى بالعين."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كسبت ربحًا حلالًا، شكرت الله، والشكر يزيد."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من أخذ ما ليس لها، السرقة طريق إلى النار."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ العهدة التي تسلمها، العهدة أمانة في الرقبة."
+        },
+        {
+          "t": "p",
+          "x": "وتؤدي حق العامل في وقته، حق العامل لا يؤخر."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الغيبة في مكان العمل، الغيبة تدمر العلاقات."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر من ساعدها في العمل، الشكر يزيد التعاون."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الله يراقب الخيانة، والخائن خاسر."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من الصدق نهجًا في العمل، الصدق يبني السمعة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الوعد الكاذب، الوعد الكاذب يضيع الثقة."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الأجر على النية، والنية الصادقة مقبولة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ الأمانة في العمل الكبير والصغير، الله يراقب."
+        },
+        {
+          "t": "p",
+          "x": "وتؤدي عملها بإتقان، الإتقان من الإيمان."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الغش في الوزن أو الكيل، الغش يحرم البركة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ أسرار عملها، فلا تنقل ما لا يخصها."
+        },
+        {
+          "t": "p",
+          "x": "وتعترف بخطأها في العمل فورًا، الاعتراف يصحح."
+        },
+        {
+          "t": "p",
+          "x": "وتحترم وقت العمل ولا تتأخر، الوقت أمانة."
+        },
+        {
+          "t": "p",
+          "x": "وتشارك زملاءها بالخير، المشاركة تنشر المحبة."
+        },
+        {
+          "t": "p",
+          "x": "وتحرص على الصدق مع الزبائن، الصدق يجلب الزبائن."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الرزق الحلال أطيب، والحرام يملأ البيت ضيقًا."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يبارك في رزقها، البركة لا تُرى بالعين."
+        },
+        {
+          "t": "p",
+          "x": "وإذا كسبت ربحًا حلالًا، شكرت الله، والشكر يزيد."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من أخذ ما ليس لها، السرقة طريق إلى النار."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ العهدة التي تسلمها، العهدة أمانة في الرقبة."
+        },
+        {
+          "t": "p",
+          "x": "وتؤدي حق العامل في وقته، حق العامل لا يؤخر."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الغيبة في مكان العمل، الغيبة تدمر العلاقات."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر من ساعدها في العمل، الشكر يزيد التعاون."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الله يراقب الخيانة، والخائن خاسر."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من الصدق نهجًا في العمل، الصدق يبني السمعة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الوعد الكاذب، الوعد الكاذب يضيع الثقة."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الأجر على النية، والنية الصادقة مقبولة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ العهدة التي تسلمها في العمل، فالعهدة أمانة في الرقبة."
+        },
+        {
+          "t": "p",
+          "x": "وتؤدي حق العامل في وقته، فلا تؤخر حق العامل."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الغيبة في مكان العمل، فالغيبة تدمر العلاقات."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر من ساعدها في العمل، فالشكر يزيد التعاون."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الله يراقب الخيانة، والخائن خاسر."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من الصدق نهجًا في العمل، فالصدق يبني السمعة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الوعد الكاذب، فالوعد الكاذب يضيع الثقة."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الأجر على النية، والنية الصادقة مقبولة."
+        },
+        {
+          "t": "p",
+          "x": "وتسأل الله الرزق الطيب، فهو واسع كريم."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "y los que son fieles a la confianza depositada en ellos y a sus compromisos,",
+          "ref": "Corán 23:8"
+        },
+        {
+          "t": "p",
+          "x": "La confianza abarca dinero, palabra y herramienta, y quien falta en ella pierde rango ante Alá."
+        },
+        {
+          "t": "p",
+          "x": "Guarda lo que se le entrega de herramientas, dinero o datos, y no lo usa para lo que no se le autorizó."
+        },
+        {
+          "t": "p",
+          "x": "Trabaja con honestidad aunque su jefe no la vea: Alá conoce lo secreto y lo más oculto."
+        },
+        {
+          "t": "p",
+          "x": "Devuelve el sobrante del depósito y no lo consume: quien come la confianza paga caro."
+        },
+        {
+          "t": "p",
+          "x": "Guarda los secretos de su trabajo y no los revela: dicha en reuniones puede destruir una casa."
+        },
+        {
+          "t": "p",
+          "x": "Se abstiene de mentir al responder, y su lengua vuelve a la verdad antes de hablar."
+        },
+        {
+          "t": "p",
+          "x": "Mide con justanza en la balanza: el fraude en la mercancía es ilícito y tiene consecuencia."
+        },
+        {
+          "t": "p",
+          "x": "Da todo su tiempo de trabajo: la tardanza repetida falla en la confianza."
+        },
+        {
+          "t": "p",
+          "x": "Agradece a quien es sincero y evita mentir hasta en la broma: la broma puede volverse grave."
+        },
+        {
+          "t": "p",
+          "x": "Si se equivoca en su trabajo, lo reconoce antes de que se descubra: reconocer la eleva."
+        },
+        {
+          "t": "p",
+          "x": "Purifica su sustento con verdad y oración: la bendición del sustento está en la sinceridad."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que Alá ama que cuando alguno de vosotros trabaje lo haga con perfección."
+        },
+        {
+          "t": "p",
+          "x": "Cuida su hogar con sustento lícito: el dinero ilícito reduce la bendición."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijas la honestidad desde niñas: el hábito antes que la profesión."
+        },
+        {
+          "t": "p",
+          "x": "Guarde la confianza en el trabajo pequeño como en el grande: Alá vigila."
+        },
+        {
+          "t": "p",
+          "x": "Realice su trabajo con perfección: la perfección es de la fe."
+        },
+        {
+          "t": "p",
+          "x": "Evite el engaño en el peso o la medida: el fraude quita la bendición."
+        },
+        {
+          "t": "p",
+          "x": "Guarde los secretos de su lugar de trabajo: no transmita lo que no le concierne."
+        },
+        {
+          "t": "p",
+          "x": "Confiese su error en el trabajo de inmediato: reconocer corrige."
+        },
+        {
+          "t": "p",
+          "x": "Respete el tiempo de trabajo y no se retrase: el tiempo es un depósito."
+        },
+        {
+          "t": "p",
+          "x": "Comparta con sus compañeros un poco de bien: el compartir difunde el amor."
+        },
+        {
+          "t": "p",
+          "x": "Sea sincera al hablar con los clientes: la verdad trae clientes."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que el sustento lícito es más dulce, y el ilícito llena la casa de angustia."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que bendiga su sustento: la bendición no se ve a simple vista."
+        },
+        {
+          "t": "p",
+          "x": "Si obtiene ganancia lícita, agradezca a Alá: el agradecimiento aumenta."
+        },
+        {
+          "t": "p",
+          "x": "Evite tomar lo que no es suyo: el robo lleva al fuego."
+        },
+        {
+          "t": "p",
+          "x": "Guarde la confianza en el trabajo pequeño como en el grande: Alá vigila."
+        },
+        {
+          "t": "p",
+          "x": "Realice su trabajo con perfección: la perfección es de la fe."
+        },
+        {
+          "t": "p",
+          "x": "Evite el engaño en el peso o la medida: el fraude quita la bendición."
+        },
+        {
+          "t": "p",
+          "x": "Guarde los secretos de su lugar de trabajo: no transmita lo que no le concierne."
+        },
+        {
+          "t": "p",
+          "x": "Confiese su error en el trabajo de inmediato: reconocer corrige."
+        },
+        {
+          "t": "p",
+          "x": "Respete el tiempo de trabajo y no se retrase: el tiempo es un depósito."
+        },
+        {
+          "t": "p",
+          "x": "Comparta con sus compañeros un poco de bien: el compartir difunde el amor."
+        },
+        {
+          "t": "p",
+          "x": "Sea sincera al hablar con los clientes: la verdad trae clientes."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que el sustento lícito es más dulce, y el ilícito llena la casa de angustia."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que bendiga su sustento: la bendición no se ve a simple vista."
+        },
+        {
+          "t": "p",
+          "x": "Si obtiene ganancia lícita, agradezca a Alá: el agradecimiento aumenta."
+        },
+        {
+          "t": "p",
+          "x": "Evite tomar lo que no es suyo: el robo lleva al fuego."
+        },
+        {
+          "t": "p",
+          "x": "Guarde la confianza en el trabajo grande y pequeño: Alá vigila."
+        },
+        {
+          "t": "p",
+          "x": "Realice su trabajo con perfección: la perfección es de la fe."
+        },
+        {
+          "t": "p",
+          "x": "Evite el engaño en el peso o la medida: el fraude quita la bendición."
+        },
+        {
+          "t": "p",
+          "x": "Guarde los secretos de su trabajo: no transmita lo que no le concierne."
+        },
+        {
+          "t": "p",
+          "x": "Confiese su error en el trabajo de inmediato: reconocer corrige."
+        },
+        {
+          "t": "p",
+          "x": "Respete el tiempo de trabajo y no se retrase: el tiempo es un depósito."
+        },
+        {
+          "t": "p",
+          "x": "Comparta con sus compañeros el bien: el compartir difunde el amor."
+        },
+        {
+          "t": "p",
+          "x": "Sea sincera con los clientes: la verdad trae clientes."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que el sustento lícito es más dulce, y el ilícito llena la casa de angustia."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que bendiga su sustento: la bendición no se ve a simple vista."
+        },
+        {
+          "t": "p",
+          "x": "Si obtiene ganancia lícita, agradezca a Alá: el agradecimiento aumenta."
+        },
+        {
+          "t": "p",
+          "x": "Evite tomar lo que no es suyo: el robo lleva al fuego."
+        },
+        {
+          "t": "p",
+          "x": "Guarde el depósito que le entregaron: el depósito es una deuda en el cuello."
+        },
+        {
+          "t": "p",
+          "x": "Cumpla con el pago del trabajador a tiempo: el derecho del trabajador no se retrasa."
+        },
+        {
+          "t": "p",
+          "x": "Evite la murmuración en el trabajo: la murmuración destruye las relaciones."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a quien la ayudó en el trabajo: el agradecimiento aumenta la cooperación."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que Alá vigila la traición: el traidor pierde."
+        },
+        {
+          "t": "p",
+          "x": "Haga de la honestidad un enfoque en el trabajo: la honestidad construye la reputación."
+        },
+        {
+          "t": "p",
+          "x": "Evite la promesa falsa: la promesa falsa pierde la confianza."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que la recompensa está en la intención: la intención sincera es aceptada."
+        },
+        {
+          "t": "p",
+          "x": "Guarde la confianza en el trabajo grande y pequeño: Alá vigila."
+        },
+        {
+          "t": "p",
+          "x": "Realice su trabajo con perfección: la perfección es de la fe."
+        },
+        {
+          "t": "p",
+          "x": "Evite el engaño en el peso o la medida: el fraude quita la bendición."
+        },
+        {
+          "t": "p",
+          "x": "Guarde los secretos de su trabajo: no transmita lo que no le concierne."
+        },
+        {
+          "t": "p",
+          "x": "Confiese su error en el trabajo de inmediato: reconocer corrige."
+        },
+        {
+          "t": "p",
+          "x": "Respete el tiempo de trabajo y no se retrase: el tiempo es un depósito."
+        },
+        {
+          "t": "p",
+          "x": "Comparta con sus compañeros el bien: el compartir difunde el amor."
+        },
+        {
+          "t": "p",
+          "x": "Sea sincera con los clientes: la verdad trae clientes."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que el sustento lícito es más dulce, y el ilícito llena la casa de angustia."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que bendiga su sustento: la bendición no se ve a simple vista."
+        },
+        {
+          "t": "p",
+          "x": "Si obtiene ganancia lícita, agradezca a Alá: el agradecimiento aumenta."
+        },
+        {
+          "t": "p",
+          "x": "Evite tomar lo que no es suyo: el robo lleva al fuego."
+        },
+        {
+          "t": "p",
+          "x": "Guarde el depósito que le entregaron: el depósito es una deuda en el cuello."
+        },
+        {
+          "t": "p",
+          "x": "Cumpla con el pago del trabajador a tiempo: el derecho del trabajador no se retrasa."
+        },
+        {
+          "t": "p",
+          "x": "Evite la murmuración en el trabajo: la murmuración destruye las relaciones."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a quien la ayudó en el trabajo: el agradecimiento aumenta la cooperación."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que Alá vigila la traición: el traidor pierde."
+        },
+        {
+          "t": "p",
+          "x": "Haga de la honestidad un enfoque en el trabajo: la honestidad construye la reputación."
+        },
+        {
+          "t": "p",
+          "x": "Evite la promesa falsa: la promesa falsa pierde la confianza."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que la recompensa está en la intención: la intención sincera es aceptada."
+        },
+        {
+          "t": "p",
+          "x": "Guarde el depósito que le entregaron en el trabajo: el depósito es una deuda en el cuello."
+        },
+        {
+          "t": "p",
+          "x": "Cumpla con el pago del trabajador a tiempo: el derecho del trabajador no se retrasa."
+        },
+        {
+          "t": "p",
+          "x": "Evite la murmuración en el trabajo: la murmuración destruye las relaciones."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a quien la ayudó en el trabajo: el agradecimiento aumenta la cooperación."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que Alá vigila la traición: el traidor pierde."
+        },
+        {
+          "t": "p",
+          "x": "Haga de la honestidad un enfoque en el trabajo: la honestidad construye la reputación."
+        },
+        {
+          "t": "p",
+          "x": "Evite la promesa falsa: la promesa falsa pierde la confianza."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que la recompensa está en la intención: la intención sincera es aceptada."
+        },
+        {
+          "t": "p",
+          "x": "Pide a Alá sustento bueno: Él es amplio y generoso."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الأمانة ركن من الدين. تحفظ المرأة أموالها وأسرار عملها، وتعمل صادقة بلا رقيب، وترد الأمانة، وتعترف بخطأها، وترزقها بالحلال، وتعلم بناتها الصدق منذ الصغر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La honestidad es pilar de la fe. La mujer guarda su dinero y los secretos de su trabajo, trabaja sincera sin supervisor, devuelve los depósitos, reconoce sus errores, vive de lo lícito y enseña la veracidad a sus hijas desde niñas."
+        }
+      ]
+    }
+  }
+}

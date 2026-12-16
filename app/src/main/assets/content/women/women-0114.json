@@ -1,0 +1,721 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0114",
+  "windowId": "women",
+  "number": 114,
+  "status": "published",
+  "titles": {
+    "ar": "أدب اللسان عند المرأة: الصدق وترك الغيبة",
+    "es": "El buen uso de la lengua en la mujer: veracidad y no murmurar"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس أدب اللسان، فاللسان صغير جارح كبير، ومن صدق لسانه حفظ عرضه وأرضى الله، ومن غابته فقد ما يُبنى به الود."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata el buen uso de la lengua: la lengua es pequeña pero hiere mucho; quien mantiene su palabra verdadera guarda su honor y agrada a Alá, y quien murmura pierde lo que se construye la amistad."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "لَّوْلَآ إِذْ سَمِعْتُمُوهُ ظَنَّ ٱلْمُؤْمِنُونَ وَٱلْمُؤْمِنَٰتُ بِأَنفُسِهِمْ خَيْرًۭا وَقَالُوا۟ هَٰذَآ إِفْكٌۭ مُّبِينٌۭ",
+          "ref": "النور: 12"
+        },
+        {
+          "t": "p",
+          "x": "الصدق يبني الثقة والكذب يهدمها، ولو كانت الكلمة صعبة فنفعها بعد ذلك أظهر."
+        },
+        {
+          "t": "p",
+          "x": "وتبدأ الصدق مع نفسها، فمن اعترفت بخطأها استطاعت إصلاحه."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ السر ولا تفشيه، فالذين يفشون الأسرار لا يستحقون الثقة من جديد."
+        },
+        {
+          "t": "p",
+          "x": "والغيبة ذكر ما يكره صاحبه، وهي صفتان: في المجالس وأحيانًا في المزاح."
+        },
+        {
+          "t": "p",
+          "x": "وإن وصفت صديقتها بغيرها ولو بحقيقة، فقد غبت، فالصدق لا يبيح الغيبة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ اللسان في الجدال فلا تقل الكلمة التي تهدم بها العلاقة كلها."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أن الأثر يبقى بعد الرحيل، فالكلمة تُذكر طويلًا."
+        },
+        {
+          "t": "p",
+          "x": "وتحوّل الغيبة إلى نقد بناء في مواجهة صاحبها، فالإصلاح خير من الوعيد في غيابه."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر من نصحها، وتقبل الكلمة الطيبة بلا حسد."
+        },
+        {
+          "t": "p",
+          "x": "وتهجر المجلس إذا كثرت فيه الغيبة، فالمغادرة ستر لا سوء خلق."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الفحش في الكلام، فمن لا يستحي لا يرد على كلامه."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أن الكلمة الجميلة كالبذرة، والقاسية كالشوك."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع البنات على الكلام الحسن، فالعادة تُبنى في الصغر."
+        },
+        {
+          "t": "p",
+          "x": "وتتذكر أن الله لا يحب كل مختال فخور."
+        },
+        {
+          "t": "p",
+          "x": "وتتوقف قبل الكلام وتسأل: هل هذا حق؟ هل هو نافع؟ هل يرضي الله؟"
+        },
+        {
+          "t": "p",
+          "x": "وإذا سمعت خبرًا عن أحد، لم تنقله حتى تثبت، فالنقل بلا تثبت ظلم."
+        },
+        {
+          "t": "p",
+          "x": "وترد الغيبة بقول: لا أحب أن نتكلم عنه وهو غائب، بلطف وحزم."
+        },
+        {
+          "t": "p",
+          "x": "وتدافع عن أختها الغائبة بكلمة عدل، فذلك وفاء وأجر."
+        },
+        {
+          "t": "p",
+          "x": "وتصلح بين الناس بكلمة صادقة، ولا تكذب لتجميل المجلس."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر المزاح الذي يجرح، فبعض الضحك يترك أثراً في القلب."
+        },
+        {
+          "t": "p",
+          "x": "وتعتذر إذا جرح لسانها أحدًا، فالاعتذار شجاعة."
+        },
+        {
+          "t": "p",
+          "x": "وتكثر من الصمت إذا كان الكلام لا خير فيه، فالصمت سلامة."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أبناءها ألا يسخروا من أسماء الناس أو أشكالهم أو أخطائهم."
+        },
+        {
+          "t": "p",
+          "x": "وتكتب رسالة بدل كلام حاد إذا كانت منفعلة، ثم تراجعها قبل الإرسال."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن الملائكة تكتب، فالكلمة ليست هواءً ضائعًا."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ لسانها في مجموعة الرسائل كما تحفظه في المجلس."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل ذكر الله رقيبًا للسان: سبحان الله، الحمد لله، أستغفر الله."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله: اللهم اهْدِ قلبي وسدِّد لساني."
+        },
+        {
+          "t": "p",
+          "x": "تسأل نفسها قبل الكلام: هل هو صدق؟ هل فيه خير؟ هل سيؤذي أحدًا؟"
+        },
+        {
+          "t": "p",
+          "x": "إذا أخطأت، تعتذر بسرعة ولا تبرر الكذب."
+        },
+        {
+          "t": "p",
+          "x": "تترك مجالس الغيبة بلطف، أو تغير الموضوع."
+        },
+        {
+          "t": "p",
+          "x": "تحمي عرض أختها الغائبة كما تحب أن يُحمى عرضها."
+        },
+        {
+          "t": "p",
+          "x": "تمدح الناس بالحق دون مبالغة ولا نفاق."
+        },
+        {
+          "t": "p",
+          "x": "تحذر من نقل الرسائل قبل التأكد من صحتها."
+        },
+        {
+          "t": "p",
+          "x": "لا تسخر من لهجة أحد أو شكله أو خطئه."
+        },
+        {
+          "t": "p",
+          "x": "تستخدم كلمة طيبة مع الأطفال فتربّي لسانهم بالقدوة."
+        },
+        {
+          "t": "p",
+          "x": "تخاطب زوجها وأهلها باحترام حتى عند الغضب."
+        },
+        {
+          "t": "p",
+          "x": "تكتب الرسالة ثم تراجعها قبل إرسالها عندما تكون منفعلة."
+        },
+        {
+          "t": "p",
+          "x": "تجعل ذكر الله حاضرًا على لسانها في اليوم."
+        },
+        {
+          "t": "p",
+          "x": "تستغفر إذا وقع منها لغو أو قسوة في الكلام."
+        },
+        {
+          "t": "p",
+          "x": "تتعلم الصمت حين لا يكون في الكلام فائدة."
+        },
+        {
+          "t": "p",
+          "x": "تدعو الله أن يجعل لسانها ذكرًا وخيرًا لا أذى."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الكذب في المزاح، فالمزاح قد يؤذي."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ لسانها في المجموعة العائلية، فالكلمة تردد."
+        },
+        {
+          "t": "p",
+          "x": "وتدافع عن مريم الغائبة، فالوفاء في الغيبة."
+        },
+        {
+          "t": "p",
+          "x": "وتعتذر عن الكلمة الجارحة فورًا، والاعتذار ينظف."
+        },
+        {
+          "t": "p",
+          "x": "وتكثر من الاستغفار، والاستغفار يذهب بالخطأ."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من نقل الشائعات، فالنشر المضطرب يضر."
+        },
+        {
+          "t": "p",
+          "x": "وتتحدث بلطف مع البائع والجيران، واللطف يفتح القلوب."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أبناءها الصدق في كل موقف، والصدق يبني."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ دعاء الصباح والمساء، والدعاء يحمي اللسان."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل كلمة الحق شعار بيتها، والحق لا يهزم."
+        },
+        {
+          "t": "p",
+          "x": "وإذا سمعت غيبة، تغيّر الموضوع بلطف، فلا تشارك في الخطيئة."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن اللسان عضو صغير، لكنه ينشر المرض أو الشفاء."
+        },
+        {
+          "t": "p",
+          "x": "وتدافع عن شخص غائب بكلمة حق، فذلك من الصلة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من السخرية من لهجة أو شكل أحد، فالسخرية تجرح."
+        },
+        {
+          "t": "p",
+          "x": "وتكثر من قول كلمة طيبة، فالطيب صدقة."
+        },
+        {
+          "t": "p",
+          "x": "وتعاهد لسانها على عدم الكذب حتى في المزاح، فالصدق نجاة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ لسانها بالذكر، فالذكر حارس."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب نقل الخبر قبل التحقق، فالنقل غير المؤكد كذب."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من الصبر على الأذى شعاراً، والصبر يرفع الدرجة."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يجعل لسانها ذكراً وخيراً، ولا يجعله أذى للناس."
+        },
+        {
+          "t": "p",
+          "x": "وإذا سمعت غيبة، تغيّر الموضوع بلطف، فلا تشارك في الخطيئة."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن اللسان عضو صغير، لكنه ينشر المرض أو الشفاء."
+        },
+        {
+          "t": "p",
+          "x": "وتدافع عن شخص غائب بكلمة حق، فذلك من الصلة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من السخرية من لهجة أو شكل أحد، فالسخرية تجرح."
+        },
+        {
+          "t": "p",
+          "x": "وتكثر من قول كلمة طيبة، فالطيب صدقة."
+        },
+        {
+          "t": "p",
+          "x": "وتعاهد لسانها على عدم الكذب حتى في المزاح، فالصدق نجاة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ لسانها بالذكر، فالذكر حارس."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب نقل الخبر قبل التحقق، فالنقل غير المؤكد كذب."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من الصبر على الأذى شعاراً، والصبر يرفع الدرجة."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يجعل لسانها ذكراً وخيراً، ولا يجعله أذى للناس."
+        },
+        {
+          "t": "p",
+          "x": "وتعاهد لسانها على الصمت عندما يغضب، والصمت ينجي."
+        },
+        {
+          "t": "p",
+          "x": "وتكثر من الاستغفار بعد الغيبة، والتوبة تمحو."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أن الكلمة الطيبة تزرع المحبة، والكلمة السيئة تزرع الضغينة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من نقل الأخبار دون تثبت، فالنقل الكاذب يضر."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من الصدق شعار بيتها، والصدق ينجي من الهلاك."
+        },
+        {
+          "t": "p",
+          "x": "وتعاهد لسانها على الصمت عندما يغضب، والصمت ينجي."
+        },
+        {
+          "t": "p",
+          "x": "وتكثر من الاستغفار بعد الغيبة، والتوبة تمحو."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أن الكلمة الطيبة تزرع المحبة، والكلمة السيئة تزرع الضغينة."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من نقل الأخبار دون تثبت، فالنقل الكاذب يضر."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من الصدق شعار بيتها، والصدق ينجي من الهلاك."
+        },
+        {
+          "t": "p",
+          "x": "وتعمل بالصدق في شهادتها وأماناتها، فاللسان يقود إلى الله أو يبعده."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "¿Por qué los creyentes y las creyentes al oír algo así, no piensan lo mejor unos de otros, y dicen: \"Esto es claramente mentira\"?",
+          "ref": "Corán 24:12"
+        },
+        {
+          "t": "p",
+          "x": "La veracidad construye la confianza y la mentira la derrumba, aunque la palabra sea difícil; el beneficio posterior es más evidente."
+        },
+        {
+          "t": "p",
+          "x": "El empieza consigo misma: quien reconoce su error puede corregirlo."
+        },
+        {
+          "t": "p",
+          "x": "Guarda el secreto y no lo revela: quienes divulgan secretos no merecen confianza de nuevo."
+        },
+        {
+          "t": "p",
+          "x": "La murmuración es mencionar lo que su dueño odiaría, y aparece en las reuniones y a veces en la broma."
+        },
+        {
+          "t": "p",
+          "x": "Si describe a su amiga ante otros, aunque sea cierto, ha murmurado: la veracidad no justifica la murmuración."
+        },
+        {
+          "t": "p",
+          "x": "Guarda su lengua en la discusión y no dice la palabra que destruye toda la relación."
+        },
+        {
+          "t": "p",
+          "x": "Aprende que el efecto permanece tras la partida: la palabra se recuerda mucho tiempo."
+        },
+        {
+          "t": "p",
+          "x": "Cambia la murmuración por crítica constructiva frente a su dueño: corregir es mejor que amenazar en su ausencia."
+        },
+        {
+          "t": "p",
+          "x": "Agradece a quien la aconseja y acepta la palabra amable sin envidia."
+        },
+        {
+          "t": "p",
+          "x": "Abandona la reunión donde abunda la murmuración: retirarse es recato, no mala educación."
+        },
+        {
+          "t": "p",
+          "x": "Se cuida de la obscenidad en el hablar: quien no tiene pudor no se detiene en su palabra."
+        },
+        {
+          "t": "p",
+          "x": "Aprende que la palabra bonita es semilla y la dura es espinas."
+        },
+        {
+          "t": "p",
+          "x": "Anima a las niñas a hablar bien: el hábito se construye desde pequeñas."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que Alá no ama a todo el arrogante presuntuoso."
+        },
+        {
+          "t": "p",
+          "x": "Se detiene antes de hablar y pregunta: ¿es verdad? ¿es útil? ¿agrada a Alá?"
+        },
+        {
+          "t": "p",
+          "x": "Si oye una noticia sobre alguien, no la transmite hasta verificarla: transmitir sin verificar es injusticia."
+        },
+        {
+          "t": "p",
+          "x": "Frena la murmuración diciendo con suavidad y firmeza: no me gusta hablar de quien está ausente."
+        },
+        {
+          "t": "p",
+          "x": "Defiende a su hermana ausente con una palabra justa: eso es lealtad y recompensa."
+        },
+        {
+          "t": "p",
+          "x": "Reconcilia entre la gente con palabra sincera y no miente para adornar la reunión."
+        },
+        {
+          "t": "p",
+          "x": "Evita la broma que hiere: algunas risas dejan huella en el corazón."
+        },
+        {
+          "t": "p",
+          "x": "Se disculpa si su lengua hirió a alguien: disculparse es valentía."
+        },
+        {
+          "t": "p",
+          "x": "Aumenta el silencio cuando no hay bien en hablar: el silencio es seguridad."
+        },
+        {
+          "t": "p",
+          "x": "Enseña a sus hijos a no burlarse de nombres, formas o errores ajenos."
+        },
+        {
+          "t": "p",
+          "x": "Escribe un mensaje en vez de una palabra dura si está alterada, y lo revisa antes de enviarlo."
+        },
+        {
+          "t": "p",
+          "x": "Recuerda que los ángeles escriben: la palabra no es aire perdido."
+        },
+        {
+          "t": "p",
+          "x": "Guarda su lengua en el grupo de mensajes como la guarda en la reunión."
+        },
+        {
+          "t": "p",
+          "x": "Hace del dhikr un guardián de la lengua: subhan Alá, alhamdulillah, astaghfirullah."
+        },
+        {
+          "t": "p",
+          "x": "Suplica: «Oh Alá, guía mi corazón y endereza mi lengua»."
+        },
+        {
+          "t": "p",
+          "x": "Pregúntate antes de hablar: ¿es verdad? ¿hay bien? ¿dañará a alguien?"
+        },
+        {
+          "t": "p",
+          "x": "Si te equivocas, pide perdón rápido y no justifiques la mentira."
+        },
+        {
+          "t": "p",
+          "x": "Deja las reuniones de chisme con suavidad o cambia el tema."
+        },
+        {
+          "t": "p",
+          "x": "Protege el honor de tu hermana ausente como quieres que protejan el tuyo."
+        },
+        {
+          "t": "p",
+          "x": "Elogia a la gente con verdad, sin exageración ni hipocresía."
+        },
+        {
+          "t": "p",
+          "x": "Evita reenviar mensajes antes de confirmar su veracidad."
+        },
+        {
+          "t": "p",
+          "x": "No te burles del acento, la apariencia o el error de nadie."
+        },
+        {
+          "t": "p",
+          "x": "Usa palabras amables con los niños y educa su lengua con el ejemplo."
+        },
+        {
+          "t": "p",
+          "x": "Habla a tu esposo y familia con respeto incluso en el enfado."
+        },
+        {
+          "t": "p",
+          "x": "Escribe el mensaje y revísalo antes de enviarlo cuando estés alterada."
+        },
+        {
+          "t": "p",
+          "x": "Mantén el recuerdo de Alá presente en tu lengua durante el día."
+        },
+        {
+          "t": "p",
+          "x": "Pide perdón si salió de ti ligereza o dureza al hablar."
+        },
+        {
+          "t": "p",
+          "x": "Aprende a callar cuando no hay beneficio en hablar."
+        },
+        {
+          "t": "p",
+          "x": "Pide a Alá que haga tu lengua recuerdo y bien, no daño."
+        },
+        {
+          "t": "p",
+          "x": "Evite mentir incluso en broma: la broma puede herir."
+        },
+        {
+          "t": "p",
+          "x": "Guarde su lengua en el grupo familiar: la palabra se repite."
+        },
+        {
+          "t": "p",
+          "x": "Defienda a María ausente: la lealtad está en la ausencia."
+        },
+        {
+          "t": "p",
+          "x": "Pida disculpas de inmediato por una palabra hiriente: disculparse limpia."
+        },
+        {
+          "t": "p",
+          "x": "Aumente el istighfar: el istighfar elimina el error."
+        },
+        {
+          "t": "p",
+          "x": "Evite difundir rumores: la publicación desordenada daña."
+        },
+        {
+          "t": "p",
+          "x": "Hable con amabilidad al vendedor y a los vecinos: la amabilidad abre corazones."
+        },
+        {
+          "t": "p",
+          "x": "Enseñe a sus hijos la honestidad en cada situación: la honestidad construye."
+        },
+        {
+          "t": "p",
+          "x": "Guarde las súplicas de la mañana y la tarde: la súplica protege la lengua."
+        },
+        {
+          "t": "p",
+          "x": "Haga de la palabra de verdad el lema de su casa: la verdad no es vencida."
+        },
+        {
+          "t": "p",
+          "x": "Si oye murmuración, cambie el tema con dulzura: no participe en el pecado."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que la lengua es un miembro pequeño, pero propaga enfermedad o sanación."
+        },
+        {
+          "t": "p",
+          "x": "Defienda a una persona ausente con una palabra de verdad: eso es mantener el vínculo."
+        },
+        {
+          "t": "p",
+          "x": "Evite burlarse del acento o la apariencia de alguien: la burla hiere."
+        },
+        {
+          "t": "p",
+          "x": "Aumente las palabras amables: lo amable es caridad."
+        },
+        {
+          "t": "p",
+          "x": "Comprometa su lengua a no mentir ni en broma: la verdad salva."
+        },
+        {
+          "t": "p",
+          "x": "Guarde su lengua con el dhikr: el dhikr es el guardián."
+        },
+        {
+          "t": "p",
+          "x": "Evite transmitir noticias sin verificar: la transmisión no verificada es mentira."
+        },
+        {
+          "t": "p",
+          "x": "Haga de la paciencia ante el daño su lema: la paciencia eleva el rango."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que haga su lengua recuerdo y bien, no daño para la gente."
+        },
+        {
+          "t": "p",
+          "x": "Si oye murmuración, cambie el tema con dulzura: no participe en el pecado."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que la lengua es un miembro pequeño, pero propaga enfermedad o sanación."
+        },
+        {
+          "t": "p",
+          "x": "Defienda a una persona ausente con una palabra de verdad: eso es mantener el vínculo."
+        },
+        {
+          "t": "p",
+          "x": "Evite burlarse del acento o la apariencia de alguien: la burla hiere."
+        },
+        {
+          "t": "p",
+          "x": "Aumente las palabras amables: lo amable es caridad."
+        },
+        {
+          "t": "p",
+          "x": "Comprometa su lengua a no mentir ni en broma: la verdad salva."
+        },
+        {
+          "t": "p",
+          "x": "Guarde su lengua con el dhikr: el dhikr es el guardián."
+        },
+        {
+          "t": "p",
+          "x": "Evite transmitir noticias sin verificar: la transmisión no verificada es mentira."
+        },
+        {
+          "t": "p",
+          "x": "Haga de la paciencia ante el daño su lema: la paciencia eleva el rango."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que haga su lengua recuerdo y bien, no daño para la gente."
+        },
+        {
+          "t": "p",
+          "x": "Comprometa su lengua al silencio cuando se enfada: el silencio salva."
+        },
+        {
+          "t": "p",
+          "x": "Aumente el istighfar después de la murmuración: el arrepentimiento borra."
+        },
+        {
+          "t": "p",
+          "x": "Aprenda que la palabra amable siembra amor y la palabra mala siembra rencor."
+        },
+        {
+          "t": "p",
+          "x": "Evite transmitir noticias sin verificar: la transmisión falsa daña."
+        },
+        {
+          "t": "p",
+          "x": "Haga de la verdad el lema de su casa: la verdad salva de la perdición."
+        },
+        {
+          "t": "p",
+          "x": "Comprometa su lengua al silencio cuando se enfada: el silencio salva."
+        },
+        {
+          "t": "p",
+          "x": "Aumente el istighfar después de la murmuración: el arrepentimiento borra."
+        },
+        {
+          "t": "p",
+          "x": "Aprenda que la palabra amable siembra amor y la palabra mala siembra rencor."
+        },
+        {
+          "t": "p",
+          "x": "Evite transmitir noticias sin verificar: la transmisión falsa daña."
+        },
+        {
+          "t": "p",
+          "x": "Haga de la verdad el lema de su casa: la verdad salva de la perdición."
+        },
+        {
+          "t": "p",
+          "x": "Actúa con veracidad en su testimonio y sus depósitos: la lengua lleva a Alá o lo aleja."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "اللسان صغير جارح. تحفظ المرأة سرها، وتترك الغيبة وتحولها إلى نقد في مواجهة صاحبها، وتهجر المجلس الفاسد، وتتجنب الفحش، وتعمل بالصدق في شهادتها وأماناتها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lengua es pequeña pero hiere. La mujer guarda su secreto, deja la murmuración y la convierte en crítica frente a su dueño, abandona la reunión dañina, evita la obscenidad y actúa con veracidad en su testimonio y sus depósitos."
+        }
+      ]
+    }
+  }
+}

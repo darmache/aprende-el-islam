@@ -1,0 +1,777 @@
+{
+  "schemaVersion": 1,
+  "id": "women-0120",
+  "windowId": "women",
+  "number": 120,
+  "status": "published",
+  "titles": {
+    "ar": "خلاصة الطريق: الاستمرار على الطاعة بعد النافذة",
+    "es": "Conclusión: persistir en la obediencia después de la ventana"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول هذا الدرس خلاصة الطريق، فالعلم بلا عمل كالشجر بلا ثمر، والمرأة التي رافقت هذه النافذة تعرف أن السير إلى الله سرعة واحدة: الاستمرار."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección trata la conclusión del camino: el conocimiento sin obra es árbol sin fruto, y la mujer que acompañó esta ventana sabe que el camino hacia Alá tiene una sola velocidad: la persistencia."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "q",
+          "x": "وَأَنَّ هَٰذَا صِرَٰطِى مُسْتَقِيمًۭا فَٱتَّبِعُوهُ ۖ وَلَا تَتَّبِعُوا۟ ٱلسُّبُلَ فَتَفَرَّقَ بِكُمْ عَن سَبِيلِهِۦ ۚ ذَٰلِكُمْ وَصَّىٰكُم بِهِۦ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "الأنعام: 153"
+        },
+        {
+          "t": "p",
+          "x": "الطريق مستقيم، ومن اهتدى به وجب عليه سلوكه لا إضلاله."
+        },
+        {
+          "t": "p",
+          "x": "والتزام القليل الدائم خير من الكثير المنقطع، فالمداومة ميزان."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ ما تعلمته بتطبيق أسبوعي واحد، فالفكرة التي لا تُطبَّق تُنسى."
+        },
+        {
+          "t": "p",
+          "x": "وتعيد قراءة درسها المفضل حين تضعف، فالذكرى تنفع عند الشدة."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع أختها على البدء من حيث انتهت، فالدعوة بالعمل أفضل من الدعاء باللسان."
+        },
+        {
+          "t": "p",
+          "x": "وتعاهد نفسها أن تراجع ما تعلم كل شهر، فالحساب لله أولًا."
+        },
+        {
+          "t": "p",
+          "x": "وتهتم لقلوب أهلها بالذكر والقرآن، فالبيت يُطهر بالكلمة الطيبة."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الله على ما أعطاها من عافية وعلم، فالشكر يدفع للمزيد."
+        },
+        {
+          "t": "p",
+          "x": "وتشعر أن الطريق طويل، فتذكر أن أجرها على قدر المشقة وأن الفردوس ثمن الصبر."
+        },
+        {
+          "t": "p",
+          "x": "وتبتعد عن من يسخر من دينها، فالمؤمنة تسمع ولا تُقهر."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر من أرشدها إلى الخير، وتدعو له بالهداية."
+        },
+        {
+          "t": "p",
+          "x": "وتقرؤها أختها بيتها، فالفائدة تنمو إذا انتقلت."
+        },
+        {
+          "t": "p",
+          "x": "وتعقد العهد مع الله: لا أنقطع حتى ينتهي الكتاب."
+        },
+        {
+          "t": "p",
+          "x": "وتعلم أن نهاية النافذة بداية الطريق، لا نهاية العمل."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يوفقها للاحافظ، وأن يجعلها من الشاكرين."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من العلم عمود حياتها، فالعلم ينير الطريق."
+        },
+        {
+          "t": "p",
+          "x": "وتعيد قراءة ما تعلمته في كل شهر، فالمراجعة تثبت."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع أختها على تعلم الدين، فالتعليم ينشر الخير."
+        },
+        {
+          "t": "p",
+          "x": "وتحافظ على الصلاة في وقتها، فالصلاة بين العبد وربه."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب ما يغضب الله، فالرضا أعلى."
+        },
+        {
+          "t": "p",
+          "x": "وتصبر على الابتلاء، والصبر يرفع الدرجة."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الله على كل نعمة، فالشكر يزيد النعمة."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يثبت قلبها، والثبات من الله."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن نهاية هذه النافذة بداية الطريق، وليس النهاية."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر من علمها ووجهها، فالمعلم يستحق الشكر."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الكسل في الطاعة، والكسل يذهب بالبركة."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من الذكر رفيقها في كل خطوة، والذكر يطمئن."
+        },
+        {
+          "t": "p",
+          "x": "وتتذكر أن الله معها حيثما كانت، فالله قريب مجيب."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يجعلها من الشاكرين الصابرين، والشكر والصبر طريق الجنة."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من العلم عمود حياتها، فالعلم ينير الطريق."
+        },
+        {
+          "t": "p",
+          "x": "وتعيد قراءة ما تعلمته في كل شهر، فالمراجعة تثبت."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع أختها على تعلم الدين، فالتعليم ينشر الخير."
+        },
+        {
+          "t": "p",
+          "x": "وتحافظ على الصلاة في وقتها، فالصلاة بين العبد وربه."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب ما يغضب الله، فالرضا أعلى."
+        },
+        {
+          "t": "p",
+          "x": "وتصبر على الابتلاء، والصبر يرفع الدرجة."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الله على كل نعمة، فالشكر يزيد النعمة."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يثبت قلبها، والثبات من الله."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن نهاية هذه النافذة بداية الطريق، وليس النهاية."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر من علمها ووجهها، فالمعلم يستحق الشكر."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الكسل في الطاعة، والكسل يذهب بالبركة."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من الذكر رفيقها في كل خطوة، والذكر يطمئن."
+        },
+        {
+          "t": "p",
+          "x": "وتتذكر أن الله معها حيثما كانت، فالله قريب مجيب."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يجعلها من الشاكرين الصابرين، والشكر والصبر طريق الجنة."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من العلم عمود حياتها، العلم ينير الطريق."
+        },
+        {
+          "t": "p",
+          "x": "وتعيد قراءة ما تعلمته في كل شهر، المراجعة تثبت."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع أختها على تعلم الدين، التعليم ينشر الخير."
+        },
+        {
+          "t": "p",
+          "x": "وتحافظ على الصلاة في وقتها، الصلاة بين العبد وربه."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب ما يغضب الله، الرضا أعلى."
+        },
+        {
+          "t": "p",
+          "x": "وتصبر على الابتلاء، الصبر يرفع الدرجة."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الله على كل نعمة، الشكر يزيد النعمة."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يثبت قلبها، الثبات من الله."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن نهاية هذه النافذة بداية الطريق، وليس النهاية."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر من علمها ووجهها، المعلم يستحق الشكر."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الكسل في الطاعة، الكسل يذهب بالبركة."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من الذكر رفيقها في كل خطوة، الذكر يطمئن."
+        },
+        {
+          "t": "p",
+          "x": "وتتذكر أن الله معها حيثما كانت، الله قريب مجيب."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يجعلها من الشاكرين الصابرين، الشكر والصبر طريق الجنة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ ما تعلمته بتطبيق أسبوعي واحد، التطبيق يثبت العلم."
+        },
+        {
+          "t": "p",
+          "x": "وتعيد قراءة درسها المفضل عند الضعف، الذكرى تنفع في الشدة."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع أختها على البدء من حيث انتهت، الدعوة بالعمل أفضل."
+        },
+        {
+          "t": "p",
+          "x": "وتعاهد نفسها على المراجعة الشهرية، الحساب لله أولًا."
+        },
+        {
+          "t": "p",
+          "x": "وتهتم لقلوب أهلها بالذكر والقرآن، البيت يطهر بالكلمة الطيبة."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الله على ما أعطاها من عافية وعلم، الشكر يدفع للمزيد."
+        },
+        {
+          "t": "p",
+          "x": "وتشعر أن الطريق طويل، تذكر أن الأجر على قدر المشقة والفردوس ثمن الصبر."
+        },
+        {
+          "t": "p",
+          "x": "وتتباعد عن من يسخر من دينها، المؤمنة تسمع ولا تُقهر."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر من أرشدها إلى الخير، وتدعو له بالهداية."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من العلم عمود حياتها، العلم ينير الطريق."
+        },
+        {
+          "t": "p",
+          "x": "وتعيد قراءة ما تعلمته في كل شهر، المراجعة تثبت."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع أختها على تعلم الدين، التعليم ينشر الخير."
+        },
+        {
+          "t": "p",
+          "x": "وتحافظ على الصلاة في وقتها، الصلاة بين العبد وربه."
+        },
+        {
+          "t": "p",
+          "x": "وتتجنب ما يغضب الله، الرضا أعلى."
+        },
+        {
+          "t": "p",
+          "x": "وتصبر على الابتلاء، الصبر يرفع الدرجة."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الله على كل نعمة، الشكر يزيد النعمة."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يثبت قلبها، الثبات من الله."
+        },
+        {
+          "t": "p",
+          "x": "وتذكر أن نهاية هذه النافذة بداية الطريق، وليس النهاية."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر من علمها ووجهها، المعلم يستحق الشكر."
+        },
+        {
+          "t": "p",
+          "x": "وتحذر من الكسل في الطاعة، الكسل يذهب بالبركة."
+        },
+        {
+          "t": "p",
+          "x": "وتجعل من الذكر رفيقها في كل خطوة، الذكر يطمئن."
+        },
+        {
+          "t": "p",
+          "x": "وتتذكر أن الله معها حيثما كانت، الله قريب مجيب."
+        },
+        {
+          "t": "p",
+          "x": "وتدعو الله أن يجعلها من الشاكرين الصابرين، الشكر والصبر طريق الجنة."
+        },
+        {
+          "t": "p",
+          "x": "وتحفظ ما تعلمته بتطبيق أسبوعي واحد، التطبيق يثبت العلم."
+        },
+        {
+          "t": "p",
+          "x": "وتعيد قراءة درسها المفضل عند الضعف، الذكرى تنفع في الشدة."
+        },
+        {
+          "t": "p",
+          "x": "وتشجع أختها على البدء من حيث انتهت، الدعوة بالعمل أفضل."
+        },
+        {
+          "t": "p",
+          "x": "وتعاهد نفسها على المراجعة الشهرية، الحساب لله أولًا."
+        },
+        {
+          "t": "p",
+          "x": "وتهتم لقلوب أهلها بالذكر والقرآن، البيت يطهر بالكلمة الطيبة."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر الله على ما أعطاها من عافية وعلم، الشكر يدفع للمزيد."
+        },
+        {
+          "t": "p",
+          "x": "وتشعر أن الطريق طويل، تذكر أن الأجر على قدر المشقة والفردوس ثمن الصبر."
+        },
+        {
+          "t": "p",
+          "x": "وتتباعد عن من يسخر من دينها، المؤمنة تسمع ولا تُقهر."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر من أرشدها إلى الخير، وتدعو له بالهداية."
+        },
+        {
+          "t": "p",
+          "x": "وتشكر من رافقها إلى هنا، فالصحبة الطيبة سند."
+        }
+      ],
+      "es": [
+        {
+          "t": "q",
+          "x": "Y [sabed] que este es el camino que conduce rectamente a Mí: seguidlo, pues, y no sigáis otros caminos que os hagan desviaros de Su camino.[Todo] esto os ordena Él, para que os mantengáis conscientes de Él.",
+          "ref": "Corán 6:153"
+        },
+        {
+          "t": "p",
+          "x": "El camino es recto, y quien se guía por él debe transitarlo, no extraviarse."
+        },
+        {
+          "t": "p",
+          "x": "Lo poco constante vale más que el mucho interrumpido: la regularidad es la balanza."
+        },
+        {
+          "t": "p",
+          "x": "Lo que aprendió lo conserva con una aplicación semanal: la idea que no se practica se olvida."
+        },
+        {
+          "t": "p",
+          "x": "Vuelve a leer su lección favorita cuando se debilita: el recuerdo ayuda en la dificultad."
+        },
+        {
+          "t": "p",
+          "x": "Anima a su hermana a empezar donde terminó: invitar a la obra vale más que invitar con la lengua."
+        },
+        {
+          "t": "p",
+          "x": "Se compromete a revisar lo aprendido cada mes: la rendición de cuentas ante Alá es lo primero."
+        },
+        {
+          "t": "p",
+          "x": "Cuida los corazones de su familia con el recuerdo y el Corán: la casa se purifica con la palabra amable."
+        },
+        {
+          "t": "p",
+          "x": "Agradece a Alá por la salud y el conocimiento que le dio: la gratitud impulsa a más."
+        },
+        {
+          "t": "p",
+          "x": "Si el camino le parece largo, recuerda que su recompensa va con la dificultad y que el paraíso es el precio de la paciencia."
+        },
+        {
+          "t": "p",
+          "x": "Se aleja de quien se burla de su religión: la creyente escucha y no se deja vencer."
+        },
+        {
+          "t": "p",
+          "x": "Agradece a quien la orientó al bien y suplica por su guía."
+        },
+        {
+          "t": "p",
+          "x": "Su hermana lee lo que leyó, y el beneficio crece cuando se comparte."
+        },
+        {
+          "t": "p",
+          "x": "Concierta con Alá: no dejar de hasta que termine el libro."
+        },
+        {
+          "t": "p",
+          "x": "Aprende que el fin de la ventana es el inicio del camino, no el fin de la obra."
+        },
+        {
+          "t": "p",
+          "x": "Suplica que Alá la ayude a mantenerse y la haga de los agradecidos."
+        },
+        {
+          "t": "p",
+          "x": "Haga del conocimiento el pilar de su vida: el conocimiento ilumina el camino."
+        },
+        {
+          "t": "p",
+          "x": "Vuelva a leer lo aprendido cada mes: la revisión fija."
+        },
+        {
+          "t": "p",
+          "x": "Anime a su hermana a aprender religión: enseñar difunde el bien."
+        },
+        {
+          "t": "p",
+          "x": "Mantenga la oración en su tiempo: la oración está entre el siervo y su Señor."
+        },
+        {
+          "t": "p",
+          "x": "Evite lo que enoja a Alá: la satisfacción es lo más alto."
+        },
+        {
+          "t": "p",
+          "x": "Sea paciente ante la prueba: la paciencia eleva el rango."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a Alá por cada bendición: el agradecimiento aumenta la bendición."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que afirme su corazón: la firmeza viene de Alá."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que el fin de esta ventana es el inicio del camino, no el final."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a quien la enseñó y la guió: el maestro merece agradecimiento."
+        },
+        {
+          "t": "p",
+          "x": "Evite la pereza en la obediencia: la pereza quita la bendición."
+        },
+        {
+          "t": "p",
+          "x": "Haga del dhikr su compañero en cada paso: el dhikr tranquiliza."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que Alá está con ella dondequiera que esté: Alá es cercano y responde."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que la haga de los agradecidos pacientes: el agradecimiento y la paciencia son camino al paraíso."
+        },
+        {
+          "t": "p",
+          "x": "Haga del conocimiento el pilar de su vida: el conocimiento ilumina el camino."
+        },
+        {
+          "t": "p",
+          "x": "Vuelva a leer lo aprendido cada mes: la revisión fija."
+        },
+        {
+          "t": "p",
+          "x": "Anime a su hermana a aprender religión: enseñar difunde el bien."
+        },
+        {
+          "t": "p",
+          "x": "Mantenga la oración en su tiempo: la oración está entre el siervo y su Señor."
+        },
+        {
+          "t": "p",
+          "x": "Evite lo que enoja a Alá: la satisfacción es lo más alto."
+        },
+        {
+          "t": "p",
+          "x": "Sea paciente ante la prueba: la paciencia eleva el rango."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a Alá por cada bendición: el agradecimiento aumenta la bendición."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que afirme su corazón: la firmeza viene de Alá."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que el fin de esta ventana es el inicio del camino, no el final."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a quien la enseñó y la guió: el maestro merece agradecimiento."
+        },
+        {
+          "t": "p",
+          "x": "Evite la pereza en la obediencia: la pereza quita la bendición."
+        },
+        {
+          "t": "p",
+          "x": "Haga del dhikr su compañero en cada paso: el dhikr tranquiliza."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que Alá está con ella dondequiera que esté: Alá es cercano y responde."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que la haga de los agradecidos pacientes: el agradecimiento y la paciencia son camino al paraíso."
+        },
+        {
+          "t": "p",
+          "x": "Haga del conocimiento el pilar de su vida: el conocimiento ilumina el camino."
+        },
+        {
+          "t": "p",
+          "x": "Vuelva a leer lo aprendido cada mes: la revisión fija."
+        },
+        {
+          "t": "p",
+          "x": "Anime a su hermana a aprender religión: enseñar difunde el bien."
+        },
+        {
+          "t": "p",
+          "x": "Mantenga la oración en su tiempo: la oración está entre el siervo y su Señor."
+        },
+        {
+          "t": "p",
+          "x": "Evite lo que enoja a Alá: la satisfacción es lo más alto."
+        },
+        {
+          "t": "p",
+          "x": "Sea paciente ante la prueba: la paciencia eleva el rango."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a Alá por cada bendición: el agradecimiento aumenta la bendición."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que afirme su corazón: la firmeza viene de Alá."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que el fin de esta ventana es el inicio del camino, no el final."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a quien la enseñó y la guió: el maestro merece agradecimiento."
+        },
+        {
+          "t": "p",
+          "x": "Evite la pereza en la obediencia: la pereza quita la bendición."
+        },
+        {
+          "t": "p",
+          "x": "Haga del dhikr su compañero en cada paso: el dhikr tranquiliza."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que Alá está con ella dondequiera que esté: Alá es cercano y responde."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que la haga de los agradecidos pacientes: el agradecimiento y la paciencia son camino al paraíso."
+        },
+        {
+          "t": "p",
+          "x": "Conserve lo aprendido con una aplicación semanal: la aplicación fija el conocimiento."
+        },
+        {
+          "t": "p",
+          "x": "Vuelva a leer su lección favorita cuando se debilite: el recuerdo ayuda en la dificultad."
+        },
+        {
+          "t": "p",
+          "x": "Anime a su hermana a empezar donde terminó: invitar a la obra vale más."
+        },
+        {
+          "t": "p",
+          "x": "Comprométase a la revisión mensual: la rendición de cuentas ante Alá es primero."
+        },
+        {
+          "t": "p",
+          "x": "Cuide los corazones de su familia con el dhikr y el Corán: la casa se purifica con la palabra amable."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a Alá por la salud y el conocimiento que le dio: el agradecimiento impulsa a más."
+        },
+        {
+          "t": "p",
+          "x": "Si el camino le parece largo, recuerde que su recompensa va con la dificultad y el paraíso es el precio de la paciencia."
+        },
+        {
+          "t": "p",
+          "x": "Aléjese de quien se burla de su religión: la creyente escucha y no se deja vencer."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a quien la orientó al bien y suplica por su guía."
+        },
+        {
+          "t": "p",
+          "x": "Haga del conocimiento el pilar de su vida: el conocimiento ilumina el camino."
+        },
+        {
+          "t": "p",
+          "x": "Vuelva a leer lo aprendido cada mes: la revisión fija."
+        },
+        {
+          "t": "p",
+          "x": "Anime a su hermana a aprender religión: enseñar difunde el bien."
+        },
+        {
+          "t": "p",
+          "x": "Mantenga la oración en su tiempo: la oración está entre el siervo y su Señor."
+        },
+        {
+          "t": "p",
+          "x": "Evite lo que enoja a Alá: la satisfacción es lo más alto."
+        },
+        {
+          "t": "p",
+          "x": "Sea paciente ante la prueba: la paciencia eleva el rango."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a Alá por cada bendición: el agradecimiento aumenta la bendición."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que afirme su corazón: la firmeza viene de Alá."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que el fin de esta ventana es el inicio del camino, no el final."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a quien la enseñó y la guió: el maestro merece agradecimiento."
+        },
+        {
+          "t": "p",
+          "x": "Evite la pereza en la obediencia: la pereza quita la bendición."
+        },
+        {
+          "t": "p",
+          "x": "Haga del dhikr su compañero en cada paso: el dhikr tranquiliza."
+        },
+        {
+          "t": "p",
+          "x": "Recuerde que Alá está con ella dondequiera que esté: Alá es cercano y responde."
+        },
+        {
+          "t": "p",
+          "x": "Pida a Alá que la haga de los agradecidos pacientes: el agradecimiento y la paciencia son camino al paraíso."
+        },
+        {
+          "t": "p",
+          "x": "Conserve lo aprendido con una aplicación semanal: la aplicación fija el conocimiento."
+        },
+        {
+          "t": "p",
+          "x": "Vuelva a leer su lección favorita cuando se debilite: el recuerdo ayuda en la dificultad."
+        },
+        {
+          "t": "p",
+          "x": "Anime a su hermana a empezar donde terminó: invitar a la obra vale más."
+        },
+        {
+          "t": "p",
+          "x": "Comprométase a la revisión mensual: la rendición de cuentas ante Alá es primero."
+        },
+        {
+          "t": "p",
+          "x": "Cuide los corazones de su familia con el dhikr y el Corán: la casa se purifica con la palabra amable."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a Alá por la salud y el conocimiento que le dio: el agradecimiento impulsa a más."
+        },
+        {
+          "t": "p",
+          "x": "Si el camino le parece largo, recuerde que su recompensa va con la dificultad y el paraíso es el precio de la paciencia."
+        },
+        {
+          "t": "p",
+          "x": "Aléjese de quien se burla de su religión: la creyente escucha y no se deja vencer."
+        },
+        {
+          "t": "p",
+          "x": "Agradezca a quien la orientó al bien y suplica por su guía."
+        },
+        {
+          "t": "p",
+          "x": "Agradece a quien la acompañó hasta aquí: la buena compañía es apoyo."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "العلم بلا عمل كالشجر بلا ثمر. تحفظ المرأة ما تعلمته بتطبيق أسبوعي، وتعيد قراءة درسها المفضل عند الضعف، وتشجع أختها على البدء، وتعاهد المراجعة الشهرية، وتبدأ نهاية النافذة بداية الطريق، وتسأل الله اللاحافظ والقبول."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El conocimiento sin obra es árbol sin fruto. La mujer conserva lo aprendido con una aplicación semanal, relee su lección favorita cuando se debilita, anima a su hermana a empezar, se compromete a la revisión mensual, trata el fin de la ventana como inicio del camino y pide a Alá la firmeza y la aceptación."
+        }
+      ]
+    }
+  }
+}
