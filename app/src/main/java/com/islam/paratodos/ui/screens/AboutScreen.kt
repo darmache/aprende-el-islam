@@ -229,7 +229,7 @@ fun AboutScreen(onBack: () -> Unit) {
                             context.startActivity(
                                 Intent(
                                     Intent.ACTION_VIEW,
-                                    Uri.parse("https://wa.me/213770339835"),
+                                    Uri.parse("https://wa.me/213770339035"),
                                 ),
                             )
                         } catch (_: ActivityNotFoundException) {
@@ -250,7 +250,7 @@ fun AboutScreen(onBack: () -> Unit) {
                 )
                 Spacer(modifier = Modifier.width(10.dp))
                 Text(
-                    text = "+213770339835",
+                    text = "+213770339035",
                     fontSize = 16.sp,
                     fontWeight = FontWeight.Bold,
                     color = Color.White,

@@ -69,6 +69,7 @@ import com.islam.paratodos.ui.screens.RichLessonDetailScreen
 import com.islam.paratodos.ui.screens.RichSectionScreen
 import com.islam.paratodos.ui.screens.SettingsScreen
 import com.islam.paratodos.ui.screens.WelcomeScreen
+import com.islam.paratodos.ui.screens.WhatsAppContactScreen
 import com.islam.paratodos.ui.lessons.LessonLang
 import com.islam.paratodos.ui.theme.AppAccent
 import com.islam.paratodos.ui.theme.AppFont
@@ -304,6 +305,13 @@ fun AppNav(
                 ) { entry ->
                     val index = (entry.arguments?.getInt("index") ?: 0)
                         .coerceIn(0, homeSections.lastIndex)
+                    // La ventana 13 (índice 12) es el contacto directo por WhatsApp.
+                    if (index == 12) {
+                        WhatsAppContactScreen(
+                            title = stringResource(homeSections[index].titleRes),
+                            onBack = { navController.popBackStack() },
+                        )
+                    } else {
                     // Las quince ventanas comparten el mismo lector de contenido:
                     // índice local, validación, idioma, progreso y lecciones.
                     val richHeader = if (index == 2) {
@@ -325,6 +333,7 @@ fun AppNav(
                             navController.navigate(Routes.QURAN_READER)
                         },
                     )
+                    }
                 }
 
                 composable(

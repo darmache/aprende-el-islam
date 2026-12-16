@@ -106,6 +106,10 @@
     <string name="settings_developer">Desarrollador: Darmache fatah 🇩🇿</string>
     <string name="settings_contact">Escríbenos por WhatsApp</string>
     <string name="settings_whatsapp_missing">WhatsApp no está instalado</string>
+    <string name="whatsapp_intro">¿Tienes alguna pregunta sobre la aplicación o sus lecciones? Escríbenos directamente por WhatsApp y te responderemos lo antes posible.</string>
+    <string name="whatsapp_number_label">Número de WhatsApp</string>
+    <string name="whatsapp_tap_number">Pulsa el número para contactarnos</string>
+    <string name="whatsapp_open">Contactar por WhatsApp</string>
     <!-- Acerca de la aplicación -->
     <string name="about_intro">Una aplicación educativa islámica que busca dar a conocer el Islam y enseñar a los musulmanes y musulmanas los asuntos de su religión de forma sencilla y clara, especialmente a los nuevos musulmanes.</string>
     <string name="about_mission_title">Nuestra misión</string>
