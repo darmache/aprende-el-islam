@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0079",
+  "windowId": "fiqh",
+  "number": 79,
+  "status": "published",
+  "titles": {
+    "ar": "الكفالة والحوالة",
+    "es": "La fianza y la transferencia de deuda"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الكفالة ضم ذمة إلى ذمة في حق واجب، والحوالة نقل الدين من ذمة إلى ذمة، وكلتاهما من عقود التبرع الجائزة بشروط."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La fianza añade una responsabilidad a otra en un derecho obligatorio, y la transferencia traslada la deuda de una responsabilidad a otra; ambos son contratos de favor lícitos con condiciones."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الكفالة هي التزام الكفيل بما على المكفول من دين أو نفس، فيضمن إحضار المكفول أو أداء دينه. قال تعالى: ولما فتحوا متاعهم وجدوا بضاعتهم ردت إليهم... ولن أرسله معكم حتى تؤتون موثقاً من الله. والكفالة مشروعة لحفظ الحقوق، وقال النبي ﷺ: الزعيم غارم."
+        },
+        {
+          "t": "h2",
+          "x": "الحوالة"
+        },
+        {
+          "t": "p",
+          "x": "الحوالة نقل الدين من ذمة المحيل إلى ذمة المحال عليه، قال ﷺ: مطل الغني ظلم وإذا أتبع أحدكم على مليء فليتبع. فإذا أحال المدين غريمه على غني قبل الغريم وجب عليه اتباعه. وتصح الحوالة بشروط: ثبوت الدين، ورضا المحيل والمحال، وأهلية الأطراف. والكفالة عقد تبرع لا يجوز الرجوع فيه بعد لزومه."
+        },
+        {
+          "t": "p",
+          "x": "وفي هذا الدرس أن الإسلام نظم الضمانات المالية لحفظ الحقوق، وشجع على قضاء حوائج الناس وتيسير المعاملات."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La fianza es el compromiso del fiador de lo que debe el afianzado, de una deuda o de una persona, garantizando presentar al afianzado o pagar su deuda. Dijo Alá: cuando abrieron sus pertenencias hallaron devuelta su mercancía... no lo enviaré con vosotros hasta que me deis un compromiso de Alá. La fianza es lícita para preservar derechos, y dijo el Profeta ﷺ: el fiador es responsable."
+        },
+        {
+          "t": "h2",
+          "x": "La transferencia"
+        },
+        {
+          "t": "p",
+          "x": "La transferencia traslada la deuda de la responsabilidad del deudor a la del transferido; dijo ﷺ: retrasar el pago del rico es injusticia, y si uno de vosotros es remitido a un solvente que lo acepte. Si el deudor remite a su acreedor a un rico, el acreedor debe aceptarlo. Es válida con condiciones: firmeza de la deuda, consentimiento del deudor y del acreedor, y capacidad de las partes. La fianza es contrato de favor que no se revoca tras obligarse."
+        },
+        {
+          "t": "p",
+          "x": "Esta lección enseña que el islam organizó las garantías financieras para preservar derechos y fomentar la ayuda y la facilidad en los tratos."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الكفالة ضم ذمة إلى ذمة والحوالة نقل الدين إلى ذمة أخرى، وكلتاهما عقدا تبرع جائزان بشروط، ومطل الغني ظلم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La fianza añade una responsabilidad a otra y la transferencia traslada la deuda a otra; ambos son contratos de favor lícitos con condiciones, y retrasar el pago del rico es injusticia."
+        }
+      ]
+    }
+  }
+}

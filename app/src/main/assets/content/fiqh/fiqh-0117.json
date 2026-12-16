@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0117",
+  "windowId": "fiqh",
+  "number": 117,
+  "status": "published",
+  "titles": {
+    "ar": "فقه الفتوى",
+    "es": "La jurisprudencia de la consulta legal"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الفتوى بيان الحكم الشرعي عن دليل، ويجب على المفتي العلم والورع، وعلى المستفتي سؤال الثقات واتباع الدليل والعمل بالفتوى."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El dictamen legal expone la norma con prueba; el muftí debe saber y temer a Alá, y el consultante preguntar a personas fiables, seguir la prueba y actuar según el dictamen."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الفتوى في الشرع إخبار عن حكم الله تعالى، وهي منصب عظيم لا يتصدى له إلا من علم الكتاب والسنة وأصول الفقه، واتصف بالورع والتقوى. قال تعالى: فاسألوا أهل الذكر إن كنتم لا تعلمون. ويجب على المفتي أن يتحرى الدليل، ولا يفتي بغير علم، قال ﷺ: من أفتي بغير علم كان إثمه على من أفتاه."
+        },
+        {
+          "t": "h2",
+          "x": "آداب المستفتي"
+        },
+        {
+          "t": "p",
+          "x": "على المستفتي أن يسأل أهل العلم الموثوقين، وأن يبين حاله وواقعه كاملاً، وأن يفهم الجواب، وأن يعمل به، وألا يتتبع الرخص، وألا يفتي غيره بغير علم. قال تعالى: فاسألوا أهل الذكر إن كنتم لا تعلمون. والفتوى أمانة ومسؤولية، والمسلم يتعلم أحكام دينه ليعبد الله على بصيرة."
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ أَرْسَلْنَا مِن قَبْلِكَ إِلَّا رِجَالًۭا نُّوحِىٓ إِلَيْهِمْ ۚ فَسْـَٔلُوٓا۟ أَهْلَ ٱلذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
+          "ref": "النحل: 43"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El dictamen legal en la ley es informar de la norma de Alá; es un cargo inmenso al que solo se dedica quien conoce el Corán, la Sunna y los fundamentos de la fiqh y se distingue por el temor y la piedad. Dijo Alá: preguntad a la gente del recuerdo si no sabéis. El muftí debe buscar la prueba y no dictaminar sin saber; dijo ﷺ: quien dictamina sin saber, su pecado recae sobre quien le consultó."
+        },
+        {
+          "t": "h2",
+          "x": "Etiqueta del consultante"
+        },
+        {
+          "t": "p",
+          "x": "El consultante debe preguntar a eruditos fiables, explicar su caso completo, entender la respuesta y actuar conforme a ella, sin buscar las concesiones fáciles ni dictaminar a otros sin saber. Dijo Alá: preguntad a la gente del recuerdo si no sabéis. El dictamen es depósito y responsabilidad, y el musulmán aprende las normas de su religión para adorar a Alá con claridad."
+        },
+        {
+          "t": "q",
+          "x": "Y [aun] antes de ti, [Oh Muhammad,] no enviamos [como profetas Nuestros] sino a hombres a los que inspiramos: y si [todavía] no habéis comprendido esto, preguntad a los seguidores de revelaciones [anteriores],",
+          "ref": "Corán 16:43"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الفتوى إخبار عن حكم الله بدليل، وعلى المفتي العلم والورع، وعلى المستفتي سؤال الثقات وبيان حاله والعمل بالجواب، فاسألوا أهل الذكر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El dictamen expone la norma de Alá con prueba; el muftí debe saber y temer a Alá, y el consultante preguntar a los fiables, explicar su caso y actuar: preguntad a la gente del recuerdo."
+        }
+      ]
+    }
+  }
+}

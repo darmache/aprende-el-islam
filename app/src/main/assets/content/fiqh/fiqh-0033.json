@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0033",
+  "windowId": "fiqh",
+  "number": 33,
+  "status": "published",
+  "titles": {
+    "ar": "زكاة الذهب والفضة والنقود",
+    "es": "La zakat del oro, la plata y el dinero"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "نصاب الذهب عشرون مثقالاً، والفضة مئتا درهم، والنقود تقوَّم بالذهب أو الفضة، ومقدار الزكاة ربع العشر اثنان ونصف بالمئة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El nisab del oro es veinte mizqales, el de la plata doscientos dracmas; el dinero se valora en oro o plata, y la zakat es la cuarenta parte, el dos y medio por ciento."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "نصاب الذهب عشرون مثقالاً، أي نحو خمسة وثمانين غراماً، ونصاب الفضة مئتا درهم، أي نحو خمسمئة وخمسة وتسعين غراماً. فإذا بلغ المال النصاب وحال عليه الحول وجب فيه ربع العشر، أي اثنان ونصف بالمئة. وتجب الزكاة في النقود الورقية بقيمتها."
+        },
+        {
+          "t": "h2",
+          "x": "القيمة والحلي"
+        },
+        {
+          "t": "p",
+          "x": "تُقوَّم عروض التجارة والأسهم والعملات بالذهب أو الفضة وقت وجوب الزكاة. وأما حلي المرأة فقد اختلف الفقهاء في زكاته، والأحوط إخراج زكاته إن بلغ النصاب. ومن كان عليه دين يخصم من ماله قبل حساب النصاب عند بعض الفقهاء."
+        },
+        {
+          "t": "p",
+          "x": "وفي هذا الدرس أن الإسلام شرع للزكاة نصاباً ومقداراً محددين، فلا اجتهاد في أصل المقدار، ويقدر العلماء المعاصرون النصاب بالعملات الحالية."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El nisab del oro es veinte mizqales, unos ochenta y cinco gramos, y el de la plata doscientos dracmas, unos quinientos noventa y cinco gramos. Si el bien alcanza el nisab y pasa un año, se debe la cuarenta parte, el dos y medio por ciento. La zakat del dinero en billetes se calcula por su valor."
+        },
+        {
+          "t": "h2",
+          "x": "Valor y joyas"
+        },
+        {
+          "t": "p",
+          "x": "Las mercancías, acciones y monedas se valoran en oro o plata al tiempo de la obligación. Sobre las joyas de la mujer discrepan los juristas; lo más prudente es dar su zakat si alcanza el nisab. Quien tiene deuda la descuenta de su bien antes de calcular el nisab según algunos."
+        },
+        {
+          "t": "p",
+          "x": "Esta lección enseña que el islam fijó para la zakat un nisab y una cantidad determinados; los eruditos contemporáneos calculan el nisab en las monedas actuales."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "نصاب الذهب عشرون مثقالاً والفضة مئتا درهم، ومقدار الزكاة ربع العشر، وتقوَّم النقود والأسهم والعروض بالذهب أو الفضة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El nisab del oro es veinte mizqales y el de la plata doscientos dracmas; la zakat es la cuarenta parte, y el dinero, acciones y mercancías se valoran en oro o plata."
+        }
+      ]
+    }
+  }
+}

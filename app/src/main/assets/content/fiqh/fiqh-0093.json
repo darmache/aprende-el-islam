@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0093",
+  "windowId": "fiqh",
+  "number": 93,
+  "status": "published",
+  "titles": {
+    "ar": "الكفارات",
+    "es": "Las expiaciones"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الكفارات جمع كفارة، وهي ما يجبر به المسلم تقصيره في بعض العبادات والمعاملات، وتكون بالعتق والإطعام والكسوة والصيام."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las expiaciones reparan la falta del musulmán en algunas adoraciones y tratos, y consisten en liberar, alimentar, vestir o ayunar."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الكفارة في الشرع ما يوجبه الشارع على المكلف بسبب فعل محظور أو ترك مأمور، جبراً للنقص وتكفيراً للذنب. وهي أنواع: كفارة اليمين، وكفارة الظهار، وكفارة القتل الخطأ، وكفارة الجماع في نهار رمضان، وكفارة إفساد الحج، وفدية الأذى."
+        },
+        {
+          "t": "h2",
+          "x": "كفارة اليمين"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: فكفارته إطعام عشرة مساكين من أوسط ما تطعمون أهليكم أو كسوتهم أو تحرير رقبة فمن لم يجد فصيام ثلاثة أيام. فيخير الحالف بين إطعام عشرة مساكين لكل مسكين مد من طعام، أو كسوتهم، أو عتق رقبة، فإن لم يقدر صام ثلاثة أيام. والكفارات عبادات تؤدى بنية، ولا تجزئ فيها القيمة عند جمهور الفقهاء."
+        },
+        {
+          "t": "q",
+          "x": "لَا يُؤَاخِذُكُمُ ٱللَّهُ بِٱللَّغْوِ فِىٓ أَيْمَٰنِكُمْ وَلَٰكِن يُؤَاخِذُكُم بِمَا عَقَّدتُّمُ ٱلْأَيْمَٰنَ ۖ فَكَفَّٰرَتُهُۥٓ إِطْعَامُ عَشَرَةِ مَسَٰكِينَ مِنْ أَوْسَطِ مَا تُطْعِمُونَ أَهْلِيكُمْ أَوْ كِسْوَتُهُمْ أَوْ تَحْرِيرُ رَقَبَةٍۢ ۖ فَمَن لَّمْ يَجِدْ فَصِيَامُ ثَلَٰثَةِ أَيَّامٍۢ ۚ ذَٰلِكَ كَفَّٰرَةُ أَيْمَٰنِكُمْ إِذَا حَلَفْتُمْ ۚ وَٱحْفَظُوٓا۟ أَيْمَٰنَكُمْ ۚ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "المائـدة: 89"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La expiación en la ley es lo que el legislador impone al responsable por hacer lo prohibido o dejar lo ordenado, para reparar la falta y expiar el pecado. Sus tipos: expiación del juramento, del zihar, del homicidio por error, del coito en Ramadán, de invalidar la peregrinación y la compensación por daño en el ihram."
+        },
+        {
+          "t": "h2",
+          "x": "Expiación del juramento"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: su expiación es alimentar a diez pobres con lo que alimentáis a vuestra familia, o vestirlos, o liberar un esclavo; quien no encuentre, ayunar tres días. El que jura elige entre alimentar a diez pobres con un mud cada uno, vestirlos o liberar un esclavo; si no puede, ayuna tres días. Las expiaciones son adoraciones con intención, y no basta su valor en dinero según la mayoría."
+        },
+        {
+          "t": "q",
+          "x": "ALLAH no os hará rendir cuentas por juramentos que hayáis pronunciado sin pensar, pero sí os hará rendir cuentas por juramentos que habéis pronunciado en serio. La expiación por romper un juramento será alimentar a diez pobres como soléis alimentar a vuestras familias, o vestirlos, o liberar a un ser humano de la esclavitud; y quien no pueda, deberá [en su lugar] ayunar tres días. Esta será la expiación por juramentos que habéis hecho [y roto]. ¡Sed cuidadosos con vuestros juramentos!Dios os aclara así Sus mensajes, para que [esto] os mueva a ser agradecidos.",
+          "ref": "Corán 5:89"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الكفارات تجبر النقص في العبادة والمعاملة، وكفارة اليمين إطعام عشرة مساكين أو كسوتهم أو عتق رقبة فمن لم يجد فصيام ثلاثة أيام."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las expiaciones reparan la falta en adoración y trato; la del juramento es alimentar o vestir a diez pobres, liberar un esclavo, o ayunar tres días si no se puede."
+        }
+      ]
+    }
+  }
+}

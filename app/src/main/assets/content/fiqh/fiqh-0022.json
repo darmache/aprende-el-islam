@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0022",
+  "windowId": "fiqh",
+  "number": 22,
+  "status": "published",
+  "titles": {
+    "ar": "استقبال القبلة",
+    "es": "La orientación a la alquibla"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يجب على المصلي استقبال الكعبة في الصلاة، إلا في حالات العجز والخوف وشدة الحرب فتسقط عن القادر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El que ora debe orientarse a la Kaaba, salvo en incapacidad, miedo o combate intenso, casos en que se dispensa al que puede orientarse."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "استقبال القبلة شرط من شروط الصلاة، قال تعالى: فول وجهك شطر المسجد الحرام وحيث ما كنتم فولوا وجوهكم شطره. فمن كان بمكة وجب عليه استقبال عين الكعبة، ومن كان بعيداً استقبل جهتها، ويستدل بالشمس والقمر والنجوم أو البوصلة."
+        },
+        {
+          "t": "h2",
+          "x": "الاستثناءات"
+        },
+        {
+          "t": "p",
+          "x": "تسقط مراعاة القبلة عند العجز عنها، كمن كان في سفر أو مرض ولا يقدر على الاستقبال، أو في صلاة الخوف الشديد، أو في صلاة النافلة على الراحلة في السفر. ويجتهد المسلم في تحري القبلة ولا يلزمه اليقين التام."
+        },
+        {
+          "t": "q",
+          "x": "قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِى ٱلسَّمَآءِ ۖ فَلَنُوَلِّيَنَّكَ قِبْلَةًۭ تَرْضَىٰهَا ۚ فَوَلِّ وَجْهَكَ شَطْرَ ٱلْمَسْجِدِ ٱلْحَرَامِ ۚ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا۟ وُجُوهَكُمْ شَطْرَهُۥ ۗ وَإِنَّ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ لَيَعْلَمُونَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّهِمْ ۗ وَمَا ٱللَّهُ بِغَٰفِلٍ عَمَّا يَعْمَلُونَ",
+          "ref": "البقرة: 144"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Orientarse a la alquibla es condición de la oración; dijo Alá: vuelve tu rostro hacia la Mezquita Sagrada y donde estéis volved vuestros rostros hacia ella. Quien está en La Meca debe orientarse al cuerpo de la Kaaba, y quien está lejos a su dirección, guiándose por el sol, la luna, las estrellas o la brújula."
+        },
+        {
+          "t": "h2",
+          "x": "Excepciones"
+        },
+        {
+          "t": "p",
+          "x": "Se dispensa de la orientación en la incapacidad, como el viajero o enfermo que no puede orientarse, en el miedo intenso y en la oración voluntaria montado en un viaje. El musulmán se esfuerza en buscar la alquibla y no se le exige certeza absoluta."
+        },
+        {
+          "t": "q",
+          "x": "Te hemos visto [Oh Profeta] mirar al cielo con frecuencia [buscando guía]: y ahora vamos a hacer que te vuelvas en la oración en una dirección que te es querida. Vuelve, pues, tu rostro hacia la Casa Inviolable de Adoración; y dondequiera que estéis, volved vuestros rostros hacia ella [en la oración]. Y, ciertamente, aquellos que han recibido la revelación con anterioridad saben bien que esta [orden] procede en verdad de su Sustentador; y Dios no esta desatento a lo que hacen.",
+          "ref": "Corán 2:144"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "استقبال القبلة شرط للصلاة لقوله تعالى: فول وجهك شطر المسجد الحرام، ويسقط عند العجز والخوف الشديد وفي نافلة السفر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Orientarse a la alquibla es condición de la oración por la aleya: vuelve tu rostro hacia la Mezquita Sagrada; se dispensa por incapacidad, miedo intenso y oración voluntaria en viaje."
+        }
+      ]
+    }
+  }
+}

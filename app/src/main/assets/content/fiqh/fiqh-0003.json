@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0003",
+  "windowId": "fiqh",
+  "number": 3,
+  "status": "published",
+  "titles": {
+    "ar": "الإجماع والقياس",
+    "es": "El consenso y la analogía"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الإجماع هو اتفاق العلماء في عصر على حكم، والقياس هو إلحاق فرع بأصل لعلة مشتركة، وهما مصدران معتبران."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El iymaa es el acuerdo de los eruditos de una época sobre una norma; el qiyas es aplicar un caso nuevo a uno original por una causa común. Ambas son fuentes reconocidas."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الإجماع هو اتفاق مجتهدي الأمة بعد وفاة النبي ﷺ على حكم شرعي، وهو حجة لأن الله عصم الأمة من الخطأ، قال ﷺ: لا تجتمع أمتي على ضلالة. ومثاله تحريم كل مسكر بقياس الخمر، وإجماع الصحابة على قتال مانعي الزكاة."
+        },
+        {
+          "t": "h2",
+          "x": "القياس"
+        },
+        {
+          "t": "p",
+          "x": "القياس هو ردّ فرع إلى أصل لعلة مشتركة بينهما، كقياس النبيذ على الخمر في التحريم بسبب الإسكار، وقياس إحراق مال اليتيم على أكله في الحرمة. وله شروط: ثبوت الأصل، ووجود العلة، وصلاحيتها، وعدم مخالفة كتاب أو سنة."
+        },
+        {
+          "t": "p",
+          "x": "وفي هذا الدرس أن الشريعة صالحة لكل زمان ومكان، وأن علماء الأمة استنبطوا الأحكام بما يحفظ الدين والمصالح."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El iymaa es el acuerdo de los eruditos de la comunidad tras la muerte del Profeta ﷺ sobre una norma; es prueba porque Alá protegió a la comunidad del error, dijo ﷺ: mi comunidad no se reúne sobre el extravío. Ejemplo: la prohibición de todo embriagante por analogía con el vino, y el acuerdo de los compañeros de combatir a quienes negaban la limosna."
+        },
+        {
+          "t": "h2",
+          "x": "El qiyas"
+        },
+        {
+          "t": "p",
+          "x": "El qiyas es remitir un caso nuevo a un caso original por una causa común, como la analogía del vino de dátiles con el de uva por embriagar, o el de quemar el bien del huérfano con el de comerlo en la prohibición. Tiene condiciones: la firmeza del original, la existencia de la causa, su validez y no contradecir el Corán o la Sunna."
+        },
+        {
+          "t": "p",
+          "x": "Esta lección enseña que la ley es apta para todo tiempo y lugar, y que los eruditos derivaron normas preservando religión e intereses."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الإجماع اتفاق العلماء على حكم، والقياس إلحاق فرع بأصل لعلة، وهما مصدران معتبران بعد الكتاب والسنة يحفظان صلاحية الشريعة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El iymaa es el acuerdo de los eruditos sobre una norma y el qiyas la analogía por causa común: dos fuentes válidas tras el Corán y la Sunna que mantienen la vigencia de la ley."
+        }
+      ]
+    }
+  }
+}

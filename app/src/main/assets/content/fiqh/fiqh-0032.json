@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0032",
+  "windowId": "fiqh",
+  "number": 32,
+  "status": "published",
+  "titles": {
+    "ar": "شروط وجوب الزكاة",
+    "es": "Condiciones para la obligatoriedad de la zakat"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تجب الزكاة في مال مملوك بالغ للنصاب، حال عليه الحول، وهو نامٍ، لمسلم حر، خالٍ من الدين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La zakat es obligatoria en bienes poseídos que alcanzan el mínimo (nisab), tras pasar un año lunar, siendo productivos, de un musulmán libre y libres de deuda."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "شروط وجوب الزكاة: الإسلام، والحرية، وملك النصاب، وهوملك تام مستقر، وحولان الحول في غير الخارج من الأرض، وأن يكون المال نامياً. والنصاب هو المقدار الذي إذا بلغه المال وجبت فيه الزكاة، ويختلف باختلاف نوع المال."
+        },
+        {
+          "t": "h2",
+          "x": "شروط الأداء"
+        },
+        {
+          "t": "p",
+          "x": "يجب على المزكي أن ينوي الزكاة عند إخراجها، وأن يخرجها من جنس المال أو قيمته، وأن يدفعها لمستحقيها الثمانية. ولا يجوز تأخيرها عن وقتها بلا عذر، ومن مات وعليه زكاة أخرجها وارثه من تركته. والمال المدخر للاستعمال الشخصي لا زكاة فيه عند جمهور الفقهاء."
+        },
+        {
+          "t": "q",
+          "x": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ وَٱرْكَعُوا۟ مَعَ ٱلرَّٰكِعِينَ",
+          "ref": "البقرة: 43"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Condiciones de la zakat: islam, libertad, poseer el nisab, propiedad plena y estable, transcurso de un año lunar salvo en lo que brota de la tierra, y que el bien sea productivo. El nisab es la cantidad que al alcanzarla obliga a la zakat y varía según el tipo de bien."
+        },
+        {
+          "t": "h2",
+          "x": "Condiciones de entrega"
+        },
+        {
+          "t": "p",
+          "x": "El que da la zakat debe tener la intención al entregarla, darla del mismo género de bienes o su valor y entregarla a sus ocho destinatarios. No se retrasa sin excusa; quien muere debiendo zakat la pagan sus herederos de su herencia. El dinero guardado para uso personal no tiene zakat según la mayoría."
+        },
+        {
+          "t": "q",
+          "x": "y sed constantes en la oración, y gastad en limosnas, e inclinaos en oración con los que se inclinan.",
+          "ref": "Corán 2:43"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "شروط وجوب الزكاة: الإسلام وملك النصاب وحولان الحول والنماء، ويجب إخراجها بنية ودفعها لمستحقيها في وقتها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Condiciones de la zakat: islam, poseer el nisab, transcurso del año y productividad; se entrega con intención a sus destinatarios en su tiempo."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0074",
+  "windowId": "fiqh",
+  "number": 74,
+  "status": "published",
+  "titles": {
+    "ar": "الربا",
+    "es": "La usura"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الربا زيادة مشروطة في معاوضة أو قرض، وهو من الكبائر، وقد حرمه الله ورسوله وأعلن الحرب على آكله، والمسلم مطالب بالتخلص منه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La usura es un aumento condicionado en un intercambio o préstamo, pecado grave que Alá prohibió y declaró guerra contra quien lo practica; el musulmán debe librarse de ella."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الربا في الشرع زيادة في أحد العوضين في معاوضة أو في القرض. قال تعالى: يا أيها الذين آمنوا اتقوا الله وذروا ما بقي من الربا إن كنتم مؤمنين. وقال: وأحل الله البيع وحرم الربا. وقد لعن النبي ﷺ آكل الربا وموكله وكاتبه وشاهديه وقال: هم سواء."
+        },
+        {
+          "t": "h2",
+          "x": "أنواعه"
+        },
+        {
+          "t": "p",
+          "x": "الربا نوعان: ربا الديون وهو الزيادة على القرض أو على الدين المؤجل، وربا البيوع وهو التفاضل في الأصناف الربوية الستة: الذهب والفضة والبر والشعير والتمر والملح. ويجب على المسلم الذي تعامل بالربا أن يتوب ويرد الزيادة، ويحل له رأس ماله، قال تعالى: فلكم رؤوس أموالكم لا تظلمون ولا تظلمون."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَذَرُوا۟ مَا بَقِىَ مِنَ ٱلرِّبَوٰٓا۟ إِن كُنتُم مُّؤْمِنِينَ",
+          "ref": "البقرة: 278"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La usura en la ley es un aumento en una de las contrapartes en un intercambio o en un préstamo. Dijo Alá: oh creyentes, temed a Alá y dejad lo que quede de la usura si sois creyentes. Dijo: Alá permitió el comercio y prohibió la usura. Mal dijo el Profeta ﷺ al que la come, al que la da, al que la escribe y a sus testigos: todos son iguales."
+        },
+        {
+          "t": "h2",
+          "x": "Sus tipos"
+        },
+        {
+          "t": "p",
+          "x": "La usura es de dos clases: la de las deudas, aumento sobre el préstamo o sobre la deuda aplazada, y la de las ventas, el exceso en los seis géneros: oro, plata, trigo, cebada, dátiles y sal. El musulmán que la practicó debe arrepentirse, devolver el aumento y le queda el capital; dijo Alá: vuestro capital es vuestro, no obráis injusticia ni la sufrís."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Sed conscientes de Dios y renunciad a todas las ganancias de la usura que tengáis pendientes, si sois [verdaderamente] creyentes;",
+          "ref": "Corán 2:278"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الربا زيادة مشروطة في معاوضة أو قرض، وهو من الكبائر وحرمه الله، ويجب التوبة منه ورد الزيادة، فلكم رؤوس أموالكم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La usura es un aumento condicionado en intercambio o préstamo, pecado grave prohibido por Alá; exige arrepentimiento y devolver el aumento, pues solo queda el capital."
+        }
+      ]
+    }
+  }
+}

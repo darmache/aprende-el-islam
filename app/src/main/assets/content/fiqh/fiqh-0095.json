@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0095",
+  "windowId": "fiqh",
+  "number": 95,
+  "status": "published",
+  "titles": {
+    "ar": "الشهادات",
+    "es": "El testimonio"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الشهادة إخبار الإنسان بما علم لغيره لإثبات حق، وهي أمانة يجب أداؤها، ويحرم كتمانها، وتختلف شروطها بحسب المال والحدود."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El testimonio es informar de lo que se sabe para establecer un derecho; es depósito que debe cumplirse, se prohíbe ocultarlo, y sus condiciones varían según el caso."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الشهادة في الشرع إخبار صادق عن علم لإثبات حق على غيره. قال تعالى: ولا تكتموا الشهادة ومن يكتمها فإنه آثم قلبه. وقال: كونوا قوامين بالقسط شهداء لله ولو على أنفسكم. ويجب على من علم شهادة أن يؤديها ولا يمتنع، ويحرم أن يشهد بما لم يعلم أو بالزور."
+        },
+        {
+          "t": "h2",
+          "x": "شروط الشاهد"
+        },
+        {
+          "t": "p",
+          "x": "يشترط في الشاهد: الإسلام، والبلوغ، والعقل، والعدالة، والضبط، وألا يكون خصماً ولا ذا قرابة نافعة عند من يشترط ذلك. وتثبت الحقوق المالية بشهادة رجلين، أو رجل وامرأتين، قال تعالى: واستشهدوا شهيدين من رجالكم فإن لم يكونا رجلين فرجل وامرأتان. وتثبت الحدود بأربعة شهداء في الزنا، وبشاهدين في غيرها."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَإِن كُنتُمْ عَلَىٰ سَفَرٍۢ وَلَمْ تَجِدُوا۟ كَاتِبًۭا فَرِهَٰنٌۭ مَّقْبُوضَةٌۭ ۖ فَإِنْ أَمِنَ بَعْضُكُم بَعْضًۭا فَلْيُؤَدِّ ٱلَّذِى ٱؤْتُمِنَ أَمَٰنَتَهُۥ وَلْيَتَّقِ ٱللَّهَ رَبَّهُۥ ۗ وَلَا تَكْتُمُوا۟ ٱلشَّهَٰدَةَ ۚ وَمَن يَكْتُمْهَا فَإِنَّهُۥٓ ءَاثِمٌۭ قَلْبُهُۥ ۗ وَٱللَّهُ بِمَا تَعْمَلُونَ عَلِيمٌۭ",
+          "ref": "البقرة: 283"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El testimonio en la ley es informar con verdad sobre lo que se sabe para establecer un derecho. Dijo Alá: no ocultéis el testimonio, y quien lo oculte tiene pecado en su corazón. Dijo: sed firmes en la justicia, testigos de Alá aunque sea contra vosotros mismos. Quien sabe un testimonio debe darlo y no abstenerse; se prohíbe testificar lo que no se sabe o en falso."
+        },
+        {
+          "t": "h2",
+          "x": "Condiciones del testigo"
+        },
+        {
+          "t": "p",
+          "x": "Se exige en el testigo: islam, pubertad, razón, rectitud y precisión, y no ser parte ni pariente con interés según algunos. Los derechos económicos se prueban con dos hombres o un hombre y dos mujeres; dijo Alá: llamad a dos testigos de vuestros hombres, y si no son dos hombres, un hombre y dos mujeres. Los delitos graves se prueban con cuatro testigos en el adulterio y dos en los demás."
+        },
+        {
+          "t": "q",
+          "x": "Y si estáis de viaje y no encontráis escribano, [podéis tomar] una fianza: pero si hay confianza entre vosotros, que aquel en quien se confía cumpla lo prometido y sea consciente de Dios, su Sustentador.Y no ocultéis aquello de lo que habéis sido testigos pues, ciertamente, quien lo oculta tiene un corazón malvado; y Dios tiene pleno conocimiento de todo lo que hacéis.",
+          "ref": "Corán 2:283"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الشهادة إخبار بالحق عن علم وأمانة يجب أداؤها، ويحرم كتمانها وشهادة الزور، وتثبت الحقوق برجلين أو رجل وامرأتين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El testimonio es informar con verdad de lo que se sabe, depósito que debe cumplirse; se prohíbe ocultarlo y el falso testimonio, y los derechos se prueban con dos hombres o uno y dos mujeres."
+        }
+      ]
+    }
+  }
+}

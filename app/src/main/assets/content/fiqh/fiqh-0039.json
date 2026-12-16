@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0039",
+  "windowId": "fiqh",
+  "number": 39,
+  "status": "published",
+  "titles": {
+    "ar": "شروط وجوب الصيام",
+    "es": "Condiciones de la obligatoriedad del ayuno"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يجب صوم رمضان على المسلم البالغ العاقل المقيم القادر، ويلزم الصبي إذا أطاق، ويجب القضاء على من أفطر بعذر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El ayuno de Ramadán es obligatorio para el musulmán adulto, con razón, residente y capaz; se ordena al niño capaz, y quien no ayuna con excusa debe recuperarlo."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "شروط وجوب صوم رمضان: الإسلام، والبلوغ، والعقل، والإقامة، والقدرة. فلا يجب على الكافر ولا الصبي ولا المجنون، ويؤمر الصبي بالصوم إذا أطاقه. والمسافر والمريض يفطران ويقضيان، والحائض والنفساء تفطران وتقضيان بلا كفارة."
+        },
+        {
+          "t": "h2",
+          "x": "النية"
+        },
+        {
+          "t": "p",
+          "x": "النية شرط لصوم الفرض، والأصل أن تكون من الليل قبل الفجر، ويجوز في النفل أن ينوي قبل الزوال. ومن أصبح جنباً فصومه صحيح عند جمهور الفقهاء لأنه ﷺ كان يدركه الفجر وهو جنب ثم يغتسل ويصوم. ومن أكل ناسياً فصومه صحيح."
+        },
+        {
+          "t": "p",
+          "x": "وفي هذا الدرس أن الإسلام يرفع الحرج عن أصحاب الأعذار، وأن الصيام يربي المسلم على مراقبة الله في السر والعلن."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Condiciones de la obligatoriedad del ayuno de Ramadán: islam, pubertad, razón, residencia y capacidad. No es obligatorio para el no musulmán, el niño ni el loco, y se ordena al niño ayunar si puede. El viajero y el enfermo no ayunan y recuperan, y la menstruante y la puérpera no ayunan y recuperan sin expiación."
+        },
+        {
+          "t": "h2",
+          "x": "La intención"
+        },
+        {
+          "t": "p",
+          "x": "La intención es condición del ayuno obligatorio y debe ser de noche antes del alba; en el voluntario puede ser antes del mediodía. Quien amanece en estado de impureza sexual tiene válido su ayuno según la mayoría, pues el Profeta ﷺ amanecía impuro, se bañaba y ayunaba. Quien come por olvido mantiene válido su ayuno."
+        },
+        {
+          "t": "p",
+          "x": "Esta lección enseña que el islam evita el apuro a los excusados y que el ayuno educa al musulmán en la vigilancia de Alá en secreto y en público."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "شروط وجوب الصوم: الإسلام والبلوغ والعقل والإقامة والقدرة، والنية شرط فيه، وأصحاب الأعذار يفطرون ويقضون."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Condiciones del ayuno: islam, pubertad, razón, residencia y capacidad; la intención es condición, y los excusados no ayunan y recuperan."
+        }
+      ]
+    }
+  }
+}

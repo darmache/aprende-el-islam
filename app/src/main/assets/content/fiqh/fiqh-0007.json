@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0007",
+  "windowId": "fiqh",
+  "number": 7,
+  "status": "published",
+  "titles": {
+    "ar": "أحكام المياه",
+    "es": "Las normas del agua"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الماء الطهور هو كل ماء نزل من السماء أو خرج من الأرض ولم يتغير، وهو مطهر للحدث والنجس، وما تغير تغيراً كثيراً بنجس فلا يجوز استعماله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El agua pura es toda agua que baja del cielo o brota de la tierra sin alterarse; purifica la impureza ritual y material, mientras el agua muy alterada por impureza no puede usarse."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الماء الطهور هو الماء الباقي على أصل خلقته، سواء كان من السماء كماء المطر أو من الأرض كالماء الجاري وماء الآبار والبحار. ويجوز استعماله في الوضوء والغسل وإزالة النجس ما لم يتغير لونه أو طعمه أو ريحه بشيء نجس."
+        },
+        {
+          "t": "h2",
+          "x": "أقسام المياه"
+        },
+        {
+          "t": "p",
+          "x": "الماء قسمان: طاهر مطهر، وهو الطهور؛ ونجس، وهو ما تغير أحد أوصافه الثلاثة بالنجاسة. أما الماء المستعمل في وضوء واجب فلا يُستعمل إلا في إزالة النجس عند بعض العلماء. والماء الطهور يجوز شربه وبيعه والانتفاع به."
+        },
+        {
+          "t": "p",
+          "x": "وفي هذا الدرس أن الأصل في الماء الطهارة، وأن الإسلام ييسر على الناس، فكل ماء نقي طهور إلا ما تغيرت صفاته."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El agua pura es la que permanece en su estado original, sea del cielo como la lluvia o de la tierra como ríos, pozos y mares. Puede usarse para la ablución, el baño y quitar la impureza mientras no cambien su color, sabor u olor por una impureza."
+        },
+        {
+          "t": "h2",
+          "x": "Divisiones del agua"
+        },
+        {
+          "t": "p",
+          "x": "El agua es de dos clases: pura purificadora, que es el agua limpia; e impura, la que cambió una de sus tres características por inmundicia. El agua usada en la ablución obligatoria no se reutiliza según algunos eruditos, salvo para quitar impureza. El agua pura puede beberse, venderse y usarse."
+        },
+        {
+          "t": "p",
+          "x": "Esta lección enseña que el origen del agua es la pureza y que el islam facilita: toda agua limpia es purificadora salvo la que cambió de propiedades."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الماء الطهور هو الباقي على أصل خلقته ولم يتغير بنجس، وهو مطهر للحدث والنجس، والأصل في المياه الطهارة واليسر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El agua pura es la que permanece en su estado original sin cambiar por inmundicia: purifica la impureza ritual y material, y el origen del agua es la pureza y la facilidad."
+        }
+      ]
+    }
+  }
+}

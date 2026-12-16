@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0002",
+  "windowId": "fiqh",
+  "number": 2,
+  "status": "published",
+  "titles": {
+    "ar": "مصادر الفقه: الكتاب والسنة",
+    "es": "Las fuentes de la fiqh: el Corán y la Sunna"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أصل الفقه الأول كتاب الله، ثم سنة نبيه ﷺ، فهما المصدران اللذان تُبنى عليهما كل الأحكام."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La primera fuente de la fiqh es el Libro de Alá y luego la Sunna de su Profeta ﷺ; sobre ambas se construyen todas las normas."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "القرآن الكريم هو الأصل الأول للتشريع، فيه العقائد والأحكام والأخلاق والقصص والمواعظ، وقد بيّن كثيراً من الأحكام الإجمالية والتفصيلية. والسنة النبوية هي المصدر الثاني، وهي أقوال النبي ﷺ وأفعاله وتقريراته، وهي مفسّرة للقرآن ومفصّلة لمجمله."
+        },
+        {
+          "t": "h2",
+          "x": "مكانة السنة"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: وما آتاكم الرسول فخذوه وما نهاكم عنه فانتهوا. فالواجب اتباع الكتاب والسنة معاً، ولا يجوز تقديم الرأي عليهما. وقد حفظ الله السنة في كتب الحديث كالصحيحين والسنن، وقد أجمعت الأمة على حجية السنة."
+        },
+        {
+          "t": "q",
+          "x": "مَّآ أَفَآءَ ٱللَّهُ عَلَىٰ رَسُولِهِۦ مِنْ أَهْلِ ٱلْقُرَىٰ فَلِلَّهِ وَلِلرَّسُولِ وَلِذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَٱبْنِ ٱلسَّبِيلِ كَىْ لَا يَكُونَ دُولَةًۢ بَيْنَ ٱلْأَغْنِيَآءِ مِنكُمْ ۚ وَمَآ ءَاتَىٰكُمُ ٱلرَّسُولُ فَخُذُوهُ وَمَا نَهَىٰكُمْ عَنْهُ فَٱنتَهُوا۟ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۖ إِنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+          "ref": "الحشر: 7"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán es la primera fuente de la legislación: contiene credos, normas, moral, relatos y exhortaciones, y explica muchas normas generales y detalladas. La Sunna profética es la segunda fuente: palabras, hechos y aprobaciones del Profeta ﷺ, que explica el Corán y detalla lo conciso."
+        },
+        {
+          "t": "h2",
+          "x": "La posición de la Sunna"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: lo que el Mensajero os dé, tomadlo; lo que os prohíba, apartaos de ello. Es obligatorio seguir el Corán y la Sunna juntos y no anteponer la opinión a ellos. Alá preservó la Sunna en los libros de hadiz como los dos Sahih y las Sunan, y la comunidad coincide en su autoridad."
+        },
+        {
+          "t": "q",
+          "x": "Todo lo que Dios entregue a Su Enviado de [el botín capturado a] la gente de las ciudades pertenece a Dios y al Enviado, y a los parientes [de creyentes fallecidos], a los huérfanos, a los necesitados, y al viajero, para que no [sea un beneficio que] circule entre aquellos de vosotros que sean [ya] ricos. Así pues, aceptad [complacidos] lo que el Enviado os dé [de ello], y absteneos de [exigir] lo que os niegue; y sed conscientes de Dios: pues, ciertamente, Dios es severo dando escarmiento.",
+          "ref": "Corán 59:7"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "القرآن والسنة مصدرا الفقه الأصليان، والسنة مفسرة للقرآن ومفصلة لمجمله، والواجب اتباعهما معاً بلا تقديم رأي عليهما."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán y la Sunna son las dos fuentes originales de la fiqh; la Sunna explica el Corán y detalla lo conciso, y es obligatorio seguirlos juntos."
+        }
+      ]
+    }
+  }
+}

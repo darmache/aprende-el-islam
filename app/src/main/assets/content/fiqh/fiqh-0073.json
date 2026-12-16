@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0073",
+  "windowId": "fiqh",
+  "number": 73,
+  "status": "published",
+  "titles": {
+    "ar": "البيع وشروطه",
+    "es": "La compraventa y sus condiciones"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "البيع مبادلة مال بمال على وجه التراضي، وهو جائز بالكتاب والسنة، ويشترط فيه الرضا وأهلية المتعاقدين والملكية والعلم بالمبيع."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La compraventa intercambia bien por bien con consentimiento, lícita según el Corán y la Sunna; exige consentimiento, capacidad de las partes, propiedad y conocimiento del objeto."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "البيع في الشرع مبادلة مال بمال على وجه التراضي، قال تعالى: وأحل الله البيع وحرم الربا. وهو جائز بالكتاب والسنة والإجماع، وقد كان النبي ﷺ يعمل بالتجارة قبل البعثة. والأصل في المعاملات الحل والصحة إلا ما دل الدليل على تحريمه."
+        },
+        {
+          "t": "h2",
+          "x": "شروطه"
+        },
+        {
+          "t": "p",
+          "x": "يشترط في البيع: التراضي من الطرفين، وأهلية التصرف، وأن يكون المبيع مملوكاً للبائع، وأن يكون مالاً متقوماً مباحاً، وأن يكون معلوماً بالرؤية أو الوصف، وأن يكون مقدوراً على تسليمه. ويحرم بيع ما لا يملك الإنسان، وبيع الحر، وبيع الخمر والخنزير والمحرمات، وبيع المجهول."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ يَأْكُلُونَ ٱلرِّبَوٰا۟ لَا يَقُومُونَ إِلَّا كَمَا يَقُومُ ٱلَّذِى يَتَخَبَّطُهُ ٱلشَّيْطَٰنُ مِنَ ٱلْمَسِّ ۚ ذَٰلِكَ بِأَنَّهُمْ قَالُوٓا۟ إِنَّمَا ٱلْبَيْعُ مِثْلُ ٱلرِّبَوٰا۟ ۗ وَأَحَلَّ ٱللَّهُ ٱلْبَيْعَ وَحَرَّمَ ٱلرِّبَوٰا۟ ۚ فَمَن جَآءَهُۥ مَوْعِظَةٌۭ مِّن رَّبِّهِۦ فَٱنتَهَىٰ فَلَهُۥ مَا سَلَفَ وَأَمْرُهُۥٓ إِلَى ٱللَّهِ ۖ وَمَنْ عَادَ فَأُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلنَّارِ ۖ هُمْ فِيهَا خَٰلِدُونَ",
+          "ref": "البقرة: 275"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La compraventa en la ley es intercambiar bien por bien con consentimiento; dijo Alá: Alá permitió el comercio y prohibió la usura. Es lícita en el Corán, la Sunna y el consenso, y el Profeta ﷺ comerciaba antes de la misión. El origen en las transacciones es la licitud y validez salvo lo que la prueba prohíbe."
+        },
+        {
+          "t": "h2",
+          "x": "Sus condiciones"
+        },
+        {
+          "t": "p",
+          "x": "Se exige en la venta: consentimiento de ambas partes, capacidad de disposición, que lo vendido sea propiedad del vendedor, bien valioso y lícito, conocido por vista o descripción y posible de entregar. Se prohíbe vender lo que no se posee, la persona libre, vino, cerdo, cosas prohibidas y lo desconocido."
+        },
+        {
+          "t": "q",
+          "x": "LOS QUE devoran la usura se comportan como aquel a quien el toque de Satán ha sumido en el desconcierto; porque dicen: \"El comercio es una forma de usura\" --siendo así que Dios ha hecho lícito el comercio y ha prohibido la usura. Así pues, quien sea consciente de la advertencia de su Sustentador y desista [de la usura], podrá quedarse con sus ganancias pasadas y su caso queda en manos de Dios; pero los que reincidan --¡esos están destinados al fuego y en él permanecerán!",
+          "ref": "Corán 2:275"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "البيع مبادلة مال بمال بالتراضي، وهو حلال، ويشترط فيه الرضا والأهلية والملكية والعلم بالمبيع والقدرة على تسليمه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La compraventa intercambia bien por bien con consentimiento, es lícita y exige consentimiento, capacidad, propiedad, conocimiento del objeto y posibilidad de entregarlo."
+        }
+      ]
+    }
+  }
+}

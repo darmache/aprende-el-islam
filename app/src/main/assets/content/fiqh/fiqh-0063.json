@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0063",
+  "windowId": "fiqh",
+  "number": 63,
+  "status": "published",
+  "titles": {
+    "ar": "الولي والشهادة في النكاح",
+    "es": "El tutor y los testigos en el matrimonio"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الولي شرط في صحة النكاح عند جمهور الفقهاء، قال ﷺ: لا نكاح إلا بولي، وتشترط الشهادة إعلاناً للنكاح."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El tutor es condición de validez del matrimonio según la mayoría; dijo ﷺ: no hay matrimonio sin tutor, y se exige la presencia de testigos para anunciarlo."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الولي في النكاح هو البالغ العاقل المسلم الذي له ولاية على المرأة، وأولاه الأب ثم الجد ثم الأخ ثم العم، ثم ذوو الأرحام ثم السلطان. قال النبي ﷺ: لا نكاح إلا بولي. وقال: أيما امرأة نكحت بغير إذن وليها فنكاحها باطل. ويشترط أن يكون الولي كفؤاً للمرأة."
+        },
+        {
+          "t": "h2",
+          "x": "الشهادة وإعلان النكاح"
+        },
+        {
+          "t": "p",
+          "x": "يشترط في النكاح شاهدان عدلان، ويُستحب إعلانه وإشهاره وإقامة الوليمة، ويُحرم إخفاؤه لأنه يشبه نكاح السر. ويُستحب أن تزوج الأبكار بإذنهن، والبكر تستأذن وإن سكتت فسكوتها رضاها. ولا يجوز للولي عضل المرأة عن الزواج بغير حق، قال تعالى: ولا تعضلوهن أن ينكحن أزواجهن."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا طَلَّقْتُمُ ٱلنِّسَآءَ فَبَلَغْنَ أَجَلَهُنَّ فَلَا تَعْضُلُوهُنَّ أَن يَنكِحْنَ أَزْوَٰجَهُنَّ إِذَا تَرَٰضَوْا۟ بَيْنَهُم بِٱلْمَعْرُوفِ ۗ ذَٰلِكَ يُوعَظُ بِهِۦ مَن كَانَ مِنكُمْ يُؤْمِنُ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ ۗ ذَٰلِكُمْ أَزْكَىٰ لَكُمْ وَأَطْهَرُ ۗ وَٱللَّهُ يَعْلَمُ وَأَنتُمْ لَا تَعْلَمُونَ",
+          "ref": "البقرة: 232"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El tutor en el matrimonio es el musulmán adulto con razón que tiene autoridad sobre la mujer: primero el padre, luego el abuelo, el hermano, el tío, los parientes y luego el gobernante. Dijo el Profeta ﷺ: no hay matrimonio sin tutor. Dijo: toda mujer que se casa sin permiso de su tutor, su matrimonio es nulo. Se exige que el tutor sea adecuado para ella."
+        },
+        {
+          "t": "h2",
+          "x": "Testigos y anuncio"
+        },
+        {
+          "t": "p",
+          "x": "Se exigen dos testigos justos, se recomienda anunciarlo, publicitarlo y celebrar el banquete; se prohíbe ocultarlo porque se parece al matrimonio secreto. Se recomienda casar a las vírgenes con su permiso; la virgen es consultada y su silencio es su consentimiento. No se permite al tutor impedir a la mujer casarse sin derecho; dijo Alá: no las impidáis casarse con sus esposos."
+        },
+        {
+          "t": "q",
+          "x": "Y cuando, habiendo divorciado a vuestras mujeres, se acerque el fin de su período de espera, no les impidáis que se casen con otros hombres si lo han convenido mutuamente en forma honorable. Esta es una amonestación para quienes de vosotros crean en Dios y en el Último Día; este es el [modo] más puro para vosotros, y el más limpio. Dios sabe y vosotros no.",
+          "ref": "Corán 2:232"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الولي شرط في النكاح لقوله ﷺ: لا نكاح إلا بولي، وتشترط الشهادة وإعلان النكاح، ولا يجوز عضل المرأة عن الزواج بغير حق."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El tutor es condición del matrimonio según el hadiz: no hay matrimonio sin tutor; se exigen testigos y anuncio, y no se puede impedir a la mujer casarse sin derecho."
+        }
+      ]
+    }
+  }
+}

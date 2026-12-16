@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0076",
+  "windowId": "fiqh",
+  "number": 76,
+  "status": "published",
+  "titles": {
+    "ar": "الخيار في البيع",
+    "es": "La opción en la compraventa"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الخيار حق لأحد المتعاقدين أو كليهما في إمضاء العقد أو فسخه، وأنواعه: خيار المجلس والشرط والعيب والرؤية."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La opción es el derecho de una o ambas partes a mantener o rescindir el contrato: de la sesión, de condición, de defecto y de visión."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "خيار المجلس ثابت للمتعاقدين ما لم يتفرقا أو يختر أحدهما، قال ﷺ: البيعان بالخيار ما لم يتفرقا. وخيار الشرط بأن يشترط أحدهم الخيار مدة معلومة. وخيار العيب بأن يجد المشتري عيباً في المبيع فيردّه أو يستمسك بالأرش. وخيار الرؤية لمن اشترى ما لم يره."
+        },
+        {
+          "t": "h2",
+          "x": "أحكام الخيار"
+        },
+        {
+          "t": "p",
+          "x": "إذا ثبت الخيار كان العقد موقوفاً على الإمضاء أو الفسخ، فإذا أمضى نفذ، وإذا فسخ رد كل منهما ما أخذه. ويُشترط في خيار الشرط ألا يزيد على ثلاثة أيام عند بعض الفقهاء، ويجوز أكثر عند آخرين. وإذا تلف المبيع في يد المشتري بعد العقد ولم يكن له خيار ردّ بالقيمة."
+        },
+        {
+          "t": "p",
+          "x": "وفي هذا الدرس أن الإسلام راعى مصلحة المتعاملين، وشرع الخيارات لئلا يغبن أحد أو يندم بلا علاج."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La opción de la sesión corresponde a los contratantes mientras no se separen o elija uno; dijo ﷺ: el vendedor y el comprador tienen opción mientras no se separen. La opción de condición es que uno estipule el derecho por un plazo conocido. La de defecto es que el comprador halle un defecto y devuelva o retenga con compensación. La de visión es para quien compra lo que no vio."
+        },
+        {
+          "t": "h2",
+          "x": "Normas de la opción"
+        },
+        {
+          "t": "p",
+          "x": "Si se establece la opción, el contrato queda pendiente de confirmación o rescisión; si confirma se ejecuta, y si rescinde cada uno devuelve lo que tomó. En la opción condicional se exige no más de tres días según algunos y se permite más según otros. Si el bien se destruye en manos del comprador sin derecho de opción, lo devuelve por su valor."
+        },
+        {
+          "t": "p",
+          "x": "Esta lección enseña que el islam considera el interés de los contratantes y legisló opciones para que nadie sea engañado o se arrepienta sin remedio."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الخيار حق في إمضاء العقد أو فسحه، وأنواعه: خيار المجلس والشرط والعيب والرؤية، والبيعان بالخيار ما لم يتفرقا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La opción es el derecho a mantener o rescindir el contrato: de sesión, condición, defecto y visión; comprador y vendedor tienen opción mientras no se separen."
+        }
+      ]
+    }
+  }
+}

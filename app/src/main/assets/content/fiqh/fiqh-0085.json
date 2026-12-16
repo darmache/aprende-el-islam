@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0085",
+  "windowId": "fiqh",
+  "number": 85,
+  "status": "published",
+  "titles": {
+    "ar": "الوصية",
+    "es": "El testamento"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الوصية تصرف في التركة بعد الموت، وتُستحب في الثلث فأقل لغير الوارث، ولا تجوز بما يزيد على الثلث إلا بإجازة الورثة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El testamento dispone de la herencia tras la muerte; se recomienda hasta un tercio o menos para quien no es heredero, y no vale por más de un tercio sin aprobación de los herederos."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الوصية في الشرع تمليك مضاف إلى ما بعد الموت بطريق التبرع، قال تعالى: من بعد وصية يوصي بها أو دين. وهي مستحبة في الثلث فأقل، قال ﷺ: الثلث والثلث كثير. وتكون لغير الوارث، أما الوارث فلا وصية له إلا بإجازة بقية الورثة."
+        },
+        {
+          "t": "h2",
+          "x": "أحكامها"
+        },
+        {
+          "t": "p",
+          "x": "يشترط في الوصية: أن يكون الموصي أهلاً للتبرع، وأن تكون بما لا يزيد على الثلث، وأن تكون لجهة مباحة، وأن تكون منجزة أو معلقة على موت. وتبطل الوصية بما يزيد على الثلث إلا بإجازة الورثة، ولا تصح وصية لوارث عند الجمهور. ويجوز الرجوع عن الوصية قبل الموت."
+        },
+        {
+          "t": "q",
+          "x": "كُتِبَ عَلَيْكُمْ إِذَا حَضَرَ أَحَدَكُمُ ٱلْمَوْتُ إِن تَرَكَ خَيْرًا ٱلْوَصِيَّةُ لِلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ بِٱلْمَعْرُوفِ ۖ حَقًّا عَلَى ٱلْمُتَّقِينَ",
+          "ref": "البقرة: 180"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El testamento en la ley es transferir la propiedad después de la muerte a título de donación; dijo Alá: después de un testamento que haga o de una deuda. Se recomienda hasta un tercio o menos; dijo ﷺ: el tercio, y el tercio es mucho. Es para quien no es heredero, pues al heredero no le corresponde testamento salvo con aprobación de los demás herederos."
+        },
+        {
+          "t": "h2",
+          "x": "Sus normas"
+        },
+        {
+          "t": "p",
+          "x": "Se exige en el testamento: que el testador sea apto para donar, que no exceda un tercio, que sea para un fin lícito y que sea firme o condicionado a la muerte. Se anula lo que exceda un tercio salvo aprobación de los herederos, y no vale testamento a favor de un heredero según la mayoría. Se puede retirar antes de morir."
+        },
+        {
+          "t": "q",
+          "x": "SE OS ha prescrito que, cuando uno de vosotros sienta cercana la muerte y deja una gran riqueza, haga testamento a favor de sus padres y [otros] parientes cercanos en forma honorable: esto es un deber para quienes son conscientes de Dios.",
+          "ref": "Corán 2:180"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الوصية تصرف في التركة بعد الموت، وتُستحب في الثلث فأقل لغير الوارث، ولا تنفذ بما زاد على الثلث إلا بإجازة الورثة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El testamento dispone de la herencia tras la muerte, se recomienda hasta un tercio o menos para quien no es heredero, y lo que excede no vale sin aprobación de los herederos."
+        }
+      ]
+    }
+  }
+}

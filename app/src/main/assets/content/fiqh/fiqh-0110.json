@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0110",
+  "windowId": "fiqh",
+  "number": 110,
+  "status": "published",
+  "titles": {
+    "ar": "فقه المال العام",
+    "es": "La jurisprudencia de los bienes públicos"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "المال العام حق لجميع المسلمين، ويحرم التعدي عليه أو التفريط فيه، وعلى المسؤولين حفظه وتوزيعه بالعدل والأمانة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El bien público pertenece a todos los musulmanes; se prohíbe atacarlo o descuidarlo, y los responsables deben guardarlo y distribuirlo con justicia y honestidad."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "المال العام هو ما كان ملكاً للدولة أو للمسلمين جميعاً كالمساجد والأوقاف والمرافق والضرائب والزكاة، قال تعالى: كي لا يكون دولة بين الأغنياء منكم. ويحرم على المسلم التعدي على المال العام بالسرقة أو الاختلاس أو الرشوة أو استغلال الوظيفة، قال ﷺ: من استعملناه على عمل فغَلّ جاء يوم القيامة بما غل."
+        },
+        {
+          "t": "h2",
+          "x": "واجب المسؤول"
+        },
+        {
+          "t": "p",
+          "x": "من ولي شيئاً من أمور المسلمين وجب عليه الأمانة والعدل، وأداء الحقوق لأهلها، وعدم المحاباة، والابتعاد عن الرشوة، وتقديم المصلحة العامة على الخاصة. وقال أبو بكر الصديق: إن أقواكم عندي الضعيف حتى آخذ الحق له، وأضعفكم عندي القوي حتى آخذ الحق منه. والمحافظة على المال العام من الإيمان."
+        },
+        {
+          "t": "q",
+          "x": "مَّآ أَفَآءَ ٱللَّهُ عَلَىٰ رَسُولِهِۦ مِنْ أَهْلِ ٱلْقُرَىٰ فَلِلَّهِ وَلِلرَّسُولِ وَلِذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَٱبْنِ ٱلسَّبِيلِ كَىْ لَا يَكُونَ دُولَةًۢ بَيْنَ ٱلْأَغْنِيَآءِ مِنكُمْ ۚ وَمَآ ءَاتَىٰكُمُ ٱلرَّسُولُ فَخُذُوهُ وَمَا نَهَىٰكُمْ عَنْهُ فَٱنتَهُوا۟ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۖ إِنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+          "ref": "الحشر: 7"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El bien público es el que pertenece al Estado o a todos los musulmanes: mezquitas, fundaciones, servicios, impuestos y zakat; dijo Alá: para que no circule solo entre los ricos de vosotros. Se prohíbe al musulmán atacarlo con robo, malversación, soborno o abuso del cargo; dijo ﷺ: quien nombramos para un cargo y oculta algo, vendrá con ello el día de la resurrección."
+        },
+        {
+          "t": "h2",
+          "x": "Deber del responsable"
+        },
+        {
+          "t": "p",
+          "x": "Quien tiene a su cargo asuntos de los musulmanes debe honestidad, justicia, dar los derechos a sus dueños, evitar favoritismos y sobornos y anteponer el interés general al privado. Dijo Abu Bakr al-Siddiq: el fuerte ante mí es el débil hasta que le devuelva su derecho, y el débil ante mí es el fuerte hasta que le tome el derecho. Cuidar el bien público es parte de la fe."
+        },
+        {
+          "t": "q",
+          "x": "Todo lo que Dios entregue a Su Enviado de [el botín capturado a] la gente de las ciudades pertenece a Dios y al Enviado, y a los parientes [de creyentes fallecidos], a los huérfanos, a los necesitados, y al viajero, para que no [sea un beneficio que] circule entre aquellos de vosotros que sean [ya] ricos. Así pues, aceptad [complacidos] lo que el Enviado os dé [de ello], y absteneos de [exigir] lo que os niegue; y sed conscientes de Dios: pues, ciertamente, Dios es severo dando escarmiento.",
+          "ref": "Corán 59:7"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "المال العام حق لجميع المسلمين، ويحرم التعدي عليه أو استغلال الوظيفة، وعلى المسؤول الأمانة والعدل وحفظ المال العام."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El bien público pertenece a todos los musulmanes; se prohíbe atacarlo o abusar del cargo, y el responsable debe honestidad, justicia y cuidarlo."
+        }
+      ]
+    }
+  }
+}

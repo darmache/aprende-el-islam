@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0020",
+  "windowId": "fiqh",
+  "number": 20,
+  "status": "published",
+  "titles": {
+    "ar": "واجبات الصلاة وسننها",
+    "es": "Deberes y sunnas de la oración"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "واجبات الصلاة أقوال وأفعال يُجبر تركها بسجود السهو، وسننها ما رغّب فيه النبي ﷺ ولم يوجبه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los deberes de la oración son palabras y actos que se compensan con la postración del olvido, y sus sunnas son lo que el Profeta ﷺ recomendó sin obligar."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "واجبات الصلاة: التكبيرات غير تكبيرة الإحرام، والتسبيح في الركوع والسجود، وقول سمع الله لمن حمده، وربنا ولك الحمد، والتشهد الأول، والجلوس له، والصلاة على النبي ﷺ في التشهد الأخير عند بعضهم. ومن ترك واجباً سهواً سجد سجود السهو."
+        },
+        {
+          "t": "h2",
+          "x": "سنن الصلاة"
+        },
+        {
+          "t": "p",
+          "x": "سنن الصلاة: الاستفتاح، والاستعاذة، والبسملة، ورفع اليدين عند التكبير، ووضع اليد اليمنى على اليسرى، والنظر إلى موضع السجود، وتفريج الأقدام، والتسبيح في الركوع والسجود، والدعاء بين السجدتين، وقراءة ما زاد على الفاتحة، والتشهد والصلاة على النبي ﷺ."
+        },
+        {
+          "t": "q",
+          "x": "حَٰفِظُوا۟ عَلَى ٱلصَّلَوَٰتِ وَٱلصَّلَوٰةِ ٱلْوُسْطَىٰ وَقُومُوا۟ لِلَّهِ قَٰنِتِينَ",
+          "ref": "البقرة: 238"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Deberes de la oración: los takbirs distintos del de apertura, el glorificar en la inclinación y la postración, decir: Alá escucha a quien le alaba, nuestro Señor, a Ti la alabanza, el primer testimonio y sentarse para él, y orar por el Profeta ﷺ en el testimonio final según algunos. Quien omite un deber por olvido hace la postración del olvido."
+        },
+        {
+          "t": "h2",
+          "x": "Sunnas de la oración"
+        },
+        {
+          "t": "p",
+          "x": "Sunnas: la apertura, buscar refugio, la basmala, levantar las manos al takbir, poner la mano derecha sobre la izquierda, mirar al lugar de la postración, separar los pies, glorificar en la inclinación y postración, suplicar entre las dos postraciones, recitar algo más de Al-Fatiha, el testimonio y orar por el Profeta ﷺ."
+        },
+        {
+          "t": "q",
+          "x": "OBSERVAD las oraciones, y hacedlas en la forma más excelente; y estad presentes ante Dios con devoción.",
+          "ref": "Corán 2:238"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "واجبات الصلاة تُجبر بسجود السهو كالتكبيرات والتسبيح والتشهد الأول، وسننها ما رغّب فيه النبي ﷺ كالاستفتاح ورفع اليدين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los deberes de la oración se compensan con la postración del olvido, y sus sunnas son lo que el Profeta ﷺ recomendó como la apertura y levantar las manos."
+        }
+      ]
+    }
+  }
+}

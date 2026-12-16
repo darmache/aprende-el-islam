@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0041",
+  "windowId": "fiqh",
+  "number": 41,
+  "status": "published",
+  "titles": {
+    "ar": "الأعذار المبيحة للفطر",
+    "es": "Excusas que permiten no ayunar"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يباح الفطر للمريض والمسافر والحائض والنفساء والحامل والمرضع والشيخ الكبير، مع القضاء أو الفدية بحسب الحال."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Se permite no ayunar al enfermo, viajero, menstruante, puérpera, embarazada, lactante y anciano, con recuperación o compensación según el caso."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الأعذار المبيحة للفطر: المرض الذي يشق معه الصوم أو يضره، والسفر، والحيض والنفاس، والحمل والرضاع إذا خافت المرأة على نفسها أو ولدها، والعطش الشديد، والهرم. فالمريض والمسافر يقضيان، والحائض والنفساء تقضيان، والحامل والمرضع تقضيان عند بعض الفقهاء أو تفديان عند آخرين."
+        },
+        {
+          "t": "h2",
+          "x": "الفدية"
+        },
+        {
+          "t": "p",
+          "x": "الشيخ الكبير والمرض المزمن الذي لا يُرجى شفاؤه يفطران ويفديان عن كل يوم بمسكين. ومن أفطر خوفاً على نفسه من الهلاك وجب عليه القضاء، ومن أفطر لإنقاذ غريق أو حريق فكذلك. قال تعالى: فمن كان منكم مريضاً أو على سفر فعدة من أيام أخر وعلى الذين يطيقونه فدية طعام مسكين."
+        },
+        {
+          "t": "q",
+          "x": "أَيَّامًۭا مَّعْدُودَٰتٍۢ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌۭ طَعَامُ مِسْكِينٍۢ ۖ فَمَن تَطَوَّعَ خَيْرًۭا فَهُوَ خَيْرٌۭ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌۭ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 184"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Excusas que permiten no ayunar: la enfermedad que hace penoso o dañino el ayuno, el viaje, la menstruación y el puerperio, el embarazo y la lactancia si la mujer teme por sí o por su hijo, la sed intensa y la vejez. El enfermo y el viajero recuperan, la menstruante y la puérpera recuperan; la embarazada y la lactante recuperan según algunos o compensan según otros."
+        },
+        {
+          "t": "h2",
+          "x": "La compensación"
+        },
+        {
+          "t": "p",
+          "x": "El anciano y el enfermo crónico sin esperanza de curación no ayunan y compensan por cada día con un pobre. Quien no ayuna por temor a perecer debe recuperar, igual que quien no ayuna para salvar a un ahogado o a un incendio. Dijo Alá: quien esté enfermo o de viaje, otros días; y sobre los que puedan, una compensación, comida de un pobre."
+        },
+        {
+          "t": "q",
+          "x": "[habréis de ayunar] durante un número determinado de días. Pero, si alguno de vosotros está enfermo o de viaje, [ayunará igual] número de otros días; y [en tales casos] aquellos que se lo puedan permitir, que alimenten a un pobre como rescate. Y quien hace un bien mayor del que debe a sí mismo se lo hace; porque ayunar es bueno para vosotros --si supierais.",
+          "ref": "Corán 2:184"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الأعذار المبيحة للفطر: المرض والسفر والحيض والنفاس والحمل والرضاع والهرم، ولكل عذر حكمه من القضاء أو الفدية."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Excusas para no ayunar: enfermedad, viaje, menstruación, puerperio, embarazo, lactancia y vejez; cada una tiene su norma de recuperación o compensación."
+        }
+      ]
+    }
+  }
+}

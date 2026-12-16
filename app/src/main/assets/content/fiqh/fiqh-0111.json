@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0111",
+  "windowId": "fiqh",
+  "number": 111,
+  "status": "published",
+  "titles": {
+    "ar": "فقه البيئة",
+    "es": "La jurisprudencia del medio ambiente"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "حفظ البيئة من المقاصد الشرعية، ويحرم الإفساد في الأرض وتلويث الماء والهواء وإتلاف النبات والحيوان بغير حق، ويُستحب التشجير والنظافة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Proteger el medio ambiente es un fin legal; se prohíbe corromper la tierra, contaminar agua y aire y dañar plantas y animales sin derecho, y se recomienda plantar y limpiar."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: ولا تفسدوا في الأرض بعد إصلاحها. وقال: ظهر الفساد في البر والبحر بما كسبت أيدي الناس. فالأرض والهواء والماء والنبات والحيوان أمانة في يد الإنسان، ويحرم تلويثها وإتلافها بغير حق، ويجب المحافظة عليها للأجيال القادمة."
+        },
+        {
+          "t": "h2",
+          "x": "مسؤولية المسلم تجاه البيئة"
+        },
+        {
+          "t": "p",
+          "x": "من أعمال المسلم في البيئة: التشجير، قال ﷺ: من غرس غرساً فأكل منه إنسان أو طير أو بهيمة كان له به صدقة. والنظافة وإماطة الأذى، وعدم الإسراف في الماء، قال ﷺ: لا تسرف في الماء ولو كنت على نهر جار. والرفق بالحيوان، وعدم قطع الأشجار بغير حق، وترشيد استهلاك الطاقة."
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تُفْسِدُوا۟ فِى ٱلْأَرْضِ بَعْدَ إِصْلَٰحِهَا وَٱدْعُوهُ خَوْفًۭا وَطَمَعًا ۚ إِنَّ رَحْمَتَ ٱللَّهِ قَرِيبٌۭ مِّنَ ٱلْمُحْسِنِينَ",
+          "ref": "الأعراف: 56"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: no corrompáis la tierra después de su reforma. Dijo: apareció la corrupción en la tierra y el mar por lo que ganaron las manos de la gente. La tierra, el aire, el agua, las plantas y los animales son un depósito en manos del hombre; se prohíbe contaminarlos y destruirlos sin derecho y se deben preservar para las generaciones futuras."
+        },
+        {
+          "t": "h2",
+          "x": "Responsabilidad del musulmán con el entorno"
+        },
+        {
+          "t": "p",
+          "x": "De las obras del musulmán con el entorno: plantar árboles, pues dijo ﷺ: quien planta un árbol y come de él un hombre, un ave o un animal, tiene por ello caridad. La limpieza y retirar el daño, no derrochar agua, pues dijo ﷺ: no derroches agua aunque estés junto a un río. La bondad con los animales, no cortar árboles sin derecho y moderar el consumo de energía."
+        },
+        {
+          "t": "q",
+          "x": "así pues, no sembréis la corrupción en la tierra después de haber sido puesta en orden. E invocadle con temor y anhelo: ¡ciertamente, la gracia de Dios está siempre cerca de quienes hacen el bien!",
+          "ref": "Corán 7:56"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "حفظ البيئة مقصد شرعي، ويحرم الإفساد في الأرض وتلويثها، ويُستحب التشجير والنظافة والرفق بالحيوان وعدم الإسراف في الماء."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Proteger el entorno es un fin legal; se prohíbe corromper y contaminar la tierra, y se recomienda plantar, limpiar, tratar bien a los animales y no derrochar agua."
+        }
+      ]
+    }
+  }
+}

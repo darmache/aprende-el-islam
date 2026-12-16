@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0016",
+  "windowId": "fiqh",
+  "number": 16,
+  "status": "published",
+  "titles": {
+    "ar": "شروط الصلاة",
+    "es": "Las condiciones de la oración"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "للصلاة شروط قبل الدخول فيها: الإسلام والعقل والتمييز والطهارة واستقبال القبلة وستر العورة ودخول الوقت."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La oración tiene condiciones previas: ser musulmán, tener razón y discernimiento, purificación, orientación a la alquibla, cubrir el cuerpo y la entrada del tiempo."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "شروط الصلاة: الإسلام، والعقل، والتمييز، والطهارة من الحدث والنجس، وستر العورة، واستقبال القبلة، ودخول الوقت، والنية. فهذه الشروط لا تصح الصلاة إلا بها، ومن فقد شرطاً منها لم تنعقد صلاته."
+        },
+        {
+          "t": "h2",
+          "x": "ستر العورة"
+        },
+        {
+          "t": "p",
+          "x": "عورة الرجل من السرة إلى الركبة عند جمهور الفقهاء، وعورة المرأة في الصلاة جميع بدنها إلا الوجه والكفين. قال تعالى: يا بني آدم خذوا زينتكم عند كل مسجد. ويجب على المصلي أن يستر عورته ولو كان وحده، وأن يستقبل القبلة بجميع بدنه."
+        },
+        {
+          "t": "q",
+          "x": "۞ يَٰبَنِىٓ ءَادَمَ خُذُوا۟ زِينَتَكُمْ عِندَ كُلِّ مَسْجِدٍۢ وَكُلُوا۟ وَٱشْرَبُوا۟ وَلَا تُسْرِفُوٓا۟ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ",
+          "ref": "الأعراف: 31"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Condiciones de la oración: islam, razón, discernimiento, purificación de la impureza ritual y material, cubrir el cuerpo, orientarse a la alquibla, la entrada del tiempo y la intención. Sin estas condiciones la oración no es válida."
+        },
+        {
+          "t": "h2",
+          "x": "Cubrir el cuerpo"
+        },
+        {
+          "t": "p",
+          "x": "La parte que debe cubrir el hombre va del ombligo a la rodilla según la mayoría, y la de la mujer en la oración es todo el cuerpo salvo rostro y manos. Dijo Alá: hijos de Adán, tomad vuestro adorno en cada mezquita. El que ora debe cubrir su cuerpo aunque esté solo y orientar todo su cuerpo a la alquibla."
+        },
+        {
+          "t": "q",
+          "x": "¡OH HIJOS de Adán! ¡Embelleced vuestro aspecto para cualquier acto de adoración, y comed y bebed [con libertad], pero no derrochéis: en verdad, Él no ama a los derrochadores!",
+          "ref": "Corán 7:31"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "شروط الصلاة: الإسلام والعقل والتمييز والطهارة وستر العورة واستقبال القبلة ودخول الوقت والنية، ولا تصح صلاة بفقد شرط منها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Condiciones de la oración: islam, razón, discernimiento, purificación, cubrir el cuerpo, orientación a la alquibla, entrada del tiempo e intención; sin ellas no vale."
+        }
+      ]
+    }
+  }
+}

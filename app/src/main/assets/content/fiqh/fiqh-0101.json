@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0101",
+  "windowId": "fiqh",
+  "number": 101,
+  "status": "published",
+  "titles": {
+    "ar": "أحكام الجنائز",
+    "es": "Normas de los funerales"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "من أحكام الجنائز: تلقين المحتضر، وغسله وتكفينه، والصلاة عليه، ودفنه، وتعزية أهله، واجتناب البدع والنياحة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Normas de los funerales: recordar al moribundo, lavarlo y amortajarlo, orar por él, enterrarlo, consolar a su familia y evitar innovaciones y lamentos."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "إذا حضر المسلم أخاه الموت لُقّن لا إله إلا الله، ثم إذا مات وجب غسله وتكفينه والصلاة عليه ودفنه. قال النبي ﷺ: اذكروا محاسن موتاكم وكفوا عن مساوئهم. ويُغسل الميت ثلاثاً أو أكثر بالماء والسدر، ويكفن في ثياب بيض."
+        },
+        {
+          "t": "h2",
+          "x": "الصلاة والدفن"
+        },
+        {
+          "t": "p",
+          "x": "الصلاة على الجنازة فرض كفاية، وهي أربع تكبيرات: يقرأ في الأولى الفاتحة، ويصلي في الثانية على النبي ﷺ، ويدعو في الثالثة للميت، ويسلم في الرابعة. ويُدفن الميت في قبر يلحده، ويسن تعميق القبر وتلقينه لا إله إلا الله عند وضعه. ويحرم النياحة وشق الثياب ولطم الخدود."
+        },
+        {
+          "t": "p",
+          "x": "وفي هذا الدرس أن الإسلام أمر بتكريم الإنسان حياً وميتاً، وجعل للجنازة أحكاماً تظهر رحمة الله وعدله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Cuando un musulmán presencia la muerte de su hermano le recuerda: no hay dios sino Alá; al morir se lava, se amortaja, se ora por él y se entierra. Dijo el Profeta ﷺ: recordad las virtudes de vuestros muertos y absteneos de sus defectos. Se lava tres o más veces con agua y sidr y se amortaja con ropa blanca."
+        },
+        {
+          "t": "h2",
+          "x": "Oración y entierro"
+        },
+        {
+          "t": "p",
+          "x": "La oración por el difunto es obligación colectiva: cuatro takbirs; se recita Al-Fatiha en el primero, se ora por el Profeta ﷺ en el segundo, se suplica por el muerto en el tercero y se saluda en el cuarto. Se entierra en una tumba con nicho, se recomienda profundizarla y recordarle: no hay dios sino Alá al colocarlo. Se prohíben los lamentos, rasgar la ropa y golpear las mejillas."
+        },
+        {
+          "t": "p",
+          "x": "Esta lección enseña que el islam ordenó honrar al ser humano en vida y muerte y estableció normas funerarias que muestran la misericordia y la justicia de Alá."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "من أحكام الجنائز: التلقين والغسل والتكفين والصلاة والدفن وتعزية الأهل، والصلاة فرض كفاية، ويحرم النياحة والبدع."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Normas funerarias: recordar al moribundo, lavar, amortajar, orar, enterrar y consolar a la familia; la oración es obligación colectiva, y se prohíben lamentos e innovaciones."
+        }
+      ]
+    }
+  }
+}

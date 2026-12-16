@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0104",
+  "windowId": "fiqh",
+  "number": 104,
+  "status": "published",
+  "titles": {
+    "ar": "فقه المسجد وآدابه",
+    "es": "Normas y etiqueta de la mezquita"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "المسجد بيت الله تُقام فيه الصلاة والذكر والتعليم، ويجب تطهيره وصيانته، ويحرم فيه البيع والشراء ورفع الصوت والجدال."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La mezquita es la casa de Alá para oración, recuerdo y enseñanza; debe purificarse y cuidarse, y se prohíben en ella compraventa, alzar la voz y discutir."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: إنما يعمر مساجد الله من آمن بالله واليوم الآخر وأقام الصلاة وآتى الزكاة ولم يخش إلا الله. والمسجد مكان عبادة المسلمين، يجب تطهيره من النجاسات، وصيانته من الأذى، وإعماره بالصلاة والذكر وقراءة القرآن وتعليم العلم."
+        },
+        {
+          "t": "h2",
+          "x": "آداب المسجد"
+        },
+        {
+          "t": "p",
+          "x": "من آداب المسجد: دخوله بالقدم اليمنى والدعاء: اللهم افتح لي أبواب رحمتك، والخروج باليسرى والدعاء: اللهم إني أسألك من فضلك، وصلاة تحية المسجد، وعدم أذى المصلين، وترك البيع والشراء ورفع الصوت والجدال وأنشاد الضالة. ويحرم فيه إدخال النجاسات، ويُكره النوم والأكل فيه بغير حاجة."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا يَعْمُرُ مَسَٰجِدَ ٱللَّهِ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰةَ وَلَمْ يَخْشَ إِلَّا ٱللَّهَ ۖ فَعَسَىٰٓ أُو۟لَٰٓئِكَ أَن يَكُونُوا۟ مِنَ ٱلْمُهْتَدِينَ",
+          "ref": "التوبة: 18"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: solo mantienen las mezquitas de Alá quienes creen en Alá y el último día, establecen la oración, dan la limosna y no temen sino a Alá. La mezquita es el lugar de adoración de los musulmanes; debe purificarse de impurezas, cuidarse del daño y mantenerse con oración, recuerdo, recitación y enseñanza."
+        },
+        {
+          "t": "h2",
+          "x": "Etiqueta de la mezquita"
+        },
+        {
+          "t": "p",
+          "x": "De sus etiquetas: entrar con el pie derecho y decir: Alá, ábreme las puertas de tu misericordia; salir con el izquierdo y decir: Alá, te pido de tu favor; orar la oración de saludo a la mezquita, no dañar a los orantes y dejar compraventa, alzar la voz, discutir y anunciar objetos perdidos. Se prohíbe introducir impurezas y se reprueba dormir o comer sin necesidad."
+        },
+        {
+          "t": "q",
+          "x": "Sólo debería visitar o cuidar del mantenimiento de los santuarios de Dios quien crea en Dios y en el Último Día, sea constante en la oración, gaste en limosnas y no tema sino a Dios: ¡pues [sólo] esos pueden esperar hallarse entre los rectamente guiados!",
+          "ref": "Corán 9:18"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "المسجد بيت الله تُقام فيه الصلاة والذكر والتعليم، ويجب تطهيره وصيانته، ويحرم فيه البيع واللغط وإدخال النجاسات."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La mezquita es la casa de Alá para oración, recuerdo y enseñanza; debe purificarse y cuidarse, y se prohíben en ella compraventa, alboroto e impurezas."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0042",
+  "windowId": "fiqh",
+  "number": 42,
+  "status": "published",
+  "titles": {
+    "ar": "القضاء والكفارة",
+    "es": "La recuperación y la expiación"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يقضي المسلم ما أفطره من رمضان بعد زوال عذره، وتجب الكفارة المغلظة في الجماع نهار رمضان، وفدية التأخير عند بعض الفقهاء."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El musulmán recupera los días que no ayunó tras cesar su excusa; hay expiación grave por el coito diurno de Ramadán y compensación por retrasar la recuperación según algunos."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يجب قضاء ما أفطره المسلم من رمضان بعذر قبل رمضان التالي، فإن أخره بلا عذر حتى دخل رمضان التالي وجب القضاء والفدية عند جمهور الفقهاء، لقوله تعالى: فعدة من أيام أخر. ويُستحب المبادرة بالقضاء، ويجوز تفريقه."
+        },
+        {
+          "t": "h2",
+          "x": "كفارة الجماع"
+        },
+        {
+          "t": "p",
+          "x": "من جامع زوجته في نهار رمضان عالماً عامداً فعليه القضاء والكفارة المغلظة: عتق رقبة، فإن لم يجد فصيام شهرين متتابعين، فإن لم يستطع فإطعام ستين مسكيناً. والمرأة مثل الرجل إذا كانت مطاوعة. ومن أفطر في غير رمضان كقضاء أو نذر فعليه القضاء فقط."
+        },
+        {
+          "t": "q",
+          "x": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًۭى لِّلنَّاسِ وَبَيِّنَٰتٍۢ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "البقرة: 185"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El musulmán debe recuperar los días que no ayunó de Ramadán por excusa antes del Ramadán siguiente; si los retrasa sin excusa hasta el Ramadán siguiente, debe recuperar y compensar según la mayoría, por la palabra de Alá: otros días. Es recomendable apresurar la recuperación y se permite separarla."
+        },
+        {
+          "t": "h2",
+          "x": "Expiación del coito"
+        },
+        {
+          "t": "p",
+          "x": "Quien mantiene relaciones con su esposa en el día de Ramadán sabiendo y a propósito debe recuperar y una expiación grave: liberar un esclavo; si no encuentra, ayunar dos meses seguidos; si no puede, alimentar a sesenta pobres. La mujer es igual si consiente. Quien no ayuna fuera de Ramadán, como recuperación o voto, solo debe recuperar."
+        },
+        {
+          "t": "q",
+          "x": "El mes de Ramadán, en el que se hizo descender [por vez primera] el Qur’an como guía para la humanidad y una prueba evidente de esa guía, y el criterio por el que discernir lo verdadero de lo falso. Así pues, quien de vosotros presencie la llegada de este mes, deberá ayunarlo todo; pero el que esté enfermo o de viaje, [ayunará igual] número de otros días. Dios quiere para vosotros la facilidad y no quiere la dificultad; pero [quiere] que completéis el número [requerido de días] y que ensalcéis a Dios por haberos guiado rectamente, y que [Le] deis gracias.",
+          "ref": "Corán 2:185"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يجب القضاء على من أفطر بعذر، ومن أخره بلا عذر أثم، وفي الجماع نهار رمضان كفارة مغلظة، ومن أفطر في غير رمضان يقضي فقط."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La recuperación es obligatoria para quien no ayunó con excusa; retrasarla sin excusa es pecado, el coito diurno de Ramadán exige expiación grave, y fuera de Ramadán basta recuperar."
+        }
+      ]
+    }
+  }
+}

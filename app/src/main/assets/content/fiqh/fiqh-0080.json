@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0080",
+  "windowId": "fiqh",
+  "number": 80,
+  "status": "published",
+  "titles": {
+    "ar": "الوكالة",
+    "es": "El mandato o representación"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الوكالة تفويض شخص قادر غيره في عمل معلوم يقبل النيابة، وهي جائزة، والوكيل أمين لا يضمن إلا بتفريط، وتنتهي بالعزل أو الموت."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El mandato es autorizar a una persona capaz a actuar en un asunto conocido que admite representación; es lícito, el apoderado es depositario y no responde sino por negligencia, y termina por revocación o muerte."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الوكالة في الشرع تفويض شخص غيره في عمل مباح معلوم قابل للنيابة، كالبيع والشراء والخصومة والزواج. وهي جائزة بالكتاب والسنة، وقد وكل النبي ﷺ أبا بكر على الحج، ووكل علياً في ذبح هديه."
+        },
+        {
+          "t": "h2",
+          "x": "أحكام الوكيل"
+        },
+        {
+          "t": "p",
+          "x": "يشترط في الموكل والوكيل الأهلية، وأن يكون العمل مما يقبل النيابة، وأن يكون معلوماً. والوكيل أمين في تصرفه، لا يضمن التلف إلا بتفريط أو تعد، ولا يتجاوز حدود الوكالة، وإذا تجاوز لم ينفذ تصرفه إلا بإجازة الموكل. وتنتهي الوكالة بعزل الموكل، أو موت أحدهما، أو جنونه، أو انتهاء العمل."
+        },
+        {
+          "t": "p",
+          "x": "وفي هذا الدرس أن الوكالة تسهل حاجات الناس وتنظم التصرفات، والإسلام يوجب الأمانة في كل منصب ومسؤولية."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El mandato en la ley es autorizar a otro en un acto lícito, conocido y que admite representación, como vender, comprar, litigar o casar. Es lícito en el Corán y la Sunna; el Profeta ﷺ delegó a Abu Bakr en la peregrinación y a Ali en sacrificar su ofrenda."
+        },
+        {
+          "t": "h2",
+          "x": "Normas del apoderado"
+        },
+        {
+          "t": "p",
+          "x": "Se exige capacidad en el poderdante y el apoderado, que el acto admita representación y que sea conocido. El apoderado es depositario en su actuación, no responde de la pérdida salvo negligencia o abuso, no supera los límites del mandato y, si los supera, su acto no vale sin ratificación del poderdante. Termina por revocación, muerte de uno, locura o fin del asunto."
+        },
+        {
+          "t": "p",
+          "x": "Esta lección enseña que el mandato facilita las necesidades de la gente y organiza los actos, y que el islam exige honestidad en todo cargo y responsabilidad."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الوكالة تفويض شخص في عمل معلوم قابل للنيابة، وهي جائزة، والوكيل أمين لا يضمن إلا بتفريط، وتنتهي بالعزل أو الموت."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El mandato autoriza a otro en un acto conocido que admite representación; es lícito, el apoderado es depositario y no responde sino por negligencia, y termina por revocación o muerte."
+        }
+      ]
+    }
+  }
+}

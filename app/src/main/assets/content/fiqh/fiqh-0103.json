@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0103",
+  "windowId": "fiqh",
+  "number": 103,
+  "status": "published",
+  "titles": {
+    "ar": "فقه تلاوة القرآن",
+    "es": "Normas de la recitación del Corán"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تلاوة القرآن من أعظم القربات، ويُشرع للمسلم الطهارة والاستعاذة والبسملة والترتيل والتدبر، ويحرم هجره أو تحريفه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Recitar el Corán es de las mayores obras; se recomienda purificación, buscar refugio, la basmala, la recitación pausada y la reflexión; se prohíbe abandonarlo o alterarlo."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: ورتل القرآن ترتيلاً. وقال ﷺ: خيركم من تعلم القرآن وعلمه. ويُستحب لقارئ القرآن أن يكون على طهارة، وأن يستعيذ بالله من الشيطان الرجيم، وأن يقرأ بالبسملة في أول السورة، وأن يرتل ويحسن صوته، ويتدبر المعاني، ويسجد عند آية السجدة."
+        },
+        {
+          "t": "h2",
+          "x": "آداب التلاوة"
+        },
+        {
+          "t": "p",
+          "x": "من آداب التلاوة: الإنصات عند سماع القرآن، قال تعالى: وإذا قرئ القرآن فاستمعوا له وأنصتوا لعلكم ترحمون. ويحرم مس المصحف بغير طهارة عند الجمهور، ويحرم هجر القرآن ونسيانه، ويحرم تفسيره بالرأي المجرد أو تحريف معانيه. ويُستحب ختم القرآن في شهر، وقراءته في رمضان أكثر."
+        },
+        {
+          "t": "q",
+          "x": "أَوْ زِدْ عَلَيْهِ وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا",
+          "ref": "المزمل: 4"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: recita el Corán con recitación pausada. Dijo ﷺ: el mejor de vosotros es quien aprende el Corán y lo enseña. Se recomienda al recitador estar purificado, buscar refugio en Alá del demonio maldito, decir la basmala al inicio de la sura, recitar pausado y con buena voz, reflexionar en los significados y postrarse ante la aleya de postración."
+        },
+        {
+          "t": "h2",
+          "x": "Etiqueta de la recitación"
+        },
+        {
+          "t": "p",
+          "x": "De sus etiquetas: escuchar con atención al oírlo; dijo Alá: cuando se recita el Corán, escuchad y callad para que se os tenga misericordia. Se prohíbe tocar el mushaf sin purificación según la mayoría, abandonar el Corán u olvidarlo, interpretarlo por opinión sin base o alterar sus significados. Se recomienda completarlo en un mes y recitarlo más en Ramadán."
+        },
+        {
+          "t": "q",
+          "x": "o añade algo más [a voluntad]; y [durante ese tiempo] recita el Qur’án pausada y claramente, con tu mente atenta a su significado.",
+          "ref": "Corán 73:4"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تلاوة القرآن من أعظم القربات، ويُشرع فيها الطهارة والاستعاذة والترتيل والتدبر، ويحرم هجره وتحريفه ومس المصحف بغير طهارة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Recitar el Corán es de las mayores obras; se recomienda purificación, buscar refugio, recitación pausada y reflexión, y se prohíbe abandonarlo, alterarlo o tocarlo sin purificación."
+        }
+      ]
+    }
+  }
+}

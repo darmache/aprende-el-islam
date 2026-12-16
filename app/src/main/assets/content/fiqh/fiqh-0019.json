@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0019",
+  "windowId": "fiqh",
+  "number": 19,
+  "status": "published",
+  "titles": {
+    "ar": "شروط الصلاة وأركانها",
+    "es": "Condiciones y pilares de la oración"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أركان الصلاة أربعة عشر، منها القيام وتكبيرة الإحرام والفاتحة والركوع والسجود والطمأنينة والترتيب والسلام، وهي لا تصح الصلاة بتركها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los pilares de la oración son catorce: la postura de pie, el takbir de apertura, Al-Fatiha, la inclinación, la postración, la serenidad, el orden y el saludo; sin ellos la oración no vale."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أركان الصلاة هي الأقوال والأفعال التي لا تصح الصلاة إلا بها، وهي: القيام في الفرض للقادر، وتكبيرة الإحرام، وقراءة الفاتحة، والركوع، والرفع منه، والاعتدال قائماً، والسجود على الأعضاء السبعة، والرفع من السجود، والجلوس بين السجدتين، والطمأنينة في كل أركان، والترتيب، والجلوس الأخير، والتشهد الأخير، والصلاة على النبي ﷺ، والتسليمتان."
+        },
+        {
+          "t": "h2",
+          "x": "الطمأنينة"
+        },
+        {
+          "t": "p",
+          "x": "الطمأنينة ركن في الصلاة، ولا تصح الصلاة بالعجلة، قال النبي ﷺ للأعرابي الذي لم يطمئن في صلاته: ارجع فصل فإنك لم تصل. وقراءة الفاتحة ركن في كل ركعة عند جمهور الفقهاء، لقوله ﷺ: لا صلاة لمن لم يقرأ بفاتحة الكتاب."
+        },
+        {
+          "t": "q",
+          "x": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+          "ref": "ٱلفاتحة: 5"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los pilares de la oración son palabras y actos sin los que no vale: estar de pie en la obligatoria para quien puede, el takbir de apertura, recitar Al-Fatiha, la inclinación, levantarse de ella, estar erguido, postrarse sobre siete miembros, levantarse de la postración, sentarse entre las dos postraciones, la serenidad en cada pilar, el orden, la sentada final, el testimonio final, orar por el Profeta ﷺ y los dos saludos."
+        },
+        {
+          "t": "h2",
+          "x": "La serenidad"
+        },
+        {
+          "t": "p",
+          "x": "La serenidad es pilar de la oración y no vale orar con prisa; dijo el Profeta ﷺ al beduino que no se serenaba: vuelve y ora, pues no has orado. Recitar Al-Fatiha es pilar en cada unidad según la mayoría, porque dijo ﷺ: no hay oración para quien no recita Al-Fatiha."
+        },
+        {
+          "t": "q",
+          "x": "A Ti sólo adoramos; sólo en Ti buscamos ayuda.",
+          "ref": "Corán 1:5"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "للصلاة أركان لا تصح إلا بها: القيام وتكبيرة الإحرام والفاتحة والركوع والسجود والطمأنينة والترتيب والتشهد والتسليم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La oración tiene pilares sin los que no vale: estar de pie, takbir de apertura, Al-Fatiha, inclinación, postración, serenidad, orden, testimonio y saludo."
+        }
+      ]
+    }
+  }
+}

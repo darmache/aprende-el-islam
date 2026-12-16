@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0017",
+  "windowId": "fiqh",
+  "number": 17,
+  "status": "published",
+  "titles": {
+    "ar": "مواقيت الصلاة",
+    "es": "Los tiempos de la oración"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "لكل صلاة وقت محدد لا تصح قبله ولا بعده، قال تعالى: إن الصلاة كانت على المؤمنين كتاباً موقوتاً."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Cada oración tiene un tiempo fijado que no vale antes ni después; dijo Alá: la oración fue prescrita a los creyentes en tiempos determinados."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "ميقات صلاة الظهر: من زوال الشمس إلى أن يصير ظل الشيء مثله. والعصر: من دخول وقت العصر إلى غروب الشمس. والمغرب: من غروب الشمس إلى مغيب الشفق الأحمر. والعشاء: من مغيب الشفق إلى ثلث الليل الأول أو نصفه. والفجر: من طلوع الفجر الثاني إلى طلوع الشمس."
+        },
+        {
+          "t": "h2",
+          "x": "أهمية الوقت"
+        },
+        {
+          "t": "p",
+          "x": "يجب على المسلم أن يصلي كل صلاة في وقتها، ويحرم تأخيرها عنه بلا عذر، قال تعالى: فويل للمصلين الذين هم عن صلاتهم ساهون. ويجوز الجمع بين الظهر والعصر وبين المغرب والعشاء للمسافر أو المريض عند جمهور الفقهاء."
+        },
+        {
+          "t": "q",
+          "x": "فَإِذَا قَضَيْتُمُ ٱلصَّلَوٰةَ فَٱذْكُرُوا۟ ٱللَّهَ قِيَٰمًۭا وَقُعُودًۭا وَعَلَىٰ جُنُوبِكُمْ ۚ فَإِذَا ٱطْمَأْنَنتُمْ فَأَقِيمُوا۟ ٱلصَّلَوٰةَ ۚ إِنَّ ٱلصَّلَوٰةَ كَانَتْ عَلَى ٱلْمُؤْمِنِينَ كِتَٰبًۭا مَّوْقُوتًۭا",
+          "ref": "النساء: 103"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Tiempo del mediodía (Dhuhr): desde el paso del sol hasta que la sombra de un objeto sea igual a él. La tarde (Asr): desde su entrada hasta la puesta del sol. El ocaso (Maghrib): desde la puesta del sol hasta el crepúsculo rojo. La noche (Isha): desde el crepúsculo hasta el primer tercio o la mitad de la noche. El alba (Fajr): desde el alba verdadera hasta la salida del sol."
+        },
+        {
+          "t": "h2",
+          "x": "Importancia del tiempo"
+        },
+        {
+          "t": "p",
+          "x": "El musulmán debe orar cada oración en su tiempo y se prohíbe retrasarla sin excusa, dijo Alá: ay de los que oran y descuidan su oración. Se permite unir mediodía y tarde, y ocaso y noche, al viajero o al enfermo según la mayoría."
+        },
+        {
+          "t": "q",
+          "x": "Y cuando hayáis acabado la oración, recordad a Dios --de pie, sentados y acostados; y cuando de nuevo os sintáis seguros, cumplid [plenamente] con vuestras oraciones. Ciertamente, para los creyentes la oración es en verdad un deber sagrado ligado a tiempos concretos [del día].",
+          "ref": "Corán 4:103"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "لكل صلاة وقت محدد: الظهر والعصر والمغرب والعشاء والفجر، ويجب أداؤها في وقتها، والجمع رخصة للمسافر والمريض."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Cada oración tiene tiempo fijado: mediodía, tarde, ocaso, noche y alba; debe hacerse en su tiempo, y la unión es facilidad para el viajero y el enfermo."
+        }
+      ]
+    }
+  }
+}

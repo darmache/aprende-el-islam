@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0100",
+  "windowId": "fiqh",
+  "number": 100,
+  "status": "published",
+  "titles": {
+    "ar": "الحجر والرشد",
+    "es": "La tutela legal y la madurez"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الحجر منع الإنسان من التصرف في ماله لصغره أو سفهه أو جنونه، ويُدفع إليه ماله إذا بلغ رشيداً، والرشد حسن التصرف في المال."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La tutela legal impide a la persona disponer de su bien por minoría, imprudencia o locura; se le entrega al alcanzar la madurez, que es el buen manejo del dinero."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الحجر في الشرع منع المكلف من التصرف في ماله لحفظه، ويكون للصغير والسفيه والمجنون. قال تعالى: ولا تؤتوا السفهاء أموالكم التي جعل الله لكم قياماً. ومن بلغ رشيداً دُفع إليه ماله، قال تعالى: فإن آنستم منهم رشداً فادفعوا إليهم أموالهم."
+        },
+        {
+          "t": "h2",
+          "x": "الرشد"
+        },
+        {
+          "t": "p",
+          "x": "الرشد هو صلاح الدين وحسن التصرف في المال، ويختبر اليتيم قبله، فإذا بلغ وتبين رشده سلم إليه ماله. وعلى الولي أن يتصرف في مال المحجور عليه بما فيه مصلحته، وأن يحفظه ولا يأكل منه، قال تعالى: ومن كان غنياً فليستعفف ومن كان فقيراً فليأكل بالمعروف. ويحرم على المحجور عليه التصرف فيما يضر بماله."
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تُؤْتُوا۟ ٱلسُّفَهَآءَ أَمْوَٰلَكُمُ ٱلَّتِى جَعَلَ ٱللَّهُ لَكُمْ قِيَٰمًۭا وَٱرْزُقُوهُمْ فِيهَا وَٱكْسُوهُمْ وَقُولُوا۟ لَهُمْ قَوْلًۭا مَّعْرُوفًۭا",
+          "ref": "النساء: 5"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La tutela legal en la ley impide al responsable disponer de su bien para protegerlo, y se aplica al menor, al imprudente y al loco. Dijo Alá: no deis a los imprudentes vuestros bienes que Alá os dio como sustento. Quien alcanza la madurez recibe su bien; dijo Alá: si percibís en ellos madurez, entregadles sus bienes."
+        },
+        {
+          "t": "h2",
+          "x": "La madurez"
+        },
+        {
+          "t": "p",
+          "x": "La madurez es la rectitud religiosa y el buen manejo del dinero; se prueba al huérfano antes y, cuando alcanza la edad y se comprueba su madurez, se le entrega su bien. El tutor debe disponer del bien del tutelado en su interés, guardarlo y no comerlo; dijo Alá: quien es rico que se abstenga, y quien es pobre que coma con moderación. Se prohíbe al tutelado disponer de lo que daña su bien."
+        },
+        {
+          "t": "q",
+          "x": "Y no confiéis a los faltos de juicio los bienes que Dios os ha encomendado para [su] manutención; alimentadles de ellos y vestidles, y habladles con amabilidad.",
+          "ref": "Corán 4:5"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الحجر منع الصغير والسفيه والمجنون من التصرف في المال، ويُدفع المال عند البلوغ والرشد، والرشد صلاح الدين وحسن التصرف."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La tutela impide al menor, al imprudente y al loco disponer de su bien; se entrega al llegar a la madurez, que es rectitud y buen manejo del dinero."
+        }
+      ]
+    }
+  }
+}

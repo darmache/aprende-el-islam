@@ -1,6 +1,1087 @@
 {
   "schemaVersion": 1,
   "windowId": "fiqh",
-  "count": 0,
-  "lessons": []
+  "count": 120,
+  "lessons": [
+    {
+      "id": "fiqh-0001",
+      "number": 1,
+      "status": "published",
+      "titles": {
+        "ar": "تعريف الفقه وفضله",
+        "es": "Definición y virtud de la jurisprudencia islámica"
+      }
+    },
+    {
+      "id": "fiqh-0002",
+      "number": 2,
+      "status": "published",
+      "titles": {
+        "ar": "مصادر الفقه: الكتاب والسنة",
+        "es": "Las fuentes de la fiqh: el Corán y la Sunna"
+      }
+    },
+    {
+      "id": "fiqh-0003",
+      "number": 3,
+      "status": "published",
+      "titles": {
+        "ar": "الإجماع والقياس",
+        "es": "El consenso y la analogía"
+      }
+    },
+    {
+      "id": "fiqh-0004",
+      "number": 4,
+      "status": "published",
+      "titles": {
+        "ar": "المذاهب الفقهية الأربعة",
+        "es": "Las cuatro escuelas jurídicas"
+      }
+    },
+    {
+      "id": "fiqh-0005",
+      "number": 5,
+      "status": "published",
+      "titles": {
+        "ar": "الأحكام التكليفية الخمسة",
+        "es": "Las cinco categorías legales"
+      }
+    },
+    {
+      "id": "fiqh-0006",
+      "number": 6,
+      "status": "published",
+      "titles": {
+        "ar": "الطهارة: تعريفها وأقسامها",
+        "es": "La purificación: definición y clases"
+      }
+    },
+    {
+      "id": "fiqh-0007",
+      "number": 7,
+      "status": "published",
+      "titles": {
+        "ar": "أحكام المياه",
+        "es": "Las normas del agua"
+      }
+    },
+    {
+      "id": "fiqh-0008",
+      "number": 8,
+      "status": "published",
+      "titles": {
+        "ar": "النجاسات وكيفية تطهيرها",
+        "es": "Las impurezas y cómo purificarlas"
+      }
+    },
+    {
+      "id": "fiqh-0009",
+      "number": 9,
+      "status": "published",
+      "titles": {
+        "ar": "الوضوء: فرائضه",
+        "es": "La ablución: sus obligaciones"
+      }
+    },
+    {
+      "id": "fiqh-0010",
+      "number": 10,
+      "status": "published",
+      "titles": {
+        "ar": "الوضوء: سننه وآدابه",
+        "es": "La ablución: sunnas y virtudes"
+      }
+    },
+    {
+      "id": "fiqh-0011",
+      "number": 11,
+      "status": "published",
+      "titles": {
+        "ar": "نواقض الوضوء",
+        "es": "Lo que invalida la ablución"
+      }
+    },
+    {
+      "id": "fiqh-0012",
+      "number": 12,
+      "status": "published",
+      "titles": {
+        "ar": "المسح على الخفين",
+        "es": "Pasar la mano por los calcetines y botas"
+      }
+    },
+    {
+      "id": "fiqh-0013",
+      "number": 13,
+      "status": "published",
+      "titles": {
+        "ar": "الغسل: موجباته",
+        "es": "El baño ritual: sus causas"
+      }
+    },
+    {
+      "id": "fiqh-0014",
+      "number": 14,
+      "status": "published",
+      "titles": {
+        "ar": "التيمم",
+        "es": "El tayammum con tierra limpia"
+      }
+    },
+    {
+      "id": "fiqh-0015",
+      "number": 15,
+      "status": "published",
+      "titles": {
+        "ar": "الحيض والنفاس",
+        "es": "La menstruación y el puerperio"
+      }
+    },
+    {
+      "id": "fiqh-0016",
+      "number": 16,
+      "status": "published",
+      "titles": {
+        "ar": "شروط الصلاة",
+        "es": "Las condiciones de la oración"
+      }
+    },
+    {
+      "id": "fiqh-0017",
+      "number": 17,
+      "status": "published",
+      "titles": {
+        "ar": "مواقيت الصلاة",
+        "es": "Los tiempos de la oración"
+      }
+    },
+    {
+      "id": "fiqh-0018",
+      "number": 18,
+      "status": "published",
+      "titles": {
+        "ar": "الأذان والإقامة",
+        "es": "El llamamiento y la llamada a la oración"
+      }
+    },
+    {
+      "id": "fiqh-0019",
+      "number": 19,
+      "status": "published",
+      "titles": {
+        "ar": "شروط الصلاة وأركانها",
+        "es": "Condiciones y pilares de la oración"
+      }
+    },
+    {
+      "id": "fiqh-0020",
+      "number": 20,
+      "status": "published",
+      "titles": {
+        "ar": "واجبات الصلاة وسننها",
+        "es": "Deberes y sunnas de la oración"
+      }
+    },
+    {
+      "id": "fiqh-0021",
+      "number": 21,
+      "status": "published",
+      "titles": {
+        "ar": "سجود السهو",
+        "es": "La postración del olvido"
+      }
+    },
+    {
+      "id": "fiqh-0022",
+      "number": 22,
+      "status": "published",
+      "titles": {
+        "ar": "استقبال القبلة",
+        "es": "La orientación a la alquibla"
+      }
+    },
+    {
+      "id": "fiqh-0023",
+      "number": 23,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة الجماعة",
+        "es": "La oración en congregación"
+      }
+    },
+    {
+      "id": "fiqh-0024",
+      "number": 24,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة الجمعة",
+        "es": "La oración del viernes"
+      }
+    },
+    {
+      "id": "fiqh-0025",
+      "number": 25,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة السفر",
+        "es": "La oración del viajero"
+      }
+    },
+    {
+      "id": "fiqh-0026",
+      "number": 26,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة المريض",
+        "es": "La oración del enfermo"
+      }
+    },
+    {
+      "id": "fiqh-0027",
+      "number": 27,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة الخوف",
+        "es": "La oración del miedo"
+      }
+    },
+    {
+      "id": "fiqh-0028",
+      "number": 28,
+      "status": "published",
+      "titles": {
+        "ar": "نوافل الصلاة والسنن الرواتب",
+        "es": "Las oraciones voluntarias y las sunnas fijas"
+      }
+    },
+    {
+      "id": "fiqh-0029",
+      "number": 29,
+      "status": "published",
+      "titles": {
+        "ar": "قيام الليل والتراويح",
+        "es": "La oración nocturna y las Tarawih"
+      }
+    },
+    {
+      "id": "fiqh-0030",
+      "number": 30,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة العيدين",
+        "es": "Las oraciones de las dos fiestas"
+      }
+    },
+    {
+      "id": "fiqh-0031",
+      "number": 31,
+      "status": "published",
+      "titles": {
+        "ar": "الزكاة: تعريفها وحكمتها",
+        "es": "La limosna obligatoria: definición y sabiduría"
+      }
+    },
+    {
+      "id": "fiqh-0032",
+      "number": 32,
+      "status": "published",
+      "titles": {
+        "ar": "شروط وجوب الزكاة",
+        "es": "Condiciones para la obligatoriedad de la zakat"
+      }
+    },
+    {
+      "id": "fiqh-0033",
+      "number": 33,
+      "status": "published",
+      "titles": {
+        "ar": "زكاة الذهب والفضة والنقود",
+        "es": "La zakat del oro, la plata y el dinero"
+      }
+    },
+    {
+      "id": "fiqh-0034",
+      "number": 34,
+      "status": "published",
+      "titles": {
+        "ar": "زكاة الأنعام والزرع والتجارة",
+        "es": "La zakat de los ganados, los cultivos y el comercio"
+      }
+    },
+    {
+      "id": "fiqh-0035",
+      "number": 35,
+      "status": "published",
+      "titles": {
+        "ar": "مصارف الزكاة الثمانية",
+        "es": "Los ocho destinos de la zakat"
+      }
+    },
+    {
+      "id": "fiqh-0036",
+      "number": 36,
+      "status": "published",
+      "titles": {
+        "ar": "زكاة الفطر",
+        "es": "La zakat al-Fitr"
+      }
+    },
+    {
+      "id": "fiqh-0037",
+      "number": 37,
+      "status": "published",
+      "titles": {
+        "ar": "صدقة التطوع وآدابها",
+        "es": "La caridad voluntaria y sus etiquetas"
+      }
+    },
+    {
+      "id": "fiqh-0038",
+      "number": 38,
+      "status": "published",
+      "titles": {
+        "ar": "الصيام: تعريفه وفضله",
+        "es": "El ayuno: definición y mérito"
+      }
+    },
+    {
+      "id": "fiqh-0039",
+      "number": 39,
+      "status": "published",
+      "titles": {
+        "ar": "شروط وجوب الصيام",
+        "es": "Condiciones de la obligatoriedad del ayuno"
+      }
+    },
+    {
+      "id": "fiqh-0040",
+      "number": 40,
+      "status": "published",
+      "titles": {
+        "ar": "مفسدات الصوم",
+        "es": "Lo que invalida el ayuno"
+      }
+    },
+    {
+      "id": "fiqh-0041",
+      "number": 41,
+      "status": "published",
+      "titles": {
+        "ar": "الأعذار المبيحة للفطر",
+        "es": "Excusas que permiten no ayunar"
+      }
+    },
+    {
+      "id": "fiqh-0042",
+      "number": 42,
+      "status": "published",
+      "titles": {
+        "ar": "القضاء والكفارة",
+        "es": "La recuperación y la expiación"
+      }
+    },
+    {
+      "id": "fiqh-0043",
+      "number": 43,
+      "status": "published",
+      "titles": {
+        "ar": "الاعتكاف",
+        "es": "El retiro espiritual en la mezquita"
+      }
+    },
+    {
+      "id": "fiqh-0044",
+      "number": 44,
+      "status": "published",
+      "titles": {
+        "ar": "ليلة القدر",
+        "es": "La noche del destino"
+      }
+    },
+    {
+      "id": "fiqh-0045",
+      "number": 45,
+      "status": "published",
+      "titles": {
+        "ar": "صيام التطوع",
+        "es": "El ayuno voluntario"
+      }
+    },
+    {
+      "id": "fiqh-0046",
+      "number": 46,
+      "status": "published",
+      "titles": {
+        "ar": "آداب الصيام وأخلاق الصائم",
+        "es": "Etiquetas y moral del ayunante"
+      }
+    },
+    {
+      "id": "fiqh-0047",
+      "number": 47,
+      "status": "published",
+      "titles": {
+        "ar": "الحج: تعريفه وفضله",
+        "es": "La peregrinación: definición y mérito"
+      }
+    },
+    {
+      "id": "fiqh-0048",
+      "number": 48,
+      "status": "published",
+      "titles": {
+        "ar": "شروط وجوب الحج",
+        "es": "Condiciones para la obligatoriedad de la peregrinación"
+      }
+    },
+    {
+      "id": "fiqh-0049",
+      "number": 49,
+      "status": "published",
+      "titles": {
+        "ar": "مواقيت الحج والإحرام",
+        "es": "Los tiempos y el estado de consagración"
+      }
+    },
+    {
+      "id": "fiqh-0050",
+      "number": 50,
+      "status": "published",
+      "titles": {
+        "ar": "محظورات الإحرام",
+        "es": "Lo prohibido en estado de consagración"
+      }
+    },
+    {
+      "id": "fiqh-0051",
+      "number": 51,
+      "status": "published",
+      "titles": {
+        "ar": "طواف القدوم والسعي",
+        "es": "La circunvalación de llegada y el recorrido entre Safa y Marwa"
+      }
+    },
+    {
+      "id": "fiqh-0052",
+      "number": 52,
+      "status": "published",
+      "titles": {
+        "ar": "الوقوف بعرفة",
+        "es": "La estancia en Arafat"
+      }
+    },
+    {
+      "id": "fiqh-0053",
+      "number": 53,
+      "status": "published",
+      "titles": {
+        "ar": "المبيت والرمي والتحلل",
+        "es": "La pernoctación, el apedreamiento y la liberación del ihram"
+      }
+    },
+    {
+      "id": "fiqh-0054",
+      "number": 54,
+      "status": "published",
+      "titles": {
+        "ar": "أركان الحج وواجباته",
+        "es": "Pilares y deberes de la peregrinación"
+      }
+    },
+    {
+      "id": "fiqh-0055",
+      "number": 55,
+      "status": "published",
+      "titles": {
+        "ar": "العمرة",
+        "es": "La peregrinación menor"
+      }
+    },
+    {
+      "id": "fiqh-0056",
+      "number": 56,
+      "status": "published",
+      "titles": {
+        "ar": "زيارة المسجد النبوي",
+        "es": "La visita a la Mezquita Profética"
+      }
+    },
+    {
+      "id": "fiqh-0057",
+      "number": 57,
+      "status": "published",
+      "titles": {
+        "ar": "الأضحية",
+        "es": "El sacrificio del Aid al-Adha"
+      }
+    },
+    {
+      "id": "fiqh-0058",
+      "number": 58,
+      "status": "published",
+      "titles": {
+        "ar": "العقيقة",
+        "es": "La aqiqa por el recién nacido"
+      }
+    },
+    {
+      "id": "fiqh-0059",
+      "number": 59,
+      "status": "published",
+      "titles": {
+        "ar": "الختان وأحكام المولود",
+        "es": "La circuncisión y las normas del recién nacido"
+      }
+    },
+    {
+      "id": "fiqh-0060",
+      "number": 60,
+      "status": "published",
+      "titles": {
+        "ar": "فقه الأطعمة والذبائح",
+        "es": "Normas de los alimentos y los animales sacrificados"
+      }
+    },
+    {
+      "id": "fiqh-0061",
+      "number": 61,
+      "status": "published",
+      "titles": {
+        "ar": "النكاح: تعريفه وحكمته",
+        "es": "El matrimonio: definición y sabiduría"
+      }
+    },
+    {
+      "id": "fiqh-0062",
+      "number": 62,
+      "status": "published",
+      "titles": {
+        "ar": "أركان النكاح وشروطه",
+        "es": "Pilares y condiciones del matrimonio"
+      }
+    },
+    {
+      "id": "fiqh-0063",
+      "number": 63,
+      "status": "published",
+      "titles": {
+        "ar": "الولي والشهادة في النكاح",
+        "es": "El tutor y los testigos en el matrimonio"
+      }
+    },
+    {
+      "id": "fiqh-0064",
+      "number": 64,
+      "status": "published",
+      "titles": {
+        "ar": "المحرمات من النساء",
+        "es": "Las mujeres prohibidas para el matrimonio"
+      }
+    },
+    {
+      "id": "fiqh-0065",
+      "number": 65,
+      "status": "published",
+      "titles": {
+        "ar": "الصداق",
+        "es": "La dote nupcial"
+      }
+    },
+    {
+      "id": "fiqh-0066",
+      "number": 66,
+      "status": "published",
+      "titles": {
+        "ar": "حقوق الزوجين",
+        "es": "Los derechos de los cónyuges"
+      }
+    },
+    {
+      "id": "fiqh-0067",
+      "number": 67,
+      "status": "published",
+      "titles": {
+        "ar": "النفقة",
+        "es": "El sustento de la familia"
+      }
+    },
+    {
+      "id": "fiqh-0068",
+      "number": 68,
+      "status": "published",
+      "titles": {
+        "ar": "الطلاق",
+        "es": "El divorcio"
+      }
+    },
+    {
+      "id": "fiqh-0069",
+      "number": 69,
+      "status": "published",
+      "titles": {
+        "ar": "العدة",
+        "es": "El período de espera"
+      }
+    },
+    {
+      "id": "fiqh-0070",
+      "number": 70,
+      "status": "published",
+      "titles": {
+        "ar": "الرضاع",
+        "es": "La lactancia y el parentesco de leche"
+      }
+    },
+    {
+      "id": "fiqh-0071",
+      "number": 71,
+      "status": "published",
+      "titles": {
+        "ar": "الحضانة",
+        "es": "La custodia de los hijos"
+      }
+    },
+    {
+      "id": "fiqh-0072",
+      "number": 72,
+      "status": "published",
+      "titles": {
+        "ar": "بر الوالدين وحقوق الأقارب",
+        "es": "La piedad con los padres y los derechos de los parientes"
+      }
+    },
+    {
+      "id": "fiqh-0073",
+      "number": 73,
+      "status": "published",
+      "titles": {
+        "ar": "البيع وشروطه",
+        "es": "La compraventa y sus condiciones"
+      }
+    },
+    {
+      "id": "fiqh-0074",
+      "number": 74,
+      "status": "published",
+      "titles": {
+        "ar": "الربا",
+        "es": "La usura"
+      }
+    },
+    {
+      "id": "fiqh-0075",
+      "number": 75,
+      "status": "published",
+      "titles": {
+        "ar": "بيع الغرر",
+        "es": "La venta con incertidumbre"
+      }
+    },
+    {
+      "id": "fiqh-0076",
+      "number": 76,
+      "status": "published",
+      "titles": {
+        "ar": "الخيار في البيع",
+        "es": "La opción en la compraventa"
+      }
+    },
+    {
+      "id": "fiqh-0077",
+      "number": 77,
+      "status": "published",
+      "titles": {
+        "ar": "السلم والقرض",
+        "es": "La venta anticipada y el préstamo"
+      }
+    },
+    {
+      "id": "fiqh-0078",
+      "number": 78,
+      "status": "published",
+      "titles": {
+        "ar": "الرهن",
+        "es": "La garantía prendaria"
+      }
+    },
+    {
+      "id": "fiqh-0079",
+      "number": 79,
+      "status": "published",
+      "titles": {
+        "ar": "الكفالة والحوالة",
+        "es": "La fianza y la transferencia de deuda"
+      }
+    },
+    {
+      "id": "fiqh-0080",
+      "number": 80,
+      "status": "published",
+      "titles": {
+        "ar": "الوكالة",
+        "es": "El mandato o representación"
+      }
+    },
+    {
+      "id": "fiqh-0081",
+      "number": 81,
+      "status": "published",
+      "titles": {
+        "ar": "الشركة والمضاربة",
+        "es": "La sociedad y la inversión en participación"
+      }
+    },
+    {
+      "id": "fiqh-0082",
+      "number": 82,
+      "status": "published",
+      "titles": {
+        "ar": "الإجارة",
+        "es": "El arrendamiento"
+      }
+    },
+    {
+      "id": "fiqh-0083",
+      "number": 83,
+      "status": "published",
+      "titles": {
+        "ar": "الوقف",
+        "es": "La fundación benéfica inalienable"
+      }
+    },
+    {
+      "id": "fiqh-0084",
+      "number": 84,
+      "status": "published",
+      "titles": {
+        "ar": "الهبة والهدية",
+        "es": "El regalo y la donación"
+      }
+    },
+    {
+      "id": "fiqh-0085",
+      "number": 85,
+      "status": "published",
+      "titles": {
+        "ar": "الوصية",
+        "es": "El testamento"
+      }
+    },
+    {
+      "id": "fiqh-0086",
+      "number": 86,
+      "status": "published",
+      "titles": {
+        "ar": "الميراث: أسبابه وموانعه",
+        "es": "La herencia: causas y impedimentos"
+      }
+    },
+    {
+      "id": "fiqh-0087",
+      "number": 87,
+      "status": "published",
+      "titles": {
+        "ar": "أصحاب الفروض",
+        "es": "Los herederos con cuota fija"
+      }
+    },
+    {
+      "id": "fiqh-0088",
+      "number": 88,
+      "status": "published",
+      "titles": {
+        "ar": "العول والتعصيب",
+        "es": "El aumento de cuotas y la residuaria"
+      }
+    },
+    {
+      "id": "fiqh-0089",
+      "number": 89,
+      "status": "published",
+      "titles": {
+        "ar": "الجنايات والديات",
+        "es": "Los delitos contra la vida y las indemnizaciones"
+      }
+    },
+    {
+      "id": "fiqh-0090",
+      "number": 90,
+      "status": "published",
+      "titles": {
+        "ar": "الحدود",
+        "es": "Las penas fijadas por la ley"
+      }
+    },
+    {
+      "id": "fiqh-0091",
+      "number": 91,
+      "status": "published",
+      "titles": {
+        "ar": "الأيمان",
+        "es": "Los juramentos"
+      }
+    },
+    {
+      "id": "fiqh-0092",
+      "number": 92,
+      "status": "published",
+      "titles": {
+        "ar": "النذور",
+        "es": "Los votos"
+      }
+    },
+    {
+      "id": "fiqh-0093",
+      "number": 93,
+      "status": "published",
+      "titles": {
+        "ar": "الكفارات",
+        "es": "Las expiaciones"
+      }
+    },
+    {
+      "id": "fiqh-0094",
+      "number": 94,
+      "status": "published",
+      "titles": {
+        "ar": "القضاء وآداب الخصومة",
+        "es": "La judicatura y la etiqueta del litigio"
+      }
+    },
+    {
+      "id": "fiqh-0095",
+      "number": 95,
+      "status": "published",
+      "titles": {
+        "ar": "الشهادات",
+        "es": "El testimonio"
+      }
+    },
+    {
+      "id": "fiqh-0096",
+      "number": 96,
+      "status": "published",
+      "titles": {
+        "ar": "اللقطة واللقيط",
+        "es": "Los objetos perdidos y los niños abandonados"
+      }
+    },
+    {
+      "id": "fiqh-0097",
+      "number": 97,
+      "status": "published",
+      "titles": {
+        "ar": "آداب اللباس والزينة",
+        "es": "Etiqueta de la ropa y el adorno"
+      }
+    },
+    {
+      "id": "fiqh-0098",
+      "number": 98,
+      "status": "published",
+      "titles": {
+        "ar": "آداب الطعام والشراب",
+        "es": "Etiquetas de la comida y la bebida"
+      }
+    },
+    {
+      "id": "fiqh-0099",
+      "number": 99,
+      "status": "published",
+      "titles": {
+        "ar": "التداوي والطب",
+        "es": "El tratamiento médico"
+      }
+    },
+    {
+      "id": "fiqh-0100",
+      "number": 100,
+      "status": "published",
+      "titles": {
+        "ar": "الحجر والرشد",
+        "es": "La tutela legal y la madurez"
+      }
+    },
+    {
+      "id": "fiqh-0101",
+      "number": 101,
+      "status": "published",
+      "titles": {
+        "ar": "أحكام الجنائز",
+        "es": "Normas de los funerales"
+      }
+    },
+    {
+      "id": "fiqh-0102",
+      "number": 102,
+      "status": "published",
+      "titles": {
+        "ar": "فقه الذكر والدعاء",
+        "es": "La jurisprudencia del recuerdo y la súplica"
+      }
+    },
+    {
+      "id": "fiqh-0103",
+      "number": 103,
+      "status": "published",
+      "titles": {
+        "ar": "فقه تلاوة القرآن",
+        "es": "Normas de la recitación del Corán"
+      }
+    },
+    {
+      "id": "fiqh-0104",
+      "number": 104,
+      "status": "published",
+      "titles": {
+        "ar": "فقه المسجد وآدابه",
+        "es": "Normas y etiqueta de la mezquita"
+      }
+    },
+    {
+      "id": "fiqh-0105",
+      "number": 105,
+      "status": "published",
+      "titles": {
+        "ar": "فقه الأسرة المسلمة",
+        "es": "La jurisprudencia de la familia musulmana"
+      }
+    },
+    {
+      "id": "fiqh-0106",
+      "number": 106,
+      "status": "published",
+      "titles": {
+        "ar": "فقه المرأة المسلمة",
+        "es": "La jurisprudencia de la mujer musulmana"
+      }
+    },
+    {
+      "id": "fiqh-0107",
+      "number": 107,
+      "status": "published",
+      "titles": {
+        "ar": "فقه الشباب",
+        "es": "La jurisprudencia de la juventud"
+      }
+    },
+    {
+      "id": "fiqh-0108",
+      "number": 108,
+      "status": "published",
+      "titles": {
+        "ar": "فقه الوقت والعمل",
+        "es": "La jurisprudencia del tiempo y el trabajo"
+      }
+    },
+    {
+      "id": "fiqh-0109",
+      "number": 109,
+      "status": "published",
+      "titles": {
+        "ar": "فقه الكسب الحلال",
+        "es": "La jurisprudencia de la ganancia lícita"
+      }
+    },
+    {
+      "id": "fiqh-0110",
+      "number": 110,
+      "status": "published",
+      "titles": {
+        "ar": "فقه المال العام",
+        "es": "La jurisprudencia de los bienes públicos"
+      }
+    },
+    {
+      "id": "fiqh-0111",
+      "number": 111,
+      "status": "published",
+      "titles": {
+        "ar": "فقه البيئة",
+        "es": "La jurisprudencia del medio ambiente"
+      }
+    },
+    {
+      "id": "fiqh-0112",
+      "number": 112,
+      "status": "published",
+      "titles": {
+        "ar": "فقه الإعلام والإنترنت",
+        "es": "La jurisprudencia de los medios e internet"
+      }
+    },
+    {
+      "id": "fiqh-0113",
+      "number": 113,
+      "status": "published",
+      "titles": {
+        "ar": "فقه المعاملات البنكية",
+        "es": "La jurisprudencia de las transacciones bancarias"
+      }
+    },
+    {
+      "id": "fiqh-0114",
+      "number": 114,
+      "status": "published",
+      "titles": {
+        "ar": "فقه التأمين",
+        "es": "La jurisprudencia del seguro"
+      }
+    },
+    {
+      "id": "fiqh-0115",
+      "number": 115,
+      "status": "published",
+      "titles": {
+        "ar": "فقه الزكاة على الأموال المعاصرة",
+        "es": "La zakat de los bienes contemporáneos"
+      }
+    },
+    {
+      "id": "fiqh-0116",
+      "number": 116,
+      "status": "published",
+      "titles": {
+        "ar": "فقه الأقليات المسلمة",
+        "es": "La jurisprudencia de las minorías musulmanas"
+      }
+    },
+    {
+      "id": "fiqh-0117",
+      "number": 117,
+      "status": "published",
+      "titles": {
+        "ar": "فقه الفتوى",
+        "es": "La jurisprudencia de la consulta legal"
+      }
+    },
+    {
+      "id": "fiqh-0118",
+      "number": 118,
+      "status": "published",
+      "titles": {
+        "ar": "فقه الاختلاف",
+        "es": "La jurisprudencia de la discrepancia"
+      }
+    },
+    {
+      "id": "fiqh-0119",
+      "number": 119,
+      "status": "published",
+      "titles": {
+        "ar": "فقه المقاصد والضرورات",
+        "es": "Los fines de la ley y las necesidades"
+      }
+    },
+    {
+      "id": "fiqh-0120",
+      "number": 120,
+      "status": "published",
+      "titles": {
+        "ar": "خلاصة: الفقه في حياة المسلم",
+        "es": "Conclusión: la fiqh en la vida del musulmán"
+      }
+    }
+  ]
 }

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0031",
+  "windowId": "fiqh",
+  "number": 31,
+  "status": "published",
+  "titles": {
+    "ar": "الزكاة: تعريفها وحكمتها",
+    "es": "La limosna obligatoria: definición y sabiduría"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الزكاة ركن من أركان الإسلام، وهي حق واجب في المال يُصرف إلى مستحقيه، وفيها تطهير للنفس والمال والمجتمع."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La zakat es un pilar del islam: un derecho obligatorio sobre los bienes que se entrega a sus destinatarios, y purifica el alma, la riqueza y la sociedad."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الزكاة في اللغة النماء والطهارة، وفي الشرع مقدار معلوم من المال يجب أداؤه لمستحقيه بشروط مخصوصة. وهي الركن الثالث من أركان الإسلام، قال تعالى: وأقيموا الصلاة وآتوا الزكاة. وقد قُرنت بالصلاة في القرآن في نحو ثمانين موضعاً."
+        },
+        {
+          "t": "h2",
+          "x": "حكمتها"
+        },
+        {
+          "t": "p",
+          "x": "في الزكاة تطهير للنفس من الشح والبخل، وتطهير للمال من الحرام، ومواساة للفقراء وسد لحاجة المحتاجين، وتنشيط للاقتصاد، وتحقيق للتكافل الاجتماعي. قال ﷺ: ما نقصت صدقة من مال. وهي حق للفقير في مال الغني، لا منّة من أحد لأحد."
+        },
+        {
+          "t": "q",
+          "x": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ ۚ وَمَا تُقَدِّمُوا۟ لِأَنفُسِكُم مِّنْ خَيْرٍۢ تَجِدُوهُ عِندَ ٱللَّهِ ۗ إِنَّ ٱللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌۭ",
+          "ref": "البقرة: 110"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La zakat significa en la lengua crecimiento y pureza; en la ley es una cantidad conocida de bienes que debe entregarse a sus destinatarios con condiciones determinadas. Es el tercer pilar del islam; dijo Alá: estableced la oración y dad la limosna. Se menciona junto a la oración en el Corán en unos ochenta lugares."
+        },
+        {
+          "t": "h2",
+          "x": "Su sabiduría"
+        },
+        {
+          "t": "p",
+          "x": "La zakat purifica el alma de la avaricia, purifica los bienes de lo ilícito, consuela a los pobres, cubre las necesidades de los menesterosos, activa la economía y realiza la solidaridad social. Dijo ﷺ: ninguna caridad disminuye la riqueza. Es un derecho del pobre en los bienes del rico, no un favor de nadie."
+        },
+        {
+          "t": "q",
+          "x": "Y sed constantes en la oración y pagad el impuesto de purificación; pues, todo el bien que hagáis como adelanto para vosotros mismos, lo encontraréis junto a Dios: ciertamente, Dios ve todo lo que hacéis.",
+          "ref": "Corán 2:110"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الزكاة ركن ثالث من أركان الإسلام، حق واجب في المال لمستحقيه، تطهر النفس والمال وتواسي الفقير وتحقق التكافل الاجتماعي."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La zakat es el tercer pilar del islam, derecho obligatorio sobre los bienes para sus destinatarios: purifica el alma y los bienes, consuela al pobre y realiza la solidaridad."
+        }
+      ]
+    }
+  }
+}

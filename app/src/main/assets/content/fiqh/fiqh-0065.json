@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0065",
+  "windowId": "fiqh",
+  "number": 65,
+  "status": "published",
+  "titles": {
+    "ar": "الصداق",
+    "es": "La dote nupcial"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الصداق حق واجب للمرأة على الزوج، يثبت بالعقد أو الدخول، ويجوز تعجيله وتأجيله وتسميته وترك تسميته."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La dote es un derecho obligatorio de la mujer sobre el esposo, se establece por el contrato o la consumación, y puede adelantarse, aplazarse o no fijarse."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الصداق هو المال الذي يدفعه الزوج إلى الزوجة بسبب النكاح، قال تعالى: وآتوا النساء صدقاتهن نحلة. وهو حق خالص للمرأة تتصرف فيه كيف شاءت، ولا يجوز لأحد من أهلها أخذه بغير طيب نفس منها. ويُستحب تخفيف الصداق وعدم المغالاة فيه."
+        },
+        {
+          "t": "h2",
+          "x": "أحكام الصداق"
+        },
+        {
+          "t": "p",
+          "x": "يُستحب تسمية الصداق في العقد وتعجيله، ويجوز تأجيله إلى أجل معلوم. ومن تزوج ولم يسمّ صداقاً ثم دخل بزوجته وجب لها مهر المثل، وإن طلّقها قبل الدخول فلها المتعة. وقال النبي ﷺ: أعظم النساء بركة أيسرهن صداقاً. والصداق ليس ثمناً للمرأة بل تكريم لها وحق لها."
+        },
+        {
+          "t": "q",
+          "x": "وَءَاتُوا۟ ٱلنِّسَآءَ صَدُقَٰتِهِنَّ نِحْلَةًۭ ۚ فَإِن طِبْنَ لَكُمْ عَن شَىْءٍۢ مِّنْهُ نَفْسًۭا فَكُلُوهُ هَنِيٓـًۭٔا مَّرِيٓـًۭٔا",
+          "ref": "النساء: 4"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La dote es el bien que el esposo entrega a la esposa por el matrimonio; dijo Alá: dad a las mujeres su dote con generosidad. Es un derecho exclusivo de la mujer y dispone de él como quiera; nadie de su familia puede tomarlo sin su consentimiento. Se recomienda aligerar la dote y no exagerar en ella."
+        },
+        {
+          "t": "h2",
+          "x": "Normas de la dote"
+        },
+        {
+          "t": "p",
+          "x": "Se recomienda fijar la dote en el contrato y adelantarla, y se permite aplazarla a un plazo conocido. Quien se casa sin fijar dote y consuma el matrimonio debe a su mujer la dote equivalente, y si la divorcia antes de consumar le da un regalo. Dijo el Profeta ﷺ: las mujeres de mayor bendición son las de dote más ligera. La dote no es un precio de la mujer sino honra y derecho."
+        },
+        {
+          "t": "q",
+          "x": "Y dad a las mujeres su dote como un regalo; pero si, voluntariamente, renuncian a una parte en vuestro favor, disfrutadlo complacidos y con buen ánimo.",
+          "ref": "Corán 4:4"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الصداق حق واجب للمرأة على الزوج يثبت بالعقد أو الدخول، ويُستحب تخفيفه، وأعظم النساء بركة أيسرهن صداقاً."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La dote es derecho obligatorio de la mujer sobre el esposo, se establece por el contrato o la consumación, y se recomienda aligerarla: las más bendecidas son las de dote más ligera."
+        }
+      ]
+    }
+  }
+}

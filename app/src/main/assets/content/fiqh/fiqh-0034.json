@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0034",
+  "windowId": "fiqh",
+  "number": 34,
+  "status": "published",
+  "titles": {
+    "ar": "زكاة الأنعام والزرع والتجارة",
+    "es": "La zakat de los ganados, los cultivos y el comercio"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تجب الزكاة في بهيمة الأنعام السائمة، وفي الزروع والثمار إذا بلغت نصاباً، وفي عروض التجارة إذا بلغت قيمتها نصاب النقود."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La zakat es obligatoria en el ganado que pasta libremente, en cultivos y frutos que alcanzan su nisab y en mercancías cuyo valor llega al nisab del dinero."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تجب الزكاة في بهيمة الأنعام وهي الإبل والبقر والغنم إذا كانت سائمة أي ترعى من غير علف، وبلغت نصابها وحال عليها الحول. وفي الزروع والثمار إذا بلغت خمسة أوسق أي نحو ستمئة وخمسين كيلوغراماً، ومقدارها العشر إن سُقيت بماء المطر ونحوه، ونصف العشر إن سُقيت بكلفة."
+        },
+        {
+          "t": "h2",
+          "x": "عروض التجارة"
+        },
+        {
+          "t": "p",
+          "x": "تُقوَّم عروض التجارة عند تمام الحول بسعر السوق، فإن بلغت قيمتها نصاب النقود أخرج صاحبها ربع العشر. ولا زكاة في الخضروات والفواكه التي لا تُدَّخر إلا إذا أعدت للتجارة، ولا في دور السكن وعروض القنية عند الجمهور."
+        },
+        {
+          "t": "p",
+          "x": "وفي هذا الدرس أن الزكاة تشمل مصادر الثروة المختلفة، وتخفف عن صغار المنتجين بإعفاء ما دون النصاب."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La zakat es obligatoria en el ganado camellar, vacuno y ovino cuando pasta libremente, alcanza su nisab y pasa un año. En cultivos y frutos que alcanzan cinco awsuq, unos seiscientos cincuenta kilos, la zakat es el diezmo si se riega con lluvia y la mitad del diezmo si se riega con coste."
+        },
+        {
+          "t": "h2",
+          "x": "Mercancías"
+        },
+        {
+          "t": "p",
+          "x": "Las mercancías se valoran al completarse el año por el precio de mercado; si su valor alcanza el nisab del dinero, su dueño da la cuarenta parte. No hay zakat en verduras y frutas que no se almacenan salvo si se preparan para el comercio, ni en casas de vivienda y bienes de uso personal según la mayoría."
+        },
+        {
+          "t": "p",
+          "x": "Esta lección enseña que la zakat abarca las distintas fuentes de riqueza y alivia a los pequeños productores eximiendo lo que no llega al nisab."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تجب الزكاة في الأنعام السائمة والزروع والثمار وعروض التجارة إذا بلغت النصاب، ومقدارها العشر أو نصفه في الزرع وربع العشر في التجارة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La zakat alcanza al ganado que pasta libre, cultivos y frutos y mercancías que alcanzan el nisab: el diezmo o su mitad en cultivos y la cuarenta parte en el comercio."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0025",
+  "windowId": "fiqh",
+  "number": 25,
+  "status": "published",
+  "titles": {
+    "ar": "صلاة السفر",
+    "es": "La oración del viajero"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يباح للمسافر قصر الرباعية إلى ركعتين، وجمع الصلوات، والفطر في رمضان، ويستحب له الإتمام إذا طال مقامه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Al viajero se le permite acortar las oraciones de cuatro unidades a dos, unir oraciones y no ayunar en Ramadán; se recomienda completar si prolonga su estancia."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "السفر رخصة من الله، قال تعالى: وإن كنتم مرضى أو على سفر أو جاء أحد منكم من الغائط... وقال ﷺ: صدقة تصدق الله بها عليكم فاقبلوا صدقته. فيقصر المسافر الظهر والعصر والعشاء إلى ركعتين، ولا يقصر الفجر ولا المغرب."
+        },
+        {
+          "t": "h2",
+          "x": "أحكام السفر"
+        },
+        {
+          "t": "p",
+          "x": "ويجوز له الجمع بين الظهر والعصر وبين المغرب والعشاء تقديماً أو تأخيراً. ويستحب له الفطر في رمضان إذا شق عليه الصوم، ويقضي بعد ذلك. ومسافة القصر عند جمهور الفقهاء أربعة برد أي نحو ثمانين كيلو متراً، ويبدأ القصر بخروجه من بلده وينتهي بدخوله."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا ضَرَبْتُمْ فِى ٱلْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَن تَقْصُرُوا۟ مِنَ ٱلصَّلَوٰةِ إِنْ خِفْتُمْ أَن يَفْتِنَكُمُ ٱلَّذِينَ كَفَرُوٓا۟ ۚ إِنَّ ٱلْكَٰفِرِينَ كَانُوا۟ لَكُمْ عَدُوًّۭا مُّبِينًۭا",
+          "ref": "النساء: 101"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El viaje es una facilidad de Alá; dijo Alá: si estáis enfermos o de viaje... y dijo ﷺ: es una caridad que Alá os concedió, aceptad su caridad. El viajero acorta mediodía, tarde y noche a dos unidades, y no acorta el alba ni el ocaso."
+        },
+        {
+          "t": "h2",
+          "x": "Normas del viaje"
+        },
+        {
+          "t": "p",
+          "x": "Se le permite unir mediodía y tarde, y ocaso y noche, adelantando o retrasando. Se le recomienda no ayunar en Ramadán si le resulta penoso y recuperarlo después. La distancia que permite acortar es de cuatro burud, unos ochenta kilómetros, y comienza al salir de su ciudad y termina al entrar."
+        },
+        {
+          "t": "q",
+          "x": "Y CUANDO salgáis por la tierra [a combatir] no incurriréis en falta si acortáis vuestras oraciones si teméis que los que se empeñan en negar la verdad os ataquen por sorpresa: pues, ciertamente, quienes niegan la verdad son vuestros enemigos declarados.",
+          "ref": "Corán 4:101"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يباح للمسافر قصر الرباعية إلى ركعتين والجمع بين الصلوات والفطر في رمضان، والسفر رخصة من الله، ومسافة القصر نحو ثمانين كيلو متراً."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Al viajero se le permite acortar las de cuatro unidades a dos, unir oraciones y no ayunar en Ramadán; el viaje es facilidad de Alá, y la distancia unos ochenta kilómetros."
+        }
+      ]
+    }
+  }
+}

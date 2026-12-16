@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0006",
+  "windowId": "fiqh",
+  "number": 6,
+  "status": "published",
+  "titles": {
+    "ar": "الطهارة: تعريفها وأقسامها",
+    "es": "La purificación: definición y clases"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الطهارة هي النظافة من الحدث والنجس، وهي مفتاح الصلاة وشرط من شروطها، وتنقسم إلى طهارة حدث وطهارة نجس."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La purificación es limpiarse de la impureza ritual y material; es la llave de la oración y condición de ella, y se divide en purificación de la impureza ritual y de la material."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الطهارة في الشرع هي رفع الحدث وإزالة النجس، والحدث هو ما يمنع الصلاة من الوضوء والغسل والحيض ونحوها، والنجس هو ما يجب غسله كالبول والدم والغائط. قال ﷺ: لا تُقبل صلاة بغير طهور."
+        },
+        {
+          "t": "h2",
+          "x": "أقسام الطهارة"
+        },
+        {
+          "t": "p",
+          "x": "تنقسم الطهارة إلى قسمين: طهارة معنوية وهي طهارة القلب من الشرك والبدع، وطهارة حسية وهي طهارة الجسم والثوب والمكان من الحدث والنجس. والطهارة الحسية تكون بالماء الطهور، وقد يجوز التيمم عند العجز عن الماء."
+        },
+        {
+          "t": "p",
+          "x": "وفي هذا الدرس أن الطهارة عبادة عظيمة يترتب عليها صحة الصلاة، وأن الإسلام يعتني بنظافة المسلم الظاهرة والباطنة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La purificación en la ley es eliminar la impureza ritual y quitar la material; la impureza ritual es lo que impide la oración como el estado de impureza sexual o la menstruación, y la material es lo que debe lavarse como orina, sangre y heces. Dijo ﷺ: no se acepta oración sin purificación."
+        },
+        {
+          "t": "h2",
+          "x": "Clases de purificación"
+        },
+        {
+          "t": "p",
+          "x": "La purificación se divide en dos: espiritual, que es purificar el corazón del politeísmo y las innovaciones, y física, que es purificar cuerpo, ropa y lugar de la impureza ritual y material. La física se hace con agua pura, y se puede recurrir al tayammum cuando falta agua."
+        },
+        {
+          "t": "p",
+          "x": "Esta lección enseña que la purificación es gran adoración de la que depende la validez de la oración, y que el islam cuida la limpieza exterior e interior del musulmán."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الطهارة رفع الحدث وإزالة النجس، وهي شرط لصحة الصلاة ومفتاحها، وتشمل طهارة القلب من الشرك وطهارة البدن والثوب."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La purificación elimina la impureza ritual y material: condición de la oración y su llave, e incluye purificar el corazón del politeísmo y limpiar cuerpo y ropa."
+        }
+      ]
+    }
+  }
+}

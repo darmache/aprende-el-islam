@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0114",
+  "windowId": "fiqh",
+  "number": 114,
+  "status": "published",
+  "titles": {
+    "ar": "فقه التأمين",
+    "es": "La jurisprudencia del seguro"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التأمين التجاري يشتمل على غرر وربا وقمار عند جمهور الفقهاء فيحرم، ويُستبدل بالتأمين التعاوني التكافلي القائم على التبرع والتعاون."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El seguro comercial contiene incertidumbre, usura y azar según la mayoría, por lo que se prohíbe, y se sustituye por el seguro cooperativo basado en donación y cooperación."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التأمين التجاري هو عقد يدفع فيه المؤمن له قسطاً دورياً، وتلتزم الشركة بأداء مبلغ عند وقوع الخطر. وقد رأى جمهور الفقهاء المعاصرين أنه محرم لاشتماله على الغرر الفاحش، والربا، والقمار، وأكل المال بالباطل. قال تعالى: ولا تأكلوا أموالكم بينكم بالباطل."
+        },
+        {
+          "t": "h2",
+          "x": "التأمين التعاوني"
+        },
+        {
+          "t": "p",
+          "x": "أما التأمين التعاوني فهو قائم على تبرع المشتركين بالاشتراك في صندوق للتكافل والتعاون على البر، وتُصرف منه التعويضات، وتستثمر أمواله استثماراً مباحاً. وقد أجازه كثير من الفقهاء المعاصرين لخلوه من الغرر والربا والقمار، ويشترط فيه أن يكون تحت إشراف هيئة شرعية. والمسلم يتحرى الحلال في تعاقداته."
+        },
+        {
+          "t": "p",
+          "x": "وفي هذا الدرس أن الإسلام ييسر على الناس ويحفظ أموالهم، وأن البدائل الشرعية قائمة لمن أراد الحلال."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El seguro comercial es un contrato en el que el asegurado paga una prima periódica y la compañía se obliga a pagar una suma al ocurrir el riesgo. La mayoría de los juristas contemporáneos lo considera prohibido por contener incertidumbre grave, usura, azar y tomar el bien ajeno con falsedad. Dijo Alá: no comáis vuestros bienes entre vosotros con falsedad."
+        },
+        {
+          "t": "h2",
+          "x": "El seguro cooperativo"
+        },
+        {
+          "t": "p",
+          "x": "El seguro cooperativo se basa en la donación de los socios que comparten un fondo de solidaridad y cooperación en el bien, del que se pagan las indemnizaciones, e invierte sus bienes lícitamente. Muchos juristas contemporáneos lo permiten por estar libre de incertidumbre, usura y azar, con la condición de supervisión de un comité legal. El musulmán busca lo lícito en sus contratos."
+        },
+        {
+          "t": "p",
+          "x": "Esta lección enseña que el islam facilita a la gente y protege sus bienes, y que existen alternativas legales para quien busca lo lícito."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التأمين التجاري محرم عند الجمهور لاشتماله على الغرر والربا والقمار، ويُستبدل بالتأمين التعاوني التكافلي القائم على التبرع والتعاون."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El seguro comercial se prohíbe según la mayoría por incertidumbre, usura y azar, y se sustituye por el seguro cooperativo basado en donación y cooperación."
+        }
+      ]
+    }
+  }
+}

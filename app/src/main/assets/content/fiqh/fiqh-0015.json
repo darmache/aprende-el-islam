@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0015",
+  "windowId": "fiqh",
+  "number": 15,
+  "status": "published",
+  "titles": {
+    "ar": "الحيض والنفاس",
+    "es": "La menstruación y el puerperio"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الحيض دم طبيعي ينزل على المرأة في أوقات معلومة، والنفاس دم يخرج بالولادة، ولكل منهما أحكام في العبادات."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La menstruación es sangre natural que baja a la mujer en tiempos conocidos, y el puerperio es la sangre que sale tras el parto; cada uno tiene normas en la adoración."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الحيض يمنع المرأة من الصلاة والصيام ومس المصحف والطواف، وتقضي الصيام بعد الطهر ولا تقضي الصلاة. وأقل الحيض يوم وليلة عند بعض الفقهاء وأكثره خمسة عشر يوماً، وغالبه ست أو سبع. والنفاس دم يخرج بعد الولادة، وأكثره أربعون يوماً، وتقضي الصوم بعد الطهر."
+        },
+        {
+          "t": "h2",
+          "x": "أحكام عامة"
+        },
+        {
+          "t": "p",
+          "x": "إذا انقطع الدم وجب على المرأة الاغتسال ثم الصلاة والصيام، وإذا تأخر الغسل فلا تصلي حتى تغتسل. ويحرم على الزوج وطء زوجته في الحيض، قال تعالى: ويسألونك عن المحيض قل هو أذى فاعتزلوا النساء في المحيض."
+        },
+        {
+          "t": "q",
+          "x": "وَيَسْـَٔلُونَكَ عَنِ ٱلْمَحِيضِ ۖ قُلْ هُوَ أَذًۭى فَٱعْتَزِلُوا۟ ٱلنِّسَآءَ فِى ٱلْمَحِيضِ ۖ وَلَا تَقْرَبُوهُنَّ حَتَّىٰ يَطْهُرْنَ ۖ فَإِذَا تَطَهَّرْنَ فَأْتُوهُنَّ مِنْ حَيْثُ أَمَرَكُمُ ٱللَّهُ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلتَّوَّٰبِينَ وَيُحِبُّ ٱلْمُتَطَهِّرِينَ",
+          "ref": "البقرة: 222"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La menstruación impide a la mujer orar, ayunar, tocar el mushaf y circunvalar; recupera el ayuno tras purificarse pero no las oraciones. El mínimo de la menstruación es un día y una noche para algunos y el máximo quince días, y lo habitual seis o siete. El puerperio es la sangre tras el parto, su máximo cuarenta días, y se recupera el ayuno tras purificarse."
+        },
+        {
+          "t": "h2",
+          "x": "Normas generales"
+        },
+        {
+          "t": "p",
+          "x": "Cuando cesa la sangre la mujer debe bañarse y luego orar y ayunar; si retrasa el baño no ora hasta bañarse. Se prohíbe al esposo tener relaciones con su mujer durante la menstruación, dijo Alá: te preguntan por la menstruación, di: es un mal, apartaos de las mujeres en la menstruación."
+        },
+        {
+          "t": "q",
+          "x": "Y TE preguntarán acerca de la menstruación. Di: \"Es un estado de impureza. Así pues, manteneos apartados de las mujeres durante la menstruación, y no os acerquéis a ellas hasta que queden limpias; y cuando queden limpias, id a ellas como Dios os ha ordenado.\"Ciertamente, Dios ama a los que se vuelven a Él arrepentidos, y ama a los que se purifican.",
+          "ref": "Corán 2:222"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الحيض والنفاس يمنعان الصلاة والصيام والطواف، وتقضي المرأة الصيام لا الصلاة، وتحرم المعاشرة في الحيض، والطهر شرط للعبادة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La menstruación y el puerperio impiden oración, ayuno y circunvalación; la mujer recupera el ayuno no la oración, y las relaciones se prohíben durante la menstruación."
+        }
+      ]
+    }
+  }
+}

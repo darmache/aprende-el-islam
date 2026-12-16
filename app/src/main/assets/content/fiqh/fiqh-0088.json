@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0088",
+  "windowId": "fiqh",
+  "number": 88,
+  "status": "published",
+  "titles": {
+    "ar": "العول والتعصيب",
+    "es": "El aumento de cuotas y la residuaria"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "العول زيادة الفروض على أصل المسألة فيُنقص من كل ذي فرض بقدره، والتعصيب أخذ العاصب ما بقي بعد أصحاب الفروض."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El awl es que las cuotas superen el total y se reduce a cada uno en proporción; la asaba es que el residuario tome lo que queda tras las cuotas fijas."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "العول هو زيادة مجموع الفروض على أصل المسألة، فتُزاد أصل المسألة إلى عدد الفروض، وينقص من كل وارث بقدر حصته، كمسألة زوج وأختين شقيقتين: للزوج النصف وللأختين الثلثان، فأصلها ستة وتعول إلى سبعة. وقد سماه عمر بن الخطاب عولاً."
+        },
+        {
+          "t": "h2",
+          "x": "التعصيب"
+        },
+        {
+          "t": "p",
+          "x": "التعصيب هو إرث العاصب جميع المال أو ما بقي بعد أصحاب الفروض بلا تقدير. والعصبة بالنفس أربعة أصناف: البنوة، ثم الأبوة، ثم الأخوة، ثم العمومة. والعصبة بالغير: البنت مع الابن، وبنت الابن مع ابن الابن، والأخت مع الأخ. قال ﷺ: ألحقوا الفرائض بأهلها فما بقي فلأولى رجل ذكر."
+        },
+        {
+          "t": "p",
+          "x": "وفي هذا الدرس أن علم الفرائض من أعظم العلوم وأدقها، وقد حث النبي ﷺ على تعلمه وتعليمه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El awl es que la suma de las cuotas supere el total de la base, así que se aumenta la base al número de cuotas y se reduce a cada heredero en proporción, como en el caso de esposo y dos hermanas carnales: al esposo la mitad y a las hermanas dos tercios, base seis que aumenta a siete. Umar lo llamó awl."
+        },
+        {
+          "t": "h2",
+          "x": "La residuaria"
+        },
+        {
+          "t": "p",
+          "x": "La asaba es que el residuario herede todo el caudal o lo que quede tras las cuotas fijas sin cuota determinada. Los residuarios por sí mismos son cuatro clases: filiación, paternidad, hermanos y tíos paternos. Por otro: la hija con el hijo, la hija del hijo con el hijo del hijo y la hermana con el hermano. Dijo ﷺ: dad las cuotas a sus dueños y lo que quede al varón más cercano."
+        },
+        {
+          "t": "p",
+          "x": "Esta lección enseña que la ciencia de las herencias es de las mayores y más precisas, y que el Profeta ﷺ animó a aprenderla y enseñarla."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "العول زيادة الفروض على أصل المسألة فينقص كل وارث بقدر حصته، والتعصيب أخذ العاصب ما بقي بعد الفروض، وألحقوا الفرائض بأهلها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El awl aumenta la base cuando las cuotas la superan y reduce a cada uno en proporción; la asaba toma el resto tras las cuotas: dad las cuotas a sus dueños."
+        }
+      ]
+    }
+  }
+}

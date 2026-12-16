@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0081",
+  "windowId": "fiqh",
+  "number": 81,
+  "status": "published",
+  "titles": {
+    "ar": "الشركة والمضاربة",
+    "es": "La sociedad y la inversión en participación"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الشركة اجتماع مالين أو عملين في استثمار، والمضاربة أن يدفع أحدهما المال والآخر العمل والربح بينهما بنسبة معلومة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La sociedad reúne dos bienes o trabajos en una inversión, y la mudaraba es cuando uno aporta el capital y otro el trabajo, con el beneficio repartido según proporción conocida."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الشركة في الشرع عقد بين اثنين أو أكثر يتفقان فيه على التعاون في استثمار مال أو عمل، والربح بينهما على ما اتفقا عليه، والخسارة في المال على قدر الحصص. ومن أنواعها: شركة العنان، وشركة المفاوضة، وشركة الوجوه، وشركة الأبدان. وهي جائزة بالكتاب والسنة والإجماع."
+        },
+        {
+          "t": "h2",
+          "x": "المضاربة"
+        },
+        {
+          "t": "p",
+          "x": "المضاربة أن يدفع رب المال مالاً إلى العامل ليتجر فيه، والربح بينهما بنسبة معلومة من الربح لا من رأس المال، والخسارة على رب المال إلا أن يتعد العامل أو يفرط. وقد عامل النبي ﷺ أهل خيبر على الشطر، وأجاز المضاربة. ويشترط تعيين المال والعامل ونسبة الربح."
+        },
+        {
+          "t": "p",
+          "x": "وفي هذا الدرس أن الإسلام شجع الاستثمار والتعاون على الكسب المشروع، ومنع الربا واشتراط الربح المضمون."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La sociedad en la ley es un contrato entre dos o más que acuerdan cooperar en invertir un bien o trabajo; el beneficio se reparte según lo acordado y la pérdida del capital según las cuotas. Sus tipos: sociedad de participación, de igualdad, de prestigio y de cuerpos. Es lícita en el Corán, la Sunna y el consenso."
+        },
+        {
+          "t": "h2",
+          "x": "La mudaraba"
+        },
+        {
+          "t": "p",
+          "x": "La mudaraba es que el dueño del capital lo entrega al trabajador para comerciar; el beneficio se reparte según proporción conocida del beneficio, no del capital, y la pérdida es del dueño salvo abuso o negligencia del trabajador. El Profeta ﷺ asoció a la gente de Jaybar a la mitad del producto y permitió la mudaraba. Se exige determinar el capital, el trabajador y la proporción del beneficio."
+        },
+        {
+          "t": "p",
+          "x": "Esta lección enseña que el islam fomentó la inversión y la cooperación en la ganancia lícita, y prohibió la usura y garantizar el beneficio."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الشركة عقد على استثمار مال أو عمل والربح بين الطرفين بنسبة معلومة، والمضاربة مال من طرف وعمل من آخر، والخسارة على رب المال إلا بتفريط."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La sociedad es contrato de inversión de bien o trabajo con beneficio proporcional, y la mudaraba capital de uno y trabajo de otro, con pérdida del capital salvo negligencia."
+        }
+      ]
+    }
+  }
+}

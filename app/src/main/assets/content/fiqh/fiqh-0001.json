@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0001",
+  "windowId": "fiqh",
+  "number": 1,
+  "status": "published",
+  "titles": {
+    "ar": "تعريف الفقه وفضله",
+    "es": "Definición y virtud de la jurisprudencia islámica"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الفقه في اللغة الفهم العميق، وفي الشرع معرفة الأحكام العملية من أدلتها التفصيلية، وهو من أشرف العلوم وأعظمها أثراً."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La fiqh significa en la lengua la comprensión profunda; en la ley, conocer las normas prácticas a partir de sus pruebas detalladas. Es una de las ciencias más nobles y de mayor impacto."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الفقه في اللغة الفهم والتفقه، ومنه قوله تعالى: يفقهوا قولي. وفي الاصطلاح هو العلم بالأحكام الشرعية العملية المكتسبة من أدلتها التفصيلية، فيبحث في الطهارة والصلاة والزكاة والصيام والحج والمعاملات والأسرة والجنايات."
+        },
+        {
+          "t": "h2",
+          "x": "فضل الفقه"
+        },
+        {
+          "t": "p",
+          "x": "الفقه عمود الدين، ومن يرد الله به خيراً يفقهه في الدين، فهو الذي يعرف به المسلم كيف يعبد ربه ويحلّ حلاله ويحرم حرامه ويعامل الناس بالعدل. وبه يقوم القضاء والفتوى، وبه تحفظ الأموال والأنفس والأعراض."
+        },
+        {
+          "t": "p",
+          "x": "وفي هذا الدرس أن الفقه علم ضروري لكل مسلم، وأن اتباع الأحكام الشرعية يُبني على العلم والدليل لا على العادة والجهل."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La palabra árabe fiqh significa comprensión, como en la aleya: para que entiendan mis palabras. En su sentido técnico es el conocimiento de las normas prácticas de la ley a partir de sus pruebas detalladas; estudia la purificación, la oración, la limosna, el ayuno, la peregrinación, las transacciones, la familia y los delitos."
+        },
+        {
+          "t": "h2",
+          "x": "Virtud de la fiqh"
+        },
+        {
+          "t": "p",
+          "x": "La fiqh es pilar de la religión; a quien Alá quiere bien lo hace comprender en la religión. Gracias a ella el musulmán sabe cómo adorar a su Señor, qué es lícito y qué es ilícito, y cómo tratar a la gente con justicia. Con ella se sostienen la justicia y las sentencias, y se protegen bienes, familias y honores."
+        },
+        {
+          "t": "p",
+          "x": "Esta lección enseña que la fiqh es ciencia necesaria para todo musulmán y que cumplir las normas se basa en el conocimiento y la prueba, no en la costumbre ni en la ignorancia."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الفقه هو العلم بالأحكام الشرعية العملية من أدلتها التفصيلية، ومن يرد الله به خيراً يفقهه في الدين، فهو مفتاح العبادة الصحيحة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La fiqh es el conocimiento de las normas prácticas a partir de sus pruebas; a quien Alá quiere bien lo hace comprender la religión: es la llave de la adoración correcta."
+        }
+      ]
+    }
+  }
+}

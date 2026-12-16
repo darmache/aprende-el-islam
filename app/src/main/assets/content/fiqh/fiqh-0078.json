@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0078",
+  "windowId": "fiqh",
+  "number": 78,
+  "status": "published",
+  "titles": {
+    "ar": "الرهن",
+    "es": "La garantía prendaria"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الرهن حبس مال على دين ليستوفى منه عند تعذر الأداء، وهو جائز في الحضر والسفر، ويبقى المرهون أمانة في يد المرتهن."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La prenda es retener un bien por una deuda para cobrarla si no se paga; es lícita en residencia y viaje, y el bien empeñado queda en depósito en manos del acreedor."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الرهن في الشرع جعل مال وثيقة بدين يستوفى منه عند حلول الدين وتعذر الأداء. قال تعالى: وإن كنتم على سفر ولم تجدوا كاتباً فرهان مقبوضة. وقد رهن النبي ﷺ درعه عند يهودي على شعير أخذه لأهله. والرهن جائز في الحضر والسفر عند جمهور الفقهاء."
+        },
+        {
+          "t": "h2",
+          "x": "أحكامه"
+        },
+        {
+          "t": "p",
+          "x": "المرهون أمانة في يد المرتهن، فلا يضمنه إن تلف بغير تفريط، ولا ينتفع به إلا بإذن الراهن، ولا يبيعه إلا بعد حلول الدين ومراجعة الحاكم. فإن وفى الراهن ردّ المرتهن الرهن، وإن لم يفِ بيع المرهون وقضي الدين من ثمنه. ويحرم رهن ما لا يصح بيعه كالحر والوقف."
+        },
+        {
+          "t": "p",
+          "x": "وفي هذا الدرس أن الرهن يحفظ الحقوق ويشجع على التعاون المالي، والإسلام شرع الضمانات الوثيقة لحفظ الأموال."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La prenda en la ley es poner un bien como garantía de una deuda para cobrarla al vencer si no se paga. Dijo Alá: si estáis de viaje y no encontráis escribano, prendas entregadas. El Profeta ﷺ empeñó su armadura a un judío por cebada para su familia. La prenda es lícita en residencia y viaje según la mayoría."
+        },
+        {
+          "t": "h2",
+          "x": "Sus normas"
+        },
+        {
+          "t": "p",
+          "x": "Lo empeñado es depósito en manos del acreedor, que no responde si se destruye sin negligencia, no se beneficia de él sin permiso del deudor y no lo vende sino al vencer la deuda y acudir al juez. Si el deudor paga, el acreedor devuelve la prenda; si no, se vende y se cobra la deuda de su precio. Se prohíbe empeñar lo que no puede venderse como la persona libre y lo dado en fideicomiso."
+        },
+        {
+          "t": "p",
+          "x": "Esta lección enseña que la prenda protege los derechos y fomenta la cooperación financiera, y que el islam legisló garantías firmes para preservar los bienes."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الرهن حبس مال وثيقة بدين، وهو جائز في الحضر والسفر، والمرهون أمانة عند المرتهن، ويُستوفى الدين من ثمنه عند تعذر الأداء."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La prenda retiene un bien como garantía de una deuda, lícita en residencia y viaje; el bien está en depósito y la deuda se cobra de su precio si no se paga."
+        }
+      ]
+    }
+  }
+}

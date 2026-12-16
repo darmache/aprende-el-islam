@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "fiqh-0026",
+  "windowId": "fiqh",
+  "number": 26,
+  "status": "published",
+  "titles": {
+    "ar": "صلاة المريض",
+    "es": "La oración del enfermo"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يصلي المريض قائماً فإن عجز فقاعداً فإن عجز فعلى جنبه، فإن عجز عن الإيماء بالرأس صلى بقلبه، فالدين يسر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El enfermo ora de pie, si no puede sentado, si no de lado, si no con gestos de cabeza, y si no con el corazón: la religión es facilidad."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "المريض الذي لا يستطيع القيام يصلي قاعداً، فإن لم يستطع فعلى جنبه، فإن لم يستطع فمستلقياً، ويكون الإيماء برأسه للركوع والسجود، ويجعل سجوده أخفض من ركوعه. وإذا عجز عن الإيماء صلى بقلبه."
+        },
+        {
+          "t": "h2",
+          "x": "التخفيف في الصلاة"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: لا يكلف الله نفساً إلا وسعها. والمرض لا يسقط الصلاة، بل تصلى على حسب الاستطاعة، وإن تنجس ثوب المريض أو بدنه بما يعفى عنه صلى ولا حرج. ويجب عليه أن يتوضأ أو يتيمم إن قدر."
+        },
+        {
+          "t": "q",
+          "x": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًۭا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
+          "ref": "البقرة: 286"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El enfermo que no puede estar de pie ora sentado, si no puede de lado, si no tumbado; hace gestos con la cabeza para la inclinación y la postración, y hace la postración más baja que la inclinación. Si no puede gestos, ora con el corazón."
+        },
+        {
+          "t": "h2",
+          "x": "Alivio en la oración"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: Alá no impone a nadie sino lo que puede. La enfermedad no elimina la oración, sino que se ora según la capacidad; si se mancha la ropa o el cuerpo del enfermo con lo que está perdonado, ora sin inconveniente. Debe hacer la ablución o el tayammum si puede."
+        },
+        {
+          "t": "q",
+          "x": "\"Dios no impone a nadie sino en la medida de su capacidad: a su favor tendrá el bien que haga, y en su contra el mal que haga.\"¡Oh Sustentador nuestro! ¡No nos culpes si olvidamos o erramos, sin querer!\"¡Oh Sustentador nuestro! ¡No nos impongas una carga como la que impusiste sobre los que nos precedieron! ¡Oh Sustentador nuestro! ¡No nos hagas llevar una carga que no podamos soportar!\"¡Y borra nuestras faltas, perdónanos y concédenos Tu misericordia! ¡Tú eres nuestro Supremo Señor: auxílianos, pues, contra las gentes que rechazan la verdad!\"",
+          "ref": "Corán 2:286"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "المريض يصلي قائماً فإن عجز فقاعداً فإن عجز فعلى جنبه أو مستلقياً، والإيماء برأسه، فإن عجز صلى بقلبه، فالدين يسر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El enfermo ora de pie, si no sentado, si no de lado o tumbado, con gestos de cabeza, y si no con el corazón: la religión es facilidad."
+        }
+      ]
+    }
+  }
+}
