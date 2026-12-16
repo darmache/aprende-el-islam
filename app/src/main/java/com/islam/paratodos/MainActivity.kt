@@ -13,6 +13,11 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.unit.LayoutDirection
 import android.graphics.Color
 import androidx.compose.ui.graphics.Color as ComposeColor
 import com.islam.paratodos.ui.AppNav
@@ -149,6 +154,24 @@ class MainActivity : ComponentActivity() {
                 )
             }
 
+            // تطبيق اللغة المختارة على كل التطبيق فوراً (نصوص + اتجاه الكتابة).
+            val locale = remember(uiLanguage) {
+                Locale.forLanguageTag(uiLanguage.code + "-u-nu-latn")
+            }
+            val localizedContext = remember(locale) {
+                val config = Configuration(this@MainActivity.resources.configuration)
+                config.setLocale(locale)
+                this@MainActivity.createConfigurationContext(config)
+            }
+            CompositionLocalProvider(
+                LocalContext provides localizedContext,
+                LocalConfiguration provides localizedContext.resources.configuration,
+                LocalLayoutDirection provides if (uiLanguage.rtl) {
+                    LayoutDirection.Rtl
+                } else {
+                    LayoutDirection.Ltr
+                },
+            ) {
             IslamParaTodosTheme(
                 accent = accent,
                 darkTheme = darkMode,
@@ -202,6 +225,7 @@ class MainActivity : ComponentActivity() {
                     },
                     onWelcomeChanged = { onWelcome = it },
                 )
+            }
             }
         }
     }
