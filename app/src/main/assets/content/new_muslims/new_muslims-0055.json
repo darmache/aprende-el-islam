@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "new_muslims-0055",
+  "windowId": "new_muslims",
+  "number": 55,
+  "status": "published",
+  "titles": {
+    "ar": "مواجهة ردود الفعل والضغوط بعد الإسلام",
+    "es": "Afrontar las reacciones y presiones tras el islam"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قد يواجه المسلم الجديد ردود فعل سلبية من أهله ومجتمعه بعد إسلامه، فيصبر ويحتسب ويدعو بالحكمة ويحسن إليهم، ويتمسك بدينه ويطلب الثبات من الله، ويتجنب الجدال العقيم والعنف في الرد عليهم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El musulmán nuevo puede enfrentarse a reacciones negativas de su familia y su sociedad tras su islam: tiene paciencia, espera recompensa, llama con sabiduría, les hace el bien, se aferra a su religión y pide firmeza a Alá, y evita la discusión estéril y la violencia al responderles."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: واصبر وما صبرك إلا بالله ولا تحزن عليهم ولا تك في ضيق مما يمكرون. فالمسلم الجديد يصبر على أذى أهله ومجتمعه بعد إسلامه بالله وحده. قال النبي ﷺ: لم يؤذ نبي في الله ما أوذيت. فالمسلم الجديد يتحمل أذى الناس في دينه اقتداءً بالنبي ﷺ. قال تعالى: إنما يوفى الصابرون أجرهم بغير حساب. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "وَٱصْبِرْ وَمَا صَبْرُكَ إِلَّا بِٱللَّهِ ۚ وَلَا تَحْزَنْ عَلَيْهِمْ وَلَا تَكُ فِى ضَيْقٍۢ مِّمَّا يَمْكُرُونَ",
+          "ref": "النحل: 127"
+        },
+        {
+          "t": "h2",
+          "x": "الصبر والثبات على الدين عند الضغوط"
+        },
+        {
+          "t": "p",
+          "x": "الصبر على ضغوط الأهل والمجتمع بعد الإسلام يحتاج إلى ثبات على الصلاة والذكر والدعاء وصحبة الصالحين. قال النبي ﷺ: يا مقلب القلوب ثبت قلبي على دينك. فالمسلم الجديد يدعو ربه بالثبات على الإسلام عند كل ضغط من أهله. قال تعالى: ربنا لا تزغ قلوبنا بعد إذ هديتنا وهب لنا من لدنك رحمة إنك أنت الوهاب. فالمسلم الجديد يسأل ربه ألا يزيغ قلبه بالضغوط بعد الهداية إلى الإسلام. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "وَكَيْفَ تَكْفُرُونَ وَأَنتُمْ تُتْلَىٰ عَلَيْكُمْ ءَايَٰتُ ٱللَّهِ وَفِيكُمْ رَسُولُهُۥ ۗ وَمَن يَعْتَصِم بِٱللَّهِ فَقَدْ هُدِىَ إِلَىٰ صِرَٰطٍۢ مُّسْتَقِيمٍۢ",
+          "ref": "ال عمران: 101"
+        },
+        {
+          "t": "h2",
+          "x": "التعامل الحكيم مع أهله عند المعارضة"
+        },
+        {
+          "t": "p",
+          "x": "التعامل الحكيم: لا تقطع رحمك، ولا تسب أهلك، ولا ترفع صوتك عليهم، وادعهم بالحكمة والموعظة الحسنة، واصبر على أذاهم، واستمر في برهم وإحسانك إليهم. قال النبي ﷺ: صلة الرحم ولو كانت كافرة. فالمسلم الجديد يصل أرحامه المعارضين لإسلامه بزيارته وهديته وإحسانه لهم. قال تعالى: وإن جاهداك على أن تشرك بي ما ليس لك به علم فلا تطعهما وصاحبهما في الدنيا معروفاً. فالمسلم الجديد يصاحب والديه المعارضين لإسلامه بالمعروف في الدنيا ولا يطيعهما في الشرك. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "وَإِن جَٰهَدَاكَ عَلَىٰٓ أَن تُشْرِكَ بِى مَا لَيْسَ لَكَ بِهِۦ عِلْمٌۭ فَلَا تُطِعْهُمَا ۖ وَصَاحِبْهُمَا فِى ٱلدُّنْيَا مَعْرُوفًۭا ۖ وَٱتَّبِعْ سَبِيلَ مَنْ أَنَابَ إِلَىَّ ۚ ثُمَّ إِلَىَّ مَرْجِعُكُمْ فَأُنَبِّئُكُم بِمَا كُنتُمْ تَعْمَلُونَ",
+          "ref": "لقمان: 15"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: ten paciencia, y tu paciencia no es sino por Alá; y no te entristezcas por ellos ni estés angustiado por lo que maquinan. El musulmán nuevo tiene paciencia ante el daño de su familia y su sociedad tras su islam solo por Alá. Dijo el Profeta ﷺ: ningún profeta fue dañado en Alá como yo fui dañado. El musulmán nuevo soporta el daño de la gente en su religión siguiendo al Profeta ﷺ. Dijo Alá: solamente se paga a los pacientes su recompensa sin cuenta. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "los que son pacientes en la adversidad --y no te aflijas por ellos, ni te angusties por los falsos argumentos que inventan:",
+          "ref": "Corán 16:127"
+        },
+        {
+          "t": "h2",
+          "x": "Paciencia y firmeza en la religión ante las presiones"
+        },
+        {
+          "t": "p",
+          "x": "Tener paciencia ante las presiones de la familia y la sociedad tras el islam necesita firmeza en la oración, el recuerdo, la súplica y la compañía de rectos. Dijo el Profeta ﷺ: oh que vuelve los corazones, afirma mi corazón en tu religión. El musulmán nuevo suplica a su Señor firmeza en el islam ante cada presión de su familia. Dijo Alá: Señor nuestro, no desvíes nuestros corazones tras habernos guiado, y concédenos de tu parte misericordia; ciertamente Tú eres el Dador generoso. El musulmán nuevo pide a su Señor que no desvíe su corazón por las presiones tras la guía al islam. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "¿Y como podréis negar la verdad cuando sois vosotros a quienes están siendo transmitidos los mensajes de Dios y se halla entre vosotros Su Enviado? Pero quien se aferra a Dios ha sido guiado ya a un camino recto.",
+          "ref": "Corán 3:101"
+        },
+        {
+          "t": "h2",
+          "x": "Trato sabio con su familia ante la oposición"
+        },
+        {
+          "t": "p",
+          "x": "El trato sabio: no cortes tu parentesco, no insultes a tu familia, no alces tu voz sobre ellos, llámalos con sabiduría y buena exhortación, ten paciencia ante su daño, y persiste en honrarlos y hacerles el bien. Dijo el Profeta ﷺ: unir los lazos familiares aunque sean incrédulos. El musulmán nuevo une a sus parientes que se oponen a su islam con su visita, su regalo y su benevolencia para ellos. Dijo Alá: y si te fuerzan a que me asocies lo que no tienes conocimiento, no los obedezcas, pero acompáñalos en este mundo con lo bueno. El musulmán nuevo acompaña a sus padres que se oponen a su islam con lo bueno en este mundo, y no los obedece en la idolatría. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "\"'[Venera a tus padres;] pero si se empeñan en hacer que atribuyas divinidad, junto conmigo, a algo que tu mente no puede aceptar [como divino], no les obedezcas; pero [aún así] acompáñales de forma honorable en esta vida, y sigue el camino de los que se vuelven a Mí. Al final, a Mí habréis de retornar todos; y entonces Yo os haré entender [realmente] todo lo que hacíais [en vida].'",
+          "ref": "Corán 31:15"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يواجه المسلم الجديد ضغوط الأهل والمجتمع بالصبر والاحتساب والدعاء بالثبات والتعامل الحكيم بالبر والإحسان وصلة الرحم، بلا قطيعة ولا عنف ولا جدال عقيم، متمسكاً بدينه حتى يهدي الله أهله أو يفرج عنه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El musulmán nuevo afronta las presiones de la familia y la sociedad con paciencia, esperanza de recompensa, súplica de firmeza y trato sabio con honra, benevolencia y unión del parentesco, sin corte, sin violencia y sin discusión estéril, aferrándose a su religión hasta que Alá guíe a su familia o le alivie."
+        }
+      ]
+    }
+  }
+}

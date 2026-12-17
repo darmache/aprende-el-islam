@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "new_muslims-0010",
+  "windowId": "new_muslims",
+  "number": 10,
+  "status": "published",
+  "titles": {
+    "ar": "أسئلة يطرحها المسلم الجديد في أول الأمر",
+    "es": "Preguntas que plantea el musulmán nuevo al principio"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أسئلة أولية للمسلم الجديد: ماذا أعمل بعد الشهادة؟ وكيف أتعلم الصلاة؟ وماذا أفعل بذنوبي الماضية؟ وكيف أتعامل مع أهلي؟ وإجاباتها من القرآن والسنة تعطيه خارطة طريق واضحة للثبات والتعلم التدريجي."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Preguntas iniciales del musulmán nuevo: ¿qué hago tras el testimonio? ¿Cómo aprendo la oración? ¿Qué hago con mis pecados pasados? ¿Cómo trato a mi familia? Sus respuestas del Corán y la Sunna le dan un mapa claro del camino para la firmeza y el aprendizaje gradual."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أول سؤال يطرحه المسلم الجديد: ماذا أفعل الآن بعد ما نطقت الشهادتين؟ والجواب: اغتسل إن وجب عليك الغسل وتوضأ وصل الصلوات الخمس في أوقاتها وتعلم الفاتحة والوضوء من أهل العلم الثقات. قال النبي ﷺ: من أسلم فليغتسل. فالمسلم الجديد يبدأ بالغسل والوضوء والصلاة. قال تعالى: وأقم الصلاة لدلوك الشمس إلى غسق الليل. فالمسلم الجديد يقيم الصلوات الخمس من أول يوم. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "فَٱعْلَمْ أَنَّهُۥ لَآ إِلَٰهَ إِلَّا ٱللَّهُ وَٱسْتَغْفِرْ لِذَنۢبِكَ وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ ۗ وَٱللَّهُ يَعْلَمُ مُتَقَلَّبَكُمْ وَمَثْوَىٰكُمْ",
+          "ref": "محمد: 19"
+        },
+        {
+          "t": "h2",
+          "x": "كيف أتعلم الصلاة وماذا أفعل بذنوبي الماضية؟"
+        },
+        {
+          "t": "p",
+          "x": "سؤال ثانٍ: كيف أتعلم الصلاة وأنا لا أعرف شيئاً منها؟ والجواب: تعلم الوضوء أولاً ثم تكبيرة الإحرام وقراءة الفاتحة والركوع والسجود والتشهد والتسليم خطوة خطوة من معلم موثوق في المسجد. قال النبي ﷺ: صلوا كما رأيتموني أصلي. فالمسلم الجديد يتعلم الصلاة عملياً كما فعلها النبي ﷺ. قال تعالى: وأقم الصلاة لدلوك الشمس إلى غسق الليل. فالمسلم الجديد يقيم صلواته بما تعلمه تدريجياً. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "أَقِمِ ٱلصَّلَوٰةَ لِدُلُوكِ ٱلشَّمْسِ إِلَىٰ غَسَقِ ٱلَّيْلِ وَقُرْءَانَ ٱلْفَجْرِ ۖ إِنَّ قُرْءَانَ ٱلْفَجْرِ كَانَ مَشْهُودًۭا",
+          "ref": "الإسراء: 78"
+        },
+        {
+          "t": "h2",
+          "x": "كيف أتعامل مع أهلي بعد الإسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "سؤال رابع: كيف أتعامل مع أهلي غير المسلمين بعد إسلامي؟ والجواب: بالبر والإحسان والرفق والدعاء لهم بالهداية بلا قطيعة ولا عقوق. قال تعالى: وإن جاهداك على أن تشرك بي ما ليس لك به علم فلا تطعهما وصاحبهما في الدنيا معروفاً. فالمسلم الجديد يصاحب والديه المشركين بالمعروف في الدنيا ولا يطيعهما في الشرك. قال النبي ﷺ: صلة الرحم ولو كانت كافرة. فالمسلم الجديد يصل رحمه من أهله غير المسلمين إحساناً لهم. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "وَإِن جَٰهَدَاكَ عَلَىٰٓ أَن تُشْرِكَ بِى مَا لَيْسَ لَكَ بِهِۦ عِلْمٌۭ فَلَا تُطِعْهُمَا ۖ وَصَاحِبْهُمَا فِى ٱلدُّنْيَا مَعْرُوفًۭا ۖ وَٱتَّبِعْ سَبِيلَ مَنْ أَنَابَ إِلَىَّ ۚ ثُمَّ إِلَىَّ مَرْجِعُكُمْ فَأُنَبِّئُكُم بِمَا كُنتُمْ تَعْمَلُونَ",
+          "ref": "لقمان: 15"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Primera pregunta que plantea el musulmán nuevo: ¿qué hago ahora tras pronunciar los dos testimonios? La respuesta: báñate si te es obligatorio el baño, haz la ablución, ora las cinco oraciones a sus tiempos, y aprende la Fatiha y la ablución de la gente de ciencia digna de confianza. Dijo el Profeta ﷺ: quien se somete, que se bañe. El musulmán nuevo empieza con el baño, la ablución y la oración. Dijo Alá: y establece la oración desde el declinar del sol hasta la oscuridad de la noche. El musulmán nuevo establece las cinco oraciones desde el primer día. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Sabe, pues, [Oh hombre,] que no hay más deidad que Dios, y [mientras aún hay tiempo,] pide perdón por tus pecados y por [los de] los creyentes y las creyentes: pues Dios conoce vuestras idas y venidas, y también vuestras morada [de descanso].",
+          "ref": "Corán 47:19"
+        },
+        {
+          "t": "h2",
+          "x": "¿Cómo aprendo la oración y qué hago con mis pecados pasados?"
+        },
+        {
+          "t": "p",
+          "x": "Segunda pregunta: ¿cómo aprendo la oración si no sé nada de ella? La respuesta: aprende la ablución primero, luego la glorificación inicial, recitar la Fatiha, la inclinación, la postración, el testimonio y el saludo, paso a paso, de un maestro digno de confianza en la mezquita. Dijo el Profeta ﷺ: orad como me visteis orar. El musulmán nuevo aprende la oración en la práctica como la hizo el Profeta ﷺ. Dijo Alá: y establece la oración desde el declinar del sol hasta la oscuridad de la noche. El musulmán nuevo establece sus oraciones con lo que aprendió gradualmente. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "SÉ CONSTANTE en [tu] oración desde que el sol rebasa su cenit hasta la caída de la noche, y [presta especial atención a su] recitación al alba: pues, ciertamente, la recitación [de la oración] al alba es en verdad presenciada [por cuanto es sagrado].",
+          "ref": "Corán 17:78"
+        },
+        {
+          "t": "h2",
+          "x": "¿Cómo trato a mi familia tras el islam?"
+        },
+        {
+          "t": "p",
+          "x": "Cuarta pregunta: ¿cómo trato a mi familia no musulmana tras mi islam? La respuesta: con honra, benevolencia, dulzura y súplica por ellos de guía, sin corte ni desobediencia. Dijo Alá: y si te fuerzan a que me asocies lo que no tienes conocimiento, no los obedezcas, pero acompáñalos en este mundo con lo bueno. El musulmán nuevo acompaña a sus padres idólatras con lo bueno en este mundo, y no los obedece en la idolatría. Dijo el Profeta ﷺ: unir los lazos familiares aunque sean incrédulos. El musulmán nuevo une a sus parientes no musulmanes haciéndoles el bien. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "\"'[Venera a tus padres;] pero si se empeñan en hacer que atribuyas divinidad, junto conmigo, a algo que tu mente no puede aceptar [como divino], no les obedezcas; pero [aún así] acompáñales de forma honorable en esta vida, y sigue el camino de los que se vuelven a Mí. Al final, a Mí habréis de retornar todos; y entonces Yo os haré entender [realmente] todo lo que hacíais [en vida].'",
+          "ref": "Corán 31:15"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أسئلة المسلم الجديد الأولى: ماذا أفعل بعد الشهادة؟ أغتسل وأتوضأ وأصلي وأتعلم. كيف أتعلم الصلاة؟ خطوة خطوة من معلم ثقة. ذنوبي الماضية؟ التوبة تمحوها. أهلي؟ برهم ومعاملتهم بالحكمة والدعاء لهم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Preguntas primeras del musulmán nuevo: ¿qué hago tras el testimonio? Me baño, hago la ablución, oro y aprendo. ¿Cómo aprendo la oración? Paso a paso de un maestro de confianza. ¿Mis pecados pasados? El arrepentimiento los borra. ¿Mi familia? Honrarla, tratarla con sabiduría y suplicar por ella."
+        }
+      ]
+    }
+  }
+}

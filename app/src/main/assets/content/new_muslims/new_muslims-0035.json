@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "new_muslims-0035",
+  "windowId": "new_muslims",
+  "number": 35,
+  "status": "published",
+  "titles": {
+    "ar": "النبي محمد ﷺ: سيرته باختصار للمبتدئ",
+    "es": "El Profeta Muhammad ﷺ: su biografía en resumen para el principiante"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "محمد ﷺ ولد في مكة يتيماً، وبعثه الله بالتوحيد فدعا قريشاً ثلاث عشرة سنة وصبر على الأذى، ثم هاجر إلى المدينة فأسس دولة الإسلام بالمسجد والأخوة والعدل، وختم الله به النبوة وأنزل عليه القرآن الكامل."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Muhammad ﷺ nació huérfano en Meca, Alá lo envió con el tawhid: llamó a Quraysh durante trece años y tuvo paciencia ante el daño, luego emigró a Medina y fundó el estado del islam con la mezquita, la hermandad y la justicia, y Alá concluyó con él la profecía e hizo descender sobre él el Corán completo."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "ولد محمد ﷺ في مكة عام الفيل يتيماً مات أبوه قبل ولادته ثم ماتت أمه وهو صغير، فكفله جده ثم عمه أبو طالب. نشأ صادقاً أميناً حتى لقبته قريش بالصادق الأمين لأمانته وصدقه. قال تعالى: لقد كان لكم في رسول الله أسوة حسنة لمن كان يرجو الله واليوم الآخر وذكر الله كثيراً. فالمسلم الجديد يقتدي بالنبي ﷺ أسوة حسنة في أخلاقه وعبادته ودعوته. قال النبي ﷺ: إنما بعثت لأتمم مكارم الأخلاق. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَانَ لَكُمْ فِى رَسُولِ ٱللَّهِ أُسْوَةٌ حَسَنَةٌۭ لِّمَن كَانَ يَرْجُوا۟ ٱللَّهَ وَٱلْيَوْمَ ٱلْءَاخِرَ وَذَكَرَ ٱللَّهَ كَثِيرًۭا",
+          "ref": "الأحزاب: 21"
+        },
+        {
+          "t": "h2",
+          "x": "البعثة والدعوة المكية والهجرة"
+        },
+        {
+          "t": "p",
+          "x": "بعث الله محمداً ﷺ بالوحي وهو في الأربعين من عمره في غار حراء، فدعا قريشاً إلى توحيد الله وترك عبادة الأصنام ثلاث عشرة سنة في مكة. قال تعالى: اقرأ باسم ربك الذي خلق خلق الإنسان من علق اقرأ وربك الأكرم الذي علم بالقلم علم الإنسان ما لم يعلم. فالمسلم الجديد يعلم أن أول وحي نزل على نبيه ﷺ أمره بالقراءة والتعلم. قال النبي ﷺ: قولوا لا إله إلا الله تفلحوا. فالمسلم الجديد يدعو غيره بكلمة التوحيد كما دعا النبي ﷺ قريشاً. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
+          "ref": "العلق: 1"
+        },
+        {
+          "t": "h2",
+          "x": "وفاة النبي ﷺ وختم النبوة"
+        },
+        {
+          "t": "p",
+          "x": "توفي النبي ﷺ في المدينة بعد أن أكمل الله به الدين وختم به النبوة وأنزل عليه القرآن الكامل. قال تعالى: اليوم أكملت لكم دينكم وأتممت عليكم نعمتي ورضيت لكم الإسلام ديناً. فالمسلم الجديد يتبع الدين الكامل الذي أكمله الله على يد نبيه ﷺ. قال النبي ﷺ: تركت فيكم ما لن تضلوا بعده كتاب الله وسنتي. فالمسلم الجديد يتمسك بالكتاب والسنة بعد وفاة نبيه ﷺ فلا يضل أبداً. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "حُرِّمَتْ عَلَيْكُمُ ٱلْمَيْتَةُ وَٱلدَّمُ وَلَحْمُ ٱلْخِنزِيرِ وَمَآ أُهِلَّ لِغَيْرِ ٱللَّهِ بِهِۦ وَٱلْمُنْخَنِقَةُ وَٱلْمَوْقُوذَةُ وَٱلْمُتَرَدِّيَةُ وَٱلنَّطِيحَةُ وَمَآ أَكَلَ ٱلسَّبُعُ إِلَّا مَا ذَكَّيْتُمْ وَمَا ذُبِحَ عَلَى ٱلنُّصُبِ وَأَن تَسْتَقْسِمُوا۟ بِٱلْأَزْلَٰمِ ۚ ذَٰلِكُمْ فِسْقٌ ۗ ٱلْيَوْمَ يَئِسَ ٱلَّذِينَ كَفَرُوا۟ مِن دِينِكُمْ فَلَا تَخْشَوْهُمْ وَٱخْشَوْنِ ۚ ٱلْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِى وَرَضِيتُ لَكُمُ ٱلْإِسْلَٰمَ دِينًۭا ۚ فَمَنِ ٱضْطُرَّ فِى مَخْمَصَةٍ غَيْرَ مُتَجَانِفٍۢ لِّإِثْمٍۢ ۙ فَإِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌۭ",
+          "ref": "المائـدة: 3"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Muhammad ﷺ nació en Meca en el año del elefante, huérfano: murió su padre antes de su nacimiento, luego murió su madre siendo pequeño, y lo cuidó su abuelo y luego su tío Abu Talib. Creció veraz y honrado, hasta que Quraysh lo llamó el Veraz y el Honrado por su honradez y su veracidad. Dijo Alá: ciertamente tenéis en el Mensajero de Alá un buen ejemplo, para quien espera a Alá y el Último Día y recuerda mucho a Alá. El musulmán nuevo sigue al Profeta ﷺ como buen ejemplo en su carácter, su adoración y su llamada. Dijo el Profeta ﷺ: ciertamente fui enviado para perfeccionar las nobles cualidades del carácter. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "VERDADERAMENTE, en el Enviado de Dios tenéis un buen ejemplo para todo aquel que tiene puesta su esperanza [con anhelo y temor] en Dios y en el Último Día, y que recuerda mucho a Dios.",
+          "ref": "Corán 33:21"
+        },
+        {
+          "t": "h2",
+          "x": "El envío, la llamada en Meca y la emigración"
+        },
+        {
+          "t": "p",
+          "x": "Alá envió a Muhammad ﷺ con la revelación cuando tenía cuarenta años en la cueva de Hira, y llamó a Quraysh al tawhid de Alá y a dejar de adorar ídolos durante trece años en Meca. Dijo Alá: recita en el nombre de tu Señor, quien creó; creó al ser humano de un coágulo; recita, y tu Señor es el Más Generoso, quien enseñó con la pluma, enseñó al ser humano lo que no sabía. El musulmán nuevo sabe que la primera revelación que descendió sobre su Profeta ﷺ le ordenó recitar y aprender. Dijo el Profeta ﷺ: decid no hay dios sino Alá y prosperaréis. El musulmán nuevo llama a otro con la palabra del tawhid como llamó el Profeta ﷺ a Quraysh. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "¡LEE en el nombre de tu Sustentador, que ha creado –",
+          "ref": "Corán 96:1"
+        },
+        {
+          "t": "h2",
+          "x": "Muerte del Profeta ﷺ y sello de la profecía"
+        },
+        {
+          "t": "p",
+          "x": "Murió el Profeta ﷺ en Medina tras completar Alá con él la religión, concluir con él la profecía e hacer descender sobre él el Corán completo. Dijo Alá: hoy os he completado vuestra religión, completé sobre vosotros mi favor y os acepté el islam como religión. El musulmán nuevo sigue la religión completa que Alá completó por mano de su Profeta ﷺ. Dijo el Profeta ﷺ: os dejé lo que no os extraviaréis tras ello: el Libro de Alá y mi Sunna. El musulmán nuevo se aferra al Libro y la Sunna tras la muerte de su Profeta ﷺ, y nunca se extraviará. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "OS ESTÁ prohibido todo animal hallado muerto, la sangre, la carne de cerdo y aquello sobre lo que se ha invocado un nombre distinto del de Dios, y el animal muerto por asfixia, o apaleado, o de una caída, o de una cornada o devorado por una fiera, salvo si estando aún vivo lo sacrificáis [vosotros]; y [os está prohibido] todo aquello que haya sido sacrificado en altares idólatras.Y [os está prohibido] que intentéis saber por medio de la adivinación lo que el futuro os depara: esto es una abominación.Hoy quienes se empeñan en negar la verdad han perdido toda esperanza de [que abandonéis] vuestra religión: ¡no les temáis, pues, a ellos, sino temedme a Mí!Hoy he perfeccionado para vosotros vuestra ley religiosa y os he otorgado la medida completa de Mis bendiciones, y he dispuesto que el autosometimiento a Mí sea vuestra religión.Pero quien se vea empujado [a usar lo prohibido] por necesidad extrema y no con ánimo de transgredir --ciertamente, Dios es indulgente, dispensador de gracia.",
+          "ref": "Corán 5:3"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "محمد ﷺ ولد يتيماً في مكة فبعثه الله بالتوحيد، فدعا قريشاً ثلاث عشرة سنة وصبر على الأذى، ثم هاجر فأسس في المدينة دولة الإسلام بالمسجد والأخوة والعدل، وختم الله به النبوة وأنزل عليه القرآن الكامل."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Muhammad ﷺ nació huérfano en Meca, y Alá lo envió con el tawhid: llamó a Quraysh durante trece años y tuvo paciencia ante el daño, luego emigró y fundó en Medina el estado del islam con la mezquita, la hermandad y la justicia, y Alá concluyó con él la profecía e hizo descender sobre él el Corán completo."
+        }
+      ]
+    }
+  }
+}

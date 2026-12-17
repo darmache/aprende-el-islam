@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "new_muslims-0068",
+  "windowId": "new_muslims",
+  "number": 68,
+  "status": "published",
+  "titles": {
+    "ar": "الأعياد الإسلامية: الفطر والأضحى وكيف تقضى؟",
+    "es": "Las fiestas islámicas: el fin del ayuno y el sacrificio y cómo se pasan"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "عيد الفطر بعد رمضان يصلى ركعتين ويزكى بزكاة الفطر ويفرح المسلم بطاعة ربه، وعيد الأضحى في ذي الحجة يصلى ركعتين ويذبح الأضحية ويشارك الفرح مع الأهل والفقراء، وكلاهما فرح مشروع بالطاعة لا بالمعاصي واللهو المحرم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La fiesta del fin del ayuno tras Ramadán se ora dos unidades, se da el zakat del fin del ayuno y el musulmán se alegra con la obediencia a su Señor; y la fiesta del sacrificio en dhu al-hiyya se ora dos unidades, se degüella el sacrificio y se comparte la alegría con la familia y los pobres, y ambas son alegría lícita con obediencia, no con pecados ni diversión ilícita."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال النبي ﷺ: إن الله أبدلكم بعيدين خيراً منهما: عيد الفطر وعيد الأضحى. فالمسلم الجديد يحتفل بعيدي الإسلام المشروعين بدلاً من أعياد الجاهلية المحرمة. قال تعالى: قل بفضل الله وبرحمته فبذلك فليفرحوا هو خير مما يجمعون. فالمسلم الجديد يفرح بفضل الله ورحمته عليه بإتمام صيام رمضان وحجه في عيديه. قال النبي ﷺ: من صلى العيدين في جماعة كان له كأجر حجة كاملة. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ بِفَضْلِ ٱللَّهِ وَبِرَحْمَتِهِۦ فَبِذَٰلِكَ فَلْيَفْرَحُوا۟ هُوَ خَيْرٌۭ مِّمَّا يَجْمَعُونَ",
+          "ref": "يونس: 58"
+        },
+        {
+          "t": "h2",
+          "x": "صلاة عيد الفطر وزكاة الفطر"
+        },
+        {
+          "t": "p",
+          "x": "صلاة عيد الفطر: يصلي المسلم ركعتين بلا أذان ولا إقامة، يكبر في الأولى سبعاً وفي الثانية خمساً على المشهور، ويقرأ الفاتحة وسورة، ثم يخطب الإمام بعد الصلاة. ويخرج زكاة الفطر قبل الصلاة صاعاً من غالب طعام البلد عن نفسه ومن تلزمه نفقته. قال النبي ﷺ: فرض رسول الله ﷺ زكاة الفطر صاعاً من تمر أو صاعاً من شعير على العبد والحر والذكر والأنثى والصغير والكبير من المسلمين. فالمسلم الجديد يخرج زكاة الفطر عن نفسه وأهله قبل صلاة العيد. قال تعالى: قد أفلح من تزكى وذكر اسم ربه فصلى. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "قَدْ أَفْلَحَ مَن تَزَكَّىٰ",
+          "ref": "الأعلى: 14"
+        },
+        {
+          "t": "h2",
+          "x": "صلاة عيد الأضحى والأضحية والتكبير"
+        },
+        {
+          "t": "p",
+          "x": "صلاة عيد الأضحى: يصلي المسلم ركعتين كعيد الفطر، ويذبح أضحيته بعد الصلاة من بهيمة الأنعام بسم الله، ويأكل منها ويطعم الفقراء والأقارب والجيران. قال النبي ﷺ: من ذبح أضحيته بسم الله كان له بكل قطرة من دمها حسنة عند الله. فالمسلم الجديد يذبح أضحيته بسم الله فينال الحسنات عند ربه. قال تعالى: لن ينال الله لحومها ولا دماؤها ولكن يناله التقوى منكم. فالمسلم الجديد يقرب أضحيته لله بتقواه وإخلاصه لا بلحومها ودمائها. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلْبُدْنَ جَعَلْنَٰهَا لَكُم مِّن شَعَٰٓئِرِ ٱللَّهِ لَكُمْ فِيهَا خَيْرٌۭ ۖ فَٱذْكُرُوا۟ ٱسْمَ ٱللَّهِ عَلَيْهَا صَوَآفَّ ۖ فَإِذَا وَجَبَتْ جُنُوبُهَا فَكُلُوا۟ مِنْهَا وَأَطْعِمُوا۟ ٱلْقَانِعَ وَٱلْمُعْتَرَّ ۚ كَذَٰلِكَ سَخَّرْنَٰهَا لَكُمْ لَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "الحج: 36"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo el Profeta ﷺ: ciertamente Alá os sustituyó dos fiestas mejores que ellas: la fiesta del fin del ayuno y la fiesta del sacrificio. El musulmán nuevo celebra las dos fiestas lícitas del islam en lugar de las fiestas ilícitas de la ignorancia. Dijo Alá: di: con el favor de Alá y su misericordia, con eso que se alegren; es mejor que lo que acumulan. El musulmán nuevo se alegra con el favor y la misericordia de Alá sobre él al completar el ayuno de Ramadán y su Hayy en sus dos fiestas. Dijo el Profeta ﷺ: quien ora las dos fiestas en congregación tendrá como recompensa de un Hayy completo. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Di: “¡Que se alegren por [este] favor de Dios y por Su misericordia: esto es mejor que todas [las riquezas] que puedan acumular!”",
+          "ref": "Corán 10:58"
+        },
+        {
+          "t": "h2",
+          "x": "Oración de la fiesta del fin del ayuno y zakat del fin del ayuno"
+        },
+        {
+          "t": "p",
+          "x": "La oración de la fiesta del fin del ayuno: el musulmán ora dos unidades sin llamada ni anuncio, glorifica en la primera siete veces y en la segunda cinco según lo más conocido, y recita la Fatiha y una sura, luego el imán pronuncia el sermón tras la oración. Y saca el zakat del fin del ayuno antes de la oración, un sa de medida del alimento habitual del país por sí y por quien debe mantener. Dijo el Profeta ﷺ: el Mensajero de Alá ﷺ prescribió el zakat del fin del ayuno, un sa de dátiles o un sa de cebada, sobre el siervo y el libre, el varón y la mujer, el pequeño y el grande de los musulmanes. El musulmán nuevo saca el zakat del fin del ayuno por sí y por su familia antes de la oración de la fiesta. Dijo Alá: ciertamente ha prosperado quien se purifica, recuerda el nombre de su Señor y ora. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, dichoso será [en la Otra Vida] quien se purifique [en esta],",
+          "ref": "Corán 87:14"
+        },
+        {
+          "t": "h2",
+          "x": "Oración de la fiesta del sacrificio, el sacrificio y la glorificación"
+        },
+        {
+          "t": "p",
+          "x": "La oración de la fiesta del sacrificio: el musulmán ora dos unidades como la fiesta del fin del ayuno, y degüella su sacrificio tras la oración del ganado en nombre de Alá, come de él y alimenta a pobres, parientes y vecinos. Dijo el Profeta ﷺ: quien degüella su sacrificio en nombre de Alá tendrá por cada gota de su sangre una buena obra junto a Alá. El musulmán nuevo degüella su sacrificio en nombre de Alá, y obtiene buenas obras junto a su Señor. Dijo Alá: no alcanzan a Alá sus carnes ni su sangre, sino que le alcanza la temerosidad de vosotros. El musulmán nuevo acerca su sacrificio a Alá con su temerosidad y su sinceridad, no con sus carnes y su sangre. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Y en cuanto al sacrificio de ganado, os lo hemos ordenado como uno de los símbolos consagrados por Dios, en los que hay [gran] bien para vosotros. Así pues, mencionad el nombre de Dios sobre ellos cuando estén alineados [para el sacrificio]; y una vez que hayan caído al suelo sin vida, comed de su carne, y alimentad al pobre que se contenta con lo que tiene [y no pide], y también al que se ve forzado a pedir. Para este fin, los hemos sometido a vuestras necesidades; para que esto os mueva a ser agradecidos.",
+          "ref": "Corán 22:36"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "عيد الفطر بعد رمضان بصلاة ركعتين وزكاة فطر قبلها، وعيد الأضحى بصلاة ركعتين وأضحية بسم الله وتكبير وذكر في أيام التشريق، وكلاهما فرح مشروع بالطاعة والفرح الحلال بلا معاصٍ ولا لهو محرم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La fiesta del fin del ayuno tras Ramadán es con oración de dos unidades y zakat del fin del ayuno antes de ella, y la fiesta del sacrificio es con oración de dos unidades, sacrificio en nombre de Alá, glorificación y recuerdo en los días del Tashriq; ambas son alegría lícita con obediencia y alegría lícita, sin pecados ni diversión ilícita."
+        }
+      ]
+    }
+  }
+}

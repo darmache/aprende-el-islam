@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "new_muslims-0114",
+  "windowId": "new_muslims",
+  "number": 114,
+  "status": "published",
+  "titles": {
+    "ar": "أخطاء السنة الأولى وكيف تتجنبها؟",
+    "es": "Errores del primer año y cómo evitarlos"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أخطاء السنة الأولى عند المسلم الجديد: الغلو في العبادة ثم الفتور، وترك الرفقة الصالحة، والاطلاع على الخلافات قبل الأساسيات، والحزن على الذنوب حتى القنوط، وعلاجها بالتدرج والرفقة الصالحة وتعلم الأساسيات والتوبة بلا يأس."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Errores del primer año del musulmán nuevo: exagerar en la adoración y luego enfriarse, dejar la buena compañía, ocuparse en las discrepancias antes que en los fundamentos, y entristecerse por los pecados hasta desesperar; y su tratamiento es la gradualidad, la buena compañía, aprender los fundamentos y el arrepentimiento sin desesperación."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "من أخطاء السنة الأولى: الغلو في العبادة بصيام كل يوم وقيام كل ليلة ثم الفتور والترك، فيعالجه المسلم الجديد بالتدرج والاعتدال. قال النبي ﷺ: إن هذا الدين يسر ولن يشاد الدين أحد إلا غلبه. فالمسلم الجديد يأخذ دينه بيسر وتدرج بلا غلو ولا تشديد على نفسه. قال تعالى: يريد الله بكم اليسر ولا يريد بكم العسر. فالمسلم الجديد يطلب اليسر في عبادته بلا مشقة زائدة عن طاقته. قال النبي ﷺ: خير الأعمال أدومها وإن قل. فالمسلم الجديد يداوم على عمل صالح يسير بلا انقطاع خير له من غلو ينقطع. قال تعالى: لا يكلف الله نفساً إلا وسعها. فالمسلم الجديد يعلم أن ربه لا يكلفه فوق وسعه في عبادته وطاعته. قال النبي ﷺ: من غلا في دينه غلا الدين عليه فتركه. فالمسلم الجديد يتجنب الغلو فيداوم على دينه اليسير بلا فتور."
+        },
+        {
+          "t": "q",
+          "x": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًۭى لِّلنَّاسِ وَبَيِّنَٰتٍۢ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "البقرة: 185"
+        },
+        {
+          "t": "h2",
+          "x": "صحبة السوء والخلافات قبل الأساسيات"
+        },
+        {
+          "t": "p",
+          "x": "من أخطاء السنة الأولى: صحبة السوء الذين يجرون إلى الحرام، والانشغال بالخلافات الفقهية قبل إتقان الصلاة والأذكار والتوحيد، فيعالجهما المسلم الجديد بصحبة الصالحين وتعلم الأساسيات أولاً. قال النبي ﷺ: المرء على دين خليله فلينظر أحدكم من يخالل. فالمسلم الجديد ينظر من يصاحب في سنة أولى إسلامه حذاراً من صحبة السوء. قال تعالى: واصبر نفسك مع الذين يدعون ربهم بالغداة والعشي يريدون وجهه. فالمسلم الجديد يصبر نفسه مع الصالحين بدلاً من صحبة السوء في سنته الأولى. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "وَٱصْبِرْ نَفْسَكَ مَعَ ٱلَّذِينَ يَدْعُونَ رَبَّهُم بِٱلْغَدَوٰةِ وَٱلْعَشِىِّ يُرِيدُونَ وَجْهَهُۥ ۖ وَلَا تَعْدُ عَيْنَاكَ عَنْهُمْ تُرِيدُ زِينَةَ ٱلْحَيَوٰةِ ٱلدُّنْيَا ۖ وَلَا تُطِعْ مَنْ أَغْفَلْنَا قَلْبَهُۥ عَن ذِكْرِنَا وَٱتَّبَعَ هَوَىٰهُ وَكَانَ أَمْرُهُۥ فُرُطًۭا",
+          "ref": "الكهف: 28"
+        },
+        {
+          "t": "h2",
+          "x": "القنوط من الذنوب وعلاج التوبة بلا يأس"
+        },
+        {
+          "t": "p",
+          "x": "من أخطاء السنة الأولى: القنوط من رحمة الله بعد الذنوب المتكررة حتى ترك الطاعة، فيعالجه المسلم الجديد بالتوبة الفورية والاستغفار الدائم وعدم اليأس أبداً. قال تعالى: قل يا عبادي الذين أسرفوا على أنفسهم لا تقنطوا من رحمة الله إن الله يغفر الذنوب جميعاً. فالمسلم الجديد مهما أسرف على نفسه في سنته الأولى لا يقنط أبداً من رحمة ربه. قال النبي ﷺ: لو لم تذنبوا لذهب الله بكم وجاء بقوم يذنبون فيستغفرون فيغفر لهم. فالمسلم الجديد المذنب المستغفر ينال مغفرة ربه بلا يأس. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Entre los errores del primer año: exagerar en la adoración ayunando cada día y orando cada noche, luego enfriarse y dejarla; el musulmán nuevo lo trata con gradualidad y moderación. Dijo el Profeta ﷺ: ciertamente esta religión es facilidad, y nadie se endurecerá en la religión sin que le venza. El musulmán nuevo toma su religión con facilidad y gradualidad, sin exageración ni endurecimiento contra sí mismo. Dijo Alá: Alá quiere para vosotros la facilidad y no quiere para vosotros la dificultad. El musulmán nuevo busca la facilidad en su adoración, sin una dificultad mayor que su capacidad. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "El mes de Ramadán, en el que se hizo descender [por vez primera] el Qur’an como guía para la humanidad y una prueba evidente de esa guía, y el criterio por el que discernir lo verdadero de lo falso. Así pues, quien de vosotros presencie la llegada de este mes, deberá ayunarlo todo; pero el que esté enfermo o de viaje, [ayunará igual] número de otros días. Dios quiere para vosotros la facilidad y no quiere la dificultad; pero [quiere] que completéis el número [requerido de días] y que ensalcéis a Dios por haberos guiado rectamente, y que [Le] deis gracias.",
+          "ref": "Corán 2:185"
+        },
+        {
+          "t": "h2",
+          "x": "La mala compañía y las discrepancias antes que los fundamentos"
+        },
+        {
+          "t": "p",
+          "x": "Entre los errores del primer año: la mala compañía que arrastra a lo ilícito, y ocuparse en las discrepancias jurídicas antes de dominar la oración, los recuerdos y el tawhid; el musulmán nuevo los trata con la compañía de rectos y aprender primero los fundamentos. Dijo el Profeta ﷺ: la persona está en la religión de su amigo íntimo; que mire uno de vosotros a quién toma como amigo íntimo. El musulmán nuevo mira a quién acompaña en el primer año de su islam, precaviéndose de la mala compañía. Dijo Alá: y ten paciencia con tu alma con quienes invocan a su Señor por la mañana y por la tarde queriendo su rostro. El musulmán nuevo tiene paciencia con su alma con los rectos, en lugar de la mala compañía, en su primer año. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Y manténte con paciencia al lado de aquellos que invocan a su Sustentador mañana y tarde, buscando Su faz, y no permitas que tus ojos pasen sobre ellos en busca de las galas de este mundo; y no prestes atención a aquel cuyo corazón hemos hecho negligente de Nuestro recuerdo porque ha seguido siempre sus deseos [únicamente], abandonando todo cuanto es bueno y verdadero.",
+          "ref": "Corán 18:28"
+        },
+        {
+          "t": "h2",
+          "x": "Desesperar de los pecados y tratar el arrepentimiento sin desesperación"
+        },
+        {
+          "t": "p",
+          "x": "Entre los errores del primer año: desesperar de la misericordia de Alá tras los pecados repetidos, hasta dejar la obediencia; el musulmán nuevo lo trata con el arrepentimiento inmediato, pedir perdón siempre y no desesperar jamás. Dijo Alá: di, oh siervos míos que habéis excedido contra vosotros mismos, no desesperéis de la misericordia de Alá; ciertamente Alá perdona todos los pecados. El musulmán nuevo, por mucho que haya excedido contra sí mismo en su primer año, no desespera jamás de la misericordia de su Señor. Dijo el Profeta ﷺ: si no pecarais, Alá os haría ir y traería a un pueblo que peca y pide perdón, y les perdonaría. Al musulmán nuevo pecador que pide perdón, le corresponde el perdón de su Señor, sin desesperación. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتجنب المسلم الجديد أخطاء السنة الأولى: الغلو ثم الفتور، وصحبة السوء، والانشغال بالخلافات قبل الأساسيات، والقنوط بعد الذنوب، ويعالجها بالتدرج واليسير الدائم وصحبة الصالحين وتعلم الفرائض والتوبة بلا يأس أبداً."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El musulmán nuevo evita los errores del primer año: la exageración y luego el enfriamiento, la mala compañía, ocuparse en las discrepancias antes que en los fundamentos, y desesperar tras los pecados; y los trata con gradualidad, lo fácil y continuo, la compañía de rectos, aprender las obligaciones y arrepentirse sin desesperar jamás."
+        }
+      ]
+    }
+  }
+}

@@ -1,6 +1,1087 @@
 {
   "schemaVersion": 1,
   "windowId": "new_muslims",
-  "count": 0,
-  "lessons": []
+  "count": 120,
+  "lessons": [
+    {
+      "id": "new_muslims-0001",
+      "number": 1,
+      "status": "published",
+      "titles": {
+        "ar": "مرحباً بك في الإسلام: ماذا بعد الشهادة؟",
+        "es": "Bienvenido al islam: ¿qué tras el testimonio?"
+      }
+    },
+    {
+      "id": "new_muslims-0002",
+      "number": 2,
+      "status": "published",
+      "titles": {
+        "ar": "معنى الإيمان والإسلام والإحسان",
+        "es": "Significado de la fe, la sumisión y la benevolencia"
+      }
+    },
+    {
+      "id": "new_muslims-0003",
+      "number": 3,
+      "status": "published",
+      "titles": {
+        "ar": "أركان الإسلام الخمسة للمسلم الجديد",
+        "es": "Los cinco pilares del islam para el musulmán nuevo"
+      }
+    },
+    {
+      "id": "new_muslims-0004",
+      "number": 4,
+      "status": "published",
+      "titles": {
+        "ar": "أركان الإيمان الستة ببساطة",
+        "es": "Los seis pilares de la fe con sencillez"
+      }
+    },
+    {
+      "id": "new_muslims-0005",
+      "number": 5,
+      "status": "published",
+      "titles": {
+        "ar": "كيف نطقت الشهادتين وماذا يترتب عليها؟",
+        "es": "¿Cómo pronunciaste los dos testimonios y qué se sigue de ello?"
+      }
+    },
+    {
+      "id": "new_muslims-0006",
+      "number": 6,
+      "status": "published",
+      "titles": {
+        "ar": "أول يوم في الإسلام: خطوات عملية",
+        "es": "Primer día en el islam: pasos prácticos"
+      }
+    },
+    {
+      "id": "new_muslims-0007",
+      "number": 7,
+      "status": "published",
+      "titles": {
+        "ar": "الفرح بالإسلام ونعمة الهداية",
+        "es": "Alegría por el islam y el favor de la guía"
+      }
+    },
+    {
+      "id": "new_muslims-0008",
+      "number": 8,
+      "status": "published",
+      "titles": {
+        "ar": "شكر الله على نعمة الإسلام",
+        "es": "Agradecer a Alá el favor del islam"
+      }
+    },
+    {
+      "id": "new_muslims-0009",
+      "number": 9,
+      "status": "published",
+      "titles": {
+        "ar": "الإسلام دين الفطرة واليسر",
+        "es": "El islam es religión de la naturaleza innata y la facilidad"
+      }
+    },
+    {
+      "id": "new_muslims-0010",
+      "number": 10,
+      "status": "published",
+      "titles": {
+        "ar": "أسئلة يطرحها المسلم الجديد في أول الأمر",
+        "es": "Preguntas que plantea el musulmán nuevo al principio"
+      }
+    },
+    {
+      "id": "new_muslims-0011",
+      "number": 11,
+      "status": "published",
+      "titles": {
+        "ar": "الوضوء خطوة بخطوة للمسلم الجديد",
+        "es": "La ablución paso a paso para el musulmán nuevo"
+      }
+    },
+    {
+      "id": "new_muslims-0012",
+      "number": 12,
+      "status": "published",
+      "titles": {
+        "ar": "المحافظة على الوضوء ونواقضه",
+        "es": "Mantener la ablución y sus anuladores"
+      }
+    },
+    {
+      "id": "new_muslims-0013",
+      "number": 13,
+      "status": "published",
+      "titles": {
+        "ar": "الغسل والتيمم متى وكيف؟",
+        "es": "El baño y el tayammum: ¿cuándo y cómo?"
+      }
+    },
+    {
+      "id": "new_muslims-0014",
+      "number": 14,
+      "status": "published",
+      "titles": {
+        "ar": "لباس الصلاة وستر العورة للمبتدئ",
+        "es": "La ropa de la oración y cubrir la desnudez para el principiante"
+      }
+    },
+    {
+      "id": "new_muslims-0015",
+      "number": 15,
+      "status": "published",
+      "titles": {
+        "ar": "أوقات الصلوات الخمس للمبتدئ",
+        "es": "Los tiempos de las cinco oraciones para el principiante"
+      }
+    },
+    {
+      "id": "new_muslims-0016",
+      "number": 16,
+      "status": "published",
+      "titles": {
+        "ar": "تعلم الصلاة: التكبيرة والفاتحة",
+        "es": "Aprender la oración: la glorificación y la Fatiha"
+      }
+    },
+    {
+      "id": "new_muslims-0017",
+      "number": 17,
+      "status": "published",
+      "titles": {
+        "ar": "الركوع والسجود خطوة بخطوة",
+        "es": "La inclinación y la postración paso a paso"
+      }
+    },
+    {
+      "id": "new_muslims-0018",
+      "number": 18,
+      "status": "published",
+      "titles": {
+        "ar": "التشهد والتسليم وإتمام الصلاة",
+        "es": "El testimonio, el saludo final y completar la oración"
+      }
+    },
+    {
+      "id": "new_muslims-0019",
+      "number": 19,
+      "status": "published",
+      "titles": {
+        "ar": "الصلوات الخمس في جدول يومي للمبتدئ",
+        "es": "Las cinco oraciones en un horario diario para el principiante"
+      }
+    },
+    {
+      "id": "new_muslims-0020",
+      "number": 20,
+      "status": "published",
+      "titles": {
+        "ar": "أخطاء المبتدئ في الصلاة وتصحيحها",
+        "es": "Errores del principiante en la oración y su corrección"
+      }
+    },
+    {
+      "id": "new_muslims-0021",
+      "number": 21,
+      "status": "published",
+      "titles": {
+        "ar": "الأذكار اليومية للمسلم الجديد",
+        "es": "Los recuerdos diarios del musulmán nuevo"
+      }
+    },
+    {
+      "id": "new_muslims-0022",
+      "number": 22,
+      "status": "published",
+      "titles": {
+        "ar": "أذكار الصباح والمساء: حرز المسلم الجديد",
+        "es": "Recuerdos de la mañana y la tarde: protección del musulmán nuevo"
+      }
+    },
+    {
+      "id": "new_muslims-0023",
+      "number": 23,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء المسلم الجديد: كيف يدعو ربه؟",
+        "es": "La súplica del musulmán nuevo: ¿cómo suplica a su Señor?"
+      }
+    },
+    {
+      "id": "new_muslims-0024",
+      "number": 24,
+      "status": "published",
+      "titles": {
+        "ar": "قراءة القرآن للمبتدئ وتلاوة قصيرة يومية",
+        "es": "Leer el Corán para el principiante y recitación corta diaria"
+      }
+    },
+    {
+      "id": "new_muslims-0025",
+      "number": 25,
+      "status": "published",
+      "titles": {
+        "ar": "الصدقة ومساعدة الآخرين بعد الإسلام",
+        "es": "La limosna y ayudar a otros tras el islam"
+      }
+    },
+    {
+      "id": "new_muslims-0026",
+      "number": 26,
+      "status": "published",
+      "titles": {
+        "ar": "الصيام في رمضان للمسلم الجديد",
+        "es": "El ayuno en Ramadán para el musulmán nuevo"
+      }
+    },
+    {
+      "id": "new_muslims-0027",
+      "number": 27,
+      "status": "published",
+      "titles": {
+        "ar": "قيام الليل وصلاة الوتر ببساطة",
+        "es": "La oración nocturna y la del impar con sencillez"
+      }
+    },
+    {
+      "id": "new_muslims-0028",
+      "number": 28,
+      "status": "published",
+      "titles": {
+        "ar": "السنن الرواتب اليومية للمبتدئ",
+        "es": "Las tradiciones fijas diarias para el principiante"
+      }
+    },
+    {
+      "id": "new_muslims-0029",
+      "number": 29,
+      "status": "published",
+      "titles": {
+        "ar": "الدعاء والاستغفار والتوبة بعد الإسلام",
+        "es": "La súplica, pedir perdón y el arrepentimiento tras el islam"
+      }
+    },
+    {
+      "id": "new_muslims-0030",
+      "number": 30,
+      "status": "published",
+      "titles": {
+        "ar": "المحافظة على الصلاة ولا تتركها بسبب الخطأ",
+        "es": "Mantener la oración y no dejarla por un error"
+      }
+    },
+    {
+      "id": "new_muslims-0031",
+      "number": 31,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان بالله كما ينبغي ببساطة",
+        "es": "La fe en Alá como conviene con sencillez"
+      }
+    },
+    {
+      "id": "new_muslims-0032",
+      "number": 32,
+      "status": "published",
+      "titles": {
+        "ar": "توحيد الله للمسلم الجديد بعمق يسير",
+        "es": "El tawhid de Alá para el musulmán nuevo con profundidad sencilla"
+      }
+    },
+    {
+      "id": "new_muslims-0033",
+      "number": 33,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان بالملائكة والكتب والرسل",
+        "es": "La fe en los ángeles, los Libros y los mensajeros"
+      }
+    },
+    {
+      "id": "new_muslims-0034",
+      "number": 34,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان باليوم الآخر والقدر",
+        "es": "La fe en el Último Día y el decreto"
+      }
+    },
+    {
+      "id": "new_muslims-0035",
+      "number": 35,
+      "status": "published",
+      "titles": {
+        "ar": "النبي محمد ﷺ: سيرته باختصار للمبتدئ",
+        "es": "El Profeta Muhammad ﷺ: su biografía en resumen para el principiante"
+      }
+    },
+    {
+      "id": "new_muslims-0036",
+      "number": 36,
+      "status": "published",
+      "titles": {
+        "ar": "القرآن: كيف تقرؤه وتفهمه؟",
+        "es": "El Corán: ¿cómo leerlo y comprenderlo?"
+      }
+    },
+    {
+      "id": "new_muslims-0037",
+      "number": 37,
+      "status": "published",
+      "titles": {
+        "ar": "أسماء الله الحسنى في حياة المسلم الجديد",
+        "es": "Los nombres hermosos de Alá en la vida del musulmán nuevo"
+      }
+    },
+    {
+      "id": "new_muslims-0038",
+      "number": 38,
+      "status": "published",
+      "titles": {
+        "ar": "لماذا يوجب الإسلام عبادة الله وحده؟",
+        "es": "¿Por qué el islam obliga adorar solo a Alá?"
+      }
+    },
+    {
+      "id": "new_muslims-0039",
+      "number": 39,
+      "status": "published",
+      "titles": {
+        "ar": "العقيدة الصحيحة بلا غلو ولا تقصير",
+        "es": "La creencia correcta sin exageración ni descuido"
+      }
+    },
+    {
+      "id": "new_muslims-0040",
+      "number": 40,
+      "status": "published",
+      "titles": {
+        "ar": "شبهات أولية حول الإسلام والرد عليها",
+        "es": "Objeciones iniciales sobre el islam y su refutación"
+      }
+    },
+    {
+      "id": "new_muslims-0041",
+      "number": 41,
+      "status": "published",
+      "titles": {
+        "ar": "الحلال والحرام في الإسلام: مدخل للمبتدئ",
+        "es": "Lo lícito y lo ilícito en el islam: introducción para el principiante"
+      }
+    },
+    {
+      "id": "new_muslims-0042",
+      "number": 42,
+      "status": "published",
+      "titles": {
+        "ar": "الطعام الحلال والحرام والذبائح",
+        "es": "La comida lícita e ilícita y los sacrificios"
+      }
+    },
+    {
+      "id": "new_muslims-0043",
+      "number": 43,
+      "status": "published",
+      "titles": {
+        "ar": "الخمر والمخدرات والتدخين وحكمها",
+        "es": "El vino, las drogas y el tabaco y su norma"
+      }
+    },
+    {
+      "id": "new_muslims-0044",
+      "number": 44,
+      "status": "published",
+      "titles": {
+        "ar": "الربا والغش والكذب في المعاملات",
+        "es": "La usura, el engaño y la mentira en las transacciones"
+      }
+    },
+    {
+      "id": "new_muslims-0045",
+      "number": 45,
+      "status": "published",
+      "titles": {
+        "ar": "اللباس المحتشم للمسلم والمسلمة",
+        "es": "El vestido pudoroso del musulmán y la musulmana"
+      }
+    },
+    {
+      "id": "new_muslims-0046",
+      "number": 46,
+      "status": "published",
+      "titles": {
+        "ar": "أخلاق المسلم الجديد في البيت والسوق",
+        "es": "El carácter del musulmán nuevo en casa y en el mercado"
+      }
+    },
+    {
+      "id": "new_muslims-0047",
+      "number": 47,
+      "status": "published",
+      "titles": {
+        "ar": "بر الوالدين بعد الإسلام",
+        "es": "Honrar a los padres tras el islam"
+      }
+    },
+    {
+      "id": "new_muslims-0048",
+      "number": 48,
+      "status": "published",
+      "titles": {
+        "ar": "صلة الرحم والإحسان للجيران",
+        "es": "Unir el parentesco y hacer el bien a los vecinos"
+      }
+    },
+    {
+      "id": "new_muslims-0049",
+      "number": 49,
+      "status": "published",
+      "titles": {
+        "ar": "الصدق والأمانة وحسن الخلق في العمل",
+        "es": "La veracidad, la honradez y el buen carácter en el trabajo"
+      }
+    },
+    {
+      "id": "new_muslims-0050",
+      "number": 50,
+      "status": "published",
+      "titles": {
+        "ar": "حقوق الزوجين والأسرة بعد الإسلام",
+        "es": "Derechos de los esposos y la familia tras el islam"
+      }
+    },
+    {
+      "id": "new_muslims-0051",
+      "number": 51,
+      "status": "published",
+      "titles": {
+        "ar": "كيف تندمج في مجتمع المسلمين؟",
+        "es": "¿Cómo te integras en la sociedad de los musulmanes?"
+      }
+    },
+    {
+      "id": "new_muslims-0052",
+      "number": 52,
+      "status": "published",
+      "titles": {
+        "ar": "اختيار الصحبة الصالحة والمسجد",
+        "es": "Elegir la compañía recta y la mezquita"
+      }
+    },
+    {
+      "id": "new_muslims-0053",
+      "number": 53,
+      "status": "published",
+      "titles": {
+        "ar": "التعامل مع العائلة غير المسلمة بحب وحكمة",
+        "es": "Tratar a la familia no musulmana con amor y sabiduría"
+      }
+    },
+    {
+      "id": "new_muslims-0054",
+      "number": 54,
+      "status": "published",
+      "titles": {
+        "ar": "الإعلان بالإسلام وكيف تخبر أسرتك؟",
+        "es": "Anunciar el islam y cómo informar a tu familia"
+      }
+    },
+    {
+      "id": "new_muslims-0055",
+      "number": 55,
+      "status": "published",
+      "titles": {
+        "ar": "مواجهة ردود الفعل والضغوط بعد الإسلام",
+        "es": "Afrontar las reacciones y presiones tras el islam"
+      }
+    },
+    {
+      "id": "new_muslims-0056",
+      "number": 56,
+      "status": "published",
+      "titles": {
+        "ar": "العمل والدراسة مع الصلاة في أوقاتها",
+        "es": "El trabajo y el estudio con la oración a sus tiempos"
+      }
+    },
+    {
+      "id": "new_muslims-0057",
+      "number": 57,
+      "status": "published",
+      "titles": {
+        "ar": "الزكاة على المال: متى تجب وكيف تحسب ببساطة؟",
+        "es": "El zakat sobre el dinero: ¿cuándo es obligatorio y cómo se calcula con sencillez?"
+      }
+    },
+    {
+      "id": "new_muslims-0058",
+      "number": 58,
+      "status": "published",
+      "titles": {
+        "ar": "الحج والعمرة: طموح المسلم الجديد",
+        "es": "El Hayy y la peregrinación menor: aspiración del musulmán nuevo"
+      }
+    },
+    {
+      "id": "new_muslims-0059",
+      "number": 59,
+      "status": "published",
+      "titles": {
+        "ar": "التسمية وتغيير الاسم بعد الإسلام وحكمه",
+        "es": "La denominación y cambiar el nombre tras el islam y su norma"
+      }
+    },
+    {
+      "id": "new_muslims-0060",
+      "number": 60,
+      "status": "published",
+      "titles": {
+        "ar": "الختان والنظافة الشخصية في الإسلام",
+        "es": "La circuncisión y la higiene personal en el islam"
+      }
+    },
+    {
+      "id": "new_muslims-0061",
+      "number": 61,
+      "status": "published",
+      "titles": {
+        "ar": "لماذا يتشكك بعض الناس بعد الإسلام وكيف يعالج؟",
+        "es": "¿Por qué dudan algunas personas tras el islam y cómo se trata?"
+      }
+    },
+    {
+      "id": "new_muslims-0062",
+      "number": 62,
+      "status": "published",
+      "titles": {
+        "ar": "الوسواس في الطهارة والصلاة للمسلم الجديد",
+        "es": "La obsesión en la pureza y la oración para el musulmán nuevo"
+      }
+    },
+    {
+      "id": "new_muslims-0063",
+      "number": 63,
+      "status": "published",
+      "titles": {
+        "ar": "الخوف من الذنوب الماضية والتوبة منها",
+        "es": "Temer los pecados pasados y arrepentirse de ellos"
+      }
+    },
+    {
+      "id": "new_muslims-0064",
+      "number": 64,
+      "status": "published",
+      "titles": {
+        "ar": "الغضب والشهوات بعد الإسلام وكبحها",
+        "es": "La ira y los deseos tras el islam y cómo contenerlos"
+      }
+    },
+    {
+      "id": "new_muslims-0065",
+      "number": 65,
+      "status": "published",
+      "titles": {
+        "ar": "العادات القديمة السيئة وكيف يتركها المسلم؟",
+        "es": "Las malas costumbres antiguas y cómo las deja el musulmán"
+      }
+    },
+    {
+      "id": "new_muslims-0066",
+      "number": 66,
+      "status": "published",
+      "titles": {
+        "ar": "الأصدقاء القدامى والعلاقات المحرمة",
+        "es": "Los amigos antiguos y las relaciones ilícitas"
+      }
+    },
+    {
+      "id": "new_muslims-0067",
+      "number": 67,
+      "status": "published",
+      "titles": {
+        "ar": "الموسيقى والترفيه والاحتفالات في حياة المسلم",
+        "es": "La música, el entretenimiento y las celebraciones en la vida del musulmán"
+      }
+    },
+    {
+      "id": "new_muslims-0068",
+      "number": 68,
+      "status": "published",
+      "titles": {
+        "ar": "الأعياد الإسلامية: الفطر والأضحى وكيف تقضى؟",
+        "es": "Las fiestas islámicas: el fin del ayuno y el sacrificio y cómo se pasan"
+      }
+    },
+    {
+      "id": "new_muslims-0069",
+      "number": 69,
+      "status": "published",
+      "titles": {
+        "ar": "العيد وزيارة الأقارب وإدخال السرور",
+        "es": "La fiesta, visitar parientes y hacer entrar alegría"
+      }
+    },
+    {
+      "id": "new_muslims-0070",
+      "number": 70,
+      "status": "published",
+      "titles": {
+        "ar": "رمضان الأول لك: خطة عملية",
+        "es": "Tu primer Ramadán: plan práctico"
+      }
+    },
+    {
+      "id": "new_muslims-0071",
+      "number": 71,
+      "status": "published",
+      "titles": {
+        "ar": "خطة تعلم الإسلام في أول سنة",
+        "es": "Plan para aprender el islam en el primer año"
+      }
+    },
+    {
+      "id": "new_muslims-0072",
+      "number": 72,
+      "status": "published",
+      "titles": {
+        "ar": "حفظ قصار السور للصلاة",
+        "es": "Memorizar las suras cortas para la oración"
+      }
+    },
+    {
+      "id": "new_muslims-0073",
+      "number": 73,
+      "status": "published",
+      "titles": {
+        "ar": "تعلم العربية للقرآن والصلاة بيسر",
+        "es": "Aprender el árabe para el Corán y la oración con facilidad"
+      }
+    },
+    {
+      "id": "new_muslims-0074",
+      "number": 74,
+      "status": "published",
+      "titles": {
+        "ar": "حضور دروس المسجد وحلقات الذكر",
+        "es": "Asistir a lecciones de la mezquita y círculos de recuerdo"
+      }
+    },
+    {
+      "id": "new_muslims-0075",
+      "number": 75,
+      "status": "published",
+      "titles": {
+        "ar": "قراءة سيرة النبي ﷺ للمبتدئ",
+        "es": "Leer la biografía del Profeta ﷺ para el principiante"
+      }
+    },
+    {
+      "id": "new_muslims-0076",
+      "number": 76,
+      "status": "published",
+      "titles": {
+        "ar": "قراءة قصص الأنبياء للتقوية والثبات",
+        "es": "Leer las historias de los profetas para fortalecerse y afirmarse"
+      }
+    },
+    {
+      "id": "new_muslims-0077",
+      "number": 77,
+      "status": "published",
+      "titles": {
+        "ar": "الأسئلة الشرعية: اسأل أهل العلم",
+        "es": "Preguntas legales: pregunta a la gente de ciencia"
+      }
+    },
+    {
+      "id": "new_muslims-0078",
+      "number": 78,
+      "status": "published",
+      "titles": {
+        "ar": "تجنب الفتاوى العشوائية والإنترنت المضللة",
+        "es": "Evitar fatwas improvisadas e internet engañoso"
+      }
+    },
+    {
+      "id": "new_muslims-0079",
+      "number": 79,
+      "status": "published",
+      "titles": {
+        "ar": "التدرج في الدين ولا تستعجل الكمال",
+        "es": "Gradualidad en la religión y no apresurar la perfección"
+      }
+    },
+    {
+      "id": "new_muslims-0080",
+      "number": 80,
+      "status": "published",
+      "titles": {
+        "ar": "التوازن بين التعلم والعمل والعبادة",
+        "es": "El equilibrio entre aprender, trabajar y adorar"
+      }
+    },
+    {
+      "id": "new_muslims-0081",
+      "number": 81,
+      "status": "published",
+      "titles": {
+        "ar": "التوبة النصوح بعد الإسلام",
+        "es": "El arrepentimiento sincero tras el islam"
+      }
+    },
+    {
+      "id": "new_muslims-0082",
+      "number": 82,
+      "status": "published",
+      "titles": {
+        "ar": "شكر النعمة والزيادة بالإيمان",
+        "es": "Agradecer el favor y aumentar en la fe"
+      }
+    },
+    {
+      "id": "new_muslims-0083",
+      "number": 83,
+      "status": "published",
+      "titles": {
+        "ar": "الصبر على البلاء في أول الطريق",
+        "es": "La paciencia ante la adversidad al principio del camino"
+      }
+    },
+    {
+      "id": "new_muslims-0084",
+      "number": 84,
+      "status": "published",
+      "titles": {
+        "ar": "الدعاء للوالدين والأقارب بالهداية",
+        "es": "Suplicar por los padres y parientes guía"
+      }
+    },
+    {
+      "id": "new_muslims-0085",
+      "number": 85,
+      "status": "published",
+      "titles": {
+        "ar": "الكسب الحلال والابتعاد عن الحرام في العمل",
+        "es": "La ganancia lícita y alejarse de lo ilícito en el trabajo"
+      }
+    },
+    {
+      "id": "new_muslims-0086",
+      "number": 86,
+      "status": "published",
+      "titles": {
+        "ar": "مساعدة الفقراء والمحتاجين بعد الإسلام",
+        "es": "Ayudar a pobres y necesitados tras el islam"
+      }
+    },
+    {
+      "id": "new_muslims-0087",
+      "number": 87,
+      "status": "published",
+      "titles": {
+        "ar": "الزواج الإسلامي واختيار الشريك الصالح",
+        "es": "El matrimonio islámico y elegir a la pareja recta"
+      }
+    },
+    {
+      "id": "new_muslims-0088",
+      "number": 88,
+      "status": "published",
+      "titles": {
+        "ar": "تربية الأولاد على الإسلام من البداية",
+        "es": "Educar a los hijos en el islam desde el principio"
+      }
+    },
+    {
+      "id": "new_muslims-0089",
+      "number": 89,
+      "status": "published",
+      "titles": {
+        "ar": "المرأة المسلمة الجديدة: الحجاب والصلاة والصيام",
+        "es": "La musulmana nueva: el velo, la oración y el ayuno"
+      }
+    },
+    {
+      "id": "new_muslims-0090",
+      "number": 90,
+      "status": "published",
+      "titles": {
+        "ar": "الرجل المسلم الجديد: غض البصر وحفظ الفرج والقيام بالأسرة",
+        "es": "El hombre musulmán nuevo: bajar la mirada, guardar el pudor y ocuparse de la familia"
+      }
+    },
+    {
+      "id": "new_muslims-0091",
+      "number": 91,
+      "status": "published",
+      "titles": {
+        "ar": "صعوبة الصلاة في وقتها في العمل والدراسة",
+        "es": "Dificultad de orar a su tiempo en el trabajo y los estudios"
+      }
+    },
+    {
+      "id": "new_muslims-0092",
+      "number": 92,
+      "status": "published",
+      "titles": {
+        "ar": "الشعور بالغربة عن الأهل بعد الإسلام",
+        "es": "Sentir extrañeza de la familia tras el islam"
+      }
+    },
+    {
+      "id": "new_muslims-0093",
+      "number": 93,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان يتذبذب: كيف تثبته بالأعمال الصالحة؟",
+        "es": "La fe fluctúa: ¿cómo afirmarla con obras buenas?"
+      }
+    },
+    {
+      "id": "new_muslims-0094",
+      "number": 94,
+      "status": "published",
+      "titles": {
+        "ar": "فتور العبادة وعلاجه بالذكر والدعاء",
+        "es": "Enfriamiento de la adoración y su tratamiento con recuerdo y súplica"
+      }
+    },
+    {
+      "id": "new_muslims-0095",
+      "number": 95,
+      "status": "published",
+      "titles": {
+        "ar": "الذنوب المتكررة وعدم اليأس من رحمة الله",
+        "es": "Los pecados repetidos y no desesperar de la misericordia de Alá"
+      }
+    },
+    {
+      "id": "new_muslims-0096",
+      "number": 96,
+      "status": "published",
+      "titles": {
+        "ar": "أصدقاء السوء وعائلاتهم وكيف تبتعد بحكمة؟",
+        "es": "Los malos amigos y sus familias y cómo alejarse con sabiduría"
+      }
+    },
+    {
+      "id": "new_muslims-0097",
+      "number": 97,
+      "status": "published",
+      "titles": {
+        "ar": "الإعلام والشبهات ضد الإسلام والرد عليها",
+        "es": "Los medios y las objeciones contra el islam y su refutación"
+      }
+    },
+    {
+      "id": "new_muslims-0098",
+      "number": 98,
+      "status": "published",
+      "titles": {
+        "ar": "الاختلاط والعمل المختلط وضوابطه",
+        "es": "La mezcla y el trabajo mixto y sus normas"
+      }
+    },
+    {
+      "id": "new_muslims-0099",
+      "number": 99,
+      "status": "published",
+      "titles": {
+        "ar": "المال الحرام السابق للإسلام وحكمه",
+        "es": "El dinero ilícito anterior al islam y su norma"
+      }
+    },
+    {
+      "id": "new_muslims-0100",
+      "number": 100,
+      "status": "published",
+      "titles": {
+        "ar": "المخدرات والعادة السرية وعلاجها بالتوبة والزواج والصوم",
+        "es": "Las drogas y la masturbación y su tratamiento con arrepentimiento, matrimonio y ayuno"
+      }
+    },
+    {
+      "id": "new_muslims-0101",
+      "number": 101,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة الجماعة وفضل المسجد للمسلم الجديد",
+        "es": "La oración en congregación y la virtud de la mezquita para el musulmán nuevo"
+      }
+    },
+    {
+      "id": "new_muslims-0102",
+      "number": 102,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة الجمعة وخطبتها",
+        "es": "La oración del viernes y su sermón"
+      }
+    },
+    {
+      "id": "new_muslims-0103",
+      "number": 103,
+      "status": "published",
+      "titles": {
+        "ar": "صيام التطوع والست من شوال وعرفة وعاشوراء",
+        "es": "El ayuno voluntario, los seis de shawwal, Arafa y Ashura"
+      }
+    },
+    {
+      "id": "new_muslims-0104",
+      "number": 104,
+      "status": "published",
+      "titles": {
+        "ar": "زكاة الفطر وصدقة رمضان",
+        "es": "El zakat del fin del ayuno y la limosna de Ramadán"
+      }
+    },
+    {
+      "id": "new_muslims-0105",
+      "number": 105,
+      "status": "published",
+      "titles": {
+        "ar": "العمرة والحج: الاستعداد والتكاليف",
+        "es": "La peregrinación menor y el Hayy: preparación y costos"
+      }
+    },
+    {
+      "id": "new_muslims-0106",
+      "number": 106,
+      "status": "published",
+      "titles": {
+        "ar": "الأذكار بعد الصلاة وأذكار النوم",
+        "es": "Los recuerdos tras la oración y los recuerdos al dormir"
+      }
+    },
+    {
+      "id": "new_muslims-0107",
+      "number": 107,
+      "status": "published",
+      "titles": {
+        "ar": "الورد اليومي من القرآن الكريم",
+        "es": "La porción diaria del Corán noble"
+      }
+    },
+    {
+      "id": "new_muslims-0108",
+      "number": 108,
+      "status": "published",
+      "titles": {
+        "ar": "قيام الليل ولو ركعتين",
+        "es": "Orar en la noche aunque sean dos unidades"
+      }
+    },
+    {
+      "id": "new_muslims-0109",
+      "number": 109,
+      "status": "published",
+      "titles": {
+        "ar": "الدعوة إلى الله بالحكمة والموعظة الحسنة",
+        "es": "Llamar a Alá con sabiduría y buena exhortación"
+      }
+    },
+    {
+      "id": "new_muslims-0110",
+      "number": 110,
+      "status": "published",
+      "titles": {
+        "ar": "خدمة إخوانه الجدد وتعليمهم بلا رياء",
+        "es": "Servir a sus hermanos nuevos y enseñarles sin hipocresía"
+      }
+    },
+    {
+      "id": "new_muslims-0111",
+      "number": 111,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة أركان الإسلام الخمسة",
+        "es": "Repaso de los cinco pilares del islam"
+      }
+    },
+    {
+      "id": "new_muslims-0112",
+      "number": 112,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة أركان الإيمان الستة",
+        "es": "Repaso de los seis pilares de la fe"
+      }
+    },
+    {
+      "id": "new_muslims-0113",
+      "number": 113,
+      "status": "published",
+      "titles": {
+        "ar": "الجدول اليومي للمسلم الجديد طوال الأسبوع",
+        "es": "El horario diario del musulmán nuevo durante la semana"
+      }
+    },
+    {
+      "id": "new_muslims-0114",
+      "number": 114,
+      "status": "published",
+      "titles": {
+        "ar": "أخطاء السنة الأولى وكيف تتجنبها؟",
+        "es": "Errores del primer año y cómo evitarlos"
+      }
+    },
+    {
+      "id": "new_muslims-0115",
+      "number": 115,
+      "status": "published",
+      "titles": {
+        "ar": "أسئلة شائعة يطرحها المسلم الجديد",
+        "es": "Preguntas frecuentes que plantea el musulmán nuevo"
+      }
+    },
+    {
+      "id": "new_muslims-0116",
+      "number": 116,
+      "status": "published",
+      "titles": {
+        "ar": "وصايا الثبات على الهداية بعد السنة الأولى",
+        "es": "Encomiendas de firmeza en la guía tras el primer año"
+      }
+    },
+    {
+      "id": "new_muslims-0117",
+      "number": 117,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء الثبات على الإسلام وأدعية مأثورة",
+        "es": "Súplica de firmeza en el islam y súplicas tradicionales"
+      }
+    },
+    {
+      "id": "new_muslims-0118",
+      "number": 118,
+      "status": "published",
+      "titles": {
+        "ar": "مواقف وعبر من السنة الأولى للمبتدئ",
+        "es": "Situaciones y enseñanzas del primer año del principiante"
+      }
+    },
+    {
+      "id": "new_muslims-0119",
+      "number": 119,
+      "status": "published",
+      "titles": {
+        "ar": "خطة السنة الثانية من الإسلام",
+        "es": "Plan para el segundo año en el islam"
+      }
+    },
+    {
+      "id": "new_muslims-0120",
+      "number": 120,
+      "status": "published",
+      "titles": {
+        "ar": "خاتمة نافذة المسلمين الجدد ووصية أخيرة",
+        "es": "Conclusión de la ventana de los musulmanes nuevos y última encomienda"
+      }
+    }
+  ]
 }

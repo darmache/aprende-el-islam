@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "new_muslims-0111",
+  "windowId": "new_muslims",
+  "number": 111,
+  "status": "published",
+  "titles": {
+    "ar": "مراجعة أركان الإسلام الخمسة",
+    "es": "Repaso de los cinco pilares del islam"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أركان الإسلام خمسة: الشهادتان والصلاة والزكاة والصوم والحج لمن استطاع، وهي أساس عمل المسلم الجديد اليومي، يبني عليها إيمانه وعبادته وحياته كلها من أول سنة في إسلامه إلى آخر عمره بإذن الله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los cinco pilares del islam son: los dos testimonios, la oración, el zakat, el ayuno y el Hayy para quien pueda; y son la base de la obra diaria del musulmán nuevo, sobre la que construye su fe, su adoración y toda su vida, desde el primer año de su islam hasta el final de su vida, con permiso de Alá."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال النبي ﷺ: بني الإسلام على خمس: شهادة أن لا إله إلا الله وأن محمداً رسول الله، وإقام الصلاة، وإيتاء الزكاة، والصوم، والحج لمن استطاع إليه سبيلاً. فالمسلم الجديد يبني إسلامه على هذه الأركان الخمسة. قال تعالى: قل يا عبادي الذين أسرفوا على أنفسهم لا تقنطوا من رحمة الله. فالمسلم الجديد مهما أسرف لا يقنط ويبني حياته على الأركان الخمسة. قال النبي ﷺ: من ترك ركناً من أركان الإسلام بلا عذر فقد نقص إسلامه. فالمسلم الجديد يحافظ على أركانه الخمسة كلها بحسب استطاعته وبلا تهاون. قال تعالى: وأقيموا الصلاة وآتوا الزكاة. فالمسلم الجديد يقيم الصلاة ويؤتي الزكاة من ركائز إسلامه اليومية والسنوية. قال النبي ﷺ: الصلاة عماد الدين فمن حافظ عليها حفظ دينه. فالمسلم الجديد يحافظ على صلاته عماد إسلامه كل يوم."
+        },
+        {
+          "t": "q",
+          "x": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ وَٱرْكَعُوا۟ مَعَ ٱلرَّٰكِعِينَ",
+          "ref": "البقرة: 43"
+        },
+        {
+          "t": "h2",
+          "x": "الشهادتان والصلاة ركنا اليوم والليلة"
+        },
+        {
+          "t": "p",
+          "x": "الشهادتان تثبتان في قلب المسلم الجديد ولسانه كل يوم، والصلاة الخمس تحفظ وقته ويومه كله، فلا يمر عليه يوم بلا شهادة ولا صلاة. قال النبي ﷺ: من قال لا إله إلا الله مخلصاً دخل الجنة. فالمسلم الجديد يذكر لا إله إلا الله صباحاً ومساءً فيثبت على التوحيد. قال تعالى: إن الصلاة كانت على المؤمنين كتاباً موقوتاً. فالمسلم الجديد يلتزم بأوقات صلاته الموقوتة في يومه وليلته. قال النبي ﷺ: من حافظ على الصلوات الخمس في وقتها كانت له نوراً ونجاة يوم القيامة. فالمسلم الجديد الحافظ على صلواته في وقتها ينال النور والنجاة. قال تعالى: فاذكروني أذكركم واشكروا لي ولا تكفرون. فالمسلم الجديد يذكر ربه بالشهادة والصلاة فيذكره ربه ولا يكفره."
+        },
+        {
+          "t": "q",
+          "x": "فَإِذَا قَضَيْتُمُ ٱلصَّلَوٰةَ فَٱذْكُرُوا۟ ٱللَّهَ قِيَٰمًۭا وَقُعُودًۭا وَعَلَىٰ جُنُوبِكُمْ ۚ فَإِذَا ٱطْمَأْنَنتُمْ فَأَقِيمُوا۟ ٱلصَّلَوٰةَ ۚ إِنَّ ٱلصَّلَوٰةَ كَانَتْ عَلَى ٱلْمُؤْمِنِينَ كِتَٰبًۭا مَّوْقُوتًۭا",
+          "ref": "النساء: 103"
+        },
+        {
+          "t": "h2",
+          "x": "الزكاة والصوم والحج أركان السنة والعمر"
+        },
+        {
+          "t": "p",
+          "x": "الزكاة فرض مالي سنوي على المال البالغ النصاب الحولي، والصوم فرض على كل مسلم بالغ عاقل مقيم قادر في رمضان، والحج فرض مرة في العمر لمن استطاع إليه سبيلاً. قال النبي ﷺ: من صام رمضان إيماناً واحتساباً غفر له ما تقدم من ذنبه. فالمسلم الجديد الصائم في رمضان إيماناً واحتساباً ينال المغفرة. قال تعالى: كتب عليكم الصيام كما كتب على الذين من قبلكم لعلكم تتقون. فالمسلم الجديد يصوم رمضان تقوى لله وطاعة كاملة. قال النبي ﷺ: من حج فلم يرفث ولم يفسق رجع كيوم ولدته أمه. فالمسلم الجديد الحاج المبرور يرجع نقياً من ذنوبه. قال تعالى: ولله على الناس حج البيت من استطاع إليه سبيلاً. فالمسلم الجديد المستطيع يحج مرة في عمره فرضاً عليه من ربه."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 183"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo el Profeta ﷺ: el islam se construyó sobre cinco: el testimonio de que no hay dios sino Alá y de que Muhammad es el Mensajero de Alá, establecer la oración, dar el zakat, el ayuno y el Hayy para quien pueda encontrar camino a él. El musulmán nuevo construye su islam sobre estos cinco pilares. Dijo Alá: di, oh siervos míos que habéis excedido contra vosotros mismos, no desesperéis de la misericordia de Alá. El musulmán nuevo, por mucho que haya excedido, no desespera, y construye su vida sobre los cinco pilares. Dijo el Profeta ﷺ: quien deja un pilar de los pilares del islam sin excusa ha disminuido su islam. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "y sed constantes en la oración, y gastad en limosnas, e inclinaos en oración con los que se inclinan.",
+          "ref": "Corán 2:43"
+        },
+        {
+          "t": "h2",
+          "x": "Los dos testimonios y la oración, pilares del día y la noche"
+        },
+        {
+          "t": "p",
+          "x": "Los dos testimonios se afirman en el corazón del musulmán nuevo y en su lengua cada día, y las cinco oraciones guardan su tiempo y todo su día, y no pasa sobre él un día sin testimonio ni oración. Dijo el Profeta ﷺ: quien dice no hay dios sino Alá, sincero, entrará en el Paraíso. El musulmán nuevo recuerda no hay dios sino Alá por la mañana y por la tarde, y se afirma en el tawhid. Dijo Alá: ciertamente la oración fue prescrita a los creyentes en tiempos determinados. El musulmán nuevo se compromete con los tiempos determinados de su oración en su día y su noche. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Y cuando hayáis acabado la oración, recordad a Dios --de pie, sentados y acostados; y cuando de nuevo os sintáis seguros, cumplid [plenamente] con vuestras oraciones. Ciertamente, para los creyentes la oración es en verdad un deber sagrado ligado a tiempos concretos [del día].",
+          "ref": "Corán 4:103"
+        },
+        {
+          "t": "h2",
+          "x": "El zakat, el ayuno y el Hayy, pilares del año y la vida"
+        },
+        {
+          "t": "p",
+          "x": "El zakat es una obligación financiera anual sobre el dinero que alcanza la nisba tras un año lunar, y el ayuno es obligatorio para todo musulmán adulto, con juicio, residente y capaz, en Ramadán, y el Hayy es obligatorio una vez en la vida para quien pueda encontrar camino a él. Dijo el Profeta ﷺ: quien ayuna Ramadán con fe y esperanza de recompensa, se le perdona lo que precedió de su pecado. El musulmán nuevo ayunante en Ramadán con fe y esperanza de recompensa obtiene el perdón. Dijo Alá: se os prescribió el ayuno como se prescribió a los que estuvieron antes de vosotros, para que seáis temerosos. El musulmán nuevo ayuna Ramadán por temerosidad a Alá y obediencia completa. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito el ayuno como se les prescribió a los que os precedieron, para que os mantengáis conscientes de Dios:",
+          "ref": "Corán 2:183"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أركان الإسلام خمسة: الشهادتان توليان قلب المسلم الجديد ولسانه، والصلاة الخمس في أوقاتها، والزكاة السنوية، وصوم رمضان، والحج مرة لمن استطاع، وهي أساس بنائه وعمله وثباته في أول سنة من إسلامه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los cinco pilares del islam: los dos testimonios llenan el corazón del musulmán nuevo y su lengua, las cinco oraciones a sus tiempos, el zakat anual, el ayuno de Ramadán y el Hayy una vez para quien pueda; y son la base de su construcción, su obra y su firmeza en el primer año de su islam."
+        }
+      ]
+    }
+  }
+}

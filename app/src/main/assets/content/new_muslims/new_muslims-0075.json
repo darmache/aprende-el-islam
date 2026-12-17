@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "new_muslims-0075",
+  "windowId": "new_muslims",
+  "number": 75,
+  "status": "published",
+  "titles": {
+    "ar": "قراءة سيرة النبي ﷺ للمبتدئ",
+    "es": "Leer la biografía del Profeta ﷺ para el principiante"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "سيرة النبي ﷺ مدرسة المسلم الجديد الأولى: يقرؤها بتدبر فيتعلم التوحيد والصبر والرحمة والعفو وحسن الخلق والعبادة والدعوة إلى الله، ويقتدي به أسوة حسنة في كل شأنه من صلاته وصيامه وأخلاقه ومعاملته للناس كلهم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La biografía del Profeta ﷺ es la primera escuela del musulmán nuevo: la lee con reflexión y aprende el tawhid, la paciencia, la misericordia, el perdón, el buen carácter, la adoración y la llamada a Alá, y lo sigue como buen ejemplo en todo su asunto, de su oración, su ayuno, su carácter y su trato con toda la gente."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: لقد كان لكم في رسول الله أسوة حسنة لمن كان يرجو الله واليوم الآخر وذكر الله كثيراً. فالمسلم الجديد يجعل رسول الله ﷺ أسوته الحسنة في كل شأنه بقراءة سيرته وتدبرها. قال النبي ﷺ: إنما بعثت لأتمم مكارم الأخلاق. فالمسلم الجديد يتعلم مكارم الأخلاق من سيرة نبيه ﷺ الصدق والأمانة والرحمة والعفو والتواضع. قال تعالى: وما أرسلناك إلا رحمة للعالمين. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَانَ لَكُمْ فِى رَسُولِ ٱللَّهِ أُسْوَةٌ حَسَنَةٌۭ لِّمَن كَانَ يَرْجُوا۟ ٱللَّهَ وَٱلْيَوْمَ ٱلْءَاخِرَ وَذَكَرَ ٱللَّهَ كَثِيرًۭا",
+          "ref": "الأحزاب: 21"
+        },
+        {
+          "t": "h2",
+          "x": "دروس من السيرة المكية والمدنية للمبتدئ"
+        },
+        {
+          "t": "p",
+          "x": "من دروس السيرة المكية: الصبر على أذى قريش في دعوة التوحيد ثلاث عشرة سنة بلا يأس ولا عنف. ومن دروس السيرة المدنية: بناء المسجد والمؤاخاة والعدل وإقام الصلاة والزكاة في دولة الإسلام. قال النبي ﷺ: والله لو وضعوا الشمس في يميني والقمر في يساري ما تركت هذا الأمر حتى يظهره الله أو أهلك دونه. فالمسلم الجديد يتعلم الثبات على التوحيد من ثبات نبيه ﷺ. قال تعالى: واصبر وما صبرك إلا بالله ولا تحزن عليهم ولا تك في ضيق مما يمكرون. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "وَٱصْبِرْ وَمَا صَبْرُكَ إِلَّا بِٱللَّهِ ۚ وَلَا تَحْزَنْ عَلَيْهِمْ وَلَا تَكُ فِى ضَيْقٍۢ مِّمَّا يَمْكُرُونَ",
+          "ref": "النحل: 127"
+        },
+        {
+          "t": "h2",
+          "x": "الاقتداء بالنبي ﷺ في العبادة والأخلاق اليومية"
+        },
+        {
+          "t": "p",
+          "x": "المسلم الجديد يقتدي بالنبي ﷺ في صلاته وصيامه وذكره وصدقته وحسن خلقه مع أهله وجيرانه وزبائنه وأعدائه. قال النبي ﷺ: صلوا كما رأيتموني أصلي. فالمسلم الجديد يتعلم صفة الصلاة كاملة من سيرة نبيه ﷺ العملية. قال تعالى: اتبعوا ملة إبراهيم حنيفاً وما كان من المشركين. فالمسلم الجديد يتبع ملة التوحيد الحنيفة التي جاء بها إبراهيم ومحمد عليهما الصلاة والسلام. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ إِن مَّكَّنَّٰهُمْ فِى ٱلْأَرْضِ أَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ وَأَمَرُوا۟ بِٱلْمَعْرُوفِ وَنَهَوْا۟ عَنِ ٱلْمُنكَرِ ۗ وَلِلَّهِ عَٰقِبَةُ ٱلْأُمُورِ",
+          "ref": "الحج: 41"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: ciertamente tenéis en el Mensajero de Alá un buen ejemplo, para quien espera a Alá y el Último Día y recuerda mucho a Alá. El musulmán nuevo hace del Mensajero de Alá ﷺ su buen ejemplo en todo su asunto, leyendo su biografía y reflexionando sobre ella. Dijo el Profeta ﷺ: ciertamente fui enviado para perfeccionar las nobles cualidades del carácter. El musulmán nuevo aprende las nobles cualidades del carácter de la biografía de su Profeta ﷺ: la veracidad, la honradez, la misericordia, el perdón y la humildad. Dijo Alá: y no te enviamos sino como misericordia para los mundos. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "VERDADERAMENTE, en el Enviado de Dios tenéis un buen ejemplo para todo aquel que tiene puesta su esperanza [con anhelo y temor] en Dios y en el Último Día, y que recuerda mucho a Dios.",
+          "ref": "Corán 33:21"
+        },
+        {
+          "t": "h2",
+          "x": "Lecciones de la biografía en Meca y Medina para el principiante"
+        },
+        {
+          "t": "p",
+          "x": "Entre las lecciones de la biografía en Meca: tener paciencia ante el daño de Quraysh en la llamada al tawhid durante trece años, sin desesperación ni violencia. Y entre las lecciones de la biografía en Medina: construir la mezquita, la hermandad, la justicia, establecer la oración y el zakat en el estado del islam. Dijo el Profeta ﷺ: por Alá, si pusieran el sol en mi mano derecha y la luna en mi izquierda, no dejaría este asunto hasta que Alá lo hiciera prevalecer o pereciera yo por él. El musulmán nuevo aprende la firmeza en el tawhid de la firmeza de su Profeta ﷺ. Dijo Alá: ten paciencia, y tu paciencia no es sino por Alá; y no te entristezcas por ellos ni estés angustiado por lo que maquinan. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "los que son pacientes en la adversidad --y no te aflijas por ellos, ni te angusties por los falsos argumentos que inventan:",
+          "ref": "Corán 16:127"
+        },
+        {
+          "t": "h2",
+          "x": "Seguir al Profeta ﷺ en la adoración y el carácter diario"
+        },
+        {
+          "t": "p",
+          "x": "El musulmán nuevo sigue al Profeta ﷺ en su oración, su ayuno, su recuerdo, su limosna, su buen carácter con su familia, sus vecinos, sus clientes y sus enemigos. Dijo el Profeta ﷺ: orad como me visteis orar. El musulmán nuevo aprende la forma completa de la oración de la biografía práctica de su Profeta ﷺ. Dijo Alá: seguid la religión de Abraham, inclinado a la verdad, y no era de los idólatras. El musulmán nuevo sigue la religión hanifía del tawhid que trajeron Abraham y Muhammad, la paz sea con ambos. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "[consciente de] aquellos que, [aun] cuando los establecemos firmemente en la tierra, son constantes en la oración, dan limosna, ordenan la conducta recta y prohiben la conducta inmoral; y a Dios se remite el desenlace de todos los asuntos.",
+          "ref": "Corán 22:41"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "سيرة النبي ﷺ مدرسة المسلم الجديد في التوحيد والصبر والرحمة والعفو والعبادة والدعوة، يقرؤها بتدبر فيقتدي به أسوة حسنة في صلاته وصيامه وأخلاقه ومعاملته للناس كلهم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La biografía del Profeta ﷺ es la escuela del musulmán nuevo en el tawhid, la paciencia, la misericordia, el perdón, la adoración y la llamada: la lee con reflexión y lo sigue como buen ejemplo en su oración, su ayuno, su carácter y su trato con toda la gente."
+        }
+      ]
+    }
+  }
+}

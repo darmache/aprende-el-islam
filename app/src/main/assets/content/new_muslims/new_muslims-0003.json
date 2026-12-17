@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "new_muslims-0003",
+  "windowId": "new_muslims",
+  "number": 3,
+  "status": "published",
+  "titles": {
+    "ar": "أركان الإسلام الخمسة للمسلم الجديد",
+    "es": "Los cinco pilares del islam para el musulmán nuevo"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أركان الإسلام الخمسة: الشهادتان، إقام الصلاة، إيتاء الزكاة، صوم رمضان، حج البيت لمن استطاع إليه سبيلاً، وهي دعائم الدين العملية التي يتعلمها المسلم الجديد ويلتزم بها تدريجياً."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los cinco pilares del islam: los dos testimonios, establecer la oración, dar el zakat, ayunar Ramadán, y peregrinar a la Casa para quien pueda encontrar camino a ella; son las bases prácticas de la religión que el musulmán nuevo aprende y cumple gradualmente."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال النبي ﷺ: بني الإسلام على خمس: شهادة أن لا إله إلا الله وأن محمداً رسول الله، وإقام الصلاة، وإيتاء الزكاة، وصوم رمضان، وحج البيت لمن استطاع إليه سبيلاً. فالمسلم الجديد يتعلم هذه الأركان الخمسة ويلتزم بها بحسب استطاعته. قال تعالى: إن الدين عند الله الإسلام. فالإسلام قائم على هذه الدعائم الخمسة. قال النبي ﷺ: من شهد الشهادتين وأقام الصلاة وآتى الزكاة وصام رمضان وحج إن استطاع فقد أدى ما عليه. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "فِيهِ ءَايَٰتٌۢ بَيِّنَٰتٌۭ مَّقَامُ إِبْرَٰهِيمَ ۖ وَمَن دَخَلَهُۥ كَانَ ءَامِنًۭا ۗ وَلِلَّهِ عَلَى ٱلنَّاسِ حِجُّ ٱلْبَيْتِ مَنِ ٱسْتَطَاعَ إِلَيْهِ سَبِيلًۭا ۚ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ عَنِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 97"
+        },
+        {
+          "t": "h2",
+          "x": "الشهادتان والصلاة أول الطريق"
+        },
+        {
+          "t": "p",
+          "x": "الشهادتان: أن تشهد أن لا إله إلا الله وحده لا شريك له، وأن محمداً عبده ورسوله. فبهما يدخل الإنسان في الإسلام ويصير مسلماً له ما للمسلمين وعليه ما عليهم. قال النبي ﷺ: من شهد أن لا إله إلا الله وأن محمداً رسول الله حرمه الله على النار. فالمسلم الجديد شهد الشهادتين صادقاً فحرمه الله على النار بإذنه. والصلاة: إقام الصلوات الخمس في أوقاتها بخشوع وطمأنينة. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ وَٱرْكَعُوا۟ مَعَ ٱلرَّٰكِعِينَ",
+          "ref": "البقرة: 43"
+        },
+        {
+          "t": "h2",
+          "x": "الزكاة والصوم والحج للمسلم الجديد"
+        },
+        {
+          "t": "p",
+          "x": "الزكاة: إخراج حق الفقراء من المال إذا بلغ النصاب وحال عليه الحول، وهي طريق تطهير المال ومواساة المحتاجين. قال النبي ﷺ: من أدى زكاة ماله فقد أدى ما عليه. فالمسلم الجديد يتعلم نصاب الزكاة ومقدارها عند وجوبها عليه. قال تعالى: خذ من أموالهم صدقة تطهرهم وتزكيهم بها. فالمسلم يأخذ من ماله صدقة يطهر بها ماله ويزكيه عند ربه. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "وَأَتِمُّوا۟ ٱلْحَجَّ وَٱلْعُمْرَةَ لِلَّهِ ۚ فَإِنْ أُحْصِرْتُمْ فَمَا ٱسْتَيْسَرَ مِنَ ٱلْهَدْىِ ۖ وَلَا تَحْلِقُوا۟ رُءُوسَكُمْ حَتَّىٰ يَبْلُغَ ٱلْهَدْىُ مَحِلَّهُۥ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ بِهِۦٓ أَذًۭى مِّن رَّأْسِهِۦ فَفِدْيَةٌۭ مِّن صِيَامٍ أَوْ صَدَقَةٍ أَوْ نُسُكٍۢ ۚ فَإِذَآ أَمِنتُمْ فَمَن تَمَتَّعَ بِٱلْعُمْرَةِ إِلَى ٱلْحَجِّ فَمَا ٱسْتَيْسَرَ مِنَ ٱلْهَدْىِ ۚ فَمَن لَّمْ يَجِدْ فَصِيَامُ ثَلَٰثَةِ أَيَّامٍۢ فِى ٱلْحَجِّ وَسَبْعَةٍ إِذَا رَجَعْتُمْ ۗ تِلْكَ عَشَرَةٌۭ كَامِلَةٌۭ ۗ ذَٰلِكَ لِمَن لَّمْ يَكُنْ أَهْلُهُۥ حَاضِرِى ٱلْمَسْجِدِ ٱلْحَرَامِ ۚ وَٱتَّقُوا۟ ٱللَّهَ وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+          "ref": "البقرة: 196"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo el Profeta ﷺ: el islam se construyó sobre cinco: el testimonio de que no hay dios sino Alá y de que Muhammad es el Mensajero de Alá, establecer la oración, dar el zakat, ayunar Ramadán, y peregrinar a la Casa para quien pueda encontrar camino a ella. El musulmán nuevo aprende estos cinco pilares y los cumple según su capacidad. Dijo Alá: ciertamente la religión ante Alá es el islam. El islam se levanta sobre estas cinco bases. Dijo el Profeta ﷺ: quien testimonia los dos testimonios, establece la oración, da el zakat, ayuna Ramadán y peregrina si puede, ha cumplido lo que le corresponde. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "en donde hay mensajes claros. [Es] el lugar en el que Abraham se situaba; quien entra en él encuentra paz interior. Así, la peregrinación al Templo es un deber impuesto por Dios a todos aquellos que puedan realizarla. Y en cuanto a aquellos que niegan la verdad --ciertamente, Dios puede prescindir de todos los mundos.",
+          "ref": "Corán 3:97"
+        },
+        {
+          "t": "h2",
+          "x": "Los dos testimonios y la oración son el principio del camino"
+        },
+        {
+          "t": "p",
+          "x": "Los dos testimonios: que testimonies que no hay dios sino Alá solo sin asociado, y que Muhammad es su siervo y su Mensajero. Con ellos entra la persona en el islam y se convierte en musulmana, tiene lo que tienen los musulmanes y debe lo que deben. Dijo el Profeta ﷺ: quien testimonia que no hay dios sino Alá y que Muhammad es el Mensajero de Alá, Alá lo prohibió al Fuego. El musulmán nuevo testimonió los dos testimonios con sinceridad, y Alá lo prohibió al Fuego con su permiso. Y la oración: establecer las cinco oraciones a sus tiempos con recogimiento y tranquilidad. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "y sed constantes en la oración, y gastad en limosnas, e inclinaos en oración con los que se inclinan.",
+          "ref": "Corán 2:43"
+        },
+        {
+          "t": "h2",
+          "x": "El zakat, el ayuno y el Hayy para el musulmán nuevo"
+        },
+        {
+          "t": "p",
+          "x": "El zakat: sacar el derecho de los pobres del dinero cuando alcanza el nisab y pasa sobre él un año, y es camino para purificar el dinero y consolar a los necesitados. Dijo el Profeta ﷺ: quien da el zakat de su dinero ha cumplido lo que le corresponde. El musulmán nuevo aprende el nisab del zakat y su medida cuando es obligatorio para él. Dijo Alá: toma de sus bienes una limosna con la que los purificas y los santificas. El musulmán toma de su dinero una limosna con la que purifica su dinero y lo santifica junto a su Señor. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Y REALIZAD la peregrinación y la visita ritual [a Mecca] en honor a Dios; y si os veis impedidos, haced una ofrenda conforme a vuestros medios. Y no os afeitéis la cabeza hasta que la ofrenda haya sido sacrificada; pero quien de vosotros esté enfermo o esté afectado de una dolencia en la cabeza, deberá redimirse ayunando o dando limosna, o [cualquier otro] acto de adoración. Y cuando os encontréis sanos y salvos, entonces, quien aproveche para hacer la visita ritual mientras llega [el tiempo de] la peregrinación, deberá hacer un ofrecimiento conforme a sus medios; pero si carece de los medios, deberá ayunar tres días durante la peregrinación y siete a su regreso: esto es, diez [días] completos. Esto atañe a aquel que no vive en las cercanías de la Casa Inviolable de Adoración.Y manteneos conscientes de Dios, y sabed que Dios es severo en el castigo.",
+          "ref": "Corán 2:196"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أركان الإسلام الخمسة: الشهادتان يدخل بها الإسلام، والصلاة، والزكاة، وصوم رمضان، والحج لمن استطاع، يتعلمها المسلم الجديد ويلتزم بها تدريجياً بحسب استطاعته."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los cinco pilares del islam: los dos testimonios con los que se entra en el islam, la oración, el zakat, el ayuno de Ramadán, y el Hayy para quien pueda; el musulmán nuevo los aprende y cumple gradualmente según su capacidad."
+        }
+      ]
+    }
+  }
+}
