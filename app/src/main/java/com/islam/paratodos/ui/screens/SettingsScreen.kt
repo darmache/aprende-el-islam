@@ -1,9 +1,5 @@
 package com.islam.paratodos.ui.screens
 
-import android.content.ActivityNotFoundException
-import android.content.Intent
-import android.net.Uri
-import android.widget.Toast
 import androidx.annotation.StringRes
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -363,19 +359,7 @@ fun SettingsScreen(
                 modifier = Modifier
                     .clip(RoundedCornerShape(percent = 50))
                     .background(WhatsAppGreen)
-                    .clickable {
-                        try {
-                            context.startActivity(
-                                Intent(Intent.ACTION_VIEW, Uri.parse(WHATSAPP_LINK)),
-                            )
-                        } catch (_: ActivityNotFoundException) {
-                            Toast.makeText(
-                                context,
-                                context.getString(R.string.settings_whatsapp_missing),
-                                Toast.LENGTH_SHORT,
-                            ).show()
-                        }
-                    }
+                    .clickable { openWhatsAppContact(context) }
                     .padding(horizontal = 20.dp, vertical = 12.dp),
             ) {
                 Icon(

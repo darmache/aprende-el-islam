@@ -1,6 +1,6 @@
 package com.islam.paratodos.ui.screens
 
-import android.content.ActivityNotFoundException
+import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.widget.Toast
@@ -47,6 +47,37 @@ private const val CONTACT_LINK = "https://wa.me/213770339035"
 private val ContactWhatsAppGreen = Color(0xFF25D366)
 
 /**
+ * Abre el chat de WhatsApp sin cerrar nunca la app.
+ *
+ * El contexto local es un ContextWrapper localizado (no una Activity), por lo
+ * que hace falta FLAG_ACTIVITY_NEW_TASK; sin ella Android lanza
+ * AndroidRuntimeException y la app se cerraba al pulsar. Se prueba en orden:
+ * WhatsApp, WhatsApp Business y, como último recurso, el navegador. Si todo
+ * falla se muestra un aviso en vez de cerrar la aplicación.
+ */
+fun openWhatsAppContact(context: Context) {
+    val link = Uri.parse(CONTACT_LINK)
+    val candidates = listOf("com.whatsapp", "com.whatsapp.wsm", null)
+    for (pkg in candidates) {
+        val intent = Intent(Intent.ACTION_VIEW, link).apply {
+            if (pkg != null) setPackage(pkg)
+            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        }
+        try {
+            context.startActivity(intent)
+            return
+        } catch (_: Exception) {
+            // Probar el siguiente destino.
+        }
+    }
+    Toast.makeText(
+        context,
+        context.getString(R.string.settings_whatsapp_missing),
+        Toast.LENGTH_SHORT,
+    ).show()
+}
+
+/**
  * Ventana «Comunicación por WhatsApp»: muestra el número de contacto y
  * permite pulsarlo para abrir WhatsApp y escribirnos directamente.
  */
@@ -59,17 +90,7 @@ fun WhatsAppContactScreen(
     val context = LocalContext.current
 
     fun openWhatsApp() {
-        try {
-            context.startActivity(
-                Intent(Intent.ACTION_VIEW, Uri.parse(CONTACT_LINK)),
-            )
-        } catch (_: ActivityNotFoundException) {
-            Toast.makeText(
-                context,
-                context.getString(R.string.settings_whatsapp_missing),
-                Toast.LENGTH_SHORT,
-            ).show()
-        }
+        openWhatsAppContact(context)
     }
 
     Column(

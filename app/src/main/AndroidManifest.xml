@@ -45,4 +45,14 @@
             android:theme="@android:style/Theme.NoDisplay" />
     </application>
 
+    <!-- Visibilidad de paquetes para abrir WhatsApp / Business desde la app. -->
+    <queries>
+        <package android:name="com.whatsapp" />
+        <package android:name="com.whatsapp.wsm" />
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" android:host="wa.me" />
+        </intent>
+    </queries>
+
 </manifest>
