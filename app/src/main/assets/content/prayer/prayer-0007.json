@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "prayer-0007",
+  "windowId": "prayer",
+  "number": 7,
+  "status": "published",
+  "titles": {
+    "ar": "الأذان والإقامة وصلاة المنفرد والمسافر",
+    "es": "La llamada a la oración, el anuncio y la oración del que está solo y del viajero"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الأذان إعلام بدخول وقت الصلاة بنداء مخصوص، والإقامة إعلام بالقيام إلى الصلاة، وهما سنة مؤكدة للجماعة وتستحب للمنفرد والمسافر، ويردد السامع الأذان ويجيبه، ثم يدعو بدعاء الوسيلة بعد الأذان."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La llamada a la oración es anunciar la entrada del tiempo de la oración con una invocación concreta, y el anuncio es anunciar levantarse a la oración; ambos son tradición confirmada para la congregación y recomendables para el que está solo y el viajero, y quien escucha repite la llamada y la responde, luego suplica con la súplica del medio tras la llamada."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الأذان شرع في السنة الأولى للهجرة حين احتاج المسلمون إلى وسيلة تجمعهم للصلوات، فأمر النبي ﷺ بلالاً رضي الله عنه أن يؤذن للصلاة. قال تعالى: وإذا ناديتم إلى الصلاة اتخذوها هزواً ولعباً ذلك بأنهم قوم لا يعقلون. فالأذان نداء إلى الصلاة، ومن استهزأ به فقد ضل. قال النبي ﷺ: من أذن سبع سنين محتسباً كتب الله له براءة من النار. فالمسلم يحرص على الأذان محتسباً فينال البراءة من النار. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا نَادَيْتُمْ إِلَى ٱلصَّلَوٰةِ ٱتَّخَذُوهَا هُزُوًۭا وَلَعِبًۭا ۚ ذَٰلِكَ بِأَنَّهُمْ قَوْمٌۭ لَّا يَعْقِلُونَ",
+          "ref": "المائـدة: 58"
+        },
+        {
+          "t": "h2",
+          "x": "صلاة المنفرد والمسافر والأذان لهما"
+        },
+        {
+          "t": "p",
+          "x": "المنفرد في بيته أو سفره يستحب له الأذان والإقامة لصلاته إذا كان في جماعة صغيرة أو وحده في البرية، وإلا أقام فقط. قال النبي ﷺ: إذا كنت في غنمك أو باديتك فأذنت للصلاة فارفع صوتك بالنداء فإنه لا يسمع صوت المؤذن جن ولا إنس إلا شهد له يوم القيامة. فالمسلم المنفرد في الصحراء يؤذن ويرفع صوته فيشهد له كل من سمعه من جن وإنس يوم القيامة. قال تعالى: ومن أحسن قولاً ممن دعا إلى الله وعمل صالحاً وقال إنني من المسلمين. فالمسلم المؤذن المنفرد من أحسن الناس قولاً عند الله. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا ضَرَبْتُمْ فِى ٱلْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَن تَقْصُرُوا۟ مِنَ ٱلصَّلَوٰةِ إِنْ خِفْتُمْ أَن يَفْتِنَكُمُ ٱلَّذِينَ كَفَرُوٓا۟ ۚ إِنَّ ٱلْكَٰفِرِينَ كَانُوا۟ لَكُمْ عَدُوًّۭا مُّبِينًۭا",
+          "ref": "النساء: 101"
+        },
+        {
+          "t": "h2",
+          "x": "إجابة النداء وآدابه"
+        },
+        {
+          "t": "p",
+          "x": "من آداب إجابة النداء: أن يقول السامع مثل ما يقول المؤذن، وأن يصلي على النبي ﷺ بعد الأذان، وأن يدعو بدعاء الوسيلة، وأن يتوضأ ويخرج إلى المسجد ماشياً. قال النبي ﷺ: إذا سمعتم النداء فقولوا مثل ما يقول المؤذن. فالمسلم يردد كلمات الأذان كما يقولها المؤذن. قال تعالى: فاسعوا إلى ذكر الله. فالمسلم يسعى إلى المسجد عند النداء. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا نُودِىَ لِلصَّلَوٰةِ مِن يَوْمِ ٱلْجُمُعَةِ فَٱسْعَوْا۟ إِلَىٰ ذِكْرِ ٱللَّهِ وَذَرُوا۟ ٱلْبَيْعَ ۚ ذَٰلِكُمْ خَيْرٌۭ لَّكُمْ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "الجمعة: 9"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La llamada a la oración se legisló en el primer año de la hégira cuando los musulmanes necesitaron un medio que los reuniera para las oraciones, y el Profeta ﷺ ordenó a Bilal, que Alá esté complacido con él, llamar a la oración. Dijo Alá: y cuando llamáis a la oración, la toman a mofa y juego; eso es porque son una gente que no razona. La llamada es un llamamiento a la oración, y quien se burla de ella se ha extraviado. Dijo el Profeta ﷺ: quien llama a la oración siete años esperando recompensa, Alá le escribirá una exención del Fuego. El musulmán procura llamar esperando recompensa y obtiene la exención del Fuego. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "pues, cuando llamáis a la oración, lo toman a burla y a juego --y eso porque son gentes que no usan la razón.",
+          "ref": "Corán 5:58"
+        },
+        {
+          "t": "h2",
+          "x": "La oración del que está solo y del viajero y la llamada para ellos"
+        },
+        {
+          "t": "p",
+          "x": "El que está solo en su casa o en su viaje le es recomendable la llamada y el anuncio para su oración si está en una pequeña congregación o solo en el desierto, y si no, solo el anuncio. Dijo el Profeta ﷺ: si estás con tu ganado o en tu desierto y llamas a la oración, alza tu voz con el llamamiento, pues no escucha la voz del que llama un genio ni un ser humano sino que testificará por él el Día de la Resurrección. El musulmán solo en el desierto llama y alza su voz, y todo el que lo escucha de genios y seres humanos testificará por él el Día de la Resurrección. Dijo Alá: ¿y quién es mejor en palabra que quien llama a Alá, obra bien y dice: ciertamente soy de los sometidos? El musulmán que llama solo es de la gente de mejor palabra ante Alá. Dijo el Profeta ﷺ: la oración de un hombre en congregación se multiplica sobre su oración en su casa y su mercado veinticinco veces. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Y CUANDO salgáis por la tierra [a combatir] no incurriréis en falta si acortáis vuestras oraciones si teméis que los que se empeñan en negar la verdad os ataquen por sorpresa: pues, ciertamente, quienes niegan la verdad son vuestros enemigos declarados.",
+          "ref": "Corán 4:101"
+        },
+        {
+          "t": "h2",
+          "x": "Responder al llamamiento y sus etiquetas"
+        },
+        {
+          "t": "p",
+          "x": "Entre las etiquetas de responder al llamamiento: que quien escucha diga como dice el que llama, que bendiga al Profeta ﷺ tras la llamada, que suplique con la súplica del medio, y que haga la ablución y salga a la mezquita andando. Dijo el Profeta ﷺ: si escucháis el llamamiento, decid como dice el que llama. El musulmán repite las palabras de la llamada como las dice el que llama. Dijo Alá: apresuraos al recuerdo de Alá. El musulmán se apresura a la mezquita al llamamiento. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Cuando se llame a la oración en el día de la congregación, apresuraos al recuerdo de Dios, y dejad todo comercio mundano: esto es por vuestro propio bien, si lo supierais.",
+          "ref": "Corán 62:9"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الأذان إعلام بدخول الوقت والإقامة إعلام بالقيام إلى الصلاة، وهما سنة للمنفرد والمسافر، ويردد السامع الأذان ويصلي على النبي ويدعو بدعاء الوسيلة، والمسافر يقصر ويجمع عند الحاجة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La llamada es anunciar la entrada del tiempo y el anuncio es anunciar levantarse a la oración; ambos son tradición para el que está solo y el viajero, y quien escucha repite la llamada, bendice al Profeta y suplica con la súplica del medio, y el viajero acorta y une en caso de necesidad."
+        }
+      ]
+    }
+  }
+}

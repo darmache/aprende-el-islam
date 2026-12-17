@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "prayer-0006",
+  "windowId": "prayer",
+  "number": 6,
+  "status": "published",
+  "titles": {
+    "ar": "مكان الصلاة واستقبال القبلة",
+    "es": "El lugar de la oración y orientarse a la alquibla"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تصح الصلاة في كل مكان طاهر إلا ما استثناه الشرع كالحمام والمقبرة، ويجب استقبال القبلة وهي الكعبة المشرفة في مكة بقدر الاستطاعة، والمحافظة على صلاة الجماعة في المسجد أفضل من البيت."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La oración es válida en todo lugar puro salvo lo que la ley exceptuó, como el baño y el cementerio, y es obligatorio orientarse a la alquibla, que es la Kaaba honrada en Meca, según la capacidad; y mantener la oración en congregación en la mezquita es mejor que en casa."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال النبي ﷺ: جعلت لي الأرض مسجداً وطهوراً. فالمسلم يصلي في أي مكان طاهر من بيته أو مسجده أو أرضه، ولا يختص الصلاة بمكان دون آخر إلا ما نهى عنه الشرع. قال تعالى: فول وجهك شطر المسجد الحرام وحيث ما كنتم فولوا وجوهكم شطره. فالمسلم يستقبل الكعبة في صلاته أينما كان في العالم، فيجمع قلبه على قبلة واحدة. قال النبي ﷺ: لا صلاة بحضرة طعام ولا هو يدافعه الأخبثان. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِى ٱلسَّمَآءِ ۖ فَلَنُوَلِّيَنَّكَ قِبْلَةًۭ تَرْضَىٰهَا ۚ فَوَلِّ وَجْهَكَ شَطْرَ ٱلْمَسْجِدِ ٱلْحَرَامِ ۚ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا۟ وُجُوهَكُمْ شَطْرَهُۥ ۗ وَإِنَّ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ لَيَعْلَمُونَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّهِمْ ۗ وَمَا ٱللَّهُ بِغَٰفِلٍ عَمَّا يَعْمَلُونَ",
+          "ref": "البقرة: 144"
+        },
+        {
+          "t": "h2",
+          "x": "أماكن الصلاة وأحكام القبلة"
+        },
+        {
+          "t": "p",
+          "x": "أماكن تجوز فيها الصلاة: البيت، والمسجد، والأرض الطاهرة، والسفينة، والطائرة عند الحاجة. وأماكن نهى الشرع عن الصلاة فيها: الحمام، والمقبرة، ومعاطن الإبل، وقارعة الطريق على المشهور عند العلماء. قال النبي ﷺ: الأرض كلها مسجد إلا المقبرة والحمام. فالمسلم يتجنب الصلاة في هذه الأماكن، ويصلي في مكان طاهر هادئ. وأما القبلة فهي الكعبة المشرفة، ويجب استقبالها في الصلاة بقدر الاستطاعة. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًۭا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
+          "ref": "البقرة: 286"
+        },
+        {
+          "t": "h2",
+          "x": "فضل الصلاة في المسجد"
+        },
+        {
+          "t": "p",
+          "x": "للصلاة في المسجد فضل عظيم: مضاعفة الأجر، وحضور الملائكة، وكثرة الخطوات الماحية للذنوب. قال النبي ﷺ: صلاة في مسجدي هذا خير من ألف صلاة فيما سواه من المساجد إلا المسجد الحرام وصلاة في المسجد الحرام خير من مائة ألف صلاة فيما سواه. فالمسلم يحرص على الصلاة في المسجد النبوي والمسجد الحرام إن تيسر له الحج والعمرة. قال النبي ﷺ: من غدا إلى المسجد أو راح أعد الله له في الجنة نزلا كلما غدا أو راح. فالمسلم يغدو إلى المسجد ويروح إليه فيعد الله له في الجنة منزلاً. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "حَٰفِظُوا۟ عَلَى ٱلصَّلَوَٰتِ وَٱلصَّلَوٰةِ ٱلْوُسْطَىٰ وَقُومُوا۟ لِلَّهِ قَٰنِتِينَ",
+          "ref": "البقرة: 238"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo el Profeta ﷺ: se me hizo la tierra mezquita y purificación. El musulmán ora en todo lugar puro de su casa, su mezquita o su tierra, y no restringe la oración a un lugar sin otro salvo lo que la ley prohibió. Dijo Alá: dirige tu rostro hacia la Mezquita Sagrada, y dondequiera que estéis dirigid vuestros rostros hacia ella. El musulmán se orienta a la Kaaba en su oración dondequiera que esté en el mundo, y reúne su corazón sobre una sola alquibla. Dijo el Profeta ﷺ: no hay oración en presencia de comida, ni cuando una persona está retenida por las dos impurezas. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Te hemos visto [Oh Profeta] mirar al cielo con frecuencia [buscando guía]: y ahora vamos a hacer que te vuelvas en la oración en una dirección que te es querida. Vuelve, pues, tu rostro hacia la Casa Inviolable de Adoración; y dondequiera que estéis, volved vuestros rostros hacia ella [en la oración]. Y, ciertamente, aquellos que han recibido la revelación con anterioridad saben bien que esta [orden] procede en verdad de su Sustentador; y Dios no esta desatento a lo que hacen.",
+          "ref": "Corán 2:144"
+        },
+        {
+          "t": "h2",
+          "x": "Lugares de la oración y normas de la alquibla"
+        },
+        {
+          "t": "p",
+          "x": "Lugares en los que la oración es lícita: la casa, la mezquita, la tierra pura, el barco, y el avión en caso de necesidad. Y lugares en los que la ley prohibió orar: el baño, el cementerio, los corrales de camellos, y el centro del camino según lo más conocido entre los sabios. Dijo el Profeta ﷺ: toda la tierra es mezquita salvo el cementerio y el baño. El musulmán evita orar en estos lugares, y ora en un lugar puro y tranquilo. En cuanto a la alquibla, es la Kaaba honrada, y es obligatorio orientarse a ella en la oración según la capacidad. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "\"Dios no impone a nadie sino en la medida de su capacidad: a su favor tendrá el bien que haga, y en su contra el mal que haga.\"¡Oh Sustentador nuestro! ¡No nos culpes si olvidamos o erramos, sin querer!\"¡Oh Sustentador nuestro! ¡No nos impongas una carga como la que impusiste sobre los que nos precedieron! ¡Oh Sustentador nuestro! ¡No nos hagas llevar una carga que no podamos soportar!\"¡Y borra nuestras faltas, perdónanos y concédenos Tu misericordia! ¡Tú eres nuestro Supremo Señor: auxílianos, pues, contra las gentes que rechazan la verdad!\"",
+          "ref": "Corán 2:286"
+        },
+        {
+          "t": "h2",
+          "x": "Virtud de orar en la mezquita"
+        },
+        {
+          "t": "p",
+          "x": "Orar en la mezquita tiene una gran virtud: multiplicar la recompensa, la presencia de los ángeles, y los numerosos pasos que borran los pecados. Dijo el Profeta ﷺ: una oración en esta mi mezquita es mejor que mil oraciones en lo que no es ella de las mezquitas salvo la Mezquita Sagrada, y una oración en la Mezquita Sagrada es mejor que cien mil oraciones en lo que no es ella. El musulmán procura orar en la mezquita del Profeta y en la Mezquita Sagrada si se le facilita el Hayy y la peregrinación menor. Dijo el Profeta ﷺ: quien va por la mañana a la mezquita o vuelve por la tarde, Alá le preparó en el Paraíso una morada cada vez que va por la mañana o por la tarde. El musulmán va por la mañana a la mezquita y vuelve a ella por la tarde, y Alá le prepara en el Paraíso una morada. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "OBSERVAD las oraciones, y hacedlas en la forma más excelente; y estad presentes ante Dios con devoción.",
+          "ref": "Corán 2:238"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تجوز الصلاة في كل مكان طاهر إلا الحمام والمقبرة ونحوهما، والقبلة هي الكعبة يستقبلها المصلي بقدر الاستطاعة، والصلاة في المسجد جماعة مضاعفة الأجر بسبع وعشرين درجة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La oración es lícita en todo lugar puro salvo el baño, el cementerio y semejantes, y la alquibla es la Kaaba a la que el que ora se orienta según la capacidad, y orar en la mezquita en congregación multiplica la recompensa en veintisiete grados."
+        }
+      ]
+    }
+  }
+}

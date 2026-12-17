@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "prayer-0012",
+  "windowId": "prayer",
+  "number": 12,
+  "status": "published",
+  "titles": {
+    "ar": "قراءة البسملة والفاتحة في الصلاة",
+    "es": "Recitar la basmala y la Fatiha en la oración"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الفاتحة ركن في كل ركعة لا تصح الصلاة بدونها للمنفرد والإمام، وتقرأ البسملة في أولها سراً أو جهراً بحسب الصلاة، ويقول المصلي آمين بعدها، ويتعلم المبتدئ الفاتحة تدريجياً ويصلي بحسب استطاعته حتى يحفظها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La Fatiha es un pilar en cada unidad sin el cual la oración no vale para el que ora solo y para el imán, se recita la basmala al principio en voz baja o alta según la oración, y quien ora dice amén tras ella, y el principiante aprende la Fatiha gradualmente y ora según su capacidad hasta memorizarla."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال النبي ﷺ: لا صلاة لمن لم يقرأ بفاتحة الكتاب. فالفاتحة ركن في كل ركعة، لا تصح الصلاة بدون قراءتها للمنفرد والإمام عند جمهور الفقهاء. قال تعالى: ولقد آتيناك سبعاً من المثاني والقرآن العظيم. فالمسلم يقرأ الفاتحة في كل ركعة من صلواته الخمس. قال النبي ﷺ: قال الله تعالى: قسمت الصلاة بيني وبين عبدي نصفين، فإذا قال العبد: الحمد لله رب العالمين، قال الله: حمدني عبدي. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "ref": "ٱلفاتحة: 1"
+        },
+        {
+          "t": "h2",
+          "x": "البسملة وآمين في الصلاة"
+        },
+        {
+          "t": "p",
+          "x": "تقرأ البسملة في أول الفاتحة في كل ركعة، وهي آية عند الشافعية وأول الفاتحة عند الجمهور، وتقرأ سراً في الصلوات الجهرية عند أكثر العلماء، وجهراً عند بعضهم في الفجر والمغرب والعشاء. قال النبي ﷺ: كان يسر البسملة في صلاته أحياناً ويجهر بها أحياناً. فالمسلم يقرأ البسملة في أول الفاتحة في كل ركعة. وبعد قراءة الفاتحة يقول المصلي: آمين. قال النبي ﷺ: إذا قال الإمام غير المغضوب عليهم ولا الضالين فقولوا آمين، فمن وافق قوله قول الملائكة غفر له ما تقدم من ذنبه. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+          "ref": "ٱلفاتحة: 5"
+        },
+        {
+          "t": "h2",
+          "x": "تعلم الفاتحة للمبتدئ وحكم المتابعة"
+        },
+        {
+          "t": "p",
+          "x": "المبتدئ الذي لم يحفظ الفاتحة بعد يتعلمها تدريجياً ويصلي بحسب استطاعته، فيقرأ ما تيسر له من القرآن في كل ركعة حتى يحفظ الفاتحة كاملة. قال تعالى: فاقرءوا ما تيسر منه. فالمسلم يصلي بما حفظه من القرآن وهو يتعلم الفاتحة. قال النبي ﷺ: خيركم من تعلم القرآن وعلمه. فالمسلم يتعلم الفاتحة ويعلمها غيره فينال خير الدنيا والآخرة. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+          "ref": "ٱلفاتحة: 6"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo el Profeta ﷺ: no hay oración para quien no recita la apertura del Libro. La Fatiha es un pilar en cada unidad, y la oración no vale sin recitarla para el que ora solo y para el imán según la mayoría de los juristas. Dijo Alá: y en verdad te dimos siete de las repetidas y el Corán inmenso. El musulmán recita la Fatiha en cada unidad de sus cinco oraciones. Dijo el Profeta ﷺ: dijo Alá, exaltado sea: dividí la oración entre Mí y mi siervo en dos mitades; cuando el siervo dice: alabado sea Alá, Señor de los mundos, dice Alá: mi siervo me alabó. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "En el Nombre de Dios, el Más Misericordioso, el Dispensador de Gracia",
+          "ref": "Corán 1:1"
+        },
+        {
+          "t": "h2",
+          "x": "La basmala y amén en la oración"
+        },
+        {
+          "t": "p",
+          "x": "Se recita la basmala al principio de la Fatiha en cada unidad, y es una aleya según los shafíes y el principio de la Fatiha según la mayoría, y se recita en voz baja en las oraciones en voz alta según la mayoría de los sabios, y en voz alta según algunos en el alba, el anochecer y la noche. Dijo el Profeta ﷺ: recitaba la basmala en voz baja en su oración a veces y la recitaba en voz alta a veces. El musulmán recita la basmala al principio de la Fatiha en cada unidad. Tras recitar la Fatiha, quien ora dice: amén. Dijo el Profeta ﷺ: cuando el imán diga: no el de los airados ni el de los extraviados, decid: amén; quien coincida su palabra con la palabra de los ángeles, se le perdonará lo que precedió de su pecado. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "A Ti sólo adoramos; sólo en Ti buscamos ayuda.",
+          "ref": "Corán 1:5"
+        },
+        {
+          "t": "h2",
+          "x": "Aprender la Fatiha para el principiante y norma del seguidor"
+        },
+        {
+          "t": "p",
+          "x": "El principiante que aún no memorizó la Fatiha la aprende gradualmente y ora según su capacidad, y recita lo que se le facilite del Corán en cada unidad hasta memorizar la Fatiha completa. Dijo Alá: recitad, pues, lo que se os facilite de él. El musulmán ora con lo que memorizó del Corán mientras aprende la Fatiha. Dijo el Profeta ﷺ: el mejor de vosotros es quien aprende el Corán y lo enseña. El musulmán aprende la Fatiha y la enseña a otro, y obtiene el bien de este mundo y del más allá. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "¡Guíanos por el camino recto –",
+          "ref": "Corán 1:6"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الفاتحة ركن في كل ركعة للمنفرد والإمام، وتقرأ البسملة في أولها ويقول آمين بعدها فيغفر الله له، والمبتدئ يتعلمها تدريجياً ويصلي بما تيسر، والمأموم يتبع مذهباً معتبراً في القراءة خلف الإمام."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La Fatiha es un pilar en cada unidad para el que ora solo y para el imán, se recita la basmala al principio y se dice amén tras ella y Alá le perdona, el principiante la aprende gradualmente y ora con lo que se le facilita, y el seguidor sigue una escuela válida en la recitación tras el imán."
+        }
+      ]
+    }
+  }
+}

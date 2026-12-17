@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "prayer-0008",
+  "windowId": "prayer",
+  "number": 8,
+  "status": "published",
+  "titles": {
+    "ar": "النية في الصلاة",
+    "es": "La intención en la oración"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "النية قصد القلب للصلاة المعينة بوقتها وعدد ركعاتها، ولا يشترط النطق بها بلسانه، وهي شرط لصحة الصلاة، فمن دخل الصلاة بلا نية لم تصح صلاته، ولا تصح النية بعد الشروع في الصلاة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La intención es que el corazón se proponga la oración concreta con su tiempo y el número de sus unidades, y no se exige pronunciarla con la lengua; es condición de la validez de la oración: quien entra en la oración sin intención, su oración no vale, y la intención no vale tras empezar la oración."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "النية في اللغة القصد والعزم، وفي الشرع قصد العبادة المعينة لله تعالى. قال النبي ﷺ: إنما الأعمال بالنيات وإنما لكل امرئ ما نوى. فالنية هي التي تميز العبادة عن العادة، فالصلاة بلا نية حركة جسدية لا عبادة. فالمسلم ينوي بقلبه الصلاة التي سيؤديها: الظهر مثلاً أربع ركعات فرضاً لله تعالى، ولا يحتاج إلى التلفظ بالنية بلسانه. قال النبي ﷺ: إنما الأعمال بالنيات. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوا۟ ٱللَّهَ مُخْلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ وَيُقِيمُوا۟ ٱلصَّلَوٰةَ وَيُؤْتُوا۟ ٱلزَّكَوٰةَ ۚ وَذَٰلِكَ دِينُ ٱلْقَيِّمَةِ",
+          "ref": "البينة: 5"
+        },
+        {
+          "t": "h2",
+          "x": "أحكام النية في الصلاة"
+        },
+        {
+          "t": "p",
+          "x": "من أحكام النية: أن تكون مقارنة لتكبيرة الإحرام، فلا تصح النية بعد الشروع في الصلاة. قال النبي ﷺ: إنما الأعمال بالنيات. فالمسلم ينوي قبل تكبيرة الإحرام ويقارن بها نيته. وأن تكون معينة للصلاة المخصوصة بفرضها ونفلها ووقتها، فلا تجزئ نية مطلقة بغير تعيين عند جمهور الفقهاء في الفرائض. قال النبي ﷺ: من صلى الظهر ناوياً العصر لم تجزئه صلاة الظهر. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ إِنَّ صَلَاتِى وَنُسُكِى وَمَحْيَاىَ وَمَمَاتِى لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "ref": "الأنعام: 162"
+        },
+        {
+          "t": "h2",
+          "x": "مواضع تعيين النية في الصلوات"
+        },
+        {
+          "t": "p",
+          "x": "يجب على المسلم تعيين النية في الصلوات الخمس المفروضة على حسب عدد ركعاتها وأوقاتها: الفجر ركعتان فرضاً، والظهر أربع ركعات فرضاً، والعصر أربع ركعات فرضاً، والمغرب ثلاث ركعات فرضاً، والعشاء أربع ركعات فرضاً. قال النبي ﷺ: إنما الأعمال بالنيات. فالمسلم يعين نيته للصلاة الحاضرة بوقتها وعدد ركعاتها قبل تكبيرة الإحرام. وأما النوافل المطلقة كقيام الليل والضحى فيكفي فيها نية الصلاة مطلقاً بلا تعيين عند جمهور العلماء. قال النبي ﷺ: صلاة الليل مثنى مثنى. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ إِنَّمَآ أَنَا۠ بَشَرٌۭ مِّثْلُكُمْ يُوحَىٰٓ إِلَىَّ أَنَّمَآ إِلَٰهُكُمْ إِلَٰهٌۭ وَٰحِدٌۭ ۖ فَمَن كَانَ يَرْجُوا۟ لِقَآءَ رَبِّهِۦ فَلْيَعْمَلْ عَمَلًۭا صَٰلِحًۭا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِۦٓ أَحَدًۢا",
+          "ref": "الكهف: 110"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La intención en el idioma es el propósito y la decisión; en la ley es proponerse la adoración concreta para Alá, exaltado sea. Dijo el Profeta ﷺ: ciertamente las obras dependen de las intenciones, y cada persona tiene según su intención. La intención es lo que distingue la adoración de la costumbre: la oración sin intención es un movimiento corporal, no una adoración. El musulmán se propone con el corazón la oración que va a cumplir: el mediodía, por ejemplo, cuatro unidades como obligación para Alá, exaltado sea, y no necesita pronunciar la intención con su lengua. Dijo el Profeta ﷺ: ciertamente las obras dependen de las intenciones. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Y sin embargo, no se les ordenó sino que adoraran a Dios, sinceros en su fe en Él solo, apartándose de todo lo falso; y que fueran constantes en la oración, y gastaran en limosnas: pues esta es una ley moral de probada solidez y claridad.",
+          "ref": "Corán 98:5"
+        },
+        {
+          "t": "h2",
+          "x": "Normas de la intención en la oración"
+        },
+        {
+          "t": "p",
+          "x": "Entre las normas de la intención: que sea simultánea a la glorificación inicial, y la intención no vale tras empezar la oración. Dijo el Profeta ﷺ: ciertamente las obras dependen de las intenciones. El musulmán se propone antes de la glorificación inicial y acompaña con ella su intención. Y que sea determinada para la oración concreta en su obligación, su voluntaria y su tiempo: la intención general sin determinación no basta en las obligaciones según la mayoría de los juristas. Dijo el Profeta ﷺ: quien ora el mediodía proponiéndose la tarde, no le servirá la oración del mediodía. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Di: “Ciertamente, mi oración, [todos] mis actos de adoración, mi vida y mi muerte son [sólo] para Dios, el Sustentador de todos los mundos,",
+          "ref": "Corán 6:162"
+        },
+        {
+          "t": "h2",
+          "x": "Lugares de determinar la intención en las oraciones"
+        },
+        {
+          "t": "p",
+          "x": "Es obligatorio al musulmán determinar la intención en las cinco oraciones obligatorias según el número de sus unidades y sus tiempos: el alba dos unidades como obligación, el mediodía cuatro unidades como obligación, la tarde cuatro unidades como obligación, el anochecer tres unidades como obligación, y la noche cuatro unidades como obligación. Dijo el Profeta ﷺ: ciertamente las obras dependen de las intenciones. El musulmán determina su intención para la oración presente con su tiempo y el número de sus unidades antes de la glorificación inicial. En cuanto a las oraciones voluntarias absolutas como la nocturna y la de la mañana tardía, basta en ellas la intención de la oración en general sin determinación según la mayoría de los sabios. Dijo el Profeta ﷺ: la oración de la noche es de dos en dos. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Di [Oh Profeta]: “¡Soy sólo un mortal como todos vosotros. Me ha sido revelado que vuestro Dios es un Dios Único. Así pues, quien espere [con anhelo y temor] el encuentro con su Sustentador [en el Día del Juicio], que haga buenas obras, y que no atribuya parte en la adoración debida a su Sustentador a nadie ni a nada!”",
+          "ref": "Corán 18:110"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "النية قصد القلب للصلاة المعينة بوقتها وعدد ركعاتها، لا يشترط النطق بها، وهي شرط صحة الصلاة تقارن تكبيرة الإحرام وتكون خالصة لله، فمن دخل بلا نية لم تصح صلاته."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La intención es que el corazón se proponga la oración concreta con su tiempo y el número de sus unidades; no se exige pronunciarla; es condición de la validez de la oración, acompaña a la glorificación inicial y es pura para Alá; quien entra sin intención, su oración no vale."
+        }
+      ]
+    }
+  }
+}
