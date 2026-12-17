@@ -52,8 +52,8 @@ import com.islam.paratodos.ui.lessons.LessonLang
 import com.islam.paratodos.ui.theme.AppAccent
 import com.islam.paratodos.ui.theme.AppFont
 
-private const val WHATSAPP_NUMBER = "+213770339035"
-private const val WHATSAPP_LINK = "https://wa.me/213770339035"
+private const val WHATSAPP_NUMBER = "+213770339835"
+private const val WHATSAPP_LINK = "https://wa.me/213770339835"
 private val WhatsAppGreen = Color(0xFF25D366)
 
 @StringRes

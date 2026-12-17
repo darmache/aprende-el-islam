@@ -231,7 +231,7 @@ fun AboutScreen(onBack: () -> Unit) {
                 )
                 Spacer(modifier = Modifier.width(10.dp))
                 Text(
-                    text = "+213770339035",
+                    text = "+213770339835",
                     fontSize = 16.sp,
                     fontWeight = FontWeight.Bold,
                     color = Color.White,

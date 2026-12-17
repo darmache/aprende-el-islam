@@ -42,8 +42,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.islam.paratodos.R
 
-private const val CONTACT_NUMBER = "+213770339035"
-private const val CONTACT_LINK = "https://wa.me/213770339035"
+private const val CONTACT_NUMBER = "+213770339835"
+private const val CONTACT_LINK = "https://wa.me/213770339835"
 private val ContactWhatsAppGreen = Color(0xFF25D366)
 
 /**
