@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "tawhid-0101",
+  "windowId": "tawhid",
+  "number": 101,
+  "status": "published",
+  "titles": {
+    "ar": "خرافات الطاقة والأبراج والعلوم الباطنية",
+    "es": "Supersticiones de la energía, los horóscopos y las ciencias esotéricas"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "من خرافات العصر تعلق الناس بطاقات غامضة وأبراج وعلوم باطنية تدعي معرفة الغيب والتأثير في الحظ والرزق، وهي من الكهانة والسحر الباطني المحرم شرعاً، والمسلم يتوكل على الله وحده ويطلب علاجه من القرآن والسنة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Entre las supersticiones de la época está el apego de la gente a energías misteriosas, horóscopos y ciencias esotéricas que pretenden conocer lo oculto e influir en la suerte y la provisión; son adivinación y magia esotérica prohibida por la ley, y el musulmán confía solo en Alá y busca su curación en el Corán y la Sunna."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "ظهرت في العصر الحديث خرافات كثيرة باسم الطاقة الكونية والطاقة الإيجابية والسلبية، والهالة الروحية، وقوانين الجذب، وتوازن الشاكرات، وقراءة الأبراج والطالع، والتنجيم والفلك الباطني. وكل هذه تدعي التأثير في الرزق والصحة والحظ بوسائل غامضة لا دليل شرعياً عليها، وبعضها يستعين بالجن والشياطين والتعاويذ. قال تعالى: قل لا يعلم من في السماوات والأرض الغيب إلا الله. فالمسلم يترك هذه الخرافات كلها، ويتوكل على الله وحده في كل أمره."
+        },
+        {
+          "t": "q",
+          "x": "قُل لَّا يَعْلَمُ مَن فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ٱلْغَيْبَ إِلَّا ٱللَّهُ ۚ وَمَا يَشْعُرُونَ أَيَّانَ يُبْعَثُونَ",
+          "ref": "النمل: 65"
+        },
+        {
+          "t": "h2",
+          "x": "قانون الجذب وادعاء التحكم في القدر"
+        },
+        {
+          "t": "p",
+          "x": "قانون الجذب المزعوم يدعي أن أفكار الإنسان تجذب إليه الخير والشر، وأنه يتحكم في قدره بمجرد التفكير الإيجابي، وهذا يناقض قدر الله الذي كتب كل شيء. قال تعالى: ما أصاب من مصيبة في الأرض ولا في أنفسكم إلا في كتاب من قبل أن نبرأها. فالمسلم يعلم أن القدر بيد الله وحده، لا بيد أفكار الإنسان ولا بطاقته. قال تعالى: قل لن يصيبنا إلا ما كتب الله لنا هو مولانا وعلى الله فليتوكل المؤمنون. فالمسلم يعمل بالأسباب الشرعية ويتوكل على الله، ولا يعتقد أن تفكيره يجذب قدره."
+        },
+        {
+          "t": "q",
+          "x": "قُل لَّن يُصِيبَنَآ إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا هُوَ مَوْلَىٰنَا ۚ وَعَلَى ٱللَّهِ فَلْيَتَوَكَّلِ ٱلْمُؤْمِنُونَ",
+          "ref": "التوبة: 51"
+        },
+        {
+          "t": "h2",
+          "x": "الطاقة الغامضة والشاكرات"
+        },
+        {
+          "t": "p",
+          "x": "حديث الطاقة وشاكرات الجسم وألوان الهالة من الخرافات المستوردة التي لا أصل لها في الإسلام، وبعض ممارساتها يستعين بأسماء جن وتعاويذ وثنية. قال النبي ﷺ: من أتى كاهناً فصدقه بما يقول فقد كفر بما أنزل على محمد ﷺ. فالمسلم لا يذهب إلى معالج طاقة ولا يصدق خرافته، وإنما يطلب شفاءه من الله وحده بالقرآن والدعاء والأسباب المشروعة. قال تعالى: وننزل من القرآن ما هو شفاء ورحمة للمؤمنين. فالمسلم يشفي بالقرآن، ولا يشفي بطاقة مزعومة."
+        },
+        {
+          "t": "q",
+          "x": "وَنُنَزِّلُ مِنَ ٱلْقُرْءَانِ مَا هُوَ شِفَآءٌۭ وَرَحْمَةٌۭ لِّلْمُؤْمِنِينَ ۙ وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا خَسَارًۭا",
+          "ref": "الإسراء: 82"
+        },
+        {
+          "t": "h2",
+          "x": "التمييز بين العلم والخرافة"
+        },
+        {
+          "t": "p",
+          "x": "العلم الحقيقي ما ثبت بالدليل القاطع والتجربة الصحيحة، كالطب المبني على التشخيص والعلاج، وأما خرافات الطاقة والأبراج فلا دليل عليها سوى الدعوى والتلبيس. قال تعالى: وما اتبع أكثرهم إلا ظناً إن الظن لا يغني من الحق شيئاً. فالمسلم يفرق بين علم نافع يأخذ به وخرافة باطلة يتركها، ويتوكل على الله في كل أمره. قال تعالى: ومن يتوكل على الله فهو حسبه. فالمسلم يترك الخرافات كلها ويتوكل على ربه وحده، ويسأل الله العافية والشفاء."
+        },
+        {
+          "t": "q",
+          "x": "وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ ۚ وَمَن يَتَوَكَّلْ عَلَى ٱللَّهِ فَهُوَ حَسْبُهُۥٓ ۚ إِنَّ ٱللَّهَ بَٰلِغُ أَمْرِهِۦ ۚ قَدْ جَعَلَ ٱللَّهُ لِكُلِّ شَىْءٍۢ قَدْرًۭا",
+          "ref": "الطلاق: 3"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aparecieron en la época moderna muchas supersticiones con el nombre de energía cósmica, energía positiva y negativa, aura espiritual, leyes de atracción, equilibrio de chakras, lectura de horóscopos y suerte, astrología y astronomía esotérica. Todo ello pretende influir en la provisión, la salud y la suerte por medios misteriosos sin prueba legal sobre ellos, y parte de ello busca ayuda en genios, demonios y conjuros. Dijo Alá: di: nadie en los cielos y la tierra conoce lo oculto sino Alá. El musulmán deja todas estas supersticiones, y confía solo en Alá en todo su asunto."
+        },
+        {
+          "t": "q",
+          "x": "Di: \"Nadie en los cielos ni en la tierra conoce la realidad oculta [de algo existente: nadie la conoce] excepto Dios.\"Como tampoco pueden percibir [quienes están vivos] cuándo serán resucitados:",
+          "ref": "Corán 27:65"
+        },
+        {
+          "t": "h2",
+          "x": "La ley de atracción y pretender controlar el destino"
+        },
+        {
+          "t": "p",
+          "x": "La pretendida ley de atracción afirma que los pensamientos de la persona atraen hacia ella el bien y el mal, y que controla su destino con solo pensar positivamente, y esto contradice el decreto de Alá que escribió todo. Dijo Alá: ninguna calamidad alcanza en la tierra ni en vosotros mismos sino que está en un Libro antes de que la creáramos. El musulmán sabe que el destino está solo en mano de Alá, no en mano de los pensamientos de la persona ni de su energía. Dijo Alá: di: no nos alcanzará sino lo que Alá escribió para nosotros; Él es nuestro protector, y en Alá que confíen los creyentes. El musulmán obra con las causas lícitas y confía en Alá, y no cree que su pensamiento atrae su destino."
+        },
+        {
+          "t": "q",
+          "x": "Di: “¡Nada nos puede sobrevenir salvo lo que Dios ha decretado! Él es nuestro Señor Supremo; y ¡qué en Dios pongan los creyentes toda su confianza!”",
+          "ref": "Corán 9:51"
+        },
+        {
+          "t": "h2",
+          "x": "La energía misteriosa y los chakras"
+        },
+        {
+          "t": "p",
+          "x": "Hablar de la energía, los chakras del cuerpo y los colores del aura son supersticiones importadas sin fundamento en el islam, y parte de sus prácticas busca ayuda en nombres de genios, conjuros y paganismo. Dijo el Profeta ﷺ: quien va a un adivino y le cree lo que dice, ha negado lo que se hizo descender sobre Muhammad ﷺ. El musulmán no va a un sanador de energía ni cree su superstición, sino que pide su curación solo a Alá con el Corán, la súplica y las causas lícitas. Dijo Alá: y hacemos descender del Corán lo que es curación y misericordia para los creyentes. El musulmán se cura con el Corán, y no se cura con una energía pretendida."
+        },
+        {
+          "t": "q",
+          "x": "ASÍ HACEMOS descender gradualmente por medio de este Qur’án todo aquello que da salud [al espíritu] y es una misericordia para quienes creen [en Nosotros], mientras que a los malhechores no hace sino aumentar su perdición:",
+          "ref": "Corán 17:82"
+        },
+        {
+          "t": "h2",
+          "x": "Distinción entre ciencia y superstición"
+        },
+        {
+          "t": "p",
+          "x": "La ciencia verdadera es lo confirmado con prueba concluyente y experiencia correcta, como la medicina fundada en el diagnóstico y el tratamiento; en cuanto a las supersticiones de la energía y los horóscopos, no hay prueba sobre ellas sino la pretensión y el engaño. Dijo Alá: y la mayoría de ellos no sigue sino una suposición; ciertamente la suposición no beneficia en nada frente a la verdad. El musulmán distingue entre una ciencia beneficiosa que toma y una superstición falsa que deja, y confía en Alá en todo su asunto. Dijo Alá: y quien confía en Alá, Él le basta. El musulmán deja todas las supersticiones y confía solo en su Señor, y pide a Alá bienestar y curación."
+        },
+        {
+          "t": "q",
+          "x": "y le provee de una forma insospechada; y para aquel que pone su confianza en Dios, Él [solo] le basta. Realmente, Dios consigue siempre Su propósito: [y,] en verdad, Dios ha asignado a cada cosa su [plazo y su] medida.",
+          "ref": "Corán 65:3"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "خرافات الطاقة والأبراج وقانون الجذب والشاكرات ادعاءات غيبية بلا دليل شرعي، وبعضها كهانة وسحر باطني، والمسلم يتوكل على الله وحده ويطلب الشفاء بالقرآن والدعاء والأسباب المشروعة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las supersticiones de la energía, los horóscopos, la ley de atracción y los chakras son pretensiones de lo oculto sin prueba legal, y parte de ellas es adivinación y magia esotérica; el musulmán confía solo en Alá y pide la curación con el Corán, la súplica y las causas lícitas."
+        }
+      ]
+    }
+  }
+}

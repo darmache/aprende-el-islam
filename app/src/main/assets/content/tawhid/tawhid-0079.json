@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "tawhid-0079",
+  "windowId": "tawhid",
+  "number": 79,
+  "status": "published",
+  "titles": {
+    "ar": "التنجيم والأبراج وقراءة الطالع",
+    "es": "La astrología, los horóscopos y leer la suerte"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التنجيم نسبة الحوادث إلى الكواكب والنجوم، وهو نوع من السحر والكهانة، وقراءة الأبراج والطالع ادعاء علم الغيب، وكلها محرمة لأنها شرك أصغر أو أكبر بحسب الاعتقاد، والمسلم يتوكل على الله ويقرأ القرآن."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La astrología es atribuir los acontecimientos a los planetas y las estrellas; es una clase de magia y adivinación; y leer los horóscopos y la suerte es pretender el conocimiento de lo oculto; todo ello está prohibido porque es idolatría menor o mayor según la creencia; y el musulmán confía en Alá y recita el Corán."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال النبي ﷺ: من اقتبس علماً من النجوم اقتبس شعبة من السحر زاد ما زاد. وقال: إن الله بعثني رحمة ونعمة للعالمين ومحقت السيئات والكهانة والسحر والنجوم. فالتنجيم شعبة من السحر لأنه يربط أحداث الكون بحركات النجوم والكواكب. قال تعالى: ما فرطنا في الكتاب من شيء. فالمسلم يعلم أن أحداث الكون بيد الله وحده، لا بيد النجوم والكواكب. قال تعالى: إن في خلق السماوات والأرض واختلاف الليل والنهار لآيات لأولي الألباب."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ فِى خَلْقِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَٰفِ ٱلَّيْلِ وَٱلنَّهَارِ لَءَايَٰتٍۢ لِّأُو۟لِى ٱلْأَلْبَٰبِ",
+          "ref": "ال عمران: 190"
+        },
+        {
+          "t": "h2",
+          "x": "قراءة الأبراج والطالع"
+        },
+        {
+          "t": "p",
+          "x": "قراءة الأبراج والفنجان والكف والطالع ادعاء علم الغيب بوسائل باطلة، وهي من الكهانة المحرمة. قال النبي ﷺ: من أتى عرافاً فسأله عن شيء لم تقبل له صلاة أربعين ليلة. فالمسلم لا يقرأ برجه ولا طالعه ولا يصدقه، ولو كان على سبيل التسلية، لأن فيه تشبهاً بالكهنة وتقريراً للباطل. قال تعالى: قل لا أملك لنفسي نفعاً ولا ضراً إلا ما شاء الله ولو كنت أعلم الغيب لاستكثرت من الخير وما مسني السوء. فالمسلم يوقن أن الغيب لله وحده."
+        },
+        {
+          "t": "q",
+          "x": "قُل لَّآ أَمْلِكُ لِنَفْسِى نَفْعًۭا وَلَا ضَرًّا إِلَّا مَا شَآءَ ٱللَّهُ ۚ وَلَوْ كُنتُ أَعْلَمُ ٱلْغَيْبَ لَٱسْتَكْثَرْتُ مِنَ ٱلْخَيْرِ وَمَا مَسَّنِىَ ٱلسُّوٓءُ ۚ إِنْ أَنَا۠ إِلَّا نَذِيرٌۭ وَبَشِيرٌۭ لِّقَوْمٍۢ يُؤْمِنُونَ",
+          "ref": "الأعراف: 188"
+        },
+        {
+          "t": "h2",
+          "x": "الفرق بين علم الفلك والتنجيم"
+        },
+        {
+          "t": "p",
+          "x": "علم الفلك دراسة حركة النجوم والكواكب وحساب مساراتها لأغراض علمية كتحديد القبلة وأوقات الصلاة، وهو علم مباح بل مطلوب في الشرع للاهتداء. قال تعالى: وجعلنا السماء سقفاً محفوظاً. وقال تعالى: هو الذي جعل الشمس ضياء والقمر نوراً وقدره منازل لتعلموا عدد السنين والحساب. فالمسلم يدرس الفلك للعلم والاهتداء، ولا يستعمله للتنجيم ومعرفة الغيب. قال تعالى: إن في ذلك لآيات لقوم يتفكرون. فالمسلم يستعمل علم النجوم في الاهتداء لا في الادعاء."
+        },
+        {
+          "t": "q",
+          "x": "هُوَ ٱلَّذِى جَعَلَ ٱلشَّمْسَ ضِيَآءًۭ وَٱلْقَمَرَ نُورًۭا وَقَدَّرَهُۥ مَنَازِلَ لِتَعْلَمُوا۟ عَدَدَ ٱلسِّنِينَ وَٱلْحِسَابَ ۚ مَا خَلَقَ ٱللَّهُ ذَٰلِكَ إِلَّا بِٱلْحَقِّ ۚ يُفَصِّلُ ٱلْءَايَٰتِ لِقَوْمٍۢ يَعْلَمُونَ",
+          "ref": "يونس: 5"
+        },
+        {
+          "t": "h2",
+          "x": "علاج التعلق بالأبراج"
+        },
+        {
+          "t": "p",
+          "x": "علاج التعلق بالأبراج يكون بمعرفة أن النافع الضار هو الله وحده، وأن الغيب لله وحده، وأن النجوم مخلوقات لا تملك نفعاً ولا ضراً. قال تعالى: ما أشهدتهم خلق السماوات والأرض ولا خلق أنفسهم. فالمسلم يترك قراءة الأبراج كلها، ويتوكل على الله، ويقرأ القرآن الذي فيه شفاء له من كل سوء. قال تعالى: وإذا مرضت فهو يشفين. فالمسلم يطلب العافية من الله وحده، ولا يطلبها من نجم ولا برج ولا كاهن."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ",
+          "ref": "الشعراء: 80"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo el Profeta ﷺ: quien toma un conocimiento de las estrellas, toma una rama de la magia, tanto como aumenta. Y dijo: ciertamente Alá me envió como misericordia y favor para los mundos, y borré las malas acciones, la adivinación, la magia y las estrellas. La astrología es una rama de la magia porque liga los acontecimientos del universo a los movimientos de las estrellas y los planetas. Dijo Alá: no hemos omitido nada en el Libro. El musulmán sabe que los acontecimientos del universo están en mano de Alá solo, no en mano de las estrellas y los planetas. Dijo Alá: ciertamente en la creación de los cielos y la tierra y la alternancia de la noche y el día hay aleyas para la gente de intelecto."
+        },
+        {
+          "t": "q",
+          "x": "Verdaderamente, en la creación de los cielos y de la tierra, y en la sucesión de la noche y el día hay, ciertamente, mensajes para todos los dotados de perspicacia,",
+          "ref": "Corán 3:190"
+        },
+        {
+          "t": "h2",
+          "x": "Leer los horóscopos y la suerte"
+        },
+        {
+          "t": "p",
+          "x": "Leer los horóscopos, la taza, la palma de la mano y la suerte es pretender el conocimiento de lo oculto por medios falsos, y es adivinación prohibida. Dijo el Profeta ﷺ: quien va a un agorero y le pregunta por algo, no se le aceptará su oración durante cuarenta noches. El musulmán no lee su horóscopo, ni su suerte, ni lo cree, aunque sea por entretenimiento, porque en ello hay semejanza a los adivinos y confirmación de la falsedad. Dijo Alá: di: no poseo para mí beneficio ni daño salvo lo que Alá quiere; y si conociera lo oculto, habría multiplicado el bien y no me habría tocado un mal. El musulmán está seguro de que lo oculto es de Alá solo."
+        },
+        {
+          "t": "q",
+          "x": "Di [Oh Profeta]: “No está en mi poder atraer hacia mí beneficios ni evitarme los daños, salvo en lo que Dios quiera. Y si conociera lo que está fuera del alcance de la percepción humana, ciertamente abundaría en bienes y el mal no me habría tocado. No soy sino un advertidor y un portador de buenas nuevas para gentes dispuestas a creer.”",
+          "ref": "Corán 7:188"
+        },
+        {
+          "t": "h2",
+          "x": "Diferencia entre astronomía y astrología"
+        },
+        {
+          "t": "p",
+          "x": "La astronomía es estudiar el movimiento de las estrellas y los planetas y calcular sus trayectorias con fines científicos como determinar la alquibla y los tiempos de la oración, y es una ciencia permitida, incluso requerida en la ley para guiarse. Dijo Alá: e hicimos el cielo un techo protegido. Y dijo Alá: Él es quien hizo el sol luminoso y la luna luz y la determinó por estaciones, para que sepáis el número de los años y el cálculo. El musulmán estudia la astronomía para la ciencia y la guía, y no la usa para la astrología y conocer lo oculto. Dijo Alá: ciertamente en ello hay aleyas para una gente que reflexiona. El musulmán usa la ciencia de las estrellas para guiarse, no para pretender."
+        },
+        {
+          "t": "q",
+          "x": "Él es quien ha hecho el sol como [fuente de] luz radiante y la luna una luz [reflejada], y le ha designado fases para que sepáis como computar los años y medir [el tiempo]. Dios no ha creado nada de esto sino conforme a una verdad [intrínseca].Él expone con claridad estos mensajes para una gente de conocimiento [innato]:",
+          "ref": "Corán 10:5"
+        },
+        {
+          "t": "h2",
+          "x": "Tratamiento del apego a los horóscopos"
+        },
+        {
+          "t": "p",
+          "x": "El tratamiento del apego a los horóscopos es saber que quien beneficia y daña es Alá solo, que lo oculto es de Alá solo, y que las estrellas son criaturas que no poseen beneficio ni daño. Dijo Alá: no los hice testigos de la creación de los cielos y la tierra ni de su propia creación. El musulmán deja de leer todos los horóscopos, confía en Alá y recita el Corán, en el que hay curación para él de todo mal. Dijo Alá: y cuando enfermo, Él me cura. El musulmán pide el bienestar solo a Alá, y no lo pide a una estrella, ni a un horóscopo, ni a un adivino."
+        },
+        {
+          "t": "q",
+          "x": "y cuando caigo enfermo, es Él quien me devuelve la salud,",
+          "ref": "Corán 26:80"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التنجيم شعبة من السحر لأنه ينسب الحوادث إلى النجوم، وقراءة الأبراج والطالع ادعاء للغيب، وعلم الفلك للاهتداء مباح، والغيب لله وحده، والمسلم يترك الأبراج ويتوكل على الله ويقرأ القرآن."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La astrología es una rama de la magia porque atribuye los acontecimientos a las estrellas; leer los horóscopos y la suerte es pretender lo oculto; la astronomía para guiarse es permitida; lo oculto es de Alá solo; y el musulmán deja los horóscopos, confía en Alá y recita el Corán."
+        }
+      ]
+    }
+  }
+}

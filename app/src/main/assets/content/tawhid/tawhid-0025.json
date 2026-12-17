@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "tawhid-0025",
+  "windowId": "tawhid",
+  "number": 25,
+  "status": "published",
+  "titles": {
+    "ar": "إفراد الله بالصلاة والزكاة والصيام والحج",
+    "es": "Dedicar a Alá en exclusiva en la oración, el zakat, el ayuno y el Hayy"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "العبادات الكبرى الخمس أركان لا تصح إلا خالصة لله: الصلاة لا تصلى إلا له، والزكاة لا تؤدى إلا ابتغاء وجهه، والصوم سر بينه وبين عبده، والحج لا يقصد به إلا بيته الحرام، فمن صرف شيئاً منها لغيره فقد أشرك."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las cinco grandes adoraciones, los pilares, no valen sino puras para Alá: la oración no se ora sino para Él, el zakat no se da sino buscando su rostro, el ayuno es secreto entre Él y su siervo, y el Hayy no se busca con él sino su Casa Sagrada; quien divierte algo de ellas a otro ha incurrido en idolatría."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الصلاة أعظم العبادات البدنية، وهي عماد الدين وأول ما يحاسب عليه العبد يوم القيامة. وإخلاصها لله شرط قبولها، فمن صلى رياءً للناس أو سمعة لم تقبل صلاته. قال تعالى: قل إن صلاتي ونسكي ومحياي ومماتي لله رب العالمين لا شريك له وبذلك أمرت وأنا أول المسلمين. فالصلاة لله وحده، وحياته ومماته لله وحده لا شريك له في عبادته."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ إِنَّ صَلَاتِى وَنُسُكِى وَمَحْيَاىَ وَمَمَاتِى لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "ref": "الأنعام: 162"
+        },
+        {
+          "t": "h2",
+          "x": "الزكاة والصوم خالصان لله"
+        },
+        {
+          "t": "p",
+          "x": "الزكاة ركن من أركان الإسلام، وهي حق الفقراء في مال الأغنياء، لا تقبل إن أخرجت رياءً أو مباهاة. قال تعالى: إنما الصدقات للفقراء والمساكين. والصوم عبادة سرية بين العبد وربه، لا يطلع عليها أحد إلا الله، قال في الحديث القدسي: الصوم لي وأنا أجزي به. فالمسلم يخلص زكاته ويخفي صدقته، ويصوم مخلصاً لا يبتغي بذلك ثناء الناس ولا مدحهم."
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّمَا ٱلصَّدَقَٰتُ لِلْفُقَرَآءِ وَٱلْمَسَٰكِينِ وَٱلْعَٰمِلِينَ عَلَيْهَا وَٱلْمُؤَلَّفَةِ قُلُوبُهُمْ وَفِى ٱلرِّقَابِ وَٱلْغَٰرِمِينَ وَفِى سَبِيلِ ٱللَّهِ وَٱبْنِ ٱلسَّبِيلِ ۖ فَرِيضَةًۭ مِّنَ ٱللَّهِ ۗ وَٱللَّهُ عَلِيمٌ حَكِيمٌۭ",
+          "ref": "التوبة: 60"
+        },
+        {
+          "t": "h2",
+          "x": "الحج قصداً خالصاً لله"
+        },
+        {
+          "t": "p",
+          "x": "الحج ركن عظيم، وهو قصد بيت الله الحرام لأداء المناسك، ولا يقصد به رياء ولا تجارة ولا سياحة. قال تعالى: ولله على الناس حج البيت من استطاع إليه سبيلا. ومن حج ليُقال حاج أو مغنٍ فقد أشرك في حجه، وليس له عند الله أجر. فالمسلم يحج مخلصاً تائباً، ويترك المعاصي في حجه، ويرجو أن يتقبل الله نسكه ويغفر ذنوبه."
+        },
+        {
+          "t": "q",
+          "x": "فِيهِ ءَايَٰتٌۢ بَيِّنَٰتٌۭ مَّقَامُ إِبْرَٰهِيمَ ۖ وَمَن دَخَلَهُۥ كَانَ ءَامِنًۭا ۗ وَلِلَّهِ عَلَى ٱلنَّاسِ حِجُّ ٱلْبَيْتِ مَنِ ٱسْتَطَاعَ إِلَيْهِ سَبِيلًۭا ۚ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ عَنِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 97"
+        },
+        {
+          "t": "h2",
+          "x": "الخلاصة في العبادات الكبرى"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: وما أمروا إلا ليعبدوا الله مخلصين له الدين حنفاء ويقيموا الصلاة ويؤتوا الزكاة وذلك دين القيمة. فالإخلاص هو روح العبادة، والمتابعة للسنة هي صورتها الصحيحة. فالمسلم يؤدي الصلاة والزكاة والصوم والحج كاملة خالصة لله موافقة لسنة نبيه ﷺ، ويسأل ربه القبول والثبات عليها."
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوا۟ ٱللَّهَ مُخْلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ وَيُقِيمُوا۟ ٱلصَّلَوٰةَ وَيُؤْتُوا۟ ٱلزَّكَوٰةَ ۚ وَذَٰلِكَ دِينُ ٱلْقَيِّمَةِ",
+          "ref": "البينة: 5"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La oración es la mayor de las adoraciones corporales, es el pilar de la religión y lo primero por lo que se juzgará al siervo el Día de la Resurrección. La sinceridad en ella es condición de su aceptación, y quien ora por ostentación ante la gente o por ser oído no se le acepta su oración. Dijo Alá: di: ciertamente mi oración, mi sacrificio, mi vida y mi muerte son para Alá, Señor de los mundos, sin asociado; con eso se me ordenó y soy el primero de los sometidos. La oración es para Alá solo, y su vida y su muerte son para Alá solo sin asociado en su adoración."
+        },
+        {
+          "t": "q",
+          "x": "Di: “Ciertamente, mi oración, [todos] mis actos de adoración, mi vida y mi muerte son [sólo] para Dios, el Sustentador de todos los mundos,",
+          "ref": "Corán 6:162"
+        },
+        {
+          "t": "h2",
+          "x": "El zakat y el ayuno sinceros para Alá"
+        },
+        {
+          "t": "p",
+          "x": "El zakat es un pilar del islam, y es el derecho de los pobres en el dinero de los ricos; no se acepta si se saca por ostentación o presunción. Dijo Alá: ciertamente las limosnas son para los pobres y los necesitados. El ayuno es una adoración secreta entre el siervo y su Señor, en la que nadie se entera sino Alá; dijo en el hadiz sagrado: el ayuno es para Mí y Yo recompenso por él. El musulmán purifica su zakat y oculta su limosna, y ayuna sincero sin buscar con ello alabanza ni elogio de la gente."
+        },
+        {
+          "t": "q",
+          "x": "Las ofrendas dadas por Dios son sólo para los pobres, los necesitados, los que se ocupan de ellas, aquellos cuyos corazones deben ser reconciliados, para la liberación de seres humanos de la esclavitud, [para] aquellos que están agobiados por deudas, [para toda lucha] por la causa de Dios y [para] el viajero: [esta es] una prescripción de Dios --y Dios es omnisciente, sabio.",
+          "ref": "Corán 9:60"
+        },
+        {
+          "t": "h2",
+          "x": "El Hayy con intención sincera para Alá"
+        },
+        {
+          "t": "p",
+          "x": "El Hayy es un pilar inmenso, y consiste en dirigirse a la Casa Sagrada de Alá para cumplir los ritos, y no se busca con él ostentación, ni comercio, ni turismo. Dijo Alá: y corresponde a los hombres, por Alá, peregrinar a la Casa, para quien pueda encontrar camino a ella. Quien peregrina para que se diga peregrino o rico ha incurrido en idolatría en su Hayy, y no tiene para él recompensa ante Alá. El musulmán peregrina sincero y arrepentido, deja los pecados en su Hayy y espera que Alá acepte su rito y perdone sus pecados."
+        },
+        {
+          "t": "q",
+          "x": "en donde hay mensajes claros. [Es] el lugar en el que Abraham se situaba; quien entra en él encuentra paz interior. Así, la peregrinación al Templo es un deber impuesto por Dios a todos aquellos que puedan realizarla. Y en cuanto a aquellos que niegan la verdad --ciertamente, Dios puede prescindir de todos los mundos.",
+          "ref": "Corán 3:97"
+        },
+        {
+          "t": "h2",
+          "x": "Conclusión en las grandes adoraciones"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: y no se les ordenó sino que adoraran a Alá, sinceros con Él en la religión, inclinados a la verdad, establecieran la oración y dieran el zakat; y esa es la religión recta. La sinceridad es el alma de la adoración, y el seguimiento de la Sunna es su forma correcta. El musulmán cumple la oración, el zakat, el ayuno y el Hayy completos, sinceros para Alá y conformes a la Sunna de su Profeta ﷺ, y pide a su Señor la aceptación y la firmeza en ellos."
+        },
+        {
+          "t": "q",
+          "x": "Y sin embargo, no se les ordenó sino que adoraran a Dios, sinceros en su fe en Él solo, apartándose de todo lo falso; y que fueran constantes en la oración, y gastaran en limosnas: pues esta es una ley moral de probada solidez y claridad.",
+          "ref": "Corán 98:5"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الصلاة والزكاة والصوم والحج لا تقبل إلا خالصة لله موافقة للسنة، فمن صلى رياءً أو زكى مباهاةً أو حج ليقال لم يقبل عمله، والإخلاص روح العبادة والمتابعة صورتها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La oración, el zakat, el ayuno y el Hayy no se aceptan sino sinceros para Alá y conformes a la Sunna; quien ora por ostentación, da el zakat presumiendo o peregrina para que se diga, su obra no es aceptada; la sinceridad es el alma de la adoración y el seguimiento su forma."
+        }
+      ]
+    }
+  }
+}

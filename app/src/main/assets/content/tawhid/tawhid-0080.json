@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "tawhid-0080",
+  "windowId": "tawhid",
+  "number": 80,
+  "status": "published",
+  "titles": {
+    "ar": "الأنواء والخرافات في المطر والكواكب",
+    "es": "Fenómenos atmosféricos y supersticiones sobre la lluvia y los planetas"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الأنواء هي سقوط النجوم، وكان العرب ينسبون المطر إلى النوء فيقولون مطرنا بنوء كذا، وقد نهى النبي ﷺ عن ذلك وعدّه شركاً أصغر إذا اعتقد أن النوء هو الممطر، والمسلم ينسب المطر إلى الله وحده."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los fenómenos son la caída de las estrellas, y los árabes atribuían la lluvia al fenómeno diciendo: llovió sobre nosotros con tal fenómeno; el Profeta ﷺ lo prohibió y lo contó como idolatría menor si se cree que el fenómeno es quien hace llover; y el musulmán atribuye la lluvia solo a Alá."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال النبي ﷺ لأصحابه: أتدرون ماذا قال ربكم؟ قالوا: الله ورسوله أعلم. قال: أصبح من عبادي مؤمن بي وكافر. فأما من قال: مطرنا بفضل الله ورحمته فذلك مؤمن بي كافر بالكواكب، وأما من قال: مطرنا بنوء كذا وكذا فذلك كافر بي مؤمن بالكواكب. فالحديث يبين أن نسبة المطر إلى النجوم كفر بالله وإيمان بالكواكب. قال تعالى: وهو الذي يرسل الرياح بشراً بين يدي رحمته حتى إذا أقلت سحاباً ثقالاً سقناه لبلد ميت. فالمسلم ينسب المطر إلى الله وحده، ولا ينسبه إلى نوء ولا نجم. قال تعالى: أفرأيتم الماء الذي تشربون أأنتم أنزلتموه من المزنة أم نحن المنزلون."
+        },
+        {
+          "t": "q",
+          "x": "أَفَرَءَيْتُمُ ٱلْمَآءَ ٱلَّذِى تَشْرَبُونَ",
+          "ref": "الواقعة: 68"
+        },
+        {
+          "t": "h2",
+          "x": "شرح الحديث لغير المتخصص"
+        },
+        {
+          "t": "p",
+          "x": "النوء هنا هو العلامة والنمط في السماء الذي عرفه العرب، وكانوا يقولون: مطرنا بنوء كذا، أي بسبب سقوط نجم كذا في الغرب وطلوع نجم آخر في الشرق. فالمسلم لا يقول هذا القول، ولا يصدقه، وإن علم أن المطر من الله قال: مطرنا بفضل الله ورحمته. قال تعالى: وينزل الغيث من بعد ما قنطوا وينشر رحمته. فالمسلم يشكر ربه على نعمة المطر، ويسأله المزيد من فضله. قال تعالى: وهو الذي يرسل الرياح بشراً بين يدي رحمته."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَلَوْ بَسَطَ ٱللَّهُ ٱلرِّزْقَ لِعِبَادِهِۦ لَبَغَوْا۟ فِى ٱلْأَرْضِ وَلَٰكِن يُنَزِّلُ بِقَدَرٍۢ مَّا يَشَآءُ ۚ إِنَّهُۥ بِعِبَادِهِۦ خَبِيرٌۢ بَصِيرٌۭ",
+          "ref": "الشورى: 27"
+        },
+        {
+          "t": "h2",
+          "x": "خرافات معاصرة حول الطقس"
+        },
+        {
+          "t": "p",
+          "x": "من الخرافات المعاصرة نسبة الزلازل والأعاصير والأوبئة إلى حركات الكواكب وتأثير النجوم، وهي من باب نسبة الحوادث إلى الأسباب الباطلة. قال تعالى: وما تشاءون إلا أن يشاء الله. فالمسلم يعلم أن كل شيء بإذن الله وحده، ولا تأثير لنجم ولا كوكب من دون الله. قال تعالى: وما من دابة في الأرض ولا طائر يطير بجناحيه إلا أمم أمثالكم ما فرطنا في الكتاب من شيء. فالمسلم يتوكل على الله في كل أمره، ولا ينسب الأحداث لغيره."
+        },
+        {
+          "t": "q",
+          "x": "وَمَا مِن دَآبَّةٍۢ فِى ٱلْأَرْضِ وَلَا طَٰٓئِرٍۢ يَطِيرُ بِجَنَاحَيْهِ إِلَّآ أُمَمٌ أَمْثَالُكُم ۚ مَّا فَرَّطْنَا فِى ٱلْكِتَٰبِ مِن شَىْءٍۢ ۚ ثُمَّ إِلَىٰ رَبِّهِمْ يُحْشَرُونَ",
+          "ref": "الأنعام: 38"
+        },
+        {
+          "t": "h2",
+          "x": "موقف المؤمن من الظواهر الطبيعية"
+        },
+        {
+          "t": "p",
+          "x": "المؤمن يرى الظواهر الطبيعية آيات من الله: المطر والريح والزلزال والكسوف، فيعتبر بها ويكثر من ذكر الله والاستغفار. قال النبي ﷺ: إن الشمس والقمر آيتان من آيات الله لا ينكسفان لموت أحد ولا لحياته. فالمسلم يصلي صلاة الكسوف ويذكر الله عند الظواهر، ولا ينسبها لموت عظيم ولا لحياة عظيم. قال تعالى: وآياته الليل والنهار والشمس والقمر لا تسجدوا للشمس ولا للقمر واسجدوا لله الذي خلقهن إن كنتم إياه تعبدون."
+        },
+        {
+          "t": "q",
+          "x": "وَمِنْ ءَايَٰتِهِ ٱلَّيْلُ وَٱلنَّهَارُ وَٱلشَّمْسُ وَٱلْقَمَرُ ۚ لَا تَسْجُدُوا۟ لِلشَّمْسِ وَلَا لِلْقَمَرِ وَٱسْجُدُوا۟ لِلَّهِ ٱلَّذِى خَلَقَهُنَّ إِن كُنتُمْ إِيَّاهُ تَعْبُدُونَ",
+          "ref": "فصلت: 37"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo el Profeta ﷺ a sus compañeros: ¿sabéis lo que dijo vuestro Señor? Dijeron: Alá y su Mensajero saben más. Dijo: esta mañana, entre mis siervos hay quien cree en Mí y quien no cree. Quien dice: llovió por el favor de Alá y su misericordia, ese cree en Mí y no cree en los astros; y quien dice: llovió por tal y tal fenómeno, ese no cree en Mí y cree en los astros. El hadiz explica que atribuir la lluvia a las estrellas es incredulidad en Alá y fe en los astros. Dijo Alá: y Él es quien envía los vientos como albricias ante su misericordia; cuando llevan nubes pesadas, las conducimos a una tierra muerta. El musulmán atribuye la lluvia solo a Alá, y no la atribuye a un fenómeno ni a una estrella. Dijo Alá: ¿habéis visto el agua que bebéis? ¿La hicisteis descender vosotros de la nube o somos Nosotros quienes la hacemos descender?"
+        },
+        {
+          "t": "q",
+          "x": "¿Habéis considerado alguna vez el agua que bebéis?",
+          "ref": "Corán 56:68"
+        },
+        {
+          "t": "h2",
+          "x": "Explicación del hadiz para el no especialista"
+        },
+        {
+          "t": "p",
+          "x": "La palabra fenómeno aquí significa la señal y el patrón en el cielo que conocían los árabes, y decían: llovió por tal fenómeno, es decir, por la caída de tal estrella en occidente y la salida de otra estrella en oriente. El musulmán no dice esta expresión ni la cree, y si sabe que la lluvia viene de Alá dice: llovió por el favor de Alá y su misericordia. Dijo Alá: y hace descender la lluvia tras haber desesperado, y extiende su misericordia. El musulmán agradece a su Señor el favor de la lluvia, y le pide más de su favor. Dijo Alá: y Él es quien envía los vientos como albricias ante su misericordia."
+        },
+        {
+          "t": "q",
+          "x": "Pues, si Dios concediera [en este mundo] abundancia de sustento a [todos] Sus siervos, se conducirían con gran insolencia en la tierra: antes bien, hace descender [Su gracia] en la medida justa según Le place: pues, ciertamente, Él es plenamente consciente de [las necesidades de] Sus siervos, y los ve a todos.",
+          "ref": "Corán 42:27"
+        },
+        {
+          "t": "h2",
+          "x": "Supersticiones contemporáneas sobre el clima"
+        },
+        {
+          "t": "p",
+          "x": "Entre las supersticiones contemporáneas está atribuir los terremotos, los huracanes y las epidemias a los movimientos de los planetas y la influencia de las estrellas, y es de atribuir los acontecimientos a las causas falsas. Dijo Alá: y no queréis sino que Alá quiera. El musulmán sabe que todo es con permiso de Alá solo, y no hay influencia de una estrella ni de un planeta sin Alá. Dijo Alá: y no hay criatura en la tierra ni ave que vuele con sus alas sino comunidades como vosotros; no omitimos nada en el Libro. El musulmán confía en Alá en todo su asunto, y no atribuye los acontecimientos a otro que Él."
+        },
+        {
+          "t": "q",
+          "x": "aunque no hay animal que camine sobre la tierra ni ave que vuele con sus dos alas, que no forme comunidades como vosotros: ningún detalle hemos descuidado en Nuestro decreto.Y una vez más: Ante su Sustentador serán [todos] congregados.",
+          "ref": "Corán 6:38"
+        },
+        {
+          "t": "h2",
+          "x": "Postura del creyente ante los fenómenos naturales"
+        },
+        {
+          "t": "p",
+          "x": "El creyente ve los fenómenos naturales como aleyas de Alá: la lluvia, el viento, el terremoto y el eclipse, y reflexiona con ellos y multiplica el recuerdo de Alá y el perdón. Dijo el Profeta ﷺ: ciertamente el sol y la luna son dos aleyas de las aleyas de Alá; no se eclipsan por la muerte de nadie ni por su vida. El musulmán ora la oración del eclipse y recuerda a Alá ante los fenómenos, y no los atribuye a la muerte de un grande ni a la vida de un grande. Dijo Alá: y de sus aleyas son la noche y el día, el sol y la luna; no os postréis ante el sol ni ante la luna, postraos ante Alá que los creó, si a Él adoráis."
+        },
+        {
+          "t": "q",
+          "x": "Y entre Sus signos están la noche y el día, y también el sol y la luna: [así pues,] no os postréis ante el sol o la luna, sino postraos ante Dios, que los ha creado –si es a Él [realmente] a quien adoráis.",
+          "ref": "Corán 41:37"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "نسبة المطر إلى النوء كفر بالله وإيمان بالكواكب كما في الحديث، والمسلم يقول مطرنا بفضل الله ورحمته، والظواهر الطبيعية آيات الله يعتبر بها ويذكر الله عندها ولا ينسبها لنجم ولا لحياة عظيم ولا موته."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Atribuir la lluvia al fenómeno es incredulidad en Alá y fe en los astros, como en el hadiz; el musulmán dice: llovió por el favor de Alá y su misericordia; los fenómenos naturales son aleyas de Alá con las que se reflexiona y se recuerda a Alá ante ellos, y no se los atribuye a una estrella, ni a la vida de un grande, ni a su muerte."
+        }
+      ]
+    }
+  }
+}

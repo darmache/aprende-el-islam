@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "tawhid-0082",
+  "windowId": "tawhid",
+  "number": 82,
+  "status": "published",
+  "titles": {
+    "ar": "البناء على القبور واتخاذها مساجد",
+    "es": "Construir sobre las tumbas y tomarlas como mezquitas"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "نهى النبي ﷺ عن البناء على القبور واتخاذها مساجد، لأن ذلك وسيلة إلى عبادتها والغلو فيها، كما فعل اليهود والنصارى مع أنبيائهم، والسنة إخفاء القبر وتسويته بالأرض بلا بناء ولا قبة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Profeta ﷺ prohibió construir sobre las tumbas y tomarlas como mezquitas, porque ello es un medio hacia adorarlas y exagerar en ellas, como hicieron judíos y cristianos con sus profetas; y la Sunna es ocultar la tumba y allanarla con la tierra sin construcción ni cúpula."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال النبي ﷺ: لعن الله اليهود والنصارى اتخذوا قبور أنبيائهم مساجد. وقال لجابر بن عبد الله رضي الله عنه: نهى رسول الله ﷺ أن يجصص القبر وأن يقعد عليه وأن يبنى عليه. فالنبي ﷺ نهى عن تجصيص القبور والبناء عليها والجلوس عليها لما في ذلك من وسائل الشرك والغلو. قال تعالى: وأن المساجد لله فلا تدعوا مع الله أحداً. فالمسلم يجتنب البناء على القبور، ويترك قبر أخيه الميت مسطحاً بالأرض يعرف موضعه بعلامة تدل على صاحبه. قال تعالى: فلا تتخذوا قبورهم مساجد."
+        },
+        {
+          "t": "h2",
+          "x": "أسباب النهي عن البناء على القبور"
+        },
+        {
+          "t": "p",
+          "x": "أسباب النهي: أن البناء على القبور يجعلها معالم يعظمها الناس ثم يعبدونها، وأن الصلاة عندها تشبه عبادة أصحابها، وأن القباب والأضرحة تجر إلى دعاء الميت وطلب بركته. قال تعالى: فلا تجعلوا لله أنداداً وأنتم تعلمون. فالمسلم يغلق باب الشرك من أصله، فلا يبني على قبر ولا يقيم عنده ضريحاً. قال النبي ﷺ: لا تتخذوا قبري عيداً. فالمسلم يترك القبور بلا بناء، ويحفظ التوحيد في مجتمعه."
+        },
+        {
+          "t": "q",
+          "x": "وَكَذَٰلِكَ أَعْثَرْنَا عَلَيْهِمْ لِيَعْلَمُوٓا۟ أَنَّ وَعْدَ ٱللَّهِ حَقٌّۭ وَأَنَّ ٱلسَّاعَةَ لَا رَيْبَ فِيهَآ إِذْ يَتَنَٰزَعُونَ بَيْنَهُمْ أَمْرَهُمْ ۖ فَقَالُوا۟ ٱبْنُوا۟ عَلَيْهِم بُنْيَٰنًۭا ۖ رَّبُّهُمْ أَعْلَمُ بِهِمْ ۚ قَالَ ٱلَّذِينَ غَلَبُوا۟ عَلَىٰٓ أَمْرِهِمْ لَنَتَّخِذَنَّ عَلَيْهِم مَّسْجِدًۭا",
+          "ref": "الكهف: 21"
+        },
+        {
+          "t": "h2",
+          "x": "السنة في تسوية القبر"
+        },
+        {
+          "t": "p",
+          "x": "السنة أن يسوى القبر بالأرض ويرفع قدر شبر تقريباً ليُعرف، وأن يوضع عليه حجر أو علامة تدل على صاحبه ليسهل زيارته والدعاء له. قال علي بن أبي طالب رضي الله عنه: إني أبعثك على ما بعثني عليه رسول الله ﷺ أن لا تدع قبراً مشرفاً إلا سويته. فالمسلم يسوي القبر ولا يبني عليه قبرة ولا قبة. قال تعالى: كل نفس ذائقة الموت. فالمسلم يذكر بالموت عند القبر المسوى، ولا يفتتن بقبة مشيّدة فوقه. قال تعالى: واتخذوا من مقام إبراهيم مصلى. فالمسلم يصلي لله وحده في مسجده، ولا يصلي عند القبور."
+        },
+        {
+          "t": "q",
+          "x": "كُلُّ نَفْسٍۢ ذَآئِقَةُ ٱلْمَوْتِ ۗ وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ ٱلْقِيَٰمَةِ ۖ فَمَن زُحْزِحَ عَنِ ٱلنَّارِ وَأُدْخِلَ ٱلْجَنَّةَ فَقَدْ فَازَ ۗ وَمَا ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا مَتَٰعُ ٱلْغُرُورِ",
+          "ref": "ال عمران: 185"
+        },
+        {
+          "t": "h2",
+          "x": "انتشار البدعة والتحذير منها"
+        },
+        {
+          "t": "p",
+          "x": "انتشرت بدعة البناء على القبور في كثير من بلاد المسلمين، فبنيت الأضرحة والقباب واتخذت مزارات للعبادة والدعاء، وهي من أسباب الشرك في المجتمع. قال النبي ﷺ: لعن الله زائرات القبور والمتخذين عليها المساجد والسرج. فالمسلم يحذر هذه البدعة في بلده، وينصح المسؤولين بالحكمة، ويعلم الناس السنة في القبور. قال تعالى: فاعبد الله مخلصاً له الدين. فالمسلم يعبد الله وحده في المساجد المباحة، ولا يعبد عند القبور ولا يبني عليها."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّآ أَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ فَٱعْبُدِ ٱللَّهَ مُخْلِصًۭا لَّهُ ٱلدِّينَ",
+          "ref": "الزمر: 2"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo el Profeta ﷺ: Alá maldijo a judíos y cristianos que tomaron las tumbas de sus profetas como mezquitas. Y dijo a Yabir ibn Abdallah, que Alá esté complacido con él: el Mensajero de Alá ﷺ prohibió blanquear la tumba, sentarse sobre ella y construir sobre ella. El Profeta ﷺ prohibió blanquear las tumbas, construir sobre ellas y sentarse sobre ellas por los medios de idolatría y exageración que hay en ello. Dijo Alá: y ciertamente las mezquitas son para Alá; no invoquéis con Alá a nadie. El musulmán evita construir sobre las tumbas, y deja la tumba de su hermano muerto al ras de la tierra conociéndose su lugar con una señal que indica a su dueño. Dijo Alá: no toméis sus tumbas como mezquitas."
+        },
+        {
+          "t": "h2",
+          "x": "Causas de la prohibición de construir sobre las tumbas"
+        },
+        {
+          "t": "p",
+          "x": "Las causas de la prohibición: que construir sobre las tumbas las hace lugares que la gente venera y luego los adora, que orar junto a ellas se parece a adorar a sus dueños, y que las cúpulas y santuarios llevan a suplicar al muerto y buscar su bendición. Dijo Alá: no pongáis, pues, rivales a Alá sabiendo. El musulmán cierra la puerta de la idolatría desde su raíz, y no construye sobre una tumba ni levanta junto a ella un santuario. Dijo el Profeta ﷺ: no toméis mi tumba como fiesta. El musulmán deja las tumbas sin construcción, y guarda el tawhid en su sociedad."
+        },
+        {
+          "t": "q",
+          "x": "Y DE ESTE modo hemos atraído la atención [de la gente] hacia su historia, para que sepan --cuando debatan entre ellos sobre lo que les ocurrió a aquellos [Hombres de la Cueva] --que la promesa de Dios [de la resurrección] es verdadera, y que no cabe duda acerca de [la venida de] la Última Hora.Y entonces, algunos dijeron: “Levantad un edificio en memoria suya;sólo su Sustentador sabe lo ocurrido con ellos.” Aquellos cuya opinión se impuso al final, dijeron: “¡Ciertamente, debemos edificar una casa de adoración en memoria suya!”",
+          "ref": "Corán 18:21"
+        },
+        {
+          "t": "h2",
+          "x": "La Sunna en allanar la tumba"
+        },
+        {
+          "t": "p",
+          "x": "La Sunna es allanar la tumba con la tierra y elevarla aproximadamente un palmo para que se conozca, y poner sobre ella una piedra o señal que indique a su dueño para facilitar visitarla y suplicar por él. Dijo Ali ibn Abi Talib, que Alá esté complacido con él: ciertamente te envío a lo que me envió el Mensajero de Alá ﷺ: que no dejes ninguna tumba elevada sin allanarla. El musulmán allana la tumba y no construye sobre ella ninguna bóveda ni cúpula. Dijo Alá: toda alma gustará la muerte. El musulmán recuerda la muerte junto a la tumba allanada, y no se deja tentar por una cúpula construida sobre ella. Dijo Alá: tomad la estación de Ibrahim como lugar de oración. El musulmán ora solo a Alá en su mezquita, y no ora junto a las tumbas."
+        },
+        {
+          "t": "q",
+          "x": "Todo ser humano probará la muerte: pero no recibiréis vuestra recompensa íntegra [por lo que habéis hecho] sino hasta el Día de la Resurrección --entonces, quien sea apartado del fuego y conducido al paraíso, ciertamente habrá logrado un triunfo: pues la vida de este mundo no es sino un disfrute engañoso.",
+          "ref": "Corán 3:185"
+        },
+        {
+          "t": "h2",
+          "x": "Extensión de la innovación y advertencia contra ella"
+        },
+        {
+          "t": "p",
+          "x": "La innovación de construir sobre las tumbas se extendió en muchos países de los musulmanes: se construyeron santuarios y cúpulas y se tomaron como lugares de visita para la adoración y la súplica, y es de las causas de la idolatría en la sociedad. Dijo el Profeta ﷺ: Alá maldijo a las mujeres que visitan las tumbas, a quienes toman sobre ellas mezquitas y lámparas. El musulmán teme esta innovación en su país, aconseja a los responsables con sabiduría, y enseña a la gente la Sunna en las tumbas. Dijo Alá: adora a Alá, pues, sincero con Él en la religión. El musulmán adora solo a Alá en las mezquitas permitidas, y no adora junto a las tumbas ni construye sobre ellas."
+        },
+        {
+          "t": "q",
+          "x": "¡pues, ciertamente, somos Nosotros quienes hemos hecho descender sobre ti esta revelación, que presenta la verdad: así pues, adora a Dios, sincero en tu fe sólo en Él!",
+          "ref": "Corán 39:2"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "البناء على القبور واتخاذها مساجد ملعون فاعله في السنة، لأنه وسيلة لعبادتها والغلو فيها، والسنة تسوية القبر بالأرض بلا بناء ولا قبة ولا تجصيص ولا جلوس عليه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Construir sobre las tumbas y tomarlas como mezquitas es maldito su autor en la Sunna, porque es un medio para adorarlas y exagerar en ellas; y la Sunna es allanar la tumba con la tierra sin construcción, sin cúpula, sin blanquearla y sin sentarse sobre ella."
+        }
+      ]
+    }
+  }
+}

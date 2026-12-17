@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "tawhid-0081",
+  "windowId": "tawhid",
+  "number": 81,
+  "status": "published",
+  "titles": {
+    "ar": "زيارة القبور المشروعة وآدابها",
+    "es": "La visita lícita de las tumbas y sus etiquetas"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "زيارة القبور سنة مشروعة لتذكر الموت والدعاء للميت، وشرطها أن تكون خالية من الشرك والبدع، كطلب الحاجات من الأموات والصلاة عند القبور والتمسح بها، ولها آداب نبوية تحفظ التوحيد وتحفظ حرمة الميت."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Visitar las tumbas es una tradición legislada para recordar la muerte y suplicar por el muerto, y su condición es estar libre de idolatría e innovaciones, como pedir necesidades a los muertos, orar junto a las tumbas y tocarlas; tiene etiquetas proféticas que guardan el tawhid y la inviolabilidad del muerto."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال النبي ﷺ: كنت نهيتكم عن زيارة القبور فزوروها فإنها تذكركم الموت. فنسخ التحريم الأول وأباح الزيارة للعبرة وتذكر الموت والدعاء للميت. قال تعالى: وإذا قيل لهم تعالوا يستغفر لكم رسول الله لووا رؤوسهم. فالمسلم يزور القبور فيتعظ بالموت ويدعو لإخوانه الموتى بالرحمة والمغفرة، ولا يطلب منهم شيئاً لنفسه. قال النبي ﷺ: السلام عليكم يا أهل الديار أنتم السابقون ونحن على الأثر وإنّا إن شاء الله بكم لاحقون. فالمسلم يبدأ زيارته بالسلام على أهل القبور."
+        },
+        {
+          "t": "h2",
+          "x": "آداب زيارة القبور"
+        },
+        {
+          "t": "p",
+          "x": "من آداب الزيارة: أن تكون للرجال على المشهور، وألا يرفع الصوت عند القبور، وأن لا يجلس على القبر ولا يطأه، وأن يدعو للميت بالرحمة والمغفرة والثبات عند السؤال، وأن لا يتخذ القبور عيداً يجتمع عنده في أيام معلومة للعبادة. قال النبي ﷺ: لعن الله اليهود والنصارى اتخذوا قبور أنبيائهم مساجد. وقال: لا تتخذوا قبري عيداً ولا بيوتكم قبوراً. فالمسلم يزور بوقار وخشوع، ويخرج معتبراً بلا بدعة."
+        },
+        {
+          "t": "h2",
+          "x": "ما يحرم في الزيارة"
+        },
+        {
+          "t": "p",
+          "x": "يحرم في الزيارة: دعاء الميت وطلب الحاجات منه، والصلاة إلى القبر أو عنده، والتمسح بالقبر وأخذ ترابه، وبناء المساجد عليه، وإقامة الأعياد عنده. قال تعالى: وأن المساجد لله فلا تدعوا مع الله أحداً. فالمسلم لا يدعو مع الله أحداً عند القبور ولا في غيرها. قال النبي ﷺ: لا تجلسوا على القبور ولا تصلوا إليها. فالمسلم يتقي هذه المحرمات، ويجعل زيارته عبادة لله بالتذكير والدعاء للميت لا عبادة عند القبر."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنَّ ٱلْمَسَٰجِدَ لِلَّهِ فَلَا تَدْعُوا۟ مَعَ ٱللَّهِ أَحَدًۭا",
+          "ref": "الجن: 18"
+        },
+        {
+          "t": "h2",
+          "x": "دعاء الزيارة المشروع"
+        },
+        {
+          "t": "p",
+          "x": "كان النبي ﷺ يعلم أصحابه إذا خرجوا إلى المقابر أن يقولوا: السلام عليكم أهل الديار من المؤمنين والمسلمين وإنا إن شاء الله بكم لاحقون نسأل الله لنا ولكم العافية. فالمسلم يقول هذا الدعاء عند زيارته، ويدعو للميت بالمغفرة والرحمة، ويتذكر أنه سيلحق به غداً. قال تعالى: كل نفس ذائقة الموت. فالمسلم يزور ليعتبر ويدعو، لا ليعبد عند القبر، ويسأل الله أن يرحمه إذا صار إلى ما صاروا إليه."
+        },
+        {
+          "t": "q",
+          "x": "كُلُّ نَفْسٍۢ ذَآئِقَةُ ٱلْمَوْتِ ۗ وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ ٱلْقِيَٰمَةِ ۖ فَمَن زُحْزِحَ عَنِ ٱلنَّارِ وَأُدْخِلَ ٱلْجَنَّةَ فَقَدْ فَازَ ۗ وَمَا ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا مَتَٰعُ ٱلْغُرُورِ",
+          "ref": "ال عمران: 185"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo el Profeta ﷺ: os había prohibido visitar las tumbas, visitadlas, pues os recuerdan la muerte. Abrogó la primera prohibición y permitió la visita para la lección, recordar la muerte y suplicar por el muerto. Dijo el Profeta ﷺ: la paz sea con vosotros, gente de las moradas; vosotros sois los predecesores y nosotros seguiremos la huella, y ciertamente, si Alá quiere, os seguiremos. El musulmán empieza su visita saludando a la gente de las tumbas."
+        },
+        {
+          "t": "h2",
+          "x": "Etiquetas de la visita de las tumbas"
+        },
+        {
+          "t": "p",
+          "x": "Entre las etiquetas de la visita: que sea para los hombres según lo más conocido, no alzar la voz junto a las tumbas, no sentarse sobre la tumba ni pisarla, suplicar por el muerto misericordia, perdón y firmeza en la pregunta, y no tomar las tumbas como fiesta reuniéndose junto a ellas en días conocidos para adorar. Dijo el Profeta ﷺ: Alá maldijo a judíos y cristianos que tomaron las tumbas de sus profetas como mezquitas. Y dijo: no toméis mi tumba como fiesta ni vuestras casas como tumbas. El musulmán visita con decoro y recogimiento, y sale reflexionando sin innovación."
+        },
+        {
+          "t": "h2",
+          "x": "Lo prohibido en la visita"
+        },
+        {
+          "t": "p",
+          "x": "Está prohibido en la visita: suplicar al muerto y pedirle necesidades, orar hacia la tumba o junto a ella, tocar la tumba y tomar su tierra, construir mezquitas sobre ella, y hacer allí fiestas. Dijo Alá: y ciertamente las mezquitas son para Alá; no invoquéis con Alá a nadie. El musulmán no invoca con Alá a nadie junto a las tumbas ni en otro lugar. Dijo el Profeta ﷺ: no os sentéis sobre las tumbas ni oréis hacia ellas. El musulmán teme estas prohibiciones, y hace de su visita una adoración a Alá con el recuerdo y la súplica por el muerto, no una adoración junto a la tumba."
+        },
+        {
+          "t": "q",
+          "x": "Y [sabed] que toda adoración es debida [sólo] a Dios: ¡no invoquéis, pues, a nadie junto con Dios!",
+          "ref": "Corán 72:18"
+        },
+        {
+          "t": "h2",
+          "x": "Súplica lícita de la visita"
+        },
+        {
+          "t": "p",
+          "x": "El Profeta ﷺ enseñaba a sus compañeros, cuando salían a las tumbas, a decir: la paz sea con vosotros, gente de las moradas, de los creyentes y los musulmanes, y ciertamente, si Alá quiere, os seguiremos; pedimos a Alá para nosotros y para vosotros el bienestar. El musulmán dice esta súplica al visitar, suplica por el muerto perdón y misericordia, y recuerda que mañana lo seguirá. Dijo Alá: toda alma gustará la muerte. El musulmán visita para reflexionar y suplicar, no para adorar junto a la tumba, y pide a Alá que tenga misericordia de él cuando llegue a lo que ellos llegaron."
+        },
+        {
+          "t": "q",
+          "x": "Todo ser humano probará la muerte: pero no recibiréis vuestra recompensa íntegra [por lo que habéis hecho] sino hasta el Día de la Resurrección --entonces, quien sea apartado del fuego y conducido al paraíso, ciertamente habrá logrado un triunfo: pues la vida de este mundo no es sino un disfrute engañoso.",
+          "ref": "Corán 3:185"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "زيارة القبور مشروعة لتذكر الموت والدعاء للميت بالسلام والرحمة، ويحرم فيها دعاء الميت والصلاة عنده والتمسح به وبناء المساجد عليه واتخاذه عيداً، والمشروع الوقار والاعتبار."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Visitar las tumbas es lícito para recordar la muerte y suplicar por el muerto con saludo y misericordia; está prohibido en ella suplicar al muerto, orar junto a él, tocarlo, construir mezquitas sobre él y tomarlo como fiesta; lo lícito es el decoro y la reflexión."
+        }
+      ]
+    }
+  }
+}
