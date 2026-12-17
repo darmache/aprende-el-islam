@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0057",
+  "windowId": "pillars",
+  "number": 57,
+  "status": "published",
+  "titles": {
+    "ar": "زكاة عروض التجارة",
+    "es": "Zakat de las mercancías comerciales"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "عروض التجارة هي كل مال أعد للبيع والشراء بقصد الربح، كالبضائع والعقارات والسيارات المعدة للمتاجرة، وتجب فيها الزكاة إذا بلغت قيمتها نصاب النقود وحال عليها الحول، وتقوم عند حولها وتخرج منها ربع العشر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las mercancías comerciales son todo bien destinado a la compraventa con ánimo de lucro, como productos, inmuebles o vehículos para revender. Deben zakat cuando su valor alcanza el nisab del dinero y pasa el año lunar: se valoran al completarse el año y se entrega de ellas la cuadragésima parte."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "عروض التجارة كل ما اشتري أو هيئ للبيع والشراء طلبا للربح، سواء كان سلعة منقولة أو عقارا أو سيارة أو أدوات، بشرط أن يكون معدا للتجارة لا للاستعمال الشخصي. قال الفقهاء: إن ما أعد للبيع والشراء فهو عرض تجارة تجب زكاته، وما أعد للانتفاع والاستعمال فلا زكاة في عينه وإن كانت له قيمة كبيرة. وتجب الزكاة في قيمتها لا في أعيانها، لأن المقصود نماء المال وربحه."
+        },
+        {
+          "t": "h2",
+          "x": "طريقة حساب الزكاة في عروض التجارة"
+        },
+        {
+          "t": "p",
+          "x": "يحسب التاجر في آخر حوله قيمة بضاعته بسعر السوق يوم حلول الحول، ثم يضيف إليها ما لديه من نقد وديون مرجوة القبض، ويطرح ما عليه من ديون حالّة، فما بقي وبلغ نصاب النقود أخرج منه ربع العشر. فلو كانت قيمة بضاعته ونقوده مائة ألف وعليه دين عشرون ألفا، فالوعاء الزكوي ثمانون ألفا، والواجب اثنان في المائة منها، أي ألفان. ولا عبرة برأس المال ولا بسعر الشراء القديم."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنفِقُوا۟ فِى سَبِيلِ ٱللَّهِ وَلَا تُلْقُوا۟ بِأَيْدِيكُمْ إِلَى ٱلتَّهْلُكَةِ ۛ وَأَحْسِنُوٓا۟ ۛ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُحْسِنِينَ",
+          "ref": "البقرة: 195"
+        },
+        {
+          "t": "h2",
+          "x": "مسائل متصلة بالنية والتجارة"
+        },
+        {
+          "t": "p",
+          "x": "النية في العروض معتبرة، فمن اشترى سلعة يريد بيعها إذا ارتفع سعرها أو يحتاج إلى ثمنها فهي عرض تجارة، ومن اشترى سيارة ليركبها ثم بدا له بيعها بعد حين فالأصل أنه لا زكاة فيها. وإذا كانت السلعة معدة للبيع لكنها كاسدة أو ناقصة القيمة قومت بقيمتها الحقيقية يوم الحول لا بسعر الشراء. أما الدين الذي اشترى به التاجر البضاعة فيخصم من قيمتها إذا كان حالّا، لأن الزكاة في صافي المال لا في مجموعه."
+        },
+        {
+          "t": "h2",
+          "x": "أهميتها وأثرها في أخلاق التجارة"
+        },
+        {
+          "t": "p",
+          "x": "وزكاة عروض التجارة تربط التاجر بربه وتذكره بأن ماله أمانة وابتلاء، وتدفعه إلى مراقبة حسابه ومحاسبة نفسه كل حول، فلا يغش ولا يحتكر ولا يبخس الناس أشياءهم. وهي تكافئ التاجر الصادق الأمين ولا تعاقبه على الربح، بل تجعل في ماله نصيبا معلومًا للسائل والمحروم. ويستعين بها المسلم على ضبط أمواله وتنظيم تجارته، ويجعل همته في التجارة الآخرة فوق همته في جمع الدنيا وزخرفها."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنفِقُوا۟ مِن مَّا رَزَقْنَٰكُم مِّن قَبْلِ أَن يَأْتِىَ أَحَدَكُمُ ٱلْمَوْتُ فَيَقُولَ رَبِّ لَوْلَآ أَخَّرْتَنِىٓ إِلَىٰٓ أَجَلٍۢ قَرِيبٍۢ فَأَصَّدَّقَ وَأَكُن مِّنَ ٱلصَّٰلِحِينَ",
+          "ref": "المنافقون: 10"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las mercancías comerciales son todo bien comprado o preparado para vender buscando ganancia, sea mercancía transportable, inmueble, vehículo o herramienta, siempre que esté destinado al comercio y no al uso personal. Lo que se destina a disfrutar o usar no debe zakat por su propia existencia aunque sea muy valioso. La zakat se debe sobre su valor y no sobre los objetos mismos, pues lo que se busca es el crecimiento de la riqueza."
+        },
+        {
+          "t": "h2",
+          "x": "Cómo calcular la zakat de las mercancías"
+        },
+        {
+          "t": "p",
+          "x": "Al completarse el año, el comerciante valora su mercancía al precio de mercado de ese día, suma el dinero que posee y las deudas de cobro probable, y resta las deudas vencidas que debe; si el resto alcanza el nisab, entrega el 2,5 %. Si su mercancía y su dinero valen cien mil y debe veinte mil, la base zonable es ochenta mil y lo debido dos mil. No importan el capital inicial ni el precio antiguo de compra."
+        },
+        {
+          "t": "q",
+          "x": "Y gastad [de buen grado] en la causa de Dios, y que vuestras manos no os arrojen a la destrucción; y perseverad en hacer el bien: ciertamente, Dios ama a quienes hacen el bien.",
+          "ref": "Corán 2:195"
+        },
+        {
+          "t": "h2",
+          "x": "Cuestiones de intención y comercio"
+        },
+        {
+          "t": "p",
+          "x": "La intención es importante: quien compra una mercancía para venderla cuando suba de precio o porque necesita su valor comercia; quien compra un coche para usarlo y luego decide venderlo no debe zakat por él, en principio. Si la mercancía destinada a la venta se deprecia o no se vende, se valora por su valor real el día del año y no por el precio de compra. El préstamo con el que se compró la mercancía se descuenta si está vencido, pues la zakat se debe sobre el patrimonio neto."
+        },
+        {
+          "t": "h2",
+          "x": "Su importancia y efecto en la ética comercial"
+        },
+        {
+          "t": "p",
+          "x": "La zakat de las mercancías une al comerciante con su Señor y le recuerda que su dinero es un depósito y una prueba; le impulsa a revisar sus cuentas cada año y a no engañar, acaparar ni dar menos de lo debido. Premia al comerciante honesto y no castiga su ganancia, y pone en sus bienes una parte conocida para el que pide y el privado. Con ella el musulmán ordena sus asuntos y pone la ganancia del más allá por encima de la del mundo."
+        },
+        {
+          "t": "q",
+          "x": "Y gastad en los demás de lo que os hemos dado como sustento, antes de que le llegue a uno de vosotros la muerte, y diga entonces: “¡Oh Sustentador mío! ¡Si tan sólo me concedieras una breve prórroga, daría limosna y sería de los justos!”",
+          "ref": "Corán 63:10"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "عروض التجارة هي كل مال أعد للبيع والشراء بقصد الربح، وتجب الزكاة في قيمتها إذا بلغت نصاب النقود وحال عليها الحول، فيقوم التاجر بضاعته بسعر السوق ويخصم ديونه ويخرج ربع العشر من الصافي."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las mercancías comerciales son los bienes destinados a la compraventa con ánimo de lucro. Deben zakat sobre su valor si alcanza el nisab del dinero y pasa el año lunar: el comerciante valora su mercancía a precio de mercado, descuenta sus deudas y entrega el 2,5 % del neto."
+        }
+      ]
+    }
+  }
+}

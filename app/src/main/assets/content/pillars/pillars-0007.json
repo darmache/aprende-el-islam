@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0007",
+  "windowId": "pillars",
+  "number": 7,
+  "status": "published",
+  "titles": {
+    "ar": "الأركان ومنهج الوسطية والاعتدال",
+    "es": "Los pilares y el método del equilibrio y la moderación"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "جاءت أركان الإسلام على منهج الوسطية والاعتدال، فلا غلو فيها ولا تفريط، ولا إفراط في العبادة ولا تفريط في حق الله، بل هي بناء متوازن يوازن بين الروح والجسد وبين الدنيا والآخرة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los pilares del islam siguen el método del equilibrio y la moderación: no hay exceso ni descuido, ni fanatismo en la adoración ni abandono del derecho de Alá, sino una construcción equilibrada que armoniza espíritu y cuerpo y este mundo con el más allá."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: وكذلك جعلناكم أمة وسطاً لتكونوا شهداء على الناس ويكون الرسول عليكم شهيداً. والوسطية هي الاعتدال والعدل والخيار، وقد جاءت أركان الإسلام كلها على هذا المنهج، فليست تكاليف شاقة لا يطيقها البشر، ولا عبثاً يفرط فيه الناس، بل هي أعمال يسيرة عظيمة الأثر، تقوم على التيسير ورفع الحرج، قال تعالى: يريد الله بكم اليسر ولا يريد بكم العسر. فمن أدى أركانه بإخلاص واعتدال كان على الصراط السوي الذي لا إفراط فيه ولا تفريط."
+        },
+        {
+          "t": "h2",
+          "x": "الوسطية في الصلاة والصيام"
+        },
+        {
+          "t": "p",
+          "x": "فالصلاة فرضت خمساً، وخففها الله من خمسين في المعراج رحمة بالعباد، ورخص في قصرها وإتمامها بحسب الأحوال، وأسقطها عن الحائض والنفساء، وأباحت للمريض والمسافر والعاجز ما يناسب حاله. والصيام فرض شهراً واحداً في السنة، وأباح الفطر للمريض والمسافر والمرضع والحامل مع القضاء أو الفدية، وحرم الوصال والصوم الدائم، وأمر بتعجيل الفطر وتأخير السحور. فالمؤمن يلتزم حدود الشرع ولا يشدد على نفسه ولا يتساهل، ويأخذ بالرخصة إذا كانت مشروعة."
+        },
+        {
+          "t": "q",
+          "x": "وَكَذَٰلِكَ جَعَلْنَٰكُمْ أُمَّةًۭ وَسَطًۭا لِّتَكُونُوا۟ شُهَدَآءَ عَلَى ٱلنَّاسِ وَيَكُونَ ٱلرَّسُولُ عَلَيْكُمْ شَهِيدًۭا ۗ وَمَا جَعَلْنَا ٱلْقِبْلَةَ ٱلَّتِى كُنتَ عَلَيْهَآ إِلَّا لِنَعْلَمَ مَن يَتَّبِعُ ٱلرَّسُولَ مِمَّن يَنقَلِبُ عَلَىٰ عَقِبَيْهِ ۚ وَإِن كَانَتْ لَكَبِيرَةً إِلَّا عَلَى ٱلَّذِينَ هَدَى ٱللَّهُ ۗ وَمَا كَانَ ٱللَّهُ لِيُضِيعَ إِيمَٰنَكُمْ ۚ إِنَّ ٱللَّهَ بِٱلنَّاسِ لَرَءُوفٌۭ رَّحِيمٌۭ",
+          "ref": "البقرة: 143"
+        },
+        {
+          "t": "h2",
+          "x": "الوسطية في الزكاة والحج"
+        },
+        {
+          "t": "p",
+          "x": "والزكاة لم تأخذ من المال كله ولا تركت المال بلا حق، بل جعلت فيه حقاً معلوماً في فاض عن الحاجة، وهو في الغالب ربع العشر أو أقل من ذلك، فلا تجحف بالغني ولا تحرم الفقير. والحج فُرض على المسلم المستطيع مرة واحدة في العمر، وجعل الله فيه من البدنية والمالية ما يطيقه الناس على اختلاف أحوالهم، وأجاز النيابة عن العاجز، وسقط عن المعذور. وهكذا تظهر الوسطية في أن العبادة لا تخرج عن الطاقة ولا ينتهك بها حق النفس أو حق الغير."
+        },
+        {
+          "t": "q",
+          "x": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًۭى لِّلنَّاسِ وَبَيِّنَٰتٍۢ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "البقرة: 185"
+        },
+        {
+          "t": "h2",
+          "x": "أثر الوسطية في حياة المسلم"
+        },
+        {
+          "t": "p",
+          "x": "من استقام على منهج الوسطية في الأركان سلم من الغلو الذي أهلك من قبله وسئم العبادة وتركها، ومن التفريط الذي يضيع حظه من الآخرة. قال تعالى: قل يا أهل الكتاب لا تغلوا في دينكم غير الحق. وقال ﷺ: هلك المتنطعون، أي المتشددون. فالمؤمن متوسط في عبادته، مقتصد في أموره، لا يكلف نفسه ما لم يفرضه الله، ولا يفرط فيما افترضه، ويجدد النية والعمل بحسب الاستطاعة، ويسأل الله الثبات والإخلاص حتى يلقاه وهو راض عنه."
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: así os hicimos una comunidad moderada para que seáis testigos ante la gente y el Mensajero sea testigo de vosotros. La moderación es el equilibrio, la justicia y la excelencia; los pilares del islam vinieron todos con este método: no son cargas insoportables ni cosas vanas que la gente descuida, sino obras ligeras de inmenso efecto basadas en la facilidad y en alejar la dificultad. Dijo Alá: Alá quiere para vosotros la facilidad y no quiere para vosotros la dificultad. Quien cumple sus pilares con sinceridad y equilibrio sigue el camino recto sin exceso ni descuido."
+        },
+        {
+          "t": "h2",
+          "x": "Equilibrio en la oración y el ayuno"
+        },
+        {
+          "t": "p",
+          "x": "La oración se prescribió cinco veces, y Alá la aligeró de cincuenta en la ascensión por misericordia con los siervos; permitió acortarla o completarla según las circunstancias, la eximió de la menstruante y la mujer en posparto, y permitió al enfermo, al viajero y al incapaz lo adecuado a su estado. El ayuno se prescribió un solo mes al año, y permitió romperlo al enfermo, al viajero, a la embarazada y a la que amamanta con recuperación o compensación, prohibió el ayuno continuado y el perpetuo, y ordenó adelantar la ruptura y retrasar el suhur. El creyente observa los límites de la ley, no se endurece ni se descuida, y toma la dispensa cuando está legislada."
+        },
+        {
+          "t": "q",
+          "x": "Y hemos hecho así de vosotros una comunidad intermedia, para que [con vuestras vidas] deis testimonio de la verdad ante toda la humanidad, y para que el Enviado de testimonio de ella ante vosotros. Y sólo pusimos [para esta comunidad] la dirección de la oración a la que antes te volvías [Oh Profeta], para distinguir a aquellos que siguen al Enviado de aquellos que le vuelven la espalda: pues, ciertamente, ha sido una dura prueba, salvo para aquellos a quienes Dios ha guiado rectamente. Pero, en verdad, Dios no va a descuidar vuestra fe --pues, ciertamente, Dios es muy compasivo con los hombres, dispensador de gracia.",
+          "ref": "Corán 2:143"
+        },
+        {
+          "t": "h2",
+          "x": "Equilibrio en el zakat y el Hayy"
+        },
+        {
+          "t": "p",
+          "x": "El zakat no tomó todo el dinero ni dejó el dinero sin derecho, sino que puso en él un derecho conocido de lo que excede la necesidad, casi siempre la vigésima parte o menos, sin oprimir al rico ni privar al pobre. El Hayy se prescribió al musulmán que puede una sola vez en la vida, y Alá puso en él esfuerzo corporal y económico que la gente soporta según sus circunstancias, permitió que otro lo cumpla por el incapaz y lo eximió del impedido. Así aparece la moderación: la adoración no sale de la capacidad ni atropella el derecho propio o ajeno."
+        },
+        {
+          "t": "q",
+          "x": "El mes de Ramadán, en el que se hizo descender [por vez primera] el Qur’an como guía para la humanidad y una prueba evidente de esa guía, y el criterio por el que discernir lo verdadero de lo falso. Así pues, quien de vosotros presencie la llegada de este mes, deberá ayunarlo todo; pero el que esté enfermo o de viaje, [ayunará igual] número de otros días. Dios quiere para vosotros la facilidad y no quiere la dificultad; pero [quiere] que completéis el número [requerido de días] y que ensalcéis a Dios por haberos guiado rectamente, y que [Le] deis gracias.",
+          "ref": "Corán 2:185"
+        },
+        {
+          "t": "h2",
+          "x": "Efecto del equilibrio en la vida del musulmán"
+        },
+        {
+          "t": "p",
+          "x": "Quien se mantiene en el método del equilibrio en los pilares se salva del fanatismo que destruyó a los anteriores y les hizo aborrecer la adoración y dejarla, y del descuido que pierde su parte del más allá. Dijo Alá: di: gente del Libro, no excedáis en vuestra religión más allá de la verdad. Dijo ﷺ: perecieron los extremistas, los que se exceden. El creyente es moderado en su adoración, mesurado en sus asuntos, no se impone lo que Alá no le impuso ni descuida lo que Él le impuso, renueva su intención y su obra según su capacidad, y pide a Alá firmeza y sinceridad hasta encontrarlo satisfecho de él."
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أركان الإسلام مبنية على الوسطية والاعتدال، فلا غلو ولا تفريط، وقد روعي فيها التيسير ورفع الحرج وموازنة الروح والجسد، ومن التزم هذا المنهج سلم من التشدد والتفريط وفاز برضا الله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los pilares del islam se basan en el equilibrio y la moderación, sin exceso ni descuido; en ellos se consideró la facilidad, alejar la dificultad y armonizar espíritu y cuerpo; quien sigue este método se salva del fanatismo y del descuido y alcanza el agrado de Alá."
+        }
+      ]
+    }
+  }
+}

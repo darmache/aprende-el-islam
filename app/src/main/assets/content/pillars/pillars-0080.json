@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0080",
+  "windowId": "pillars",
+  "number": 80,
+  "status": "published",
+  "titles": {
+    "ar": "الأيام التي يحرم صومها ويكره",
+    "es": "Días en que el ayuno está prohibido o es reprobable"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "وضعت الشريعة الإسلامية ضوابط للأيام التي لا يجوز صومها أو يكره، حماية للعبادة من الغلو والابتداع، وصيانة للمسلم من مخالفة السنة. في هذا الدرس نتعرف على الأيام المحرم صومها والأيام المكروه صومها، مع بيان الحكمة من ذلك."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La ley islámica estableció límites para los días en que no se puede ayunar o resulta reprobable, protegiendo la adoración del exceso y de las innovaciones, y preservando al musulmán de contradecir la Sunna. En esta lección conocemos los días de ayuno prohibido y los días de ayuno reprobable, con la sabiduría que encierra."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يحرم على المسلم صوم يومي العيدين: عيد الفطر وعيد الأضحى، لأن العيد يوم فرح وأكل وشرب وذكر لله، فلا يصح صومه. ويحرم أيضا صوم أيام التشريق وهي الحادي عشر والثاني عشر والثالث عشر من ذي الحجة، إلا لمن لم يجد الهدي من الحجاج فيجوز له صومها كما ثبت في الصحيح. كما يكره أو يحرم صوم يوم الشك الذي لا يثبت به الشهر إلا برؤية أو بينة، حرصا على عدم تقديم رمضان بصوم يوم لا يعلم هل هو منه أم لا."
+        },
+        {
+          "t": "h2",
+          "x": "الأيام المكروه صومها"
+        },
+        {
+          "t": "p",
+          "x": "ومن الأيام المكروهة صومها: إفراد يوم الجمعة بالصوم من غير أن يصوم قبله أو بعده، وصوم يوم السبت مفردا من غير أن يصوم معه غيره، وقد نهى النبي ﷺ عن ذلك كما في السنن. ويكره كذلك صوم الدهر كله، أي صوم جميع الأيام بلا فطر، وكره العلماء الوصال وهو أن يواصل الصائم الصيام يومين أو أكثر بلا طعام ولا شراب. كما يكره للمرأة أن تصوم صوما نفلا وزوجها حاضر إلا بإذنه، لأن حقه مقدم."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَٱذْكُرُوا۟ ٱللَّهَ فِىٓ أَيَّامٍۢ مَّعْدُودَٰتٍۢ ۚ فَمَن تَعَجَّلَ فِى يَوْمَيْنِ فَلَآ إِثْمَ عَلَيْهِ وَمَن تَأَخَّرَ فَلَآ إِثْمَ عَلَيْهِ ۚ لِمَنِ ٱتَّقَىٰ ۗ وَٱتَّقُوا۟ ٱللَّهَ وَٱعْلَمُوٓا۟ أَنَّكُمْ إِلَيْهِ تُحْشَرُونَ",
+          "ref": "البقرة: 203"
+        },
+        {
+          "t": "h2",
+          "x": "الحكمة من النهي عن بعض الأيام"
+        },
+        {
+          "t": "p",
+          "x": "حكمة النهي عن صوم الأعياد وأيام التشريق أن العيد يوم ضيافة من الله لعباده، فينبغي أن يظهروا فيه الفرح والسرور والأكل والشرب، وأن يتقووا به على الطاعة. أما النهي عن إفراد الجمعة والسبت فلئلا يصير ذلك سنة في الدين لم يأت بها الشرع، ولئلا يلتبس الأمر بين ما شُرع وما لم يُشرع. والنهي عن الوصال رحمة بالعباد، لأن في ذلك إجهادا للبدن وتعذيبا للنفس، والسنة أن يفطر الصائم ولو بعد يوم كامل."
+        },
+        {
+          "t": "h2",
+          "x": "ضوابط في صيام التطوع"
+        },
+        {
+          "t": "p",
+          "x": "ينبغي للمسلم أن يحرص على صيام التطوع في الأيام التي حث عليها الشرع، كالاثنين والخميس وأيام البيض وصوم داود عليه السلام، وهو أن يصوم يوما ويفطر يوما. وأن يجتنب الغلو والتشديد في العبادة، فإن خير العمل ما دام عليه صاحبه وهو قادر عليه. ومن كان عليه قضاء من رمضان فلا يبدأ بصوم النفل قبل قضائه عند كثير من أهل العلم، إلا إذا كان صوم النفل في يوم فاضل كعرفة وعاشوراء."
+        },
+        {
+          "t": "q",
+          "x": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًۭى لِّلنَّاسِ وَبَيِّنَٰتٍۢ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "البقرة: 185"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Está prohibido al musulmán ayunar los dos días de fiesta: la festividad del fin del ayuno y la del sacrificio, porque son días de alegría, comida, bebida y recuerdo de Dios, y no procede ayunarlos. También está prohibido ayunar los días de Tashriq, es decir, el undécimo, duodécimo y decimotercero de Dhul-Hiyya, salvo para el peregrino que no encuentre el sacrificio, a quien le es lícito ayunarlos según consta en los libros auténticos. Es reprobable o prohibido ayunar el día de la duda, en el que no se confirma el mes sino por la visión o el testimonio, para no adelantar Ramadán con un día de ayuno sin certeza."
+        },
+        {
+          "t": "h2",
+          "x": "Días cuyo ayuno es reprobable"
+        },
+        {
+          "t": "p",
+          "x": "Entre los días cuyo ayuno es reprobable está aislar el viernes con el ayuno sin ayunar antes ni después, y ayunar el sábado solo sin acompañarlo de otro día, pues el Profeta ﷺ lo prohibió según consta en las Sunan. Es reprobable también ayunar todo el tiempo, es decir, todos los días sin romperlo, y los sabios consideraron reprobable el ayuno continuado: que el ayunante siga ayunando dos o más días sin comer ni beber. Es igualmente reprobable que la mujer ayune un ayuno voluntario estando su esposo presente sin su permiso, pues el derecho de él es prioritario."
+        },
+        {
+          "t": "q",
+          "x": "Y tened presente a Dios en los días señalados; pero quien se apresure [haciéndolo] en dos días, no incurrirá en falta, y el que permanezca más tiempo no incurrirá en falta, siempre que sea consciente de Dios. Manteneos, por tanto, conscientes de Dios y sabed que ante Él seréis congregados.",
+          "ref": "Corán 2:203"
+        },
+        {
+          "t": "h2",
+          "x": "Sabiduría de la prohibición de algunos días"
+        },
+        {
+          "t": "p",
+          "x": "La sabiduría de prohibir el ayuno en las fiestas y días de Tashriq es que la fiesta es un banquete de Dios para sus siervos: conviene que se muestren en ella alegres y regocijados, comiendo y bebiendo para fortalecerse en la obediencia. La prohibición de aislar el viernes y el sábado busca que no se convierta en costumbre religiosa algo que la ley no estableció y que no se confunda lo prescrito con lo no prescrito. La prohibición del ayuno continuado es misericordia con los siervos, pues fatiga el cuerpo y atormenta al alma; la Sunna es que el ayunante rompa el ayuno, aunque sea tras un día completo."
+        },
+        {
+          "t": "h2",
+          "x": "Normas sobre el ayuno voluntario"
+        },
+        {
+          "t": "p",
+          "x": "El musulmán debe procurar ayunar los días que la ley recomienda, como los lunes y jueves, los días blancos y el ayuno de David, la paz sea con él, que consistía en ayunar un día y romper al siguiente. Debe evitar el exceso y la rigidez en la adoración, pues la mejor obra es la que el siervo mantiene con constancia mientras puede. Quien tenga días pendientes de Ramadán no debe empezar un ayuno voluntario antes de recuperarlos, según la opinión de muchos sabios, salvo si el ayuno voluntario coincide con un día excelente como Arafa o Ashura."
+        },
+        {
+          "t": "q",
+          "x": "El mes de Ramadán, en el que se hizo descender [por vez primera] el Qur’an como guía para la humanidad y una prueba evidente de esa guía, y el criterio por el que discernir lo verdadero de lo falso. Así pues, quien de vosotros presencie la llegada de este mes, deberá ayunarlo todo; pero el que esté enfermo o de viaje, [ayunará igual] número de otros días. Dios quiere para vosotros la facilidad y no quiere la dificultad; pero [quiere] que completéis el número [requerido de días] y que ensalcéis a Dios por haberos guiado rectamente, y que [Le] deis gracias.",
+          "ref": "Corán 2:185"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يحرم صوم يوما العيدين وأيام التشريق إلا للحاج الذي لا يجد الهدي، ويكره إفراد الجمعة أو السبت بالصوم، وصوم الدهر، والوصال، وصيام الزوجة نفلا بغير إذن زوجها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Está prohibido ayunar los dos días de fiesta y los días de Tashriq, salvo el peregrino que no encuentra sacrificio; es reprobable aislar el viernes o el sábado con el ayuno, ayunar siempre sin romperlo, el ayuno continuado y que la esposa ayune voluntariamente sin permiso de su marido."
+        }
+      ]
+    }
+  }
+}

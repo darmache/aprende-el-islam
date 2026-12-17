@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0054",
+  "windowId": "pillars",
+  "number": 54,
+  "status": "published",
+  "titles": {
+    "ar": "شروط وجوب الزكاة",
+    "es": "Condiciones para la obligatoriedad de la zakat"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "لا تجب الزكاة إلا بتوافر شروط حددها الفقهاء، أهمها الإسلام والحرية والملك التام وبلوغ النصاب وحولان الحول واستقرار الملك، فإذا تحققت هذه الشروط في مال المسلم لزمه إخراج حق الله منه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La zakat no es obligatoria salvo que se cumplan estas condiciones: Islam, libertad, plena propiedad estable, alcanzar el nisab, transcurrir un año lunar y la capacidad de disponer. Cuando se reúnen en los bienes de un musulmán, debe entregar el derecho de Dios que contienen."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أول شروط وجوب الزكاة وأهمها الإسلام، فالزكاة عبادة لا تصح من غير مسلم، ولا يخاطب بها إلا من دخل في الإسلام ورضي به دينا. والشرط الثاني الحرية، فقد قال الفقهاء إن الرقيق لا تجب عليه الزكاة لأن ماله ملك لسيده، وبهذا يظهر أثر الحرية في الملك. أما الشرط الثالث فهو الملك التام، ومعناه أن يكون المال مملوكا لصاحبه ملكا مستقرا، لا يملك التصرف فيه غيره، ولا يكون متعلقا بحق آخر يمنع استقراره."
+        },
+        {
+          "t": "h2",
+          "x": "الملك التام واستقراره"
+        },
+        {
+          "t": "p",
+          "x": "ويتفرع عن الملك التام شرط استقرار الملك، فلا تجب الزكاة في مال لم يستقر في يد مالكه، مثل المال الموقوف الذي لا يملكه صاحبه ملكا تاما، والدين الذي في ذمة المفلس لا يملك الدائن قبضه مع تعذره. وكذلك لا تجب الزكاة في المال المحجور عليه إذا كان الحجر لسفه أو فلس، وتجب في مال الصبي والمجنون عند جمهور الفقهاء إذا بلغ نصابا، لأن الزكاة تتعلق بالمال نفسه، ويخرجها عنهما الوليان، بينما يرى بعض العلماء أنها لا تجب فيهما حتى يبلغا."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنفِقُوا۟ مِن مَّا رَزَقْنَٰكُم مِّن قَبْلِ أَن يَأْتِىَ أَحَدَكُمُ ٱلْمَوْتُ فَيَقُولَ رَبِّ لَوْلَآ أَخَّرْتَنِىٓ إِلَىٰٓ أَجَلٍۢ قَرِيبٍۢ فَأَصَّدَّقَ وَأَكُن مِّنَ ٱلصَّٰلِحِينَ",
+          "ref": "المنافقون: 10"
+        },
+        {
+          "t": "h2",
+          "x": "بلوغ النصاب وحولان الحول"
+        },
+        {
+          "t": "p",
+          "x": "ويشترط أن يبلغ المال نصابا معروفا في جنسه، فما قل عن النصاب لا زكاة فيه إلا أن يكون تابعا لغيره، كأرباح التجارة التي تضاف إلى أصل المال. ثم يشترط أن يحول على المال حول كامل، وهو اثنا عشر شهرا قمريا، لأن الزكاة تتعلق بنماء المال على مر الزمن. ويستثنى من شرط الحول الزروع والثمار فتجب يوم الحصاد، والركاز والمعادن فتجب حين استخراجها، وهذه رحمة من الله وتيسير على العباد."
+        },
+        {
+          "t": "h2",
+          "x": "شروط إضافية في بعض الأموال"
+        },
+        {
+          "t": "p",
+          "x": "إلى جانب هذه الشروط العامة، لكل نوع من المال شروط خاصة به، ففي الأنعام يشترط السوم والعدد المحدد، وفي الزروع يشترط أن يكون مما يكال ويدخر ويبلغ نصابا، وفي عروض التجارة يشترط أن تكون معدة للبيع لا للاستعمال، وأن تبلغ قيمتها نصاب النقود. ولا يشترط في المال أن يكون زائدا عن حاجة صاحبه الأصلية، وإنما يشترط كونه فاضلا عن دينه عند الجمهور في النقود، فمن استوفى الشروط وجبت عليه الزكاة."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَهُوَ ٱلَّذِىٓ أَنشَأَ جَنَّٰتٍۢ مَّعْرُوشَٰتٍۢ وَغَيْرَ مَعْرُوشَٰتٍۢ وَٱلنَّخْلَ وَٱلزَّرْعَ مُخْتَلِفًا أُكُلُهُۥ وَٱلزَّيْتُونَ وَٱلرُّمَّانَ مُتَشَٰبِهًۭا وَغَيْرَ مُتَشَٰبِهٍۢ ۚ كُلُوا۟ مِن ثَمَرِهِۦٓ إِذَآ أَثْمَرَ وَءَاتُوا۟ حَقَّهُۥ يَوْمَ حَصَادِهِۦ ۖ وَلَا تُسْرِفُوٓا۟ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ",
+          "ref": "الأنعام: 141"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La primera condición es el Islam, pues la zakat es una adoración que no se acepta de un no musulmán. La segunda es la libertad, porque el esclavo no debe zakat ya que sus bienes pertenecen a su amo. La tercera es la plena propiedad: el dinero debe pertenecer a su dueño de forma estable, sin que otro disponga de él ni exista un derecho ajeno que lo impida."
+        },
+        {
+          "t": "h2",
+          "x": "Plena propiedad y estabilidad"
+        },
+        {
+          "t": "p",
+          "x": "De la plena propiedad deriva la estabilidad: no se debe zakat sobre bienes no consolidados en manos de su dueño, como los de una fundación pía, ni sobre deudas en poder de un insolvente. Tampoco sobre el dinero de quien está impedido por demencia o quiebra. Según la mayoría, sí se debe sobre los bienes del menor y del incapaz si alcanzan el nisab, y la pagan sus tutores."
+        },
+        {
+          "t": "q",
+          "x": "Y gastad en los demás de lo que os hemos dado como sustento, antes de que le llegue a uno de vosotros la muerte, y diga entonces: “¡Oh Sustentador mío! ¡Si tan sólo me concedieras una breve prórroga, daría limosna y sería de los justos!”",
+          "ref": "Corán 63:10"
+        },
+        {
+          "t": "h2",
+          "x": "Nisab y año lunar"
+        },
+        {
+          "t": "p",
+          "x": "Se exige que los bienes alcancen el nisab propio de su clase; lo que no llega no debe zakat, salvo que dependa de otros bienes, como las ganancias del comercio que se suman al capital. Además debe pasar un año lunar completo. Quedan exceptuados los cultivos y frutos, cuya zakat se debe en la cosecha, y los tesoros y minerales, que se deben al extraerlos: una facilidad de Dios."
+        },
+        {
+          "t": "h2",
+          "x": "Condiciones propias de algunos bienes"
+        },
+        {
+          "t": "p",
+          "x": "Cada tipo de bien tiene requisitos: en el ganado, que paste libremente y alcance un número mínimo; en los cultivos, que sea medible, almacenable y llegue a su nisab; en las mercancías, que estén destinadas a la venta y no al uso, y que su valor equivalga al nisab del dinero. En el dinero se exige que esté libre de deudas según la mayoría. Quien reúne las condiciones debe pagar."
+        },
+        {
+          "t": "q",
+          "x": "Y es Él quien ha creado los huertos cultivados y los silvestres --y la palmera, los cultivos de variadas cosechas, el olivo y el granado: ¡[todos] semejantes entre sí y sin embargo tan distintos! Comed de sus frutos cuando maduren y, cuando cosechéis, dad [a los pobres] la parte que corresponda. Y no derrochéis [los dones de Dios]: ¡ciertamente, Él no ama a los derrochadores!",
+          "ref": "Corán 6:141"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الزكاة لا تجب إلا بتوافر شروطها: الإسلام والحرية والملك التام واستقرار الملك وبلوغ النصاب وحولان الحول، ولكل نوع من المال شروط خاصة به، ومن استوفى الشروط وجب عليه إخراج حق الله من ماله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La zakat solo es obligatoria cuando se reúnen sus condiciones: Islam, libertad, plena propiedad estable, alcanzar el nisab y transcurrir el año lunar. Cada tipo de bien tiene requisitos propios, y quien los cumple debe entregar el derecho de Dios que hay en su riqueza."
+        }
+      ]
+    }
+  }
+}

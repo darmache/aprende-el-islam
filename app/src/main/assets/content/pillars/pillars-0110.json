@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0110",
+  "windowId": "pillars",
+  "number": 110,
+  "status": "published",
+  "titles": {
+    "ar": "طواف الإفاضة وطواف الوداع",
+    "es": "La circunvalación de la efusión y la de despedida"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "طواف الإفاضة ركن لا حج بدونه، ويكون يوم النحر بعد الوقوف بعرفة، وطواف الوداع واجب عند الجمهور، وهو آخر عهد الحاج بالبيت قبل الخروج من مكة، والحائض يعفى عنها الوداع."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La circunvalación de la efusión es pilar sin el cual no hay Hayy y se realiza el día del sacrificio tras la parada en Arafa; la de despedida es obligatoria según la mayoría y es el último contacto del peregrino con la Casa antes de salir de Meca, y la menstruante está exenta de ella."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "طواف الإفاضة هو الطواف الذي يفيض به الحاج يوم النحر بعد الوقوف بعرفة والمبيت بالمزدلفة ورمي جمرة العقبة، فيأتي مكة فيطوف بالبيت سبعة أشواط، ثم يصلي ركعتي الطواف، ثم يسعى إن كان متمتعاً أو لم يكن سعى قبل. وهو ركن عند جمهور الفقهاء لا يصح الحج إلا به، ومن تركه لم يتم نسكه حتى يأتي به."
+        },
+        {
+          "t": "h2",
+          "x": "وقت طواف الإفاضة"
+        },
+        {
+          "t": "p",
+          "x": "وقته من فجر يوم النحر إلى غروب الشمس، ويجوز تأخيره إلى أيام التشريق عند من يرى ذلك، ويستحب تعجيله يوم النحر كما فعل النبي ﷺ، فإنه أفاض يوم النحر فطاف بالبيت ثم صلى الظهر بمكة. قال تعالى: ثم ليقضوا تفثهم وليوفوا نذورهم وليطوفوا بالبيت العتيق. فالمسلم يحرص على أدائه في وقته، ويجتهد في الخشوع والذكر والدعاء، ويسأل الله أن يتقبل حجّه."
+        },
+        {
+          "t": "q",
+          "x": "ثُمَّ لْيَقْضُوا۟ تَفَثَهُمْ وَلْيُوفُوا۟ نُذُورَهُمْ وَلْيَطَّوَّفُوا۟ بِٱلْبَيْتِ ٱلْعَتِيقِ",
+          "ref": "الحج: 29"
+        },
+        {
+          "t": "h2",
+          "x": "طواف الوداع"
+        },
+        {
+          "t": "p",
+          "x": "طواف الوداع هو آخر ما يفعله الحاج إذا أراد الخروج من مكة، فيجعل آخر عهده بالبيت العتيق. وهو واجب عند جمهور الفقهاء يجبر تركه بدم، وقد حاضت صفية رضي الله عنها فقال لها النبي ﷺ: أحابستنا هي؟ قيل له: إنها قد أفاضت وطافت بالبيت، فقال: فلا إذن. فعلم أن الحائض لا وداع عليها. قال تعالى: وإذ بوأنا لإبراهيم مكان البيت ألا تشرك بي شيئاً وطهر بيتي للطائفين والقائمين والركع السجود."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ بَوَّأْنَا لِإِبْرَٰهِيمَ مَكَانَ ٱلْبَيْتِ أَن لَّا تُشْرِكْ بِى شَيْـًۭٔا وَطَهِّرْ بَيْتِىَ لِلطَّآئِفِينَ وَٱلْقَآئِمِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ",
+          "ref": "الحج: 26"
+        },
+        {
+          "t": "h2",
+          "x": "أحكام مشتركة"
+        },
+        {
+          "t": "p",
+          "x": "يشتركان في الصفة والآداب: أن يبدأ بالحجر الأسود، ويجعل البيت عن يساره، ويطوف سبعة أشواط، ويرمل الرجل في الثلاثة الأولى إن أمكن، ويضطبع، ويكثر من الذكر والدعاء، ويصلي ركعتين خلف مقام إبراهيم. ويطوفه قبيل خروجه من مكة مباشرة، فيكون آخر ما يفعله بالبيت قبل السفر. فالمسلم يودع البيت بقلب خاشع وعين باكية، راجياً أن يكون آخر عهده به في حياته، وسائلاً الله العودة إليه سالما."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ جَعَلْنَا ٱلْبَيْتَ مَثَابَةًۭ لِّلنَّاسِ وَأَمْنًۭا وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِۦمَ مُصَلًّۭى ۖ وَعَهِدْنَآ إِلَىٰٓ إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ أَن طَهِّرَا بَيْتِىَ لِلطَّآئِفِينَ وَٱلْعَٰكِفِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ",
+          "ref": "البقرة: 125"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La circunvalación de la efusión es la que el peregrino hace el día del sacrificio tras la parada en Arafa, la pernoctación en Muzdalifa y el apedreamiento de Al-Aqaba: viene a Meca, circunvala la Casa siete vueltas, ora dos unidades de la circunvalación y recorre si es peregrino de disfrute o si no había recorrido antes. Es pilar según la mayoría de los juristas, sin el cual el Hayy no vale, y quien lo deja no completa su rito hasta hacerlo."
+        },
+        {
+          "t": "h2",
+          "x": "Tiempo de la circunvalación de la efusión"
+        },
+        {
+          "t": "p",
+          "x": "Su tiempo va del alba del día del sacrificio a la puesta del sol, y es lícito retrasarla a los días del Tashriq según quien lo sostiene, y es recomendable adelantarla el día del sacrificio como hizo el Profeta ﷺ, pues él se desplazó el día del sacrificio, circunvaló la Casa y luego oró el mediodía en Meca. Dijo Alá: luego que terminen sus ritos de purificación, cumplan sus votos y circunvalen la Casa Antigua. El musulmán procura cumplirla a su tiempo, se esfuerza en el recogimiento, el recuerdo y la súplica y pide a Alá que acepte su Hayy."
+        },
+        {
+          "t": "q",
+          "x": "Luego, que den fin a su estado de abstinencia, y que cumplan los votos que hayan hecho, y que den vueltas [otra vez] alrededor del Templo Antiguo.",
+          "ref": "Corán 22:29"
+        },
+        {
+          "t": "h2",
+          "x": "Circunvalación de despedida"
+        },
+        {
+          "t": "p",
+          "x": "La circunvalación de despedida es lo último que hace el peregrino si quiere salir de Meca, haciendo que lo último de su contacto sea la Casa Antigua. Es obligatoria según la mayoría de los juristas y su abandono se repara con una res. Safiyya, que Alá esté complacido con ella, tuvo la menstruación y el Profeta ﷺ le dijo: ¿nos retiene? Se le dijo: ya se desplazó y circunvaló la Casa; dijo: entonces no. Así se supo que la menstruante no debe la despedida. Dijo Alá: y cuando señalamos a Ibrahim el lugar de la Casa: no me asocies nada y purifica Mi Casa para los que circunvalan, los que se levantan, se inclinan y se postran."
+        },
+        {
+          "t": "q",
+          "x": "Pues, cuando señalamos a Abraham el emplazamiento de este Templo, [le dijimos:] \"¡No atribuyas divinidad a nada junto a Mí!\" --y: \"¡Purifica Mi Templo para los que han de dar vueltas en torno a él, los que permanecerán en retiro junto a él, y los que se inclinarán y se postrarán [en oración].\"",
+          "ref": "Corán 22:26"
+        },
+        {
+          "t": "h2",
+          "x": "Normas comunes"
+        },
+        {
+          "t": "p",
+          "x": "Ambas comparten la forma y las etiquetas: empezar por la Piedra Negra, dejar la Casa a su izquierda, dar siete vueltas, acelerar el hombre en las tres primeras si puede, descubrir el hombro y multiplicar el recuerdo y la súplica, y orar dos unidades tras la estación de Ibrahim. El musulmán despide la Casa con el corazón humilde y el ojo lloroso, esperando que sea su último contacto con ella en su vida y pidiendo a Alá volver a ella sano."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que hicimos del Templo un centro al que la gente pudiera acudir una y otra vez, y un lugar de refugio: tomad, pues como lugar de oración el lugar en el que Abraham se situaba. Y encomendamos esto a Abraham e Ismail: “Purificad Mi Templo para los que han de dar vueltas en torno a él, los que permanecerán en retiro junto a él y los que se inclinarán y se postrarán [en oración].”",
+          "ref": "Corán 2:125"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "طواف الإفاضة ركن يفعله الحاج يوم النحر بعد عرفة ومزدلفة والرمي، وطواف الوداع واجب عند الجمهور يجعل آخر عهد الحاج بالبيت قبل الخروج، والحائض يعفى عنها الوداع، ولكليهما صفة الطواف المعروفة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La circunvalación de la efusión es pilar que el peregrino hace el día del sacrificio tras Arafa, Muzdalifa y el apedreamiento; la de despedida es obligatoria según la mayoría y hace que lo último del peregrino sea la Casa antes de salir, y la menstruante está exenta de ella; ambas tienen la forma conocida de la circunvalación."
+        }
+      ]
+    }
+  }
+}

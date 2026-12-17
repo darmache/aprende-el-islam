@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0042",
+  "windowId": "pillars",
+  "number": 42,
+  "status": "published",
+  "titles": {
+    "ar": "صلاة الجمعة: حكمها وشروطها وآدابها",
+    "es": "La oración del viernes: norma, condiciones y etiquetas"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "صلاة الجمعة فرض على كل مسلم ذكر بالغ عاقل مقيم مستوطن، وهي خير من صلاة الظهر في هذا اليوم، ولها شروط وخطبتان وآداب ينبغي للمسلم أن يعرفها ويحافظ عليها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La oración del viernes es deber de todo musulmán, varón, adulto, cuerdo, residente y establecido; en este día es mejor que la oración del mediodía, y tiene condiciones, dos sermones y etiquetas que el musulmán debe conocer y cuidar."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "صلاة الجمعة هي الصلاة المفروضة في يوم الجمعة بدل صلاة الظهر، وهي فرض عين على كل مسلم ذكر بالغ عاقل حر مقيم مستوطن، قال تعالى: يا أيها الذين آمنوا إذا نودي للصلاة من يوم الجمعة فاسعوا إلى ذكر الله وذروا البيع ذلكم خير لكم إن كنتم تعلمون. وقال ﷺ: الجمعة واجبة على كل مسلم في جماعة إلا على أربعة: عبد مملوك أو امرأة أو صبي أو مريض. فمن تركها تهاوناً فهو على خطر عظيم، وقد ثبت في الحديث: من ترك ثلاث جمع تهاوناً طبع على قلبه."
+        },
+        {
+          "t": "h2",
+          "x": "شروط الجمعة"
+        },
+        {
+          "t": "p",
+          "x": "يشترط لصحة الجمعة شروط: أن تقع في وقت الظهر، وأن يكون البلد مصراً، وأن يحضرها عدد تصح به الجمعة عند الفقهاء، وأن تتقدمها خطبتان، وأن تكون في مسجد جامع. والجمعة لا تقام إلا في مصر، ولا تصح في السفر عند جمهور الفقهاء. ومن شروط وجوبها: الحرية، والبلوغ، والعقل، والإقامة، والسلامة من الأعذار كالمرض والتمريض. ومن سقطت عنه لعذر صلى الظهر، ومن حضرها من المسافرين صحت له الجمعة وسقط عنه الظهر."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا نُودِىَ لِلصَّلَوٰةِ مِن يَوْمِ ٱلْجُمُعَةِ فَٱسْعَوْا۟ إِلَىٰ ذِكْرِ ٱللَّهِ وَذَرُوا۟ ٱلْبَيْعَ ۚ ذَٰلِكُمْ خَيْرٌۭ لَّكُمْ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "الجمعة: 9"
+        },
+        {
+          "t": "h2",
+          "x": "الخطبتان"
+        },
+        {
+          "t": "p",
+          "x": "الخطبتان شرط لصحة الجمعة عند جمهور الفقهاء، ويقف الخطيب عليهما على منبر أو موضع مرتفع، ويبدأ بالحمد والثناء على الله، والشهادتين، والصلاة على النبي ﷺ، والموعظة، والقراءة من القرآن. ويجلس بين الخطبتين جلسة خفيفة. ومن آداب الخطيب: أن يكون خطيباً فصيحاً عالماً بما يقول، يخفف الخطبة ولا يطيل إطالة تشق على الناس، فقد قال ﷺ: إن طول صلاة الرجل وقصر خطبته مئنة من فقهه. ويحذر من الخطبة التي لا تنفع أو التي يهدف بها إلى الدنيا."
+        },
+        {
+          "t": "q",
+          "x": "فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُوا۟ فِى ٱلْأَرْضِ وَٱبْتَغُوا۟ مِن فَضْلِ ٱللَّهِ وَٱذْكُرُوا۟ ٱللَّهَ كَثِيرًۭا لَّعَلَّكُمْ تُفْلِحُونَ",
+          "ref": "الجمعة: 10"
+        },
+        {
+          "t": "h2",
+          "x": "آداب يوم الجمعة"
+        },
+        {
+          "t": "p",
+          "x": "من آداب الجمعة: أن يغتسل يوم الجمعة غسل الجنابة، وأن يتنظف ويتطيب ويلبس أحسن ثيابه، وأن يبكر إلى المسجد، قال ﷺ: من اغتسل يوم الجمعة ثم راح في الساعة الأولى فكأنما قرب بدنة. وأن يقرأ سورة الكهف، ويكثر من الصلاة على النبي ﷺ، ويجتهد في الدعاء في آخر ساعة من النهار، وأن يترك البيع والشراء بعد النداء، ويسعى إلى المسجد بالسكينة. ومن أدرك الإمام في التشهد أتم الجمعة جمعة، ومن أدركه بعد فواتها صلى أربعاً ظهراً. قال تعالى: فإذا قضيت الصلاة فانتشروا في الأرض وابتغوا من فضل الله."
+        },
+        {
+          "t": "q",
+          "x": "فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُوا۟ فِى ٱلْأَرْضِ وَٱبْتَغُوا۟ مِن فَضْلِ ٱللَّهِ وَٱذْكُرُوا۟ ٱللَّهَ كَثِيرًۭا لَّعَلَّكُمْ تُفْلِحُونَ",
+          "ref": "الجمعة: 10"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La oración del viernes es la oración prescrita el viernes en lugar del mediodía, y es deber individual de todo musulmán varón, adulto, cuerdo, libre, residente y establecido. Dijo Alá: creyentes, cuando se os llame a la oración del viernes, acudid al recuerdo de Alá y dejad el comercio; eso es mejor para vosotros si supierais. Dijo ﷺ: el viernes es obligatorio para todo musulmán en congregación excepto cuatro: el esclavo, la mujer, el niño y el enfermo. Quien lo deja con desprecio está en gran peligro; en el hadiz: quien deja tres viernes con desprecio, Alá sella su corazón."
+        },
+        {
+          "t": "h2",
+          "x": "Condiciones del viernes"
+        },
+        {
+          "t": "p",
+          "x": "Para su validez se exigen condiciones: que ocurra en el tiempo del mediodía, en una ciudad, que asista el número con que es válido según los juristas, que lo precedan dos sermones y que sea en una mezquita mayor. El viernes no se establece sino en ciudad y no es válido en viaje según la mayoría. Entre las condiciones de su obligatoriedad: la libertad, la pubertad, la razón, la residencia y estar libre de excusas como enfermedad o cuidado. Quien está exento por excusa ora el mediodía; si un viajero asiste es válido y le exime del mediodía."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Cuando se llame a la oración en el día de la congregación, apresuraos al recuerdo de Dios, y dejad todo comercio mundano: esto es por vuestro propio bien, si lo supierais.",
+          "ref": "Corán 62:9"
+        },
+        {
+          "t": "h2",
+          "x": "Los dos sermones"
+        },
+        {
+          "t": "p",
+          "x": "Los dos sermones son condición de la validez del viernes según la mayoría de los juristas; el predicador se pone en pie sobre un púlpito o lugar elevado, comienza alabando a Alá, el testimonio, la bendición sobre el Profeta ﷺ, la exhortación y la recitación del Corán, y se sienta brevemente entre los dos sermones. Entre sus etiquetas: que sea elocuente, sepa lo que dice, acorte el sermón y no lo alargue en exceso, pues dijo ﷺ: la largura de la oración del hombre y la brevedad de su sermón son señal de su comprensión. Se cuida del sermón que no aprovecha o que busca lo mundano."
+        },
+        {
+          "t": "q",
+          "x": "Y cuando acabe la oración, dispersaos por la tierra y buscad [algo de] el favor de Dios; pero recordad a Dios con frecuencia, para que así alcancéis la felicidad.",
+          "ref": "Corán 62:10"
+        },
+        {
+          "t": "h2",
+          "x": "Etiquetas del día del viernes"
+        },
+        {
+          "t": "p",
+          "x": "Entre las etiquetas del viernes: bañarse con el baño completo, asearse, perfumarse, vestir su mejor ropa y madrugar a la mezquita. Dijo ﷺ: quien se baña el viernes y luego va en la primera hora es como si ofreciera un camello. Leer la sura de la Cueva, bendecir mucho al Profeta ﷺ, esforzarse en la súplica en la última hora del día, dejar la compraventa tras el llamamiento y caminar a la mezquita con calma. Quien alcanza al imán en la salutación completa el viernes como viernes; quien lo alcanza tras perderse ora cuatro del mediodía. Dijo Alá: cuando se termine la oración, dispersaos por la tierra y buscad el favor de Alá."
+        },
+        {
+          "t": "q",
+          "x": "Y cuando acabe la oración, dispersaos por la tierra y buscad [algo de] el favor de Dios; pero recordad a Dios con frecuencia, para que así alcancéis la felicidad.",
+          "ref": "Corán 62:10"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "صلاة الجمعة فرض على المسلم الذكر البالغ المقيم، ولها شروط وواجبات وخطبتان، ولها آداب في الغسل والتطيب والتبكير وقراءة سورة الكهف والصلاة على النبي ﷺ والدعاء في آخر النهار."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La oración del viernes es deber del musulmán varón adulto residente; tiene condiciones, deberes y dos sermones, y etiquetas como el baño, el perfume, madrugar, leer la sura de la Cueva, bendecir al Profeta ﷺ y suplicar en la última hora del día."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0086",
+  "windowId": "pillars",
+  "number": 86,
+  "status": "published",
+  "titles": {
+    "ar": "صوم العاجز والشيخ الكبير والصغير",
+    "es": "El ayuno del incapacitado, el anciano y el niño"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "للصيام رخص لمن لا يطيقه، فالعاجز والشيخ الكبير يترخصان بالفدية، والصغير يؤمر به تدريجياً حتى يبلغ، وحكم الصيام يراعي القدرة، فلا يكلف الله نفساً إلا وسعها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El ayuno tiene dispensa para quien no lo tolera: el incapacitado y el anciano compensan, y al niño se le ordena gradualmente hasta crecer; la norma del ayuno considera la capacidad, pues Alá no carga a nadie sino según su capacidad."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الصيام ركن من أركان الإسلام، والأصل أن يؤدى على وجهه من غير عذر، فإذا عجز المكلف عنه لعذر شرعي فقد شرع الله له الفدية. قال تعالى: فمن كان منكم مريضاً أو على سفر فعدة من أيام أخر. وقال تعالى: لا يكلف الله نفساً إلا وسعها. فالمريض الذي لا يُرجى شفاؤه، والشيخ الكبير الذي عجز عن الصيام لكبره وهرمه يلزمهما الفدية، لأن الصيام يشق عليهما، وبدون الفدية لا يترخصان في الأصل عند جمهور الفقهاء."
+        },
+        {
+          "t": "h2",
+          "x": "حكم الفدية فيهما"
+        },
+        {
+          "t": "p",
+          "x": "فدية من عجز عن الصيام والقضاء هي إطعام مسكين عن كل يوم أفطره، أي أن يطعمه طعاماً يسد جوعه. ويشترط في المريض ألّا يرجو البراء من مرضه، فإن كان يرجو البراء لزمه القضاء بعد برئه. ومن صام ثم تضرر فليس عليه قضاء عند الجمهور، لأن الفدية رخصة لا يترتب عليها قضاء. ولا يلزمهما الكفارة لأنها مرتبة على المعصية، والمعذور ليس بمعصي، ولهذا فرق العلماء بين الكفارة والدية في الاقتضاء."
+        },
+        {
+          "t": "q",
+          "x": "أَيَّامًۭا مَّعْدُودَٰتٍۢ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌۭ طَعَامُ مِسْكِينٍۢ ۖ فَمَن تَطَوَّعَ خَيْرًۭا فَهُوَ خَيْرٌۭ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌۭ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 184"
+        },
+        {
+          "t": "h2",
+          "x": "الصغير وبدءه بالصيام"
+        },
+        {
+          "t": "p",
+          "x": "يُأمر الصبي بالصيام تدريجياً من سبع سنين، فيبدأ به في الأيام البيض من شوال أو في رمضان، ويُشجع على الصلاة قبل ذلك، فإذا بلغ الراشد وجب عليه الصيام. وقد رغب النبي ﷺ في الصيام على السبع سنين، ولهذا كان السلف يقرّون أبنائهم إلى الصلاة ويعهدونهم بالصيام ليدركوه بجوارحهم. والأهل يتحملون مشقة الصيام على أبنائهم لئلا يفوتهم الخير، ويدعون الله أن يجعله طوعاً لهم، ويشكرون نعم الله في إدراكهم الأركان."
+        },
+        {
+          "t": "q",
+          "x": "أَيَّامًۭا مَّعْدُودَٰتٍۢ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌۭ طَعَامُ مِسْكِينٍۢ ۖ فَمَن تَطَوَّعَ خَيْرًۭا فَهُوَ خَيْرٌۭ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌۭ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 184"
+        },
+        {
+          "t": "h2",
+          "x": "من لم يبلغ ولم يبلغ به"
+        },
+        {
+          "t": "p",
+          "x": "الصغير الذي لم يبلغ لم تجب عليه الصلاة ولا الصيام، فلا يكلف بما لا يطيق، فهذا يكفيه ما أتاه به أبوه. وأما الكبير العاجز فلا يتحلل من الفرائض بالكلية، بل يراعي حاله في الفريضة: فإن قدر على الصوم فصام، وإن قدر على القضاء فقضى، وإن لم يستطع شيئاً فليطمع في رخصة الله وإلا فليعلم أن في التكليف مشقة عظيمة. قال ﷺ: من لم يترك القول الزور وعمله فليس لله حاجة في ترك طعامه وشرابه، فالمسلم يجتهد في صومه وأداء فرائضه."
+        },
+        {
+          "t": "q",
+          "x": "۞ كُلُّ ٱلطَّعَامِ كَانَ حِلًّۭا لِّبَنِىٓ إِسْرَٰٓءِيلَ إِلَّا مَا حَرَّمَ إِسْرَٰٓءِيلُ عَلَىٰ نَفْسِهِۦ مِن قَبْلِ أَن تُنَزَّلَ ٱلتَّوْرَىٰةُ ۗ قُلْ فَأْتُوا۟ بِٱلتَّوْرَىٰةِ فَٱتْلُوهَآ إِن كُنتُمْ صَٰدِقِينَ",
+          "ref": "ال عمران: 93"
+        },
+        {
+          "t": "p",
+          "x": "ومن أحكام الفدية أنها تجب على من عجز عن الصيام والقضاء، وهي إطعام مسكين عن كل يوم، ولا يصح فيها إلا الإطعام عند الجمهور، فمن لم يستطع صام شهرين متتابعين. وقد فرق العلماء بين الكفارة والدية، فالكفارة تجب على من أفطر عمداً بغير عذر، والدية تجب على المعذور. فالمسلم يعلم أحكام الفرائض ورخصها، ويجتهد في أدائها وقتاً بعد وقت، ويسأل الله القبول والقبول."
+        },
+        {
+          "t": "q",
+          "x": "أَيَّامًۭا مَّعْدُودَٰتٍۢ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌۭ طَعَامُ مِسْكِينٍۢ ۖ فَمَن تَطَوَّعَ خَيْرًۭا فَهُوَ خَيْرٌۭ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌۭ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 184"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El ayuno es pilar del islam; su origen es cumplirlo sin excusa, y quien no puede por excusa lícita, Alá le legisló la compensación. Dijo Alá: quien de vosotros esté enfermo o de viaje, un número de otros días. Dijo Alá: Alá no carga a nadie sino según su capacidad. El enfermo sin esperanza de curarse y el anciano que no tolera el ayuno por su edad y debilidad deben compensar, porque el ayuno les resulta pesado, y sin la compensación no tienen dispensa según la mayoría de los juristas."
+        },
+        {
+          "t": "h2",
+          "x": "Norma de la compensación en ambos"
+        },
+        {
+          "t": "p",
+          "x": "La compensación de quien no puede ayunar ni recuperar es alimentar a un pobre por cada día que rompió, es decir, darle comida que calme su hambre. Se exige en el enfermo que no espere sanarse; si lo espera, debe recuperar tras sanar. Quien ayunó y se perjudicó no tiene recuperación según la mayoría, porque la compensación es dispensa y no se sigue de ella recuperación. No se les debe la expiación porque está ligada al pecado y el impedido no está en pecado; por eso los sabios distinguieron entre expiación y compensación en la exigencia."
+        },
+        {
+          "t": "q",
+          "x": "[habréis de ayunar] durante un número determinado de días. Pero, si alguno de vosotros está enfermo o de viaje, [ayunará igual] número de otros días; y [en tales casos] aquellos que se lo puedan permitir, que alimenten a un pobre como rescate. Y quien hace un bien mayor del que debe a sí mismo se lo hace; porque ayunar es bueno para vosotros --si supierais.",
+          "ref": "Corán 2:184"
+        },
+        {
+          "t": "h2",
+          "x": "El niño y el comienzo de su ayuno"
+        },
+        {
+          "t": "p",
+          "x": "Se ordena al niño ayunar gradualmente desde los siete años, empieza por los días claros de shawwal o por Ramadán, y se le anima a la oración antes, y cuando alcanza la pubertad se le hace obligatorio el ayuno. Los primeros animaban a sus hijos a la oración y les encomendaban el ayuno para que lo recibieran con sus miembros. Las familias soportan con ellos el esfuerzo del ayuno para no perder el bien, piden a Alá que se lo haga fácil y agradecen la gracia de Alá de alcanzar los pilares."
+        },
+        {
+          "t": "q",
+          "x": "[habréis de ayunar] durante un número determinado de días. Pero, si alguno de vosotros está enfermo o de viaje, [ayunará igual] número de otros días; y [en tales casos] aquellos que se lo puedan permitir, que alimenten a un pobre como rescate. Y quien hace un bien mayor del que debe a sí mismo se lo hace; porque ayunar es bueno para vosotros --si supierais.",
+          "ref": "Corán 2:184"
+        },
+        {
+          "t": "h2",
+          "x": "Quien no crece ni alcanza el grado"
+        },
+        {
+          "t": "p",
+          "x": "El pequeño que no ha crecido no se le exige la oración ni el ayuno, y no se le carga lo que no puede, así que basta lo que le trae su padre. El mayor incapacitado no se libra de las obligaciones del todo, sino que considera su estado en la obligación: si puede ayunar, ayuna; si puede recuperar, recupera; si no puede nada, que confíe en la dispensa de Alá, si no, que sepa que en el cumplimiento hay gran dificultad. Dijo ﷺ: quien no deje una palabra falsa ni una obra con ella, Alá no necesita que deje su comida ni su bebida. El musulmán se esfuerza en su ayuno y en cumplir sus obligaciones."
+        },
+        {
+          "t": "q",
+          "x": "TODOS LOS alimentos eran lícitos para los hijos de Israel, salvo lo que Israel se hizo ilícito a sí mismo [por sus ofensas] antes de que se hiciera descender la Tora. Di: \"¡Traed, pues, la Tora y recitadla, si es verdad lo que decís!\"",
+          "ref": "Corán 3:93"
+        },
+        {
+          "t": "p",
+          "x": "Entre las normas de la compensación: que se debe a quien no puede ayunar ni recuperar, que es alimentar a un pobre por cada día, que no sirve sino el alimento según la mayoría, y quien no puede, ayuna dos meses consecutivos. Los sabios distinguieron entre expiación y compensación: la expiación se debe a quien rompió a propósito sin excusa y la compensación al impedido. El musulmán conoce las normas de las obligaciones y sus dispensas, se esfuerza en cumplirlas a su tiempo y pide a Alá la aceptación."
+        },
+        {
+          "t": "q",
+          "x": "[habréis de ayunar] durante un número determinado de días. Pero, si alguno de vosotros está enfermo o de viaje, [ayunará igual] número de otros días; y [en tales casos] aquellos que se lo puedan permitir, que alimenten a un pobre como rescate. Y quien hace un bien mayor del que debe a sí mismo se lo hace; porque ayunar es bueno para vosotros --si supierais.",
+          "ref": "Corán 2:184"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "العاجز والشيخ الكبير يلزمهما الفدية بإطعام مسكين عن كل يوم لعجزهما عن الصيام والقضاء، والصغير يؤمر به تدريجياً من سبع سنين ويلزمه عند البلوغ، وكل ذلك من رخص الله وعدم إقحام المشقة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Al incapacitado y al anciano les corresponde la compensación, alimentar a un pobre por cada día, por no poder ayunar ni recuperar; al niño se le ordena gradualmente desde los siete y se le hace obligatorio al crecer; todo ello es de las dispensas de Alá y de no cargar con lo difícil."
+        }
+      ]
+    }
+  }
+}

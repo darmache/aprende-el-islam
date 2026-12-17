@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0085",
+  "windowId": "pillars",
+  "number": 85,
+  "status": "published",
+  "titles": {
+    "ar": "صوم المريض والمسافر والحائض والمرضع",
+    "es": "El ayuno del enfermo, el viajero, la menstruante y la amamantante"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الصوم رخصة لمن عذر، فالمريض والمسافر يترخصان بالفطر مع القضاء، والحائض والنفساء والحامل والمرضع يترخصن بالفطر، ويقمن صومهن لمن أطاق، ولهذه الأحكام مصالح تراعي المصلحة العامة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El ayuno tiene dispensa para quien está excusado: el enfermo y el viajero rompen con recuperación posterior, y la menstruante, la en posparto, la embarazada y la amamantante rompen; quienes pueden ayunan, y estas normas consideran el interés general."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "المريض: إذا كان مريضاً يخاف على صحته من الصيام، أو يشق عليه، فله الفطر والقضاء، قال تعالى: فمن كان منكم مريضاً أو على سفر فعدة من أيام أخر. وحكم المريض إذا صام فتضرر أنه لا قضاء عليه، لأن الفدية رخصة، فما لم يخرج عن الحد لا يلزم القضاء. ولا يصح للمريض تأخير القضاء إذا برئ، لأن الأصل أن القضاء واجب، فمن أخره بعد برئه يلزمه القضاء، وإذا عجز عنه أكل المسكين."
+        },
+        {
+          "t": "h2",
+          "x": "المسافر"
+        },
+        {
+          "t": "p",
+          "x": "المسافر يترخص بالفطر والقصر في الصلاة، وقد قال تعالى: فمن كان منكم مريضاً أو على سفر فعدة من أيام أخر. وقال ﷺ: إن الله وتر يحب الوتر. ويجوز للمسافر الجمع بين الصلاتين، ويجوز له الفطر في رمضان، ولا يتحلل من رمضان إلا بالقضاء. قال تعالى: فمن كان منكم مريضاً أو على سفر فعدة من أيام أخر. ويجب القضاء بعد مقدمه إلى مكثه، ولا يلزمه القضاء والكفارة، لأن القضاء لا يفوت بسهولة. قال ﷺ: من صام يوماً في سبيل الله كتب الله له مثله من أجر الصوم."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا ضَرَبْتُمْ فِى ٱلْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَن تَقْصُرُوا۟ مِنَ ٱلصَّلَوٰةِ إِنْ خِفْتُمْ أَن يَفْتِنَكُمُ ٱلَّذِينَ كَفَرُوٓا۟ ۚ إِنَّ ٱلْكَٰفِرِينَ كَانُوا۟ لَكُمْ عَدُوًّۭا مُّبِينًۭا",
+          "ref": "النساء: 101"
+        },
+        {
+          "t": "h2",
+          "x": "الحائض والنفساء والحمل والمرضع"
+        },
+        {
+          "t": "p",
+          "x": "الحائض والنفساء لا يصليان ولا يصومن، لأن الصلاة والصيام يسقطان عنهما بالحدث. وقد قال ﷺ: إن الحيض تقطع الصلاة والصيام. وقال تعالى: ومن كان منكم مريضاً أو على سفر فعدة من أيام أخر. فلو صامت الحائض أو النفساء لم تصح صومها وعليها القضاء. وأما الحامل والمرضع، فإنهما يترخصان بالفطر والقضاء، لأن الصيام فيهما يضر بالوليد، ولا بد من مراعاة مصلحة الوليد. ولا يلزمهما الكفارة إلا إذا مات الصوم، لأن القضاء لا يفوت بسهولة. فالمسلم يعلم أحكام الصيام، ويعلم الفرق بين القضاء والكفارة، ويؤدي ما يلزمه وقتاً بعد وقت."
+        },
+        {
+          "t": "q",
+          "x": "أَيَّامًۭا مَّعْدُودَٰتٍۢ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌۭ طَعَامُ مِسْكِينٍۢ ۖ فَمَن تَطَوَّعَ خَيْرًۭا فَهُوَ خَيْرٌۭ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌۭ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 184"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El enfermo: si está enfermo y teme por su salud o le resulta pesado ayunar, tiene permiso para romper con recuperación posterior. Dijo Alá: quien de vosotros esté enfermo o de viaje, un número de otros días. La norma del enfermo que ayunó y se perjudicó es que no tiene recuperación, porque la compensación es dispensa; mientras no salga del límite no se debe la recuperación. No es lícito al enfermo retrasar la recuperación tras curarse, pues el origen es que la recuperación es obligatoria; quien la retrasa tras curarse debe recuperarla, y si no puede, alimenta a un pobre."
+        },
+        {
+          "t": "h2",
+          "x": "El viajero"
+        },
+        {
+          "t": "p",
+          "x": "El viajero tiene permiso para romper el ayuno y acortar la oración. Dijo Alá: quien de vosotros esté enfermo o de viaje, un número de otros días. Dijo ﷺ: ciertamente Alá es par y ama lo impar. Es lícito al viajero unir dos oraciones y romper el ayuno en Ramadán, y no se libera de Ramadán sin recuperarlo. Dijo Alá: quien de vosotros esté enfermo o de viaje, un número de otros días. La recuperación se debe tras regresar y establecerse; no se le deben recuperación y expiación, porque la recuperación no se pierde fácilmente. Dijo ﷺ: quien ayuna un día en la causa de Alá, Alá le escribe por él lo mismo que ayunar."
+        },
+        {
+          "t": "q",
+          "x": "Y CUANDO salgáis por la tierra [a combatir] no incurriréis en falta si acortáis vuestras oraciones si teméis que los que se empeñan en negar la verdad os ataquen por sorpresa: pues, ciertamente, quienes niegan la verdad son vuestros enemigos declarados.",
+          "ref": "Corán 4:101"
+        },
+        {
+          "t": "h2",
+          "x": "La menstruante, la en posparto, la embarazada y la amamantante"
+        },
+        {
+          "t": "p",
+          "x": "La menstruante y la en posparto no oran ni ayunan, porque la oración y el ayuno caen de ellas con la impureza. Dijo ﷺ: ciertamente la menstruación corta la oración y el ayuno. Dijo Alá: quien de vosotros esté enfermo o de viaje, un número de otros días. Si ayunara la menstruante o la en posparto, su ayuno no valdría y deben recuperarlo. La embarazada y la amamantante tienen permiso para romper con recuperación, porque el ayuno en ambas daña al recién nacido, y hay que considerar el interés del recién nacido. No se les debe expiación salvo si muere el ayuno, porque la recuperación no se pierde fácilmente. El musulmán conoce las normas del ayuno, la diferencia entre recuperación y expiación y cumple lo que le corresponde oportunamente."
+        },
+        {
+          "t": "q",
+          "x": "[habréis de ayunar] durante un número determinado de días. Pero, si alguno de vosotros está enfermo o de viaje, [ayunará igual] número de otros días; y [en tales casos] aquellos que se lo puedan permitir, que alimenten a un pobre como rescate. Y quien hace un bien mayor del que debe a sí mismo se lo hace; porque ayunar es bueno para vosotros --si supierais.",
+          "ref": "Corán 2:184"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "المريض والمسافر يترخصان بالفطر مع القضاء، والحائض والنفساء تسقط عنهما الصلاة والصيام، والحمل والمرضع يترخصان بالفطر مع القضاء لحفظ الوليد، وكلها رخص شرعها الله لمصلحة عباده."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El enfermo y el viajero tienen dispensa para romper con recuperación; de la menstruante y la en posparto caen la oración y el ayuno; la embarazada y la amamantante tienen dispensa para romper con recuperación por cuidar al recién nacido; todas son dispensas que Alá legisló por el interés de sus siervos."
+        }
+      ]
+    }
+  }
+}

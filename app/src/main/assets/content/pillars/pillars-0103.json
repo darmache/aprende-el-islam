@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0103",
+  "windowId": "pillars",
+  "number": 103,
+  "status": "published",
+  "titles": {
+    "ar": "محظورات الإحرام وفدية كل محظور",
+    "es": "Las prohibiciones de la consagración y la compensación de cada prohibición"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الإحرام يمنع المحرم من أشياء مخصوصة تعبداً لله، منها لبس المخيط والتطيب وحلق الشعر وقتل الصيد والجماع، ولكل محظور حكمه وفديته إن وقع، وعلى الحاج تعلمها قبل الدخول في النسك لئلا يفسد نسكه أو تلزمه فدية."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La consagración prohíbe al peregrino ciertas cosas como adoración a Alá: vestir lo cosido, perfumarse, afeitar el pelo, cazar y el contacto conyugal; cada prohibición tiene su norma y su compensación si se incurre en ella, y el peregrino debe aprenderlas antes de entrar en el rito para no invalidarlo ni deber compensación."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "محظورات الإحرام هي الأمور التي يحرم على المحرم فعلها ما دام في إحرامه، وسميت محظورات لأن الشارع حظرها عليه تعبداً وابتلاءً، صوناً لشعيرة الحج وتذكيراً بتجرد الحاج لله. وقد تقدم في درس الإحرام ذكرها مجملة، وهذا الدرس يفصلها ويبين فدية كل واحدة منها، لأن من دخل في النسك يلزمه أن يعرف ما يحرم عليه قبل أن يتلبس به."
+        },
+        {
+          "t": "h2",
+          "x": "محظورات اللباس والزينة"
+        },
+        {
+          "t": "p",
+          "x": "أولها: ما يلبسه الرجل من المخيط الذي يحيط بالعضو كالقميص والسراويل والعمامة والبرنس والخفاف، وذلك لما رواه ابن عمر رضي الله عنهما أن رجلاً سأل النبي ﷺ: ما يلبس المحرم من الثياب؟ فقال: لا يلبس القميص ولا العمائم ولا السراويل ولا البرانس ولا الخفاف. وأما المرأة فتمتنع عن النقاب والقفازين عند جمهور الفقهاء. وثانيها: الطيب في الثوب والبدن، وحلق الشعر وتقليم الأظفار، وتغطية الرأس للرجل. فالمحرم يتجرد من زينته ويظهر فقره وحاجته إلى الله."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَقْتُلُوا۟ ٱلصَّيْدَ وَأَنتُمْ حُرُمٌۭ ۚ وَمَن قَتَلَهُۥ مِنكُم مُّتَعَمِّدًۭا فَجَزَآءٌۭ مِّثْلُ مَا قَتَلَ مِنَ ٱلنَّعَمِ يَحْكُمُ بِهِۦ ذَوَا عَدْلٍۢ مِّنكُمْ هَدْيًۢا بَٰلِغَ ٱلْكَعْبَةِ أَوْ كَفَّٰرَةٌۭ طَعَامُ مَسَٰكِينَ أَوْ عَدْلُ ذَٰلِكَ صِيَامًۭا لِّيَذُوقَ وَبَالَ أَمْرِهِۦ ۗ عَفَا ٱللَّهُ عَمَّا سَلَفَ ۚ وَمَنْ عَادَ فَيَنتَقِمُ ٱللَّهُ مِنْهُ ۗ وَٱللَّهُ عَزِيزٌۭ ذُو ٱنتِقَامٍ",
+          "ref": "المائـدة: 95"
+        },
+        {
+          "t": "h2",
+          "x": "محظورات الصيد والجماع"
+        },
+        {
+          "t": "p",
+          "x": "ومن المحظورات: صيد البر البري، دلالة عليه أو إشارة أو قتلاً، قال تعالى: ولا تقتلوا الصيد وأنتم حرم. ومنها الجماع، وهو أعظم المحظورات. قال تعالى: الحج أشهر معلومات فمن فرض فيهن الحج فلا رفث ولا فسوق ولا جدال في الحج. والرفث اسم جامع للجماع ودواعيه، ويلحق به مقدماته من التقبيل واللمس بشهوة. ومنها عقد النكاح، فلا يتزوج المحرم ولا يعقد لغيره. فالمحرم يكف نفسه عن كل شهوة، ويقبل على مناسكه بقلب حاضر."
+        },
+        {
+          "t": "q",
+          "x": "ٱلْحَجُّ أَشْهُرٌۭ مَّعْلُومَٰتٌۭ ۚ فَمَن فَرَضَ فِيهِنَّ ٱلْحَجَّ فَلَا رَفَثَ وَلَا فُسُوقَ وَلَا جِدَالَ فِى ٱلْحَجِّ ۗ وَمَا تَفْعَلُوا۟ مِنْ خَيْرٍۢ يَعْلَمْهُ ٱللَّهُ ۗ وَتَزَوَّدُوا۟ فَإِنَّ خَيْرَ ٱلزَّادِ ٱلتَّقْوَىٰ ۚ وَٱتَّقُونِ يَٰٓأُو۟لِى ٱلْأَلْبَٰبِ",
+          "ref": "البقرة: 197"
+        },
+        {
+          "t": "h2",
+          "x": "فدية المحظورات"
+        },
+        {
+          "t": "p",
+          "x": "إذا وقع المحرم في محظور: فإن كان الجماع قبل التحلل الأول فسد نسكه عند الجمهور ولزمته بدنة، وإن كان بعد التحلل الأول فعليه عند الجمهور دم ولم يفسد نسكه. وإن حلق أو قلم أو تطيب أو لبس مخيطاً لزمه فدية أذى: صيام ثلاثة أيام أو إطعام ستة مساكين أو نسك، كما في أذى الرأس. وإن قتل صيداً فعليه مثل ما قتل من النعم، أو كفارة طعام مساكين، أو عدل ذلك صياماً. فالمسلم يتحفظ من الوقوع في المحظور، فإن وقع بادر إلى الفدية، وتاب إلى الله وسأله القبول."
+        },
+        {
+          "t": "q",
+          "x": "وَأَتِمُّوا۟ ٱلْحَجَّ وَٱلْعُمْرَةَ لِلَّهِ ۚ فَإِنْ أُحْصِرْتُمْ فَمَا ٱسْتَيْسَرَ مِنَ ٱلْهَدْىِ ۖ وَلَا تَحْلِقُوا۟ رُءُوسَكُمْ حَتَّىٰ يَبْلُغَ ٱلْهَدْىُ مَحِلَّهُۥ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ بِهِۦٓ أَذًۭى مِّن رَّأْسِهِۦ فَفِدْيَةٌۭ مِّن صِيَامٍ أَوْ صَدَقَةٍ أَوْ نُسُكٍۢ ۚ فَإِذَآ أَمِنتُمْ فَمَن تَمَتَّعَ بِٱلْعُمْرَةِ إِلَى ٱلْحَجِّ فَمَا ٱسْتَيْسَرَ مِنَ ٱلْهَدْىِ ۚ فَمَن لَّمْ يَجِدْ فَصِيَامُ ثَلَٰثَةِ أَيَّامٍۢ فِى ٱلْحَجِّ وَسَبْعَةٍ إِذَا رَجَعْتُمْ ۗ تِلْكَ عَشَرَةٌۭ كَامِلَةٌۭ ۗ ذَٰلِكَ لِمَن لَّمْ يَكُنْ أَهْلُهُۥ حَاضِرِى ٱلْمَسْجِدِ ٱلْحَرَامِ ۚ وَٱتَّقُوا۟ ٱللَّهَ وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+          "ref": "البقرة: 196"
+        },
+        {
+          "t": "h2",
+          "x": "حكم الناسي والجاهل"
+        },
+        {
+          "t": "p",
+          "x": "من وقع في محظور من المحظورات ناسياً أو جاهلاً أو مكرها فلا إثم عليه عند جمهور الفقهاء، واختلفوا في الفدية: فذهب بعضهم إلى سقوطها عن الناسي والجاهل والمكره، وذهب آخرون إلى وجوبها مطلقاً صوناً لحرمة النسك. فالمسلم يتعلم الأحكام قبل الإحرام، ويسأل أهل العلم عما أشكل عليه، ولا يقدم على فعل مشتبه فيه، ويجعل إحرامه خالصاً لله."
+        },
+        {
+          "t": "q",
+          "x": "وَأَتِمُّوا۟ ٱلْحَجَّ وَٱلْعُمْرَةَ لِلَّهِ ۚ فَإِنْ أُحْصِرْتُمْ فَمَا ٱسْتَيْسَرَ مِنَ ٱلْهَدْىِ ۖ وَلَا تَحْلِقُوا۟ رُءُوسَكُمْ حَتَّىٰ يَبْلُغَ ٱلْهَدْىُ مَحِلَّهُۥ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ بِهِۦٓ أَذًۭى مِّن رَّأْسِهِۦ فَفِدْيَةٌۭ مِّن صِيَامٍ أَوْ صَدَقَةٍ أَوْ نُسُكٍۢ ۚ فَإِذَآ أَمِنتُمْ فَمَن تَمَتَّعَ بِٱلْعُمْرَةِ إِلَى ٱلْحَجِّ فَمَا ٱسْتَيْسَرَ مِنَ ٱلْهَدْىِ ۚ فَمَن لَّمْ يَجِدْ فَصِيَامُ ثَلَٰثَةِ أَيَّامٍۢ فِى ٱلْحَجِّ وَسَبْعَةٍ إِذَا رَجَعْتُمْ ۗ تِلْكَ عَشَرَةٌۭ كَامِلَةٌۭ ۗ ذَٰلِكَ لِمَن لَّمْ يَكُنْ أَهْلُهُۥ حَاضِرِى ٱلْمَسْجِدِ ٱلْحَرَامِ ۚ وَٱتَّقُوا۟ ٱللَّهَ وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+          "ref": "البقرة: 196"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las prohibiciones de la consagración son las cosas que están prohibidas al consagrado mientras dura su consagración; se llaman prohibiciones porque la ley se las vedó como adoración y prueba, para guardar el rito del Hayy y recordar al peregrino su entrega a Alá. En la lección de la consagración se mencionaron en conjunto, y esta lección las detalla y explica la compensación de cada una, porque quien entra en el rito debe saber lo que le está prohibido antes de investirse en él."
+        },
+        {
+          "t": "h2",
+          "x": "Prohibiciones del vestido y el adorno"
+        },
+        {
+          "t": "p",
+          "x": "La primera: lo que el hombre viste de lo cosido que rodea el miembro, como la camisa, los pantalones, el turbante, la caperuza y las botas altas; ello por lo narrado por Ibn Umar, que Alá esté complacido con ambos: un hombre preguntó al Profeta ﷺ: ¿qué viste el consagrado de las ropas? Dijo: no vista la camisa, ni los turbantes, ni los pantalones, ni las caperuzas, ni las botas altas. La mujer se abstiene del velo de rostro y los guantes según la mayoría de los juristas. La segunda: el perfume en la ropa y en el cuerpo, afeitar el pelo, recortar las uñas y cubrirse la cabeza el hombre. El consagrado se despoja de su adorno y muestra su pobreza y necesidad de Alá."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! No matéis caza mientras estéis de peregrinación. Y quien de vosotros la mate intencionadamente, [deberá ofrecer] una compensación equivalente a lo que mató en ganado --a juicio de dos personas justas-- que será entregada como ofrenda a la Kaaba; o bien lo expiará alimentando a los pobres o con un ayuno equivalente: para que experimente el daño causado por su acción, [mientras que] Dios borrará lo pasado. Pero a quien reincida, Dios le impondrá Su castigo: pues Dios es poderoso, vengador del mal.",
+          "ref": "Corán 5:95"
+        },
+        {
+          "t": "h2",
+          "x": "Prohibiciones de la caza y el contacto conyugal"
+        },
+        {
+          "t": "p",
+          "x": "Entre las prohibiciones: cazar la caza terrestre silvestre, guiando hacia ella, señalándola o matándola. Dijo Alá: y no matéis la caza estando consagrados. Entre ellas el contacto conyugal, que es la mayor de las prohibiciones. Dijo Alá: el Hayy se realiza en meses señalados; quien se obligue en ellos al Hayy, no haya obscenidad, no haya pecado ni discusión en el Hayy. La palabra obscenidad abarca el contacto y sus causas, y se adjuntan sus preliminares como el beso y el roce con deseo. Entre ellas el contrato matrimonial: el consagrado no se casa ni celebra el matrimonio por otro. El consagrado contiene su deseo y se entrega a sus ritos con el corazón presente."
+        },
+        {
+          "t": "q",
+          "x": "La peregrinación deberá realizarse en los meses señalados. Quien emprenda la peregrinación en esos [meses] deberá abstenerse, mientras dure la peregrinación, del lenguaje obsceno, de toda conducta reprobable y de disputar; y todo el bien que hagáis, Dios lo conoce.Y llevad provisiones --aunque, ciertamente, la mejor de las provisiones es la consciencia de Dios: ¡manteneos, pues, conscientes de Mí, Oh vosotros dotados de perspicacia!",
+          "ref": "Corán 2:197"
+        },
+        {
+          "t": "h2",
+          "x": "Compensación de las prohibiciones"
+        },
+        {
+          "t": "p",
+          "x": "Si el consagrado incurre en una prohibición: si el contacto conyugal fue antes de la primera liberación, su rito se invalida según la mayoría y le corresponde un camello; si fue después de la primera liberación, le corresponde según la mayoría una res sin invalidarse su rito. Si se afeita, se recorta las uñas, se perfuma o viste lo cosido, le corresponde la compensación por daño: ayunar tres días, alimentar a seis necesitados o un sacrificio, como en el daño de la cabeza. Si mata caza, le corresponde otro semejante del ganado, o expiación alimentando a necesitados, o el equivalente en ayuno. El musulmán se guarda de incurrir en la prohibición; si incurre, se apresura a la compensación, se arrepiente ante Alá y le pide la aceptación."
+        },
+        {
+          "t": "q",
+          "x": "Y REALIZAD la peregrinación y la visita ritual [a Mecca] en honor a Dios; y si os veis impedidos, haced una ofrenda conforme a vuestros medios. Y no os afeitéis la cabeza hasta que la ofrenda haya sido sacrificada; pero quien de vosotros esté enfermo o esté afectado de una dolencia en la cabeza, deberá redimirse ayunando o dando limosna, o [cualquier otro] acto de adoración. Y cuando os encontréis sanos y salvos, entonces, quien aproveche para hacer la visita ritual mientras llega [el tiempo de] la peregrinación, deberá hacer un ofrecimiento conforme a sus medios; pero si carece de los medios, deberá ayunar tres días durante la peregrinación y siete a su regreso: esto es, diez [días] completos. Esto atañe a aquel que no vive en las cercanías de la Casa Inviolable de Adoración.Y manteneos conscientes de Dios, y sabed que Dios es severo en el castigo.",
+          "ref": "Corán 2:196"
+        },
+        {
+          "t": "h2",
+          "x": "Norma de quien olvida o ignora"
+        },
+        {
+          "t": "p",
+          "x": "Quien incurre en una prohibición por olvido, ignorancia o coacción no tiene pecado según la mayoría de los juristas; discreparon en la compensación: algunos sostuvieron su caída para el olvidadizo, el ignorante y el coaccionado, y otros su obligatoriedad en absoluto para guardar la inviolabilidad del rito. El musulmán aprende las normas antes de consagrarse, pregunta a la gente de ciencia lo que le resulta dudoso, no acomete un acto dudoso y hace su consagración sincera para Alá."
+        },
+        {
+          "t": "q",
+          "x": "Y REALIZAD la peregrinación y la visita ritual [a Mecca] en honor a Dios; y si os veis impedidos, haced una ofrenda conforme a vuestros medios. Y no os afeitéis la cabeza hasta que la ofrenda haya sido sacrificada; pero quien de vosotros esté enfermo o esté afectado de una dolencia en la cabeza, deberá redimirse ayunando o dando limosna, o [cualquier otro] acto de adoración. Y cuando os encontréis sanos y salvos, entonces, quien aproveche para hacer la visita ritual mientras llega [el tiempo de] la peregrinación, deberá hacer un ofrecimiento conforme a sus medios; pero si carece de los medios, deberá ayunar tres días durante la peregrinación y siete a su regreso: esto es, diez [días] completos. Esto atañe a aquel que no vive en las cercanías de la Casa Inviolable de Adoración.Y manteneos conscientes de Dios, y sabed que Dios es severo en el castigo.",
+          "ref": "Corán 2:196"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "محظورات الإحرام لبس المخيط والتطيب وحلق الشعر وتقليم الأظفار وقتل الصيد والجماع وعقد النكاح، وكل واحدة لها فديتها إن وقع فيها المحرم، وعلى الحاج تعلمها قبل الدخول في النسك ليحفظ نسكه من الفساد والفوات."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las prohibiciones de la consagración son vestir lo cosido, perfumarse, afeitar el pelo, recortar las uñas, matar la caza, el contacto conyugal y el contrato matrimonial; cada una tiene su compensación si el consagrado incurre en ella, y el peregrino debe aprenderlas antes de entrar en el rito para guardar su rito de la invalidez y la pérdida."
+        }
+      ]
+    }
+  }
+}

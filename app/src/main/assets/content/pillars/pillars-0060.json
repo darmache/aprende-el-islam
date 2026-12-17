@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0060",
+  "windowId": "pillars",
+  "number": 60,
+  "status": "published",
+  "titles": {
+    "ar": "زكاة الركاز والمعادن",
+    "es": "Zakat del tesoro enterrado y de los minerales"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الركاز هو المال المدفون من عهد الجاهلية، وفيه الخمس عند جمهور الفقهاء من غير حول ولا نصاب، والمعادن المستخرجة من الأرض كالذهب والفضة والحديد تجب فيها الزكاة إذا بلغت نصابا، وفي أحكامهما تفصيل واختلاف بين الفقهاء."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El rikaz es el tesoro enterrado procedente de la época anterior al Islam; según la mayoría de los juristas contiene el quinto (20 %), sin año lunar ni nisab. Los minerales extraídos de la tierra, como oro, plata o hierro, deben zakat si alcanzan el nisab, con detalles y diferencias entre los sabios."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الركاز في اللغة ما ركز في الأرض ودفن فيها، وفي الشرع هو المال المدفون من عهد الجاهلية من ذهب أو فضة أو نحاس أو غيرها، سواء كان قليلا أو كثيرا. وقد ورد في الحديث القدسي أن في الركاز الخمس، والمراد به الخمس من كل ما وجده الإنسان مما دفنه الكفار في أرض كانت لهم، وأما ما دفنه مسلم فحكمه حكم اللقطة يعرف صاحبه منه. ولا يشترط في الركاز نصاب ولا حول عند الجمهور، بل يجب فيه الخمس فورا."
+        },
+        {
+          "t": "h2",
+          "x": "مصرف الخمس وطريق إخراجه"
+        },
+        {
+          "t": "p",
+          "x": "واختلف الفقهاء في مصرف الخمس الواجب في الركاز: فذهب الجمهور إلى أنه كالزكاة يصرف في الأصناف الثمانية أو في مصالح المسلمين العامة، وذهب الشافعية إلى أنه يصرف في مصالح المسلمين من بناء مساجد وطرق وسلاح وغيرها. ويجب على من وجد ركازا في أرضه أو في أرض موات أن يخرج حقه، ولا يجوز له كتمانه أو التصرف فيه كله، لأنه حق ثابت لله وللمسلمين. ومن وجده في أرض مملوكة لغيره فهو لصاحب الأرض، وليس للعامل أو المستأجر نصيب منه."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَٱعْلَمُوٓا۟ أَنَّمَا غَنِمْتُم مِّن شَىْءٍۢ فَأَنَّ لِلَّهِ خُمُسَهُۥ وَلِلرَّسُولِ وَلِذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَٱبْنِ ٱلسَّبِيلِ إِن كُنتُمْ ءَامَنتُم بِٱللَّهِ وَمَآ أَنزَلْنَا عَلَىٰ عَبْدِنَا يَوْمَ ٱلْفُرْقَانِ يَوْمَ ٱلْتَقَى ٱلْجَمْعَانِ ۗ وَٱللَّهُ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌ",
+          "ref": "الأنفال: 41"
+        },
+        {
+          "t": "h2",
+          "x": "المعادن ومقدار زكاتها"
+        },
+        {
+          "t": "p",
+          "x": "وأما المعادن المستخرجة من الأرض كالذهب والفضة والنحاس والحديد والقصدير والرصاص والفحم والبترول ففي وجوب الزكاة فيها تفصيل بين الفقهاء: فذهب الحنفية إلى وجوب الخمس في كل ما استخرج من المعدن، وذهب جمهور العلماء إلى أن المعادن تجب فيها الزكاة إذا بلغت نصابا وحال عليها الحول عند من يعتبرها مالا ناميا، أو عند استخراجها. والأقرب للجمهور أن ما كان منها من جنس الأثمان وهي الذهب والفضة فحكمه حكم النقود في مقدار ربع العشر ونصابه."
+        },
+        {
+          "t": "h2",
+          "x": "المعادن المعاصرة وتطبيقاتها"
+        },
+        {
+          "t": "p",
+          "x": "والمعادن المعاصرة كالبترول والغاز والحديد والنحاس والماس تدخل في عموم الأموال المستخرجة من الأرض، ويرى كثير من المعاصرين أن تُعامل معاملة الأموال المستفادة فتجب زكاتها عند استخراجها بمقدار ربع العشر إذا بلغت قيمة نصابا، وخاصة ما كان منها مملوكا لأفراد، أما ما كان ملكا عاما للدولة فتصرف زكاته في مصالح المسلمين. والمقصود أن يراعي المسلمون ما ذكره أهل العلم في بلادهم، فإن اختلفت الأنظار فالاجتهاد واسع والله أعلم."
+        },
+        {
+          "t": "q",
+          "x": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ ۚ وَمَا تُقَدِّمُوا۟ لِأَنفُسِكُم مِّنْ خَيْرٍۢ تَجِدُوهُ عِندَ ٱللَّهِ ۗ إِنَّ ٱللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌۭ",
+          "ref": "البقرة: 110"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Rikaz es lo enterrado y oculto en la tierra; en la ley, el tesoro dejado por gentes anteriores al Islam, de oro, plata, cobre u otro metal, poco o mucho. La Sunna establece que en el rikaz hay el quinto (20 %), es decir, de lo que alguien halla de lo que enterraron los no musulmanes en tierras que fueron suyas. Si lo enterró un musulmán, se rige como objeto perdido y se busca a su dueño. La mayoría no exige nisab ni año lunar: el quinto se paga al momento."
+        },
+        {
+          "t": "h2",
+          "x": "Destino del quinto y forma de pagarlo"
+        },
+        {
+          "t": "p",
+          "x": "Los juristas difieren sobre el destino del quinto: la mayoría lo asemeja a la zakat y lo dedica a las ocho categorías o a los intereses generales de los musulmanes, y los shafiíes lo destinan a obras públicas como mezquitas, caminos y armas. Quien halla un tesoro en su tierra o en terreno baldío debe entregar su derecho y no puede ocultarlo ni quedárselo todo, pues es un derecho de Dios y de los musulmanes. Si lo halla en tierra ajena, pertenece al dueño de la tierra, no al que trabaja en ella."
+        },
+        {
+          "t": "q",
+          "x": "Y SABED que del botín que ganéis [en la guerra], un quinto pertenece a Dios y al Enviado, y a los parientes, los huérfanos, los necesitados y al viajero.[Observad esto] si creéis en Dios y en lo que hemos hecho descender sobre Nuestro siervo en el día en que lo verdadero fue distinguido de lo falso --el día en que se enfrentaron los dos ejércitos. Y Dios tiene el poder para disponer cualquier cosa.",
+          "ref": "Corán 8:41"
+        },
+        {
+          "t": "h2",
+          "x": "Minerales y cantidad de su zakat"
+        },
+        {
+          "t": "p",
+          "x": "Sobre los minerales extraídos de la tierra, como oro, plata, cobre, hierro, estaño, plomo, carbón o petróleo, hay detalle entre los juristas: los hanafíes obligan al quinto en todo lo que se extrae de una mina, mientras la mayoría exige zakat si alcanza el nisab y pasa un año cuando lo considera riqueza en crecimiento, o al extraerlo. Lo más cercano a la mayoría es que el oro y la plata, por ser dinero, siguen la norma del dinero en cantidad (2,5 %) y nisab."
+        },
+        {
+          "t": "h2",
+          "x": "Minerales actuales y sus aplicaciones"
+        },
+        {
+          "t": "p",
+          "x": "Los minerales actuales, como petróleo, gas, hierro, cobre o diamante, entran en los bienes extraídos de la tierra. Muchos contemporáneos opinan que se tratan como riqueza adquirida y deben zakat al extraerse con el 2,5 % si su valor alcanza el nisab, sobre todo si pertenecen a particulares; si son propiedad pública del Estado, su zakat se dedica a los intereses de los musulmanes. Conviene atender a lo que dicen los sabios del propio país, pues la interpretación es amplia y Dios sabe más."
+        },
+        {
+          "t": "q",
+          "x": "Y sed constantes en la oración y pagad el impuesto de purificación; pues, todo el bien que hagáis como adelanto para vosotros mismos, lo encontraréis junto a Dios: ciertamente, Dios ve todo lo que hacéis.",
+          "ref": "Corán 2:110"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الركاز هو المال المدفون من عهد الجاهلية، وفيه الخمس عند الجمهور من غير حول ولا نصاب، وأما المعادن المستخرجة ففيها تفصيل، والأقرب أن الذهب والفضة منها تجب فيهما زكاة النقود إذا بلغت نصابا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El rikaz es el tesoro enterrado de la época anterior al Islam: contiene el quinto (20 %) según la mayoría, sin año lunar ni nisab. Los minerales extraídos tienen detalle; lo más cercano es que el oro y la plata sigan la norma del dinero cuando alcanzan el nisab."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0055",
+  "windowId": "pillars",
+  "number": 55,
+  "status": "published",
+  "titles": {
+    "ar": "النصاب والحول وأحكامهما",
+    "es": "El nisab y el año lunar: normas prácticas"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "النصاب مقدار من المال حدده الشرع لا تجب الزكاة فيما دونه، والحول اثنا عشر شهرا قمريا تمر على المال وهو بالغ نصابا، ومعرفتهما ضرورة للمسلم حتى يحسب زكاته بدقة ويؤديها في وقتها المحدد."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El nisab es la cantidad mínima por debajo de la cual no hay zakat, y el hawl son doce meses lunares sobre unos bienes que alcanzan el nisab. Conocer ambos es necesario para calcular la zakat con precisión y entregarla a tiempo."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "النصاب في اللغة القدر المحدد، وفي الشرع مقدار معين من المال لا تجب الزكاة في أقل منه، وهو يختلف باختلاف الأموال. فنصاب الذهب عشرون مثقالا، وقدروه العلماء المعاصرون بنحو خمسة وثمانين غراما من الذهب الخالص، ونصاب الفضة مائتا درهم، وقدروه بنحو خمسمائة وخمسة وتسعين غراما من الفضة. أما النقود الورقية والعملات المعاصرة فنصابها يقاس بأحد النصابين، والأحظ للفقراء هو نصاب الفضة عند كثير من العلماء."
+        },
+        {
+          "t": "h2",
+          "x": "الحول وطريقته"
+        },
+        {
+          "t": "p",
+          "x": "والحول هو دوران اثني عشر شهرا قمريا على المال منذ بلوغه نصابا، فإذا ملك المسلم نصابا في أول رمضان مثلا، ثم بقي المال نصابا حتى رمضان التالي، وجبت فيه الزكاة. ولا يشترط أن يبقى النصاب كاملا في كل لحظات السنة، بل يكفي أن يبلغه في أول الحول وآخره، وإن نقص في أثناء الحول ثم تم قبل انتهائه فلا تنقطع السنة على الصحيح. ويحسب الحول بالتقويم القمري غالبا، ومن يساعده التقويم الميلادي تحرى الشهر القمري."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِى يُؤْتِى مَالَهُۥ يَتَزَكَّىٰ",
+          "ref": "الليل: 18"
+        },
+        {
+          "t": "h2",
+          "x": "أحكام المال المستفاد خلال الحول"
+        },
+        {
+          "t": "p",
+          "x": "أما المال الذي يكتسبه الإنسان في أثناء الحول ففيه تفصيل للفقهاء: فالمستفاد من جنس المال الأول كالأرباح والزيادات يضم إلى الأصل ويأخذ حكمه في الحول عند الجمهور، وأما المال المستفاد بسبب مستقل كالميراث والهبة فالأكثر على أن له حولا جديدا يبدأ من وقت قبضه. والمسألة اجتهادية، والمقصود أن يتحرى المسلم الأحوط وأن يبادر إلى أداء الزكاة، وأن يتخير ما يبرئ ذمته أمام الله، خاصة إذا كان المال مختلطا."
+        },
+        {
+          "t": "h2",
+          "x": "نقصان النصاب وما يتصل به"
+        },
+        {
+          "t": "p",
+          "x": "إذا نقص المال في آخر الحول عن النصاب فلا زكاة فيه، أما إذا نقص في وسطه ثم رد إلى النصاب قبل تمام الحول فلا أثر لذلك عند جمهور العلماء. ومن كان يملك نصابا من النقود وديون حالّة قوية، حسبها أو أسقط الديون التي لا يرجو قضاءها على تفصيل الفقهاء. ويستثنى من الحول الزروع والثمار والركاز والمعادن، فتجب زكاتها عند الحصاد أو الاستخراج، لأن حولان الحول في هذه الأموال فيه مشقة ظاهرة وتأخير لحق الفقراء."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَهُوَ ٱلَّذِىٓ أَنشَأَ جَنَّٰتٍۢ مَّعْرُوشَٰتٍۢ وَغَيْرَ مَعْرُوشَٰتٍۢ وَٱلنَّخْلَ وَٱلزَّرْعَ مُخْتَلِفًا أُكُلُهُۥ وَٱلزَّيْتُونَ وَٱلرُّمَّانَ مُتَشَٰبِهًۭا وَغَيْرَ مُتَشَٰبِهٍۢ ۚ كُلُوا۟ مِن ثَمَرِهِۦٓ إِذَآ أَثْمَرَ وَءَاتُوا۟ حَقَّهُۥ يَوْمَ حَصَادِهِۦ ۖ وَلَا تُسْرِفُوٓا۟ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ",
+          "ref": "الأنعام: 141"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El nisab es la cantidad mínima a partir de la cual nace la obligación, y varía según el bien. El del oro es de veinte mithqales, unos ochenta y cinco gramos de oro puro, y el de la plata es de doscientos dirhams, unos quinientos noventa y cinco gramos. Para el dinero actual se toma uno de los dos; muchos sabios prefieren el de la plata porque beneficia más a los pobres."
+        },
+        {
+          "t": "h2",
+          "x": "El año lunar y su cómputo"
+        },
+        {
+          "t": "p",
+          "x": "El hawl es el transcurso de doce meses lunares sobre unos bienes desde que alcanzan el nisab. Si alguien posee el nisab al inicio de un Ramadán y lo conserva hasta el siguiente, debe zakat. No hace falta que se mantenga completo siempre: basta alcanzarlo al inicio y al final; si disminuye y se completa antes de terminar, el año no se interrumpe. Se cuenta por meses lunares."
+        },
+        {
+          "t": "q",
+          "x": "aquel que gasta sus bienes [en los demás] con ánimo de purificarse –",
+          "ref": "Corán 92:18"
+        },
+        {
+          "t": "h2",
+          "x": "Bienes adquiridos durante el año"
+        },
+        {
+          "t": "p",
+          "x": "Sobre los bienes adquiridos durante el año hay detalle: los que provienen de la misma clase de riqueza, como las ganancias, se suman al capital y siguen su año según la mayoría; los adquiridos por causa independiente, como herencia o donación, tienen un año nuevo desde que se reciben según la opinión más extendida. Es una cuestión de interpretación: conviene buscar lo más prudente y pagar sin demora."
+        },
+        {
+          "t": "h2",
+          "x": "Disminución del nisab y casos conexos"
+        },
+        {
+          "t": "p",
+          "x": "Si al final del año los bienes bajan del nisab, no hay zakat; si bajan a mitad y vuelven al nisab antes de completarlo, la mayoría no le da importancia. Quien tiene dinero y deudas cobrables debe contabilizarlo o descontar las de difícil cobro. Quedan fuera del año lunar los cultivos, los frutos, los tesoros y los minerales: su zakat se debe en la cosecha o en la extracción."
+        },
+        {
+          "t": "q",
+          "x": "Y es Él quien ha creado los huertos cultivados y los silvestres --y la palmera, los cultivos de variadas cosechas, el olivo y el granado: ¡[todos] semejantes entre sí y sin embargo tan distintos! Comed de sus frutos cuando maduren y, cuando cosechéis, dad [a los pobres] la parte que corresponda. Y no derrochéis [los dones de Dios]: ¡ciertamente, Él no ama a los derrochadores!",
+          "ref": "Corán 6:141"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "النصاب هو القدر الذي لا تجب الزكاة فيما دونه، ويختلف باختلاف الأموال، والحول هو اثنا عشر شهرا قمريا تمر على المال وهو بالغ نصابا، ويستثنى من الحول الزروع والثمار والركاز والمعادن فتجب عند الحصاد أو الاستخراج."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El nisab es la cantidad mínima que obliga a dar zakat, y el hawl son doce meses lunares sobre unos bienes que conservan el nisab. Los cultivos, frutos, tesoros y minerales quedan fuera del año lunar: su zakat se debe en la cosecha o extracción."
+        }
+      ]
+    }
+  }
+}

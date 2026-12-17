@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0024",
+  "windowId": "pillars",
+  "number": 24,
+  "status": "published",
+  "titles": {
+    "ar": "شروط الصلاة",
+    "es": "Las condiciones de la oración"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الشروط هي الأمور التي يتوقف عليها صحة الصلاة، فلا تصح بدونها، وإنما تجب قبل الدخول فيها. وقد بين الفقهاء شروطا عامة، منها ما يتعلق بالمسلم نفسه، ومنها ما يتعلق بالوقت والمكان والهيئة. وفي هذا الدرس نذكر أهم شروط الصلاة التي يكاد يجمع عليها أهل العلم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las condiciones son los requisitos de los que depende la validez de la oración: sin ellos no es válida y deben cumplirse antes de entrar en ella. Los juristas explicaron condiciones generales, unas relativas al musulmán y otras al tiempo, al lugar y a la forma. En esta lección exponemos las condiciones más importantes, casi unánimes entre los sabios."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الشرط في الاصطلاح ما يتوقف عليه وجود الشيء، لا من صلب ماهيته. فشروط وجوب الصلاة هي الإسلام والبلوغ والعقل، فلا تجب على صغير ولا مجنون، وتجب على المسلم البالغ العاقل ذكرا كان أو أنثى. وأما شروط صحتها فهي الطهارة والوقت والقبلة والنية والستر، وهذه لا تصح الصلاة إلا بها جميعا، ولا تختلف باختلاف الأحوال ولا باختلاف الأزمنة والأمكنة، ويجب على المسلم أن يتعلمها ويلتزم بها في كل صلاة."
+        },
+        {
+          "t": "h2",
+          "x": "شروط الوجوب وشروط الصحة"
+        },
+        {
+          "t": "p",
+          "x": "أول شروط الصحة طهارة الحدث، بأداء الوضوء أو الغسل أو التيمم عند تعذر الماء، وطهارة البدن والثوب والمكان من النجاسة. ثم دخول الوقت، لأن الصلاة قبل وقتها لا تصح. ثم استقبال القبلة إلى بيت الله الحرام، ثم ستر العورة، ثم النية القلبية عند الدخول في الصلاة. قال تعالى: إذا قمتم إلى الصلاة فاغسلوا وجوهكم وأيديكم إلى المرافق، فبدأ بشرط الطهارة قبل الصلاة، ونبه إلى أن الظاهر والباطن كلاهما مطلوب."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا قُمْتُمْ إِلَى ٱلصَّلَوٰةِ فَٱغْسِلُوا۟ وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى ٱلْمَرَافِقِ وَٱمْسَحُوا۟ بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى ٱلْكَعْبَيْنِ ۚ وَإِن كُنتُمْ جُنُبًۭا فَٱطَّهَّرُوا۟ ۚ وَإِن كُنتُم مَّرْضَىٰٓ أَوْ عَلَىٰ سَفَرٍ أَوْ جَآءَ أَحَدٌۭ مِّنكُم مِّنَ ٱلْغَآئِطِ أَوْ لَٰمَسْتُمُ ٱلنِّسَآءَ فَلَمْ تَجِدُوا۟ مَآءًۭ فَتَيَمَّمُوا۟ صَعِيدًۭا طَيِّبًۭا فَٱمْسَحُوا۟ بِوُجُوهِكُمْ وَأَيْدِيكُم مِّنْهُ ۚ مَا يُرِيدُ ٱللَّهُ لِيَجْعَلَ عَلَيْكُم مِّنْ حَرَجٍۢ وَلَٰكِن يُرِيدُ لِيُطَهِّرَكُمْ وَلِيُتِمَّ نِعْمَتَهُۥ عَلَيْكُمْ لَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "المائـدة: 6"
+        },
+        {
+          "t": "h2",
+          "x": "تفصيل الشروط المهمة"
+        },
+        {
+          "t": "p",
+          "x": "حدد الشرع العورة في الصلاة، ففي الرجل ما بين السرة والركبة، وفي المرأة جميع بدنها إلا الوجه والكفين، وهذا عند جمهور أهل العلم. ويشترط الإسلام والعقل والتمييز لصحة الصلاة، كما يشترط العلم بكون الفعل صلاة وترك مبطلاتها. ومن الشروط المؤكدة أن يكون المصلي على طهارة، فلا يصح أن يبدأ الصلاة وهو محدث ناسيا أو متعمدا، بل يتطهر ثم يصلي، فإن عدم الماء تيمم بالتراب الطاهر."
+        },
+        {
+          "t": "h2",
+          "x": "الطهارة وحسن الهيئة"
+        },
+        {
+          "t": "p",
+          "x": "وقد ربط القرآن بين الطهارة والصلاة، وأمر بأخذ الزينة عند كل مسجد، فقال تعالى: خذوا زينتكم عند كل مسجد. فيستحب للمصلي أن يتطهر ويتطيب ويتزين، فيلبس أحسن ثيابه دون تكلف ولا خيلاء. وهذه الشروط ليست أعباء، بل هي تدريب على النظافة والانتظام والتهيؤ للوقوف بين يدي الله، وهي سنة تنفع المسلم في نفسه وحياته، وتجعل صلاته أدنى إلى القبول والخضوع، وأقرب إلى أن يجد فيها لذة المناجاة."
+        },
+        {
+          "t": "q",
+          "x": "۞ يَٰبَنِىٓ ءَادَمَ خُذُوا۟ زِينَتَكُمْ عِندَ كُلِّ مَسْجِدٍۢ وَكُلُوا۟ وَٱشْرَبُوا۟ وَلَا تُسْرِفُوٓا۟ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ",
+          "ref": "الأعراف: 31"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La condición, en términos técnicos, es aquello de lo que depende la existencia de algo sin formar parte de su esencia. Las condiciones de obligatoriedad son el islam, la pubertad y la cordura: no obliga al niño ni al demente, y sí al musulmán adulto y cuerdo. Las de validez son la pureza ritual, el tiempo, la alquibla, la intención y la cobertura del cuerpo; sin todas ellas la oración no es válida, y el musulmán debe aprenderlas y cumplirlas."
+        },
+        {
+          "t": "h2",
+          "x": "Condiciones de obligación y de validez"
+        },
+        {
+          "t": "p",
+          "x": "La primera condición de validez es la pureza ritual, mediante la ablución, el baño completo o el tayammum cuando falta el agua, junto con la pureza del cuerpo, la ropa y el lugar. Sigue la entrada del tiempo, pues antes de él la oración no es válida; luego la orientación hacia la alquibla, la cobertura del cuerpo y la intención del corazón. Dice Dios: cuando os dispongáis a rezar, lavaos el rostro y las manos hasta los codos."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Cuando os dispongáis a rezar, lavaos la cara, las manos y los brazos hasta los codos, y pasaos las manos [mojadas] ligeramente por la cabeza, y [lavaos] los pies hasta los tobillos. Y si estáis en un estado que requiera la ablución mayor, purificaos. Pero si estáis enfermos o de viaje, o acabáis de hacer vuestras necesidades, o habéis cohabitado con una mujer y no encontráis agua, recurrid a tierra limpia y pasáosla ligeramente por el rostro y las manos. Dios no quiere imponeros la dificultad, sino que quiere purificaros y concederos la medida completa de Sus bendiciones, para que esto os mueva a ser agradecidos.",
+          "ref": "Corán 5:6"
+        },
+        {
+          "t": "h2",
+          "x": "Explicación de las condiciones principales"
+        },
+        {
+          "t": "p",
+          "x": "La ley determinó lo que debe cubrirse en la oración: en el hombre, entre el ombligo y la rodilla; en la mujer, todo el cuerpo salvo el rostro y las manos, según la mayoría de los sabios. Se exige el islam, la razón y el discernimiento, así como saber que el acto es oración y evitar lo que la invalida. Es condición firme estar purificado: quien no tiene agua se purifica con tierra limpia mediante el tayammum."
+        },
+        {
+          "t": "h2",
+          "x": "La pureza y el buen aspecto"
+        },
+        {
+          "t": "p",
+          "x": "El Corán vincula la pureza con la oración y ordena adornarse en cada mezquita: tomad vuestro ornamento en cada lugar de culto. Por ello es recomendable que quien ora se purifique, perfume y arregle, vistiendo sus mejores ropas sin afectación ni soberbia. Estas condiciones no son una carga, sino un entrenamiento en limpieza, orden y preparación para estar ante Dios; hacen la oración más digna de aceptación y recogimiento."
+        },
+        {
+          "t": "q",
+          "x": "¡OH HIJOS de Adán! ¡Embelleced vuestro aspecto para cualquier acto de adoración, y comed y bebed [con libertad], pero no derrochéis: en verdad, Él no ama a los derrochadores!",
+          "ref": "Corán 7:31"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "شروط الصلاة منها ما يتعلق بالوجوب كالإسلام والبلوغ والعقل، ومنها ما يتعلق بالصحة كالطهارة والوقت والقبلة والنية والستر. والحرص على هذه الشروط يعين المسلم على أداء صلاته كاملة مقبولة، ويعوده النظافة والانتظام."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las condiciones de la oración incluyen las de obligatoriedad, como el islam, la pubertad y la cordura, y las de validez, como la pureza, el tiempo, la alquibla, la intención y la cobertura. Cuidarlas ayuda al musulmán a realizarla completa y aceptada, y lo educa en la limpieza y el orden."
+        }
+      ]
+    }
+  }
+}

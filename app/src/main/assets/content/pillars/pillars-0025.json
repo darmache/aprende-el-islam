@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0025",
+  "windowId": "pillars",
+  "number": 25,
+  "status": "published",
+  "titles": {
+    "ar": "مواقيت الصلاة",
+    "es": "Los horarios de la oración"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "فرض الله الصلوات في أوقات محددة، فلا تصح الصلاة قبل دخول وقتها ولا بعده إلا لعذر أو قضاء. ومعرفة المواقيت من أهم ما يعتني به المسلم، لأنها شرط لصحة الصلاة، ولها علامات فلكية واضحة يعرفها العامة والخاصة. وفي هذا الدرس نذكر أوقات الصلوات الخمس وضوابطها العملية."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dios prescribió las oraciones en tiempos determinados: no son válidas antes de su tiempo ni después, salvo por una excusa o en recuperación. Conocer los horarios es de lo más importante para el musulmán, pues es condición de validez, y sus señales astronómicas son claras para el común y para el especialista. En esta lección exponemos los tiempos de las cinco oraciones y sus reglas prácticas."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "وقت الظهر يبدأ بزوال الشمس عن وسط السماء وينتهي عند دخول وقت العصر، والعصر يبدأ عند صيرورة ظل الشيء مثله وينتهي بغروب الشمس. والمغرب يبدأ بغروب الشمس وينتهي بمغيب الشفق الأحمر، والعشاء يبدأ بمغيب الشفق وينتهي بمنتصف الليل أو بطلوع الفجر. وأما الفجر فيبدأ بطلوع الفجر الصادق وينتهي بطلوع الشمس، وهو وقت مضبوط لا يجوز تقديمه ولا تأخيره عنه، ويجب على المسلم أن يتحقق من دخول الوقت قبل أن يصلي."
+        },
+        {
+          "t": "h2",
+          "x": "الصلوات الخمس وأوقاتها"
+        },
+        {
+          "t": "p",
+          "x": "وقد أشار القرآن إلى هذه الأوقات في قوله تعالى: أقم الصلاة لدلوك الشمس إلى غسق الليل وقرآن الفجر، فدلوك الشمس هو الزوال، وغسق الليل ظلمته، وقرآن الفجر صلاة الفجر. وقال تعالى: فسبحان الله حين تمسون وحين تصبحون، فأشار إلى صلاتي المغرب والصبح. وعلى هذا فليست المواقيت اختيارا، بل تحديد إلهي لا تجوز مجاوزته، وقد بينه النبي ﷺ بأقواله وأفعاله لأصحابه، فقال: صلوا كما رأيتموني أصلي."
+        },
+        {
+          "t": "q",
+          "x": "أَقِمِ ٱلصَّلَوٰةَ لِدُلُوكِ ٱلشَّمْسِ إِلَىٰ غَسَقِ ٱلَّيْلِ وَقُرْءَانَ ٱلْفَجْرِ ۖ إِنَّ قُرْءَانَ ٱلْفَجْرِ كَانَ مَشْهُودًۭا",
+          "ref": "الإسراء: 78"
+        },
+        {
+          "t": "h2",
+          "x": "علامات دخول الوقت"
+        },
+        {
+          "t": "p",
+          "x": "تحدد مواقيت الصلاة بالعلامات الحسية أو بالحساب الفلكي الدقيق، وهو مما يعين المسلم في أرض لا يرى فيها العلامات بوضوح. ويعتبر دخول الوقت بأذان المؤذن الثقة أو بسماعه، ويكفي غلبة الظن عند تعذر اليقين. ويستحب أن يعرف المسلم الوقت قبل دخوله، فيستعد له ويتوضأ، حتى لا يفوته الفضل ولا يضطرب أمره، وليكون على بينة من صلاته، ويصليها في وقتها مطمئنا."
+        },
+        {
+          "t": "h2",
+          "x": "الموازنة بين أول الوقت وآخره"
+        },
+        {
+          "t": "p",
+          "x": "أول الوقت أفضل في غير العشاء، لما فيه من المسارعة إلى الخير، وقد سئل النبي ﷺ عن أحب الأعمال إلى الله فقال: الصلاة على وقتها. ويستحب تأخير العشاء قليلا إن تيسر، ويجوز تأخير الصلاة عند الضرورة مع ضبطها. ولا يجوز تعمد تأخير الصلاة عن وقتها بلا عذر، ومن غلبه النوم أو النسيان صلى إذا استيقظ أو ذكر، ولا حرج عليه في ذلك، وقد قال ﷺ: من نسي صلاة أو نام عنها فكفارتها أن يصليها إذا ذكرها."
+        },
+        {
+          "t": "q",
+          "x": "فَسُبْحَٰنَ ٱللَّهِ حِينَ تُمْسُونَ وَحِينَ تُصْبِحُونَ",
+          "ref": "الروم: 17"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El tiempo del mediodía comienza cuando el sol abandona el centro del cielo y termina al entrar el de la tarde; el de la tarde empieza cuando la sombra de un objeto iguala su altura y acaba con la puesta del sol. El ocaso comienza con la puesta y termina con la desaparición del crepúsculo rojo; la noche empieza con esa desaparición y termina a medianoche o con el alba. El alba empieza con la aurora verdadera y termina con la salida del sol; son tiempos precisos que el musulmán debe verificar."
+        },
+        {
+          "t": "h2",
+          "x": "Las cinco oraciones y sus tiempos"
+        },
+        {
+          "t": "p",
+          "x": "El Corán alude a estos tiempos: establece la oración desde que el sol declina hasta la oscuridad de la noche y la recitación del alba; la declinación es el mediodía, la oscuridad es la noche y la recitación del alba es la oración del alba. También dice: gloria a Dios cuando atardece y cuando amanece, señalando las oraciones del ocaso y del alba. Los horarios no son opcionales, sino una determinación divina que el Profeta ﷺ explicó con sus palabras y actos."
+        },
+        {
+          "t": "q",
+          "x": "SÉ CONSTANTE en [tu] oración desde que el sol rebasa su cenit hasta la caída de la noche, y [presta especial atención a su] recitación al alba: pues, ciertamente, la recitación [de la oración] al alba es en verdad presenciada [por cuanto es sagrado].",
+          "ref": "Corán 17:78"
+        },
+        {
+          "t": "h2",
+          "x": "Señales de la entrada del tiempo"
+        },
+        {
+          "t": "p",
+          "x": "Los horarios se determinan por señales físicas o por el cálculo astronómico preciso, que ayuda al musulmán donde las señales no se ven con claridad. Se considera entrada del tiempo con el llamado del muecín digno de confianza o al oírlo, y basta la presunción fuerte cuando no hay certeza. Es recomendable conocer el tiempo antes de que entre, prepararse y hacer la ablución, para orar con plena seguridad y sosiego."
+        },
+        {
+          "t": "h2",
+          "x": "Equilibrio entre el inicio y el final del tiempo"
+        },
+        {
+          "t": "p",
+          "x": "El inicio del tiempo es preferible, salvo en la oración de la noche, por la prisa hacia el bien; se preguntó al Profeta ﷺ cuál es la obra más amada de Dios y respondió: la oración en su tiempo. Es recomendable retrasar un poco la de la noche si es fácil, y se permite retrasar por necesidad. No es lícito retrasarla deliberadamente sin excusa; quien es vencido por el sueño o el olvido ora al despertar o al recordar, sin culpa."
+        },
+        {
+          "t": "q",
+          "x": "PROCLAMAD, pues, la infinita gloria de Dios cuando entráis en el anochecer, y cuando entráis en el amanecer;",
+          "ref": "Corán 30:17"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "مواقيت الصلاة محددة شرعا بعلامات واضحة، ولكل صلاة وقت لا تصح قبله ولا بعده إلا لعذر. ويستحب الحرص على أدائها في أول وقتها، مع الاستعداد لها بالطهارة ومعرفة الوقت، ومن نسي أو نام صلى عند الذكر والاستيقاظ."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los horarios de la oración están fijados por la ley con señales claras, y cada oración tiene un tiempo fuera del cual no es válida salvo excusa. Es recomendable realizarla al inicio de su tiempo, preparándose con la pureza y conociendo la hora; quien olvida o duerme ora al recordar o al despertar."
+        }
+      ]
+    }
+  }
+}

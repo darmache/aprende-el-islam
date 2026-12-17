@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0070",
+  "windowId": "pillars",
+  "number": 70,
+  "status": "published",
+  "titles": {
+    "ar": "أخطاء شائعة في الزكاة",
+    "es": "Errores comunes en el zakat"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يقع بعض المسلمين في أخطاء في حساب الزكاة أو إخراجها أو صرفها، منها تأخيرها وتقديرها بالخطأ وصرفها في غير مصارفها والمن بها، ومن أراد السلامة فعليه تعلم أحكام الزكاة وسؤال أهل العلم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Algunos musulmanes cometen errores al calcular el zakat, entregarlo o distribuirlo, como retrasarlo, calcularlo mal, darlo fuera de sus destinos o hacerlo seguido de recordatorio; quien quiera seguridad debe aprender las normas del zakat y preguntar a los sabios."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الزكاة فريضة مالية لها أحكام دقيقة، وقد يقع فيها بعض الناس في أخطاء بسبب الجهل أو التهاون أو البخل. ومن أعظم هذه الأخطاء: تأخيرها عن وقتها أو التكاسل عن إخراجها، وقد قال تعالى: وأقيموا الصلاة وآتوا الزكاة. وقال ﷺ لمعاذ حين بعثه إلى اليمن: فإياك وكرائم أموالهم، واتق دعوة المظلوم فإنه ليس بينها وبين الله حجاب. فمنع الزكاة من أكبر الذنوب، وقد ورد الوعيد الشديد في مانعها في الدنيا والآخرة."
+        },
+        {
+          "t": "h2",
+          "x": "أخطاء في الحساب والنصاب"
+        },
+        {
+          "t": "p",
+          "x": "من الأخطاء الشائعة: حساب الزكاة على المال الكامل دون استثناء الديون الحالة والحاجات الأصلية، أو إهمال بعض الأموال كالذهب والفضة والمدخرات والأسهم، أو ظن أن الزكاة تجب في كل مال وإن لم يحل عليه الحول، أو إخراجها من مال غير خالص، أو تقدير النصاب بالعملات دون معرفة ما يعادله من الذهب والفضة. والصواب أن يجمع المسلم أمواله الزكوية في تاريخ محدد، ويخصم ما عليه من ديون حالة، ويحسب ما بلغ النصاب وحال عليه الحول، ويسأل أهل العلم عما أشكل عليه."
+        },
+        {
+          "t": "q",
+          "x": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ ۚ وَمَا تُقَدِّمُوا۟ لِأَنفُسِكُم مِّنْ خَيْرٍۢ تَجِدُوهُ عِندَ ٱللَّهِ ۗ إِنَّ ٱللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌۭ",
+          "ref": "البقرة: 110"
+        },
+        {
+          "t": "h2",
+          "x": "أخطاء في المصارف والصرف"
+        },
+        {
+          "t": "p",
+          "x": "من الأخطاء في صرف الزكاة: دفعها لغير مستحقيها من الأقارب الأغنياء أو لمن تلزم نفقته، أو صرفها في بناء المساجد والمشاريع العامة من غير تفريق بين الزكاة والصدقة، أو إعطاؤها لمن لا يستحقها جهلاً، أو دفعها لجهات غير موثوقة لا يتحقق وصولها إلى مستحقيها. والصواب أن يتحرى المسلم المستحقين الحقيقيين، وأن يتأكد من وصولها إليهم، وأن يفرق بين الزكاة المفروضة التي لا تصرف إلا في المصارف الثمانية وبين الصدقات التطوعية التي تصرف في وجوه الخير."
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّمَا ٱلصَّدَقَٰتُ لِلْفُقَرَآءِ وَٱلْمَسَٰكِينِ وَٱلْعَٰمِلِينَ عَلَيْهَا وَٱلْمُؤَلَّفَةِ قُلُوبُهُمْ وَفِى ٱلرِّقَابِ وَٱلْغَٰرِمِينَ وَفِى سَبِيلِ ٱللَّهِ وَٱبْنِ ٱلسَّبِيلِ ۖ فَرِيضَةًۭ مِّنَ ٱللَّهِ ۗ وَٱللَّهُ عَلِيمٌ حَكِيمٌۭ",
+          "ref": "التوبة: 60"
+        },
+        {
+          "t": "h2",
+          "x": "أخطاء في النية والأخلاق"
+        },
+        {
+          "t": "p",
+          "x": "من الأخطاء في النية والأخلاق: إخراج الزكاة رياءً أو سمعة، أو المن بها على الفقير، أو تعييره بالفقر، أو إظهارها للناس في مواضع لا يليق بها، أو جعلها وسيلة للتباهي والوجاهة الاجتماعية، أو إخراجها من مال حرام. والصواب أن تكون خالصة لله، طيبة بها النفس، بعيدة عن الأذى والمن، مع الرفق بالمستحق ومراعاة شعوره. قال تعالى: قول معروف ومغفرة خير من صدقة يتبعها أذى. فالمسلم يتعلم أحكام زكاته، ويسأل أهل العلم، ويحرص على الإخلاص، ويتوب إلى الله إن وقع في خطأ."
+        },
+        {
+          "t": "q",
+          "x": "۞ قَوْلٌۭ مَّعْرُوفٌۭ وَمَغْفِرَةٌ خَيْرٌۭ مِّن صَدَقَةٍۢ يَتْبَعُهَآ أَذًۭى ۗ وَٱللَّهُ غَنِىٌّ حَلِيمٌۭ",
+          "ref": "البقرة: 263"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El zakat es un deber económico con normas precisas; algunos caen en errores por ignorancia, negligencia o avaricia. Entre los mayores: retrasarlo de su tiempo o descuidar entregarlo. Dijo Alá: estableced la oración y entregad el zakat. Dijo ﷺ a Muadh al enviarlo al Yemen: cuídate de los bienes más valiosos; cuídate de la súplica del oprimido, pues entre ella y Alá no hay velo. Negar el zakat es de los mayores pecados, y en la advertencia sobre quien lo niega hay castigo severo en este mundo y en el otro."
+        },
+        {
+          "t": "h2",
+          "x": "Errores en el cálculo y el nisab"
+        },
+        {
+          "t": "p",
+          "x": "Entre los errores comunes: calcular el zakat sobre todo el dinero sin descontar las deudas vencidas y las necesidades básicas, u omitir bienes como oro, plata, ahorros y acciones, o pensar que el zakat se debe en todo dinero aunque no haya pasado el ciclo, o darlo de bienes no puros, o calcular el nisab en monedas sin saber su equivalencia en oro y plata. Lo correcto es que el musulmán reúna sus bienes zakatables en una fecha determinada, descuente sus deudas vencidas, calcule lo que alcanza el nisab y pasó su ciclo, y pregunte a los sabios lo que le resulte confuso."
+        },
+        {
+          "t": "q",
+          "x": "Y sed constantes en la oración y pagad el impuesto de purificación; pues, todo el bien que hagáis como adelanto para vosotros mismos, lo encontraréis junto a Dios: ciertamente, Dios ve todo lo que hacéis.",
+          "ref": "Corán 2:110"
+        },
+        {
+          "t": "h2",
+          "x": "Errores en los destinos y la entrega"
+        },
+        {
+          "t": "p",
+          "x": "Entre los errores al distribuirlo: darlo a quienes no lo merecen de parientes ricos o de quienes corresponde mantener, o gastarlo en construir mezquitas y proyectos públicos sin distinguir entre zakat y limosna, o darlo a quien no lo merece por ignorancia, o entregarlo a entidades no fiables sin comprobar que llega a sus merecedores. Lo correcto es que el musulmán investigue a los merecedores reales, compruebe que les llega y distinga entre el zakat prescrito, que no se gasta sino en los ocho destinos, y las limosnas voluntarias, que se gastan en las puertas del bien."
+        },
+        {
+          "t": "q",
+          "x": "Las ofrendas dadas por Dios son sólo para los pobres, los necesitados, los que se ocupan de ellas, aquellos cuyos corazones deben ser reconciliados, para la liberación de seres humanos de la esclavitud, [para] aquellos que están agobiados por deudas, [para toda lucha] por la causa de Dios y [para] el viajero: [esta es] una prescripción de Dios --y Dios es omnisciente, sabio.",
+          "ref": "Corán 9:60"
+        },
+        {
+          "t": "h2",
+          "x": "Errores en la intención y la conducta"
+        },
+        {
+          "t": "p",
+          "x": "Entre los errores de intención y conducta: dar el zakat por ostentación o fama, recordárselo al pobre o reprocharle su pobreza, mostrarlo ante la gente en lugares impropios, hacerlo medio de presunción y prestigio social o darlo de dinero ilícito. Lo correcto es que sea puro por Alá, con el alma generosa, lejos del daño y el recordatorio, con amabilidad con el merecedor y considerando sus sentimientos. Dijo Alá: palabra reconocida y perdón son mejores que una limosna seguida de daño. El musulmán aprende las normas de su zakat, pregunta a los sabios, procura la sinceridad y se arrepiente ante Alá si cae en error."
+        },
+        {
+          "t": "q",
+          "x": "Una palabra amable y ocultar la indigencia ajena valen más que una limosna seguida de agravio; y Dios es autosuficiente, benigno.",
+          "ref": "Corán 2:263"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "من أخطاء الزكاة تأخيرها والخطأ في حساب النصاب والحول والأموال، وصرفها في غير مصارفها أو إلى غير مستحقيها، وإخراجها رياء أو منّاً أو من مال حرام، وطريق السلامة تعلم الأحكام وسؤال أهل العلم والتحري والإخلاص."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Entre los errores del zakat están retrasarlo, errar en el cálculo del nisab, el ciclo y los bienes, darlo fuera de sus destinos o a quien no lo merece, entregarlo por ostentación, con recordatorio o de dinero ilícito; el camino seguro es aprender las normas, preguntar a los sabios, investigar y ser sincero."
+        }
+      ]
+    }
+  }
+}

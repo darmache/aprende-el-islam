@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0112",
+  "windowId": "pillars",
+  "number": 112,
+  "status": "published",
+  "titles": {
+    "ar": "العمرة: حكمها وأركانها ومناسكها",
+    "es": "La peregrinación menor: norma, pilares y ritos"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "العمرة قصد البيت الحرام للطواف والسعي والحلق في غير أشهر الحج غالباً، وهي واجبة عند من يرى وجوبها وسنة مؤكدة عند الجمهور، ولها أركان وواجبات وآداب، وهي مفتاح فضل في كل وقت ما لم يكن الحج."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La peregrinación menor es dirigirse a la Casa Sagrada para circunvalarla, recorrer e afeitarse fuera de los meses del Hayy en general; es obligatoria según quien sostiene su obligatoriedad y tradición confirmada según la mayoría, tiene pilares, obligaciones y etiquetas, y es llave de virtud en todo tiempo salvo en el Hayy."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "العمرة في اللغة الزيارة، وفي الشرع قصد بيت الله الحرام لأداء مناسك مخصوصة هي الإحرام والطواف والسعي والحلق أو التقصير. وتسمى الحج الأصغر. وهي عبادة عظيمة وزيارة مباركة يأتي بها المسلم متى تيسر له، ويجتهد في أدائها على سنة النبي ﷺ الذي اعتمر أربع عمرات، إحداهن مع حجته. قال تعالى: وأتموا الحج والعمرة لله."
+        },
+        {
+          "t": "q",
+          "x": "وَأَتِمُّوا۟ ٱلْحَجَّ وَٱلْعُمْرَةَ لِلَّهِ ۚ فَإِنْ أُحْصِرْتُمْ فَمَا ٱسْتَيْسَرَ مِنَ ٱلْهَدْىِ ۖ وَلَا تَحْلِقُوا۟ رُءُوسَكُمْ حَتَّىٰ يَبْلُغَ ٱلْهَدْىُ مَحِلَّهُۥ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ بِهِۦٓ أَذًۭى مِّن رَّأْسِهِۦ فَفِدْيَةٌۭ مِّن صِيَامٍ أَوْ صَدَقَةٍ أَوْ نُسُكٍۢ ۚ فَإِذَآ أَمِنتُمْ فَمَن تَمَتَّعَ بِٱلْعُمْرَةِ إِلَى ٱلْحَجِّ فَمَا ٱسْتَيْسَرَ مِنَ ٱلْهَدْىِ ۚ فَمَن لَّمْ يَجِدْ فَصِيَامُ ثَلَٰثَةِ أَيَّامٍۢ فِى ٱلْحَجِّ وَسَبْعَةٍ إِذَا رَجَعْتُمْ ۗ تِلْكَ عَشَرَةٌۭ كَامِلَةٌۭ ۗ ذَٰلِكَ لِمَن لَّمْ يَكُنْ أَهْلُهُۥ حَاضِرِى ٱلْمَسْجِدِ ٱلْحَرَامِ ۚ وَٱتَّقُوا۟ ٱللَّهَ وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+          "ref": "البقرة: 196"
+        },
+        {
+          "t": "h2",
+          "x": "حكم العمرة وفضلها"
+        },
+        {
+          "t": "p",
+          "x": "اختلف الفقهاء في حكمها: فذهب الشافعية والحنابلة إلى وجوبها مرة في العمر على المستطيع، وذهب المالكية والحنفية إلى أنها سنة مؤكدة. وقد قال النبي ﷺ: العمرة إلى العمرة كفارة لما بينهما، والحج المبرور ليس له جزاء إلا الجنة. فالمسلم يحرص عليها متى استطاع، ويجتهد في الإخلاص فيها، ويسأل الله أن يجعلها كفارة لذنوبه ورفعة لدرجاته."
+        },
+        {
+          "t": "h2",
+          "x": "أركان العمرة"
+        },
+        {
+          "t": "p",
+          "x": "أركان العمرة: الإحرام بالنية، والطواف بالبيت سبعة أشواط، والسعي بين الصفا والمروة سبعة أشواط عند من يراه ركناً، والحلق أو التقصير الذي به يتم النسك. ويحرم من الميقات، فيغتسل ويلبس ثياب الإحرام، وينوي العمرة، ثم يطوف ويسعى ويحلق. قال تعالى: إن الصفا والمروة من شعائر الله فمن حج البيت أو اعتمر فلا جناح عليه أن يطوف بهما."
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّ ٱلصَّفَا وَٱلْمَرْوَةَ مِن شَعَآئِرِ ٱللَّهِ ۖ فَمَنْ حَجَّ ٱلْبَيْتَ أَوِ ٱعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا ۚ وَمَن تَطَوَّعَ خَيْرًۭا فَإِنَّ ٱللَّهَ شَاكِرٌ عَلِيمٌ",
+          "ref": "البقرة: 158"
+        },
+        {
+          "t": "h2",
+          "x": "آداب المعتمر"
+        },
+        {
+          "t": "p",
+          "x": "من آداب المعتمر: أن يغتسل قبل الإحرام، وأن يكثر من التلبية والذكر والدعاء، وأن يحافظ على محظورات الإحرام، وأن يطوف ويسعى بخشوع، وأن يحلق أو يقصر بعد السعي، وأن يكثر من الصلاة في المسجد الحرام، ومن زيارة المواضع المباركة. قال تعالى: واتخذوا من مقام إبراهيم مصلى. فالمسلم يعتمر مخلصاً تائباً، ويختم عمرته بالشكر والدعاء والصدقة."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ جَعَلْنَا ٱلْبَيْتَ مَثَابَةًۭ لِّلنَّاسِ وَأَمْنًۭا وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِۦمَ مُصَلًّۭى ۖ وَعَهِدْنَآ إِلَىٰٓ إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ أَن طَهِّرَا بَيْتِىَ لِلطَّآئِفِينَ وَٱلْعَٰكِفِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ",
+          "ref": "البقرة: 125"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La peregrinación menor en el idioma es la visita; en la ley es dirigirse a la Casa Sagrada de Alá para cumplir unos ritos concretos: la consagración, la circunvalación, el recorrido y el afeitado o recorte. Se llama el Hayy menor. Es una adoración inmensa y una visita bendita que el musulmán realiza cuando se le facilita, y se esfuerza en cumplirla según la Sunna del Profeta ﷺ, que realizó cuatro peregrinaciones menores, una de ellas con su Hayy. Dijo Alá: y completad el Hayy y la peregrinación menor por Alá."
+        },
+        {
+          "t": "q",
+          "x": "Y REALIZAD la peregrinación y la visita ritual [a Mecca] en honor a Dios; y si os veis impedidos, haced una ofrenda conforme a vuestros medios. Y no os afeitéis la cabeza hasta que la ofrenda haya sido sacrificada; pero quien de vosotros esté enfermo o esté afectado de una dolencia en la cabeza, deberá redimirse ayunando o dando limosna, o [cualquier otro] acto de adoración. Y cuando os encontréis sanos y salvos, entonces, quien aproveche para hacer la visita ritual mientras llega [el tiempo de] la peregrinación, deberá hacer un ofrecimiento conforme a sus medios; pero si carece de los medios, deberá ayunar tres días durante la peregrinación y siete a su regreso: esto es, diez [días] completos. Esto atañe a aquel que no vive en las cercanías de la Casa Inviolable de Adoración.Y manteneos conscientes de Dios, y sabed que Dios es severo en el castigo.",
+          "ref": "Corán 2:196"
+        },
+        {
+          "t": "h2",
+          "x": "Norma y virtud de la peregrinación menor"
+        },
+        {
+          "t": "p",
+          "x": "Los juristas discreparon en su norma: los shafíes y los hanbalíes sostienen su obligatoriedad una vez en la vida para quien puede, y los malikíes y hanafíes que es tradición confirmada. Dijo el Profeta ﷺ: una peregrinación menor hasta la siguiente es expiación de lo que hay entre ambas, y el Hayy aceptado no tiene otra recompensa que el Paraíso. El musulmán la procura cuando puede, se esfuerza en la sinceridad en ella y pide a Alá que la haga expiación de sus pecados y elevación de sus grados."
+        },
+        {
+          "t": "h2",
+          "x": "Pilares de la peregrinación menor"
+        },
+        {
+          "t": "p",
+          "x": "Sus pilares: consagrarse con la intención, circunvalar la Casa siete vueltas, recorrer entre Safa y Marwah siete trayectos según quien lo ve pilar, y afeitarse o recortarse, con lo cual se completa el rito. Se consagra desde el miqat: se baña, viste las ropas de consagración y se propone la peregrinación menor, luego circunvala, recorre y se afeita o recorta. Dijo Alá: ciertamente Safa y Marwah son señales de Alá; quien peregrina a la Casa o hace la peregrinación menor, no hay inconveniente en que recorra entre ambos."
+        },
+        {
+          "t": "q",
+          "x": "[Por eso,] he aquí, que As-Safa y Al-Marwa están entre los símbolos establecidos por Dios; así pues, no incurrirá en error quien, habiendo acudido al Templo en peregrinación o en visita ritual, haga los recorridos entre ambas: pues, quien hace un bien mayor del que debe --ciertamente, Dios responde a la gratitud, es omnisciente.",
+          "ref": "Corán 2:158"
+        },
+        {
+          "t": "h2",
+          "x": "Etiquetas del peregrino menor"
+        },
+        {
+          "t": "p",
+          "x": "Entre las etiquetas del peregrino menor: bañarse antes de la consagración, multiplicar la invocación de consagración, el recuerdo y la súplica, guardar las prohibiciones de la consagración, circunvalar y recorrer con recogimiento, afeitarse o recortarse tras el recorrido, multiplicar la oración en la Mezquita Sagrada y visitar los lugares benditos. Dijo Alá: tomad la estación de Ibrahim como lugar de oración. El musulmán hace su peregrinación menor sincero y arrepentido, y la cierra con agradecimiento, súplica y limosna."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que hicimos del Templo un centro al que la gente pudiera acudir una y otra vez, y un lugar de refugio: tomad, pues como lugar de oración el lugar en el que Abraham se situaba. Y encomendamos esto a Abraham e Ismail: “Purificad Mi Templo para los que han de dar vueltas en torno a él, los que permanecerán en retiro junto a él y los que se inclinarán y se postrarán [en oración].”",
+          "ref": "Corán 2:125"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "العمرة قصد البيت للطواف والسعي والحلق، وهي واجبة مرة في العمر عند الشافعية والحنابلة وسنة مؤكدة عند المالكية والحنفية، وأركانها الإحرام والطواف والسعي والحلق، وهي كفارة لما بينها وبين العمرة قبلها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La peregrinación menor es dirigirse a la Casa para circunvalar, recorrer y afeitarse; es obligatoria una vez en la vida según shafíes y hanbalíes y tradición confirmada según malikíes y hanafíes; sus pilares son la consagración, la circunvalación, el recorrido y el afeitado, y es expiación de lo que hay entre ella y la anterior."
+        }
+      ]
+    }
+  }
+}

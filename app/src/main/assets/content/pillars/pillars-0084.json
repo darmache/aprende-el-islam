@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0084",
+  "windowId": "pillars",
+  "number": 84,
+  "status": "published",
+  "titles": {
+    "ar": "القضاء والكفارة والفدية في الصيام",
+    "es": "Recuperación, expiación y compensación en el ayuno"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "من أطاق الصيام لزمه القضاء، ومن عجز لزمه الفدية، والكفارة على من أفطر عمداً في رمضان إطعام مسكين لكل يوم، ومن مات عليه قضاء من رمضان وجب القضاء أو الكفارة عن ورثته، والأحكام مبينة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Quien puede ayunar debe recuperarlo, quien no puede debe compensarlo; la expiación para quien rompió a propósito en Ramadán es alimentar a un pobre por cada día; quien muere con ayunos de Ramadán pendientes, su herencia debe recuperarlos o expiarlos; las normas están claras."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "القضاء في الصيام هو إتمام الصيام الذي فات لعذر، كالمريض والمسافر والحائض والنفساء والحمل والمرضع، فمن عذره زوال عذره لزمه القضاء، قال ﷺ: من مات وعليه صيام صائم صام عنه وليه. وقال تعالى: فمن كان منكم مريضاً أو على سفر فعدة من أيام أخر. والقضاء يبقى على المسلم إلى ما بعده، ولا يتحلل من رمضان إلا بقضاءه أو فدية، فمن تردد القضاء إلى رمضان آخر لزمه القضاء والفدية عند الجمهور."
+        },
+        {
+          "t": "h2",
+          "x": "الكفارة"
+        },
+        {
+          "t": "p",
+          "x": "الكفارة تجب على من أفطر عمداً في رمضان بغير عذر كأكل أو شرب أو جماع، وهي إطعام مسكين لكل يوم أفطره. قال ﷺ: من أفطر يوماً من رمضان من غير رخصة فليصمه مكانه، ومن مرض أو سافر فليصمه من غيره. وتجب الكفارة على من أفطر يوماً من رمضان بغير رخصة. ولا يكفي القضاء وحده للكفارة، بل لزمه إطعام مسكين لكل يوم أفطره. فمن أفطر لعذر وله قضاء قضاها ولا كفارة عليه. ومن لم يستطع الإطعام صام شهرين متتابعين عند من يرى ذلك."
+        },
+        {
+          "t": "q",
+          "x": "أَيَّامًۭا مَّعْدُودَٰتٍۢ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌۭ طَعَامُ مِسْكِينٍۢ ۖ فَمَن تَطَوَّعَ خَيْرًۭا فَهُوَ خَيْرٌۭ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌۭ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 184"
+        },
+        {
+          "t": "h2",
+          "x": "الفدية"
+        },
+        {
+          "t": "p",
+          "x": "الفدية تجب على من عجز عن الصيام والقضاء كالمريض الذي لا يُرجى شفاؤه، والشيخ الكبير الذي لا يطيق الصيام، والمرضع والحامل إذا خافتا على نفسيهما أو ولديهما. ولفدية المريض إطعام مسكين عن كل يوم. ولفدية الشيخ الصوم لكل يوم إطعام مسكين عن كل يوم. ويجب على الورثة القضاء عن الميت إذا كان عليه قضاء وجب لعذر. قال ﷺ: من مات وعليه صيام صائم صام عنه وليه. فالمسلم يجتهد في الصيام ما استطاع، ويعلم أحكام القضاء والفدية، ولا يتهاون في إدائها."
+        },
+        {
+          "t": "q",
+          "x": "أَيَّامًۭا مَّعْدُودَٰتٍۢ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌۭ طَعَامُ مِسْكِينٍۢ ۖ فَمَن تَطَوَّعَ خَيْرًۭا فَهُوَ خَيْرٌۭ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌۭ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 184"
+        },
+        {
+          "t": "h2",
+          "x": "أحكام القضاء والكفارة"
+        },
+        {
+          "t": "p",
+          "x": "من أحكام الققضاء: أنه يُسّن التعجيل به، ويُسن في الأشهر الثلاثة، ويجوز تقديمه وتأخيره إلا ما كان من رمضان الذي فات، فإنه لا يجوز تأخيره. ومن أحكام الكفارة: أنه لا تجب إلا في رمضان، ولا يصح فيها إلا إطعام مسكين عن كل يوم، ولا تجب في النافلة ولا في الاعتكاف. ومن أحكام الفدية: أنها تجب على المعذور، ويجوز فيها الإطعام والصيام والتصدقة بمقادير معلومة. فالمسلم يحفظ أحكام الصيام، ويعلم الفرق بين القضاء والكفارة والفدية، ويؤدي ما يلزمه وقتاً بعد وقت."
+        },
+        {
+          "t": "q",
+          "x": "أَيَّامًۭا مَّعْدُودَٰتٍۢ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌۭ طَعَامُ مِسْكِينٍۢ ۖ فَمَن تَطَوَّعَ خَيْرًۭا فَهُوَ خَيْرٌۭ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌۭ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 184"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Recuperar el ayuno es completar el que faltó por excusa, como enfermo, viajero, menstruante, en posparto, embarazada y amamantante; cuando cesa la excusa se debe recuperar. Dijo ﷺ: quien muere con un ayunante pendiente, su heredero ayuna por él. Dijo Alá: quien de vosotros esté enfermo o de viaje, un número de otros días. La recuperación permanece pendiente y no se libera de Ramadán sin ella o compensación; quien la retrasa al siguiente Ramadán debe recuperar y compensar según la mayoría."
+        },
+        {
+          "t": "h2",
+          "x": "La expiación"
+        },
+        {
+          "t": "p",
+          "x": "La expiación se debe a quien rompió a propósito en Ramadán sin excusa, como comer, beber o contacto conyugal, y es alimentar a un pobre por cada día que rompió. Dijo ﷺ: quien rompa un día de Ramadán sin dispensa que lo recupere en otro día, y quien enferma o viaja que lo recupere en otro. La recuperación sola no basta para la expiación; se le debe alimentar a un pobre por cada día. Quien rompe por excusa y tiene recuperación la hace y no tiene expiación. Quien no puede alimentar ayuna dos meses consecutivos según quien lo sostiene."
+        },
+        {
+          "t": "q",
+          "x": "[habréis de ayunar] durante un número determinado de días. Pero, si alguno de vosotros está enfermo o de viaje, [ayunará igual] número de otros días; y [en tales casos] aquellos que se lo puedan permitir, que alimenten a un pobre como rescate. Y quien hace un bien mayor del que debe a sí mismo se lo hace; porque ayunar es bueno para vosotros --si supierais.",
+          "ref": "Corán 2:184"
+        },
+        {
+          "t": "h2",
+          "x": "La compensación"
+        },
+        {
+          "t": "p",
+          "x": "La compensación se debe a quien no puede ayunar ni recuperar, como el enfermo sin esperanza de curarse, el anciano que no tolera el ayuno, la amamantante y la embarazada si temen por sí o por su hijo. La compensación del enfermo es alimentar a un pobre por cada día. La compensación del anciano es ayunar por cada día... Es obligatorio a los herederos recuperar por el difunto si tenía recuperación por excusa. Dijo ﷺ: quien muere con un ayunante pendiente, su heredero ayuna por él. El musulmán se esfuerza en ayunar cuanto puede, conoce las normas de la recuperación y la compensación y no descuida cumplirlas oportunamente."
+        },
+        {
+          "t": "q",
+          "x": "[habréis de ayunar] durante un número determinado de días. Pero, si alguno de vosotros está enfermo o de viaje, [ayunará igual] número de otros días; y [en tales casos] aquellos que se lo puedan permitir, que alimenten a un pobre como rescate. Y quien hace un bien mayor del que debe a sí mismo se lo hace; porque ayunar es bueno para vosotros --si supierais.",
+          "ref": "Corán 2:184"
+        },
+        {
+          "t": "h2",
+          "x": "Normas de la recuperación y la expiación"
+        },
+        {
+          "t": "p",
+          "x": "Entre sus normas: que sea recomendable apresurarse, que sea recomendable en los tres meses y que es lícito adelantarla y retrasarla salvo lo de Ramadán, que no se permite retrasarlo. Entre sus normas: que no se deba sino en Ramadán, que no sirva sino alimentar a un pobre por cada día, y que no se deba en la voluntaria ni en el retiro. Entre sus normas: que se deba al impedido, que es lícito alimentar, ayunar y dar limosna con cantidades conocidas. El musulmán conserva las normas del ayuno, conoce la diferencia entre recuperación, expiación y compensación y cumple lo que le corresponde oportunamente."
+        },
+        {
+          "t": "q",
+          "x": "[habréis de ayunar] durante un número determinado de días. Pero, si alguno de vosotros está enfermo o de viaje, [ayunará igual] número de otros días; y [en tales casos] aquellos que se lo puedan permitir, que alimenten a un pobre como rescate. Y quien hace un bien mayor del que debe a sí mismo se lo hace; porque ayunar es bueno para vosotros --si supierais.",
+          "ref": "Corán 2:184"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "القضاء واجب على من عذره، والكفارة تجب على من أفطر عمداً بإطعام مسكين لكل يوم، والفدية على المعذور عجزاً عن الصيام والقضاء، ولا بد للمسلم من تعلم هذه الأحكام لئلا يترك واجباً من واجبات صيامه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La recuperación es obligatoria para quien tiene excusa, la expiación se debe a quien rompió a propósito alimentando a un pobre por cada día, y la compensación al impedido que no puede ayunar ni recuperar; el musulmán debe aprender estas normas para no dejar ningún deber de su ayuno."
+        }
+      ]
+    }
+  }
+}

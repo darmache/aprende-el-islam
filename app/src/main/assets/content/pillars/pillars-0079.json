@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0079",
+  "windowId": "pillars",
+  "number": 79,
+  "status": "published",
+  "titles": {
+    "ar": "شروط وجوب الصوم",
+    "es": "Condiciones de la obligatoriedad del ayuno"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "ليس الصوم واجبا على كل أحد، بل وضعت الشريعة له شروطا واضحة وضوابط دقيقة حتى لا يكلف الله نفسا إلا وسعها. في هذا الدرس نتعرف على شروط وجوب الصوم وصحته، ومن لا يجب عليه الصوم، والفرق بين شرط الوجوب وشرط الصحة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El ayuno no es obligatorio para cualquiera: la ley estableció condiciones y criterios claros para no imponer a nadie más de lo que puede soportar. En esta lección conoceremos las condiciones de la obligatoriedad y validez del ayuno, quiénes no están obligados y la diferencia entre condición de obligatoriedad y condición de validez."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يشترط لوجوب صوم رمضان على المسلم شروط خمسة: الإسلام، والبلوغ، والعقل، والإقامة، والقدرة على الصوم. فالصوم لا يجب على الكافر، ولا على الصغير الذي لم يبلغ، ولا على المجنون أو فاقد العقل، ولا على المسافر الذي يجوز له الفطر، ولا على العاجز الذي لا يستطيع الصوم لكبر أو مرض مزمن. أما الصحة، فلها شروط أخرى تتعلق بالنية والطهارة من دم الحيض والنفاس عند المرأة."
+        },
+        {
+          "t": "h2",
+          "x": "بيان شروط الوجوب"
+        },
+        {
+          "t": "p",
+          "x": "أما الإسلام فشرط لوجوب العبادات وقبولها، والبلوغ يحصل بالاحتلام أو الحيض أو إتمام خمس عشرة سنة أو إنبات الشعر الخشن، والعقل هو مناط التكليف، فإذا زال العقل زال التكليف. وأما الإقامة فتعني أن يكون المسلم مقيما لا مسافرا، فالمسافر له رخصة الفطر ويقضي بعد ذلك. والقدرة تعني أن يكون قادرا على الصوم بلا مشقة غير محتملة، فإن عجز أفطر وكان عليه ما يقابل ذلك من الفدية أو القضاء بحسب حاله."
+        },
+        {
+          "t": "q",
+          "x": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًۭى لِّلنَّاسِ وَبَيِّنَٰتٍۢ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "البقرة: 185"
+        },
+        {
+          "t": "h2",
+          "x": "النية وشرط الصحة"
+        },
+        {
+          "t": "p",
+          "x": "لا يصح الصوم إلا بنية، لأن الأعمال بالنيات، وقد قال النبي ﷺ: إنما الأعمال بالنيات وإنما لكل امرئ ما نوى. ومحل النية القلب، وحكمها أنها تجب في صوم الفرض، وتستقر في الليل أو قبل الفجر. أما صوم النفل فيصح بنية من النهار إن لم يكن قد أكل أو شرب بعد الفجر. ويجب على المرأة أن تكون طاهرة من دم الحيض والنفاس، فإذا طهرت قبل الفجر صلى عليها الصوم، وإذا طهرت بعد الفجر لم تصمه وقضته."
+        },
+        {
+          "t": "h2",
+          "x": "من لا يجب عليه الصوم"
+        },
+        {
+          "t": "p",
+          "x": "هناك من لا يجب عليه الصوم أصلا، كالصبي والمجنون، ومن يجب عليه القضاء كالمريض والمسافر، ومن تجب عليه الفدية كالكبير العاجز والمريض مرضا لا يرجى شفاؤه. أما الحائض والنفساء فتفطران ويجب عليهما القضاء. فقه الصوم يقوم على التيسير، فلا يكلف الله نفسا إلا وسعها، ومعرفة هذه الأحكام يعين المسلم على أداء عبادته على بصيرة وطمأنينة."
+        },
+        {
+          "t": "q",
+          "x": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًۭا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
+          "ref": "البقرة: 286"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Para que el ayuno de Ramadán sea obligatorio para el musulmán se requieren cinco condiciones: ser musulmán, la pubertad, la razón, la residencia y la capacidad de ayunar. El ayuno no es obligatorio para el no musulmán, ni para el niño que no ha alcanzado la pubertad, ni para el loco o el que carece de razón, ni para el viajero al que le es lícito romperlo, ni para el incapaz que no puede ayunar por vejez o enfermedad crónica. La validez, en cambio, tiene otras condiciones relacionadas con la intención y la pureza de la mujer respecto a la menstruación y el posparto."
+        },
+        {
+          "t": "h2",
+          "x": "Explicación de las condiciones de obligatoriedad"
+        },
+        {
+          "t": "p",
+          "x": "Ser musulmán es condición para la obligación y aceptación de las adoraciones. La pubertad se alcanza por la polución, la menstruación, cumplir quince años o la aparición de vello grueso. La razón es la base de la responsabilidad: si se pierde, cesa la obligación. La residencia significa que el musulmán no sea viajero, pues a este se le concede la dispensa de romper el ayuno y recuperarlo después. La capacidad significa poder ayunar sin un esfuerzo insoportable; quien no pueda rompe el ayuno y le corresponde la expiación o la recuperación según su caso."
+        },
+        {
+          "t": "q",
+          "x": "El mes de Ramadán, en el que se hizo descender [por vez primera] el Qur’an como guía para la humanidad y una prueba evidente de esa guía, y el criterio por el que discernir lo verdadero de lo falso. Así pues, quien de vosotros presencie la llegada de este mes, deberá ayunarlo todo; pero el que esté enfermo o de viaje, [ayunará igual] número de otros días. Dios quiere para vosotros la facilidad y no quiere la dificultad; pero [quiere] que completéis el número [requerido de días] y que ensalcéis a Dios por haberos guiado rectamente, y que [Le] deis gracias.",
+          "ref": "Corán 2:185"
+        },
+        {
+          "t": "h2",
+          "x": "La intención y la condición de validez"
+        },
+        {
+          "t": "p",
+          "x": "El ayuno solo es válido con intención, pues las obras se juzgan por las intenciones, y dijo el Profeta ﷺ: «Las obras son según las intenciones y cada uno tendrá según lo que haya pretendido». El lugar de la intención es el corazón, y es obligatoria en el ayuno obligatorio, estableciéndose por la noche o antes del alba. El ayuno voluntario puede iniciarse con intención durante el día si no se ha comido ni bebido después del alba. La mujer debe estar pura de menstruación y posparto: si queda pura antes del alba, ayuna; si queda pura después, no ayuna y lo recupera."
+        },
+        {
+          "t": "h2",
+          "x": "Quiénes no están obligados a ayunar"
+        },
+        {
+          "t": "p",
+          "x": "Hay quienes no están obligados en absoluto, como el niño y el loco; quienes deben recuperar, como el enfermo y el viajero; y quienes deben pagar una expiación, como el anciano incapaz y el enfermo de males sin esperanza de curación. La mujer menstruante y la que está en posparto rompen el ayuno y deben recuperarlo. La jurisprudencia del ayuno se basa en el alivio, pues Dios no impone a nadie sino según su capacidad, y conocer estas normas ayuda al musulmán a adorar con claridad y serenidad."
+        },
+        {
+          "t": "q",
+          "x": "\"Dios no impone a nadie sino en la medida de su capacidad: a su favor tendrá el bien que haga, y en su contra el mal que haga.\"¡Oh Sustentador nuestro! ¡No nos culpes si olvidamos o erramos, sin querer!\"¡Oh Sustentador nuestro! ¡No nos impongas una carga como la que impusiste sobre los que nos precedieron! ¡Oh Sustentador nuestro! ¡No nos hagas llevar una carga que no podamos soportar!\"¡Y borra nuestras faltas, perdónanos y concédenos Tu misericordia! ¡Tú eres nuestro Supremo Señor: auxílianos, pues, contra las gentes que rechazan la verdad!\"",
+          "ref": "Corán 2:286"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يشترط لوجوب الصوم الإسلام والبلوغ والعقل والإقامة والقدرة، ويشترط لصحته النية والطهارة من الحيض والنفاس. ومن عجز عن الصوم أفطر وعليه القضاء أو الفدية بحسب حاله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Para la obligatoriedad del ayuno se requieren el Islam, la pubertad, la razón, la residencia y la capacidad; para su validez se requieren la intención y la pureza de la menstruación y el posparto. Quien no pueda ayunar rompe el ayuno y le corresponde recuperarlo o pagar la expiación según su caso."
+        }
+      ]
+    }
+  }
+}

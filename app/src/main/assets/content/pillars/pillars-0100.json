@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0100",
+  "windowId": "pillars",
+  "number": 100,
+  "status": "published",
+  "titles": {
+    "ar": "مواقيت الحج الزمانية والمكانية",
+    "es": "Los tiempos y los lugares del hach"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "لميقات الحج زمانه ومكانه الذي لا يصح الإحرام إلا فيه، وقد بينه الله تعالى ورسوله صلى الله عليه وسلم بيانا واضحا، فليس لأحد أن يتجاوز حدود ما شرع الله في النسك."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los tiempos y lugares del hach son el marco en el que únicamente es válida la consagración, y Dios y Su Profeta los explicaron con claridad. Nadie puede traspasar los límites que Dios estableció para el rito."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أوقات الحج معلومة، وقد بينها القرآن الكريم بقوله تعالى: الحج أشهر معلومات، وهي شوال وذو القعدة وذو الحجة عند جمهور الفقهاء. فمن أحرم في شوال أو ذي القعدة أو في العشر الأول من ذي الحجة فقد أحرم في أشهر الحج. أما يوم النحر وما بعده من أيام التشريق فهي أيام أعمال وذكر، لا يصح الإحرام بها للحج في قول أكثر أهل العلم، وإنما يدرك بها الحاج ما فاته من الأعمال إن كان قد أحرم من قبل."
+        },
+        {
+          "t": "h2",
+          "x": "المواقيت المكانية"
+        },
+        {
+          "t": "p",
+          "x": "وأما المواقيت المكانية فهي الحدود التي لا يجوز لمن أراد الحج أو العمرة أن يتجاوزها بدون إحرام، وقد وقتها النبي صلى الله عليه وسلم لأهل كل جهة. فميقات أهل المدينة ذو الحليفة، وميقات أهل الشام والروم والمغرب الجحفة، وميقات أهل نجد قرن المنازل، وميقات أهل اليمن يلملم، وميقات أهل العراق ذات عرق. ومن كان دون هذه المواقيت أحرم من مكانه، ومن جاء من جهة أخرى أحرم إذا حاذى أقرب ميقات."
+        },
+        {
+          "t": "q",
+          "x": "ٱلْحَجُّ أَشْهُرٌۭ مَّعْلُومَٰتٌۭ ۚ فَمَن فَرَضَ فِيهِنَّ ٱلْحَجَّ فَلَا رَفَثَ وَلَا فُسُوقَ وَلَا جِدَالَ فِى ٱلْحَجِّ ۗ وَمَا تَفْعَلُوا۟ مِنْ خَيْرٍۢ يَعْلَمْهُ ٱللَّهُ ۗ وَتَزَوَّدُوا۟ فَإِنَّ خَيْرَ ٱلزَّادِ ٱلتَّقْوَىٰ ۚ وَٱتَّقُونِ يَٰٓأُو۟لِى ٱلْأَلْبَٰبِ",
+          "ref": "البقرة: 197"
+        },
+        {
+          "t": "h2",
+          "x": "أحكام المواقيت"
+        },
+        {
+          "t": "p",
+          "x": "ويجب على من أراد النسك أن يحرم من الميقات، فإن تجاوزه بغير إحرام وهو قاصد الحج أو العمرة فعليه أن يرجع إليه فيحرم منه، فإن لم يفعل فعليه دم عند جمهور أهل العلم. وأما من كان في مكة فميقاته لها للحج، ويحرم للعمرة من خارج الحرم. والأصل في ذلك أن الإحرام عبادة يتقيد مكانها بما وقته الشرع، ولا يجوز التساهل فيها، لأن الوقوف على الحدود الشرعية من تمام تعظيم شعائر الله، وتعظيمها عنوان تقوى القلوب."
+        },
+        {
+          "t": "h2",
+          "x": "من فوائد المواقيت"
+        },
+        {
+          "t": "p",
+          "x": "والحكمة من المواقيت ظاهرة، فهي تجمع الحجاج القادمين من جهات متعددة على حدود معلومة، لتتحد قلوبهم ومظهرهم عند دخولهم في النسك. كما أنها تعين المسلم على الاستعداد النفسي والبدني، فيغتسل ويتطيب ويلبس ثوب الإحرام، ويتذكر أنه على سفر طاعة. ومن رحمة الله بالناس أن جعل المواقيت محددة واضحة، لا يختلف فيها أهل العلم اختلافا كبيرا، تسهيلا لهم ورفعا للحرج عنهم، وإقامة للنسك على أصل ثابت لا يتبدل بتبدل الأزمان والأماكن."
+        },
+        {
+          "t": "q",
+          "x": "۞ يَسْـَٔلُونَكَ عَنِ ٱلْأَهِلَّةِ ۖ قُلْ هِىَ مَوَٰقِيتُ لِلنَّاسِ وَٱلْحَجِّ ۗ وَلَيْسَ ٱلْبِرُّ بِأَن تَأْتُوا۟ ٱلْبُيُوتَ مِن ظُهُورِهَا وَلَٰكِنَّ ٱلْبِرَّ مَنِ ٱتَّقَىٰ ۗ وَأْتُوا۟ ٱلْبُيُوتَ مِنْ أَبْوَٰبِهَا ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُفْلِحُونَ",
+          "ref": "البقرة: 189"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los meses del hach son conocidos: Dios dijo que el hach se realiza en meses determinados, que según la mayoría de los juristas son Shawwal, Dhu al-Qada y Dhu al-Hiyya. Quien se consagra en Shawwal, en Dhu al-Qada o en los primeros diez días de Dhu al-Hiyya se ha consagrado en los meses del hach. En cambio, el día del sacrificio y los siguientes días de Tashriq son días de ritos y recuerdo, y la mayoría de los sabios opina que no es válido consagrarse para el hach en ellos; solo aprovechan a quien ya estaba consagrado para completar lo que le quedaba."
+        },
+        {
+          "t": "h2",
+          "x": "Los límites de lugar"
+        },
+        {
+          "t": "p",
+          "x": "Los límites de lugar son las fronteras que no puede traspasar sin consagrarse quien desee hacer el hach o la peregrinación menor. El Profeta fijó un límite para cada región: para la gente de Medina, Dhu al-Hulayfa; para la de Siria, Egipto y el Magreb, la Yuhfa; para la de Nayd, Qarn al-Manazil; para la del Yemen, Yalamlam; y para la de Irak, Dhat Irq. Quien vive dentro de estos límites se consagra desde su casa, y quien llega desde otra dirección se consagra al ponerse a la altura del límite más cercano."
+        },
+        {
+          "t": "q",
+          "x": "La peregrinación deberá realizarse en los meses señalados. Quien emprenda la peregrinación en esos [meses] deberá abstenerse, mientras dure la peregrinación, del lenguaje obsceno, de toda conducta reprobable y de disputar; y todo el bien que hagáis, Dios lo conoce.Y llevad provisiones --aunque, ciertamente, la mejor de las provisiones es la consciencia de Dios: ¡manteneos, pues, conscientes de Mí, Oh vosotros dotados de perspicacia!",
+          "ref": "Corán 2:197"
+        },
+        {
+          "t": "h2",
+          "x": "Normas de los límites"
+        },
+        {
+          "t": "p",
+          "x": "Es obligatorio consagrarse desde el límite para quien desee el rito. Si lo traspasa sin consagración buscando el hach o la peregrinación menor, debe volver a él y consagrarse; si no lo hace, debe ofrecer un sacrificio según la mayoría de los sabios. Quien está en La Meca se consagra para el hach desde allí, y para la peregrinación menor desde fuera del recinto sagrado. La consagración es una adoración con un lugar fijado por la ley, no se puede descuidar, y respetar los límites divinos forma parte de la veneración debida a los signos de Dios, que es señal de piedad del corazón."
+        },
+        {
+          "t": "h2",
+          "x": "Beneficios de los límites"
+        },
+        {
+          "t": "p",
+          "x": "La sabiduría de estos límites es clara: reúnen a los peregrinos, llegados de direcciones diversas, en unas fronteras conocidas, para que se unifiquen sus corazones y su apariencia al entrar en el rito. También ayudan al musulmán a prepararse interior y exteriormente, pues se lava, se perfuma, viste el paño de la consagración y recuerda que va en un viaje de obediencia. Y por misericordia con la gente, los límites son precisos y claros, sin grandes discrepancias entre los sabios, para facilitar el rito y evitar la dificultad, y para que el culto descanse sobre una base firme que no cambia con el tiempo."
+        },
+        {
+          "t": "q",
+          "x": "TE PREGUNTARÁN acerca de las lunas nuevas. Di: \"Indican a la humanidad las fechas [de diversos acontecimientos], incluida la peregrinación.\"Sin embargo, la piedad no consiste en que entréis en las casas por detrás, [por así decirlo,] sino que el verdaderamente piadoso es quien es consciente de Dios. Por tanto, entrad en las casas por la puerta y manteneos conscientes de Dios, para que así alcancéis la felicidad.",
+          "ref": "Corán 2:189"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "للحج زمان محدد هو أشهر شوال وذي القعدة وذي الحجة، ومكان محدد هي المواقيت التي وقتها النبي صلى الله عليه وسلم لأهل كل جهة، وعلى من أراد النسك أن يحرم منها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El hach tiene unos meses determinados, Shawwal, Dhu al-Qada y Dhu al-Hiyya, y unos lugares precisos, los límites de consagración fijados por el Profeta para cada región. Quien desea el rito debe consagrarse desde ellos."
+        }
+      ]
+    }
+  }
+}

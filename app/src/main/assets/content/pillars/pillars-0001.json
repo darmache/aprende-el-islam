@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0001",
+  "windowId": "pillars",
+  "number": 1,
+  "status": "published",
+  "titles": {
+    "ar": "أركان الإسلام: تعريفها وأدلتها",
+    "es": "Los pilares del islam: definición y pruebas"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أركان الإسلام هي الدعائم الأساسية التي يقوم عليها دين المسلم، وقد بيّنها النبي ﷺ في حديث جبريل وحديث ابن عمر، فالإسلام في الشرع انقياد لله بالتوحيد والطاعة والبراءة من الشرك وأهله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los pilares del islam son las bases sobre las que se sostiene la religión del musulmán. El Profeta ﷺ los explicó en el hadiz de Gabriel y en el de Ibn Umar: el islam es someterse a Alá con la unicidad, la obediencia y el rechazo del politeísmo y de su gente."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أركان الإسلام هي الدعائم التي يقوم عليها دين المسلم، والركن في اللغة ما يتقوّم به الشيء، وفي الشرع عبادة ظاهرة بُني عليها الإسلام. والإسلام في الشرع هو الاستسلام لله بالتوحيد، والانقياد له بالطاعة، والبراءة من الشرك وأهله. وقد ذكر النبي ﷺ هذه الأركان في حديث ابن عمر، وبيّنها أيضاً في حديث جبريل حين سأله عن الإسلام، فدل ذلك على أنها أصل الدين ومرتكزه الذي لا يصح الإيمان إلا به."
+        },
+        {
+          "t": "h2",
+          "x": "أدلة الأركان الخمسة"
+        },
+        {
+          "t": "p",
+          "x": "جاءت أركان الإسلام في حديث ابن عمر رضي الله عنه أن النبي ﷺ قال: «بني الإسلام على خمس: شهادة أن لا إله إلا الله وأن محمداً رسول الله، وإقام الصلاة، وإيتاء الزكاة، والحج، وصوم رمضان»، أخرجه البخاري ومسلم. وجمعها حديث جبريل حين سأل النبي ﷺ عن الإسلام فقال: «أن تشهد أن لا إله إلا الله وأن محمداً رسول الله، وتقيم الصلاة، وتؤتي الزكاة، وتصوم رمضان، وتحج البيت إن استطعت إليه سبيلاً»."
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوا۟ ٱللَّهَ مُخْلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ وَيُقِيمُوا۟ ٱلصَّلَوٰةَ وَيُؤْتُوا۟ ٱلزَّكَوٰةَ ۚ وَذَٰلِكَ دِينُ ٱلْقَيِّمَةِ",
+          "ref": "البينة: 5"
+        },
+        {
+          "t": "h2",
+          "x": "الشهادتان والصلاة"
+        },
+        {
+          "t": "p",
+          "x": "أعظم الأركان الشهادتان، فهما مفتاح الدخول في الإسلام وأصل الإيمان، ولا يصح شيء من الأعمال قبلهما. ثم تأتي الصلاة عمود الدين وخير الأعمال، وهي صلة العبد بربه خمس مرات في اليوم والليلة، تنهى عن الفحشاء والمنكر وتغسل الذنوب. فمن حفظها حفظ دينه، ومن ضيّعها خشي عليه الضياع، وهي الفارق بين المسلم والكافر، وقد أمر الله بها في كتابه أمراً مؤكداً."
+        },
+        {
+          "t": "h2",
+          "x": "الزكاة والصيام والحج"
+        },
+        {
+          "t": "p",
+          "x": "الزكاة حق مالي واجب يطهّر المال والنفس، وهي حق للفقراء في أموال الأغنياء، تربي النفس على البذل والبعد عن الشح. والصيام في شهر رمضان يربي الإرادة على ترك المباحات طاعة لله، ويهذب الروح ويعلّم الصبر والإحساس بالمحتاج. والحج مرة واحدة في العمر لمن استطاع إليه سبيلاً، فيه تجرد واجتماع للمسلمين من كل أرض، وتذكّر للعبودية لله وحده، وكلها عبادات نص عليها القرآن والسنة الصحيحة."
+        },
+        {
+          "t": "q",
+          "x": "فِيهِ ءَايَٰتٌۢ بَيِّنَٰتٌۭ مَّقَامُ إِبْرَٰهِيمَ ۖ وَمَن دَخَلَهُۥ كَانَ ءَامِنًۭا ۗ وَلِلَّهِ عَلَى ٱلنَّاسِ حِجُّ ٱلْبَيْتِ مَنِ ٱسْتَطَاعَ إِلَيْهِ سَبِيلًۭا ۚ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ عَنِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 97"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los pilares del islam son las columnas que sostienen la religión del musulmán. Un pilar es, en la lengua, aquello que mantiene en pie una cosa; en la sharía, son actos externos sobre los que se edificó el islam. El islam consiste en someterse a Alá con la unicidad, obedecerle y apartarse del politeísmo y de su gente. El Profeta ﷺ mencionó estos pilares en el hadiz de Ibn Umar y en el de Gabriel, señal de que son el fundamento de la fe."
+        },
+        {
+          "t": "h2",
+          "x": "Las pruebas de los cinco pilares"
+        },
+        {
+          "t": "p",
+          "x": "En el hadiz de Ibn Umar, el Profeta ﷺ dijo: «El islam se edificó sobre cinco: el testimonio de que no hay más dios que Alá y que Muhammad es el Mensajero de Alá, el establecimiento de la oración, el pago del azaque, la peregrinación y el ayuno de ramadán», transmitido por al-Bujari y Muslim. En el hadiz de Gabriel, al preguntarle por el islam, respondió: «Que testimonies que no hay más dios que Alá y que Muhammad es el Mensajero de Alá, que establezcas la oración, pagues el azaque, ayunes ramadán y peregrines a la Casa si dispones de medios»."
+        },
+        {
+          "t": "q",
+          "x": "Y sin embargo, no se les ordenó sino que adoraran a Dios, sinceros en su fe en Él solo, apartándose de todo lo falso; y que fueran constantes en la oración, y gastaran en limosnas: pues esta es una ley moral de probada solidez y claridad.",
+          "ref": "Corán 98:5"
+        },
+        {
+          "t": "h2",
+          "x": "Los dos testimonios y la oración"
+        },
+        {
+          "t": "p",
+          "x": "El pilar más grande son los dos testimonios de fe, pues son la llave de entrada al islam y el fundamento de la creencia; ninguna obra es válida sin ellos. Después viene la oración, columna de la religión y de las mejores obras: es el vínculo del siervo con su Señor cinco veces al día y la noche, aparta de la obscenidad y de lo reprobable, y borra las faltas. Quien la cuida, cuida su religión; quien la pierde, teme perderlo todo. Ella distingue al musulmán del incrédulo."
+        },
+        {
+          "t": "h2",
+          "x": "El azaque, el ayuno y la peregrinación"
+        },
+        {
+          "t": "p",
+          "x": "El azaque es un derecho económico obligatorio que purifica la riqueza y el alma, un derecho de los pobres en los bienes de los ricos, que educa en la generosidad y aleja la avaricia. El ayuno de ramadán educa la voluntad en dejar lo lícito por obediencia a Alá, purifica el espíritu y enseña paciencia y solidaridad con el necesitado. La peregrinación se realiza una vez en la vida para quien dispone de medios; en ella el musulmán se desprende de lo mundano y se une a los creyentes de todas las tierras en la adoración a Alá solo."
+        },
+        {
+          "t": "q",
+          "x": "en donde hay mensajes claros. [Es] el lugar en el que Abraham se situaba; quien entra en él encuentra paz interior. Así, la peregrinación al Templo es un deber impuesto por Dios a todos aquellos que puedan realizarla. Y en cuanto a aquellos que niegan la verdad --ciertamente, Dios puede prescindir de todos los mundos.",
+          "ref": "Corán 3:97"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أركان الإسلام خمسة: الشهادتان والصلاة والزكاة والصيام والحج، وقد ثبتت في حديث ابن عمر وحديث جبريل، وهي الدعائم التي يقوم عليها دين المسلم، ويكمل بعضها بعضاً في بناء العبد المؤمن."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los pilares del islam son cinco: los dos testimonios, la oración, el azaque, el ayuno y la peregrinación. Están probados en los hadices de Ibn Umar y de Gabriel, y son las bases sobre las que se sostiene la religión del musulmán y se construye el siervo creyente."
+        }
+      ]
+    }
+  }
+}

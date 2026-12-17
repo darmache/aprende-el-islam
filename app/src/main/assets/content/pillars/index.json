@@ -1,6 +1,1087 @@
 {
   "schemaVersion": 1,
   "windowId": "pillars",
-  "count": 0,
-  "lessons": []
+  "count": 120,
+  "lessons": [
+    {
+      "id": "pillars-0001",
+      "number": 1,
+      "status": "published",
+      "titles": {
+        "ar": "أركان الإسلام: تعريفها وأدلتها",
+        "es": "Los pilares del islam: definición y pruebas"
+      }
+    },
+    {
+      "id": "pillars-0002",
+      "number": 2,
+      "status": "published",
+      "titles": {
+        "ar": "مكانة الأركان في الدين وعلاقتها بالإيمان",
+        "es": "El lugar de los pilares en la religión y su relación con la fe"
+      }
+    },
+    {
+      "id": "pillars-0003",
+      "number": 3,
+      "status": "published",
+      "titles": {
+        "ar": "الحكمة من جعل أركان الإسلام خمسة",
+        "es": "La sabiduría de que el islam tenga cinco pilares"
+      }
+    },
+    {
+      "id": "pillars-0004",
+      "number": 4,
+      "status": "published",
+      "titles": {
+        "ar": "شروط قبول الأركان: الإخلاص والمتابعة",
+        "es": "Condiciones para la aceptación de los pilares: sinceridad y seguimiento"
+      }
+    },
+    {
+      "id": "pillars-0005",
+      "number": 5,
+      "status": "published",
+      "titles": {
+        "ar": "الأركان بين الظاهر والباطن",
+        "es": "Los pilares entre lo exterior y lo interior"
+      }
+    },
+    {
+      "id": "pillars-0006",
+      "number": 6,
+      "status": "published",
+      "titles": {
+        "ar": "تعظيم شعائر الله في الأركان",
+        "es": "La veneración de los signos de Alá en los pilares"
+      }
+    },
+    {
+      "id": "pillars-0007",
+      "number": 7,
+      "status": "published",
+      "titles": {
+        "ar": "الأركان ومنهج الوسطية والاعتدال",
+        "es": "Los pilares y el método del equilibrio y la moderación"
+      }
+    },
+    {
+      "id": "pillars-0008",
+      "number": 8,
+      "status": "published",
+      "titles": {
+        "ar": "أثر الإيمان بالأركان في حياة المسلم",
+        "es": "Efecto de creer en los pilares en la vida del musulmán"
+      }
+    },
+    {
+      "id": "pillars-0009",
+      "number": 9,
+      "status": "published",
+      "titles": {
+        "ar": "معنى الشهادتين وأهميتهما",
+        "es": "El significado del testimonio de fe y su importancia"
+      }
+    },
+    {
+      "id": "pillars-0010",
+      "number": 10,
+      "status": "published",
+      "titles": {
+        "ar": "شهادة أن لا إله إلا الله: معناها وأركانها",
+        "es": "El testimonio «no hay dios sino Alá»: significado y pilares"
+      }
+    },
+    {
+      "id": "pillars-0011",
+      "number": 11,
+      "status": "published",
+      "titles": {
+        "ar": "شروط لا إله إلا الله",
+        "es": "Condiciones de «no hay dios sino Alá»"
+      }
+    },
+    {
+      "id": "pillars-0012",
+      "number": 12,
+      "status": "published",
+      "titles": {
+        "ar": "شهادة أن محمداً رسول الله: معناها ومقتضاها",
+        "es": "El testimonio de que Muhammad es el Mensajero de Alá: significado y exigencia"
+      }
+    },
+    {
+      "id": "pillars-0013",
+      "number": 13,
+      "status": "published",
+      "titles": {
+        "ar": "مقتضيات الشهادة: الطاعة والاتباع",
+        "es": "Exigencias del testimonio: obediencia y seguimiento"
+      }
+    },
+    {
+      "id": "pillars-0014",
+      "number": 14,
+      "status": "published",
+      "titles": {
+        "ar": "محبة الله ورسوله من مقتضى الشهادة",
+        "es": "El amor a Alá y a su Mensajero como exigencia del testimonio"
+      }
+    },
+    {
+      "id": "pillars-0015",
+      "number": 15,
+      "status": "published",
+      "titles": {
+        "ar": "التوحيد بأنواعه في ضوء الشهادتين",
+        "es": "La unicidad y sus tipos a la luz del testimonio"
+      }
+    },
+    {
+      "id": "pillars-0016",
+      "number": 16,
+      "status": "published",
+      "titles": {
+        "ar": "النطق بالشهادتين: أحكامه وشروطه",
+        "es": "La pronunciación del testimonio: normas y condiciones"
+      }
+    },
+    {
+      "id": "pillars-0017",
+      "number": 17,
+      "status": "published",
+      "titles": {
+        "ar": "الشرك وأنواعه وخطره على الشهادة",
+        "es": "La asociación y sus tipos y peligro para el testimonio"
+      }
+    },
+    {
+      "id": "pillars-0018",
+      "number": 18,
+      "status": "published",
+      "titles": {
+        "ar": "نواقض الشهادة: الردة وأسبابها",
+        "es": "Anuladores del testimonio: la apostasía y sus causas"
+      }
+    },
+    {
+      "id": "pillars-0019",
+      "number": 19,
+      "status": "published",
+      "titles": {
+        "ar": "الشهادتان في الأذان والصلاة والحياة اليومية",
+        "es": "El testimonio en el adán, la oración y la vida diaria"
+      }
+    },
+    {
+      "id": "pillars-0020",
+      "number": 20,
+      "status": "published",
+      "titles": {
+        "ar": "فضل الشهادتين وثمراتهما",
+        "es": "Las virtudes del testimonio y sus frutos"
+      }
+    },
+    {
+      "id": "pillars-0021",
+      "number": 21,
+      "status": "published",
+      "titles": {
+        "ar": "الصلاة: تعريفها ومكانتها في الإسلام",
+        "es": "La oración: definición y lugar en el islam"
+      }
+    },
+    {
+      "id": "pillars-0022",
+      "number": 22,
+      "status": "published",
+      "titles": {
+        "ar": "فرضية الصلاة وأدلتها من الكتاب والسنة",
+        "es": "La obligatoriedad de la oración y sus pruebas"
+      }
+    },
+    {
+      "id": "pillars-0023",
+      "number": 23,
+      "status": "published",
+      "titles": {
+        "ar": "الحكمة من الصلاة وأسرارها",
+        "es": "La sabiduría y los secretos de la oración"
+      }
+    },
+    {
+      "id": "pillars-0024",
+      "number": 24,
+      "status": "published",
+      "titles": {
+        "ar": "شروط الصلاة",
+        "es": "Las condiciones de la oración"
+      }
+    },
+    {
+      "id": "pillars-0025",
+      "number": 25,
+      "status": "published",
+      "titles": {
+        "ar": "مواقيت الصلاة",
+        "es": "Los horarios de la oración"
+      }
+    },
+    {
+      "id": "pillars-0026",
+      "number": 26,
+      "status": "published",
+      "titles": {
+        "ar": "الأذان والإقامة: أحكامهما وفضلهما",
+        "es": "El adán y la iqama: normas y virtudes"
+      }
+    },
+    {
+      "id": "pillars-0027",
+      "number": 27,
+      "status": "published",
+      "titles": {
+        "ar": "ستر العورة: حكمه وحدوده",
+        "es": "Cubrir la desnudez: norma y límites"
+      }
+    },
+    {
+      "id": "pillars-0028",
+      "number": 28,
+      "status": "published",
+      "titles": {
+        "ar": "استقبال القبلة: حكمه وأحكامه",
+        "es": "Orientarse a la alquibla: norma y casos"
+      }
+    },
+    {
+      "id": "pillars-0029",
+      "number": 29,
+      "status": "published",
+      "titles": {
+        "ar": "النية وتكبيرة الإحرام",
+        "es": "La intención y el takbir de consagración"
+      }
+    },
+    {
+      "id": "pillars-0030",
+      "number": 30,
+      "status": "published",
+      "titles": {
+        "ar": "القيام والقراءة في الصلاة",
+        "es": "La postura de pie y la recitación en la oración"
+      }
+    },
+    {
+      "id": "pillars-0031",
+      "number": 31,
+      "status": "published",
+      "titles": {
+        "ar": "الركوع والاعتدال: أحكامهما وآدابهما",
+        "es": "La inclinación y la postura erguida: normas y etiquetas"
+      }
+    },
+    {
+      "id": "pillars-0032",
+      "number": 32,
+      "status": "published",
+      "titles": {
+        "ar": "السجود والجلوس بين السجدتين",
+        "es": "La postración y el sentarse entre las dos postraciones"
+      }
+    },
+    {
+      "id": "pillars-0033",
+      "number": 33,
+      "status": "published",
+      "titles": {
+        "ar": "التشهد والتسليم: أحكامهما وسننهما",
+        "es": "La salutación y el saludo final: normas y tradiciones"
+      }
+    },
+    {
+      "id": "pillars-0034",
+      "number": 34,
+      "status": "published",
+      "titles": {
+        "ar": "أركان الصلاة وواجباتها وسننها",
+        "es": "Pilares, deberes y tradiciones de la oración"
+      }
+    },
+    {
+      "id": "pillars-0035",
+      "number": 35,
+      "status": "published",
+      "titles": {
+        "ar": "مبطلات الصلاة وما يُكره فيها",
+        "es": "Anuladores de la oración y lo detestable en ella"
+      }
+    },
+    {
+      "id": "pillars-0036",
+      "number": 36,
+      "status": "published",
+      "titles": {
+        "ar": "الخشوع في الصلاة: معناه ووسائل تحصيله",
+        "es": "El recogimiento en la oración: significado y medios para lograrlo"
+      }
+    },
+    {
+      "id": "pillars-0037",
+      "number": 37,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة الجماعة: فضلها وأحكامها",
+        "es": "La oración en congregación: virtud y normas"
+      }
+    },
+    {
+      "id": "pillars-0038",
+      "number": 38,
+      "status": "published",
+      "titles": {
+        "ar": "الإمامة والاقتداء: أحكامهما وآدابهما",
+        "es": "El imanato y el seguimiento: normas y etiquetas"
+      }
+    },
+    {
+      "id": "pillars-0039",
+      "number": 39,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة المسافر: القصر والجمع والرخص",
+        "es": "La oración del viajero: acortar, unir y dispensas"
+      }
+    },
+    {
+      "id": "pillars-0040",
+      "number": 40,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة المريض وأصناف أصحاب الأعذار",
+        "es": "La oración del enfermo y las clases de excusados"
+      }
+    },
+    {
+      "id": "pillars-0041",
+      "number": 41,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة الخوف وصلاة شدة المطر",
+        "es": "La oración del miedo y la de intensa lluvia"
+      }
+    },
+    {
+      "id": "pillars-0042",
+      "number": 42,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة الجمعة: حكمها وشروطها وآدابها",
+        "es": "La oración del viernes: norma, condiciones y etiquetas"
+      }
+    },
+    {
+      "id": "pillars-0043",
+      "number": 43,
+      "status": "published",
+      "titles": {
+        "ar": "سجود السهو: أسبابه وأحكامه",
+        "es": "La postración del olvido: causas y normas"
+      }
+    },
+    {
+      "id": "pillars-0044",
+      "number": 44,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة التطوع والنوافل: فضلها وأنواعها",
+        "es": "La oración voluntaria y las tradiciones: virtud y tipos"
+      }
+    },
+    {
+      "id": "pillars-0045",
+      "number": 45,
+      "status": "published",
+      "titles": {
+        "ar": "الوتر وقيام الليل: فضلهما وآدابهما",
+        "es": "El witr y la oración nocturna: virtud y etiquetas"
+      }
+    },
+    {
+      "id": "pillars-0046",
+      "number": 46,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة الاستسقاء وصلاة الكسوف",
+        "es": "La oración de petición de lluvia y la de los eclipses"
+      }
+    },
+    {
+      "id": "pillars-0047",
+      "number": 47,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة العيدين: أحكامها وآدابها",
+        "es": "La oración de las dos fiestas: normas y etiquetas"
+      }
+    },
+    {
+      "id": "pillars-0048",
+      "number": 48,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة الجنازة وأحكام الجنائز",
+        "es": "La oración del funeral y las normas de los difuntos"
+      }
+    },
+    {
+      "id": "pillars-0049",
+      "number": 49,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة الضحى وتحية المسجد وسنة الوضوء",
+        "es": "La oración del alba del día, el saludo a la mezquita y la tradición de la ablución"
+      }
+    },
+    {
+      "id": "pillars-0050",
+      "number": 50,
+      "status": "published",
+      "titles": {
+        "ar": "أخطاء شائعة في الصلاة",
+        "es": "Errores comunes en la oración"
+      }
+    },
+    {
+      "id": "pillars-0051",
+      "number": 51,
+      "status": "published",
+      "titles": {
+        "ar": "الزكاة: تعريفها ومكانتها في الإسلام",
+        "es": "La zakat: definición y lugar en el Islam"
+      }
+    },
+    {
+      "id": "pillars-0052",
+      "number": 52,
+      "status": "published",
+      "titles": {
+        "ar": "فرضية الزكاة ووعيد مانعها",
+        "es": "Obligatoriedad de la zakat y advertencia contra quien la niega"
+      }
+    },
+    {
+      "id": "pillars-0053",
+      "number": 53,
+      "status": "published",
+      "titles": {
+        "ar": "الحكمة من الزكاة وأثرها",
+        "es": "La sabiduría de la zakat y su impacto"
+      }
+    },
+    {
+      "id": "pillars-0054",
+      "number": 54,
+      "status": "published",
+      "titles": {
+        "ar": "شروط وجوب الزكاة",
+        "es": "Condiciones para la obligatoriedad de la zakat"
+      }
+    },
+    {
+      "id": "pillars-0055",
+      "number": 55,
+      "status": "published",
+      "titles": {
+        "ar": "النصاب والحول وأحكامهما",
+        "es": "El nisab y el año lunar: normas prácticas"
+      }
+    },
+    {
+      "id": "pillars-0056",
+      "number": 56,
+      "status": "published",
+      "titles": {
+        "ar": "زكاة النقود والذهب والفضة",
+        "es": "Zakat del dinero, el oro y la plata"
+      }
+    },
+    {
+      "id": "pillars-0057",
+      "number": 57,
+      "status": "published",
+      "titles": {
+        "ar": "زكاة عروض التجارة",
+        "es": "Zakat de las mercancías comerciales"
+      }
+    },
+    {
+      "id": "pillars-0058",
+      "number": 58,
+      "status": "published",
+      "titles": {
+        "ar": "زكاة الزروع والثمار",
+        "es": "Zakat de cultivos y frutos"
+      }
+    },
+    {
+      "id": "pillars-0059",
+      "number": 59,
+      "status": "published",
+      "titles": {
+        "ar": "زكاة الأنعام",
+        "es": "Zakat del ganado"
+      }
+    },
+    {
+      "id": "pillars-0060",
+      "number": 60,
+      "status": "published",
+      "titles": {
+        "ar": "زكاة الركاز والمعادن",
+        "es": "Zakat del tesoro enterrado y de los minerales"
+      }
+    },
+    {
+      "id": "pillars-0061",
+      "number": 61,
+      "status": "published",
+      "titles": {
+        "ar": "زكاة الفطر: حكمها ومقدارها ووقتها",
+        "es": "El zakat del fin del ayuno: norma, cantidad y tiempo"
+      }
+    },
+    {
+      "id": "pillars-0062",
+      "number": 62,
+      "status": "published",
+      "titles": {
+        "ar": "مصارف الزكاة: الفقراء والمساكين والعاملون عليها",
+        "es": "Destinos del zakat: los pobres, los necesitados y los encargados"
+      }
+    },
+    {
+      "id": "pillars-0063",
+      "number": 63,
+      "status": "published",
+      "titles": {
+        "ar": "المؤلفة قلوبهم وفي الرقاب والغارمين",
+        "es": "Los reconciliados, los esclavos y los endeudados"
+      }
+    },
+    {
+      "id": "pillars-0064",
+      "number": 64,
+      "status": "published",
+      "titles": {
+        "ar": "في سبيل الله وابن السبيل والصدقات الجارية",
+        "es": "En la causa de Alá, el viajero sin recursos y las limosnas continuas"
+      }
+    },
+    {
+      "id": "pillars-0065",
+      "number": 65,
+      "status": "published",
+      "titles": {
+        "ar": "زكاة الديون والأسهم والودائع والصناديق",
+        "es": "Zakat de las deudas, las acciones, los depósitos y los fondos"
+      }
+    },
+    {
+      "id": "pillars-0066",
+      "number": 66,
+      "status": "published",
+      "titles": {
+        "ar": "زكاة العقار والأثاث والأموال غير النامية",
+        "es": "Zakat de inmuebles, muebles y bienes no productivos"
+      }
+    },
+    {
+      "id": "pillars-0067",
+      "number": 67,
+      "status": "published",
+      "titles": {
+        "ar": "صدقة التطوع: فضلها وأنواعها وأحكامها",
+        "es": "La limosna voluntaria: virtud, tipos y normas"
+      }
+    },
+    {
+      "id": "pillars-0068",
+      "number": 68,
+      "status": "published",
+      "titles": {
+        "ar": "الوقف والصدقة الجارية: أحكامهما وأثرهما",
+        "es": "El fideicomiso benéfico y la limosna continua: normas y efecto"
+      }
+    },
+    {
+      "id": "pillars-0069",
+      "number": 69,
+      "status": "published",
+      "titles": {
+        "ar": "آداب إخراج الزكاة",
+        "es": "Etiquetas de entregar el zakat"
+      }
+    },
+    {
+      "id": "pillars-0070",
+      "number": 70,
+      "status": "published",
+      "titles": {
+        "ar": "أخطاء شائعة في الزكاة",
+        "es": "Errores comunes en el zakat"
+      }
+    },
+    {
+      "id": "pillars-0071",
+      "number": 71,
+      "status": "published",
+      "titles": {
+        "ar": "الزكاة والتكافل الاجتماعي",
+        "es": "El zakat y la solidaridad social"
+      }
+    },
+    {
+      "id": "pillars-0072",
+      "number": 72,
+      "status": "published",
+      "titles": {
+        "ar": "أثر الزكاة في النفس والمال",
+        "es": "Efecto del zakat en el alma y el dinero"
+      }
+    },
+    {
+      "id": "pillars-0073",
+      "number": 73,
+      "status": "published",
+      "titles": {
+        "ar": "أحكام الزكاة المعاصرة: المؤسسات والجمعيات",
+        "es": "Normas contemporáneas del zakat: instituciones y asociaciones"
+      }
+    },
+    {
+      "id": "pillars-0074",
+      "number": 74,
+      "status": "published",
+      "titles": {
+        "ar": "خلاصة أحكام الزكاة وثمراتها",
+        "es": "Resumen de las normas del zakat y sus frutos"
+      }
+    },
+    {
+      "id": "pillars-0075",
+      "number": 75,
+      "status": "published",
+      "titles": {
+        "ar": "الصوم: تعريفه ومكانته في الإسلام",
+        "es": "El ayuno: definición y lugar en el Islam"
+      }
+    },
+    {
+      "id": "pillars-0076",
+      "number": 76,
+      "status": "published",
+      "titles": {
+        "ar": "فرضية صوم رمضان وأدلتها",
+        "es": "La obligatoriedad del ayuno de Ramadán y sus pruebas"
+      }
+    },
+    {
+      "id": "pillars-0077",
+      "number": 77,
+      "status": "published",
+      "titles": {
+        "ar": "فضائل شهر رمضان وشرفه",
+        "es": "Virtudes y honor del mes de Ramadán"
+      }
+    },
+    {
+      "id": "pillars-0078",
+      "number": 78,
+      "status": "published",
+      "titles": {
+        "ar": "الحكمة من الصوم وأسراره",
+        "es": "La sabiduría y los secretos del ayuno"
+      }
+    },
+    {
+      "id": "pillars-0079",
+      "number": 79,
+      "status": "published",
+      "titles": {
+        "ar": "شروط وجوب الصوم",
+        "es": "Condiciones de la obligatoriedad del ayuno"
+      }
+    },
+    {
+      "id": "pillars-0080",
+      "number": 80,
+      "status": "published",
+      "titles": {
+        "ar": "الأيام التي يحرم صومها ويكره",
+        "es": "Días en que el ayuno está prohibido o es reprobable"
+      }
+    },
+    {
+      "id": "pillars-0081",
+      "number": 81,
+      "status": "published",
+      "titles": {
+        "ar": "نية الصوم: حكمها وأحكامها",
+        "es": "La intención del ayuno: norma y condiciones"
+      }
+    },
+    {
+      "id": "pillars-0082",
+      "number": 82,
+      "status": "published",
+      "titles": {
+        "ar": "السحور والفطر وآدابهما",
+        "es": "El suhur y la ruptura del ayuno: etiquetas"
+      }
+    },
+    {
+      "id": "pillars-0083",
+      "number": 83,
+      "status": "published",
+      "titles": {
+        "ar": "ما يجب على الصائم تركه وما لا يفسد الصوم",
+        "es": "Lo que debe dejar el ayunante y lo que no rompe el ayuno"
+      }
+    },
+    {
+      "id": "pillars-0084",
+      "number": 84,
+      "status": "published",
+      "titles": {
+        "ar": "القضاء والكفارة والفدية في الصيام",
+        "es": "Recuperación, expiación y compensación en el ayuno"
+      }
+    },
+    {
+      "id": "pillars-0085",
+      "number": 85,
+      "status": "published",
+      "titles": {
+        "ar": "صوم المريض والمسافر والحائض والمرضع",
+        "es": "El ayuno del enfermo, el viajero, la menstruante y la amamantante"
+      }
+    },
+    {
+      "id": "pillars-0086",
+      "number": 86,
+      "status": "published",
+      "titles": {
+        "ar": "صوم العاجز والشيخ الكبير والصغير",
+        "es": "El ayuno del incapacitado, el anciano y el niño"
+      }
+    },
+    {
+      "id": "pillars-0087",
+      "number": 87,
+      "status": "published",
+      "titles": {
+        "ar": "صيام التطوع المفردة: الاثنين والخميس والأيام البيض",
+        "es": "Ayunos voluntarios individuales: lunes, jueves y días claros"
+      }
+    },
+    {
+      "id": "pillars-0088",
+      "number": 88,
+      "status": "published",
+      "titles": {
+        "ar": "صيام الأشهر والأيام الفاضلة: شوال والست وعرفة وعاشوراء",
+        "es": "Ayunos de meses y días virtuosos: shawwal, los seis, Arafa y Ashura"
+      }
+    },
+    {
+      "id": "pillars-0089",
+      "number": 89,
+      "status": "published",
+      "titles": {
+        "ar": "الاعتكاف: حكمه وآدابه وشروطه",
+        "es": "El retiro de oración: norma, etiquetas y condiciones"
+      }
+    },
+    {
+      "id": "pillars-0090",
+      "number": 90,
+      "status": "published",
+      "titles": {
+        "ar": "قيام رمضان وتراويحه",
+        "es": "La oración nocturna de Ramadán y los terawih"
+      }
+    },
+    {
+      "id": "pillars-0091",
+      "number": 91,
+      "status": "published",
+      "titles": {
+        "ar": "ليلة القدر: فضلها ووقتها وعلاماتها",
+        "es": "La noche del decreto: virtud, tiempo y señales"
+      }
+    },
+    {
+      "id": "pillars-0092",
+      "number": 92,
+      "status": "published",
+      "titles": {
+        "ar": "الإفطار ناسياً أو جاهلاً أو مكرهاً",
+        "es": "Romper el ayuno por olvido, ignorancia o coacción"
+      }
+    },
+    {
+      "id": "pillars-0093",
+      "number": 93,
+      "status": "published",
+      "titles": {
+        "ar": "زكاة الفطر: حكمها ومقدارها ومصارفها",
+        "es": "El zakat del fin del ayuno: norma, medida y beneficiarios"
+      }
+    },
+    {
+      "id": "pillars-0094",
+      "number": 94,
+      "status": "published",
+      "titles": {
+        "ar": "صلاة العيد وآداب العيد",
+        "es": "La oración del Eid y sus etiquetas"
+      }
+    },
+    {
+      "id": "pillars-0095",
+      "number": 95,
+      "status": "published",
+      "titles": {
+        "ar": "ختام رمضان ووداعه وثمرات الصيام",
+        "es": "El final de Ramadán, su despedida y frutos del ayuno"
+      }
+    },
+    {
+      "id": "pillars-0096",
+      "number": 96,
+      "status": "published",
+      "titles": {
+        "ar": "تفطير الصائمين وفضل الإطعام في رمضان",
+        "es": "Dar de comer a los ayunantes y la virtud de alimentar en Ramadán"
+      }
+    },
+    {
+      "id": "pillars-0097",
+      "number": 97,
+      "status": "published",
+      "titles": {
+        "ar": "الحج: تعريفه ومكانته وفضله",
+        "es": "El hach: definición, lugar e importancia"
+      }
+    },
+    {
+      "id": "pillars-0098",
+      "number": 98,
+      "status": "published",
+      "titles": {
+        "ar": "فرضية الحج وشروطه",
+        "es": "La obligación del hach y sus condiciones"
+      }
+    },
+    {
+      "id": "pillars-0099",
+      "number": 99,
+      "status": "published",
+      "titles": {
+        "ar": "الحكمة من الحج وأسراره",
+        "es": "La sabiduría del hach y sus secretos"
+      }
+    },
+    {
+      "id": "pillars-0100",
+      "number": 100,
+      "status": "published",
+      "titles": {
+        "ar": "مواقيت الحج الزمانية والمكانية",
+        "es": "Los tiempos y los lugares del hach"
+      }
+    },
+    {
+      "id": "pillars-0101",
+      "number": 101,
+      "status": "published",
+      "titles": {
+        "ar": "الإحرام: حكمه وآدابه ومحظوراته",
+        "es": "La consagración: norma, costumbres y prohibiciones"
+      }
+    },
+    {
+      "id": "pillars-0102",
+      "number": 102,
+      "status": "published",
+      "titles": {
+        "ar": "التلبية: معناها وآثارها",
+        "es": "La talbiya: sentido y efectos"
+      }
+    },
+    {
+      "id": "pillars-0103",
+      "number": 103,
+      "status": "published",
+      "titles": {
+        "ar": "محظورات الإحرام وفدية كل محظور",
+        "es": "Las prohibiciones de la consagración y la compensación de cada prohibición"
+      }
+    },
+    {
+      "id": "pillars-0104",
+      "number": 104,
+      "status": "published",
+      "titles": {
+        "ar": "الطواف: أنواعه وصفته وأحكامه",
+        "es": "La circunvalación: clases, forma y normas"
+      }
+    },
+    {
+      "id": "pillars-0105",
+      "number": 105,
+      "status": "published",
+      "titles": {
+        "ar": "السعي بين الصفا والمروة: مشروعيته وصفته",
+        "es": "El recorrido entre Safa y Marwah: legislación y forma"
+      }
+    },
+    {
+      "id": "pillars-0106",
+      "number": 106,
+      "status": "published",
+      "titles": {
+        "ar": "يوم عرفة والوقوف بها: قلب الحج",
+        "es": "El día de Arafa y la parada en ella: corazón del Hayy"
+      }
+    },
+    {
+      "id": "pillars-0107",
+      "number": 107,
+      "status": "published",
+      "titles": {
+        "ar": "المزدلفة والمبيت بها وجمع الصلاتين",
+        "es": "Muzdalifa, pernoctar en ella y unir las oraciones"
+      }
+    },
+    {
+      "id": "pillars-0108",
+      "number": 108,
+      "status": "published",
+      "titles": {
+        "ar": "رمي الجمرات: صفته وأوقاته وأحكامه",
+        "es": "El apedreamiento de las columnas: forma, tiempos y normas"
+      }
+    },
+    {
+      "id": "pillars-0109",
+      "number": 109,
+      "status": "published",
+      "titles": {
+        "ar": "الهدي في الحج: حكمه وأنواعه",
+        "es": "El sacrificio del Hayy: norma y clases"
+      }
+    },
+    {
+      "id": "pillars-0110",
+      "number": 110,
+      "status": "published",
+      "titles": {
+        "ar": "طواف الإفاضة وطواف الوداع",
+        "es": "La circunvalación de la efusión y la de despedida"
+      }
+    },
+    {
+      "id": "pillars-0111",
+      "number": 111,
+      "status": "published",
+      "titles": {
+        "ar": "التحلل الأول والثاني: أحكامهما",
+        "es": "La primera y la segunda liberación: normas"
+      }
+    },
+    {
+      "id": "pillars-0112",
+      "number": 112,
+      "status": "published",
+      "titles": {
+        "ar": "العمرة: حكمها وأركانها ومناسكها",
+        "es": "La peregrinación menor: norma, pilares y ritos"
+      }
+    },
+    {
+      "id": "pillars-0113",
+      "number": 113,
+      "status": "published",
+      "titles": {
+        "ar": "أركان الحج وواجباته وسننه",
+        "es": "Pilares, obligaciones y tradiciones del Hayy"
+      }
+    },
+    {
+      "id": "pillars-0114",
+      "number": 114,
+      "status": "published",
+      "titles": {
+        "ar": "الحج عن الغير والإنابة في النسك",
+        "es": "El Hayy por otro y la delegación en el rito"
+      }
+    },
+    {
+      "id": "pillars-0115",
+      "number": 115,
+      "status": "published",
+      "titles": {
+        "ar": "فوات الحج والإحصار وأحكامهما",
+        "es": "La pérdida del Hayy y el impedimento: normas"
+      }
+    },
+    {
+      "id": "pillars-0116",
+      "number": 116,
+      "status": "published",
+      "titles": {
+        "ar": "حج المرأة والمسافرة مع المحرم",
+        "es": "El Hayy de la mujer y el viaje con el tutor legal"
+      }
+    },
+    {
+      "id": "pillars-0117",
+      "number": 117,
+      "status": "published",
+      "titles": {
+        "ar": "آداب الحاج في السفر والإقامة",
+        "es": "Etiquetas del peregrino en el viaje y la estancia"
+      }
+    },
+    {
+      "id": "pillars-0118",
+      "number": 118,
+      "status": "published",
+      "titles": {
+        "ar": "زيارة النبي ﷺ والمدينة المنورة وآدابها",
+        "es": "La visita al Profeta ﷺ y Medina: etiquetas"
+      }
+    },
+    {
+      "id": "pillars-0119",
+      "number": 119,
+      "status": "published",
+      "titles": {
+        "ar": "أخطاء الحجاج الشائعة وتصحيحها",
+        "es": "Errores frecuentes de los peregrinos y su corrección"
+      }
+    },
+    {
+      "id": "pillars-0120",
+      "number": 120,
+      "status": "published",
+      "titles": {
+        "ar": "خاتمة أركان الإسلام: اكتمال الدين بالشهادة والعبادة",
+        "es": "Conclusión de los pilares del islam: la religión se completa con el testimonio y la adoración"
+      }
+    }
+  ]
 }

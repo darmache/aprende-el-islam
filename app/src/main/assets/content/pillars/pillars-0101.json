@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0101",
+  "windowId": "pillars",
+  "number": 101,
+  "status": "published",
+  "titles": {
+    "ar": "الإحرام: حكمه وآدابه ومحظوراته",
+    "es": "La consagración: norma, costumbres y prohibiciones"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الإحرام هو نية الدخول في نسك الحج أو العمرة، والعزم على ترك ما حرم الله على المحرم. وهو أول واجبات الحج وركن من أركانه لا يصح النسك إلا به، وله آداب ينبغي مراعاتها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La consagración es la intención de entrar en el rito del hach o de la peregrinación menor y la decisión de dejar lo que Dios prohibió al consagrado. Es el primero de los deberes del hach y uno de sus pilares, y tiene unas normas que conviene observar."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الإحرام في اللغة الدخول في الحرم، وفي الشرع نية الدخول في نسك الحج أو العمرة، أو فيهما معا. وهو ركن لا يصح الحج ولا العمرة إلا به، لأنه عبادة لا تصح بغير نية، وقد قال النبي صلى الله عليه وسلم: إنما الأعمال بالنيات. ومن أحرم ثم فعل محظورا من محظورات الإحرام عامدا عالما فعليه ما يترتب عليه من فدية أو غيرها، وأما الناسي والجاهل والمكره فحكمهم أخف عند أهل العلم، وكل ذلك مبين في كتب الفقه."
+        },
+        {
+          "t": "h2",
+          "x": "آداب الإحرام"
+        },
+        {
+          "t": "p",
+          "x": "ويستحب لمن أراد الإحرام أن يغتسل أو يتوضأ، وأن يتطيب في بدنه إن وجد، وأن يلبس ثوبين أبيضين نظيفين، وأن يقص أظفاره ويأخذ من شاربه وشعره قبل الإحرام. ثم ينوي بقلبه، ويستقبل القبلة ويلبي ويكثر الأذكار والدعاء. ويستحب في حق المرأة أن تلبس ما يسترها ويعتاد مثله من غير زينة ولا تشبه بالرجال، وأن تكون ملابسها ساترة محتشمة لا تلفت الأنظار. ومن آدابه كذلك أن يترك الغضب والجدال وأن يقبل على ربه بقلب حاضر."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَوْفُوا۟ بِٱلْعُقُودِ ۚ أُحِلَّتْ لَكُم بَهِيمَةُ ٱلْأَنْعَٰمِ إِلَّا مَا يُتْلَىٰ عَلَيْكُمْ غَيْرَ مُحِلِّى ٱلصَّيْدِ وَأَنتُمْ حُرُمٌ ۗ إِنَّ ٱللَّهَ يَحْكُمُ مَا يُرِيدُ",
+          "ref": "المائـدة: 1"
+        },
+        {
+          "t": "h2",
+          "x": "محظورات الإحرام"
+        },
+        {
+          "t": "p",
+          "x": "ومحظورات الإحرام نوعان: محظورات تختص بالرجال وهي تغطية الرأس، ولبس المخيط الذي يحيط بالعضو كالقميص والسراويل، ومحظورات تختص بالنساء وهي لبس النقاب والقفازين. وهناك محظورات مشتركة بينهما، وهي أخذ شيء من الشعر أو الأظفار، واستعمال الطيب في البدن أو الثوب، وعقد النكاح أو الخطوبة، والجماع ودواعيه، وقتل الصيد البري واصطياده، والفسوق والجدال في الحج. ومن فعل شيئا منها ناسيا أو جاهلا فلا إثم عليه."
+        },
+        {
+          "t": "h2",
+          "x": "خلاصة أحكام الإحرام"
+        },
+        {
+          "t": "p",
+          "x": "ويجب على المحرم أن يجتنب هذه المحظورات من حين إحرامه إلى أن يتحلل. فمن فعل محظورا فدية من صيام أو صدقة أو نسك على التفصيل الذي ذكره الفقهاء، ومن قتل صيدا فعليه الجزاء المذكور في القرآن. ويستحب له أن يستكثر من الطاعات، وأن يشتغل بالذكر والتلبية، وأن يتجنب ما يؤذي الناس. فالإحرام مدرسة في ضبط النفس واللسان والجوارح، ومن حفظه حفظ الله له حجه، ومن أضاعه خسر ثمرة النسك، وربما رجع من حجه ولم يزد على تعبه إلا التعب."
+        },
+        {
+          "t": "q",
+          "x": "ٱلْحَجُّ أَشْهُرٌۭ مَّعْلُومَٰتٌۭ ۚ فَمَن فَرَضَ فِيهِنَّ ٱلْحَجَّ فَلَا رَفَثَ وَلَا فُسُوقَ وَلَا جِدَالَ فِى ٱلْحَجِّ ۗ وَمَا تَفْعَلُوا۟ مِنْ خَيْرٍۢ يَعْلَمْهُ ٱللَّهُ ۗ وَتَزَوَّدُوا۟ فَإِنَّ خَيْرَ ٱلزَّادِ ٱلتَّقْوَىٰ ۚ وَٱتَّقُونِ يَٰٓأُو۟لِى ٱلْأَلْبَٰبِ",
+          "ref": "البقرة: 197"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En el idioma, consagrarse significa entrar en el territorio sagrado; en la ley, es la intención de entrar en el rito del hach, de la peregrinación menor o de ambos. Es un pilar sin el cual no son válidos, porque ninguna adoración vale sin intención, y el Profeta dijo que las obras se juzgan por las intenciones. Quien se consagra y luego realiza un acto prohibido a sabiendas y voluntariamente debe cumplir la expiación correspondiente; el que lo hace por olvido, ignorancia o coacción tiene un tratamiento más leve según los sabios, y cada caso se detalla en los libros de jurisprudencia."
+        },
+        {
+          "t": "h2",
+          "x": "Recomendaciones de la consagración"
+        },
+        {
+          "t": "p",
+          "x": "Es recomendable que quien desee consagrarse se lave o haga la ablución, se perfume el cuerpo si puede, vista dos vestidos blancos limpios, se corte las uñas y recorte el bigote y el cabello antes de consagrarse. Luego hace la intención en su corazón, se orienta hacia la alquibla, repite la talbiya y multiplica el recuerdo de Dios y la súplica. La mujer debe vestir ropa recatada que la cubra, sin adorno ni parecido con los hombres, y su atuendo no debe llamar la atención. También es recomendable que deje la ira y la disputa y se vuelva a su Señor con el corazón presente."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! ¡Sed fieles a vuestros compromisos!Os está permitida la [carne de toda] bestia que se alimente de plantas, a excepción de lo que se os menciona [más adelante] pero no se os permite cazar cuando estéis en estado de peregrinación. Ciertamente, Dios ordena según Su voluntad.",
+          "ref": "Corán 5:1"
+        },
+        {
+          "t": "h2",
+          "x": "Actos prohibidos al consagrado"
+        },
+        {
+          "t": "p",
+          "x": "Los actos prohibidos son de dos clases: los propios del hombre, como cubrirse la cabeza y vestir ropa cosida que ciña el cuerpo, como la camisa o los pantalones; y los propios de la mujer, como el velo que cubre el rostro y los guantes. Hay otros comunes a ambos: cortar el pelo o las uñas, usar perfume en el cuerpo o en la ropa, celebrar el matrimonio o comprometerse, la relación conyugal y lo que conduce a ella, cazar o capturar animales terrestres, y el pecado y la disputa durante el hach. Quien realiza alguno de estos actos por olvido o ignorancia no comete pecado."
+        },
+        {
+          "t": "h2",
+          "x": "Resumen de sus normas"
+        },
+        {
+          "t": "p",
+          "x": "El consagrado debe evitar estos actos desde el momento de la consagración hasta que salga de ese estado. Quien comete uno de ellos debe pagar una expiación consistente en ayuno, limosna o sacrificio, según el detalle que exponen los juristas; quien mata una pieza de caza debe cumplir la compensación que menciona el Corán. Le conviene multiplicar las buenas obras, dedicarse al recuerdo de Dios y a la talbiya, y apartarse de todo lo que dañe a la gente. La consagración es una escuela de dominio del alma, la lengua y los miembros: quien la guarda, Dios le guarda su hach; quien la pierde, pierde el fruto del rito."
+        },
+        {
+          "t": "q",
+          "x": "La peregrinación deberá realizarse en los meses señalados. Quien emprenda la peregrinación en esos [meses] deberá abstenerse, mientras dure la peregrinación, del lenguaje obsceno, de toda conducta reprobable y de disputar; y todo el bien que hagáis, Dios lo conoce.Y llevad provisiones --aunque, ciertamente, la mejor de las provisiones es la consciencia de Dios: ¡manteneos, pues, conscientes de Mí, Oh vosotros dotados de perspicacia!",
+          "ref": "Corán 2:197"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الإحرام نية الدخول في الحج أو العمرة، وهو ركن لا يصح النسك إلا به. له آداب كالاغتسال ولبس الثوب الأبيض، ومحظورات يجب تركها كتغطية الرأس للرجل ولبس النقاب للمرأة والطيب والصيد."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La consagración es la intención de entrar en el hach o en la peregrinación menor, y es un pilar del rito. Tiene recomendaciones, como lavarse y vestir ropa blanca, y prohibiciones que el consagrado debe respetar, como cubrirse la cabeza el hombre, el velo la mujer, el perfume y la caza."
+        }
+      ]
+    }
+  }
+}

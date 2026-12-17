@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0088",
+  "windowId": "pillars",
+  "number": 88,
+  "status": "published",
+  "titles": {
+    "ar": "صيام الأشهر والأيام الفاضلة: شوال والست وعرفة وعاشوراء",
+    "es": "Ayunos de meses y días virtuosos: shawwal, los seis, Arafa y Ashura"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "لصيام التطوع أيام وشهور فاضلة كشعبان، وست شوال، ويوم عرفة، ويوم عاشوراء، ولكل منها فضل مذكور ومشروعية معروفة، ويختار المسلم منها ما يطيق."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los ayunos voluntarios tienen meses y días virtuosos como shaban, los seis de shawwal, el día de Arafa y el día de Ashura; cada uno tiene virtud conocida y legislación conocida, y el musulmán elige de ellos lo que puede."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "شعبان شهر رمضان في قراءة ابن عباس وغيره، وهو شهر يُنسى فيه الناس من رمضان، فكان النبي ﷺ يصوم شعبان أكثر مما يصوم من غيره، وقالت عائشة: ما زاد النبي ﷺ على الصلاة في شعبان، وكان يصومه حتى يقولون: لا يفتر. قال ﷺ: إذا انقضى شعبان فاعتمدوا على صيام رمضان. فالمسلم يعتني بصيام شعبان تهيئاً لرمضان، ويهيئ نفسه لدخول الشهر الفضيل، ويسأل الله القبول."
+        },
+        {
+          "t": "h2",
+          "x": "الست من شوال"
+        },
+        {
+          "t": "p",
+          "x": "ست شوال هي ستة أيام من شوال تُصام بعد الفطر، وهي سنة مؤكدة عند الجمهور، قال ﷺ: من صام رمضان ثم أتبعه ستاً من شوال كان كمن صام الدهر. ولا يُشترط فيها التتابع، فمن صامها متفرقة أجزأه، وليست من شعبان وإن صادفت معه. ويُسن فيها الإكثار من القرآن والذكر، فالمسلم يجتهد فيها ويجد فضلاً وثواباً وقرباً من الله، ويسأل الله القبول."
+        },
+        {
+          "t": "q",
+          "x": "أَيَّامًۭا مَّعْدُودَٰتٍۢ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌۭ طَعَامُ مِسْكِينٍۢ ۖ فَمَن تَطَوَّعَ خَيْرًۭا فَهُوَ خَيْرٌۭ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌۭ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 184"
+        },
+        {
+          "t": "h2",
+          "x": "يوم عرفة"
+        },
+        {
+          "t": "p",
+          "x": "يوم عرفة هو اليوم التاسع من ذي الحجة، وهو صوم مسنون عند جمهور الفقهاء، قال ﷺ: صيام يوم عرفة كفارة لسنتين. ويستحب للمسافر والقادر، ويُكمل عشراً إذا خاف على نفسه. ويُسن للصائم أن يكثر من الاستغفار والدعاء، قال تعالى: اذكر الله عند المشعر الحرام. فالمسلم يصلي ويدعو ويكثر من الاستغفار، ويجد فضلاً وثواباً وقرباً من الله، ويسأل الله القبول."
+        },
+        {
+          "t": "q",
+          "x": "لَيْسَ عَلَيْكُمْ جُنَاحٌ أَن تَبْتَغُوا۟ فَضْلًۭا مِّن رَّبِّكُمْ ۚ فَإِذَآ أَفَضْتُم مِّنْ عَرَفَٰتٍۢ فَٱذْكُرُوا۟ ٱللَّهَ عِندَ ٱلْمَشْعَرِ ٱلْحَرَامِ ۖ وَٱذْكُرُوهُ كَمَا هَدَىٰكُمْ وَإِن كُنتُم مِّن قَبْلِهِۦ لَمِنَ ٱلضَّآلِّينَ",
+          "ref": "البقرة: 198"
+        },
+        {
+          "t": "h2",
+          "x": "يوم عاشوراء"
+        },
+        {
+          "t": "p",
+          "x": "يوم عاشوراء هو اليوم العاشر من محرم، وهو صوم مسنون عند الجمهور، وصيام التاسع عند من يرى التبين، قال ﷺ: صيام يوم عاشوراء أطهر يوم تحت الشمس من ذنوب السنة التي قبله. وصيام التاسع عند من يرى التبين من السنة. ويُسن فيه الصيام والذكر والدعاء، فيجد المسلم فضلاً وثواباً وقرباً من الله، ويسأل الله القبول."
+        },
+        {
+          "t": "q",
+          "x": "أَيَّامًۭا مَّعْدُودَٰتٍۢ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌۭ طَعَامُ مِسْكِينٍۢ ۖ فَمَن تَطَوَّعَ خَيْرًۭا فَهُوَ خَيْرٌۭ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌۭ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 184"
+        },
+        {
+          "t": "p",
+          "x": "ومن فضائل هذه الصيام أنها تكفر الذنوب وتقرب إلى الله، وتهيئ النفس للفرائض، وتعوّد المسلم على الطاعة في غير وقته. فالمسلم يواظب على صيام شعبان والست من شوال ويوم عرفة وعاشوراء ما استطاع، ويجتهد في التتابع إذا أطاق، ويسأل الله القبول. ولا يُشرع صيام التطوع في أيام التشريق لغير الحائج، ويُسن صيام الشهر الحرام وشعبان، فيجد فيها فضلاً وثواباً وقرباً من الله."
+        },
+        {
+          "t": "q",
+          "x": "أَيَّامًۭا مَّعْدُودَٰتٍۢ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌۭ طَعَامُ مِسْكِينٍۢ ۖ فَمَن تَطَوَّعَ خَيْرًۭا فَهُوَ خَيْرٌۭ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌۭ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 184"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Shaban es Ramadán en la lectura de Ibn Abbas y otros; es un mes en que la gente se olvida de Ramadán, así que el Profeta ﷺ ayunaba shaban más que otros meses. Dijo Aisha: el Profeta ﷺ no aumentaba la oración en shaban, y lo ayunaba hasta que decían: no rompe. Dijo ﷺ: cuando termine shaban, ayunad Ramadán. El musulmán cuida el ayuno de shaban preparándose para Ramadán, prepara su alma para el mes virtuoso y pide a Alá la aceptación."
+        },
+        {
+          "t": "h2",
+          "x": "Los seis de shawwal"
+        },
+        {
+          "t": "p",
+          "x": "Los seis de shawwal son seis días de shawwal que se ayunan tras el ayuno de Ramadán; es tradición confirmada según la mayoría. Dijo ﷺ: quien ayuna Ramadán y luego lo sigue con seis días de shawwal es como ayunar para siempre. No se exige continuidad: quien los ayuna dispersos se le acepta, y no son de shaban aunque coincidan con él. Es recomendable multiplicar el Corán y el recuerdo en ellos; el musulmán se esfuerza y encuentra virtud, recompensa y cercanía a Alá y pide a Alá la aceptación."
+        },
+        {
+          "t": "q",
+          "x": "[habréis de ayunar] durante un número determinado de días. Pero, si alguno de vosotros está enfermo o de viaje, [ayunará igual] número de otros días; y [en tales casos] aquellos que se lo puedan permitir, que alimenten a un pobre como rescate. Y quien hace un bien mayor del que debe a sí mismo se lo hace; porque ayunar es bueno para vosotros --si supierais.",
+          "ref": "Corán 2:184"
+        },
+        {
+          "t": "h2",
+          "x": "El día de Arafa"
+        },
+        {
+          "t": "p",
+          "x": "El día de Arafa es el nueve de dhu al-hiyya; es ayuno recomendado según la mayoría de los juristas. Dijo ﷺ: el ayuno del día de Arafa expía dos años. Es recomendable para el viajero y quien puede, y quien teme por sí lo completa diez días. Es recomendable que el ayunante multiplique el perdón y la súplica: Dijo Alá: recordad a Alá en el Lugar Sagrado. El musulmán ora, suplica y multiplica el perdón, y encuentra virtud, recompensa y cercanía a Alá y pide a Alá la aceptación."
+        },
+        {
+          "t": "q",
+          "x": "[Sin embargo,] no incurrís en falta si buscáis [durante la peregrinación] el favor de vuestro Sustentador. Y cuando salgáis en multitudes de Arafat, recordad a Dios junto al lugar sagrado, y recordadle como Quien os guió cuando estabais perdidos en vuestro camino; y avanzad con la multitud de gentes que avanzan,",
+          "ref": "Corán 2:198"
+        },
+        {
+          "t": "h2",
+          "x": "El día de Ashura"
+        },
+        {
+          "t": "p",
+          "x": "El día de Ashura es el diez de muharram; es ayuno recomendado según la mayoría, y el día nueve según quien aprecia distinguirlo; dijo ﷺ: el ayuno de Ashura es el día más puro bajo el sol de expiar los pecados del año anterior. El día nueve según quien aprecia distinguirlo. En ellos es recomendable ayunar, recordar y suplicar; el musulmán encuentra virtud, recompensa y cercanía a Alá y pide a Alá la aceptación."
+        },
+        {
+          "t": "q",
+          "x": "[habréis de ayunar] durante un número determinado de días. Pero, si alguno de vosotros está enfermo o de viaje, [ayunará igual] número de otros días; y [en tales casos] aquellos que se lo puedan permitir, que alimenten a un pobre como rescate. Y quien hace un bien mayor del que debe a sí mismo se lo hace; porque ayunar es bueno para vosotros --si supierais.",
+          "ref": "Corán 2:184"
+        },
+        {
+          "t": "p",
+          "x": "Entre las virtudes de estos ayunos está expiar los pecados, acercarse a Alá, preparar el alma para las obligaciones y acostumbrar al musulmán a la obediencia en su tiempo. El musulmán persevera en el ayuno de shaban, los seis de shawwal, Arafa y Ashura cuanto puede, se esfuerza en la continuidad si puede y pide a Alá la aceptación. No se legisla el ayuno voluntario en los días del Tashriq para quien no está en el Hayy, y es recomendable en los meses sagrados y en shaban, y encuentra en ellos virtud, recompensa y cercanía a Alá."
+        },
+        {
+          "t": "q",
+          "x": "[habréis de ayunar] durante un número determinado de días. Pero, si alguno de vosotros está enfermo o de viaje, [ayunará igual] número de otros días; y [en tales casos] aquellos que se lo puedan permitir, que alimenten a un pobre como rescate. Y quien hace un bien mayor del que debe a sí mismo se lo hace; porque ayunar es bueno para vosotros --si supierais.",
+          "ref": "Corán 2:184"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "شعبان وست شوال وعرفة وعاشوراء من أيام وشهور الصيام الفاضل، لكل منها فضل ومشروعية معروفة، ويختار المسلم منها ما يطيق ويكثر من القرآن والذكر، ويسأل الله القبول."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Shaban, los seis de shawwal, Arafa y Ashura son de los meses y días virtuosos del ayuno; cada uno tiene virtud y legislación conocida; el musulmán elige lo que puede, multiplica Corán y recuerdo y pide a Alá la aceptación."
+        }
+      ]
+    }
+  }
+}

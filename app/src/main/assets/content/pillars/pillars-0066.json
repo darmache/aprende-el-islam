@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "pillars-0066",
+  "windowId": "pillars",
+  "number": 66,
+  "status": "published",
+  "titles": {
+    "ar": "زكاة العقار والأثاث والأموال غير النامية",
+    "es": "Zakat de inmuebles, muebles y bienes no productivos"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الأموال التي لا تنمو بنفسها كالعقار والأثاث والمركبات لا تجب فيها الزكاة إلا إذا كانت للتجارة، أما إذا كانت للاستعمال أو للإيجار ففيها تفصيل عند الفقهاء، وعلى المسلم أن يعرف حكم ماله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los bienes que no crecen por sí mismos, como inmuebles, muebles y vehículos, no tienen zakat salvo si son para comercio; si son para uso o alquiler hay detalle entre los juristas, y el musulmán debe conocer la norma de su dinero."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الأصل في الأموال التي لا تنمو بنفسها كالعقار والأثاث والمركبات والأجهزة أنه لا زكاة فيها إذا كانت للاستعمال الشخصي أو المهني، لأن النبي ﷺ لم يفرض الزكاة في الدور التي يسكنها الناس ولا في دوابهم التي يركبونها. قال ﷺ: ليس على المسلم في عبده ولا فرسه صدقة. فمن اشترى بيتاً يسكنه أو سيارة يستعملها أو أثاثاً لمنزله فلا زكاة فيها، ولو كانت أثمانها كثيرة، لأنها خرجت عن كونها مالاً نامياً إلى كونها حاجة مستعملة."
+        },
+        {
+          "t": "h2",
+          "x": "العقار المعد للتجارة"
+        },
+        {
+          "t": "p",
+          "x": "إذا كان العقار أو الأثاث أو المركبة معدة للبيع والشراء للتجارة، فإنها تدخل في عروض التجارة وتُزكى زكاة التجارة، وتقوَّم بقيمتها السوقية يوم تمام الحول، وتُخرج زكاتها ربع العشر. أما إذا كان العقار معدا للإيجار، فيُزكى ما حصل من أجرته إذا بلغ النصاب وحال الحول عليه، عند من يرى ذلك، ولا يُزكى أصل العقار لأنه لم يُعد للتجارة. ومن اشترى أرضاً يريد بيعها بعد ارتفاع سعرها فتجب فيها الزكاة عند من يرى ذلك لأنها للتجارة، والأحوط أن يزكيها، ومن نوى بها البناء أو السكن فلا زكاة فيها."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَنفِقُوا۟ مِن طَيِّبَٰتِ مَا كَسَبْتُمْ وَمِمَّآ أَخْرَجْنَا لَكُم مِّنَ ٱلْأَرْضِ ۖ وَلَا تَيَمَّمُوا۟ ٱلْخَبِيثَ مِنْهُ تُنفِقُونَ وَلَسْتُم بِـَٔاخِذِيهِ إِلَّآ أَن تُغْمِضُوا۟ فِيهِ ۚ وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ غَنِىٌّ حَمِيدٌ",
+          "ref": "البقرة: 267"
+        },
+        {
+          "t": "h2",
+          "x": "الأسهم العقارية والشركات"
+        },
+        {
+          "t": "p",
+          "x": "الشركات التي تملك عقارات وأصولاً ثابتة: إذا كان المساهم يملك أسهماً للتجارة زكاها بقيمتها السوقية، وإذا كان يملكها للاستفادة من الأرباح فالأحوط أن يزكي ما يقابل الأصول الزكوية من مال أو عروض أو ذهب وفضة بنسبة ملكه، ولا تجب الزكاة في قيمة العقارات التي تملكها الشركة للاستعمال. قال تعالى: خذ من أموالهم صدقة تطهرهم وتزكي بهم. فالمسلم يسأل أهل العلم عن حكم ماله، ويعمل بما يغلب على ظنه أنه موافق للشرع، ويحتاط في ماله."
+        },
+        {
+          "t": "q",
+          "x": "خُذْ مِنْ أَمْوَٰلِهِمْ صَدَقَةًۭ تُطَهِّرُهُمْ وَتُزَكِّيهِم بِهَا وَصَلِّ عَلَيْهِمْ ۖ إِنَّ صَلَوٰتَكَ سَكَنٌۭ لَّهُمْ ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "التوبة: 103"
+        },
+        {
+          "t": "h2",
+          "x": "أحكام الأموال غير النامية"
+        },
+        {
+          "t": "p",
+          "x": "الأموال غير النامية كالسيارات الخاصة والأجهزة المنزلية والملابس والحلي المستعملة لا زكاة فيها إلا ما كان ذهباً أو فضة فتجب فيه الزكاة إذا بلغ النصاب، ولو كان للاستعمال على خلاف بين الفقهاء، والأحوط إخراجها. أما الآلات الزراعية والمصانع التي تُستعمل في الإنتاج فإنما تُزكى نتائجها وأرباحها لا أصولها، وكذلك السفن والطائرات المعدة للنقل فيُزكى إيرادها. قال تعالى: يا أيها الذين آمنوا أنفقوا من طيبات ما كسبتم ومما أخرجنا لكم من الأرض. فالمسلم يتعلم أحكام ماله، ويخرج زكاته طيبة بها نفسه."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَنفِقُوا۟ مِن طَيِّبَٰتِ مَا كَسَبْتُمْ وَمِمَّآ أَخْرَجْنَا لَكُم مِّنَ ٱلْأَرْضِ ۖ وَلَا تَيَمَّمُوا۟ ٱلْخَبِيثَ مِنْهُ تُنفِقُونَ وَلَسْتُم بِـَٔاخِذِيهِ إِلَّآ أَن تُغْمِضُوا۟ فِيهِ ۚ وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ غَنِىٌّ حَمِيدٌ",
+          "ref": "البقرة: 267"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El origen en los bienes que no crecen por sí mismos —inmuebles, muebles, vehículos y aparatos— es que no tienen zakat si son para uso personal o profesional, porque el Profeta ﷺ no prescribió zakat en las casas en que vive la gente ni en sus monturas. Dijo ﷺ: no hay deber para el musulmán en su esclavo ni en su caballo. Quien compra una casa para habitarla, un coche para usarlo o muebles para su hogar no tiene zakat, aunque sus precios sean altos, porque salieron de ser dinero productivo para ser necesidad en uso."
+        },
+        {
+          "t": "h2",
+          "x": "Inmueble destinado al comercio"
+        },
+        {
+          "t": "p",
+          "x": "Si el inmueble, los muebles o el vehículo están preparados para comprar y vender como comercio, entran en las mercancías comerciales y se les da el zakat comercial: se valoran a precio de mercado el día de completarse el ciclo y se entrega su vigésima parte. Si el inmueble está destinado al alquiler, se da el zakat de lo obtenido de su renta si alcanza el nisab y pasa el ciclo, según quien lo sostiene, y no se da el zakat del inmueble mismo porque no se preparó para comercio. Quien compró un terreno para venderlo cuando suba su precio tiene zakat según quien lo sostiene porque es comercio, y es más precavido darlo; quien lo destinó a construir o habitar no tiene zakat."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Gastad en los demás de las cosas buenas que habéis adquirido y de lo que, para vosotros, hemos hecho brotar de la tierra; y no elijáis para gastar aquellas cosas malas que vosotros no aceptaríais sin apartar la vista con desdén. Y sabed que Dios es autosuficiente, digno de toda alabanza.",
+          "ref": "Corán 2:267"
+        },
+        {
+          "t": "h2",
+          "x": "Acciones inmobiliarias y sociedades"
+        },
+        {
+          "t": "p",
+          "x": "Sociedades que poseen inmuebles y activos fijos: si el accionista posee acciones para comercio, les da el zakat por su valor de mercado; si las posee para aprovechar los beneficios, lo más precavido es dar el zakat de lo que corresponde a los activos zakatables de dinero, mercancías, oro y plata según su proporción de propiedad, y no hay zakat en el valor de los inmuebles que la sociedad posee para uso. Dijo Alá: toma de sus bienes una limosna que los purifica y con ella los purificas. El musulmán pregunta a los sabios por la norma de su dinero, obra según lo que predomina en su opinión como conforme a la ley y es precavido en su dinero."
+        },
+        {
+          "t": "q",
+          "x": "[Así pues, Oh Profeta,] acepta esa [porción] de sus bienes ofrecida por amor a Dios, para que puedas así limpiarles y hacer que crezcan en pureza, y reza por ellos: ciertamente, tu oración será [una fuente de] sosiego para ellos --pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 9:103"
+        },
+        {
+          "t": "h2",
+          "x": "Normas de los bienes no productivos"
+        },
+        {
+          "t": "p",
+          "x": "Los bienes no productivos como coches privados, aparatos del hogar, ropa y joyas usadas no tienen zakat, salvo lo que sea oro o plata, que tiene zakat si alcanza el nisab aunque sea para uso, con discrepancia entre los juristas, y lo más precavido es darlo. Las máquinas agrícolas y fábricas que se emplean en la producción solo se da el zakat de sus frutos y beneficios, no de sus activos; igualmente barcos y aviones destinados al transporte tienen zakat de sus ingresos. Dijo Alá: creyentes, gastad de lo bueno que habéis ganado y de lo que hemos sacado para vosotros de la tierra. El musulmán aprende las normas de su dinero y da su zakat con el alma generosa."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Gastad en los demás de las cosas buenas que habéis adquirido y de lo que, para vosotros, hemos hecho brotar de la tierra; y no elijáis para gastar aquellas cosas malas que vosotros no aceptaríais sin apartar la vista con desdén. Y sabed que Dios es autosuficiente, digno de toda alabanza.",
+          "ref": "Corán 2:267"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الأموال غير النامية كالعقار والأثاث والمركبات لا زكاة فيها للاستعمال، وإن كانت للتجارة فتُزكى زكاة العروض بقيمتها، وإن كانت للإيجار فتُزكى أجرتها، والذهب والفضة تجب فيهما الزكاة ولو للاستعمال على خلاف، وعلى المسلم تعلم أحكام ماله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los bienes no productivos como inmuebles, muebles y vehículos no tienen zakat si son para uso; si son para comercio se les da el zakat de mercancías por su valor; si son de alquiler se da el zakat de su renta; el oro y la plata tienen zakat aunque sean para uso con discrepancia; el musulmán aprende las normas de su dinero."
+        }
+      ]
+    }
+  }
+}
