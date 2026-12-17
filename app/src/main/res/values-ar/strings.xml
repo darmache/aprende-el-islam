@@ -106,10 +106,14 @@
     <string name="settings_developer">المطور: Darmache fatah 🇩🇿</string>
     <string name="settings_contact">تواصل معنا عبر واتساب</string>
     <string name="settings_whatsapp_missing">واتساب غير مثبت على الجهاز</string>
-    <string name="whatsapp_intro">هل لديك سؤال عن التطبيق أو دروسه؟ تواصل معنا مباشرة عبر واتساب وسنجيبك في أقرب وقت.</string>
+    <string name="whatsapp_heading">تواصل معنا – نحن هنا لمساعدتك</string>
+    <string name="whatsapp_body1">هل ترغب في التعرف على الإسلام، أو لديك استفسار حول تعاليمه وأحكامه؟</string>
+    <string name="whatsapp_body2">يسعدنا التواصل معك والإجابة عن أسئلتك، ومرافقتك في رحلتك لتعلّم الإسلام وفهم تعاليمه.</string>
+    <string name="whatsapp_body3">لا تتردد في مراسلتنا عبر واتساب، فغايتنا نشر العلم النافع ومساعدة الجميع بكل محبة واحترام.</string>
     <string name="whatsapp_number_label">رقم الواتساب</string>
     <string name="whatsapp_tap_number">اضغط على الرقم للتواصل معنا</string>
-    <string name="whatsapp_open">تواصل معنا عبر واتساب</string>
+    <string name="whatsapp_open">تواصل معنا مباشرة عبر واتساب</string>
+    <string name="whatsapp_footer">نسأل الله أن ينفعنا وإياكم بالعلم، وأن يهدينا جميعًا إلى الحق.</string>
     <!-- حول التطبيق -->
     <string name="about_intro">تطبيق تعليمي إسلامي يهدف إلى تعريف الناس بالإسلام وتعليم المسلمين والمسلمات أمور دينهم بأسلوب سهل وواضح، وخاصة المسلمين الجدد.</string>
     <string name="about_mission_title">رسالتنا</string>

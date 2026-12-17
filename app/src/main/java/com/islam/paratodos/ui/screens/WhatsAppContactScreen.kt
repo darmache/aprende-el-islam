@@ -139,7 +139,36 @@ fun WhatsAppContactScreen(
         }
 
         Text(
-            text = stringResource(R.string.whatsapp_intro),
+            text = stringResource(R.string.whatsapp_heading),
+            fontSize = 21.sp,
+            lineHeight = 30.sp,
+            fontWeight = FontWeight.Bold,
+            fontFamily = FontFamily.Serif,
+            color = scheme.onBackground,
+            textAlign = TextAlign.Center,
+            modifier = Modifier.fillMaxWidth(),
+        )
+
+        Text(
+            text = stringResource(R.string.whatsapp_body1),
+            fontSize = 16.5.sp,
+            lineHeight = 27.sp,
+            color = scheme.onBackground.copy(alpha = 0.88f),
+            textAlign = TextAlign.Center,
+            modifier = Modifier.fillMaxWidth(),
+        )
+
+        Text(
+            text = stringResource(R.string.whatsapp_body2),
+            fontSize = 16.5.sp,
+            lineHeight = 27.sp,
+            color = scheme.onBackground.copy(alpha = 0.88f),
+            textAlign = TextAlign.Center,
+            modifier = Modifier.fillMaxWidth(),
+        )
+
+        Text(
+            text = stringResource(R.string.whatsapp_body3),
             fontSize = 16.5.sp,
             lineHeight = 27.sp,
             color = scheme.onBackground.copy(alpha = 0.88f),
@@ -204,6 +233,16 @@ fun WhatsAppContactScreen(
                 color = Color.White,
             )
         }
+
+        Text(
+            text = stringResource(R.string.whatsapp_footer),
+            fontSize = 14.sp,
+            lineHeight = 23.sp,
+            fontStyle = androidx.compose.ui.text.font.FontStyle.Italic,
+            color = scheme.onBackground.copy(alpha = 0.75f),
+            textAlign = TextAlign.Center,
+            modifier = Modifier.fillMaxWidth(),
+        )
 
         Spacer(modifier = Modifier.height(16.dp))
     }
