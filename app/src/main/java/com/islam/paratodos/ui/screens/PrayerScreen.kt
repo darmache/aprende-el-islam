@@ -1,9 +1,11 @@
 package com.islam.paratodos.ui.screens
 
 import android.content.Context
+import android.graphics.BitmapFactory
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
 import android.widget.Toast
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -50,7 +52,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
@@ -778,87 +782,7 @@ private fun PrayerDetail(
             )
             Spacer(modifier = Modifier.height(8.dp))
         }
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .clip(RoundedCornerShape(18.dp))
-                .background(PrayerCard)
-                .border(1.dp, PrayerGold.copy(alpha = 0.4f), RoundedCornerShape(18.dp))
-                .padding(14.dp),
-            verticalAlignment = Alignment.Top,
-        ) {
-            Box(
-                modifier = Modifier
-                    .size(34.dp)
-                    .clip(CircleShape)
-                    .background(PrayerGold),
-                contentAlignment = Alignment.Center,
-            ) {
-                Text(
-                    text = (stepIndex + 1).toString(),
-                    fontSize = 14.sp,
-                    fontWeight = FontWeight.Bold,
-                    color = Color(0xFF1A1405),
-                )
-            }
-            Spacer(modifier = Modifier.width(12.dp))
-            Column(modifier = Modifier.weight(1f)) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(
-                        text = if (langAr) step.titleAr else step.titleEs,
-                        fontSize = 16.5.sp,
-                        fontWeight = FontWeight.Bold,
-                        color = PrayerCream,
-                        modifier = Modifier.weight(1f),
-                    )
-                    Box(
-                        modifier = Modifier
-                            .clip(RoundedCornerShape(percent = 50))
-                            .background(PrayerGold.copy(alpha = 0.16f))
-                            .border(1.dp, PrayerGold.copy(alpha = 0.7f), RoundedCornerShape(percent = 50))
-                            .padding(horizontal = 9.dp, vertical = 3.dp),
-                    ) {
-                        Text(
-                            text = if (langAr) step.positionAr else step.positionEs,
-                            fontSize = 11.5.sp,
-                            fontWeight = FontWeight.Bold,
-                            color = PrayerGold,
-                        )
-                    }
-                }
-                Text(
-                    text = if (langAr) step.titleEs else step.titleAr,
-                    fontSize = 12.5.sp,
-                    color = PrayerGold.copy(alpha = 0.85f),
-                )
-                Spacer(modifier = Modifier.height(6.dp))
-                Text(
-                    text = stepInstruction(step.kind, step.rakah, langAr),
-                    fontSize = 15.sp,
-                    lineHeight = 24.sp,
-                    color = PrayerCream.copy(alpha = 0.92f),
-                    textAlign = if (langAr) TextAlign.End else TextAlign.Start,
-                    modifier = Modifier.fillMaxWidth(),
-                )
-                val recitation = stepRecitation(step.kind, step.rakah)
-                if (recitation.isNotBlank()) {
-                    Spacer(modifier = Modifier.height(8.dp))
-                    Text(
-                        text = recitation,
-                        fontSize = 15.sp,
-                        lineHeight = 26.sp,
-                        fontFamily = FontFamily.Serif,
-                        color = PrayerGold,
-                        textAlign = TextAlign.End,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .clip(RoundedCornerShape(12.dp))
-                            .background(PrayerGold.copy(alpha = 0.1f))
-                            .padding(horizontal = 12.dp, vertical = 8.dp),
-                    )
-                }
-            }
-        }
+        PrayerStepRow(step = step, stepNumber = stepIndex + 1, langAr = langAr)
         Spacer(modifier = Modifier.height(10.dp))
     }
 
@@ -950,6 +874,116 @@ private fun PrayerDetail(
             textAlign = TextAlign.Center,
         )
     }
+}
+
+@Composable
+private fun PrayerStepRow(
+    step: PrayerStep,
+    stepNumber: Int,
+    langAr: Boolean,
+) {
+    val context = LocalContext.current
+    val bitmap = remember(step.image) {
+        try {
+            context.assets.open(step.image).use { BitmapFactory.decodeStream(it) }
+        } catch (_: Exception) {
+            null
+        }
+    }
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(18.dp))
+                .background(PrayerCard)
+                .border(1.dp, PrayerGold.copy(alpha = 0.4f), RoundedCornerShape(18.dp))
+                .padding(14.dp),
+            verticalAlignment = Alignment.Top,
+        ) {
+            if (bitmap != null) {
+                Image(
+                    bitmap = bitmap.asImageBitmap(),
+                    contentDescription = if (langAr) step.titleAr else step.titleEs,
+                    modifier = Modifier
+                        .width(78.dp)
+                        .height(104.dp)
+                        .clip(RoundedCornerShape(14.dp)),
+                    contentScale = ContentScale.Crop,
+                )
+                Spacer(modifier = Modifier.width(12.dp))
+            }
+            Box(
+                modifier = Modifier
+                    .size(34.dp)
+                    .clip(CircleShape)
+                    .background(PrayerGold),
+                contentAlignment = Alignment.Center,
+            ) {
+                Text(
+                    text = stepNumber.toString(),
+                    fontSize = 14.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = Color(0xFF1A1405),
+                )
+            }
+            Spacer(modifier = Modifier.width(12.dp))
+            Column(modifier = Modifier.weight(1f)) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        text = if (langAr) step.titleAr else step.titleEs,
+                        fontSize = 16.5.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = PrayerCream,
+                        modifier = Modifier.weight(1f),
+                    )
+                    Box(
+                        modifier = Modifier
+                            .clip(RoundedCornerShape(percent = 50))
+                            .background(PrayerGold.copy(alpha = 0.16f))
+                            .border(1.dp, PrayerGold.copy(alpha = 0.7f), RoundedCornerShape(percent = 50))
+                            .padding(horizontal = 9.dp, vertical = 3.dp),
+                    ) {
+                        Text(
+                            text = if (langAr) step.positionAr else step.positionEs,
+                            fontSize = 11.5.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = PrayerGold,
+                        )
+                    }
+                }
+                Text(
+                    text = if (langAr) step.titleEs else step.titleAr,
+                    fontSize = 12.5.sp,
+                    color = PrayerGold.copy(alpha = 0.85f),
+                )
+                Spacer(modifier = Modifier.height(6.dp))
+                Text(
+                    text = stepInstruction(step.kind, step.rakah, langAr),
+                    fontSize = 15.sp,
+                    lineHeight = 24.sp,
+                    color = PrayerCream.copy(alpha = 0.92f),
+                    textAlign = if (langAr) TextAlign.End else TextAlign.Start,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                val recitation = stepRecitation(step.kind, step.rakah)
+                if (recitation.isNotBlank()) {
+                    Spacer(modifier = Modifier.height(8.dp))
+                    Text(
+                        text = recitation,
+                        fontSize = 15.sp,
+                        lineHeight = 26.sp,
+                        fontFamily = FontFamily.Serif,
+                        color = PrayerGold,
+                        textAlign = TextAlign.End,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clip(RoundedCornerShape(12.dp))
+                            .background(PrayerGold.copy(alpha = 0.1f))
+                            .padding(horizontal = 12.dp, vertical = 8.dp),
+                    )
+                }
+            }
+        }
+
 }
 
 @Composable

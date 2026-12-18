@@ -5,6 +5,7 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
+import java.io.File
 
 /**
  * Comprueba la ventana «Aprende la oración»: las cinco oraciones con
@@ -72,6 +73,30 @@ class PrayerContentTest {
             val spanishText = prayer.nameEs + prayer.timeEs + prayer.descriptionEs +
                 prayer.noteEs + prayer.units.joinToString { it.labelEs }
             assertFalse(arabicScript.containsMatchIn(spanishText))
+        }
+    }
+
+    @Test
+    fun `cada paso tiene su ilustracion webp local`() {
+        val assets = prayersInfo.flatMap { it.units }
+            .flatMap { it.steps }
+            .map { it.image }
+            .toSet()
+        assertEquals(11, assets.size)
+        assets.forEach { asset ->
+            assertTrue(asset.startsWith("prayer/pos"))
+            val file = File("src/main/assets/$asset")
+            assertTrue("falta $asset", file.isFile)
+            val bytes = file.readBytes()
+            assertTrue(bytes.size > 4000)
+            assertEquals('R'.code.toByte(), bytes[0])
+            assertEquals('W'.code.toByte(), bytes[8])
+        }
+        // Ningun paso queda sin imagen.
+        prayersInfo.forEach { prayer ->
+            prayer.units.forEach { unit ->
+                assertTrue(unit.steps.all { it.image.isNotBlank() })
+            }
         }
     }
 
