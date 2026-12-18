@@ -1,7 +1,13 @@
 package com.islam.paratodos.ui.screens
 
+import android.content.ContentValues
 import android.content.Context
+import android.graphics.Bitmap
 import android.graphics.BitmapFactory
+import android.media.MediaPlayer
+import android.os.Build
+import android.os.Environment
+import android.provider.MediaStore
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
 import android.widget.Toast
@@ -31,6 +37,8 @@ import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.automirrored.rounded.KeyboardArrowLeft
 import androidx.compose.material.icons.automirrored.rounded.KeyboardArrowRight
 import androidx.compose.material.icons.rounded.Bedtime
+import androidx.compose.material.icons.rounded.ContentCopy
+import androidx.compose.material.icons.rounded.Download
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.LightMode
 import androidx.compose.material.icons.rounded.NightsStay
@@ -43,6 +51,7 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -55,15 +64,18 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalClipboardManager
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.islam.paratodos.R
 import com.islam.paratodos.ui.lessons.LessonLang
+import java.io.File
 import java.util.Locale
 
 /** Azul noche y dorado: paleta propia de la ventana de la oración. */
@@ -522,6 +534,9 @@ private fun PrayerDetail(
         )
     }
     val unit = prayer.units.firstOrNull { it.id == unitId } ?: prayer.units.first()
+    var mediaPlayer by remember { mutableStateOf<MediaPlayer?>(null) }
+    var playingKey by remember { mutableStateOf<String?>(null) }
+    var playingAyah by remember { mutableStateOf(-1) }
 
     // Voz para escuchar el detalle de la oración seleccionada.
     var speaking by remember { mutableStateOf(false) }
@@ -533,15 +548,17 @@ private fun PrayerDetail(
         }
         created?.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
             override fun onStart(utteranceId: String?) { speaking = true }
-            override fun onDone(utteranceId: String?) { speaking = false }
+            override fun onDone(utteranceId: String?) { speaking = false; playingKey = null }
             @Deprecated("Compatibilidad antigua")
-            override fun onError(utteranceId: String?) { speaking = false }
+            override fun onError(utteranceId: String?) { speaking = false; playingKey = null }
         })
         onDispose {
             created?.stop()
             created?.shutdown()
             ttsState.value = null
             speaking = false
+            mediaPlayer?.release()
+            mediaPlayer = null
         }
     }
 
@@ -578,6 +595,105 @@ private fun PrayerDetail(
             if (prayer.note(langAr).isNotBlank()) append(prayer.note(langAr))
         }
         engine.speak(text, TextToSpeech.QUEUE_FLUSH, null, "prayer-${prayer.slug}-$unitId")
+    }
+
+
+    fun assetCacheFile(asset: String): File {
+        val file = File(context.cacheDir, asset.substringAfterLast('/'))
+        if (!file.exists()) {
+            context.assets.open(asset).use { input ->
+                file.outputStream().use { out -> input.copyTo(out) }
+            }
+        }
+        return file
+    }
+
+    fun stopAudio() {
+        try { mediaPlayer?.stop() } catch (_: Exception) {}
+        mediaPlayer?.release()
+        mediaPlayer = null
+        playingKey = null
+        playingAyah = -1
+        ttsState.value?.stop()
+        speaking = false
+    }
+
+    fun playQueue(assets: List<String>, key: String, ayahStart: Int = -1) {
+        if (playingKey == key) {
+            stopAudio()
+            return
+        }
+        stopAudio()
+        if (assets.isEmpty()) return
+        playingKey = key
+        fun playAt(position: Int) {
+            if (position >= assets.size) {
+                stopAudio()
+                return
+            }
+            try {
+                val player = MediaPlayer()
+                player.setDataSource(assetCacheFile(assets[position]).absolutePath)
+                player.setOnCompletionListener {
+                    player.release()
+                    if (mediaPlayer == player) mediaPlayer = null
+                    playAt(position + 1)
+                }
+                player.setOnErrorListener { _, _, _ -> stopAudio(); true }
+                player.prepare()
+                player.start()
+                mediaPlayer = player
+                playingKey = key
+                if (ayahStart >= 0) playingAyah = ayahStart + position
+            } catch (_: Exception) {
+                stopAudio()
+            }
+        }
+        playAt(0)
+    }
+
+    fun stepAudioAssets(step: PrayerStep): List<String> = when (step.kind) {
+        "qiyam" -> if (step.rakah <= 1) {
+            listOf("prayer/audio/fatiha_full.mp3", "prayer/audio/ikhlas.mp3")
+        } else {
+            listOf("prayer/audio/fatiha_full.mp3")
+        }
+        "tashahhud2" -> listOf("prayer/audio/closing.mp3")
+        else -> emptyList()
+    }
+
+    fun onPlayStep(step: PrayerStep, stepNumber: Int) {
+        val key = "step-$stepNumber"
+        if (playingKey == key) {
+            stopAudio()
+            return
+        }
+        val assets = stepAudioAssets(step)
+        if (assets.isNotEmpty()) {
+            playQueue(assets, key)
+            return
+        }
+        stopAudio()
+        val engine = ttsState.value
+        if (engine == null) {
+            Toast.makeText(context, context.getString(R.string.prayer_voice_preparing), Toast.LENGTH_SHORT).show()
+            return
+        }
+        if (engine.setLanguage(Locale("ar")) == TextToSpeech.LANG_NOT_SUPPORTED) {
+            Toast.makeText(context, context.getString(R.string.prayer_voice_unavailable), Toast.LENGTH_LONG).show()
+            return
+        }
+        playingKey = key
+        engine.speak(
+            stepRecitation(step.kind, step.rakah),
+            TextToSpeech.QUEUE_FLUSH,
+            null,
+            "prayer-step-$stepNumber",
+        )
+    }
+
+    androidx.compose.runtime.LaunchedEffect(unit.id, prayer.slug) {
+        stopAudio()
     }
 
     // Ficha principal de la oración.
@@ -696,6 +812,20 @@ private fun PrayerDetail(
 
     Spacer(modifier = Modifier.height(16.dp))
 
+    FatihaCard(
+        context = context,
+        playingAyah = playingAyah,
+        isPlaying = playingKey?.startsWith("fatiha-") == true,
+        onPlayAll = {
+            playQueue((1..7).map { "prayer/audio/fatiha$it.mp3" }, "fatiha-all", ayahStart = 0)
+        },
+        onPlayAyah = { index ->
+            playQueue((index + 1..7).map { "prayer/audio/fatiha$it.mp3" }, "fatiha-$index", ayahStart = index)
+        },
+    )
+
+    Spacer(modifier = Modifier.height(16.dp))
+
     // Selector de unidades de esta oración.
     Row(
         modifier = Modifier
@@ -782,7 +912,14 @@ private fun PrayerDetail(
             )
             Spacer(modifier = Modifier.height(8.dp))
         }
-        PrayerStepRow(step = step, stepNumber = stepIndex + 1, langAr = langAr)
+        PrayerStepRow(
+            step = step,
+            stepNumber = stepIndex + 1,
+            langAr = langAr,
+            prayerSlug = prayer.slug,
+            isPlaying = playingKey == "step-${stepIndex + 1}",
+            onPlayRecitation = { s, num -> onPlayStep(s, num) },
+        )
         Spacer(modifier = Modifier.height(10.dp))
     }
 
@@ -881,8 +1018,12 @@ private fun PrayerStepRow(
     step: PrayerStep,
     stepNumber: Int,
     langAr: Boolean,
+    prayerSlug: String,
+    isPlaying: Boolean,
+    onPlayRecitation: (PrayerStep, Int) -> Unit,
 ) {
     val context = LocalContext.current
+    val clipboard = LocalClipboardManager.current
     val bitmap = remember(step.image) {
         try {
             context.assets.open(step.image).use { BitmapFactory.decodeStream(it) }
@@ -890,100 +1031,368 @@ private fun PrayerStepRow(
             null
         }
     }
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .clip(RoundedCornerShape(18.dp))
-                .background(PrayerCard)
-                .border(1.dp, PrayerGold.copy(alpha = 0.4f), RoundedCornerShape(18.dp))
-                .padding(14.dp),
-            verticalAlignment = Alignment.Top,
-        ) {
-            if (bitmap != null) {
+    val instruction = stepInstruction(step.kind, step.rakah, langAr)
+    val recitation = stepRecitation(step.kind, step.rakah)
+
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(18.dp))
+            .background(PrayerCard)
+            .border(1.dp, PrayerGold.copy(alpha = 0.4f), RoundedCornerShape(18.dp)),
+    ) {
+        if (bitmap != null) {
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(Color.White),
+            ) {
                 Image(
                     bitmap = bitmap.asImageBitmap(),
                     contentDescription = if (langAr) step.titleAr else step.titleEs,
                     modifier = Modifier
-                        .width(78.dp)
-                        .height(104.dp)
-                        .clip(RoundedCornerShape(14.dp)),
-                    contentScale = ContentScale.Crop,
+                        .fillMaxWidth()
+                        .height(240.dp),
+                    contentScale = ContentScale.Fit,
                 )
-                Spacer(modifier = Modifier.width(12.dp))
             }
-            Box(
+        }
+        Column(modifier = Modifier.padding(14.dp)) {
+            Row(verticalAlignment = Alignment.Top) {
+                Box(
+                    modifier = Modifier
+                        .size(34.dp)
+                        .clip(CircleShape)
+                        .background(PrayerGold),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Text(
+                        text = stepNumber.toString(),
+                        fontSize = 14.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = Color(0xFF1A1405),
+                    )
+                }
+                Spacer(modifier = Modifier.width(12.dp))
+                Column(modifier = Modifier.weight(1f)) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(
+                            text = if (langAr) step.titleAr else step.titleEs,
+                            fontSize = 16.5.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = PrayerCream,
+                            modifier = Modifier.weight(1f),
+                        )
+                        Box(
+                            modifier = Modifier
+                                .clip(RoundedCornerShape(percent = 50))
+                                .background(PrayerGold.copy(alpha = 0.16f))
+                                .border(1.dp, PrayerGold.copy(alpha = 0.7f), RoundedCornerShape(percent = 50))
+                                .padding(horizontal = 9.dp, vertical = 3.dp),
+                        ) {
+                            Text(
+                                text = if (langAr) step.positionAr else step.positionEs,
+                                fontSize = 11.5.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = PrayerGold,
+                            )
+                        }
+                    }
+                    Text(
+                        text = if (langAr) step.titleEs else step.titleAr,
+                        fontSize = 12.5.sp,
+                        color = PrayerGold.copy(alpha = 0.85f),
+                    )
+                    Spacer(modifier = Modifier.height(6.dp))
+                    Text(
+                        text = instruction,
+                        fontSize = 15.sp,
+                        lineHeight = 24.sp,
+                        color = PrayerCream.copy(alpha = 0.92f),
+                        textAlign = if (langAr) TextAlign.End else TextAlign.Start,
+                        modifier = Modifier.fillMaxWidth(),
+                    )
+                    if (recitation.isNotBlank()) {
+                        Spacer(modifier = Modifier.height(8.dp))
+                        Text(
+                            text = recitation,
+                            fontSize = 15.sp,
+                            lineHeight = 26.sp,
+                            fontFamily = FontFamily.Serif,
+                            color = PrayerGold,
+                            textAlign = TextAlign.End,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clip(RoundedCornerShape(12.dp))
+                                .background(PrayerGold.copy(alpha = 0.1f))
+                                .padding(horizontal = 12.dp, vertical = 8.dp),
+                        )
+                    }
+                    Spacer(modifier = Modifier.height(10.dp))
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Row(
+                            modifier = Modifier
+                                .clip(RoundedCornerShape(percent = 50))
+                                .background(PrayerGold)
+                                .clickable { onPlayRecitation(step, stepNumber) }
+                                .padding(horizontal = 12.dp, vertical = 8.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            Icon(
+                                imageVector = if (isPlaying) Icons.Rounded.Stop else Icons.Rounded.PlayArrow,
+                                contentDescription = stringResource(
+                                    if (isPlaying) R.string.prayer_stop else R.string.prayer_hear,
+                                ),
+                                tint = Color(0xFF1A1405),
+                                modifier = Modifier.size(18.dp),
+                            )
+                            Spacer(modifier = Modifier.width(5.dp))
+                            Text(
+                                text = stringResource(
+                                    if (isPlaying) R.string.prayer_stop else R.string.prayer_hear,
+                                ),
+                                fontSize = 12.5.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = Color(0xFF1A1405),
+                            )
+                        }
+                        Row(
+                            modifier = Modifier
+                                .clip(RoundedCornerShape(percent = 50))
+                                .border(1.dp, PrayerGold.copy(alpha = 0.7f), RoundedCornerShape(percent = 50))
+                                .clickable {
+                                    val text = buildString {
+                                        append(if (langAr) step.titleAr else step.titleEs)
+                                        append("\n")
+                                        append(instruction)
+                                        if (recitation.isNotBlank()) {
+                                            append("\n")
+                                            append(recitation)
+                                        }
+                                    }
+                                    clipboard.setText(AnnotatedString(text))
+                                    Toast.makeText(
+                                        context,
+                                        context.getString(R.string.prayer_copied),
+                                        Toast.LENGTH_SHORT,
+                                    ).show()
+                                }
+                                .padding(horizontal = 12.dp, vertical = 8.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.ContentCopy,
+                                contentDescription = stringResource(R.string.prayer_copy_short),
+                                tint = PrayerGold,
+                                modifier = Modifier.size(17.dp),
+                            )
+                            Spacer(modifier = Modifier.width(5.dp))
+                            Text(
+                                text = stringResource(R.string.prayer_copy_short),
+                                fontSize = 12.5.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = PrayerCream,
+                            )
+                        }
+                        Row(
+                            modifier = Modifier
+                                .clip(RoundedCornerShape(percent = 50))
+                                .border(1.dp, PrayerGold.copy(alpha = 0.7f), RoundedCornerShape(percent = 50))
+                                .clickable {
+                                    val current = bitmap
+                                    val saved = current != null && saveBitmapToGallery(
+                                        context,
+                                        current,
+                                        "salah-$prayerSlug-step$stepNumber.png",
+                                    )
+                                    Toast.makeText(
+                                        context,
+                                        context.getString(
+                                            if (saved) R.string.prayer_image_saved else R.string.prayer_image_save_failed,
+                                        ),
+                                        Toast.LENGTH_SHORT,
+                                    ).show()
+                                }
+                                .padding(horizontal = 12.dp, vertical = 8.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.Download,
+                                contentDescription = stringResource(R.string.prayer_save_short),
+                                tint = PrayerGold,
+                                modifier = Modifier.size(17.dp),
+                            )
+                            Spacer(modifier = Modifier.width(5.dp))
+                            Text(
+                                text = stringResource(R.string.prayer_save_short),
+                                fontSize = 12.5.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = PrayerCream,
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+/** Guarda la ilustración del paso en la galería del dispositivo (sin conexión). */
+private fun saveBitmapToGallery(context: Context, bitmap: Bitmap, name: String): Boolean {
+    return try {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+            val values = ContentValues().apply {
+                put(MediaStore.Images.Media.DISPLAY_NAME, name)
+                put(MediaStore.Images.Media.MIME_TYPE, "image/png")
+                put(
+                    MediaStore.Images.Media.RELATIVE_PATH,
+                    Environment.DIRECTORY_PICTURES + "/IslamParaTodos",
+                )
+            }
+            val uri = context.contentResolver.insert(
+                MediaStore.Images.Media.EXTERNAL_CONTENT_URI,
+                values,
+            ) ?: return false
+            context.contentResolver.openOutputStream(uri)?.use { out ->
+                bitmap.compress(Bitmap.CompressFormat.PNG, 100, out)
+            } ?: return false
+            true
+        } else {
+            val dir = context.getExternalFilesDir(Environment.DIRECTORY_PICTURES) ?: return false
+            dir.mkdirs()
+            File(dir, name).outputStream().use { out ->
+                bitmap.compress(Bitmap.CompressFormat.PNG, 100, out)
+            }
+        }
+    } catch (_: Exception) {
+        false
+    }
+}
+
+/**
+ * Tarjeta de la sura Al-Fatiha: texto árabe, pronunciación en
+ * transliteración y traducción al español, con recitación real
+ * versículo a versículo (voz de Mishary Rashid Alafasy).
+ */
+@Composable
+private fun FatihaCard(
+    context: Context,
+    playingAyah: Int,
+    isPlaying: Boolean,
+    onPlayAll: () -> Unit,
+    onPlayAyah: (Int) -> Unit,
+) {
+    var ayahs by remember { mutableStateOf<List<QuranAyah>>(emptyList()) }
+    LaunchedEffect(Unit) {
+        try {
+            ayahs = QuranRepository.load(context.applicationContext)
+                .firstOrNull { it.n == 1 }?.ayahs.orEmpty()
+        } catch (_: Exception) {
+            ayahs = emptyList()
+        }
+    }
+
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(22.dp))
+            .background(PrayerCard)
+            .border(1.dp, PrayerGold, RoundedCornerShape(22.dp))
+            .padding(16.dp),
+    ) {
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            modifier = Modifier.fillMaxWidth(),
+        ) {
+            Text(
+                text = stringResource(R.string.prayer_fatiha_title),
+                fontSize = 19.sp,
+                fontWeight = FontWeight.Bold,
+                fontFamily = FontFamily.Serif,
+                color = PrayerGold,
+                modifier = Modifier.weight(1f),
+            )
+            Row(
                 modifier = Modifier
-                    .size(34.dp)
-                    .clip(CircleShape)
-                    .background(PrayerGold),
-                contentAlignment = Alignment.Center,
+                    .clip(RoundedCornerShape(percent = 50))
+                    .background(PrayerGold)
+                    .clickable { onPlayAll() }
+                    .padding(horizontal = 12.dp, vertical = 8.dp),
+                verticalAlignment = Alignment.CenterVertically,
             ) {
+                Icon(
+                    imageVector = if (isPlaying) Icons.Rounded.Stop else Icons.Rounded.PlayArrow,
+                    contentDescription = null,
+                    tint = Color(0xFF1A1405),
+                    modifier = Modifier.size(18.dp),
+                )
+                Spacer(modifier = Modifier.width(5.dp))
                 Text(
-                    text = stepNumber.toString(),
-                    fontSize = 14.sp,
+                    text = stringResource(
+                        if (isPlaying) R.string.prayer_stop else R.string.prayer_fatiha_play,
+                    ),
+                    fontSize = 12.5.sp,
                     fontWeight = FontWeight.Bold,
                     color = Color(0xFF1A1405),
                 )
             }
-            Spacer(modifier = Modifier.width(12.dp))
-            Column(modifier = Modifier.weight(1f)) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(
-                        text = if (langAr) step.titleAr else step.titleEs,
-                        fontSize = 16.5.sp,
-                        fontWeight = FontWeight.Bold,
-                        color = PrayerCream,
-                        modifier = Modifier.weight(1f),
-                    )
+        }
+        Spacer(modifier = Modifier.height(10.dp))
+        ayahs.forEachIndexed { index, ayah ->
+            val active = index == playingAyah
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(RoundedCornerShape(14.dp))
+                    .background(if (active) PrayerGold.copy(alpha = 0.18f) else Color.Transparent)
+                    .clickable { onPlayAyah(index) }
+                    .padding(horizontal = 10.dp, vertical = 8.dp),
+            ) {
+                Row(verticalAlignment = Alignment.Top) {
                     Box(
                         modifier = Modifier
-                            .clip(RoundedCornerShape(percent = 50))
-                            .background(PrayerGold.copy(alpha = 0.16f))
-                            .border(1.dp, PrayerGold.copy(alpha = 0.7f), RoundedCornerShape(percent = 50))
-                            .padding(horizontal = 9.dp, vertical = 3.dp),
+                            .size(26.dp)
+                            .clip(CircleShape)
+                            .background(if (active) PrayerGold else PrayerGold.copy(alpha = 0.25f)),
+                        contentAlignment = Alignment.Center,
                     ) {
                         Text(
-                            text = if (langAr) step.positionAr else step.positionEs,
-                            fontSize = 11.5.sp,
+                            text = ayah.n.toString(),
+                            fontSize = 12.sp,
                             fontWeight = FontWeight.Bold,
-                            color = PrayerGold,
+                            color = if (active) Color(0xFF1A1405) else PrayerGold,
                         )
                     }
-                }
-                Text(
-                    text = if (langAr) step.titleEs else step.titleAr,
-                    fontSize = 12.5.sp,
-                    color = PrayerGold.copy(alpha = 0.85f),
-                )
-                Spacer(modifier = Modifier.height(6.dp))
-                Text(
-                    text = stepInstruction(step.kind, step.rakah, langAr),
-                    fontSize = 15.sp,
-                    lineHeight = 24.sp,
-                    color = PrayerCream.copy(alpha = 0.92f),
-                    textAlign = if (langAr) TextAlign.End else TextAlign.Start,
-                    modifier = Modifier.fillMaxWidth(),
-                )
-                val recitation = stepRecitation(step.kind, step.rakah)
-                if (recitation.isNotBlank()) {
-                    Spacer(modifier = Modifier.height(8.dp))
+                    Spacer(modifier = Modifier.width(10.dp))
                     Text(
-                        text = recitation,
-                        fontSize = 15.sp,
-                        lineHeight = 26.sp,
+                        text = ayah.ar,
+                        fontSize = 20.sp,
+                        lineHeight = 32.sp,
                         fontFamily = FontFamily.Serif,
-                        color = PrayerGold,
+                        color = PrayerCream,
                         textAlign = TextAlign.End,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .clip(RoundedCornerShape(12.dp))
-                            .background(PrayerGold.copy(alpha = 0.1f))
-                            .padding(horizontal = 12.dp, vertical = 8.dp),
+                        modifier = Modifier.weight(1f),
                     )
                 }
+                Spacer(modifier = Modifier.height(4.dp))
+                Text(
+                    text = ayah.tr,
+                    fontSize = 13.5.sp,
+                    lineHeight = 20.sp,
+                    color = PrayerCream.copy(alpha = 0.88f),
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                Text(
+                    text = ayah.es,
+                    fontSize = 13.5.sp,
+                    lineHeight = 20.sp,
+                    color = PrayerGold.copy(alpha = 0.9f),
+                    modifier = Modifier.fillMaxWidth(),
+                )
             }
+            Spacer(modifier = Modifier.height(4.dp))
         }
-
+    }
 }
 
 @Composable

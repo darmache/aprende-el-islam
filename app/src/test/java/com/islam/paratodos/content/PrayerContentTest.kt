@@ -101,6 +101,32 @@ class PrayerContentTest {
     }
 
     @Test
+    fun `hay audio real de la Fatiha el Ikhlas y la suplica final`() {
+        val expected = listOf(
+            "prayer/audio/fatiha1.mp3",
+            "prayer/audio/fatiha2.mp3",
+            "prayer/audio/fatiha3.mp3",
+            "prayer/audio/fatiha4.mp3",
+            "prayer/audio/fatiha5.mp3",
+            "prayer/audio/fatiha6.mp3",
+            "prayer/audio/fatiha7.mp3",
+            "prayer/audio/fatiha_full.mp3",
+            "prayer/audio/ikhlas.mp3",
+            "prayer/audio/closing.mp3",
+        )
+        expected.forEach { asset ->
+            val file = File("src/main/assets/$asset")
+            assertTrue("falta $asset", file.isFile)
+            val bytes = file.readBytes()
+            assertTrue("$asset demasiado pequeno", bytes.size > 10000)
+            val isId3 = bytes[0] == 'I'.code.toByte() &&
+                bytes[1] == 'D'.code.toByte() && bytes[2] == '3'.code.toByte()
+            val isFrameSync = bytes[0] == 0xFF.toByte() && (bytes[1].toInt() and 0xE0) == 0xE0
+            assertTrue("$asset no es mp3 valido", isId3 || isFrameSync)
+        }
+    }
+
+    @Test
     fun `el witr forma parte de la isha con tres rak'as`() {
         val isha = prayersInfo.last()
         val witr = isha.units.first { it.id == 16 }

@@ -198,4 +198,12 @@
     <string name="prayer_voice_preparing">جارٍ تجهيز الصوت…</string>
     <string name="prayer_voice_unavailable">الصوت غير متوفر على هذا الجهاز</string>
     <string name="prayer_source_note">تفاصيل الخطوات ورسوماتها مستندة إلى IslamicPortal.com، والمحتوى مراجع وفق القرآن الكريم والسنة النبوية الصحيحة</string>
+    <string name="prayer_fatiha_title">سورة الفاتحة</string>
+    <string name="prayer_fatiha_play">استمع إلى السورة كاملة</string>
+    <string name="prayer_hear">استمع</string>
+    <string name="prayer_copy_short">نسخ</string>
+    <string name="prayer_save_short">حفظ الصورة</string>
+    <string name="prayer_copied">تم نسخ نص الخطوة</string>
+    <string name="prayer_image_saved">تم حفظ الصورة في معرضك</string>
+    <string name="prayer_image_save_failed">تعذر حفظ الصورة</string>
 </resources>

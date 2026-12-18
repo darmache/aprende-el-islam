@@ -198,4 +198,12 @@
     <string name="prayer_voice_preparing">Preparando la voz…</string>
     <string name="prayer_voice_unavailable">La voz no está disponible en este dispositivo</string>
     <string name="prayer_source_note">El detalle de los pasos y las ilustraciones se basan en IslamicPortal.com; contenido revisado según el Corán y la Sunnah auténtica</string>
+    <string name="prayer_fatiha_title">Sura Al-Fatiha</string>
+    <string name="prayer_fatiha_play">Escuchar la sura completa</string>
+    <string name="prayer_hear">Escuchar</string>
+    <string name="prayer_copy_short">Copiar</string>
+    <string name="prayer_save_short">Guardar imagen</string>
+    <string name="prayer_copied">Texto del paso copiado</string>
+    <string name="prayer_image_saved">Imagen guardada en tu galería</string>
+    <string name="prayer_image_save_failed">No se pudo guardar la imagen</string>
 </resources>
