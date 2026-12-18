@@ -30,7 +30,7 @@
     <string name="section_quran">El Corán</string>
     <string name="section_prophet">El profeta Muhammad ﷺ</string>
     <string name="section_prophets_stories">Historias de los profetas</string>
-    <string name="section_wudu">La ablución (Wudu)</string>
+    <string name="section_wudu">Aprende el Wudu</string>
 
     <!-- Páginas temporales -->
     <string name="placeholder_message">Esta sección estará disponible muy pronto.</string>
@@ -170,4 +170,16 @@
     <string name="favorites_count">%1$d lecciones guardadas</string>
     <string name="favorites_remove">Quitar de favoritos</string>
     <string name="favorite_lesson_number">Lección %1$d</string>
+
+    <!-- Sección interactiva: Aprende el Wudu -->
+    <string name="wudu_listen">Escuchar la explicación</string>
+    <string name="wudu_stop">Detener la lectura</string>
+    <string name="wudu_previous">Anterior</string>
+    <string name="wudu_next">Siguiente</string>
+    <string name="wudu_step_of">Paso %1$d de %2$d</string>
+    <string name="wudu_guides_title">Aprende más sobre la ablución</string>
+    <string name="wudu_once_note">Recuerda: lavar cada miembro una sola vez cumple la obligación. Repetirlo tres veces es una práctica recomendada (sunnah) para la mayoría de los sabios, no una condición para que la ablución sea válida.</string>
+    <string name="wudu_voice_preparing">Preparando la voz…</string>
+    <string name="wudu_voice_unavailable">La voz no está disponible en este dispositivo</string>
+    <string name="wudu_sources_note">Contenido revisado según el Corán 5:6 y la Sunnah auténtica</string>
 </resources>

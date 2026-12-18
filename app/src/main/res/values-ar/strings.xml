@@ -30,7 +30,7 @@
     <string name="section_quran">القرآن الكريم</string>
     <string name="section_prophet">النبي محمد ﷺ</string>
     <string name="section_prophets_stories">قصص الأنبياء</string>
-    <string name="section_wudu">الوضوء</string>
+    <string name="section_wudu">تعليم الوضوء</string>
 
     <!-- الصفحات المؤقتة -->
     <string name="placeholder_message">هذا القسم سيكون متاحًا قريبًا.</string>
@@ -170,4 +170,16 @@
     <string name="favorites_count">%1$d درسًا محفوظًا</string>
     <string name="favorites_remove">إزالة من المفضلة</string>
     <string name="favorite_lesson_number">الدرس %1$d</string>
+
+    <!-- القسم التفاعلي: تعليم الوضوء -->
+    <string name="wudu_listen">استمع إلى الشرح</string>
+    <string name="wudu_stop">إيقاف القراءة</string>
+    <string name="wudu_previous">السابق</string>
+    <string name="wudu_next">التالي</string>
+    <string name="wudu_step_of">الخطوة %1$d من %2$d</string>
+    <string name="wudu_guides_title">تعلّم أكثر عن الوضوء</string>
+    <string name="wudu_once_note">تذكّر: غسل العضو مرة واحدة يكفي للفرض، وتكراره ثلاث مرات سنة مستحبة عند جمهور العلماء، وليس شرطًا لصحة الوضوء.</string>
+    <string name="wudu_voice_preparing">جارٍ تجهيز الصوت…</string>
+    <string name="wudu_voice_unavailable">الصوت غير متوفر على هذا الجهاز</string>
+    <string name="wudu_sources_note">محتوى مراجع وفق القرآن الكريم آية المائدة 6 والسنة النبوية الصحيحة</string>
 </resources>
