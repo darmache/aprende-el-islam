@@ -70,6 +70,7 @@ import com.islam.paratodos.ui.screens.RichSectionScreen
 import com.islam.paratodos.ui.screens.SettingsScreen
 import com.islam.paratodos.ui.screens.WelcomeScreen
 import com.islam.paratodos.ui.screens.WhatsAppContactScreen
+import com.islam.paratodos.ui.screens.PrayerScreen
 import com.islam.paratodos.ui.screens.WuduScreen
 import com.islam.paratodos.ui.lessons.LessonLang
 import com.islam.paratodos.ui.theme.AppAccent
@@ -168,6 +169,7 @@ fun AppNav(
                 }
                 "whatsapp" -> Routes.seccion(12)
                 "wudu", "ablucion" -> Routes.seccion(9)
+                "prayer", "oracion", "salah" -> Routes.seccion(4)
                 "ajustes", "settings" -> Routes.AJUSTES
                 "quran" -> Routes.QURAN_READER
                 "acerca", "about" -> Routes.ACERCA
@@ -350,8 +352,14 @@ fun AppNav(
                 ) { entry ->
                     val index = (entry.arguments?.getInt("index") ?: 0)
                         .coerceIn(0, homeSections.lastIndex)
+                    // La ventana 5 (índice 4) es el aprendizaje interactivo de la oración.
+                    if (index == 4) {
+                        PrayerScreen(
+                            initialLang = uiLanguage,
+                            onBack = { navController.popBackStack() },
+                        )
+                    } else if (index == 9) {
                     // La ventana 10 (índice 9) es el tutorial interactivo del wudu.
-                    if (index == 9) {
                         WuduScreen(
                             initialLang = uiLanguage,
                             onBack = { navController.popBackStack() },

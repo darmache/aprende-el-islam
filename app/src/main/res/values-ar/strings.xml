@@ -26,7 +26,7 @@
     <string name="section_belief_full">العقيدة الإسلامية</string>
     <string name="section_tawhid">التوحيد</string>
     <string name="section_pillars">أركان الإسلام</string>
-    <string name="section_prayer">الصلاة</string>
+    <string name="section_prayer">تعلم الصلاة</string>
     <string name="section_quran">القرآن الكريم</string>
     <string name="section_prophet">النبي محمد ﷺ</string>
     <string name="section_prophets_stories">قصص الأنبياء</string>
@@ -183,4 +183,19 @@
     <string name="wudu_voice_unavailable">الصوت غير متوفر على هذا الجهاز</string>
     <string name="wudu_sources_note">محتوى مراجع وفق القرآن الكريم آية المائدة 6 والسنة النبوية الصحيحة</string>
     <string name="wudu_photos_note">رسومات الخطوات 1 إلى 9: wikiHow برخصة CC BY-NC-SA 3.0. صورة الخطوة 10: Ramkumar Radhakrishnan برخصة CC0 عبر ويكيميديا كومنز.</string>
+
+    <!-- القسم التفاعلي: تعلم الصلاة -->
+    <string name="prayer_listen">استمع إلى التفصيل</string>
+    <string name="prayer_stop">إيقاف القراءة</string>
+    <string name="prayer_hub_subtitle">خمس صلوات في اليوم والليلة، اضغط أي صلاة لتعلم ركعاتها وخطواتها بالتفصيل</string>
+    <string name="prayer_how_title">كيف تُصلى الركعة الواحدة؟</string>
+    <string name="prayer_before_start">قبل البدء</string>
+    <string name="prayer_rakah_n">الركعة %1$d</string>
+    <string name="prayer_fard_count">الفرض: %1$d ركعات</string>
+    <string name="prayer_loud">قراءة جهرية</string>
+    <string name="prayer_silent">قراءة سرية</string>
+    <string name="prayer_loud_first2">جهرية في أول ركعتين</string>
+    <string name="prayer_voice_preparing">جارٍ تجهيز الصوت…</string>
+    <string name="prayer_voice_unavailable">الصوت غير متوفر على هذا الجهاز</string>
+    <string name="prayer_source_note">تفاصيل الخطوات مستندة إلى IslamicPortal.com، والمحتوى مراجع وفق القرآن الكريم والسنة النبوية الصحيحة</string>
 </resources>

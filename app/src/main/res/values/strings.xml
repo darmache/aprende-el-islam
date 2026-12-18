@@ -26,7 +26,7 @@
     <string name="section_belief_full">La creencia islámica</string>
     <string name="section_tawhid">El Tawhid</string>
     <string name="section_pillars">Los pilares del Islam</string>
-    <string name="section_prayer">La oración (Saláh)</string>
+    <string name="section_prayer">Aprende la oración</string>
     <string name="section_quran">El Corán</string>
     <string name="section_prophet">El profeta Muhammad ﷺ</string>
     <string name="section_prophets_stories">Historias de los profetas</string>
@@ -183,4 +183,19 @@
     <string name="wudu_voice_unavailable">La voz no está disponible en este dispositivo</string>
     <string name="wudu_sources_note">Contenido revisado según el Corán 5:6 y la Sunnah auténtica</string>
     <string name="wudu_photos_note">Ilustraciones de los pasos 1 a 9: wikiHow (CC BY-NC-SA 3.0). Foto del paso 10: Ramkumar Radhakrishnan (CC0), Wikimedia Commons.</string>
+
+    <!-- Sección interactiva: Aprende la oración -->
+    <string name="prayer_listen">Escuchar el detalle</string>
+    <string name="prayer_stop">Detener la lectura</string>
+    <string name="prayer_hub_subtitle">Cinco oraciones cada día y noche: pulsa una para aprender sus rak\'as y sus pasos en detalle</string>
+    <string name="prayer_how_title">¿Cómo se reza una rak\'a?</string>
+    <string name="prayer_before_start">Antes de comenzar</string>
+    <string name="prayer_rakah_n">Rak\'a %1$d</string>
+    <string name="prayer_fard_count">Fard: %1$d rak\'as</string>
+    <string name="prayer_loud">Recitación en voz alta</string>
+    <string name="prayer_silent">Recitación en voz baja</string>
+    <string name="prayer_loud_first2">Voz alta en las dos primeras</string>
+    <string name="prayer_voice_preparing">Preparando la voz…</string>
+    <string name="prayer_voice_unavailable">La voz no está disponible en este dispositivo</string>
+    <string name="prayer_source_note">El detalle de los pasos se basa en IslamicPortal.com; contenido revisado según el Corán y la Sunnah auténtica</string>
 </resources>
