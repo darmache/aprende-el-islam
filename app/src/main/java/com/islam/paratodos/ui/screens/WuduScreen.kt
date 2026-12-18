@@ -1071,6 +1071,17 @@ fun WuduScreen(
                 textAlign = TextAlign.Center,
             )
         }
+        Spacer(modifier = Modifier.height(8.dp))
+        Text(
+            text = stringResource(R.string.wudu_photos_note),
+            fontSize = 11.5.sp,
+            lineHeight = 17.sp,
+            color = WuduGold.copy(alpha = 0.75f),
+            textAlign = TextAlign.Center,
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 12.dp),
+        )
         Spacer(modifier = Modifier.height(18.dp))
     }
 }
