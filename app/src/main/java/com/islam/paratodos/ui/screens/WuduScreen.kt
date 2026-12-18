@@ -36,7 +36,9 @@ import androidx.compose.material.icons.rounded.ErrorOutline
 import androidx.compose.material.icons.rounded.Favorite
 import androidx.compose.material.icons.rounded.Gavel
 import androidx.compose.material.icons.rounded.Lightbulb
+import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.Woman
 import androidx.compose.material.icons.rounded.Stop
 import androidx.compose.material.icons.rounded.Warning
 import androidx.compose.material3.Icon
@@ -465,6 +467,7 @@ val wuduGuides: List<WuduGuide> = listOf(
 
 private const val WUDU_PREFS = "islam_para_todos_wudu"
 private const val KEY_WUDU_STEP = "wudu_step"
+private const val KEY_WUDU_FEMALE = "wudu_female"
 
 /**
  * Ventana «Aprende el Wudu»: diez pasos ilustrados en negro y dorado,
@@ -563,9 +566,17 @@ fun WuduScreen(
         }
     }
 
-    val bitmap = remember(step.asset) {
+    var female by remember {
+        mutableStateOf(prefs.getBoolean(KEY_WUDU_FEMALE, false))
+    }
+    val imagePath = if (female) {
+        "wudu/female/" + step.asset.substringAfterLast('/')
+    } else {
+        step.asset
+    }
+    val bitmap = remember(imagePath) {
         try {
-            context.assets.open(step.asset).use { BitmapFactory.decodeStream(it) }
+            context.assets.open(imagePath).use { BitmapFactory.decodeStream(it) }
         } catch (_: Exception) {
             null
         }
@@ -629,6 +640,50 @@ fun WuduScreen(
                             color = if (selected) MaterialTheme.colorScheme.onPrimary else wuduGold(),
                         )
                     }
+                }
+            }
+        }
+
+        // Selector de ilustraciones: para el hombre o para la mujer.
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(bottom = 14.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
+            listOf(false to R.string.prayer_male, true to R.string.prayer_female).forEach { (isFemale, labelRes) ->
+                val selected = female == isFemale
+                Row(
+                    modifier = Modifier
+                        .weight(1f)
+                        .clip(RoundedCornerShape(percent = 50))
+                        .background(if (selected) wuduGold() else wuduCard())
+                        .border(
+                            1.dp,
+                            if (selected) wuduGold() else wuduGold().copy(alpha = 0.55f),
+                            RoundedCornerShape(percent = 50),
+                        )
+                        .clickable {
+                            female = isFemale
+                            prefs.edit().putBoolean(KEY_WUDU_FEMALE, isFemale).apply()
+                        }
+                        .padding(horizontal = 14.dp, vertical = 10.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.Center,
+                ) {
+                    Icon(
+                        imageVector = if (isFemale) Icons.Rounded.Woman else Icons.Rounded.Person,
+                        contentDescription = null,
+                        tint = if (selected) MaterialTheme.colorScheme.onPrimary else wuduGold(),
+                        modifier = Modifier.size(20.dp),
+                    )
+                    Spacer(modifier = Modifier.width(7.dp))
+                    Text(
+                        text = stringResource(labelRes),
+                        fontSize = 14.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = if (selected) MaterialTheme.colorScheme.onPrimary else wuduCream(),
+                    )
                 }
             }
         }

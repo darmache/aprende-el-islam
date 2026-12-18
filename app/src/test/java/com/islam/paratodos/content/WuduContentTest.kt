@@ -43,6 +43,21 @@ class WuduContentTest {
     }
 
     @Test
+    fun `hay imagenes webp para hombre y para mujer en cada paso`() {
+        for (step in 1..10) {
+            val name = "step%02d.webp".format(step)
+            listOf("wudu/$name", "wudu/female/$name").forEach { asset ->
+                val file = File("src/main/assets/$asset")
+                assertTrue("falta $asset", file.isFile)
+                val bytes = file.readBytes()
+                assertTrue(bytes.size > 4000)
+                assertEquals('R'.code.toByte(), bytes[0])
+                assertEquals('W'.code.toByte(), bytes[8])
+            }
+        }
+    }
+
+    @Test
     fun `cada paso tiene titulo explicacion detalles y evidencia en ambos idiomas`() {
         wuduSteps.forEach { step ->
             LessonLang.entries.forEach { lang ->
