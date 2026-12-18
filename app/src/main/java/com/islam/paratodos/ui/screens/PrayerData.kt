@@ -368,7 +368,7 @@ val prayersInfo: List<PrayerInfo> = listOf(
         timeAr = "وقتها: من مغيب الشفق الأحمر، وأفضله أوله ويجوز إلى طلوع الفجر", timeEs = "Su tiempo: desde la desaparición del crepúsculo rojo; lo mejor es al comienzo y se permite hasta el amanecer",
         descriptionAr = "صلاة العشاء أربع ركعات فرض، تُجهر القراءة في أول ركعتين منها. قبلها أربع ركعات سنة غير مؤكدة عند بعض العلماء، وبعدها ركعتا سنة مؤكدة ثم الوتر. الأفضل أداؤها في أول وقتها.",
         descriptionEs = "La noche tiene 4 rak'as obligatorias, con recitación en voz alta en las dos primeras. Antes, algunos sabios recomiendan 4 de sunnah no enfatizada; después, 2 confirmadas y luego el witr. Lo mejor es rezarla al comenzar su tiempo.",
-        noteAr = "الوتر بعد صلاة العشاء ثلاث ركعات وترية، وهو واجب عند الحنفية وسنة مؤكدة عند جمهور العلماء، ويُختم بقنوت عند كثير منهم.", noteEs = "El witr después de la oración de la noche tiene 3 rak'as impares: es obligatorio para los hanafíes y sunnah muy confirmada para la mayoría de los sabios, y muchos cierran con la súplica del qunut.",
+        noteAr = "بعد سنة العشاء يُصلى الشفع ركعتان ثم الوتر ركعة واحدة، أو تُصلى الثلاث متصلة بتشهدين وتسليمة واحدة عند الجمهور. والوتر واجب عند الحنفية وسنة مؤكدة عند غيرهم، ويُختم بقنوت عند كثير من العلماء.", noteEs = "Después de la sunnah de la noche se rezan primero las dos rak'as del shaf' y luego la única del witr, o bien las tres seguidas con dos tashahhud y un solo saludo según la mayoría. El witr es obligatorio para los hanafíes y sunnah muy confirmada para los demás, y muchos cierran con el qunut.",
         fardRakahs = 4,
         units = listOf(
         PrayerUnit(id = 12, labelAr = "أربع ركعات سنة غير مؤكدة قبل الفرض", labelEs = "Las 4 de sunnah no enfatizada previa", rakahs = 4, steps = listOf(
