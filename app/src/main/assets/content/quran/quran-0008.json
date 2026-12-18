@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0008",
+  "windowId": "quran",
+  "number": 8,
+  "status": "published",
+  "titles": {
+    "ar": "ضوابط التفسير الصحيح والتحذير من القول على الله بلا علم",
+    "es": "Controles de la exégesis correcta y advertencia contra hablar de Alá sin conocimiento"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التفسير الصحيح يقوم على القرآن والسنة وأقوال الصحابة ولغة العرب وضوابط العلماء، والتفسير بالرأي بلا علم قول على الله بلا علم وهو من الكبائر، فالمسلم يفسر كلام ربه بالدليل لا بالهوى والخيال."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La exégesis correcta se funda en el Corán, la Sunna, las palabras de los compañeros, la lengua de los árabes y los controles de los sabios, y la exégesis por opinión sin conocimiento es hablar de Alá sin conocimiento, y es de los pecados mayores; el musulmán explica la palabra de su Señor con la prueba, no con el deseo ni la imaginación."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: ولا تقف ما ليس لك به علم إن السمع والبصر والفؤاد كل أولئك كان عنه مسؤولاً. فالمسلم لا يفسر كتاب ربه بما لا علم له به من آية أو حديث أو لغة. قال النبي ﷺ: من قال في القرآن برأيه فليتبوأ مقعده من النار. فالمسلم يتقي التفسير بالرأي الخالي من الدليل والعلم. قال تعالى: قل إنما حرم ربي الفواحش ما ظهر منها وما بطن والإثم والبغي بغير الحق وأن تشركوا بالله ما لم ينزل به سلطاناً وأن تقولوا على الله ما لا تعلمون. فالمسلم يحرم أن يقول على ربه ما لا يعلم من معاني آياته وأحكامه. قال النبي ﷺ: القرآن ذو وجوه فاحملوه على أحسن وجوهه ما لم يمنعكم مانع من كتاب الله وسنته. فالمسلم يحمل كلام ربه على أحسن وجوهه بضوابط الشرع واللغة."
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِۦ عِلْمٌ ۚ إِنَّ ٱلسَّمْعَ وَٱلْبَصَرَ وَٱلْفُؤَادَ كُلُّ أُو۟لَٰٓئِكَ كَانَ عَنْهُ مَسْـُٔولًۭا",
+          "ref": "الإسراء: 36"
+        },
+        {
+          "t": "h2",
+          "x": "مصادر التفسير المعتمدة عند أهل العلم"
+        },
+        {
+          "t": "p",
+          "x": "مصادر التفسير المعتمدة: تفسير القرآن بالقرآن، ثم بالسنة الصحيحة، ثم بأقوال الصحابة والتابعين الثقات، ثم بلغة العرب وسياق الآيات وأسباب النزول، فإن خفي فالتوقف أولى من القول بلا علم. قال تعالى: ونزلنا عليك الكتاب تبياناً لكل شيء وهدى ورحمة وبشرى للمسلمين. فالمسلم يفسر القرآن ببيانه الكامل في نفسه وفي سنة نبيه. قال النبي ﷺ: من فسر القرآن بالقرآن والسنة فقد أصاب في فهم كلام ربه. فالمسلم المفسر بالقرآن والسنة مصيب في فهمه بإذن الله. قال تعالى: وما آتاكم الرسول فخذوه وما نهاكم عنه فانتهوا. فالمسلم يأخذ تفسير النبي ﷺ للقرآن حجة ملزمة له في فهمه وعمله. قال تعالى: لتبين للناس ما نزل إليهم ولعلهم يتذكرون. فالمسلم يعلم أن مهمة النبي ﷺ بيان القرآن للناس كافة."
+        },
+        {
+          "t": "q",
+          "x": "بِٱلْبَيِّنَٰتِ وَٱلزُّبُرِ ۗ وَأَنزَلْنَآ إِلَيْكَ ٱلذِّكْرَ لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ وَلَعَلَّهُمْ يَتَفَكَّرُونَ",
+          "ref": "النحل: 44"
+        },
+        {
+          "t": "h2",
+          "x": "آفة التفسير بالهوى وعلاجها بالعلم"
+        },
+        {
+          "t": "p",
+          "x": "آفة التفسير بالهوى أن يحمل المفسر الآية على مقصوده الباطل ليبرر بدعة أو هوى أو فتنة، وعلاجها الرجوع إلى أمهات المحكمات وضوابط اللغة وأقوال الأئمة الثقات والتوقف عما لا علم به. قال تعالى: فأما الذين في قلوبهم زيغ فيتبعون ما تشابه منه ابتغاء الفتنة وابتغاء تأويله. فالمسلم صاحب القلب الزيغ يتبع متشابه القرآن فتنة وتأويلاً باطلاً. قال النبي ﷺ: اقرءوا القرآن ولا تغلوا فيه ولا تجفوا عنه ولا تأكلوا به. فالمسلم يقرأ القرآن بلا غلو ولا جفاء ولا طلب دنيا به. قال تعالى: وقل الحق من ربكم فمن شاء فليؤمن ومن شاء فليكفر. فالمسلم يقول الحق في تفسيره من ربه بلا هوى ولا مداهنة. قال تعالى: إن الله لا يحب من كان مختالاً فخوراً. فالمسلم المتواضع في علمه يتقي التعالم والقول على الله بلا علم وبهاء."
+        },
+        {
+          "t": "q",
+          "x": "هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَٰبَ مِنْهُ ءَايَٰتٌۭ مُّحْكَمَٰتٌ هُنَّ أُمُّ ٱلْكِتَٰبِ وَأُخَرُ مُتَشَٰبِهَٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَٰبِ",
+          "ref": "ال عمران: 7"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: y no persigas aquello de lo que no tienes conocimiento; ciertamente el oído, la vista y el corazón, todo ello será interrogado. El musulmán no explica el Libro de su Señor con lo que no conoce de aleya, hadiz o lengua. Dijo el Profeta ﷺ: quien habla sobre el Corán por su opinión, que ocupe su asiento en el Fuego. El musulmán teme la exégesis por opinión, vacía de prueba y conocimiento. Dijo Alá: di, solamente mi Señor prohibió las obscenidades, lo manifiesto de ellas y lo oculto, el pecado, transgredir sin derecho, que asociéis a Alá lo que Él no hizo descender con autoridad, y que digáis de Alá lo que no sabéis. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Y no te ocupes de aquello de lo que no tienes conocimiento: ¡en verdad, el oído, la vista y el corazón --todos ellos-- habrán de responder por ello [en el Día del Juicio]!",
+          "ref": "Corán 17:36"
+        },
+        {
+          "t": "h2",
+          "x": "Fuentes aceptadas de la exégesis ante la gente de conocimiento"
+        },
+        {
+          "t": "p",
+          "x": "Las fuentes aceptadas de la exégesis: explicar el Corán con el Corán, luego con la Sunna auténtica, luego con las palabras de los compañeros y los sucesores dignos de confianza, luego con la lengua de los árabes, el contexto de las aleyas y las causas del descenso; y si se oculta, detenerse es mejor que hablar sin conocimiento. Dijo Alá: y te hicimos descender el Libro como explicación de todo, y como guía, misericordia y buena nueva para los musulmanes. El musulmán explica el Corán con su explicación completa en sí mismo, y en la Sunna de su Profeta. Dijo el Profeta ﷺ: quien explica el Corán con el Corán y la Sunna acierta en comprender la palabra de su Señor. El musulmán que explica con el Corán y la Sunna acierta en su comprensión, con permiso de Alá. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "[y ellos os dirán que sus profetas, también, eran hombres mortales a los que dimos] todas las pruebas de la verdad y libros de sabiduría divina.Y sobre ti [también] hemos hecho descender este recordatorio, para que expongas a la humanidad todo lo que se ha hecho descender para ellos, y para que reflexionen.",
+          "ref": "Corán 16:44"
+        },
+        {
+          "t": "h2",
+          "x": "La plaga de interpretar por el deseo y su tratamiento con conocimiento"
+        },
+        {
+          "t": "p",
+          "x": "La plaga de interpretar por el deseo es que el exegeta lleve la aleya a su propósito falso para justificar una innovación, un deseo o una discordia, y su tratamiento es volver a las madres claras, a los controles de la lengua, a las palabras de los imames dignos de confianza, y detenerse ante lo que no se conoce. Dijo Alá: en cuanto a aquellos en cuyos corazones hay desviación, siguen lo que de él es ambiguo buscando la discordia y buscando su interpretación. El musulmán desviado de corazón sigue lo ambiguo del Corán, buscando discordia e interpretación falsa. Dijo el Profeta ﷺ: recitad el Corán, no exageréis en él, no os apartéis de él, y no comáis con él. El musulmán recita el Corán sin exageración, sin alejamiento, y sin buscar el mundo con él. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Él es quien ha hecho descender sobre ti esta escritura divina, en la que hay mensajes que son claros por, y en sí mismos --que son la esencia de la escritura divina-- junto con otros que son alegóricos. Pero aquellos cuyos corazones tienden a desviarse de la verdad van tras esa parte de la escritura divina que ha sido expresada en alegoría, buscando [lo que habrá de crear] confusión, y queriendo [llegar a] su significado último [de una forma arbitraria]; pero su significado último sólo Dios lo conoce. De ahí que aquellos que están profundamente arraigados en el conocimiento digan:\"Creemos en ella; toda [la escritura divina] proviene de nuestro Sustentador --aunque sólo los dotados de perspicacia tienen esto presente.",
+          "ref": "Corán 3:7"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التفسير الصحيح بالقرآن والسنة وأقوال الصحابة ولغة العرب، والقول على الله بلا علم من كبائر الذنوب، والمسلم يتقي التفسير بالرأي والهوى ويتوقف عما لا علم له به ويحمل كلام ربه على أحسن وجوهه بضوابط الشرع."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La exégesis correcta es con el Corán, la Sunna, las palabras de los compañeros y la lengua de los árabes, y hablar de Alá sin conocimiento es de los pecados mayores; el musulmán teme interpretar por opinión y deseo, se detiene ante lo que no conoce, y lleva la palabra de su Señor a sus mejores rostros con los controles de la ley."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0095",
+  "windowId": "quran",
+  "number": 95,
+  "status": "published",
+  "titles": {
+    "ar": "القصص في القرآن: العبرة والثبات ودعوة الأنبياء",
+    "es": "Las historias del Corán: la lección, la firmeza y la llamada de los profetas"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قصص القرآن أحسن القصص، يذكرها الله لتثبيت فؤاد النبي والمؤمنين وبيان سننه في الأمم وعاقبة الصادقين والمكذبين، وليأخذ الناس العبرة من دعوة الأنبياء وثباتهم وصبرهم، وليعلموا أن العاقبة للمتقين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las historias del Corán son las mejores historias; Alá las menciona para afirmar el corazón del Profeta y de los creyentes, explicar sus leyes en los pueblos y el final de los veraces y los mentirosos, y para que la gente tome lección de la llamada de los profetas, su firmeza y su paciencia, y sepa que el buen final es para los temerosos."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: لقد كان في قصصهم عبرة لأولي الألباب ما كان حديثاً يفترى ولكن تصديق الذي بين يديه وتفصيل كل شيء وهدى ورحمة لقوم يؤمنون. فالمسلم يعلم أن قصص القرآن عبرة وهدى ورحمة وتفصيل لكل شيء. قال تعالى: وكلاً نقص عليك من أنباء الرسل ما نثبت به فؤادك وجاءك في هذه الحق وموعظة وذكرى للمؤمنين. فالمسلم يثبت فؤاده بقصص الرسل ويأخذ منها الحق والموعظة والذكرى. قال تعالى: لقد كان في يوسف وإخوته آيات للسائلين. فالمسلم يتأمل في قصة يوسف وإخوته ويأخذ منها الآيات والعبر."
+        },
+        {
+          "t": "q",
+          "x": "لَقَدْ كَانَ فِى قَصَصِهِمْ عِبْرَةٌۭ لِّأُو۟لِى ٱلْأَلْبَٰبِ ۗ مَا كَانَ حَدِيثًۭا يُفْتَرَىٰ وَلَٰكِن تَصْدِيقَ ٱلَّذِى بَيْنَ يَدَيْهِ وَتَفْصِيلَ كُلِّ شَىْءٍۢ وَهُدًۭى وَرَحْمَةًۭ لِّقَوْمٍۢ يُؤْمِنُونَ",
+          "ref": "يوسف: 111"
+        },
+        {
+          "t": "h2",
+          "x": "سنن الله في الأمم وعاقبة المكذبين"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: فكأين من قرية أهلكناها وهي ظالمة فهي خاوية على عروشها وبئر معطلة وقصر مشيد. فالمسلم يعتبر بعاقبة القرى الظالمة ويعلم أن سنة الله في الظلم لا تتخلف. قال تعالى: قد خلت من قبلكم سنن فسيروا في الأرض فانظروا كيف كان عاقبة المكذبين. فالمسلم يسير في الأرض وينظر في عاقبة المكذبين فيزداد يقيناً وثباتاً. قال تعالى: والعاقبة للمتقين. فالمسلم يعلم أن العاقبة الحسنة للمتقين فيثبت على التقوى."
+        },
+        {
+          "t": "q",
+          "x": "فَكَأَيِّن مِّن قَرْيَةٍ أَهْلَكْنَٰهَا وَهِىَ ظَالِمَةٌۭ فَهِىَ خَاوِيَةٌ عَلَىٰ عُرُوشِهَا وَبِئْرٍۢ مُّعَطَّلَةٍۢ وَقَصْرٍۢ مَّشِيدٍ",
+          "ref": "الحج: 45"
+        },
+        {
+          "t": "h2",
+          "x": "ثبات الأنبياء وصبرهم ودعوتهم"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: وكأين من نبي قاتل معه ربيون كثير فما وهنوا لما أصابهم في سبيل الله وما ضعفوا وما استكانوا. فالمسلم لا يهن ولا يضعف لما يصيبه في سبيل الله كما لم يهن الأنبياء وأصحابهم. قال تعالى: فاصبر كما صبر أولو العزم من الرسل. فالمسلم يصبر كما صبر أولو العزم من الرسل على الدعوة والأذى. قال تعالى: وكل نقص عليك من أنباء الرسل ما نثبت به فؤادك. فالمسلم يثبت فؤاده بما قص الله من أنباء الرسل في دعوته إلى الله."
+        },
+        {
+          "t": "q",
+          "x": "وَكَأَيِّن مِّن نَّبِىٍّۢ قَٰتَلَ مَعَهُۥ رِبِّيُّونَ كَثِيرٌۭ فَمَا وَهَنُوا۟ لِمَآ أَصَابَهُمْ فِى سَبِيلِ ٱللَّهِ وَمَا ضَعُفُوا۟ وَمَا ٱسْتَكَانُوا۟ ۗ وَٱللَّهُ يُحِبُّ ٱلصَّٰبِرِينَ",
+          "ref": "ال عمران: 146"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: ciertamente en sus historias hay lección para los dotados de entendimiento; no es un relato inventado, sino confirmación de lo que está antes de él, detalle de toda cosa y guía y misericordia para gente que cree. El musulmán sabe que las historias del Corán son lección, guía, misericordia y detalle de toda cosa. Dijo Alá: y todo lo que te contamos de las noticias de los mensajeros es para afirmar con ello tu corazón; y te llegó en esto la verdad, una exhortación y un recuerdo para los creyentes. El musulmán afirma su corazón con las historias de los mensajeros y toma de ellas la verdad, la exhortación y el recuerdo. Dijo Alá: ciertamente en José y sus hermanos hay señales para los que preguntan. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Sin duda, en las historias de estos hombres hay una lección para los dotados de perspicacia.[En cuanto a esta revelación,] no podría ser un discurso inventado [por el hombre]: bien al contrario, [es una escritura divina que] confirma la verdad de lo que aún queda [de revelaciones anteriores], exponiendo con claridad todas las cosas, y [ofreciendo] guía y misericordia para una gente dispuesta a creer.",
+          "ref": "Corán 12:111"
+        },
+        {
+          "t": "h2",
+          "x": "Las leyes de Alá en los pueblos y el final de los mentirosos"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: cuántas ciudades destruimos siendo injustas y quedaron vacías sobre sus techos, y pozos abandonados y palacios elevados. El musulmán toma lección del final de las ciudades injustas y sabe que la ley de Alá en la injusticia no falla. Dijo Alá: ciertamente pasaron antes de vosotros leyes; recorred la tierra y mirad cómo fue el final de los mentirosos. El musulmán recorre la tierra, mira el final de los mentirosos y crece en certeza y firmeza. Dijo Alá: y el buen final es para los temerosos. El musulmán sabe que el buen final es para los temerosos y se afirma en la temerosidad."
+        },
+        {
+          "t": "q",
+          "x": "Y, ¡cuántas ciudades hemos destruido por estar inmersas en la iniquidad --y ahora yacen en ruinas, hundidos sus techos! Y, ¡cuántos pozos quedaron abandonados, y cuántos elevados castillos!",
+          "ref": "Corán 22:45"
+        },
+        {
+          "t": "h2",
+          "x": "La firmeza de los profetas, su paciencia y su llamada"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: cuántos profetas combatieron con él muchos hombres firmes que no desfallecieron por lo que les ocurrió en la causa de Alá, no se debilitaron ni se humillaron. El musulmán no desfallece ni se debilita por lo que le ocurre en la causa de Alá como no desfallecieron los profetas y sus compañeros. Dijo Alá: sé paciente como fueron pacientes los de firmeza entre los mensajeros. El musulmán es paciente como los de firmeza entre los mensajeros en la llamada y el daño. Dijo Alá: y todo lo que te contamos de las noticias de los mensajeros es para afirmar con ello tu corazón. El musulmán afirma su corazón con lo que Alá contó de las noticias de los mensajeros en su llamada a Alá."
+        },
+        {
+          "t": "q",
+          "x": "Y ¡cuantos profetas han tenido que combatir [por la causa de Dios], junto a muchos hombres consagrados a Dios: y no desfallecieron a pesar de todo lo que tuvieron que sufrir por la causa de Dios, ni flaquearon, ni se humillaron [ante el enemigo], ya que Dios ama a quienes son pacientes en la adversidad;",
+          "ref": "Corán 3:146"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يبين الدرس أن قصص القرآن أحسن القصص وأنها عبرة وهدى وتثبيت للفؤاد، ويذكر سنن الله في الأمم وعاقبة المكذبين، وثبات الأنبياء وصبرهم في الدعوة، وأن العاقبة للمتقين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección explica que las historias del Corán son las mejores, lección, guía y afirmación del corazón, menciona las leyes de Alá en los pueblos y el final de los mentirosos, la firmeza de los profetas y su paciencia en la llamada, y que el buen final es para los temerosos."
+        }
+      ]
+    }
+  }
+}

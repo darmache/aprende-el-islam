@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0072",
+  "windowId": "quran",
+  "number": 72,
+  "status": "published",
+  "titles": {
+    "ar": "تفسير المجادلة والحشر والممتحنة: سماع الله والعدل والولاء",
+    "es": "Exégesis de la Discusión, la Reunión y la Examinada: la audición de Alá, la justicia y la lealtad"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تفتتح المجادلة بسماع الله لشكوى المرأة وتشريع الظهار والنجوى ورفع العلم والإخلاص، وتذكر الحشر إجلاء بني النضير وإيثار الأنصار وإحصاء الأعمال واتقاء الله وعظمة القرآن وأسماء الله الحسنى، وتمتحن الولاء وتأمر بالإحسان لمن لم يقاتل وتأمر بمبايعة النساء على التوحيد."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La sura de la Discusión se abre con la audición de Alá de la queja de la mujer, legisla el zihar, la conversación secreta, la elevación del saber y la sinceridad; la Reunión menciona la salida de los hijos de Israel, el altruismo de los auxiliadores, el recuento de las obras, la temerosidad de Alá, la grandeza del Corán y los nombres hermosos; la Examinada examina la lealtad, ordena el bien a quien no combate y manda pactar con las mujeres sobre la unicidad."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: قد سمع الله قول التي تجادلك في زوجها وتشتكي إلى الله والله يسمع تحاوركما إن الله سميع بصير. فالمسلم يعلم أن الله يسمع شكوى المظلومين ويدافع عنهم. قال تعالى: يا أيها الذين آمنوا إذا تناجيتم فلا تتناجوا بالإثم والعدوان ومعصيت الرسول وتناجوا بالبر والتقوى. فالمسلم إذا تحدث سراً تحدث بالبر والتقوى لا بالإثم والعدوان. قال تعالى: يرفع الله الذين آمنوا منكم والذين أوتوا العلم درجات. فالمسلم يجمع الإيمان والعلم ليرفعه الله درجات عنده."
+        },
+        {
+          "t": "q",
+          "x": "قَدْ سَمِعَ ٱللَّهُ قَوْلَ ٱلَّتِى تُجَٰدِلُكَ فِى زَوْجِهَا وَتَشْتَكِىٓ إِلَى ٱللَّهِ وَٱللَّهُ يَسْمَعُ تَحَاوُرَكُمَآ ۚ إِنَّ ٱللَّهَ سَمِيعٌۢ بَصِيرٌ",
+          "ref": "المجادلة: 1"
+        },
+        {
+          "t": "h2",
+          "x": "إيثار الأنصار واتقاء الله وحساب النفس"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: ويؤثرون على أنفسهم ولو كان بهم خصاصة ومن يوق شح نفسه فأولئك هم المفلحون. فالمسلم يؤثر إخوانه على نفسه ويحفظ قلبه من الشح والبخل. قال تعالى: يا أيها الذين آمنوا اتقوا الله ولتنظر نفس ما قدمت لغد واتقوا الله إن الله خبير بما تعملون. فالمسلم يحاسب نفسه وينظر ماذا قدم لغده ويتقي ربه في أعماله. قال تعالى: لو أنزلنا هذا القرآن على جبل لرأيته خاشعاً متصدعاً من خشية الله. فالمسلم يعظم شعائر الله ويعلم أن المؤمن الصادق يخشع قلبه لكتاب ربه."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ تَبَوَّءُو ٱلدَّارَ وَٱلْإِيمَٰنَ مِن قَبْلِهِمْ يُحِبُّونَ مَنْ هَاجَرَ إِلَيْهِمْ وَلَا يَجِدُونَ فِى صُدُورِهِمْ حَاجَةًۭ مِّمَّآ أُوتُوا۟ وَيُؤْثِرُونَ عَلَىٰٓ أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌۭ ۚ وَمَن يُوقَ شُحَّ نَفْسِهِۦ فَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+          "ref": "الحشر: 9"
+        },
+        {
+          "t": "h2",
+          "x": "الولاء لله والإحسان إلى غير المقاتلين وبيعة النساء"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: لا ينهاكم الله عن الذين لم يقاتلوكم في الدين ولم يخرجوكم من دياركم أن تبروهم وتقسطوا إليهم إن الله يحب المقسطين. فالمسلم يبر ويعدل مع من لم يقاتله في دينه ولم يخرجه من داره. قال تعالى: يا أيها الذين آمنوا إذا جاءكم المؤمنات مهاجرات فامتحنوهن الله أعلم بإيمانهن. فالمسلم يختبر إيمان المهاجرات ويحفظ الحقوق ويحكم بالعدل. قال تعالى: يا أيها النبي إذا جاءك المؤمنات يبايعنك على أن لا يشركن بالله شيئاً ولا يسرقن ولا يزنين. فالمسلم يعلم أن البيعة على التوحيد وترك الفواحش والسرقة وخيانة الأمانة."
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: ciertamente Alá oyó la palabra de la que discute contigo sobre su marido y se queja a Alá, y Alá oye vuestra conversación; ciertamente Alá es oyente, vidente. El musulmán sabe que Alá oye la queja de los oprimidos y defiende su causa. Dijo Alá: oh vosotros que habéis creído, cuando habléis en secreto no habléis de pecado, agresión y desobediencia al Mensajero, sino de bien y temerosidad. El musulmán, cuando habla en secreto, habla de bien y temerosidad, no de pecado y agresión. Dijo Alá: Alá eleva en grados a los que de vosotros creen y a los que recibieron el saber. El musulmán reúne la fe y el saber para que Alá lo eleve en grados junto a Él."
+        },
+        {
+          "t": "q",
+          "x": "DIOS ha oído en verdad las palabras de la que argumenta contigo a propósito de su marido, y se queja ante Dios. Y Dios oye lo que ambos decís: realmente, Dios todo lo oye, todo lo ve.",
+          "ref": "Corán 58:1"
+        },
+        {
+          "t": "h2",
+          "x": "El altruismo de los auxiliadores, la temerosidad de Alá y el examen de sí"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: y prefieren a otros sobre sí mismos aunque tengan necesidad; quien se guarda de la avaricia de su alma, esos son los que prosperan. El musulmán prefiere a sus hermanos sobre sí mismo y guarda su corazón de la tacañería. Dijo Alá: oh vosotros que habéis creído, temed a Alá y que cada alma mire lo que ha adelantado para mañana; temed a Alá; ciertamente Alá está bien informado de lo que hacéis. El musulmán se examina a sí mismo y mira qué ha preparado para su mañana y teme a su Señor en sus obras. Dijo Alá: si hubiéramos hecho descender este Corán sobre una montaña, la verías humilde y partida por el temor de Alá. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Y [les será ofrecida, también, a los pobres de] aquellos que, antes que ellos, estaban establecidos en este territorio y en la fe –[esos] que aman a los que acuden a ellos buscando refugio, y no abrigan en sus corazones rencor alguno por lo que se ha dado a esos, y los prefieren a sí mismos, aunque ellos vivan en penuria: pues, los que están a salvo de su propia codicia --¡ésos, precisamente, alcanzarán la felicidad!",
+          "ref": "Corán 59:9"
+        },
+        {
+          "t": "h2",
+          "x": "La lealtad a Alá, el bien a quien no combate y la promesa de las mujeres"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: Alá no os prohíbe que hagáis el bien y seáis justos con quienes no os combatieron por la religión ni os sacaron de vuestras casas; ciertamente Alá ama a los justos. El musulmán hace el bien y es justo con quien no le combatió por su religión ni lo sacó de su casa. Dijo Alá: oh vosotros que habéis creído, cuando os lleguen mujeres creyentes emigrantes, examinadlas; Alá conoce mejor su fe. El musulmán examina la fe de las emigrantes, guarda los derechos y juzga con justicia. Dijo Alá: oh Profeta, cuando las mujeres creyentes te prometan fidelidad sobre no asociar nada con Alá, no robar, no fornicar. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تسمع المجادلة شكوى المظلوم وتشرع النجوى بالبر والتقوى ورفع العلم، وتذكر الحشر إيثار الأنصار وحساب النفس وخشوع الجبل للقرآن، وتمتحن الولاء وتأمر بالبر والعدل مع غير المقاتلين ومبايعة النساء على التوحيد وترك الفواحش."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La Discusión oye la queja del oprimido y legisla la conversación secreta en el bien y la temerosidad y la elevación del saber; la Reunión menciona el altruismo de los auxiliadores, el examen de sí y la humildad de la montaña ante el Corán; la Examinada examina la lealtad y ordena el bien y la justicia con quien no combate y la promesa de las mujeres sobre la unicidad y dejar las deshonestidades."
+        }
+      ]
+    }
+  }
+}

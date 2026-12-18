@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0101",
+  "windowId": "quran",
+  "number": 101,
+  "status": "published",
+  "titles": {
+    "ar": "أسماء القرآن وصفاته: الكتاب والفرقان والذكر والنور",
+    "es": "Los nombres y cualidades del Corán: el Libro, el Criterio, el Recuerdo y la Luz"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تعددت أسماء القرآن في الوحي دلالة على عظم شأنه وتنوع بركته، فسماه الله كتاباً وقرآناً وفرقاناً وذكراً ونوراً وهدى ورحمة وشفاء وحكيماً وكريماً ومباركاً، وكل اسم يفتح باباً من أبواب فهمه والعمل به."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los nombres del Corán se multiplican en la revelación para indicar la grandeza de su asunto y la variedad de su bendición: Alá lo llamó Libro, Corán, Criterio, Recuerdo, Luz, Guía, Misericordia, Curación, Sabio, Noble y Bendito, y cada nombre abre una puerta de su comprensión y de la obra según él."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: ذلك الكتاب لا ريب فيه هدى للمتقين. فالمسلم يعلم أن القرآن كتاب لا ريب فيه وأنه هدى للمتقين خاصة. قال تعالى: تبارك الذي نزل الفرقان على عبده ليكون للعالمين نذيراً. فالمسلم يعظم الفرقان الذي يفرق بين الحق والباطل وينذر العالمين. قال تعالى: إنا نحن نزلنا الذكر وإنا له لحافظون. فالمسلم يعلم أن القرآن ذكر محفوظ بحفظ الله لا يتبدل ولا يضيع."
+        },
+        {
+          "t": "q",
+          "x": "ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًۭى لِّلْمُتَّقِينَ",
+          "ref": "البقرة: 2"
+        },
+        {
+          "t": "h2",
+          "x": "النور والهدى والرحمة والشفاء"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: يا أيها الناس قد جاءكم برهان من ربكم وأنزلنا إليكم نوراً مبيناً. فالمسلم يستنير بنور القرآن المبين في ظلمات الفتن والأهواء. قال تعالى: وننزل من القرآن ما هو شفاء ورحمة للمؤمنين. فالمسلم يتعامل مع القرآن كشفاء لقلبه ورحمة من ربه. قال تعالى: قل هو للذين آمنوا هدى وشفاء والذين لا يؤمنون في آذانهم وقر وهو عليهم عمى. فالمسلم يؤمن بالقرآن فيكون له هدى وشفاء لا عمى ووقراً."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُم بُرْهَٰنٌۭ مِّن رَّبِّكُمْ وَأَنزَلْنَآ إِلَيْكُمْ نُورًۭا مُّبِينًۭا",
+          "ref": "النساء: 174"
+        },
+        {
+          "t": "h2",
+          "x": "الحكيم والكريم والمبارك"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: الر تلك آيات الكتاب الحكيم. فالمسلم يعلم أن آيات القرآن حكيمة محكمة في ألفاظها ومعانيها وأحكامها. قال تعالى: وإنه لقرآن كريم في كتاب مكنون. فالمسلم يعظم القرآن الكريم ويعلم أنه في كتاب مكنون. قال تعالى: وهذا كتاب أنزلناه مبارك فاتبعوه واتقوا لعلكم ترحمون. فالمسلم يتبع القرآن المبارك ويتقي ربه طالباً رحمته."
+        },
+        {
+          "t": "q",
+          "x": "الٓر ۚ تِلْكَ ءَايَٰتُ ٱلْكِتَٰبِ ٱلْحَكِيمِ",
+          "ref": "يونس: 1"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: ese es el Libro en el que no hay duda, guía para los temerosos. El musulmán sabe que el Corán es un Libro sin duda y que es guía para los temerosos en particular. Dijo Alá: bendito Aquel que hizo descender el Criterio sobre su siervo para que sea advertidor de los mundos. El musulmán honra el Criterio que distingue entre la verdad y la falsedad y advierte a los mundos. Dijo Alá: ciertamente nosotros hicimos descender el Recuerdo y ciertamente lo guardamos. El musulmán sabe que el Corán es un recuerdo guardado por la guarda de Alá, no se cambia ni se pierde."
+        },
+        {
+          "t": "q",
+          "x": "Esta escritura divina --sin lugar a duda-- es una guía para quienes son conscientes de Dios",
+          "ref": "Corán 2:2"
+        },
+        {
+          "t": "h2",
+          "x": "La Luz, la Guía, la Misericordia y la Curación"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: oh gente, ciertamente os llegó una prueba de vuestro Señor e hicimos descender hacia vosotros una luz clara. El musulmán se ilumina con la luz clara del Corán en las tinieblas de las pruebas y los deseos. Dijo Alá: y hacemos descender del Corán lo que es curación y misericordia para los creyentes. El musulmán trata el Corán como curación de su corazón y misericordia de su Señor. Dijo Alá: di: es guía y curación para los que creen, y los que no creen tienen sordera en sus oídos y es ceguera para ellos. El musulmán cree en el Corán y le es guía y curación, no ceguera ni sordera."
+        },
+        {
+          "t": "q",
+          "x": "¡OH GENTES! Ha llegado a vosotros una manifestación de la verdad venida de vuestro Sustentador y os hemos hecho descender una luz clara.",
+          "ref": "Corán 4:174"
+        },
+        {
+          "t": "h2",
+          "x": "El Sabio, el Noble y el Bendito"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: Alif Lam Ra; esas son las aleyas del Libro Sabio. El musulmán sabe que las aleyas del Corán son sabias, firmes en sus palabras, sus sentidos y sus normas. Dijo Alá: y ciertamente es un Corán noble en un Libro guardado. El musulmán honra el Corán noble y sabe que está en un Libro guardado. Dijo Alá: y este es un Libro bendito que hicimos descender; seguidlo y temed, para que se os tenga misericordia. El musulmán sigue el Corán bendito y teme a su Señor buscando su misericordia."
+        },
+        {
+          "t": "q",
+          "x": "Alif. Lam. Ra.ESTOS SON MENSAJES de la escritura divina, llena de sabiduría.",
+          "ref": "Corán 10:1"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يبين الدرس تعدد أسماء القرآن دلالة على عظمته، فيذكر الكتاب والفرقان والذكر والنور والهدى والرحمة والشفاء والحكيم والكريم والمبارك، ويبين أن كل اسم يفتح باباً من أبواب فهمه والعمل به."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección explica la multiplicidad de los nombres del Corán como indicación de su grandeza: el Libro, el Criterio, el Recuerdo, la Luz, la Guía, la Misericordia, la Curación, el Sabio, el Noble y el Bendito, y que cada nombre abre una puerta de su comprensión y de la obra según él."
+        }
+      ]
+    }
+  }
+}

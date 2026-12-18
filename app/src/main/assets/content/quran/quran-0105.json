@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0105",
+  "windowId": "quran",
+  "number": 105,
+  "status": "published",
+  "titles": {
+    "ar": "أسباب النزول: فهم الآيات في سياقها",
+    "es": "Las causas de la revelación: comprender las aleyas en su contexto"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أسباب النزول هي الوقائع والأسئلة التي نزلت الآيات بسببها، ومعرفتها تعين على فهم معنى الآية ودفع الإشكال عنها وتخصيص العام وتقييد المطلق، وقد سأل الصحابة النبي عن أسباب النزول وكانوا يحرصون على معرفة السياق."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las causas de la revelación son los acontecimientos y preguntas por los que descendieron las aleyas; conocerlas ayuda a entender el sentido de la aleya, quitar la confusión, especificar lo general y restringir lo absoluto; los compañeros preguntaban al Profeta por las causas y se esforzaban por conocer el contexto."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: وإذا سألك عبادي عني فإني قريب أجيب دعوة الداع إذا دعان. فالمسلم يعلم أن الآية نزلت جواباً عن سؤال عن قرب الله فيكون الدعاء سبباً للقرب والإجابة. قال تعالى: قد سمع الله قول التي تجادلك في زوجها وتشتكي إلى الله. فالمسلم يعلم أن الآية نزلت في شكوى امرأة إلى الله فبينت سماع الله للمظلومين. قال تعالى: يسألونك عن الخمر والميسر قل فيهما إثم كبير ومنافع للناس وإثمهما أكبر من نفعهما. فالمسلم يعلم أن الآية نزلت جواباً عن سؤال عن الخمر والميسر فبينت إثمهما."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
+        },
+        {
+          "t": "h2",
+          "x": "فوائد معرفة أسباب النزول"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: ولقد نعلم أنهم يقولون إنما يعلمه بشر. فالمسلم يعلم أن الآية نزلت رداً على قول المشركين إن النبي يتعلم من بشر. قال تعالى: وما أرسلنا من قبلك إلا رجالاً نوحي إليهم فاسألوا أهل الذكر إن كنتم لا تعلمون. فالمسلم يسأل أهل العلم إذا لم يعلم سبب النزول ومعنى الآية. قال تعالى: هو الذي أنزل عليك الكتاب منه آيات محكمات. فالمسلم يعلم أن فهم الآيات يحتاج إلى معرفة سياقها ومحكمها."
+        },
+        {
+          "t": "q",
+          "x": "وَلَقَدْ نَعْلَمُ أَنَّهُمْ يَقُولُونَ إِنَّمَا يُعَلِّمُهُۥ بَشَرٌۭ ۗ لِّسَانُ ٱلَّذِى يُلْحِدُونَ إِلَيْهِ أَعْجَمِىٌّۭ وَهَٰذَا لِسَانٌ عَرَبِىٌّۭ مُّبِينٌ",
+          "ref": "النحل: 103"
+        },
+        {
+          "t": "h2",
+          "x": "الحكمة في التدرج والوقائع"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: يا أيها الذين آمنوا لا تقربوا الصلاة وأنتم سكارى حتى تعلموا ما تقولون. فالمسلم يعلم أن الآية نزلت في حال من يصلي وهو سكران فنهت عن قربان الصلاة في السكر. قال تعالى: وإن طائفتان من المؤمنين اقتتلوا فأصلحوا بينهما. فالمسلم يعلم أن الآية نزلت في نزاع وقع بين طائفتين فأمرت بالإصلاح. قال تعالى: لله ما في السماوات وما في الأرض وإن تبدوا ما في أنفسكم أو تخفوه يحاسبكم به الله. فالمسلم يعلم أن الآية نزلت في محاسبة النفس فنسخت بالتيسير والتوبة."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَقْرَبُوا۟ ٱلصَّلَوٰةَ وَأَنتُمْ سُكَٰرَىٰ حَتَّىٰ تَعْلَمُوا۟ مَا تَقُولُونَ وَلَا جُنُبًا إِلَّا عَابِرِى سَبِيلٍ حَتَّىٰ تَغْتَسِلُوا۟ ۚ وَإِن كُنتُم مَّرْضَىٰٓ أَوْ عَلَىٰ سَفَرٍ أَوْ جَآءَ أَحَدٌۭ مِّنكُم مِّنَ ٱلْغَآئِطِ أَوْ لَٰمَسْتُمُ ٱلنِّسَآءَ فَلَمْ تَجِدُوا۟ مَآءًۭ فَتَيَمَّمُوا۟ صَعِيدًۭا طَيِّبًۭا فَٱمْسَحُوا۟ بِوُجُوهِكُمْ وَأَيْدِيكُمْ ۗ إِنَّ ٱللَّهَ كَانَ عَفُوًّا غَفُورًا",
+          "ref": "النساء: 43"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: y cuando mis siervos te pregunten por Mí, ciertamente estoy cerca; respondo la súplica del que invoca cuando me invoca. El musulmán sabe que la aleya descendió como respuesta a una pregunta sobre la cercanía de Alá y que la súplica es causa de cercanía y respuesta. Dijo Alá: ciertamente Alá oyó la palabra de la que discute contigo sobre su marido y se queja a Alá. El musulmán sabe que la aleya descendió en la queja de una mujer a Alá y mostró que Alá oye a los oprimidos. Dijo Alá: te preguntan por el vino y el juego de azar; di: en ambos hay gran pecado y beneficios para la gente, y su pecado es mayor que su beneficio. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
+        },
+        {
+          "t": "h2",
+          "x": "Los beneficios de conocer las causas de la revelación"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: y ciertamente sabemos que dicen: solo le enseña un ser humano. El musulmán sabe que la aleya descendió como respuesta al dicho de los idólatras de que el Profeta aprendía de un humano. Dijo Alá: y no enviamos antes de ti sino hombres a quienes revelábamos; preguntad a la gente del recuerdo si no sabéis. El musulmán pregunta a la gente del saber cuando no conoce la causa de la revelación y el sentido de la aleya. Dijo Alá: Él es quien hizo descender sobre ti el Libro; en él hay aleyas claras. El musulmán sabe que comprender las aleyas requiere conocer su contexto y sus partes claras."
+        },
+        {
+          "t": "q",
+          "x": "Y bien sabemos que dicen: “¡Es sólo un hombre quien le imparte [todo] ésto!” --[a pesar de que] la lengua de ese a quien señalan es del todo extraña, mientras que este es un lenguaje árabe, claro [en sí mismo] y que muestra claramente la verdad [de su fuente].",
+          "ref": "Corán 16:103"
+        },
+        {
+          "t": "h2",
+          "x": "La sabiduría de la gradualidad y los acontecimientos"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: oh vosotros que habéis creído, no os acerquéis a la oración estando ebrios hasta que sepáis lo que decís. El musulmán sabe que la aleya descendió en el caso de quien oraba ebrio y prohibió acercarse a la oración en la ebriedad. Dijo Alá: y si dos grupos de creyentes luchan, reconciliadlos. El musulmán sabe que la aleya descendió en un conflicto ocurrido entre dos grupos y ordenó la reconciliación. Dijo Alá: de Alá es lo que hay en los cielos y la tierra; si mostráis lo que hay en vuestras almas o lo ocultáis, Alá os pedirá cuenta por ello. El musulmán sabe que la aleya descendió en la cuenta del alma y fue aliviada con la facilidad y el arrepentimiento."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! No os acerquéis a la oración en estado de embriaguez, [sino esperad] hasta que sepáis lo que decís; ni tampoco en un estado que requiera la ablución mayor, hasta haberos bañado --a menos que estéis de viaje [y no podáis hacerlo]. Pero si estáis enfermos o de viaje, o acabáis de hacer vuestras necesidades, o habéis cohabitado con una mujer y no encontráis agua, recurrid a tierra limpia y pasáosla ligeramente por el rostro y las manos. Ciertamente, Dios es en verdad perdonador, indulgente.",
+          "ref": "Corán 4:43"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يعرف الدرس أسباب النزول بأنها الوقائع والأسئلة التي نزلت الآيات بسببها، ويبين فوائدها في فهم المعنى ودفع الإشكال وتخصيص العام، ويذكر أمثلة من سؤال الصحابة وتدرج التشريع بحسب الوقائع."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección define las causas de la revelación como los acontecimientos y preguntas por los que descendieron las aleyas, explica su beneficio para entender el sentido, quitar la confusión y especificar lo general, y menciona ejemplos de las preguntas de los compañeros y la gradualidad de la legislación según los acontecimientos."
+        }
+      ]
+    }
+  }
+}

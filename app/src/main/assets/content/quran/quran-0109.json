@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0109",
+  "windowId": "quran",
+  "number": 109,
+  "status": "published",
+  "titles": {
+    "ar": "القراءات والتجويد: تلاوة القرآن كما أنزل",
+    "es": "Las lecturas y la recitación: recitar el Corán como descendió"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "القرآن أنزل بلسان عربي مبين، وأمر الله بترتيله وتجويده، وتواترت القراءات عن النبي بأسانيد متصلة، ومعرفة أحكام التجويد تعين على أداء الحروف ومخارجها وصفاتها، وآداب التلاوة تجمع الطهارة والخشوع والتدبر والعمل."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán descendió en lengua árabe clara, Alá ordenó recitarlo con pausa y buena recitación, las lecturas se transmitieron del Profeta con cadenas ininterrumpidas, conocer las normas de la recitación ayuda a pronunciar las letras, sus puntos de salida y sus cualidades, y las etiquetas de la recitación reúnen la pureza, la humildad, la meditación y la obra."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: ورتل القرآن ترتيلاً. فالمسلم يتلو القرآن بترتيل وتؤدة وتدبر كما أمر ربه. قال تعالى: وقرآناً فرقناه لتقرأه على الناس على مكث ونزلناه تنزيلاً. فالمسلم يقرأ القرآن على مكث وتدبر لا على عجلة. قال تعالى: كتاب أنزلناه إليك مبارك ليدبروا آياته وليتذكر أولو الألباب. فالمسلم يتدبر آيات القرآن ويتذكر بها ويعلم أنه كتاب مبارك."
+        },
+        {
+          "t": "q",
+          "x": "أَوْ زِدْ عَلَيْهِ وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا",
+          "ref": "المزمل: 4"
+        },
+        {
+          "t": "h2",
+          "x": "القراءات المتواترة والأسانيد"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: إن هذا القرآن يهدي للتي هي أقوم. فالمسلم يعلم أن القرآن بقراءاته يهدي إلى أقوم الطرق. قال تعالى: نزل به الروح الأمين على قلبك لتكون من المنذرين بلسان عربي مبين. فالمسلم يعلم أن القرآن نزل بلسان عربي مبين وأن القراءات تحفظ هذا اللسان. قال تعالى: وإنه لتنزيل رب العالمين. فالمسلم يوقن أن القرآن تنزيل رب العالمين وأن قراءاته محفوظة بتواتر."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ هَٰذَا ٱلْقُرْءَانَ يَهْدِى لِلَّتِى هِىَ أَقْوَمُ وَيُبَشِّرُ ٱلْمُؤْمِنِينَ ٱلَّذِينَ يَعْمَلُونَ ٱلصَّٰلِحَٰتِ أَنَّ لَهُمْ أَجْرًۭا كَبِيرًۭا",
+          "ref": "الإسراء: 9"
+        },
+        {
+          "t": "h2",
+          "x": "أحكام التجويد وآداب التلاوة"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: وإذا قرأت القرآن جعلنا بينك وبين الذين لا يؤمنون بالآخرة حجاباً مستوراً. فالمسلم يستعيذ بالله عند قراءة القرآن ويعلم أن الله يحجبه عن المعرضين. قال تعالى: فإذا قرأت القرآن فاستعذ بالله من الشيطان الرجيم. فالمسلم يستعيذ بالله من الشيطان قبل تلاوة القرآن. قال تعالى: إنه لقرآن كريم في كتاب مكنون لا يمسه إلا المطهرون. فالمسلم يتطهر لتلاوة القرآن ويعظمه حق تعظيمه."
+        },
+        {
+          "t": "q",
+          "x": "فَإِذَا قَرَأْتَ ٱلْقُرْءَانَ فَٱسْتَعِذْ بِٱللَّهِ مِنَ ٱلشَّيْطَٰنِ ٱلرَّجِيمِ",
+          "ref": "النحل: 98"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: y recita el Corán con recitación pausada. El musulmán recita el Corán con pausa, calma y meditación como le ordenó su Señor. Dijo Alá: y un Corán que separamos para que lo leas a la gente con calma, y lo hicimos descender por partes. El musulmán lee el Corán con calma y meditación, no con prisa. Dijo Alá: un Libro bendito que hicimos descender hacia ti para que mediten sus aleyas y recuerden los dotados de entendimiento. El musulmán medita las aleyas del Corán, recuerda con ellas y sabe que es un Libro bendito."
+        },
+        {
+          "t": "q",
+          "x": "o añade algo más [a voluntad]; y [durante ese tiempo] recita el Qur’án pausada y claramente, con tu mente atenta a su significado.",
+          "ref": "Corán 73:4"
+        },
+        {
+          "t": "h2",
+          "x": "Las lecturas transmitidas y las cadenas"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: ciertamente este Corán guía a lo más recto. El musulmán sabe que el Corán con sus lecturas guía a los caminos más rectos. Dijo Alá: descendió con él el Espíritu Fiel sobre tu corazón para que seas de los advertidores, en lengua árabe clara. El musulmán sabe que el Corán descendió en lengua árabe clara y que las lecturas conservan esa lengua. Dijo Alá: y ciertamente es revelación del Señor de los mundos. El musulmán está seguro de que el Corán es revelación del Señor de los mundos y que sus lecturas se conservan por transmisión ininterrumpida."
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, este Qur’án muestra el camino a lo que es más recto, y anuncia a los creyentes la buena nueva de que les aguarda una gran recompensa;",
+          "ref": "Corán 17:9"
+        },
+        {
+          "t": "h2",
+          "x": "Las normas de la recitación y sus etiquetas"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: y cuando recitas el Corán, ponemos entre ti y los que no creen en el Más Allá un velo oculto. El musulmán busca refugio en Alá al recitar el Corán y sabe que Alá lo protege de los que se apartan. Dijo Alá: y cuando recites el Corán, busca refugio en Alá del Satanás expulsado. El musulmán busca refugio en Alá de Satanás antes de recitar el Corán. Dijo Alá: ciertamente es un Corán noble en un Libro guardado; no lo tocan sino los purificados. El musulmán se purifica para recitar el Corán y lo honra como merece."
+        },
+        {
+          "t": "q",
+          "x": "Y SIEMPRE que recites este Qur’an, busca refugio en Dios del maldito Satán.",
+          "ref": "Corán 16:98"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يبين الدرس أن القرآن أنزل بلسان عربي وأن الله أمر بترتيله وتجويده، وأن القراءات تواترت عن النبي بأسانيد متصلة، وأن أحكام التجويد تعين على أداء الحروف، وأن آداب التلاوة تجمع الطهارة والاستعاذة والخشوع والتدبر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección explica que el Corán descendió en lengua árabe y que Alá ordenó recitarlo con pausa y buena recitación, que las lecturas se transmitieron del Profeta con cadenas ininterrumpidas, que las normas de la recitación ayudan a pronunciar las letras y que sus etiquetas reúnen la pureza, la búsqueda de refugio, la humildad y la meditación."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0088",
+  "windowId": "quran",
+  "number": 88,
+  "status": "published",
+  "titles": {
+    "ar": "الصبر في القرآن: أنواعه وأجره وثمراته",
+    "es": "La paciencia en el Corán: sus clases, su recompensa y sus frutos"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الصبر حبس النفس على طاعة الله وعن معصيته وعلى أقداره، وقد أمر القرآن به واستعان به مع الصلاة، وذكر صبر الأنبياء على الأذى والبلاء، وجعل أجر الصابرين بغير حساب ووعدهم بالنصر والهداية والمحبة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La paciencia es contener el alma en la obediencia de Alá, lejos de su desobediencia y ante sus decretos; el Corán la ordena y pide ayuda con ella junto a la oración, menciona la paciencia de los profetas ante el daño y la prueba, y hace la recompensa de los pacientes sin cuenta y les promete victoria, guía y amor."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: يا أيها الذين آمنوا استعينوا بالصبر والصلاة إن الله مع الصابرين. فالمسلم يستعين بالصبر والصلاة في شدائده ويعلم أن الله مع الصابرين. قال تعالى: وإن تصبروا وتتقوا لا يضركم كيدهم شيئاً إن الله بما يعملون محيط. فالمسلم يصبر ويتقي ربه فيأمن كيد أعدائه لأن الله محيط بعملهم. قال تعالى: يا أيها الذين آمنوا اصبروا وصابروا ورابطوا واتقوا الله لعلكم تفلحون. فالمسلم يجمع الصبر والمصابرة والمرابطة والتقوى طلباً للفلاح."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ ۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ",
+          "ref": "البقرة: 153"
+        },
+        {
+          "t": "h2",
+          "x": "صبر الأنبياء على الأذى والبلاء"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: ولقد كذبت رسل من قبلك فصبروا على ما كذبوا وأوذوا حتى أتاهم نصرنا. فالمسلم يعلم أن الرسل كذبوا وأوذوا فصبروا حتى أتاهم نصر الله. قال تعالى: واصبر على ما يقولون واهجرهم هجراً جميلاً. فالمسلم يصبر على أذى الناس ويبتعد عنهم ابتعاداً جميلاً لا أذى فيه. قال تعالى: وإسماعيل وإدريس وذا الكفل كل من الصابرين وأدخلناهم في رحمتنا. فالمسلم يتأسى بالصابرين من الأنبياء ويرجو أن يدخله الله في رحمته."
+        },
+        {
+          "t": "q",
+          "x": "وَلَقَدْ كُذِّبَتْ رُسُلٌۭ مِّن قَبْلِكَ فَصَبَرُوا۟ عَلَىٰ مَا كُذِّبُوا۟ وَأُوذُوا۟ حَتَّىٰٓ أَتَىٰهُمْ نَصْرُنَا ۚ وَلَا مُبَدِّلَ لِكَلِمَٰتِ ٱللَّهِ ۚ وَلَقَدْ جَآءَكَ مِن نَّبَإِى۟ ٱلْمُرْسَلِينَ",
+          "ref": "الأنعام: 34"
+        },
+        {
+          "t": "h2",
+          "x": "أجر الصابرين وثمرات الصبر"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: إنما يوفى الصابرون أجرهم بغير حساب. فالمسلم يصبر على الطاعة والبلاء ويرجو الأجر الذي لا حساب له. قال تعالى: والذين صبروا ابتغاء وجه ربهم وأقاموا الصلاة وأنفقوا مما رزقناهم سراً وعلانية. فالمسلم يصبر ابتغاء وجه ربه ويقيم الصلاة وينفق في السر والعلانية. قال تعالى: والله يحب الصابرين. فالمسلم يسعى إلى الصبر لأنه يحبه الله ويرجو أن يكون من المحبوبين."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ يَٰعِبَادِ ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ رَبَّكُمْ ۚ لِلَّذِينَ أَحْسَنُوا۟ فِى هَٰذِهِ ٱلدُّنْيَا حَسَنَةٌۭ ۗ وَأَرْضُ ٱللَّهِ وَٰسِعَةٌ ۗ إِنَّمَا يُوَفَّى ٱلصَّٰبِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍۢ",
+          "ref": "الزمر: 10"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: oh vosotros que habéis creído, buscad ayuda en la paciencia y la oración; ciertamente Alá está con los pacientes. El musulmán busca ayuda en la paciencia y la oración en sus dificultades y sabe que Alá está con los pacientes. Dijo Alá: si sois pacientes y teméis, su intriga no os dañará en nada; ciertamente Alá abarca lo que hacen. El musulmán es paciente y teme a su Señor y está a salvo de la intriga de sus enemigos porque Alá abarca su obra. Dijo Alá: oh vosotros que habéis creído, sed pacientes, perseverad, manteneos firmes y temed a Alá para que prosperéis. El musulmán reúne la paciencia, la perseverancia, la firmeza y la temerosidad buscando la prosperidad."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Buscad ayuda en la paciencia y en la oración: pues, ciertamente, Dios está con los que son pacientes en la adversidad.",
+          "ref": "Corán 2:153"
+        },
+        {
+          "t": "h2",
+          "x": "La paciencia de los profetas ante el daño y la prueba"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: y ciertamente fueron desmentidos mensajeros antes de ti, y fueron pacientes ante el desmentido y el daño hasta que les llegó nuestro auxilio. El musulmán sabe que los mensajeros fueron desmentidos y dañados y fueron pacientes hasta que les llegó el auxilio de Alá. Dijo Alá: sé paciente ante lo que dicen y apártate de ellos con una separación hermosa. El musulmán es paciente ante el daño de la gente y se aparta de ellos con una separación hermosa sin daño. Dijo Alá: e Ismael, Idris y Dhul-Kifl, todos de los pacientes, y los hicimos entrar en nuestra misericordia. El musulmán toma ejemplo de los profetas pacientes y espera que Alá lo haga entrar en su misericordia."
+        },
+        {
+          "t": "q",
+          "x": "Y, ciertamente, [ya] antes de ti fueron desmentidos los enviados, y soportaron con paciencia todas esas acusaciones de falsedad y todo el daño que se les hizo, hasta que les llegó Nuestro auxilio: porque no hay poder que pueda alterar [el cumplimiento de] las promesas de Dios. Y algunas de las historias de esos enviados han llegado ya a tu conocimiento.",
+          "ref": "Corán 6:34"
+        },
+        {
+          "t": "h2",
+          "x": "La recompensa de los pacientes y los frutos de la paciencia"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: solo a los pacientes se les paga su recompensa sin cuenta. El musulmán es paciente en la obediencia y la prueba y espera la recompensa que no tiene cuenta. Dijo Alá: y los que son pacientes buscando el rostro de su Señor, establecen la oración y gastan de lo que les proveímos en secreto y en público. El musulmán es paciente buscando el rostro de su Señor, establece la oración y gasta en secreto y en público. Dijo Alá: y Alá ama a los pacientes. El musulmán se esfuerza por la paciencia porque Alá la ama y espera ser de los amados."
+        },
+        {
+          "t": "q",
+          "x": "Di: “[Así habla Dios:] ‘¡Oh siervos Míos que habéis llegado a creer! ¡Sed conscientes de vuestro Sustentador! ¡El supremo bien aguarda a los que perseveran en hacer el bien en esta vida. Y [recordad:] ancha es la tierra de Dios, [y,] ciertamente, a los que son pacientes en la adversidad les será dada su recompensa completa, sin medida!’”",
+          "ref": "Corán 39:10"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يبين الدرس أن الصبر حبس النفس على الطاعة وعن المعصية وعلى الأقدار، ويذكر الاستعانة بالصبر والصلاة وصبر الأنبياء على التكذيب والأذى، ويقرر أن أجر الصابرين بغير حساب وأن الله معهم ويحبهم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección explica que la paciencia es contener el alma en la obediencia, lejos de la desobediencia y ante los decretos, menciona la ayuda en la paciencia y la oración y la paciencia de los profetas ante el desmentido y el daño, y establece que la recompensa de los pacientes es sin cuenta y que Alá está con ellos y los ama."
+        }
+      ]
+    }
+  }
+}

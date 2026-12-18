@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0067",
+  "windowId": "quran",
+  "number": 67,
+  "status": "published",
+  "titles": {
+    "ar": "تفسير الزخرف والدخان والجاثية والأحقاف: القرآن والتوحيد والوالدين",
+    "es": "Exégesis del Ornato, el Humo, la Arrodillada y las Dunas: el Corán, la unicidad y los padres"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تجمع السور الأربع تقرير أن القرآن عربي مبين وأنه ذكر للناس، وتذكر إبراهيم وبراءته من الشرك، وأن الله يقسم رحمته ويرزق عباده، وتذكر ليلة القدر ويفرق فيها الأمر الحكيم، وتأمر باتباع الشريعة والتحذير من الهوى وبر الوالدين وطاعة الله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las cuatro suras reúnen la afirmación de que el Corán es árabe claro y recuerdo para la gente, mencionan a Abraham y su ruptura con la asociación, que Alá reparte su misericordia y provee a sus siervos, recuerdan la noche del decreto en que se detalla todo asunto sabio, y ordenan seguir la ley, temer el deseo, honrar a los padres y obedecer a Alá."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: إنا جعلناه قرآناً عربياً لعلكم تعقلون وإنه في أم الكتاب لدينا لعلي حكيم. فالمسلم يعقل القرآن العربي ويعلم أنه في أم الكتاب علي حكيم. قال تعالى: وإذ قال إبراهيم لأبيه وقومه إنني براء مما تعبدون إلا الذي فطرني فإنه سيهدين. فالمسلم يتبرأ من الشرك ويتوكل على فاطر السماوات والأرض. قال تعالى: وربك يخلق ما يشاء ويختار ما كان لهم الخيرة. فالمسلم يعلم أن الخلق والاختيار لله وحده وأنه لا يعترض على حكمه."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّا جَعَلْنَٰهُ قُرْءَٰنًا عَرَبِيًّۭا لَّعَلَّكُمْ تَعْقِلُونَ",
+          "ref": "الزخرف: 3"
+        },
+        {
+          "t": "h2",
+          "x": "القرآن ذكر وليلة القدر والزقوم والنعيم"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: وإنه لذكر لك ولقومك وسوف تسألون. فالمسلم يعلم أن القرآن شرف له ولقومه وأنه مسؤول عن تلاوته والعمل به. قال تعالى: إنا أنزلناه في ليلة مباركة إنا كنا منذرين فيها يفرق كل أمر حكيم. فالمسلم يعظم ليلة القدر ويعلم أن الله يقدر فيها الأمور بحكمته. قال تعالى: إن المتقين في مقام أمين في جنات وعيون يلبسون من سندس وإستبرق متقابلين. فالمسلم يعمل للتقوى طالباً مقام المتقين في الجنات والنعيم."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّآ أَنزَلْنَٰهُ فِى لَيْلَةٍۢ مُّبَٰرَكَةٍ ۚ إِنَّا كُنَّا مُنذِرِينَ",
+          "ref": "الدخان: 3"
+        },
+        {
+          "t": "h2",
+          "x": "الشريعة والهوى والوالدين والجن"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: ثم جعلناك على شريعة من الأمر فاتبعها ولا تتبع أهواء الذين لا يعلمون. فالمسلم يتبع شريعة الله ولا يتبع أهواء الذين لا يعلمون. قال تعالى: ووصينا الإنسان بوالديه إحساناً حملته أمه كرهاً ووضعته كرهاً. فالمسلم يبر والديه إحساناً ويعلم مشقة الحمل والوضع. قال تعالى: وإذ صرفنا إليك نفراً من الجن يستمعون القرآن فلما حضروه قالوا أنصتوا. فالمسلم يعلم أن الجن سمعوا القرآن فأسلموا وأنه هداية للثقلين جميعاً."
+        },
+        {
+          "t": "q",
+          "x": "وَوَصَّيْنَا ٱلْإِنسَٰنَ بِوَٰلِدَيْهِ إِحْسَٰنًا ۖ حَمَلَتْهُ أُمُّهُۥ كُرْهًۭا وَوَضَعَتْهُ كُرْهًۭا ۖ وَحَمْلُهُۥ وَفِصَٰلُهُۥ ثَلَٰثُونَ شَهْرًا ۚ حَتَّىٰٓ إِذَا بَلَغَ أَشُدَّهُۥ وَبَلَغَ أَرْبَعِينَ سَنَةًۭ قَالَ رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَٰلِحًۭا تَرْضَىٰهُ وَأَصْلِحْ لِى فِى ذُرِّيَّتِىٓ ۖ إِنِّى تُبْتُ إِلَيْكَ وَإِنِّى مِنَ ٱلْمُسْلِمِينَ",
+          "ref": "الأحقاف: 15"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: ciertamente lo hicimos un Corán árabe para que comprendáis, y ciertamente está en la Madre del Libro junto a nosotros, elevado, sabio. El musulmán comprende el Corán árabe y sabe que está en la Madre del Libro, elevado y sabio. Dijo Alá: y cuando Abraham dijo a su padre y a su pueblo: ciertamente soy inocente de lo que adoráis, excepto quien me creó, pues Él me guiará. El musulmán se declara inocente de la asociación y confía en el creador de los cielos y la tierra. Dijo Alá: y tu Señor crea lo que quiere y elige; no tienen elección. El musulmán sabe que la creación y la elección son de Alá solo y que no se opone a su juicio."
+        },
+        {
+          "t": "q",
+          "x": "ciertamente, la hemos hecho un discurso en lengua árabe, para que podáis abarcarla con vuestra razón.",
+          "ref": "Corán 43:3"
+        },
+        {
+          "t": "h2",
+          "x": "El Corán como recuerdo, la noche del decreto, el árbol de Zaqqum y el Paraíso"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: y ciertamente es un recuerdo para ti y para tu pueblo, y seréis preguntados. El musulmán sabe que el Corán es honor para él y su pueblo y que será preguntado por su recitación y su obra. Dijo Alá: ciertamente lo hicimos descender en una noche bendita; ciertamente somos advertidores; en ella se detalla todo asunto sabio. El musulmán honra la noche del decreto y sabe que Alá decreta en ella los asuntos con su sabiduría. Dijo Alá: ciertamente los temerosos están en un lugar seguro, en jardines y fuentes, vestidos de seda fina y brocado, frente a frente. El musulmán obra por la temerosidad buscando la morada de los temerosos en los jardines y la delicia."
+        },
+        {
+          "t": "q",
+          "x": "Ciertamente, la hemos hecho descender en una noche bendita: pues, realmente, hemos estado advirtiendo continuamente [al hombre].",
+          "ref": "Corán 44:3"
+        },
+        {
+          "t": "h2",
+          "x": "La ley, el deseo, los padres y los genios"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: luego te pusimos sobre una ley del asunto; síguela y no sigas los deseos de quienes no saben. El musulmán sigue la ley de Alá y no sigue los deseos de quienes no saben. Dijo Alá: y encomendamos al ser humano el bien a sus padres; su madre lo llevó con molestia y lo dio a luz con molestia. El musulmán honra a sus padres con benevolencia y conoce la fatiga del embarazo y el parto. Dijo Alá: y cuando dirigimos hacia ti a un grupo de genios que escucharan el Corán, cuando lo presenciaron dijeron: escuchad en silencio. El musulmán sabe que los genios oyeron el Corán y se hicieron musulmanes y que es guía para humanos y genios todos."
+        },
+        {
+          "t": "q",
+          "x": "Y [ENTRE lo mejor de las acciones rectas que] hemos ordenado al hombre [está] el trato bondadoso a sus padres. Con dolor le llevó su madre, y con dolor le parió; y el embarazo y su total dependencia de ella duraron treinta meses. Y entonces, cuando alcanza la madurez y cumple cuarenta años, dice [el justo]: “¡Oh Sustentador mío! ¡Inspira en mí un agradecimiento continuo por esas bendiciones Tuyas con las que me has agraciado a mí y a mis padres, y para que obre rectamente [en una forma] que sea de Tu agrado; y concédeme rectitud en mi descendencia [también]. Realmente, a Ti me he vuelto en arrepentimiento: pues soy, realmente, de los que se han sometido a Ti!”",
+          "ref": "Corán 46:15"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تقرر السور أن القرآن عربي حكيم وذكر وشرف، وتذكر براءة إبراهيم من الشرك وأن الله يخلق ويختار ويقسم الرزق، وتعظم ليلة القدر، وتأمر باتباع الشريعة وترك الهوى وبر الوالدين، وتذكر إسلام نفر من الجن."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las suras afirman que el Corán es árabe, sabio, recuerdo y honor, mencionan la inocencia de Abraham de la asociación, que Alá crea, elige y reparte el sustento, honran la noche del decreto, ordenan seguir la ley, dejar el deseo, honrar a los padres y mencionan el Islam de un grupo de genios."
+        }
+      ]
+    }
+  }
+}

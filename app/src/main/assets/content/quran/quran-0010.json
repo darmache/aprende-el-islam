@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0010",
+  "windowId": "quran",
+  "number": 10,
+  "status": "published",
+  "titles": {
+    "ar": "كتب التفسير المشهورة ومناهج المفسرين",
+    "es": "Los libros famosos de exégesis y los métodos de los exegetas"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "كتب التفسير المشهورة متنوعة المناهج: منها المأثور كتفسير الطبري وابن كثير، والفقهي كتفسير القرطبي، والأدبي اللغوي كالزمخشري، والميسر المعاصر كتفسير السعدي، واختيار المسلم كتاباً مناسباً لمستواه يعينه على فهم القرآن وتدبره وعمل هديه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los libros famosos de exégesis tienen métodos variados: entre ellos el tradicional, como la exégesis de at-Tabari e Ibn Kathir; el jurídico, como la exégesis de al-Qurtubi; el literario lingüístico, como el de az-Zamajshari; y el fácil contemporáneo, como la exégesis de as-Saadi; y elegir el musulmán un libro adecuado a su nivel lo ayuda a comprender el Corán, reflexionarlo y obrar con su guía."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "من أوسع كتب التفسير جامع البيان للطبري الذي جمع أقوال الصحابة والتابعين ولغة العرب ووجوه القراءات بترتيب المصحف، ومن أشهرها تفسير ابن كثير الذي يجمع المأثور مع قصص الأنبياء وإعراب آيات. قال تعالى: لتبين للناس ما نزل إليهم. فالمسلم القارئ لتفسير الطبري وابن كثير يجد بياناً مأثوراً موثوقاً لآيات ربه. قال النبي ﷺ: من طلب العلم بأمانة من كتب أهل الثقة اهتدى إلى فهم القرآن بلا هوى. فالمسلم الطالب للعلم من كتب الثقات يهتدي إلى فهم كلام ربه. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "وَيَوْمَ نَبْعَثُ فِى كُلِّ أُمَّةٍۢ شَهِيدًا عَلَيْهِم مِّنْ أَنفُسِهِمْ ۖ وَجِئْنَا بِكَ شَهِيدًا عَلَىٰ هَٰٓؤُلَآءِ ۚ وَنَزَّلْنَا عَلَيْكَ ٱلْكِتَٰبَ تِبْيَٰنًۭا لِّكُلِّ شَىْءٍۢ وَهُدًۭى وَرَحْمَةًۭ وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+          "ref": "النحل: 89"
+        },
+        {
+          "t": "h2",
+          "x": "التفسير الفقهي والأدبي والميسر المعاصر"
+        },
+        {
+          "t": "p",
+          "x": "تفسير القرطبي يركز على أحكام الآيات واستنباط الفقه منها مع ذكر الخلاف والعلماء، وتفسير الزمخشري يركز على البلاغة العربية وإعجاز النظم القرآني، وتفسير السعدي المعاصر يشرح المعاني بعبارة سهلة قريبة من كل قارئ. قال تعالى: هذا بيان للناس وهدى وموعظة للمتقين. فالمسلم القارئ لتفسير السعدي يجد بياناً وهدى وموعظة قريبة لفهمه. قال النبي ﷺ: من قرأ القرآن بفهم من تفسير موثوق عمل بهديه في حياته. فالمسلم القارئ للتفسير الموثوق يعمل بهدي القرآن في حياته. قال تعالى: أفلا يتدبرون القرآن. فالمسلم يتدبر آيات ربه بمساعدة تفسير ميسر يناسب مستواه وقدرته. قال تعالى: كتاب أنزلناه إليك مبارك ليدبروا آياته. فالمسلم يتدبر آيات كتابه المبارك بمعونة أمهات التفاسير الموثوقة."
+        },
+        {
+          "t": "q",
+          "x": "هَٰذَا بَيَانٌۭ لِّلنَّاسِ وَهُدًۭى وَمَوْعِظَةٌۭ لِّلْمُتَّقِينَ",
+          "ref": "ال عمران: 138"
+        },
+        {
+          "t": "h2",
+          "x": "كيف يختار المسلم كتاب تفسير مناسباً لمستواه؟"
+        },
+        {
+          "t": "p",
+          "x": "يختار المسلم كتاب تفسيره بحسب مستواه: المبتدئ يبدأ بالميسر المختصر، والمتوسط يقرأ ابن كثير والسعدي، والباحث يرجع إلى الطبري والقرطبي والرازي بضوابط أهل العلم، ويقرأ كل تفسير مع المصحف وقلب متدبر. قال تعالى: وما يعلم تأويله إلا الله والراسخون في العلم يقولون آمنا به. فالمسلم يختار تفسير الراسخين في العلم ليأمن من تأويل أهل الهوى والأهواء. قال النبي ﷺ: خيركم من تعلم القرآن وعلمه فتعلم تفسيره من أئمة ثقات وعلمه أهله. فالمسلم يتعلم التفسير ويعلمه أهله وإخوانه بما تعلم من كتب موثوقة. قال تعالى: وقل رب زدني علماً. فالمسلم يسأل ربه زيادة العلم في تفسير كتابه وتلاوته وتدبره وعمله به. قال تعالى: إن هذا القرآن يهدي للتي هي أقوم. فالمسلم يهتدي بأقوم الطرق المفسرة لهداية كتاب ربه في حياته."
+        },
+        {
+          "t": "q",
+          "x": "فَتَعَٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًۭا",
+          "ref": "طه: 114"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Entre los libros de exégesis más amplios: Yami al-bayan de at-Tabari, que reunió las palabras de los compañeros y los sucesores, la lengua de los árabes y los rostros de las recitaciones en el orden del libro; y entre los más famosos, la exégesis de Ibn Kathir, que reúne lo tradicional con las historias de los profetas y el análisis de las aleyas. Dijo Alá: para que expliques a la gente lo que se les hizo descender. El musulmán lector de la exégesis de at-Tabari e Ibn Kathir encuentra una explicación tradicional fiable de las aleyas de su Señor. Dijo el Profeta ﷺ: quien busca el conocimiento con fidelidad de los libros de la gente de confianza, es guiado a comprender el Corán sin deseo. El musulmán que busca el conocimiento de los libros de los dignos de confianza es guiado a comprender la palabra de su Señor. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "pues un Día suscitaremos a un testigo de cada comunidad, de entre ellos mismos, para que testifique en su contra.Y a ti [también, Oh Profeta,] te hemos suscitado para que des testimonio de esos [a quienes llegue tu mensaje], ya que hemos hecho descender sobre ti esta escritura divina, gradualmente, como aclaración de todas las cosas, y como guía, misericordia y buena nueva para todos los que se han sometido a Dios.",
+          "ref": "Corán 16:89"
+        },
+        {
+          "t": "h2",
+          "x": "La exégesis jurídica, literaria y la fácil contemporánea"
+        },
+        {
+          "t": "p",
+          "x": "La exégesis de al-Qurtubi se concentra en las normas de las aleyas y en deducir la jurisprudencia de ellas, mencionando la discrepancia y a los sabios; y la exégesis de az-Zamajshari se concentra en la elocuencia árabe y el milagro del orden coránico; y la exégesis contemporánea de as-Saadi explica los significados con una expresión fácil y cercana a todo lector. Dijo Alá: esto es una explicación para la gente, y una guía y una exhortación para los temerosos. El musulmán lector de la exégesis de as-Saadi encuentra una explicación, una guía y una exhortación cercanas a su comprensión. Dijo el Profeta ﷺ: quien lee el Corán comprendiéndolo con una exégesis fiable, obra con su guía en su vida. El musulmán que lee la exégesis fiable obra con la guía del Corán en su vida. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "esto [debería ser] una clara lección para toda la humanidad, y una guía y advertencia para los conscientes de Dios.",
+          "ref": "Corán 3:138"
+        },
+        {
+          "t": "h2",
+          "x": "Cómo elige el musulmán un libro de exégesis adecuado a su nivel"
+        },
+        {
+          "t": "p",
+          "x": "El musulmán elige su libro de exégesis según su nivel: el principiante empieza por lo fácil y resumido, el intermedio lee Ibn Kathir y as-Saadi, y el investigador vuelve a at-Tabari, al-Qurtubi y ar-Razi, con los controles de la gente de conocimiento, y lee cada exégesis con el libro y un corazón reflexivo. Dijo Alá: y no conoce su interpretación sino Alá, y los firmes en conocimiento dicen: creemos en él. El musulmán elige la exégesis de los firmes en conocimiento, para estar a salvo de la interpretación de la gente del deseo y las pasiones. Dijo el Profeta ﷺ: el mejor de vosotros es quien aprende el Corán y lo enseña; aprende, pues, su exégesis de imames dignos de confianza, y la enseña a su familia. El musulmán aprende la exégesis y la enseña a su familia y a sus hermanos, con lo que aprendió de libros fiables. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "[Sabe,] pues, [que] Dios está sublimemente exaltado, [es] el Supremo Rey, la Suprema Verdad: y [sabiendo esto,] no te precipites con el Qur’án, antes de que te sea revelado por entero, sino di [siempre]: “¡Oh Sustentador mío, auméntame en conocimiento!”",
+          "ref": "Corán 20:114"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "كتب التفسير المأثورة كالطبري وابن كثير تجمع البيان الموثوق، والفقهية كالقرطبي تستنبط الأحكام، والأدبية كالزمخشري تبرز الإعجاز البياني، والميسرة كالسعدي تقرب المعاني، ويختار المسلم ما يناسب مستواه بقلب متدبر وعمل بهدي القرآن."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los libros tradicionales de exégesis, como at-Tabari e Ibn Kathir, reúnen la explicación fiable; los jurídicos, como al-Qurtubi, deducen las normas; los literarios, como az-Zamajshari, destacan el milagro elocuente; y los fáciles, como as-Saadi, acercan los significados, y el musulmán elige lo adecuado a su nivel, con un corazón reflexivo y obra con la guía del Corán."
+        }
+      ]
+    }
+  }
+}

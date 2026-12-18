@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0026",
+  "windowId": "quran",
+  "number": 26,
+  "status": "published",
+  "titles": {
+    "ar": "تفسير النساء من الآية 101 إلى 176: صلاة الخوف وتحذير المنافقين والمواريث",
+    "es": "Exégesis de las Mujeres, de la aleya 101 a la 176: la oración en el miedo, la advertencia contra los hipócritas y las herencias"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تختم سورة النساء بأحكام الصلاة في السفر والخوف، وتحذر من المنافقين المتربصين، وتذكر نعمة الله على القائمين بالقسط، وتنظم ميراث الكلالة، فتجمع بين حفظ العبادة والدماء والأموال في أمة متماسكة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La sura de las Mujeres se cierra con las normas de la oración en el viaje y el miedo, advierte contra los hipócritas que acechan, recuerda el favor de Alá sobre los que mantienen la justicia y regula la herencia de quien no deja hijos ni padres, reuniendo la guarda de la adoración, la sangre y los bienes en una comunidad cohesionada."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: وإذا ضربتم في الأرض فليس عليكم جناح أن تقصروا من الصلاة إن خفتم أن يفتنكم الذين كفروا. فالمسلم يقصر الصلاة في السفر والخوف رحمة من ربه، ويأخذ حذره من عدوه. قال تعالى: إن المنافقين يخادعون الله وهو خادعهم وإذا قاموا إلى الصلاة قاموا كسالى يراءون الناس. فالمسلم يتقي نفاق الصلاة الكسولة المرائية ويرى أنه خادع نفسه. قال تعالى: إنا أنزلنا إليك الكتاب بالحق لتحكم بين الناس بما أراك الله ولا تكن للخائنين خصيماً. فالمسلم يحكم بالحق والعدل ولا ينصر خائناً على مظلوم."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا ضَرَبْتُمْ فِى ٱلْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَن تَقْصُرُوا۟ مِنَ ٱلصَّلَوٰةِ إِنْ خِفْتُمْ أَن يَفْتِنَكُمُ ٱلَّذِينَ كَفَرُوٓا۟ ۚ إِنَّ ٱلْكَٰفِرِينَ كَانُوا۟ لَكُمْ عَدُوًّۭا مُّبِينًۭا",
+          "ref": "النساء: 101"
+        },
+        {
+          "t": "h2",
+          "x": "نعمة الله على القائمين بالقسط والمجاهدين"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: ومن يكسب خطيئة أو إثماً ثم يرم به بريئاً فقد احتمل بهتاناً وإثماً مبيناً. فالمسلم يحفظ لسانه من رمي البريء ولا يحمل إثم غيره عمداً. قال تعالى: والذين قتلوا في سبيل الله فلن يضل أعمالهم سيهديهم ويصلح بالهم. فالمسلم يعلم أن الذي يقتل في سبيل الله لا يضيع عمله بل يهديه الله ويصلح حاله. قال تعالى: يا أيها الناس قد جاءكم برهان من ربكم وأنزلنا إليكم نوراً مبيناً. فالمسلم يستضيء بنور القرآن وبرهانه ويستمسك بحبل ربه."
+        },
+        {
+          "t": "q",
+          "x": "وَمَن يَعْمَلْ سُوٓءًا أَوْ يَظْلِمْ نَفْسَهُۥ ثُمَّ يَسْتَغْفِرِ ٱللَّهَ يَجِدِ ٱللَّهَ غَفُورًۭا رَّحِيمًۭا",
+          "ref": "النساء: 110"
+        },
+        {
+          "t": "h2",
+          "x": "ميراث الكلالة والوصية بالحق"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: يستفتونك قل الله يفتيكم في الكلالة إن امرؤ هلك ليس له ولد وله أخت فلها نصف ما ترك وهو يرثها إن لم يكن لها ولد. فالمسلم يعلم أن المواريث حكم من الله لا اجتهاد هوى فيها. قال تعالى: ولا تقتلوا أنفسكم إن الله كان بكم رحيماً. فالمسلم يحفظ نفسه من الإيذاء والانتحار ويقتل شهوته لا نفسه. قال تعالى: لا خير في كثير من نجواهم إلا من أمر بصدقة أو معروف أو إصلاح بين الناس. فالمسلم يجعل حديثه في الصدقة والمعروف وإصلاح ذات البين."
+        },
+        {
+          "t": "q",
+          "x": "يَسْتَفْتُونَكَ قُلِ ٱللَّهُ يُفْتِيكُمْ فِى ٱلْكَلَٰلَةِ ۚ إِنِ ٱمْرُؤٌا۟ هَلَكَ لَيْسَ لَهُۥ وَلَدٌۭ وَلَهُۥٓ أُخْتٌۭ فَلَهَا نِصْفُ مَا تَرَكَ ۚ وَهُوَ يَرِثُهَآ إِن لَّمْ يَكُن لَّهَا وَلَدٌۭ ۚ فَإِن كَانَتَا ٱثْنَتَيْنِ فَلَهُمَا ٱلثُّلُثَانِ مِمَّا تَرَكَ ۚ وَإِن كَانُوٓا۟ إِخْوَةًۭ رِّجَالًۭا وَنِسَآءًۭ فَلِلذَّكَرِ مِثْلُ حَظِّ ٱلْأُنثَيَيْنِ ۗ يُبَيِّنُ ٱللَّهُ لَكُمْ أَن تَضِلُّوا۟ ۗ وَٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمٌۢ",
+          "ref": "النساء: 176"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: cuando viajéis por la tierra, no hay culpa en que acortéis la oración si teméis que os pongan a prueba los que no creen. El musulmán acorta la oración en el viaje y el miedo por misericordia de su Señor, y toma precauciones ante su enemigo. Dijo Alá: los hipócritas engañan a Alá y Él les paga con su engaño; cuando se levantan a la oración, se levantan perezosos, por ostentación ante la gente. El musulmán teme la oración perezosa y ostentosa del hipócrita y sabe que se engaña a sí mismo. Dijo Alá: te hicimos descender el Libro con la verdad para que juzgues entre la gente como Alá te mostró, y no seas defensor de los traidores. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Y CUANDO salgáis por la tierra [a combatir] no incurriréis en falta si acortáis vuestras oraciones si teméis que los que se empeñan en negar la verdad os ataquen por sorpresa: pues, ciertamente, quienes niegan la verdad son vuestros enemigos declarados.",
+          "ref": "Corán 4:101"
+        },
+        {
+          "t": "h2",
+          "x": "El favor de Alá sobre los que mantienen la justicia y los combatientes"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: quien adquiere una falta o un pecado y luego acusa de ello a un inocente, ha cargado con una calumnia y un pecado evidente. El musulmán guarda su lengua de acusar al inocente y no carga con el pecado de otro a sabiendas. Dijo Alá: y los que fueron matados en la causa de Alá, Él no hará perder sus obras; los guiará y mejorará su estado. El musulmán sabe que quien muere en la causa de Alá no pierde su obra, sino que Alá lo guía y mejora su situación. Dijo Alá: oh gente, os ha llegado una prueba de vuestro Señor, e hicimos descender para vosotros una luz clara. El musulmán se ilumina con la luz del Corán y su prueba y se aferra al vínculo de su Señor."
+        },
+        {
+          "t": "q",
+          "x": "Sin embargo, quien obre mal o sea injusto consigo mismo y luego pida perdón a Dios, hallará que Dios es indulgente, dispensador de gracia:",
+          "ref": "Corán 4:110"
+        },
+        {
+          "t": "h2",
+          "x": "La herencia de quien no deja descendencia directa y el testamento con verdad"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: os piden decisión; di: Alá os decide sobre el caso de quien no deja hijos ni padres; si un hombre perece sin hijos y tiene una hermana, ella tendrá la mitad de lo que dejó, y él la hereda a ella si ella no tiene hijos. El musulmán sabe que las herencias son un juicio de Alá, no una opinión del deseo. Dijo Alá: no os matéis a vosotros mismos; ciertamente Alá ha sido misericordioso con vosotros. El musulmán guarda su persona del daño y del suicidio y mata su deseo, no a sí mismo. Dijo Alá: no hay bien en muchas de sus conversaciones secretas, sino en quien ordena una limosna, un bien o la reconciliación entre la gente. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "TE PIDEN un dictamen. Di: “[Así] os dictamina Dios las leyes relativas a la [herencia de] aquellos que no dejen herederos directos: Si un hombre muere sin dejar hijos pero tiene una hermana, esta heredará la mitad de lo que deje, y él será su heredero si ella muere sin dejar hijos. Pero si tiene dos hermanas, estas heredarán [conjuntamente] dos tercios de lo que deje; y si tiene hermanos y hermanas, entonces a cada varón le corresponderá la parte de dos hembras.” Dios os aclara [todo esto] para que no os extraviéis; y Dios conoce todas las cosas.",
+          "ref": "Corán 4:176"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "ختام السورة يحفظ صلاة المسافر والخائف، ويحذر من نفاق الصلاة والكلام، ويقرر العدل في الحكم والدماء، وينظم ميراث الكلالة، ويوجه النجوى إلى الصدقة والمعروف والإصلاح."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El cierre de la sura guarda la oración del viajero y del que teme, advierte contra la hipocresía en la oración y la palabra, establece la justicia en el juicio y la sangre, regula la herencia de quien no deja hijos ni padres y orienta la conversación secreta a la limosna, el bien y la reconciliación."
+        }
+      ]
+    }
+  }
+}

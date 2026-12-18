@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0113",
+  "windowId": "quran",
+  "number": 113,
+  "status": "published",
+  "titles": {
+    "ar": "آداب تلاوة القرآن: الطهارة والخشوع والتدبر",
+    "es": "Las etiquetas de la recitación del Corán: la pureza, la humildad y la meditación"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "لتلاوة القرآن آداب ظاهرة وباطنة: فالظاهرة الطهارة والسواك والنظافة والاستقبال والاستعاذة، والباطنة الخشوع وحضور القلب والتدبر والتعظيم والإخلاص، وقد أمر القرآن بها وحث عليها النبي وجعل لقارئ القرآن أجراً عظيماً."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La recitación del Corán tiene etiquetas externas e internas: las externas son la pureza, el cepillo de dientes, la limpieza, la orientación y la búsqueda de refugio; las internas son la humildad, la presencia del corazón, la meditación, el respeto y la sinceridad; el Corán las ordenó, el Profeta las recomendó e hizo al recitador una gran recompensa."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: إنه لقرآن كريم في كتاب مكنون لا يمسه إلا المطهرون. فالمسلم يتطهر لتلاوة القرآن ويعلم أنه لا يمس المصحف إلا المطهر. قال تعالى: فإذا قرأت القرآن فاستعذ بالله من الشيطان الرجيم. فالمسلم يستعيذ بالله من الشيطان عند بدء التلاوة. قال تعالى: ورتل القرآن ترتيلاً. فالمسلم يرتل القرآن ويتأنى في قراءته ولا يستعجل."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّهُۥ لَقُرْءَانٌۭ كَرِيمٌۭ",
+          "ref": "الواقعة: 77"
+        },
+        {
+          "t": "h2",
+          "x": "حضور القلب والخشوع والتعظيم"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: الله نزل أحسن الحديث كتاباً متشابهاً مثاني تقشعر منه جلود الذين يخشون ربهم ثم تلين جلودهم وقلوبهم إلى ذكر الله. فالمسلم إذا تلا القرآن خشع قلبه وتلين جلده لذكر الله. قال تعالى: إنما المؤمنون الذين إذا ذكر الله وجلت قلوبهم وإذا تليت عليهم آياته زادتهم إيماناً. فالمسلم تزيده آيات القرآن إيماناً ووجلاً عند ذكر الله. قال تعالى: وإذا قرئ القرآن فاستمعوا له وأنصتوا لعلكم ترحمون. فالمسلم ينصت للقرآن ويستمع إليه بخشوع طالباً رحمة الله."
+        },
+        {
+          "t": "q",
+          "x": "ٱللَّهُ نَزَّلَ أَحْسَنَ ٱلْحَدِيثِ كِتَٰبًۭا مُّتَشَٰبِهًۭا مَّثَانِىَ تَقْشَعِرُّ مِنْهُ جُلُودُ ٱلَّذِينَ يَخْشَوْنَ رَبَّهُمْ ثُمَّ تَلِينُ جُلُودُهُمْ وَقُلُوبُهُمْ إِلَىٰ ذِكْرِ ٱللَّهِ ۚ ذَٰلِكَ هُدَى ٱللَّهِ يَهْدِى بِهِۦ مَن يَشَآءُ ۚ وَمَن يُضْلِلِ ٱللَّهُ فَمَا لَهُۥ مِنْ هَادٍ",
+          "ref": "الزمر: 23"
+        },
+        {
+          "t": "h2",
+          "x": "الإخلاص والعمل والنهي عن هجر القرآن"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: قل إنما أنا بشر مثلكم يوحى إلي أنما إلهكم إله واحد فمن كان يرجو لقاء ربه فليعمل عملاً صالحاً ولا يشرك بعبادة ربه أحداً. فالمسلم يتلو القرآن ويعمل به مخلصاً لله لا يشرك في تلاوته ولا في عمله أحداً. قال تعالى: وقال الرسول يا رب إن قومي اتخذوا هذا القرآن مهجوراً. فالمسلم يحذر هجر القرآن تلاوةً وتدبراً وعملاً. قال تعالى: كتاب أنزلناه إليك مبارك ليدبروا آياته وليتذكر أولو الألباب. فالمسلم يتلو القرآن متدبراً متذكراً عاملاً بما فيه."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ إِنَّمَآ أَنَا۠ بَشَرٌۭ مِّثْلُكُمْ يُوحَىٰٓ إِلَىَّ أَنَّمَآ إِلَٰهُكُمْ إِلَٰهٌۭ وَٰحِدٌۭ ۖ فَمَن كَانَ يَرْجُوا۟ لِقَآءَ رَبِّهِۦ فَلْيَعْمَلْ عَمَلًۭا صَٰلِحًۭا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِۦٓ أَحَدًۢا",
+          "ref": "الكهف: 110"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: ciertamente es un Corán noble en un Libro guardado; no lo tocan sino los purificados. El musulmán se purifica para recitar el Corán y sabe que no toca el Mushaf sino el puro. Dijo Alá: y cuando recites el Corán, busca refugio en Alá del Satanás expulsado. El musulmán busca refugio en Alá de Satanás al empezar la recitación. Dijo Alá: y recita el Corán con recitación pausada. El musulmán recita el Corán con recitación pausada, se toma su tiempo y no se apresura."
+        },
+        {
+          "t": "q",
+          "x": "¡En verdad, es un discurso realmente noble,",
+          "ref": "Corán 56:77"
+        },
+        {
+          "t": "h2",
+          "x": "La presencia del corazón, la humildad y el respeto"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: Alá hizo descender el mejor relato, un Libro semejante, repetido, del que se erizan las pieles de los que temen a su Señor y luego se suavizan sus pieles y sus corazones al recuerdo de Alá. El musulmán, cuando recita el Corán, humilla su corazón y su piel se ablanda al recuerdo de Alá. Dijo Alá: ciertamente los creyentes son los que cuando se menciona a Alá se estremecen sus corazones y cuando se les recitan sus aleyas les aumentan en fe. El musulmán recibe más fe de las aleyas del Corán y temor al mencionar a Alá. Dijo Alá: y cuando se recita el Corán, escuchadlo y callad para que se os tenga misericordia. El musulmán escucha el Corán con humildad buscando la misericordia de Alá."
+        },
+        {
+          "t": "q",
+          "x": "Dios hace descender la mejor de las enseñanzas en forma de una escritura divina con total coherencia interna, que repite cada formulación [de la verdad] de diversas formas --[una escritura divina] ante la cual se estremece la piel de los que temen a su Sustentador: [pero] después su piel y sus corazones se distienden con el recuerdo de [la gracia de] Dios....Así es la guía de Dios: con ella guía Él a quien quiere [ser guiado] –pero aquel a quien Dios deja que se extravíe jamás podrá hallar quien le guíe.",
+          "ref": "Corán 39:23"
+        },
+        {
+          "t": "h2",
+          "x": "La sinceridad, la obra y dejar el abandono del Corán"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: di: no soy sino un ser humano como vosotros; se me revela que vuestro dios es un Dios único; quien espera el encuentro con su Señor, que obre una obra buena y no asocie a nadie en la adoración de su Señor. El musulmán recita el Corán y obra según él con sinceridad para Alá, sin asociar a nadie en su recitación ni en su obra. Dijo Alá: y dijo el Mensajero: Señor mío, ciertamente mi pueblo tomó este Corán como algo abandonado. El musulmán teme abandonar el Corán en su recitación, su meditación y su obra. Dijo Alá: un Libro bendito que hicimos descender hacia ti para que mediten sus aleyas y recuerden los dotados de entendimiento. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Di [Oh Profeta]: “¡Soy sólo un mortal como todos vosotros. Me ha sido revelado que vuestro Dios es un Dios Único. Así pues, quien espere [con anhelo y temor] el encuentro con su Sustentador [en el Día del Juicio], que haga buenas obras, y que no atribuya parte en la adoración debida a su Sustentador a nadie ni a nada!”",
+          "ref": "Corán 18:110"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يبين الدرس آداب التلاوة الظاهرة من الطهارة والاستعاذة والترتيل، والباطنة من الخشوع وحضور القلب والتعظيم والإخلاص، ويأمر بالاستماع والإنصات والعمل بالقرآن ويحذر من هجره."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección explica las etiquetas externas de la recitación: la pureza, la búsqueda de refugio y la recitación pausada, y las internas: la humildad, la presencia del corazón, el respeto y la sinceridad, y ordena escuchar con atención y obrar según el Corán y advierte de abandonarlo."
+        }
+      ]
+    }
+  }
+}

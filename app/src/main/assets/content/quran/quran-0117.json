@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0117",
+  "windowId": "quran",
+  "number": 117,
+  "status": "published",
+  "titles": {
+    "ar": "موضوعات قرآنية: العبادات وأركان الإسلام",
+    "es": "Temas coránicos: las adoraciones y los pilares del Islam"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قرر القرآن العبادات التي هي صلة العبد بربه: الصلاة التي تواظب على أوقاتها وتنهى عن الفحشاء، والزكاة التي تطهر المال والنفس، والصيام الذي كتب لتحقيق التقوى، والحج الذي هو حق لله على المستطيع، والذكر الذي تطمئن به القلوب."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán estableció las adoraciones que son el vínculo del siervo con su Señor: la oración, que se guarda en sus tiempos y prohíbe la deshonestidad; el zakat, que purifica el dinero y el alma; el ayuno, que se prescribió para lograr la temerosidad; el Hayy, que es un derecho de Alá sobre quien puede; y el recuerdo, con el que se sosiegan los corazones."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: إن الصلاة كانت على المؤمنين كتاباً موقوتاً. فالمسلم يحافظ على الصلاة في أوقاتها ويعلم أنها موقوتة عليه. قال تعالى: اتل ما أوحي إليك من الكتاب وأقم الصلاة إن الصلاة تنهى عن الفحشاء والمنكر ولذكر الله أكبر. فالمسلم يقيم الصلاة التي تنهاه عن الفحشاء والمنكر ويجعل ذكر الله أكبر همه. قال تعالى: حافظوا على الصلوات والصلاة الوسطى وقوموا لله قانتين. فالمسلم يحافظ على الصلوات كلها ويقوم لله قانتاً خاشعاً."
+        },
+        {
+          "t": "q",
+          "x": "فَإِذَا قَضَيْتُمُ ٱلصَّلَوٰةَ فَٱذْكُرُوا۟ ٱللَّهَ قِيَٰمًۭا وَقُعُودًۭا وَعَلَىٰ جُنُوبِكُمْ ۚ فَإِذَا ٱطْمَأْنَنتُمْ فَأَقِيمُوا۟ ٱلصَّلَوٰةَ ۚ إِنَّ ٱلصَّلَوٰةَ كَانَتْ عَلَى ٱلْمُؤْمِنِينَ كِتَٰبًۭا مَّوْقُوتًۭا",
+          "ref": "النساء: 103"
+        },
+        {
+          "t": "h2",
+          "x": "الزكاة والصيام"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: وأقيموا الصلاة وآتوا الزكاة وأنفقوا في سبيل الله. فالمسلم يقيم الصلاة ويؤتي الزكاة وينفق في سبيل الله. قال تعالى: يا أيها الذين آمنوا كتب عليكم الصيام كما كتب على الذين من قبلكم لعلكم تتقون. فالمسلم يصوم طاعة لله طالباً التقوى. قال تعالى: شهر رمضان الذي أنزل فيه القرآن هدى للناس وبينات من الهدى والفرقان. فالمسلم يعظم شهر رمضان ويعلم أنه شهر القرآن والهدى والفرقان."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 183"
+        },
+        {
+          "t": "h2",
+          "x": "الحج والذكر وتزكية النفس"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: ولله على الناس حج البيت من استطاع إليه سبيلاً. فالمسلم يحج بيت الله إذا استطاع إلى ذلك سبيلاً ويعلم أنه حق لله عليه. قال تعالى: وأذن في الناس بالحج يأتوك رجالاً وعلى كل ضامر يأتين من كل فج عميق. فالمسلم يستجيب لنداء إبراهيم بالحج ويشهد منافع دينه. قال تعالى: ألا بذكر الله تطمئن القلوب. فالمسلم يكثر من ذكر الله فتطمئن قلبه وتزكو نفسه."
+        },
+        {
+          "t": "q",
+          "x": "فِيهِ ءَايَٰتٌۢ بَيِّنَٰتٌۭ مَّقَامُ إِبْرَٰهِيمَ ۖ وَمَن دَخَلَهُۥ كَانَ ءَامِنًۭا ۗ وَلِلَّهِ عَلَى ٱلنَّاسِ حِجُّ ٱلْبَيْتِ مَنِ ٱسْتَطَاعَ إِلَيْهِ سَبِيلًۭا ۚ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ عَنِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 97"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: ciertamente la oración es sobre los creyentes una obligación a tiempos determinados. El musulmán guarda la oración en sus tiempos y sabe que le está fijada. Dijo Alá: recita lo que se te reveló del Libro y establece la oración; ciertamente la oración prohíbe la deshonestidad y el mal, y el recuerdo de Alá es mayor. El musulmán establece la oración que le prohíbe la deshonestidad y el mal y hace del recuerdo de Alá su mayor preocupación. Dijo Alá: guardad las oraciones y la oración media y levantaos ante Alá con devoción. El musulmán guarda todas las oraciones y se levanta ante Alá humilde y devoto."
+        },
+        {
+          "t": "q",
+          "x": "Y cuando hayáis acabado la oración, recordad a Dios --de pie, sentados y acostados; y cuando de nuevo os sintáis seguros, cumplid [plenamente] con vuestras oraciones. Ciertamente, para los creyentes la oración es en verdad un deber sagrado ligado a tiempos concretos [del día].",
+          "ref": "Corán 4:103"
+        },
+        {
+          "t": "h2",
+          "x": "El zakat y el ayuno"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: y estableced la oración, dad el zakat y gastad en la causa de Alá. El musulmán establece la oración, da el zakat y gasta en la causa de Alá. Dijo Alá: oh vosotros que habéis creído, se os prescribió el ayuno como se prescribió a los que fueron antes de vosotros, para que seáis temerosos. El musulmán ayuna por obediencia a Alá buscando la temerosidad. Dijo Alá: el mes de Ramadán en el que descendió el Corán, guía para la gente y pruebas claras de la guía y el criterio. El musulmán honra el mes de Ramadán y sabe que es el mes del Corán, la guía y el criterio."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito el ayuno como se les prescribió a los que os precedieron, para que os mantengáis conscientes de Dios:",
+          "ref": "Corán 2:183"
+        },
+        {
+          "t": "h2",
+          "x": "El Hayy, el recuerdo y la purificación del alma"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: y de Alá es el Hayy de la Casa, obligación sobre quien puede un camino hacia ella. El musulmán peregrina a la Casa de Alá si puede y sabe que es un derecho de Alá sobre él. Dijo Alá: y proclama entre la gente el Hayy; vendrán a ti a pie y sobre toda montura flaca, vendrán de todo camino profundo. El musulmán responde a la llamada de Abraham con el Hayy y presencia los beneficios de su religión. Dijo Alá: ¿acaso no es con el recuerdo de Alá como se sosiegan los corazones? El musulmán recuerda mucho a Alá, se sosiega su corazón y se purifica su alma."
+        },
+        {
+          "t": "q",
+          "x": "en donde hay mensajes claros. [Es] el lugar en el que Abraham se situaba; quien entra en él encuentra paz interior. Así, la peregrinación al Templo es un deber impuesto por Dios a todos aquellos que puedan realizarla. Y en cuanto a aquellos que niegan la verdad --ciertamente, Dios puede prescindir de todos los mundos.",
+          "ref": "Corán 3:97"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يبين الدرس العبادات التي قررها القرآن: الصلاة في أوقاتها الناهية عن الفحشاء، والزكاة المطهرة للمال، والصيام المحقق للتقوى، والحج حق الله على المستطيع، والذكر الذي تطمئن به القلوب."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección explica las adoraciones establecidas por el Corán: la oración en sus tiempos que prohíbe la deshonestidad, el zakat que purifica el dinero, el ayuno que logra la temerosidad, el Hayy como derecho de Alá sobre quien puede y el recuerdo que sosiega los corazones."
+        }
+      ]
+    }
+  }
+}

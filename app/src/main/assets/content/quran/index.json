@@ -1,6 +1,1087 @@
 {
   "schemaVersion": 1,
   "windowId": "quran",
-  "count": 0,
-  "lessons": []
+  "count": 120,
+  "lessons": [
+    {
+      "id": "quran-0001",
+      "number": 1,
+      "status": "published",
+      "titles": {
+        "ar": "ما تفسير القرآن ولماذا ندرسه؟",
+        "es": "Qué es la exégesis del Corán y por qué estudiarla"
+      }
+    },
+    {
+      "id": "quran-0002",
+      "number": 2,
+      "status": "published",
+      "titles": {
+        "ar": "آداب تلاوة القرآن وتدبره",
+        "es": "Etiquetas de recitar el Corán y reflexionar sobre él"
+      }
+    },
+    {
+      "id": "quran-0003",
+      "number": 3,
+      "status": "published",
+      "titles": {
+        "ar": "أسباب النزول وفوائد معرفتها",
+        "es": "Las causas del descenso y los beneficios de conocerlas"
+      }
+    },
+    {
+      "id": "quran-0004",
+      "number": 4,
+      "status": "published",
+      "titles": {
+        "ar": "السور المكية والمدنية وخصائصها",
+        "es": "Las suras mequíes y mediníes y sus características"
+      }
+    },
+    {
+      "id": "quran-0005",
+      "number": 5,
+      "status": "published",
+      "titles": {
+        "ar": "المحكم والمتشابه في آيات القرآن",
+        "es": "Lo claro y lo ambiguo en las aleyas del Corán"
+      }
+    },
+    {
+      "id": "quran-0006",
+      "number": 6,
+      "status": "published",
+      "titles": {
+        "ar": "الناسخ والمنسوخ في القرآن",
+        "es": "Lo abrogante y lo abrogado en el Corán"
+      }
+    },
+    {
+      "id": "quran-0007",
+      "number": 7,
+      "status": "published",
+      "titles": {
+        "ar": "العام والخاص والمطلق والمقيد في فهم الآيات",
+        "es": "Lo general, lo particular, lo absoluto y lo restringido al comprender las aleyas"
+      }
+    },
+    {
+      "id": "quran-0008",
+      "number": 8,
+      "status": "published",
+      "titles": {
+        "ar": "ضوابط التفسير الصحيح والتحذير من القول على الله بلا علم",
+        "es": "Controles de la exégesis correcta y advertencia contra hablar de Alá sin conocimiento"
+      }
+    },
+    {
+      "id": "quran-0009",
+      "number": 9,
+      "status": "published",
+      "titles": {
+        "ar": "ترجمة معاني القرآن وتفسيره بلغات أخرى",
+        "es": "Traducción de los significados del Corán y su exégesis en otras lenguas"
+      }
+    },
+    {
+      "id": "quran-0010",
+      "number": 10,
+      "status": "published",
+      "titles": {
+        "ar": "كتب التفسير المشهورة ومناهج المفسرين",
+        "es": "Los libros famosos de exégesis y los métodos de los exegetas"
+      }
+    },
+    {
+      "id": "quran-0011",
+      "number": 11,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الفاتحة ومطلع البقرة: أصناف الناس الثلاثة",
+        "es": "Exégesis de la Apertura y el comienzo de la Vaca: las tres clases de gente"
+      }
+    },
+    {
+      "id": "quran-0012",
+      "number": 12,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير البقرة من الآية 21 إلى 74: عبادة الله وخلق آدم",
+        "es": "Exégesis de la Vaca, de la aleya 21 a la 74: la adoración de Alá y la creación de Adán"
+      }
+    },
+    {
+      "id": "quran-0013",
+      "number": 13,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير البقرة من الآية 75 إلى 141: موقف بني إسرائيل وتحويل القبلة",
+        "es": "Exégesis de la Vaca, de la aleya 75 a la 141: la actitud de los hijos de Israel y el cambio de quibla"
+      }
+    },
+    {
+      "id": "quran-0014",
+      "number": 14,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير البقرة من الآية 142 إلى 182: القبلة والتوحيد والبر",
+        "es": "Exégesis de la Vaca, de la aleya 142 a la 182: la quibla, el tawhid y la piedad"
+      }
+    },
+    {
+      "id": "quran-0015",
+      "number": 15,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الصيام والحج في البقرة من الآية 183 إلى 200",
+        "es": "Exégesis del ayuno y el Hayy en la Vaca, de la aleya 183 a la 200"
+      }
+    },
+    {
+      "id": "quran-0016",
+      "number": 16,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير البقرة من الآية 201 إلى 220: الدنيا والآخرة والإنفاق",
+        "es": "Exégesis de la Vaca, de la aleya 201 a la 220: la vida presente, la otra y el gasto"
+      }
+    },
+    {
+      "id": "quran-0017",
+      "number": 17,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير البقرة من الآية 221 إلى 242: الزواج والطلاق والرضاع",
+        "es": "Exégesis de la Vaca, de la aleya 221 a la 242: el matrimonio, el divorcio y la lactancia"
+      }
+    },
+    {
+      "id": "quran-0018",
+      "number": 18,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير البقرة من الآية 243 إلى 260: طالوت وآية الكرسي وإحياء الموتى",
+        "es": "Exégesis de la Vaca, de la aleya 243 a la 260: Talut, la aleya del Trono y dar vida a los muertos"
+      }
+    },
+    {
+      "id": "quran-0019",
+      "number": 19,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير البقرة من الآية 261 إلى 274: آداب الإنفاق ومثله",
+        "es": "Exégesis de la Vaca, de la aleya 261 a la 274: las etiquetas del gasto y su ejemplo"
+      }
+    },
+    {
+      "id": "quran-0020",
+      "number": 20,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير البقرة من الآية 275 إلى 286: الربا والدين وخواتيم البقرة",
+        "es": "Exégesis de la Vaca, de la aleya 275 a la 286: la usura, la deuda y los finales de la Vaca"
+      }
+    },
+    {
+      "id": "quran-0021",
+      "number": 21,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير آل عمران من الآية 1 إلى 32: الكتاب المحكم وتوحيد الله",
+        "es": "Exégesis de la familia de Imrán, de la aleya 1 a la 32: el Libro claro y la unicidad de Alá"
+      }
+    },
+    {
+      "id": "quran-0022",
+      "number": 22,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير آل عمران من الآية 33 إلى 92: آل عمران ومريم وعيسى وإبراهيم",
+        "es": "Exégesis de la familia de Imrán, de la aleya 33 a la 92: la familia de Imrán, María, Jesús y Abraham"
+      }
+    },
+    {
+      "id": "quran-0023",
+      "number": 23,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير آل عمران من الآية 93 إلى 200: الاعتصام والأخلاق والثبات",
+        "es": "Exégesis de la familia de Imrán, de la aleya 93 a la 200: la unión, las virtudes y la firmeza"
+      }
+    },
+    {
+      "id": "quran-0024",
+      "number": 24,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير النساء من الآية 1 إلى 43: حقوق اليتامى والنساء والأرحام",
+        "es": "Exégesis de las Mujeres, de la aleya 1 a la 43: los derechos de los huérfanos, las mujeres y los parientes"
+      }
+    },
+    {
+      "id": "quran-0025",
+      "number": 25,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير النساء من الآية 44 إلى 100: طاعة الله والأمانة والهجرة",
+        "es": "Exégesis de las Mujeres, de la aleya 44 a la 100: la obediencia a Alá, la confianza y la emigración"
+      }
+    },
+    {
+      "id": "quran-0026",
+      "number": 26,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير النساء من الآية 101 إلى 176: صلاة الخوف وتحذير المنافقين والمواريث",
+        "es": "Exégesis de las Mujeres, de la aleya 101 a la 176: la oración en el miedo, la advertencia contra los hipócritas y las herencias"
+      }
+    },
+    {
+      "id": "quran-0027",
+      "number": 27,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير المائدة من الآية 1 إلى 26: الوفاء بالعقود ونعم الله على بني إسرائيل",
+        "es": "Exégesis de la Mesa, de la aleya 1 a la 26: cumplir los pactos y los favores de Alá a los hijos de Israel"
+      }
+    },
+    {
+      "id": "quran-0028",
+      "number": 28,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير المائدة من الآية 27 إلى 86: هابيل وقابيل وحرمة النفس",
+        "es": "Exégesis de la Mesa, de la aleya 27 a la 86: Abel, Caín y la inviolabilidad de la vida"
+      }
+    },
+    {
+      "id": "quran-0029",
+      "number": 29,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير المائدة من الآية 87 إلى 120: الخمر والمائدة وشهادة عيسى",
+        "es": "Exégesis de la Mesa, de la aleya 87 a la 120: el vino, la mesa y el testimonio de Jesús"
+      }
+    },
+    {
+      "id": "quran-0030",
+      "number": 30,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الأنعام من الآية 1 إلى 36: خلق السماوات والأرض وإبراهيم والحجة",
+        "es": "Exégesis de los Rebaños, de la aleya 1 a la 36: la creación de los cielos y la tierra, Abraham y la prueba"
+      }
+    },
+    {
+      "id": "quran-0031",
+      "number": 31,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الأنعام من الآية 83 إلى 165: الرسل والغيب وأحكام الطعام",
+        "es": "Exégesis de los Rebaños, de la aleya 83 a la 165: los mensajeros, lo oculto y las normas de la comida"
+      }
+    },
+    {
+      "id": "quran-0032",
+      "number": 32,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الأعراف من الآية 1 إلى 79: آدم وإبليس وميثاق الله",
+        "es": "Exégesis de los Altos, de la aleya 1 a la 79: Adán, Satanás y el pacto de Alá"
+      }
+    },
+    {
+      "id": "quran-0033",
+      "number": 33,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الأعراف من الآية 80 إلى 206: لوط وشعيب وموسى والطور",
+        "es": "Exégesis de los Altos, de la aleya 80 a la 206: Lot, Shuaib, Moisés y el Monte"
+      }
+    },
+    {
+      "id": "quran-0034",
+      "number": 34,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الأنفال من الآية 1 إلى 75: بدر والجهاد والولاء بالإيمان",
+        "es": "Exégesis del Botín, de la aleya 1 a la 75: Badr, el combate y la lealtad por la fe"
+      }
+    },
+    {
+      "id": "quran-0035",
+      "number": 35,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير التوبة من الآية 1 إلى 72: البراءة من المشركين والتوبة والجهاد",
+        "es": "Exégesis del Arrepentimiento, de la aleya 1 a la 72: la ruptura con los asociadores, el arrepentimiento y el combate"
+      }
+    },
+    {
+      "id": "quran-0036",
+      "number": 36,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير التوبة من الآية 73 إلى 129: الصدقة والتوبة وبيعة النصرة",
+        "es": "Exégesis del Arrepentimiento, de la aleya 73 a la 129: la limosna, el arrepentimiento y el pacto de apoyo"
+      }
+    },
+    {
+      "id": "quran-0037",
+      "number": 37,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير يونس من الآية 1 إلى 109: آيات التوحيد والموعظة واليقين",
+        "es": "Exégesis de Jonás, de la aleya 1 a la 109: las señales de la unicidad, la exhortación y la certeza"
+      }
+    },
+    {
+      "id": "quran-0038",
+      "number": 38,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير هود من الآية 1 إلى 123: الاستقامة والصبر وقصص الأنبياء",
+        "es": "Exégesis de Hud, de la aleya 1 a la 123: la rectitud, la paciencia y las historias de los profetas"
+      }
+    },
+    {
+      "id": "quran-0039",
+      "number": 39,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير يوسف من الآية 1 إلى 52: الرؤيا والسجن والتمكين",
+        "es": "Exégesis de José, de la aleya 1 a la 52: el sueño, la cárcel y el establecimiento"
+      }
+    },
+    {
+      "id": "quran-0040",
+      "number": 40,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير يوسف من الآية 53 إلى 111: العفو وجمع الأسرة والعبرة",
+        "es": "Exégesis de José, de la aleya 53 a la 111: el perdón, la reunión de la familia y la lección"
+      }
+    },
+    {
+      "id": "quran-0041",
+      "number": 41,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الرعد وإبراهيم: توحيد الله وثمرة الشكر والدعاء",
+        "es": "Exégesis del Trueno y Abraham: la unicidad de Alá y el fruto del agradecimiento y la súplica"
+      }
+    },
+    {
+      "id": "quran-0042",
+      "number": 42,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الحجر من الآية 1 إلى 99: حفظ الذكر وأصحاب الحجر",
+        "es": "Exégesis de Al-Hichr, de la aleya 1 a la 99: la guarda del Recuerdo y la gente de Al-Hichr"
+      }
+    },
+    {
+      "id": "quran-0043",
+      "number": 43,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير النحل من الآية 1 إلى 50: نعم الله وآيات التوحيد",
+        "es": "Exégesis de las Abejas, de la aleya 1 a la 50: los favores de Alá y las señales de la unicidad"
+      }
+    },
+    {
+      "id": "quran-0044",
+      "number": 44,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير النحل من الآية 51 إلى 128: العدل والإحسان والوفاء بالعهد",
+        "es": "Exégesis de las Abejas, de la aleya 51 a la 128: la justicia, la benevolencia y el cumplimiento del pacto"
+      }
+    },
+    {
+      "id": "quran-0045",
+      "number": 45,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الإسراء من الآية 1 إلى 52: الإسراء والوصايا العشر",
+        "es": "Exégesis del Viaje Nocturno, de la aleya 1 a la 52: el viaje nocturno y los diez mandatos"
+      }
+    },
+    {
+      "id": "quran-0046",
+      "number": 46,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الإسراء من الآية 53 إلى 111: القرآن شفاء وتكريم الإنسان",
+        "es": "Exégesis del Viaje Nocturno, de la aleya 53 a la 111: el Corán como curación y la dignidad del ser humano"
+      }
+    },
+    {
+      "id": "quran-0047",
+      "number": 47,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الكهف من الآية 1 إلى 49: أصحاب الكهف ومثل الحياة الدنيا",
+        "es": "Exégesis de la Caverna, de la aleya 1 a la 49: la gente de la caverna y el ejemplo de la vida presente"
+      }
+    },
+    {
+      "id": "quran-0048",
+      "number": 48,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الكهف من الآية 50 إلى 110: موسى والخضر وذو القرنين",
+        "es": "Exégesis de la Caverna, de la aleya 50 a la 110: Moisés y Al-Jidr, y Dhul-Qarnayn"
+      }
+    },
+    {
+      "id": "quran-0049",
+      "number": 49,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير مريم من الآية 1 إلى 98: زكريا ومريم والأنبياء والرحمن",
+        "es": "Exégesis de María, de la aleya 1 a la 98: Zacarías, María, los profetas y el Misericordioso"
+      }
+    },
+    {
+      "id": "quran-0050",
+      "number": 50,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير طه من الآية 1 إلى 135: موسى وفرعون والعبرة والذكر",
+        "es": "Exégesis de Ta-Ha, de la aleya 1 a la 135: Moisés, el faraón, la lección y el recuerdo"
+      }
+    },
+    {
+      "id": "quran-0051",
+      "number": 51,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الأنبياء من الآية 1 إلى 112: توحيد الرسل وابتلاء الأنبياء والرحمة",
+        "es": "Exégesis de los Profetas, de la aleya 1 a la 112: la unicidad de los mensajeros, la prueba de los profetas y la misericordia"
+      }
+    },
+    {
+      "id": "quran-0052",
+      "number": 52,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الحج من الآية 1 إلى 78: البعث والحج وتمكين المؤمنين",
+        "es": "Exégesis del Hayy, de la aleya 1 a la 78: la resurrección, el Hayy y el establecimiento de los creyentes"
+      }
+    },
+    {
+      "id": "quran-0053",
+      "number": 53,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير المؤمنون من الآية 1 إلى 118: صفات المؤمنين المفلحين",
+        "es": "Exégesis de los Creyentes, de la aleya 1 a la 118: las cualidades de los creyentes que prosperan"
+      }
+    },
+    {
+      "id": "quran-0054",
+      "number": 54,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير النور من الآية 1 إلى 64: العفة والنور وآداب البيوت",
+        "es": "Exégesis de la Luz, de la aleya 1 a la 64: la castidad, la luz y las etiquetas de las casas"
+      }
+    },
+    {
+      "id": "quran-0055",
+      "number": 55,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الفرقان من الآية 1 إلى 77: الفرقان وعباد الرحمن",
+        "es": "Exégesis del Criterio, de la aleya 1 a la 77: el Criterio y los siervos del Misericordioso"
+      }
+    },
+    {
+      "id": "quran-0056",
+      "number": 56,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الشعراء من الآية 1 إلى 104: موسى والسحرة وإبراهيم",
+        "es": "Exégesis de los Poetas, de la aleya 1 a la 104: Moisés, los magos y Abraham"
+      }
+    },
+    {
+      "id": "quran-0057",
+      "number": 57,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الشعراء من الآية 105 إلى 227: نوح وعاد وثمود ولوط والشعراء",
+        "es": "Exégesis de los Poetas, de la aleya 105 a la 227: Noé, Ad, Zamud, Lot y los poetas"
+      }
+    },
+    {
+      "id": "quran-0058",
+      "number": 58,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير النمل من الآية 1 إلى 93: سليمان وبلقيس وصالح والتوحيد",
+        "es": "Exégesis de las Hormigas, de la aleya 1 a la 93: Salomón, la reina de Saba, Salih y la unicidad"
+      }
+    },
+    {
+      "id": "quran-0059",
+      "number": 59,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير القصص من الآية 1 إلى 88: موسى ومدين وقارون والدار الآخرة",
+        "es": "Exégesis de las Historias, de la aleya 1 a la 88: Moisés, Madián, Qarún y la morada del Más Allá"
+      }
+    },
+    {
+      "id": "quran-0060",
+      "number": 60,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير العنكبوت والروم: الفتنة والهجرة وآيات الخلق",
+        "es": "Exégesis de la Araña y los Romanos: la prueba, la emigración y las señales de la creación"
+      }
+    },
+    {
+      "id": "quran-0061",
+      "number": 61,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير لقمان والسجدة: الحكمة ووصايا الأب وثمرة الإيمان",
+        "es": "Exégesis de Luqman y la Postración: la sabiduría, los consejos del padre y el fruto de la fe"
+      }
+    },
+    {
+      "id": "quran-0062",
+      "number": 62,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الأحزاب من الآية 1 إلى 73: التوحيد والاقتداء بالنبي وآداب البيت",
+        "es": "Exégesis de los Confederados, de la aleya 1 a la 73: la unicidad, seguir al Profeta y las etiquetas del hogar"
+      }
+    },
+    {
+      "id": "quran-0063",
+      "number": 63,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير سبأ وفاطر ويس: الشكر والافتقار إلى الله وإحياء الأرض",
+        "es": "Exégesis de Saba, el Originador y Ya-Sin: el agradecimiento, la pobreza ante Alá y la vida de la tierra"
+      }
+    },
+    {
+      "id": "quran-0064",
+      "number": 64,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الصافات وص: التوحيد وقصة الذبيح وداود وسليمان",
+        "es": "Exégesis de los Alineados y Sad: la unicidad, el sacrificio, David y Salomón"
+      }
+    },
+    {
+      "id": "quran-0065",
+      "number": 65,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الزمر وغافر: الإخلاص والرجاء والدعاء ونصر الرسل",
+        "es": "Exégesis de las Multitudes y el Perdonador: la sinceridad, la esperanza, la súplica y el auxilio a los mensajeros"
+      }
+    },
+    {
+      "id": "quran-0066",
+      "number": 66,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير فصلت والشورى: الاستقامة والدعوة بالحسنى والعدل",
+        "es": "Exégesis de las Detalladas y la Consulta: la rectitud, la llamada con la mejor manera y la justicia"
+      }
+    },
+    {
+      "id": "quran-0067",
+      "number": 67,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الزخرف والدخان والجاثية والأحقاف: القرآن والتوحيد والوالدين",
+        "es": "Exégesis del Ornato, el Humo, la Arrodillada y las Dunas: el Corán, la unicidad y los padres"
+      }
+    },
+    {
+      "id": "quran-0068",
+      "number": 68,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير محمد والفتح: الجهاد والنصر والفتح المبين",
+        "es": "Exégesis de Muhammad y la Victoria: el combate, el auxilio y la victoria clara"
+      }
+    },
+    {
+      "id": "quran-0069",
+      "number": 69,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الحجرات وق: آداب المؤمنين والرقابة الإلهية",
+        "es": "Exégesis de las Habitaciones y Qaf: las etiquetas de los creyentes y la vigilancia divina"
+      }
+    },
+    {
+      "id": "quran-0070",
+      "number": 70,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الذاريات والطور والنجم والقمر: التوحيد والبعث ومحاسبة النفس",
+        "es": "Exégesis de las Dispersoras, el Monte, la Estrella y la Luna: la unicidad, la resurrección y el examen de sí"
+      }
+    },
+    {
+      "id": "quran-0071",
+      "number": 71,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الرحمن والواقعة والحديد: نعم الله والجزاء والإنفاق",
+        "es": "Exégesis del Misericordioso, el Acontecimiento y el Hierro: los favores de Alá, la recompensa y el gasto"
+      }
+    },
+    {
+      "id": "quran-0072",
+      "number": 72,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير المجادلة والحشر والممتحنة: سماع الله والعدل والولاء",
+        "es": "Exégesis de la Discusión, la Reunión y la Examinada: la audición de Alá, la justicia y la lealtad"
+      }
+    },
+    {
+      "id": "quran-0073",
+      "number": 73,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الصف والجمعة والمنافقون والتغابن: الصدق والبيعة والنفاق",
+        "es": "Exégesis de las Filas, el Viernes, los Hipócritas y el Desengaño: la verdad, la promesa y la hipocresía"
+      }
+    },
+    {
+      "id": "quran-0074",
+      "number": 74,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الطلاق والتحريم والملك: تقوى الله وتوبة النصوح وملك الله",
+        "es": "Exégesis del Divorcio, la Prohibición y el Reino: la temerosidad de Alá, el arrepentimiento sincero y el reino de Alá"
+      }
+    },
+    {
+      "id": "quran-0075",
+      "number": 75,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير القلم والحاقة والمعارج ونوح: الأخلاق والبعث والصبر والدعوة",
+        "es": "Exégesis del Cálamo, la Inevitable, las Gradas y Noé: el carácter, la resurrección, la paciencia y la llamada"
+      }
+    },
+    {
+      "id": "quran-0076",
+      "number": 76,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الجن والمزمل والمدثر والقيامة: قيام الليل والإنذار والبعث",
+        "es": "Exégesis de los Genios, el Envuelto, el Arropado y la Resurrección: la oración nocturna, la advertencia y la resurrección"
+      }
+    },
+    {
+      "id": "quran-0077",
+      "number": 77,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الإنسان والمرسلات والنبأ والنازعات: الجزاء والبعث والخشية",
+        "es": "Exégesis del Ser Humano, las Enviadas, la Noticia y las Arrancadoras: la recompensa, la resurrección y el temor"
+      }
+    },
+    {
+      "id": "quran-0078",
+      "number": 78,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير عبس والتكوير والانفطار والمطففين: القرآن والحساب والعدل",
+        "es": "Exégesis del Ceño Fruncido, la Oscurecida, la Hendida y los Defraudadores: el Corán, la cuenta y la justicia"
+      }
+    },
+    {
+      "id": "quran-0079",
+      "number": 79,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الانشقاق والبروج والطارق والأعلى والغاشية: الحساب والتسبيح والتدبر",
+        "es": "Exégesis del Desgarramiento, las Constelaciones, el Astro Nocturno, el Altísimo y la Envolvente: la cuenta, la glorificación y la reflexión"
+      }
+    },
+    {
+      "id": "quran-0080",
+      "number": 80,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الفجر والبلد والشمس والليل: الابتلاء والزكاة والاختيار",
+        "es": "Exégesis del Alba, la Ciudad, el Sol y la Noche: la prueba, la purificación y la elección"
+      }
+    },
+    {
+      "id": "quran-0081",
+      "number": 81,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الضحى والشرح والتين والعلق والقدر: البشارة ورفع الذكر والقراءة",
+        "es": "Exégesis de la Mañana, la Apertura, la Higuera, el Coágulo y el Decreto: la buena nueva, la elevación del recuerdo y la lectura"
+      }
+    },
+    {
+      "id": "quran-0082",
+      "number": 82,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير البينة والزلزلة والعاديات والقارعة: الإخلاص والجزاء بالعمل",
+        "es": "Exégesis de la Prueba Clara, el Terremoto, los Corceles y la Golpeante: la sinceridad y la recompensa por la obra"
+      }
+    },
+    {
+      "id": "quran-0083",
+      "number": 83,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير التكاثر والعصر والهمزة والفيل وقريش: الغفلة والوقت والكرامة",
+        "es": "Exégesis de la Multiplicación, el Tiempo, el Difamador, el Elefante y Quraish: la distracción, el tiempo y la dignidad"
+      }
+    },
+    {
+      "id": "quran-0084",
+      "number": 84,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الماعون والكوثر والكافرون والنصر والمسد: الصلاة والعطاء والتوحيد",
+        "es": "Exégesis de la Ayuda, la Abundancia, los Incrédulos, el Auxilio y la Fibra: la oración, el dar y la unicidad"
+      }
+    },
+    {
+      "id": "quran-0085",
+      "number": 85,
+      "status": "published",
+      "titles": {
+        "ar": "تفسير الإخلاص والفلق والناس: توحيد الله والاستعاذة به",
+        "es": "Exégesis de la Sinceridad, el Amanecer y los Hombres: la unicidad de Alá y buscar refugio en Él"
+      }
+    },
+    {
+      "id": "quran-0086",
+      "number": 86,
+      "status": "published",
+      "titles": {
+        "ar": "التوحيد في القرآن: أساس الرسالة وجوهر العبادة",
+        "es": "La unicidad en el Corán: fundamento del mensaje y esencia de la adoración"
+      }
+    },
+    {
+      "id": "quran-0087",
+      "number": 87,
+      "status": "published",
+      "titles": {
+        "ar": "الرحمة في القرآن: سعة رحمة الله ورحمة النبي والمؤمنين",
+        "es": "La misericordia en el Corán: la amplitud de la misericordia de Alá y la misericordia del Profeta y los creyentes"
+      }
+    },
+    {
+      "id": "quran-0088",
+      "number": 88,
+      "status": "published",
+      "titles": {
+        "ar": "الصبر في القرآن: أنواعه وأجره وثمراته",
+        "es": "La paciencia en el Corán: sus clases, su recompensa y sus frutos"
+      }
+    },
+    {
+      "id": "quran-0089",
+      "number": 89,
+      "status": "published",
+      "titles": {
+        "ar": "العدل في القرآن: أمر الله وحاجة المجتمعات",
+        "es": "La justicia en el Corán: la orden de Alá y la necesidad de las sociedades"
+      }
+    },
+    {
+      "id": "quran-0090",
+      "number": 90,
+      "status": "published",
+      "titles": {
+        "ar": "الدعاء في القرآن: العبادة والقرب والإجابة",
+        "es": "La súplica en el Corán: la adoración, la cercanía y la respuesta"
+      }
+    },
+    {
+      "id": "quran-0091",
+      "number": 91,
+      "status": "published",
+      "titles": {
+        "ar": "الأخلاق في القرآن: خلق النبي ومكارم المؤمنين",
+        "es": "La moral en el Corán: el carácter del Profeta y las virtudes de los creyentes"
+      }
+    },
+    {
+      "id": "quran-0092",
+      "number": 92,
+      "status": "published",
+      "titles": {
+        "ar": "العلم في القرآن: طلب المعرفة وخشية العالم",
+        "es": "El conocimiento en el Corán: buscar el saber y el temor del sabio"
+      }
+    },
+    {
+      "id": "quran-0093",
+      "number": 93,
+      "status": "published",
+      "titles": {
+        "ar": "الأسرة في القرآن: السكن والمودة وبر الوالدين",
+        "es": "La familia en el Corán: el sosiego, el afecto y honrar a los padres"
+      }
+    },
+    {
+      "id": "quran-0094",
+      "number": 94,
+      "status": "published",
+      "titles": {
+        "ar": "المال في القرآن: الأمانة والإنفاق والاعتدال",
+        "es": "El dinero en el Corán: la confianza, el gasto y la moderación"
+      }
+    },
+    {
+      "id": "quran-0095",
+      "number": 95,
+      "status": "published",
+      "titles": {
+        "ar": "القصص في القرآن: العبرة والثبات ودعوة الأنبياء",
+        "es": "Las historias del Corán: la lección, la firmeza y la llamada de los profetas"
+      }
+    },
+    {
+      "id": "quran-0096",
+      "number": 96,
+      "status": "published",
+      "titles": {
+        "ar": "أسماء الله الحسنى في القرآن: معرفتها ودعاؤها",
+        "es": "Los nombres hermosos de Alá en el Corán: conocerlos e invocarlos"
+      }
+    },
+    {
+      "id": "quran-0097",
+      "number": 97,
+      "status": "published",
+      "titles": {
+        "ar": "الآخرة في القرآن: الموت والبعث والحساب والجزاء",
+        "es": "El Más Allá en el Corán: la muerte, la resurrección, la cuenta y la recompensa"
+      }
+    },
+    {
+      "id": "quran-0098",
+      "number": 98,
+      "status": "published",
+      "titles": {
+        "ar": "السنن الإلهية في القرآن: قوانين الاجتماع والتمكين والابتلاء",
+        "es": "Las leyes de Alá en el Corán: las leyes de la sociedad, el establecimiento y la prueba"
+      }
+    },
+    {
+      "id": "quran-0099",
+      "number": 99,
+      "status": "published",
+      "titles": {
+        "ar": "الإعجاز في القرآن: البيان والغيبيات والتشريع",
+        "es": "El milagro del Corán: la elocuencia, lo oculto y la legislación"
+      }
+    },
+    {
+      "id": "quran-0100",
+      "number": 100,
+      "status": "published",
+      "titles": {
+        "ar": "خصائص القرآن: الهداية والعالمية والحفظ واليسر",
+        "es": "Las características del Corán: la guía, la universalidad, la conservación y la facilidad"
+      }
+    },
+    {
+      "id": "quran-0101",
+      "number": 101,
+      "status": "published",
+      "titles": {
+        "ar": "أسماء القرآن وصفاته: الكتاب والفرقان والذكر والنور",
+        "es": "Los nombres y cualidades del Corán: el Libro, el Criterio, el Recuerdo y la Luz"
+      }
+    },
+    {
+      "id": "quran-0102",
+      "number": 102,
+      "status": "published",
+      "titles": {
+        "ar": "المكي والمدني: خصائص كل منهما وفوائد معرفتهما",
+        "es": "Lo mequí y lo medinés: las características de cada uno y el beneficio de conocerlos"
+      }
+    },
+    {
+      "id": "quran-0103",
+      "number": 103,
+      "status": "published",
+      "titles": {
+        "ar": "المحكم والمتشابه: فهم النصوص وموقف الراسخين",
+        "es": "Lo claro y lo ambiguo: la comprensión de los textos y la posición de los firmes en el saber"
+      }
+    },
+    {
+      "id": "quran-0104",
+      "number": 104,
+      "status": "published",
+      "titles": {
+        "ar": "الناسخ والمنسوخ: الحكمة والتدرج في التشريع",
+        "es": "Lo abrogante y lo abrogado: la sabiduría y la gradualidad en la legislación"
+      }
+    },
+    {
+      "id": "quran-0105",
+      "number": 105,
+      "status": "published",
+      "titles": {
+        "ar": "أسباب النزول: فهم الآيات في سياقها",
+        "es": "Las causas de la revelación: comprender las aleyas en su contexto"
+      }
+    },
+    {
+      "id": "quran-0106",
+      "number": 106,
+      "status": "published",
+      "titles": {
+        "ar": "الأمثال في القرآن: تقريب المعاني وتثبيت الحقائق",
+        "es": "Los ejemplos del Corán: acercar los sentidos y afirmar las realidades"
+      }
+    },
+    {
+      "id": "quran-0107",
+      "number": 107,
+      "status": "published",
+      "titles": {
+        "ar": "الوحي ونزول القرآن: كيف كلم الله عباده",
+        "es": "La revelación y el descenso del Corán: cómo habló Alá a sus siervos"
+      }
+    },
+    {
+      "id": "quran-0108",
+      "number": 108,
+      "status": "published",
+      "titles": {
+        "ar": "جمع القرآن وترتيبه: حفظ الله لكتابه",
+        "es": "La recopilación del Corán y su orden: la conservación de su Libro por Alá"
+      }
+    },
+    {
+      "id": "quran-0109",
+      "number": 109,
+      "status": "published",
+      "titles": {
+        "ar": "القراءات والتجويد: تلاوة القرآن كما أنزل",
+        "es": "Las lecturas y la recitación: recitar el Corán como descendió"
+      }
+    },
+    {
+      "id": "quran-0110",
+      "number": 110,
+      "status": "published",
+      "titles": {
+        "ar": "الإعجاز البياني: بلاغة القرآن ونظمه",
+        "es": "El milagro de la elocuencia: la retórica del Corán y su composición"
+      }
+    },
+    {
+      "id": "quran-0111",
+      "number": 111,
+      "status": "published",
+      "titles": {
+        "ar": "التفسير بالمأثور: تفسير القرآن بالقرآن وبالسنة وأقوال الصحابة",
+        "es": "La interpretación por transmisión: el Corán por el Corán, la Sunna y los dichos de los compañeros"
+      }
+    },
+    {
+      "id": "quran-0112",
+      "number": 112,
+      "status": "published",
+      "titles": {
+        "ar": "التفسير بالرأي وشروط المفسر",
+        "es": "La interpretación por opinión y las condiciones del comentarista"
+      }
+    },
+    {
+      "id": "quran-0113",
+      "number": 113,
+      "status": "published",
+      "titles": {
+        "ar": "آداب تلاوة القرآن: الطهارة والخشوع والتدبر",
+        "es": "Las etiquetas de la recitación del Corán: la pureza, la humildad y la meditación"
+      }
+    },
+    {
+      "id": "quran-0114",
+      "number": 114,
+      "status": "published",
+      "titles": {
+        "ar": "حفظ القرآن ومراجعته: فضله وطرائقه",
+        "es": "Memorizar el Corán y repasarlo: su virtud y sus métodos"
+      }
+    },
+    {
+      "id": "quran-0115",
+      "number": 115,
+      "status": "published",
+      "titles": {
+        "ar": "تدبر القرآن والعمل به: القرآن منهاج حياة",
+        "es": "Meditar el Corán y obrar según él: el Corán como proyecto de vida"
+      }
+    },
+    {
+      "id": "quran-0116",
+      "number": 116,
+      "status": "published",
+      "titles": {
+        "ar": "موضوعات قرآنية: العقيدة وأركان الإيمان",
+        "es": "Temas coránicos: la creencia y los pilares de la fe"
+      }
+    },
+    {
+      "id": "quran-0117",
+      "number": 117,
+      "status": "published",
+      "titles": {
+        "ar": "موضوعات قرآنية: العبادات وأركان الإسلام",
+        "es": "Temas coránicos: las adoraciones y los pilares del Islam"
+      }
+    },
+    {
+      "id": "quran-0118",
+      "number": 118,
+      "status": "published",
+      "titles": {
+        "ar": "موضوعات قرآنية: المعاملات والأخلاق الاجتماعية",
+        "es": "Temas coránicos: las transacciones y la moral social"
+      }
+    },
+    {
+      "id": "quran-0119",
+      "number": 119,
+      "status": "published",
+      "titles": {
+        "ar": "القرآن في حياة المسلم: تلاوة وتدبر وعمل ودعاء",
+        "es": "El Corán en la vida del musulmán: recitación, meditación, obra y súplica"
+      }
+    },
+    {
+      "id": "quran-0120",
+      "number": 120,
+      "status": "published",
+      "titles": {
+        "ar": "خاتمة نافذة القرآن الكريم: الحمد والثبات والعمل",
+        "es": "Conclusión de la sección del Corán: la alabanza, la firmeza y la obra"
+      }
+    }
+  ]
 }

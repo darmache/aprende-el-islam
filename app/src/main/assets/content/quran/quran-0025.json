@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0025",
+  "windowId": "quran",
+  "number": 25,
+  "status": "published",
+  "titles": {
+    "ar": "تفسير النساء من الآية 44 إلى 100: طاعة الله والأمانة والهجرة",
+    "es": "Exégesis de las Mujeres, de la aleya 44 a la 100: la obediencia a Alá, la confianza y la emigración"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تحذر هذه الآيات من موالاة من يستهزئ بالدين ومن كتمان الشهادة، وتأمر بطاعة الله والرسول ورد الأمر إلى أهله، وتذكر فضل المجاهدين والذين يهاجرون في سبيل الله، وتبين أن الحسنات والسيئات من عند الله وأن على المؤمن التبين وعدم القتل بغير حق."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Estas aleyas advierten contra tomar por aliados a quienes se burlan de la religión y ocultar el testimonio, ordenan obedecer a Alá y al Mensajero y remitir el asunto a su gente, mencionan la excelencia de los que combaten y emigran por Alá, y explican que el bien y el mal proceden de Alá y que el creyente debe verificar y no matar sin derecho."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: ألم تر إلى الذين أوتوا نصيباً من الكتاب يشترون الضلالة ويريدون أن تضلوا السبيل. فالمسلم يعتصم بهدى الله ولا يتبع من اشترى الضلالة وأراد إضلال الناس. قال تعالى: يا أيها الذين آمنوا أطيعوا الله وأطيعوا الرسول وأولي الأمر منكم. فالمسلم يطيع الله ورسوله ويطيع ولي الأمر في المعروف. قال تعالى: وإذا جاءهم أمر من الأمن أو الخوف أذاعوا به ولو ردوه إلى الرسول وإلى أولي الأمر منهم لعلمه الذين يستنبطونه منهم. فالمسلم يتحرى الخبر ويرد الأمر إلى أهله ولا يشيعه بلا علم."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَطِيعُوا۟ ٱللَّهَ وَأَطِيعُوا۟ ٱلرَّسُولَ وَأُو۟لِى ٱلْأَمْرِ مِنكُمْ ۖ فَإِن تَنَٰزَعْتُمْ فِى شَىْءٍۢ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ إِن كُنتُمْ تُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ ۚ ذَٰلِكَ خَيْرٌۭ وَأَحْسَنُ تَأْوِيلًا",
+          "ref": "النساء: 59"
+        },
+        {
+          "t": "h2",
+          "x": "الطاعة والتحاكم إلى شرع الله"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: فلا وربك لا يؤمنون حتى يحكموك فيما شجر بينهم ثم لا يجدوا في أنفسهم حرجاً مما قضيت ويسلموا تسليماً. فالمسلم يحكم شرع الله في خصوماته ويسلم لحكمه طيبة نفسه. قال تعالى: ومن يطع الله والرسول فأولئك مع الذين أنعم الله عليهم من النبيين والصديقين والشهداء والصالحين. فالمسلم يطيع الله ورسوله ليكون مع أهل الفضل والتقوى في الآخرة. قال تعالى: يا أيها الذين آمنوا خذوا حذركم فانفروا ثبات أو انفروا جميعاً. فالمسلم يأخذ حذره ويتعاون مع إخوانه في طاعة ربه."
+        },
+        {
+          "t": "q",
+          "x": "فَلَا وَرَبِّكَ لَا يُؤْمِنُونَ حَتَّىٰ يُحَكِّمُوكَ فِيمَا شَجَرَ بَيْنَهُمْ ثُمَّ لَا يَجِدُوا۟ فِىٓ أَنفُسِهِمْ حَرَجًۭا مِّمَّا قَضَيْتَ وَيُسَلِّمُوا۟ تَسْلِيمًۭا",
+          "ref": "النساء: 65"
+        },
+        {
+          "t": "h2",
+          "x": "الهجرة والجهاد والتبين في القتال"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: ومن يهاجر في سبيل الله يجد في الأرض مراغماً كثيراً وسعة ومن يخرج من بيته مهاجراً إلى الله ورسوله ثم يدركه الموت فقد وقع أجره على الله. فالمسلم يقدم طاعة الله ولو خرج من داره ووطنه طالباً مرضاته. قال تعالى: لا يستوي القاعدون من المؤمنين غير أولي الضرر والمجاهدون في سبيل الله بأموالهم وأنفسهم. فالمسلم يعلم فضل المجاهدين ويعينهم بما يستطيع. قال تعالى: يا أيها الذين آمنوا إذا ضربتم في سبيل الله فتبينوا ولا تقولوا لمن ألقى إليكم السلام لست مؤمناً. فالمسلم يتبين قبل الحكم ولا يستعجل في إيذاء من أظهر السلام."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَمَن يُهَاجِرْ فِى سَبِيلِ ٱللَّهِ يَجِدْ فِى ٱلْأَرْضِ مُرَٰغَمًۭا كَثِيرًۭا وَسَعَةًۭ ۚ وَمَن يَخْرُجْ مِنۢ بَيْتِهِۦ مُهَاجِرًا إِلَى ٱللَّهِ وَرَسُولِهِۦ ثُمَّ يُدْرِكْهُ ٱلْمَوْتُ فَقَدْ وَقَعَ أَجْرُهُۥ عَلَى ٱللَّهِ ۗ وَكَانَ ٱللَّهُ غَفُورًۭا رَّحِيمًۭا",
+          "ref": "النساء: 100"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: ¿no has visto a quienes recibieron una parte del Libro? Compran el extravío y quieren que os extraviéis del camino. El musulmán se aferra a la guía de Alá y no sigue a quien compró el extravío y quiso extraviar a la gente. Dijo Alá: oh vosotros que habéis creído, obedeced a Alá, obedeced al Mensajero y a los que tienen autoridad entre vosotros. El musulmán obedece a Alá y a su Mensajero y obedece a la autoridad en lo lícito. Dijo Alá: cuando les llega un asunto de seguridad o de miedo, lo divulgan; si lo remitieran al Mensajero y a los que tienen autoridad entre ellos, lo conocerían los que pueden deducirlo. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Obedeced a Dios, obedeced al Enviado y a aquellos de vosotros a quienes se ha dado autoridad; y si discrepáis en algo, referidlo a Dios y al Enviado, si [en verdad] creéis en Dios y en el Último Día. Esto es lo mejor [para vosotros], y lo mejor en definitiva.",
+          "ref": "Corán 4:59"
+        },
+        {
+          "t": "h2",
+          "x": "La obediencia y el juicio según la ley de Alá"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: pero no, por tu Señor, no creerán hasta que te hagan juez de lo que disputan, y luego no encuentren en sus almas reparo a lo que juzgaste, y se sometan por completo. El musulmán somete sus disputas a la ley de Alá y acepta su juicio de buen grado. Dijo Alá: quien obedece a Alá y al Mensajero estará con quienes Alá favoreció: los profetas, los veraces, los mártires y los rectos. El musulmán obedece a Alá y a su Mensajero para estar con la gente de virtud y temerosidad en el Más Allá. Dijo Alá: oh vosotros que habéis creído, tomad vuestras precauciones y salid en grupos o salid todos juntos. El musulmán toma sus precauciones y coopera con sus hermanos en la obediencia a su Señor."
+        },
+        {
+          "t": "q",
+          "x": "¡Pero no! ¡Por tu Sustentador! No creen [en realidad] hasta que no te hagan [Oh Profeta] juez de todo aquello en lo que discrepan, y no encuentren en sus corazones obstáculo alguno para aceptar tu decisión y se sometan [a ella] por entero.",
+          "ref": "Corán 4:65"
+        },
+        {
+          "t": "h2",
+          "x": "La emigración, el combate y verificar antes de actuar"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: quien emigra por la causa de Alá encuentra en la tierra muchos lugares y amplitud; y quien sale de su casa emigrando hacia Alá y su Mensajero y le alcanza la muerte, su recompensa ha caído sobre Alá. El musulmán antepone la obediencia a Alá aunque salga de su casa y su tierra buscando su complacencia. Dijo Alá: no son iguales los que se quedan de los creyentes, excepto los impedidos, y los que combaten en la causa de Alá con sus bienes y sus almas. El musulmán conoce la excelencia de los combatientes y les ayuda en lo que puede. Dijo Alá: oh vosotros que habéis creído, cuando marchéis en la causa de Alá, verificad y no digáis a quien os saluda con la paz: no eres creyente. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Y quien abandone el ámbito del mal por la causa de Dios hallará en la tierra muchos caminos de soledad, pero también abundante vida. Y al que deje su casa huyendo del mal hacia Dios y Su Enviado, y entonces le sorprenda la muerte --Dios le tiene preparada su recompensa: pues, ciertamente, Dios es indulgente, dispensador de gracia.",
+          "ref": "Corán 4:100"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تأمر الآيات بطاعة الله ورسوله وأولي الأمر ورد الأمر إلى أهله، وتحذر من اتباع المضلين وكتمان الشهادة، وتبين فضل المجاهدين والمهاجرين، وتأمر بالتبين في القتال وحفظ الدماء."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las aleyas ordenan obedecer a Alá, a su Mensajero y a la autoridad, remitir el asunto a su gente, advierten contra seguir a los extraviados y ocultar el testimonio, explican la excelencia de los combatientes y los emigrantes, y ordenan verificar en el combate y guardar la vida."
+        }
+      ]
+    }
+  }
+}

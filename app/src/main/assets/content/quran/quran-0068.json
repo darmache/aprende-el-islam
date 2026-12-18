@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0068",
+  "windowId": "quran",
+  "number": 68,
+  "status": "published",
+  "titles": {
+    "ar": "تفسير محمد والفتح: الجهاد والنصر والفتح المبين",
+    "es": "Exégesis de Muhammad y la Victoria: el combate, el auxilio y la victoria clara"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تذكر سورة محمد حال المؤمنين والكافرين والجهاد ونصر الله من ينصره ومثل الجنة والإعراض عن القرآن والتدبر فيه، ثم تذكر سورة الفتح فتح الله لنبيه وسكينته في قلوب المؤمنين وبيعة الرضوان والرؤيا الصادقة ووصف النبي وأصحابه بالرحمة بينهم والغلظة على الكفار."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La sura de Muhammad menciona la situación de creyentes e incrédulos, el combate, el auxilio de Alá a quien le auxilia, el ejemplo del Paraíso, la aversión al Corán y su meditación; luego la sura de la Victoria menciona la victoria de Alá a su Profeta, su sosiego en los corazones de los creyentes, la promesa bajo el árbol, el sueño verdadero y la descripción del Profeta y sus compañeros con misericordia entre ellos y firmeza ante los incrédulos."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: يا أيها الذين آمنوا إن تنصروا الله ينصركم ويثبت أقدامكم. فالمسلم ينصر دين الله ورسوله فينصره الله ويثبت قدمه على الحق. قال تعالى: يا أيها الذين آمنوا أطيعوا الله وأطيعوا الرسول ولا تبطلوا أعمالكم. فالمسلم يطيع الله ورسوله ويحفظ أعماله من البطلان بالمعاصي والرياء. قال تعالى: أفلا يتدبرون القرآن أم على قلوب أقفالها. فالمسلم يتدبر القرآن ويعلم أن الإعراض عنه قفل على القلب."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِن تَنصُرُوا۟ ٱللَّهَ يَنصُرْكُمْ وَيُثَبِّتْ أَقْدَامَكُمْ",
+          "ref": "محمد: 7"
+        },
+        {
+          "t": "h2",
+          "x": "مثل الجنة والثبات والجهاد"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: مثل الجنة التي وعد المتقون فيها أنهار من ماء غير آسن وأنهار من لبن لم يتغير طعمه. فالمسلم يعمل للتقوى ويرجو الجنة التي فيها الأنهار والثمار والنعيم المقيم. قال تعالى: ولنبلونكم حتى نعلم المجاهدين منكم والصابرين ونبلو أخباركم. فالمسلم يعلم أن الابتلاء لتمييز المجاهدين والصابرين فيثبت على الحق. قال تعالى: فلا تهنوا وتدعوا إلى السلم وأنتم الأعلون والله معكم ولن يتركم أعمالكم. فالمسلم لا يضعف ولا يستسلم للباطل ويعلم أن الله معه ولا يضيع عمله."
+        },
+        {
+          "t": "q",
+          "x": "مَّثَلُ ٱلْجَنَّةِ ٱلَّتِى وُعِدَ ٱلْمُتَّقُونَ ۖ فِيهَآ أَنْهَٰرٌۭ مِّن مَّآءٍ غَيْرِ ءَاسِنٍۢ وَأَنْهَٰرٌۭ مِّن لَّبَنٍۢ لَّمْ يَتَغَيَّرْ طَعْمُهُۥ وَأَنْهَٰرٌۭ مِّنْ خَمْرٍۢ لَّذَّةٍۢ لِّلشَّٰرِبِينَ وَأَنْهَٰرٌۭ مِّنْ عَسَلٍۢ مُّصَفًّۭى ۖ وَلَهُمْ فِيهَا مِن كُلِّ ٱلثَّمَرَٰتِ وَمَغْفِرَةٌۭ مِّن رَّبِّهِمْ ۖ كَمَنْ هُوَ خَٰلِدٌۭ فِى ٱلنَّارِ وَسُقُوا۟ مَآءً حَمِيمًۭا فَقَطَّعَ أَمْعَآءَهُمْ",
+          "ref": "محمد: 15"
+        },
+        {
+          "t": "h2",
+          "x": "فتح الله وسكينته وبيعة الرضوان ووصف الصحابة"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: هو الذي أنزل السكينة في قلوب المؤمنين ليزدادوا إيماناً مع إيمانهم. فالمسلم يسأل ربه السكينة في قلبه ويزداد إيماناً عند الفتن. قال تعالى: لقد رضي الله عن المؤمنين إذ يبايعونك تحت الشجرة فعلم ما في قلوبهم فأنزل السكينة عليهم وأثابهم فتحاً قريباً. فالمسلم يعلم فضل بيعة الرضوان وأن الله يعلم ما في القلوب ويثيب الصادقين. قال تعالى: محمد رسول الله والذين معه أشداء على الكفار رحماء بينهم تراهم ركعاً سجداً يبتغون فضلاً من الله ورضواناً. فالمسلم يتخلق بأخلاق الصحابة: رحمة بين المؤمنين وعبادة وابتغاء فضل الله."
+        },
+        {
+          "t": "q",
+          "x": "هُوَ ٱلَّذِىٓ أَنزَلَ ٱلسَّكِينَةَ فِى قُلُوبِ ٱلْمُؤْمِنِينَ لِيَزْدَادُوٓا۟ إِيمَٰنًۭا مَّعَ إِيمَٰنِهِمْ ۗ وَلِلَّهِ جُنُودُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+          "ref": "الفتح: 4"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: oh vosotros que habéis creído, si auxiliáis a Alá, Él os auxiliará y afirmará vuestros pies. El musulmán auxilia la religión de Alá y de su Mensajero, y Alá le auxilia y afirma su pie en la verdad. Dijo Alá: oh vosotros que habéis creído, obedeced a Alá y obedeced al Mensajero y no anuléis vuestras obras. El musulmán obedece a Alá y a su Mensajero y guarda sus obras de anularse con pecados e hipocresía. Dijo Alá: ¿acaso no meditan el Corán, o hay cerrojos sobre sus corazones? El musulmán medita el Corán y sabe que apartarse de él es un cerrojo sobre el corazón."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Si ayudáis a [la causa de] Dios, Él os ayudará, y hará firmes vuestros pasos;",
+          "ref": "Corán 47:7"
+        },
+        {
+          "t": "h2",
+          "x": "El ejemplo del Paraíso, la firmeza y el combate"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: el ejemplo del Paraíso prometido a los temerosos: en él hay ríos de agua que no se altera, ríos de leche cuyo sabor no cambia. El musulmán obra por la temerosidad y espera el Paraíso con sus ríos, frutos y delicia eterna. Dijo Alá: y ciertamente os probaremos hasta conocer a los combatientes y pacientes entre vosotros y probar vuestras noticias. El musulmán sabe que la prueba distingue a los combatientes y pacientes y se mantiene firme en la verdad. Dijo Alá: no desfallezcáis ni llaméis a la paz mientras sois superiores y Alá está con vosotros y no os mermará vuestras obras. El musulmán no se debilita ni se rinde ante la falsedad y sabe que Alá está con él y no pierde su obra."
+        },
+        {
+          "t": "q",
+          "x": "¿[Y puede] la parábola del paraíso prometido a los que son conscientes de Dios --[un paraíso] en el que hay arroyos de agua que el tiempo no corrompe, arroyos de leche cuyo sabor nunca se altera, arroyos de vino que es delicia de quienes lo beben, arroyos de miel limpia de toda impureza, el goce de todos los frutos [de sus buenas obras], y del perdón de su Sustentador --: puede esta [parábola del paraíso] compararse con [la parábola de la recompensa de] aquellos que morarán en el fuego y a quienes se dará de beber un agua de ardiente desesperación, que les corroerá las entrañas?",
+          "ref": "Corán 47:15"
+        },
+        {
+          "t": "h2",
+          "x": "La victoria de Alá, su sosiego, la promesa bajo el árbol y la descripción de los compañeros"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: Él es quien hizo descender el sosiego en los corazones de los creyentes para que aumentaran en fe junto a su fe. El musulmán pide a su Señor sosiego en su corazón y crece en fe en las pruebas. Dijo Alá: ciertamente Alá se complació con los creyentes cuando te juraban fidelidad bajo el árbol; sabía lo que había en sus corazones, hizo descender el sosiego sobre ellos y les recompensó con una victoria cercana. El musulmán conoce la virtud de la promesa bajo el árbol y que Alá conoce lo que hay en los corazones y recompensa a los veraces. Dijo Alá: Muhammad es el Mensajero de Alá, y los que están con él son firmes ante los incrédulos, misericordiosos entre ellos; los ves inclinados y postrados buscando favor y complacencia de Alá. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Él es quien hizo descender paz interior en los corazones de los creyentes, para que se vieran reforzados en su fe --pues de Dios son todas las fuerzas del cielo y de la tierra, y Dios es omnisciente, realmente sabio;",
+          "ref": "Corán 48:4"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تأمر سورة محمد بطاعة الله والرسول ونصر الدين والتدبر في القرآن وعدم الوهن، وتبين مثل الجنة وابتلاء المجاهدين، وتذكر الفتح سكينة الله للمؤمنين وبيعة الرضوان والرؤيا الصادقة ووصف النبي وأصحابه بالرحمة والعبادة والجهاد."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La sura de Muhammad ordena obedecer a Alá y al Mensajero, auxiliar la religión, meditar el Corán y no desfallecer, explica el ejemplo del Paraíso y la prueba de los combatientes, y la sura de la Victoria menciona el sosiego de Alá en los creyentes, la promesa bajo el árbol, el sueño verdadero y la descripción del Profeta y sus compañeros con misericordia, adoración y esfuerzo."
+        }
+      ]
+    }
+  }
+}

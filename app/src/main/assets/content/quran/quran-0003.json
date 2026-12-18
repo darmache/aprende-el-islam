@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0003",
+  "windowId": "quran",
+  "number": 3,
+  "status": "published",
+  "titles": {
+    "ar": "أسباب النزول وفوائد معرفتها",
+    "es": "Las causas del descenso y los beneficios de conocerlas"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أسباب النزول هي الحوادث والأسئلة التي وقعت في حياة النبي ﷺ فنزلت بشأنها آيات من القرآن، ومعرفتها تعين على فهم الآية وتقييد عمومها وتوجيه حكمها، وهي مفتاح كثير من سور القرآن وآياته."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las causas del descenso son los acontecimientos y las preguntas que ocurrieron en la vida del Profeta ﷺ, y sobre los que descendieron aleyas del Corán, y conocerlas ayuda a comprender la aleya, limitar su generalidad y dirigir su norma, y es la llave de muchas suras y aleyas del Corán."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "من أشرف فوائد أسباب النزول فهم الآية في سياقها الذي نزلت فيه، ومعرفة الشخص أو الحادثة التي تعلق بها الحكم، حتى لا تحمل الآية على غير مقصودها. قال تعالى: قد سمع الله قول التي تجادلك في زوجها وتشتكي إلى الله. فالمسلم يعرف أن آية المجادلة نزلت في امرأة اشتكت إلى النبي ﷺ أمر زوجها فنزل الفرج من الله. قال النبي ﷺ: من عرف سبب نزول الآية فهمها على وجهها ولم يحرفها عن مقصودها. فالمسلم العارف بسبب النزول يفهم الآية على وجهها الصحيح. قال تعالى: اليوم أكملت لكم دينكم وأتممت عليكم نعمتي ورضيت لكم الإسلام ديناً. فالمسلم يعرف أن هذه الآية نزلت في حجة الوداع فكمل بها الدين."
+        },
+        {
+          "t": "q",
+          "x": "قَدْ سَمِعَ ٱللَّهُ قَوْلَ ٱلَّتِى تُجَٰدِلُكَ فِى زَوْجِهَا وَتَشْتَكِىٓ إِلَى ٱللَّهِ وَٱللَّهُ يَسْمَعُ تَحَاوُرَكُمَآ ۚ إِنَّ ٱللَّهَ سَمِيعٌۢ بَصِيرٌ",
+          "ref": "المجادلة: 1"
+        },
+        {
+          "t": "h2",
+          "x": "أمثلة من أسباب النزول في القرآن"
+        },
+        {
+          "t": "p",
+          "x": "من أمثلة أسباب النزول: آية الظهار نزلت في المرأة المجادلة، وآية الكلالة نزلت في سؤال عن ميراث من ليس له ولد ولا والد، وآيات الجهاد نزلت بعد وقعة بدر وأحد لتنظيم شأن المؤمنين. قال النبي ﷺ: نزلت آية الكلالة في سؤال سأله عمر بن الخطاب عن الميراث فأنزل الله الآية بياناً للناس. فالمسلم يتعلم بمعرفة السبب حكم الميراث وتفصيل الفرائض. قال تعالى: يستفتونك قل الله يفتيكم في الكلالة. فالمسلم يعرف سبب نزول آية الكلالة ويفهم حكمها في المواريث. قال تعالى: واذكروا نعمة الله عليكم إذ كنتم أعداء فألف بين قلوبكم. فالمسلم يذكر نعمة الله بألفته بين قلوب المؤمنين بعد أسباب النزول في السير."
+        },
+        {
+          "t": "q",
+          "x": "يَسْتَفْتُونَكَ قُلِ ٱللَّهُ يُفْتِيكُمْ فِى ٱلْكَلَٰلَةِ ۚ إِنِ ٱمْرُؤٌا۟ هَلَكَ لَيْسَ لَهُۥ وَلَدٌۭ وَلَهُۥٓ أُخْتٌۭ فَلَهَا نِصْفُ مَا تَرَكَ ۚ وَهُوَ يَرِثُهَآ إِن لَّمْ يَكُن لَّهَا وَلَدٌۭ ۚ فَإِن كَانَتَا ٱثْنَتَيْنِ فَلَهُمَا ٱلثُّلُثَانِ مِمَّا تَرَكَ ۚ وَإِن كَانُوٓا۟ إِخْوَةًۭ رِّجَالًۭا وَنِسَآءًۭ فَلِلذَّكَرِ مِثْلُ حَظِّ ٱلْأُنثَيَيْنِ ۗ يُبَيِّنُ ٱللَّهُ لَكُمْ أَن تَضِلُّوا۟ ۗ وَٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمٌۢ",
+          "ref": "النساء: 176"
+        },
+        {
+          "t": "h2",
+          "x": "هل العبرة بعموم اللفظ أم بخصوص السبب؟"
+        },
+        {
+          "t": "p",
+          "x": "اختلف العلماء هل العبرة بعموم اللفظ أو بخصوص السبب، والراجح عند كثير منهم أن العبرة بعموم اللفظ لا بخصوص السبب ما لم تقم قرينة على التخصيص، فالآية نازلة في سبب وتشمل أمثاله من الناس كلهم. قال النبي ﷺ: العبرة بعموم اللفظ في آيات الأحكام إلا ما خصصه دليل آخر. فالمسلم يعمم حكم الآية على أمثال سببها إلا بدليل مخصص. قال تعالى: وما أنتم بمعجزين في الأرض. فالمسلم يعمم التهديد على كل معاند للحق لا على سبب نزوله وحده. قال تعالى: قل يا عبادي الذين أسرفوا على أنفسهم لا تقنطوا من رحمة الله. فالمسلم يعمم النداء على كل مسرف على نفسه من عباد الله لا يقنط أبداً."
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Entre los beneficios más nobles de las causas del descenso: comprender la aleya en su contexto en el que descendió, y conocer la persona o el acontecimiento al que se refiere la norma, para que la aleya no se lleve a otro propósito. Dijo Alá: Alá escuchó la palabra de la que discutía contigo sobre su esposo y se quejaba a Alá. El musulmán sabe que la aleya de la discusión descendió sobre una mujer que se quejó al Profeta ﷺ del asunto de su esposo, y descendió el alivio de Alá. Dijo el Profeta ﷺ: quien conoce la causa del descenso de la aleya la comprende en su rostro, y no la desvía de su propósito. El musulmán que conoce la causa del descenso comprende la aleya en su rostro correcto. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "DIOS ha oído en verdad las palabras de la que argumenta contigo a propósito de su marido, y se queja ante Dios. Y Dios oye lo que ambos decís: realmente, Dios todo lo oye, todo lo ve.",
+          "ref": "Corán 58:1"
+        },
+        {
+          "t": "h2",
+          "x": "Ejemplos de las causas del descenso en el Corán"
+        },
+        {
+          "t": "p",
+          "x": "Entre los ejemplos de las causas del descenso: la aleya del zihar descendió sobre la mujer que discutía, y la aleya del kalala descendió en una pregunta sobre la herencia de quien no tiene hijo ni padre, y las aleyas del esfuerzo descendieron tras las batallas de Badr y Uhud para organizar el asunto de los creyentes. Dijo el Profeta ﷺ: la aleya del kalala descendió en una pregunta que hizo Omar ibn al-Jattab sobre la herencia, y Alá hizo descender la aleya como explicación para la gente. El musulmán aprende conociendo la causa la norma de la herencia y el detalle de las cuotas. Dijo Alá: te piden tu dictamen; di, Alá os dictamina sobre el kalala. El musulmán conoce la causa del descenso de la aleya del kalala, y comprende su norma en las herencias. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "TE PIDEN un dictamen. Di: “[Así] os dictamina Dios las leyes relativas a la [herencia de] aquellos que no dejen herederos directos: Si un hombre muere sin dejar hijos pero tiene una hermana, esta heredará la mitad de lo que deje, y él será su heredero si ella muere sin dejar hijos. Pero si tiene dos hermanas, estas heredarán [conjuntamente] dos tercios de lo que deje; y si tiene hermanos y hermanas, entonces a cada varón le corresponderá la parte de dos hembras.” Dios os aclara [todo esto] para que no os extraviéis; y Dios conoce todas las cosas.",
+          "ref": "Corán 4:176"
+        },
+        {
+          "t": "h2",
+          "x": "¿La consideración es por la generalidad del texto o por la particularidad de la causa?"
+        },
+        {
+          "t": "p",
+          "x": "Los sabios discreparon en si la consideración es por la generalidad del texto o por la particularidad de la causa, y lo preferido por muchos de ellos es que la consideración es por la generalidad del texto, no por la particularidad de la causa, salvo que haya un indicio que lo particularice, pues la aleya descendió en una causa y abarca a sus semejantes de toda la gente. Dijo el Profeta ﷺ: la consideración es por la generalidad del texto en las aleyas de las normas, salvo lo que otra prueba particularice. El musulmán generaliza la norma de la aleya a los semejantes de su causa, salvo con una prueba que particularice. Dijo Alá: y no podéis escapar en la tierra. El musulmán generaliza la advertencia a todo obstinado contra la verdad, no solo a la causa de su descenso. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أسباب النزول حوادث وقعت فنزلت بشأنها آيات، ومعرفتها مفتاح فهم مقصود الآية وسياقها، والعبرة في الأحكام غالباً بعموم اللفظ إلا بدليل مخصص، فيعم الحكم أمثال السبب من الناس كلهم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las causas del descenso son acontecimientos que ocurrieron, y sobre los que descendieron aleyas, y conocerlas es la llave para comprender el propósito de la aleya y su contexto, y la consideración en las normas es, por lo general, por la generalidad del texto, salvo con una prueba que particularice, y la norma abarca a los semejantes de la causa de toda la gente."
+        }
+      ]
+    }
+  }
+}

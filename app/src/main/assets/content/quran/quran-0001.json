@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0001",
+  "windowId": "quran",
+  "number": 1,
+  "status": "published",
+  "titles": {
+    "ar": "ما تفسير القرآن ولماذا ندرسه؟",
+    "es": "Qué es la exégesis del Corán y por qué estudiarla"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تفسير القرآن هو علم بيان معاني كلام الله وهدايته للناس، ودراسته تجعل قراءة المسلم قراءة فهمٍ وتدبر وعمل لا مجرد نطق بالحروف، فيعرف ربه وأمره ووعده ووعيده وقصص أنبيائه وأحكام دينه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La exégesis del Corán es la ciencia que explica los significados de la palabra de Alá y su guía para la gente, y estudiarla hace que la lectura del musulmán sea lectura de comprensión, reflexión y obra, no solo pronunciación de letras, y así conoce a su Señor, su mandato, su promesa y su advertencia, las historias de sus profetas y las normas de su religión."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التفسير من أشرف العلوم لأنه يبين كلام الله الذي أنزله هدى للناس وشفاء ورحمة، فبه يعرف القارئ مقصود ربه من آياته وسبب نزولها وعموم معناها وخصوصها. قال تعالى: وننزل من القرآن ما هو شفاء ورحمة للمؤمنين ولا يزيد الظالمين إلا خساراً. فالمسلم يقرأ القرآن شفاء لقلبه ورحمة لجوارحه. قال تعالى: أفلا يتدبرون القرآن أم على قلوب أقفالها. فالمسلم يتدبر آيات ربه فلا تبقى على قلبه أقفال الغفلة والجهل. قال النبي ﷺ: خيركم من تعلم القرآن وعلمه. فالمسلم يتعلم تفسير القرآن ويعلمه أهله وإخوانه."
+        },
+        {
+          "t": "q",
+          "x": "وَنُنَزِّلُ مِنَ ٱلْقُرْءَانِ مَا هُوَ شِفَآءٌۭ وَرَحْمَةٌۭ لِّلْمُؤْمِنِينَ ۙ وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا خَسَارًۭا",
+          "ref": "الإسراء: 82"
+        },
+        {
+          "t": "h2",
+          "x": "الفرق بين التلاوة والتفسير والتدبر"
+        },
+        {
+          "t": "p",
+          "x": "التلاوة هي نطق الحروف وقراءتها بأحكام التجويد، والتفسير هو بيان المعنى وسبب النزول والمقصود من الحكم، والتدبر هو نظر القلب في الآيات ليهتدي به في حياته وعمله. قال تعالى: ورتل القرآن ترتيلاً. فالمسلم يرتل لفظه ويفسر معناه ويتدبر هداه معاً. قال تعالى: كتاب أنزلناه إليك مبارك ليدبروا آياته وليتذكر أولو الألباب. فالمسلم يقرأ القرآن ليتدبر آياته ويتذكر بها في حياته. قال النبي ﷺ: من قرأ حرفاً من كتاب الله فله به حسنة والحسنة بعشر أمثالها. فالمسلم يجمع بين أجر الحرف وفهم المعنى والعمل بالهداية."
+        },
+        {
+          "t": "q",
+          "x": "كِتَٰبٌ أَنزَلْنَٰهُ إِلَيْكَ مُبَٰرَكٌۭ لِّيَدَّبَّرُوٓا۟ ءَايَٰتِهِۦ وَلِيَتَذَكَّرَ أُو۟لُوا۟ ٱلْأَلْبَٰبِ",
+          "ref": "ص: 29"
+        },
+        {
+          "t": "h2",
+          "x": "ثمرة دراسة التفسير في حياة المسلم"
+        },
+        {
+          "t": "p",
+          "x": "ثمرة التفسير أن يعرف المسلم ربه بأسمائه وصفاته وأفعاله، ويتعرف شرعه في العبادة والمعاملة والأخلاق، ويزداد إيمانه ويقينه وخشيته لربه. قال تعالى: إن هذا القرآن يهدي للتي هي أقوم ويبشر المؤمنين الذين يعملون الصالحات أن لهم أجراً كبيراً. فالمسلم المهتدي بالقرآن ينال البشارة والأجر الكبير. قال تعالى: هذا بيان للناس وهدى وموعظة للمتقين. فالمسلم يجد في تفسير القرآن بياناً وموعظة وهداية له. قال النبي ﷺ: من تعلم تفسير القرآن فقد أضاء الله قلبه بنور الهداية. فالمسلم المتعلم لتفسير كلام ربه ينير الله قلبه للعمل الصالح."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ هَٰذَا ٱلْقُرْءَانَ يَهْدِى لِلَّتِى هِىَ أَقْوَمُ وَيُبَشِّرُ ٱلْمُؤْمِنِينَ ٱلَّذِينَ يَعْمَلُونَ ٱلصَّٰلِحَٰتِ أَنَّ لَهُمْ أَجْرًۭا كَبِيرًۭا",
+          "ref": "الإسراء: 9"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La exégesis es de las ciencias más nobles porque explica la palabra de Alá, que Él hizo descender como guía para la gente, curación y misericordia; con ella el lector conoce el propósito de su Señor de sus aleyas, la causa de su descenso, la generalidad de su significado y su particularidad. Dijo Alá: y hacemos descender del Corán lo que es curación y misericordia para los creyentes, pero no aumenta a los injustos sino pérdida. El musulmán recita el Corán como curación para su corazón y misericordia para sus miembros. Dijo Alá: ¿acaso no reflexionan sobre el Corán, o hay candados sobre sus corazones? El musulmán reflexiona sobre las aleyas de su Señor, y no quedan sobre su corazón los candados del descuido y la ignorancia. Dijo el Profeta ﷺ: el mejor de vosotros es quien aprende el Corán y lo enseña. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "ASÍ HACEMOS descender gradualmente por medio de este Qur’án todo aquello que da salud [al espíritu] y es una misericordia para quienes creen [en Nosotros], mientras que a los malhechores no hace sino aumentar su perdición:",
+          "ref": "Corán 17:82"
+        },
+        {
+          "t": "h2",
+          "x": "La diferencia entre recitar, explicar y reflexionar"
+        },
+        {
+          "t": "p",
+          "x": "La recitación es pronunciar las letras y leerlas con las normas de la articulación, y la exégesis es explicar el significado, la causa del descenso y el propósito de la norma, y la reflexión es que el corazón mire en las aleyas para guiarse con ello en su vida y su obra. Dijo Alá: y recita el Corán con recitación medida. El musulmán recita su pronunciación, explica su significado y reflexiona sobre su guía a la vez. Dijo Alá: un Libro bendito que te hicimos descender, para que reflexionen sobre sus aleyas y recuerden los poseedores de intelecto. El musulmán recita el Corán para reflexionar sobre sus aleyas y recordar con ellas en su vida. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "[Hemos expuesto todo esto en esta] escritura divina bendecida que te hemos revelado, [Oh Muhámmad,] para que los hombres reflexionen sobre sus mensajes y para que los dotados de perspicacia los tomen en serio.",
+          "ref": "Corán 38:29"
+        },
+        {
+          "t": "h2",
+          "x": "Fruto de estudiar la exégesis en la vida del musulmán"
+        },
+        {
+          "t": "p",
+          "x": "El fruto de la exégesis es que el musulmán conoce a su Señor con sus nombres, sus atributos y sus actos, y conoce su ley en la adoración, el trato y el carácter, y aumenta su fe, su certeza y su temor a su Señor. Dijo Alá: ciertamente este Corán guía a lo que es más recto, y anuncia buenas nuevas a los creyentes que obran lo bueno: para ellos habrá una inmensa recompensa. Al musulmán guiado por el Corán le corresponde la buena nueva y la inmensa recompensa. Dijo Alá: esto es una explicación para la gente, y una guía y una exhortación para los temerosos. El musulmán encuentra en la exégesis del Corán una explicación, una exhortación y una guía para él. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, este Qur’án muestra el camino a lo que es más recto, y anuncia a los creyentes la buena nueva de que les aguarda una gran recompensa;",
+          "ref": "Corán 17:9"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التفسير علم بيان معاني القرآن وأسباب نزوله ومقاصده، ودراسته تحول القراءة إلى فهم وتدبر وعمل، فيعرف المسلم ربه وشرعه ويزداد إيمانه ويهتدي إلى الصالحات في حياته."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La exégesis es la ciencia que explica los significados del Corán, las causas de su descenso y sus propósitos, y estudiarla convierte la lectura en comprensión, reflexión y obra, y el musulmán conoce a su Señor y su ley, aumenta su fe, y es guiado a las obras buenas en su vida."
+        }
+      ]
+    }
+  }
+}

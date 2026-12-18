@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0004",
+  "windowId": "quran",
+  "number": 4,
+  "status": "published",
+  "titles": {
+    "ar": "السور المكية والمدنية وخصائصها",
+    "es": "Las suras mequíes y mediníes y sus características"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "السور المكية نزلت قبل الهجرة وتتميز بقصر آياتها وتركيزها على التوحيد واليوم الآخر وقصص الأنبياء، والسور المدنية نزلت بعد الهجرة وتتميز بطول آياتها وتشريع الأحكام وتنظيم المجتمع المؤمن، ومعرفة الفرق بينها تعين على فهم مقاصد القرآن."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las suras mequíes descendieron antes de la hégira, y se distinguen por la brevedad de sus aleyas y su concentración en el tawhid, el Último Día y las historias de los profetas, y las suras mediníes descendieron tras la hégira, y se distinguen por la longitud de sus aleyas, la legislación de las normas y la organización de la sociedad creyente, y conocer la diferencia entre ellas ayuda a comprender los propósitos del Corán."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "السور المكية نزلت في مكة قبل الهجرة، وآياتها قصيرة قوية الإيقاع، وموضوعاتها التوحيد والبعث والحساب وقصص الأنبياء وتثبيت النبي ﷺ والمؤمنين الأوائل في وجه أذى قريش. قال تعالى: قل هو الله أحد الله الصمد لم يلد ولم يولد ولم يكن له كفواً أحد. فالمسلم يتعلم من السور المكية توحيد الله الخالص وغناه عن كل شيء. قال النبي ﷺ: إن سور القرآن المكية نزلت لتثبيت التوحيد في قلوب المؤمنين الأوائل. فالمسلم يقرأ المكي فيثبت توحيده ويقينه باليوم الآخر. قال تعالى: اقرأ باسم ربك الذي خلق خلق الإنسان من علق. فالمسلم يقرأ أول ما نزل من القرآن المكي فيعلم فضل العلم والقراءة."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "h2",
+          "x": "خصائص السور المدنية وأحكامها"
+        },
+        {
+          "t": "p",
+          "x": "السور المدنية نزلت في المدينة بعد الهجرة، وآياتها طويلة هادئة، وموضوعاتها تشريع العبادات والمعاملات والجهاد والأسرة والميراث وبناء المجتمع الإسلامي وعلاقة المسلمين بأهل الكتاب والمنافقين. قال تعالى: يا أيها الذين آمنوا كتب عليكم الصيام كما كتب على الذين من قبلكم لعلكم تتقون. فالمسلم يتعلم من السور المدنية فرض الصيام وحكمته في التقوى. قال النبي ﷺ: إن السور المدنية نزلت لبناء المجتمع المؤمن بتشريع أحكامه وآدابه. فالمسلم يقرأ المدني فيتعلم أحكام مجتمعه وعبادته ومعاملته. قال تعالى: إنما المؤمنون إخوة فأصلحوا بين أخويكم واتقوا الله لعلكم ترحمون. فالمسلم يتعلم من المدني أخوة المؤمنين وإصلاح ذات البين والتقوى."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 183"
+        },
+        {
+          "t": "h2",
+          "x": "فائدة معرفة المكي والمدني في فهم القرآن"
+        },
+        {
+          "t": "p",
+          "x": "معرفة المكي والمدني تعين على فهم تدرج التشريع من التوحيد إلى الأحكام العملية، وترتيب الآيات في سياقها التاريخي، وتمييز ما هو أصل عقدي وما هو حكم تطبيقي مشروط بظروف المجتمع الجديد. قال تعالى: وما أرسلناك إلا رحمة للعالمين. فالمسلم يقرأ المكي والمدني فيعلم أن رسالة نبيه رحمة للعالمين في كل مرحلة. قال النبي ﷺ: من فرق بين المكي والمدني فهم القرآن على ترتيب نزوله وهدايته. فالمسلم المفرق بين المكي والمدني يفهم هداية القرآن على مراحلها. قال تعالى: كتاب فصلت آياته قرآناً عربياً لقوم يعلمون. فالمسلم يقرأ القرآن مفصل الآيات مرتباً على هداية قوم يعلمون الحق فيتبعونه."
+        },
+        {
+          "t": "q",
+          "x": "كِتَٰبٌۭ فُصِّلَتْ ءَايَٰتُهُۥ قُرْءَانًا عَرَبِيًّۭا لِّقَوْمٍۢ يَعْلَمُونَ",
+          "ref": "فصلت: 3"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las suras mequíes descendieron en Meca antes de la hégira, sus aleyas son breves y de ritmo fuerte, y sus temas son el tawhid, la resurrección, la cuenta, las historias de los profetas, y afirmar al Profeta ﷺ y a los primeros creyentes ante el daño de Quraysh. Dijo Alá: di, Él es Alá, Uno; Alá, el Autosuficiente; no engendró ni fue engendrado, y no hay ninguno semejante a Él. El musulmán aprende de las suras mequíes el tawhid puro de Alá y su autosuficiencia de todo. Dijo el Profeta ﷺ: ciertamente las suras mequíes del Corán descendieron para afirmar el tawhid en los corazones de los primeros creyentes. El musulmán lee lo mequí, y afirma su tawhid y su certeza en el Último Día. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "h2",
+          "x": "Características de las suras mediníes y sus normas"
+        },
+        {
+          "t": "p",
+          "x": "Las suras mediníes descendieron en Medina tras la hégira, sus aleyas son largas y serenas, y sus temas son legislar las adoraciones, los tratos, el esfuerzo, la familia, la herencia, construir la sociedad islámica y la relación de los musulmanes con la gente del Libro y los hipócritas. Dijo Alá: oh vosotros que habéis creído, se os prescribió el ayuno como se prescribió a los que estuvieron antes de vosotros, para que seáis temerosos. El musulmán aprende de las suras mediníes la obligación del ayuno y su sabiduría en la temerosidad. Dijo el Profeta ﷺ: ciertamente las suras mediníes descendieron para construir la sociedad creyente legislando sus normas y sus etiquetas. El musulmán lee lo mediní, y aprende las normas de su sociedad, su adoración y su trato. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito el ayuno como se les prescribió a los que os precedieron, para que os mantengáis conscientes de Dios:",
+          "ref": "Corán 2:183"
+        },
+        {
+          "t": "h2",
+          "x": "Beneficio de conocer lo mequí y lo mediní para comprender el Corán"
+        },
+        {
+          "t": "p",
+          "x": "Conocer lo mequí y lo mediní ayuda a comprender la gradualidad de la legislación desde el tawhid hasta las normas prácticas, y el orden de las aleyas en su contexto histórico, y distinguir lo que es fundamento de creencia y lo que es norma práctica condicionada a las circunstancias de la nueva sociedad. Dijo Alá: y no te enviamos sino como misericordia para los mundos. El musulmán lee lo mequí y lo mediní, y sabe que el mensaje de su Profeta es misericordia para los mundos en cada etapa. Dijo el Profeta ﷺ: quien distingue entre lo mequí y lo mediní comprende el Corán en el orden de su descenso y su guía. El musulmán que distingue entre lo mequí y lo mediní comprende la guía del Corán en sus etapas. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "una escritura divina cuyos mensajes han sido expuestos con claridad, como un discurso en lengua árabe para gente de conocimiento [innato],",
+          "ref": "Corán 41:3"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "السور المكية قصيرة توحيدية قصصية ثبتت المؤمنين الأوائل، والسور المدنية طويلة تشريعية نظمت المجتمع المؤمن وعباداته ومعاملاته، ومعرفة الفرق بينهما تكشف تدرج هداية القرآن ومقاصده في كل مرحلة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las suras mequíes son breves, de tawhid e historias, y afirmaron a los primeros creyentes, y las suras mediníes son largas, legislativas, y organizaron la sociedad creyente, sus adoraciones y sus tratos, y conocer la diferencia entre ellas revela la gradualidad de la guía del Corán y sus propósitos en cada etapa."
+        }
+      ]
+    }
+  }
+}

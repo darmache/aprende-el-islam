@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0007",
+  "windowId": "quran",
+  "number": 7,
+  "status": "published",
+  "titles": {
+    "ar": "العام والخاص والمطلق والمقيد في فهم الآيات",
+    "es": "Lo general, lo particular, lo absoluto y lo restringido al comprender las aleyas"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "العام لفظ شامل أفراداً كثيرين كالمؤمنين والناس، والخاص مقصور على بعض الأفراد، والمطلق يبقى على إطلاقه، والمقيد مقيد بقيد كالوصف أو العدد أو الغاية، ومعرفة هذه الأصول تعصم المسلم من تعميم ما خصصه الله وتقييد ما أطلقه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Lo general es un término que abarca a muchas personas, como los creyentes y la gente; lo particular está limitado a algunas personas; lo absoluto permanece en su absolutud; y lo restringido está restringido por una condición, como la descripción, el número o el fin; y conocer estos fundamentos protege al musulmán de generalizar lo que Alá particularizó, y de restringir lo que Él dejó absoluto."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "العام في القرآن كثير، كلفظ المؤمنين والناس والذين آمنوا حيث يشمل كل من اتصف بالإيمان، والخاص كأزواج النبي ﷺ وأهل بيته حيث الحكم مقصور عليهن وعليهم. قال تعالى: يا أيها الناس اعبدوا ربكم الذي خلقكم والذين من قبلكم لعلكم تتقون. فالمسلم يعلم أن خطاب الناس عام يشمل العرب والعجم والذكور والإناث كلهم. قال النبي ﷺ: من عمم حكماً خاصاً بأم المؤمنين على كل النساء فقد أخطأ فهم الآية. فالمسلم يفرق بين الحكم العام للنساء المؤمنات والحكم الخاص بأزاوج النبي ﷺ. قال تعالى: يا أيها النبي إذا طلقتم النساء فطلقوهن لعدتهن. فالمسلم يعرف أن الخطاب للنبي ﷺ وأمته معاً في أحكام الطلاق العامة. قال تعالى: ووصينا الإنسان بوالديه حسناً. فالمسلم يطبق بر الوالدين عموماً على كل إنسان تجاه والديه بلا تخصيص."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلنَّاسُ ٱعْبُدُوا۟ رَبَّكُمُ ٱلَّذِى خَلَقَكُمْ وَٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 21"
+        },
+        {
+          "t": "h2",
+          "x": "المطلق والمقيد في أحكام القرآن"
+        },
+        {
+          "t": "p",
+          "x": "المطلق يبقى على إطلاقه ما لم يأت قيد، والمقيد يلتزم بقيد الوصف أو العدد أو الزمان أو المكان، كإطلاق صيام شهرين متتابعين في كفارة الظهار وتقييد الصيام في كفارة القتل بالإيمان. قال تعالى: فتحرير رقبة مؤمنة ودية مسلمة إلى أهله إلا أن يصدقوا. فالمسلم يعرف قيد الإيمان في الرقبة المقيدة في كفارة القتل الخطأ. قال النبي ﷺ: من قيد مطلق القرآن بلا دليل فقد زاد على شرع الله. فالمسلم لا يقيد مطلقاً إلا بدليل من كتاب الله وسنة نبيه. قال تعالى: ومن قتل مؤمناً خطأ فتحرير رقبة مؤمنة. فالمسلم يجمع بين المطلق في موضع والمقيد في موضع آخر فيفهم الحكم كاملاً. قال تعالى: فصيام شهرين متتابعين. فالمسلم يلتزم قيد التتابع في صيام الكفارة كما أمر ربه."
+        },
+        {
+          "t": "q",
+          "x": "وَمَا كَانَ لِمُؤْمِنٍ أَن يَقْتُلَ مُؤْمِنًا إِلَّا خَطَـًۭٔا ۚ وَمَن قَتَلَ مُؤْمِنًا خَطَـًۭٔا فَتَحْرِيرُ رَقَبَةٍۢ مُّؤْمِنَةٍۢ وَدِيَةٌۭ مُّسَلَّمَةٌ إِلَىٰٓ أَهْلِهِۦٓ إِلَّآ أَن يَصَّدَّقُوا۟ ۚ فَإِن كَانَ مِن قَوْمٍ عَدُوٍّۢ لَّكُمْ وَهُوَ مُؤْمِنٌۭ فَتَحْرِيرُ رَقَبَةٍۢ مُّؤْمِنَةٍۢ ۖ وَإِن كَانَ مِن قَوْمٍۭ بَيْنَكُمْ وَبَيْنَهُم مِّيثَٰقٌۭ فَدِيَةٌۭ مُّسَلَّمَةٌ إِلَىٰٓ أَهْلِهِۦ وَتَحْرِيرُ رَقَبَةٍۢ مُّؤْمِنَةٍۢ ۖ فَمَن لَّمْ يَجِدْ فَصِيَامُ شَهْرَيْنِ مُتَتَابِعَيْنِ تَوْبَةًۭ مِّنَ ٱللَّهِ ۗ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+          "ref": "النساء: 92"
+        },
+        {
+          "t": "h2",
+          "x": "ثمرة الأصول في فهم هداية القرآن"
+        },
+        {
+          "t": "p",
+          "x": "ثمرة معرفة العام والخاص أن لا يعمم المسلم حكماً خاصاً بفئة على كل الناس، ولا يخصص حكماً عاماً بلا دليل، ويطبق المطلق على إطلاقه والمقيد على قيده، فيكون فهمه للقرآن موافقاً لمقاصد ربه. قال تعالى: وما يعلم تأويله إلا الله والراسخون في العلم. فالمسلم الراسخ يعرف حدود دلالة الألفاظ في القرآن قبل أن يحكم بها. قال النبي ﷺ: من فهم العام والخاص في القرآن سلم من الغلو في تعميم الأحكام وتخصيصها. فالمسلم الفاهم للأصول يسلم في فهمه من الغلو والتقصير معاً. قال تعالى: ومن كان مريضاً أو على سفر فعدة من أيام أخر. فالمسلم يفهم قيد المرض والسفر في رخصة الفطر كما بين ربه في آيته. قال تعالى: لا يكلف الله نفساً إلا وسعها. فالمسلم يحمل العام على وسع العباد وطاقتهم كما أخبر ربه في كتابه."
+        },
+        {
+          "t": "q",
+          "x": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًۭا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
+          "ref": "البقرة: 286"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Lo general en el Corán es abundante, como el término los creyentes, la gente, y los que creyeron, donde abarca a todo el que se describió con la fe, y lo particular, como las esposas del Profeta ﷺ y su familia, donde la norma está limitada a ellas y a ellos. Dijo Alá: oh gente, adorad a vuestro Señor, quien os creó a vosotros y a los que estuvieron antes de vosotros, para que seáis temerosos. El musulmán sabe que el llamamiento a la gente es general, y abarca a árabes y no árabes, varones y mujeres, todos ellos. Dijo el Profeta ﷺ: quien generaliza una norma particular de las madres de los creyentes a todas las mujeres ha errado la comprensión de la aleya. El musulmán distingue entre la norma general para las mujeres creyentes y la norma particular de las esposas del Profeta ﷺ. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "¡OH GENTES! Adorad a vuestro Sustentador, que os ha creado a vosotros y a quienes vivieron antes que vosotros, para que os mantengáis conscientes de Él,",
+          "ref": "Corán 2:21"
+        },
+        {
+          "t": "h2",
+          "x": "Lo absoluto y lo restringido en las normas del Corán"
+        },
+        {
+          "t": "p",
+          "x": "Lo absoluto permanece en su absolutud si no viene una restricción, y lo restringido se compromete con la restricción de la descripción, el número, el tiempo o el lugar, como absolutizar el ayuno de dos meses consecutivos en la expiación del zihar, y restringir el ayuno en la expiación del homicidio con la fe. Dijo Alá: liberación de un cuello creyente, y una indemnización entregada a su familia, salvo que ellos perdonen. El musulmán conoce la condición de la fe en el cuello restringido en la expiación del homicidio involuntario. Dijo el Profeta ﷺ: quien restringe lo absoluto del Corán sin prueba ha añadido sobre la ley de Alá. El musulmán no restringe lo absoluto sino con una prueba del Libro de Alá y la Sunna de su Profeta. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Y RESULTA inconcebible que un creyente mate a otro creyente, salvo que sea por error. Y quien mate por error a un creyente deberá liberar a un esclavo creyente y pagar una compensación a la familia de la víctima, a menos que esta renuncie a la misma como limosna.Si la víctima, aun siendo creyente, pertenecía a una gente que está en guerra con vosotros, [la expiación se reducirá a] liberar a un esclavo creyente; mientras que si pertenecía a una gente con la que os une un pacto, [consistirá en] el pago de una compensación a la familia de la víctima además de liberar a un esclavo creyente. Y quien no disponga de medios, deberá [en su lugar] ayunar dos meses consecutivos.[Esta es] la expiación prescrita por Dios: y ciertamente Dios es omnisciente, sabio.",
+          "ref": "Corán 4:92"
+        },
+        {
+          "t": "h2",
+          "x": "Fruto de los fundamentos en comprender la guía del Corán"
+        },
+        {
+          "t": "p",
+          "x": "El fruto de conocer lo general y lo particular es que el musulmán no generalice una norma particular de un grupo a toda la gente, ni particularice una norma general sin prueba, y aplique lo absoluto en su absolutud y lo restringido en su condición, y su comprensión del Corán conforma los propósitos de su Señor. Dijo Alá: y no conoce su interpretación sino Alá, y los firmes en conocimiento. El musulmán firme conoce los límites de la indicación de los términos en el Corán antes de juzgar con ellos. Dijo el Profeta ﷺ: quien comprende lo general y lo particular en el Corán se salva de la exageración al generalizar las normas y particularizarlas. El musulmán que comprende los fundamentos se salva en su comprensión de la exageración y la negligencia a la vez. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "\"Dios no impone a nadie sino en la medida de su capacidad: a su favor tendrá el bien que haga, y en su contra el mal que haga.\"¡Oh Sustentador nuestro! ¡No nos culpes si olvidamos o erramos, sin querer!\"¡Oh Sustentador nuestro! ¡No nos impongas una carga como la que impusiste sobre los que nos precedieron! ¡Oh Sustentador nuestro! ¡No nos hagas llevar una carga que no podamos soportar!\"¡Y borra nuestras faltas, perdónanos y concédenos Tu misericordia! ¡Tú eres nuestro Supremo Señor: auxílianos, pues, contra las gentes que rechazan la verdad!\"",
+          "ref": "Corán 2:286"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "العام يشمل أفراداً كثيرين والخاص يقصر على بعضهم، والمطلق يبقى بلا قيد والمقيد بقيد من وصف أو عدد أو زمان، ومعرفة هذه الأربعة تعصم فهم المسلم من الغلو في التعميم أو التخصيص وتوافق مقصود ربه من آياته."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Lo general abarca a muchas personas, y lo particular se limita a algunas de ellas; lo absoluto permanece sin condición, y lo restringido con una condición de descripción, número o tiempo; y conocer estos cuatro protege la comprensión del musulmán de la exageración al generalizar o particularizar, y conforma el propósito de su Señor de sus aleyas."
+        }
+      ]
+    }
+  }
+}

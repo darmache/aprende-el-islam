@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0005",
+  "windowId": "quran",
+  "number": 5,
+  "status": "published",
+  "titles": {
+    "ar": "المحكم والمتشابه في آيات القرآن",
+    "es": "Lo claro y lo ambiguo en las aleyas del Corán"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "المحكم هو الآية الواضحة الدلالة التي يُعمل بها ويُبنى عليها الحكم، والمتشابه هو ما خفي معناه أو اشتبه على بعض الناس، والراسخون في العلم يردون المتشابه إلى المحكم فيؤمنون بالكتاب كله ويهتدون بهديه ولا يتبعون هواهم في تأويله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Lo claro es la aleya de indicación evidente, con la que se obra y sobre la que se construye la norma, y lo ambiguo es lo que su significado se oculta o se confunde para parte de la gente, y los firmes en conocimiento devuelven lo ambiguo a lo claro, y creen en todo el Libro, y son guiados por su guía, y no siguen su deseo en su interpretación."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: هو الذي أنزل عليك الكتاب منه آيات محكمات هن أم الكتاب وأخر متشابهات فأما الذين في قلوبهم زيغ فيتبعون ما تشابه منه ابتغاء الفتنة وابتغاء تأويله وما يعلم تأويله إلا الله والراسخون في العلم يقولون آمنا به كل من عند ربنا وما يذكر إلا أولو الألباب. فالمسلم يؤمن بالمحكم والمتشابه كل من عند ربه. قال النبي ﷺ: من رد المتشابه إلى المحكم اهتدى إلى فهم القرآن على وجهه. فالمسلم الراد للمتشابه إلى المحكم يهتدي إلى فهم كتاب ربه. قال تعالى: كتاب أحكمت آياته ثم فصلت من لدن حكيم خبير. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَٰبَ مِنْهُ ءَايَٰتٌۭ مُّحْكَمَٰتٌ هُنَّ أُمُّ ٱلْكِتَٰبِ وَأُخَرُ مُتَشَٰبِهَٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَٰبِ",
+          "ref": "ال عمران: 7"
+        },
+        {
+          "t": "h2",
+          "x": "أمثلة المحكم والمتشابه وكيف نتعامل معهما"
+        },
+        {
+          "t": "p",
+          "x": "من أمثلة المحكم آيات التوحيد والفرائض الكبرى كالصلاة والصيام والميراث حيث الدلالة واضحة والحكم بين، ومن أمثلة المتشابه الحروف المقطعة في أوائل السور وآيات الصفات التي يفوض علم كيفيتها إلى الله مع الإيمان بمعناها اللائق به. قال النبي ﷺ: من وقف عند متشابه القرآن ولم يتأوله بهواه سلم دينه من الفتنة. فالمسلم الواقف عند المتشابه بلا هوى يسلم دينه من فتنة التأويل الباطل. قال تعالى: ليس كمثله شيء وهو السميع البصير. فالمسلم يؤمن بصفات ربه كما أخبر بلا تشبيه ولا تعطيل ولا تحريف. قال تعالى: وننزل من القرآن ما هو شفاء ورحمة للمؤمنين. فالمسلم ينتفع بالمحكم والمتشابه جميعاً شفاء ورحمة لقلبه وجوارحه."
+        },
+        {
+          "t": "q",
+          "x": "فَاطِرُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ جَعَلَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًۭا وَمِنَ ٱلْأَنْعَٰمِ أَزْوَٰجًۭا ۖ يَذْرَؤُكُمْ فِيهِ ۚ لَيْسَ كَمِثْلِهِۦ شَىْءٌۭ ۖ وَهُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ",
+          "ref": "الشورى: 11"
+        },
+        {
+          "t": "h2",
+          "x": "منهج الراسخين في العلم مع المتشابه"
+        },
+        {
+          "t": "p",
+          "x": "الراسخون في العلم يؤمنون بالكتاب كله ويردون المتشابه إلى المحكم ويفوضون ما لا يعلمون تأويله إلى الله، ويدعون ربهم بثبات القلب على الهداية، فلا يتبعون ما تشابه ابتغاء الفتنة ولا اتباع الهوى. قال تعالى: ربنا لا تزغ قلوبنا بعد إذ هديتنا وهب لنا من لدنك رحمة إنك أنت الوهاب. فالمسلم الراسخ يدعو ربه ألا يزيغ قلبه بعد الهداية إلى الثبات على الحق. قال النبي ﷺ: من علم المحكم ورد المتشابه إليه فقد اهتدى إلى سواء السبيل من كتاب الله. فالمسلم العالم بالمحكم الراد للمتشابه إليه مهتد إلى سواء السبيل. قال تعالى: وما يعلم تأويله إلا الله والراسخون في العلم يقولون آمنا به. فالمسلم الراسخ يؤمن بكل الكتاب ويعمل بالمحكم ويقف عند المتشابه بلا هوى."
+        },
+        {
+          "t": "q",
+          "x": "هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَٰبَ مِنْهُ ءَايَٰتٌۭ مُّحْكَمَٰتٌ هُنَّ أُمُّ ٱلْكِتَٰبِ وَأُخَرُ مُتَشَٰبِهَٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَٰبِ",
+          "ref": "ال عمران: 7"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: Él es quien te hizo descender el Libro; de él hay aleyas claras, son la madre del Libro, y otras ambiguas. En cuanto a aquellos en cuyos corazones hay desviación, siguen lo que de él es ambiguo buscando la discordia y buscando su interpretación; y no conoce su interpretación sino Alá, y los firmes en conocimiento dicen: creemos en él, todo viene de nuestro Señor; y no recuerda sino los poseedores de intelecto. El musulmán cree en lo claro y en lo ambiguo, todo de su Señor. Dijo el Profeta ﷺ: quien devuelve lo ambiguo a lo claro es guiado a comprender el Corán en su rostro. El musulmán que devuelve lo ambiguo a lo claro es guiado a comprender el Libro de su Señor. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Él es quien ha hecho descender sobre ti esta escritura divina, en la que hay mensajes que son claros por, y en sí mismos --que son la esencia de la escritura divina-- junto con otros que son alegóricos. Pero aquellos cuyos corazones tienden a desviarse de la verdad van tras esa parte de la escritura divina que ha sido expresada en alegoría, buscando [lo que habrá de crear] confusión, y queriendo [llegar a] su significado último [de una forma arbitraria]; pero su significado último sólo Dios lo conoce. De ahí que aquellos que están profundamente arraigados en el conocimiento digan:\"Creemos en ella; toda [la escritura divina] proviene de nuestro Sustentador --aunque sólo los dotados de perspicacia tienen esto presente.",
+          "ref": "Corán 3:7"
+        },
+        {
+          "t": "h2",
+          "x": "Ejemplos de lo claro y lo ambiguo y cómo tratarlos"
+        },
+        {
+          "t": "p",
+          "x": "Entre los ejemplos de lo claro: las aleyas del tawhid y las grandes obligaciones, como la oración, el ayuno y la herencia, donde la indicación es evidente y la norma es clara; y entre los ejemplos de lo ambiguo: las letras cortadas al principio de las suras, y las aleyas de los atributos, cuya modalidad se encomienda a Alá, creyendo en su significado digno de Él. Dijo el Profeta ﷺ: quien se detiene ante lo ambiguo del Corán y no lo interpreta con su deseo, su religión se salva de la discordia. El musulmán que se detiene ante lo ambiguo, sin deseo, su religión se salva de la discordia de la interpretación falsa. Dijo Alá: nada es como Él, siendo Él el que todo lo escucha, el que todo lo ve. El musulmán cree en los atributos de su Señor como Él informó, sin asimilar, sin negar y sin alterar. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "El Originador de los cielos y la tierra. Os ha dado cónyuges de entre vosotros mismos --igual que [ha dispuesto que] en el ganado [haya] parejas—para así multiplicaros: [pero] nada hay que se asemeje a Él, y sólo Él todo lo oye, todo lo ve.",
+          "ref": "Corán 42:11"
+        },
+        {
+          "t": "h2",
+          "x": "El método de los firmes en conocimiento con lo ambiguo"
+        },
+        {
+          "t": "p",
+          "x": "Los firmes en conocimiento creen en todo el Libro, devuelven lo ambiguo a lo claro, encomiendan a Alá lo que no saben de su interpretación, y suplican a su Señor firmeza del corazón en la guía, y no siguen lo ambiguo buscando la discordia ni siguiendo el deseo. Dijo Alá: Señor nuestro, no desvíes nuestros corazones tras habernos guiado, y concédenos de tu parte misericordia; ciertamente Tú eres el Dador generoso. El musulmán firme suplica a su Señor que no desvíe su corazón tras la guía a la firmeza en la verdad. Dijo el Profeta ﷺ: quien conoce lo claro y le devuelve lo ambiguo, es guiado al camino recto del Libro de Alá. El musulmán que conoce lo claro, y le devuelve lo ambiguo, es guiado al camino recto. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Él es quien ha hecho descender sobre ti esta escritura divina, en la que hay mensajes que son claros por, y en sí mismos --que son la esencia de la escritura divina-- junto con otros que son alegóricos. Pero aquellos cuyos corazones tienden a desviarse de la verdad van tras esa parte de la escritura divina que ha sido expresada en alegoría, buscando [lo que habrá de crear] confusión, y queriendo [llegar a] su significado último [de una forma arbitraria]; pero su significado último sólo Dios lo conoce. De ahí que aquellos que están profundamente arraigados en el conocimiento digan:\"Creemos en ella; toda [la escritura divina] proviene de nuestro Sustentador --aunque sólo los dotados de perspicacia tienen esto presente.",
+          "ref": "Corán 3:7"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "المحكم واضح يُعمل به ويُبنى عليه، والمتشابه خفي يُؤمن به ويُرد إلى المحكم ويُفوَّض علمه إلى الله، والراسخون في العلم يؤمنون بالكتاب كله ويدعون بالثبات ولا يتبعون الهوى في التأويل."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Lo claro es evidente, se obra con él y se construye sobre él, y lo ambiguo es oculto, se cree en él, se devuelve a lo claro y su conocimiento se encomienda a Alá, y los firmes en conocimiento creen en todo el Libro, suplican firmeza, y no siguen el deseo en la interpretación."
+        }
+      ]
+    }
+  }
+}

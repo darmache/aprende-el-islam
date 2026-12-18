@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0051",
+  "windowId": "quran",
+  "number": 51,
+  "status": "published",
+  "titles": {
+    "ar": "تفسير الأنبياء من الآية 1 إلى 112: توحيد الرسل وابتلاء الأنبياء والرحمة",
+    "es": "Exégesis de los Profetas, de la aleya 1 a la 112: la unicidad de los mensajeros, la prueba de los profetas y la misericordia"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تقرر سورة الأنبياء قرب الحساب وأن الرسل بشر موحون، وتستدل على وحدانية الله بخلق السماوات والأرض، وتذكر ابتلاء إبراهيم بالنار وداود وسليمان وأيوب ويونس وزكريا ومريم، وتختم بأن الرسول رحمة للعالمين وأن الجزاء بالقسط."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La sura de los Profetas afirma la cercanía de la cuenta y que los mensajeros son humanos a quienes se revela, prueba la unicidad de Alá con la creación de los cielos y la tierra, menciona la prueba de Abraham con el fuego, a David, Salomón, Job, Jonás, Zacarías y María, y cierra con que el Mensajero es misericordia para los mundos y que el juicio es con justicia."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: وما أرسلنا قبلك إلا رجالاً نوحي إليهم فاسألوا أهل الذكر إن كنتم لا تعلمون. فالمسلم يعلم أن الرسل بشر اختصهم الله بالوحي وأنه يرجع إلى أهل العلم فيما لا يعلم. قال تعالى: لقد أنزلنا إليكم كتاباً فيه ذكركم أفلا تعقلون. فالمسلم يعلم أن في القرآن ذكره وشرفه وعزته إن تدبره وعمل به. قال تعالى: لو كان فيهما آلهة إلا الله لفسدتا فسبحان الله رب العرش عما يصفون. فالمسلم يستدل بفساد الكون لو تعددت الآلهة على وحدانية الله وسبحانه."
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ أَرْسَلْنَا قَبْلَكَ إِلَّا رِجَالًۭا نُّوحِىٓ إِلَيْهِمْ ۖ فَسْـَٔلُوٓا۟ أَهْلَ ٱلذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
+          "ref": "الأنبياء: 7"
+        },
+        {
+          "t": "h2",
+          "x": "إبراهيم والنار وداود وسليمان وأيوب"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: قلنا يا نار كوني برداً وسلاماً على إبراهيم. فالمسلم يعلم أن الله يجعل النار برداً وسلاماً على من توكل عليه وامتثل أمره. قال تعالى: وداود وسليمان إذ يحكمان في الحرث إذ نفشت فيه غنم القوم وكنا لحكمهم شاهدين. فالمسلم يتعلم من داود وسليمان طلب العلم والحكم بالحق والشكر على نعمة الفهم. قال تعالى: وأيوب إذ نادى ربه أني مسني الضر وأنت أرحم الراحمين فاستجبنا له. فالمسلم يدعو ربه في الضر كما دعا أيوب ويثق برحمته."
+        },
+        {
+          "t": "q",
+          "x": "قُلْنَا يَٰنَارُ كُونِى بَرْدًۭا وَسَلَٰمًا عَلَىٰٓ إِبْرَٰهِيمَ",
+          "ref": "الأنبياء: 69"
+        },
+        {
+          "t": "h2",
+          "x": "يونس وزكريا ومريم وأمة التوحيد والرحمة"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: وذا النون إذ ذهب مغاضباً فظن أن لن نقدر عليه فنادى في الظلمات أن لا إله إلا أنت سبحانك إني كنت من الظالمين. فالمسلم يتعلم من يونس التوبة والاعتراف بالظلم واللجوء إلى الله في الشدائد. قال تعالى: إن هذه أمتكم أمة واحدة وأنا ربكم فاعبدون. فالمسلم يعلم أن رسالة الأنبياء واحدة: عبادة الله وحده. قال تعالى: وما أرسلناك إلا رحمة للعالمين. فالمسلم يعلم أن النبي رحمة للعالمين ويتبع رحمته في قوله وعمله."
+        },
+        {
+          "t": "q",
+          "x": "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَٰضِبًۭا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِى ٱلظُّلُمَٰتِ أَن لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبْحَٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّٰلِمِينَ",
+          "ref": "الأنبياء: 87"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: no enviamos antes de ti sino hombres a quienes revelábamos; preguntad a la gente del recuerdo si no sabéis. El musulmán sabe que los mensajeros son humanos a quienes Alá distinguió con la revelación y que recurre a la gente del saber en lo que no sabe. Dijo Alá: ciertamente hicimos descender para vosotros un Libro en el que está vuestro recuerdo; ¿acaso no comprendéis? El musulmán sabe que en el Corán está su recuerdo, su honor y su dignidad si lo medita y obra según él. Dijo Alá: si en ellos hubiera dioses fuera de Alá, se habrían corrompido; gloria a Alá, Señor del Trono, por encima de lo que describen. El musulmán deduce de la corrupción del universo si se multiplicaran los dioses la unicidad de Alá y su gloria. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Pues [aun] antes de ti, [Oh Muhámmad,] no enviamos [como emisarios Nuestros] sino a hombres a los que inspiramos –así pues, [di a los que niegan la verdad:] “Si no sabéis esto, preguntad a los seguidores de revelaciones anteriores” –",
+          "ref": "Corán 21:7"
+        },
+        {
+          "t": "h2",
+          "x": "Abraham, el fuego, David, Salomón y Job"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: dijimos: oh fuego, sé frescor y paz para Abraham. El musulmán sabe que Alá hace del fuego frescor y paz para quien confía en Él y cumple su orden. Dijo Alá: y David y Salomón, cuando juzgaban sobre el campo cuando las ovejas del pueblo pastaron en él, y fuimos testigos de su juicio. El musulmán aprende de David y Salomón a buscar el conocimiento, juzgar con verdad y agradecer el favor del entendimiento. Dijo Alá: y Job, cuando llamó a su Señor: ciertamente me ha tocado el daño, y Tú eres el más misericordioso de los misericordiosos; le respondimos. El musulmán invoca a su Señor en el daño como Job y confía en su misericordia."
+        },
+        {
+          "t": "q",
+          "x": "[Pero] dijimos: “¡Oh fuego! ¡Sé frío, y [una fuente de] paz interior para Abraham!” –",
+          "ref": "Corán 21:69"
+        },
+        {
+          "t": "h2",
+          "x": "Jonás, Zacarías, María, la comunidad de la unicidad y la misericordia"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: y el del pez, cuando se fue enojado y pensó que no podríamos con él, y clamó en las tinieblas: no hay más dios que Tú, gloria a Ti, ciertamente he sido de los injustos. El musulmán aprende de Jonás el arrepentimiento, el reconocimiento de la injusticia y el recurso a Alá en las dificultades. Dijo Alá: ciertamente esta comunidad vuestra es una sola comunidad y Yo soy vuestro Señor, adoradme. El musulmán sabe que el mensaje de los profetas es uno: adorar solo a Alá. Dijo Alá: y no te enviamos sino como misericordia para los mundos. El musulmán sabe que el Profeta es misericordia para los mundos y sigue su misericordia en su palabra y su obra."
+        },
+        {
+          "t": "q",
+          "x": "Y [recuerda a] el del gran pez --cuando se marchó airado, pensando que no teníamos poder sobre él. Pero luego clamó desde las profundas tinieblas [de su aflicción]: “¡No hay deidad sino Tú! ¡Infinita es Tu gloria! ¡Ciertamente, he obrado mal!”",
+          "ref": "Corán 21:87"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تقرر السورة أن الرسل بشر موحون، وتستدل بفساد الكون لو تعددت الآلهة على وحدانية الله، وتذكر ابتلاء إبراهيم وداود وسليمان وأيوب ويونس وزكريا ومريم، وتختم بوحدة رسالة الأنبياء وأن النبي رحمة للعالمين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La sura afirma que los mensajeros son humanos a quienes se revela, prueba la unicidad de Alá por la corrupción del universo si se multiplicaran los dioses, menciona la prueba de Abraham, David, Salomón, Job, Jonás, Zacarías y María, y cierra con la unidad del mensaje de los profetas y que el Profeta es misericordia para los mundos."
+        }
+      ]
+    }
+  }
+}

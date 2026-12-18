@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0006",
+  "windowId": "quran",
+  "number": 6,
+  "status": "published",
+  "titles": {
+    "ar": "الناسخ والمنسوخ في القرآن",
+    "es": "Lo abrogante y lo abrogado en el Corán"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الناسخ والمنسوخ علم يعرف به ما بقي من أحكام القرآن وما رفع حكمه بآية لاحقة لحكمة الله في تدرج التشريع، ومعرفته تمنع المسلم من العمل بحكم انتهى وقته أو ترك حكم نزل بعد حكم قبله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Lo abrogante y lo abrogado es una ciencia con la que se conoce lo que queda de las normas del Corán, y lo que se levantó su norma con una aleya posterior por la sabiduría de Alá en la gradualidad de la legislación, y conocerla impide al musulmán obrar con una norma cuyo tiempo terminó, o dejar una norma que descendió tras otra anterior."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: ما ننسخ من آية أو ننسها نأت بخير منها أو مثلها ألم تعلم أن الله على كل شيء قدير. فالمسلم يعلم أن الله ينسخ الآية ويأتي بخير منها أو مثلها بحكمته وقدرته. قال النبي ﷺ: من عرف الناسخ من أحكام القرآن من المنسوخ لم يعمل بالمنسوخ بعد نسخه. فالمسلم العارف بالناسخ لا يعمل بالمنسوخ بعد معرفته نسخه. قال تعالى: وإذا بدلنا آية مكان آية والله أعلم بما ينزل قالوا إنما أنت مفتر بل أكثرهم لا يعلمون. فالمسلم يعلم أن تبديل الآيات بحكمة الله وعلمه لا بافتراء رسوله. قال تعالى: يريد الله بكم اليسر ولا يريد بكم العسر. فالمسلم يفهم نسخ الأحكام تيسيراً من الله وتدرجاً في هداية عباده. قال النبي ﷺ: إن الله شرع لكل وقت من حياة عباده ما يناسبهم من الأحكام ثم رفع ما شاء إلى ما هو خير لهم."
+        },
+        {
+          "t": "q",
+          "x": "۞ مَا نَنسَخْ مِنْ ءَايَةٍ أَوْ نُنسِهَا نَأْتِ بِخَيْرٍۢ مِّنْهَآ أَوْ مِثْلِهَآ ۗ أَلَمْ تَعْلَمْ أَنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌ",
+          "ref": "البقرة: 106"
+        },
+        {
+          "t": "h2",
+          "x": "أمثلة النسخ في القرآن الكريم"
+        },
+        {
+          "t": "p",
+          "x": "من أمثلة النسخ: تحويل القبلة من بيت المقدس إلى الكعبة، ونسخ وصية الميت المكتوبة لورثة بآيات المواريث، وتخفيف حكم قتال الكفار الكثير مع المسلمين القليلين ثم تثبيت حكم الصبر والمغالبة. قال تعالى: قد نرى تقلب وجهك في السماء فلنولينك قبلة ترضاها فول وجهك شطر المسجد الحرام. فالمسلم يعرف أن القبلة نسخت إلى المسجد الحرام بحكمة الله ورضاه. قال النبي ﷺ: إن القبلة الأولى نسختها قبلة الكعبة فاستقبلوا الكعبة في صلاتكم كلها. فالمسلم يستقبل قبلة الكعبة في صلاته بعد نسخ القبلة الأولى. فالمسلم يوحّد ربه في هذا الباب وحده."
+        },
+        {
+          "t": "q",
+          "x": "قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِى ٱلسَّمَآءِ ۖ فَلَنُوَلِّيَنَّكَ قِبْلَةًۭ تَرْضَىٰهَا ۚ فَوَلِّ وَجْهَكَ شَطْرَ ٱلْمَسْجِدِ ٱلْحَرَامِ ۚ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا۟ وُجُوهَكُمْ شَطْرَهُۥ ۗ وَإِنَّ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ لَيَعْلَمُونَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّهِمْ ۗ وَمَا ٱللَّهُ بِغَٰفِلٍ عَمَّا يَعْمَلُونَ",
+          "ref": "البقرة: 144"
+        },
+        {
+          "t": "h2",
+          "x": "حكمة النسخ وتدرج الشريعة بعباد الله"
+        },
+        {
+          "t": "p",
+          "x": "حكمة النسخ أن الله يدبر عباده تدريجاً كما يدبر الطبيب مريضه، فيشرع ما يناسب حالهم ثم يرفعه إلى ما هو أكمل لهم، فلا تناقض في كلامه بل حكمة متجددة في كل زمان. قال تعالى: وإذا بدلنا آية مكان آية والله أعلم بما ينزل. فالمسلم يعلم أن تبديل الآيات عن علم الله وحكمته لا عن عبث ولا اضطراب. قال النبي ﷺ: إن الله نسخ بعض الأحكام رحمة بعباده وتخفيفاً عليهم في شريعة محمد صلى الله عليه وسلم. فالمسلم يفهم النسخ رحمة وتخفيفاً في شرع ربه. قال تعالى: لا يكلف الله نفساً إلا وسعها. فالمسلم يعلم أن أحكام ربه على قدر وسع عباده وطاقتهم في كل زمان. قال تعالى: يريد الله أن يخفف عنكم وخلق الإنسان ضعيفاً. فالمسلم يعرف أن تدرج التشريع ونسخه تخفيف من الله لضعف عباده ورحمة بهم."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا بَدَّلْنَآ ءَايَةًۭ مَّكَانَ ءَايَةٍۢ ۙ وَٱللَّهُ أَعْلَمُ بِمَا يُنَزِّلُ قَالُوٓا۟ إِنَّمَآ أَنتَ مُفْتَرٍۭ ۚ بَلْ أَكْثَرُهُمْ لَا يَعْلَمُونَ",
+          "ref": "النحل: 101"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: lo que abrogamos de una aleya, o la hacemos olvidar, traemos otra mejor que ella o semejante; ¿acaso no sabes que Alá todo lo puede? El musulmán sabe que Alá abroga la aleya y trae otra mejor que ella o semejante, con su sabiduría y su poder. Dijo el Profeta ﷺ: quien conoce lo abrogante de las normas del Corán de lo abrogado, no obra con lo abrogado tras su abrogación. El musulmán que conoce lo abrogante no obra con lo abrogado tras conocer su abrogación. Dijo Alá: y cuando cambiamos una aleya por otra aleya, y Alá conoce mejor lo que hace descender, dicen: solamente eres un inventor; no, la mayoría de ellos no sabe. El musulmán sabe que el cambio de las aleyas es con la sabiduría y el conocimiento de Alá, no con la invención de su Mensajero. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Si anulamos un mensaje o provocamos su olvido, lo sustituimos por otro mejor o semejante. ¿No sabes que Dios tiene el poder para disponer cualquier cosa?",
+          "ref": "Corán 2:106"
+        },
+        {
+          "t": "h2",
+          "x": "Ejemplos de la abrogación en el Corán noble"
+        },
+        {
+          "t": "p",
+          "x": "Entre los ejemplos de la abrogación: cambiar la quibla de la casa de Jerusalén a la Kaaba, abrogar el testamento del muerto escrito para los herederos con las aleyas de las herencias, y aliviar la norma de combatir a los incrédulos numerosos con los musulmanes pocos, luego afirmar la norma de la paciencia y la lucha. Dijo Alá: ciertamente vemos el volteo de tu rostro hacia el cielo; así que te orientaremos a una quibla que te agrade, orienta tu rostro hacia la Mezquita Sagrada. El musulmán sabe que la quibla fue abrogada hacia la Mezquita Sagrada, con la sabiduría y la satisfacción de Alá. Dijo el Profeta ﷺ: ciertamente la primera quibla la abrogó la quibla de la Kaaba; orientaos, pues, a la Kaaba en toda vuestra oración. El musulmán se orienta a la quibla de la Kaaba en su oración, tras abrogar la primera quibla. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Te hemos visto [Oh Profeta] mirar al cielo con frecuencia [buscando guía]: y ahora vamos a hacer que te vuelvas en la oración en una dirección que te es querida. Vuelve, pues, tu rostro hacia la Casa Inviolable de Adoración; y dondequiera que estéis, volved vuestros rostros hacia ella [en la oración]. Y, ciertamente, aquellos que han recibido la revelación con anterioridad saben bien que esta [orden] procede en verdad de su Sustentador; y Dios no esta desatento a lo que hacen.",
+          "ref": "Corán 2:144"
+        },
+        {
+          "t": "h2",
+          "x": "Sabiduría de la abrogación y gradualidad de la ley con los siervos de Alá"
+        },
+        {
+          "t": "p",
+          "x": "La sabiduría de la abrogación es que Alá dispone a sus siervos gradualmente, como el médico dispone a su paciente, y legisla lo que conviene a su estado, luego lo eleva a lo que es más completo para ellos; y no hay contradicción en su palabra, sino sabiduría renovada en cada tiempo. Dijo Alá: y cuando cambiamos una aleya por otra aleya, y Alá conoce mejor lo que hace descender. El musulmán sabe que el cambio de las aleyas es con el conocimiento y la sabiduría de Alá, no por juego ni confusión. Dijo el Profeta ﷺ: ciertamente Alá abrogó algunas normas por misericordia con sus siervos y alivio sobre ellos en la ley de Muhammad, que Alá lo bendiga y le dé la paz. El musulmán comprende la abrogación como misericordia y alivio en la ley de su Señor. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Y ahora que sustituimos un mensaje por otro --pues Dios es plenamente consciente de lo que hace descender, gradualmente --esos [que niegan la verdad] dicen: “¡Eres sólo un falsario!” ¡No, sino que la mayoría de ellos no lo entienden!",
+          "ref": "Corán 16:101"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "النسخ رفع حكم شرعي بآية لاحقة من الله لحكمته في تدرج تشريع عباده من الأصلح إلى الأكمل، ومعرفته تمنع العمل بالمنسوخ وتثبت الناسخ، ولا تناقض في كلام الله بل حكمة متجددة ورحمة وتخفيف."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La abrogación es levantar una norma legal con una aleya posterior de Alá, por su sabiduría en la gradualidad de legislar a sus siervos desde lo más conveniente a lo más completo, y conocerla impide obrar con lo abrogado y afirma lo abrogante, y no hay contradicción en la palabra de Alá, sino sabiduría renovada, misericordia y alivio."
+        }
+      ]
+    }
+  }
+}

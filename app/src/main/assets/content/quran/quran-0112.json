@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0112",
+  "windowId": "quran",
+  "number": 112,
+  "status": "published",
+  "titles": {
+    "ar": "التفسير بالرأي وشروط المفسر",
+    "es": "La interpretación por opinión y las condiciones del comentarista"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التفسير بالرأي هو اجتهاد المفسر في بيان معنى القرآن بالاستدلال والاستنباط، وهو جائز بشرط أن يكون المفسر عالماً بلسان العرب وأصول التفسير والقرآن والسنة، وأن لا يخالف نصاً، وقد حذر السلف من التفسير بالرأي المجرد والقول على الله بغير علم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La interpretación por opinión es el esfuerzo del comentarista por explicar el sentido del Corán con argumentación y deducción; es lícita con la condición de que el comentarista conozca la lengua de los árabes, los fundamentos del comentario, el Corán y la Sunna, y no contradiga un texto; los predecesores advirtieron de la interpretación por mera opinión y de hablar de Alá sin conocimiento."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: أفلا يتدبرون القرآن ولو كان من عند غير الله لوجدوا فيه اختلافاً كثيراً. فالمسلم يعلم أن الله أمر بالتدبر والاجتهاد في فهم القرآن بشرط أن لا يخالف محكمه. قال تعالى: قل إنما حرم ربي الفواحش ما ظهر منها وما بطن والإثم والبغي بغير الحق وأن تشركوا بالله ما لم ينزل به سلطاناً وأن تقولوا على الله ما لا تعلمون. فالمسلم يحذر القول على الله بغير علم ويلتزم حدود العلم. قال تعالى: ولا تقف ما ليس لك به علم إن السمع والبصر والفؤاد كل أولئك كان عنه مسؤولاً. فالمسلم لا يقول في القرآن ما لا يعلم ويعلم أنه مسؤول عن قوله."
+        },
+        {
+          "t": "q",
+          "x": "أَفَلَا يَتَدَبَّرُونَ ٱلْقُرْءَانَ ۚ وَلَوْ كَانَ مِنْ عِندِ غَيْرِ ٱللَّهِ لَوَجَدُوا۟ فِيهِ ٱخْتِلَٰفًۭا كَثِيرًۭا",
+          "ref": "النساء: 82"
+        },
+        {
+          "t": "h2",
+          "x": "شروط المفسر: اللغة وأصول التفسير"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: بلسان عربي مبين. فالمسلم يعلم أن القرآن نزل بلسان عربي مبين وأن معرفة العربية شرط في فهمه. قال تعالى: إنا جعلناه قرآناً عربياً لعلكم تعقلون. فالمسلم يعتني باللغة العربية ليعقل القرآن ويعمل به. قال تعالى: كتاب فصلت آياته قرآناً عربياً لقوم يعلمون. فالمسلم يتعلم أصول التفسير ولسان العرب ليفهم الآيات كما أنزلت."
+        },
+        {
+          "t": "q",
+          "x": "بِلِسَانٍ عَرَبِىٍّۢ مُّبِينٍۢ",
+          "ref": "الشعراء: 195"
+        },
+        {
+          "t": "h2",
+          "x": "الاعتصام بالنص والنهي عن التكلف"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: ما فرطنا في الكتاب من شيء. فالمسلم يعلم أن القرآن بين كل ما يحتاجه في الدين وأنه لا يتكلف ما ليس فيه. قال تعالى: اليوم أكملت لكم دينكم وأتممت عليكم نعمتي ورضيت لكم الإسلام ديناً. فالمسلم يعلم أن الدين كمل فلا يبتدع في تفسيره ولا يزيد فيه ما ليس منه. قال تعالى: قل هل يستوي الذين يعلمون والذين لا يعلمون. فالمسلم يطلب العلم ليصح تفسيره ويفرق بين العالم والمتكلف."
+        },
+        {
+          "t": "q",
+          "x": "وَمَا مِن دَآبَّةٍۢ فِى ٱلْأَرْضِ وَلَا طَٰٓئِرٍۢ يَطِيرُ بِجَنَاحَيْهِ إِلَّآ أُمَمٌ أَمْثَالُكُم ۚ مَّا فَرَّطْنَا فِى ٱلْكِتَٰبِ مِن شَىْءٍۢ ۚ ثُمَّ إِلَىٰ رَبِّهِمْ يُحْشَرُونَ",
+          "ref": "الأنعام: 38"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: ¿acaso no meditan el Corán? Si fuera de otro que Alá, encontrarían en él mucha contradicción. El musulmán sabe que Alá ordenó la meditación y el esfuerzo en comprender el Corán con la condición de no contradecir sus aleyas claras. Dijo Alá: di: mi Señor solo prohibió las deshonestidades, las manifiestas y las ocultas, el pecado y la agresión sin derecho, que asociéis con Alá lo que no os dio autoridad y que digáis de Alá lo que no sabéis. El musulmán teme hablar de Alá sin conocimiento y se atiene a los límites del saber. Dijo Alá: no sigas lo que no tienes de conocimiento; ciertamente el oído, la vista y el corazón, de todo ello se responderá. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "¿Es que no van a reflexionar sobre este Qur’an? Si procediera de alguien distinto de Dios, ciertamente habrían hallado en él muchas contradicciones.",
+          "ref": "Corán 4:82"
+        },
+        {
+          "t": "h2",
+          "x": "Las condiciones del comentarista: la lengua y los fundamentos del comentario"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: en lengua árabe clara. El musulmán sabe que el Corán descendió en lengua árabe clara y que conocer el árabe es condición para entenderlo. Dijo Alá: ciertamente lo hicimos un Corán árabe para que comprendáis. El musulmán cuida la lengua árabe para comprender el Corán y obrar según él. Dijo Alá: un Libro cuyas aleyas fueron detalladas, un Corán árabe para gente que sabe. El musulmán aprende los fundamentos del comentario y la lengua de los árabes para entender las aleyas como descendieron."
+        },
+        {
+          "t": "q",
+          "x": "en una lengua árabe clara.",
+          "ref": "Corán 26:195"
+        },
+        {
+          "t": "h2",
+          "x": "Atenerse al texto y no forzar"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: no omitimos nada en el Libro. El musulmán sabe que el Corán explicó todo lo que necesita en la religión y que no fuerza lo que no hay en él. Dijo Alá: hoy he completado para vosotros vuestra religión, he completado mi favor sobre vosotros y me he complacido con el Islam como religión para vosotros. El musulmán sabe que la religión se completó y no innova en su interpretación ni añade lo que no es de ella. Dijo Alá: di: ¿acaso son iguales los que saben y los que no saben? El musulmán busca el saber para que su interpretación sea correcta y distingue entre el sabio y el que fuerza."
+        },
+        {
+          "t": "q",
+          "x": "aunque no hay animal que camine sobre la tierra ni ave que vuele con sus dos alas, que no forme comunidades como vosotros: ningún detalle hemos descuidado en Nuestro decreto.Y una vez más: Ante su Sustentador serán [todos] congregados.",
+          "ref": "Corán 6:38"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يبين الدرس أن التفسير بالرأي اجتهاد جائز بشروط، وأن على المفسر معرفة العربية وأصول التفسير والقرآن والسنة، وأن يعتصم بالنص ولا يقول على الله بغير علم ولا يتكلف ما ليس في القرآن."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección explica que la interpretación por opinión es un esfuerzo lícito con condiciones, que el comentarista debe conocer el árabe, los fundamentos del comentario, el Corán y la Sunna, atenerse al texto, no hablar de Alá sin conocimiento y no forzar lo que no hay en el Corán."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0111",
+  "windowId": "quran",
+  "number": 111,
+  "status": "published",
+  "titles": {
+    "ar": "التفسير بالمأثور: تفسير القرآن بالقرآن وبالسنة وأقوال الصحابة",
+    "es": "La interpretación por transmisión: el Corán por el Corán, la Sunna y los dichos de los compañeros"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التفسير بالمأثور هو بيان القرآن بالقرآن أولاً ثم بسنة النبي ثم بأقوال الصحابة والتابعين، وهو أعلى مراتب التفسير وأسلمها، لأن القرآن يفسر بعضه بعضاً والنبي هو المبلغ عن الله والصحابة أعلم الناس بسياق التنزيل."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La interpretación por transmisión es explicar el Corán por el Corán primero, luego por la Sunna del Profeta y luego por los dichos de los compañeros y los seguidores; es el grado más alto y más seguro del comentario, porque el Corán se explica a sí mismo, el Profeta es el transmisor de Alá y los compañeros son los más conocedores del contexto de la revelación."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: الله لا إله إلا هو الحي القيوم لا تأخذه سنة ولا نوم. فالمسلم يفسر القرآن بالقرآن فيجمع الآيات المتشابهة في المعنى ويكمل بعضها بعضاً. قال تعالى: كتاب أنزلناه إليك مبارك ليدبروا آياته وليتذكر أولو الألباب. فالمسلم يتدبر الآيات ويرد بعضها إلى بعض ليفهم مراد الله. قال تعالى: أفلا يتدبرون القرآن ولو كان من عند غير الله لوجدوا فيه اختلافاً كثيراً. فالمسلم يعلم أن تناسق القرآن دليل على أنه من عند الله وأن تفسيره بالقرآن أعلى مراتب التفسير."
+        },
+        {
+          "t": "q",
+          "x": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌۭ وَلَا نَوْمٌۭ ۚ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍۢ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ",
+          "ref": "البقرة: 255"
+        },
+        {
+          "t": "h2",
+          "x": "تفسير النبي للقرآن والسنة شارحة له"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: وأنزلنا إليك الذكر لتبين للناس ما نزل إليهم ولعلهم يتفكرون. فالمسلم يعلم أن النبي بين للناس ما نزل إليهم من القرآن وأن سنته شارحة له. قال تعالى: وما آتاكم الرسول فخذوه وما نهاكم عنه فانتهوا. فالمسلم يأخذ بما آتاه الرسول وينتهي عما نهاه عنه. قال تعالى: قل إن كنتم تحبون الله فاتبعوني يحببكم الله. فالمسلم يتبع النبي فيعلم هدي القرآن من سنته ويطلب محبة الله."
+        },
+        {
+          "t": "q",
+          "x": "بِٱلْبَيِّنَٰتِ وَٱلزُّبُرِ ۗ وَأَنزَلْنَآ إِلَيْكَ ٱلذِّكْرَ لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ وَلَعَلَّهُمْ يَتَفَكَّرُونَ",
+          "ref": "النحل: 44"
+        },
+        {
+          "t": "h2",
+          "x": "أقوال الصحابة والتابعين في التفسير"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: والسابقون الأولون من المهاجرين والأنصار والذين اتبعوهم بإحسان رضي الله عنهم ورضوا عنه. فالمسلم يعلم أن الصحابة سابقون في العلم والتفسير وأن الله رضي عنهم فارتضى علمهم. قال تعالى: محمد رسول الله والذين معه أشداء على الكفار رحماء بينهم. فالمسلم يعرف منزلة أصحاب النبي ويرجع إلى فهمهم للقرآن لأنه أعلم الناس بسياقه. قال تعالى: فاسألوا أهل الذكر إن كنتم لا تعلمون. فالمسلم يسأل أهل العلم الموثوقين فيما لا يعلم من التفسير."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلسَّٰبِقُونَ ٱلْأَوَّلُونَ مِنَ ٱلْمُهَٰجِرِينَ وَٱلْأَنصَارِ وَٱلَّذِينَ ٱتَّبَعُوهُم بِإِحْسَٰنٍۢ رَّضِىَ ٱللَّهُ عَنْهُمْ وَرَضُوا۟ عَنْهُ وَأَعَدَّ لَهُمْ جَنَّٰتٍۢ تَجْرِى تَحْتَهَا ٱلْأَنْهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدًۭا ۚ ذَٰلِكَ ٱلْفَوْزُ ٱلْعَظِيمُ",
+          "ref": "التوبة: 100"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: Alá, no hay más dios que Él, el Viviente, el Subsistente; no lo toma somnolencia ni sueño. El musulmán interpreta el Corán por el Corán, reúne las aleyas semejantes en sentido y unas completan a otras. Dijo Alá: un Libro bendito que hicimos descender hacia ti para que mediten sus aleyas y recuerden los dotados de entendimiento. El musulmán medita las aleyas y remite unas a otras para entender lo que Alá quiere decir. Dijo Alá: ¿acaso no meditan el Corán? Si fuera de otro que Alá, encontrarían en él mucha contradicción. El musulmán sabe que la coherencia del Corán es prueba de que es de Alá y que su interpretación por sí mismo es el grado más alto del comentario."
+        },
+        {
+          "t": "q",
+          "x": "DIOS --no hay deidad sino Él, el Viviente, la Fuente Autosubsistente de Todo Ser.Ni la somnolencia ni el sueño se apoderan de Él. Suyo es cuanto hay en los cielos y cuanto hay en la tierra. ¿Quien puede interceder ante Él, si no es con Su venia?Conoce lo está manifiesto ante los hombres y lo que les está oculto, mientras que ellos no abarcan de Su conocimiento sino aquello que Él quiere [que abarquen].Su poder eterno se extiende sobre los cielos y sobre la tierra, y el mantenimiento de estos no le fatiga. Y Él es el altísimo, el grandioso.",
+          "ref": "Corán 2:255"
+        },
+        {
+          "t": "h2",
+          "x": "La interpretación del Profeta y la Sunna que lo explica"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: e hicimos descender hacia ti el Recuerdo para que expliques a la gente lo que se les reveló y para que reflexionen. El musulmán sabe que el Profeta explicó a la gente lo que descendió del Corán y que su Sunna lo explica. Dijo Alá: y lo que os da el Mensajero tomadlo, y lo que os prohíbe dejadlo. El musulmán toma lo que el Mensajero le da y deja lo que le prohíbe. Dijo Alá: di: si amáis a Alá, seguidme y Alá os amará. El musulmán sigue al Profeta, conoce la guía del Corán por su Sunna y busca el amor de Alá."
+        },
+        {
+          "t": "q",
+          "x": "[y ellos os dirán que sus profetas, también, eran hombres mortales a los que dimos] todas las pruebas de la verdad y libros de sabiduría divina.Y sobre ti [también] hemos hecho descender este recordatorio, para que expongas a la humanidad todo lo que se ha hecho descender para ellos, y para que reflexionen.",
+          "ref": "Corán 16:44"
+        },
+        {
+          "t": "h2",
+          "x": "Los dichos de los compañeros y los seguidores en la interpretación"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: y los primeros entre los emigrantes y los auxiliadores y los que los siguieron con excelsitud; Alá se complació con ellos y ellos se complacieron con Él. El musulmán sabe que los compañeros son los primeros en el saber y la interpretación y que Alá se complació con ellos y aceptó su saber. Dijo Alá: Muhammad es el Mensajero de Alá, y los que están con él son firmes ante los incrédulos, misericordiosos entre ellos. El musulmán conoce la posición de los compañeros del Profeta y recurre a su comprensión del Corán porque son los más conocedores de su contexto. Dijo Alá: preguntad a la gente del recuerdo si no sabéis. El musulmán dedica a su Señor en exclusiva en este capítulo solo."
+        },
+        {
+          "t": "q",
+          "x": "Y de los precursores: los primeros de aquellos que han abandonado el ámbito del mal y de aquellos que han amparado y ayudado a la Fe; y también aquellos que les han seguido en [el camino de] la rectitud --Dios está complacido con ellos y ellos están complacidos con Él. Y para ellos ha preparado Él jardines por los que corren arroyos, en los que residirán más allá del cómputo del tiempo: ¡este es el triunfo supremo!",
+          "ref": "Corán 9:100"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يبين الدرس أن التفسير بالمأثور أعلى مراتب التفسير، وأن القرآن يفسر بعضه بعضاً، وأن النبي بين للناس ما نزل إليهم، وأن الصحابة أعلم الناس بسياق التنزيل فيرجع إلى أقوالهم وأقوال التابعين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección explica que la interpretación por transmisión es el grado más alto del comentario, que el Corán se explica a sí mismo, que el Profeta explicó a la gente lo que descendió y que los compañeros son los más conocedores del contexto de la revelación, por lo que se recurre a sus dichos y a los de los seguidores."
+        }
+      ]
+    }
+  }
+}

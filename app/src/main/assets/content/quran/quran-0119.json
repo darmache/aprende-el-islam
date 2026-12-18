@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "quran-0119",
+  "windowId": "quran",
+  "number": 119,
+  "status": "published",
+  "titles": {
+    "ar": "القرآن في حياة المسلم: تلاوة وتدبر وعمل ودعاء",
+    "es": "El Corán en la vida del musulmán: recitación, meditación, obra y súplica"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "القرآن ليس كتاباً يقرأ في المناسبات فقط بل منهاج حياة المسلم في يومه وليلته، يقرأ منه ويتدبر ويعمل بأحكامه ويستشفي به ويدعو به ربه، في رمضان وفي الفجر وفي الشدائد وفي الرخاء، ويجعله إماماً له في الفتن والأهواء."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán no es un libro que se lee solo en las ocasiones, sino el proyecto de vida del musulmán en su día y su noche: lee de él, medita, obra según sus normas, busca curación en él e invoca a su Señor con él, en Ramadán, al alba, en las dificultades y en la holgura, y lo hace su guía en las pruebas y los deseos."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قال تعالى: شهر رمضان الذي أنزل فيه القرآن هدى للناس وبينات من الهدى والفرقان. فالمسلم يجعل رمضان موسم القرآن تلاوة وتدبراً وعملاً. قال تعالى: أقم الصلاة لدلوك الشمس إلى غسق الليل وقرآن الفجر إن قرآن الفجر كان مشهوداً. فالمسلم يحافظ على قرآن الفجر ويشهده الملائكة. قال تعالى: ومن الليل فتهجد به نافلة لك عسى أن يبعثك ربك مقاماً محموداً. فالمسلم يتهجد بالقرآن في الليل طالباً رحمة ربه."
+        },
+        {
+          "t": "q",
+          "x": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًۭى لِّلنَّاسِ وَبَيِّنَٰتٍۢ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "البقرة: 185"
+        },
+        {
+          "t": "h2",
+          "x": "القرآن في الفتن والأهواء والشدائد"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: وننزل من القرآن ما هو شفاء ورحمة للمؤمنين ولا يزيد الظالمين إلا خساراً. فالمسلم يستشفي بالقرآن ويرجو رحمة ربه من كل هم وغم. قال تعالى: قل أعوذ برب الفلق من شر ما خلق. فالمسلم يحصن نفسه بالمعوذات ويستعيذ بالله من كل شر. قال تعالى: يا أيها الناس قد جاءتكم موعظة من ربكم وشفاء لما في الصدور وهدى ورحمة للمؤمنين. فالمسلم يتعظ بالقرآن ويهتدي به في فتن الحياة وأهوائها."
+        },
+        {
+          "t": "q",
+          "x": "وَنُنَزِّلُ مِنَ ٱلْقُرْءَانِ مَا هُوَ شِفَآءٌۭ وَرَحْمَةٌۭ لِّلْمُؤْمِنِينَ ۙ وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا خَسَارًۭا",
+          "ref": "الإسراء: 82"
+        },
+        {
+          "t": "h2",
+          "x": "القرآن إمام المسلم ودليله إلى الله"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: إن هذا القرآن يهدي للتي هي أقوم ويبشر المؤمنين الذين يعملون الصالحات أن لهم أجراً كبيراً. فالمسلم يجعل القرآن إمامه فيعلم أنه يهديه إلى أقوم الطرق. قال تعالى: فاستمسك بالذي أوحي إليك إنك على صراط مستقيم. فالمسلم يستمسك بالقرآن ويعتصم به عند الفتن والأهواء. قال تعالى: كتاب أنزلناه إليك مبارك ليدبروا آياته وليتذكر أولو الألباب. فالمسلم يتلو القرآن كل يوم ويتدبره ويعمل به ليكون من أولي الألباب."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ هَٰذَا ٱلْقُرْءَانَ يَهْدِى لِلَّتِى هِىَ أَقْوَمُ وَيُبَشِّرُ ٱلْمُؤْمِنِينَ ٱلَّذِينَ يَعْمَلُونَ ٱلصَّٰلِحَٰتِ أَنَّ لَهُمْ أَجْرًۭا كَبِيرًۭا",
+          "ref": "الإسراء: 9"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dijo Alá: el mes de Ramadán en el que descendió el Corán, guía para la gente y pruebas claras de la guía y el criterio. El musulmán hace de Ramadán la temporada del Corán en recitación, meditación y obra. Dijo Alá: establece la oración desde la caída del sol hasta la oscuridad de la noche, y el Corán del alba; ciertamente el Corán del alba es atestiguado. El musulmán guarda el Corán del alba y lo hacen presente los ángeles. Dijo Alá: y de la noche, reza con él como obra extra para ti; quizá tu Señor te eleve a una posición alabada. El musulmán reza de noche con el Corán buscando la misericordia de su Señor."
+        },
+        {
+          "t": "q",
+          "x": "El mes de Ramadán, en el que se hizo descender [por vez primera] el Qur’an como guía para la humanidad y una prueba evidente de esa guía, y el criterio por el que discernir lo verdadero de lo falso. Así pues, quien de vosotros presencie la llegada de este mes, deberá ayunarlo todo; pero el que esté enfermo o de viaje, [ayunará igual] número de otros días. Dios quiere para vosotros la facilidad y no quiere la dificultad; pero [quiere] que completéis el número [requerido de días] y que ensalcéis a Dios por haberos guiado rectamente, y que [Le] deis gracias.",
+          "ref": "Corán 2:185"
+        },
+        {
+          "t": "h2",
+          "x": "El Corán en las pruebas, los deseos y las dificultades"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: y hacemos descender del Corán lo que es curación y misericordia para los creyentes, y no aumenta a los injustos sino en pérdida. El musulmán busca curación en el Corán y espera la misericordia de su Señor de toda preocupación y tristeza. Dijo Alá: di: busco refugio en el Señor del amanecer del mal de lo que creó. El musulmán protege su alma con las dos protectoras y busca refugio en Alá de todo mal. Dijo Alá: oh gente, ciertamente os llegó una exhortación de vuestro Señor, curación de lo que hay en los pechos, guía y misericordia para los creyentes. El musulmán se aconseja con el Corán y se guía por él en las pruebas de la vida y los deseos."
+        },
+        {
+          "t": "q",
+          "x": "ASÍ HACEMOS descender gradualmente por medio de este Qur’án todo aquello que da salud [al espíritu] y es una misericordia para quienes creen [en Nosotros], mientras que a los malhechores no hace sino aumentar su perdición:",
+          "ref": "Corán 17:82"
+        },
+        {
+          "t": "h2",
+          "x": "El Corán como guía del musulmán y su camino hacia Alá"
+        },
+        {
+          "t": "p",
+          "x": "Dijo Alá: ciertamente este Corán guía a lo más recto y anuncia a los creyentes que obran el bien que tendrán una gran recompensa. El musulmán hace del Corán su guía y sabe que lo conduce a los caminos más rectos. Dijo Alá: así pues, aférrate a lo que se te ha revelado; ciertamente estás sobre un camino recto. El musulmán se aferra al Corán y se apoya en él en las pruebas y los deseos. Dijo Alá: un Libro bendito que hicimos descender hacia ti para que mediten sus aleyas y recuerden los dotados de entendimiento. El musulmán recita el Corán cada día, lo medita y obra según él para ser de los dotados de entendimiento."
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, este Qur’án muestra el camino a lo que es más recto, y anuncia a los creyentes la buena nueva de que les aguarda una gran recompensa;",
+          "ref": "Corán 17:9"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يبين الدرس أن القرآن منهاج حياة المسلم في يومه وليلته، يقرأ منه في رمضان والفجر والليل، ويستشفي به في الفتن والأهواء والشدائد، ويجعله إماماً ودليلاً إلى الله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección explica que el Corán es el proyecto de vida del musulmán en su día y su noche, que lee de él en Ramadán, al alba y de noche, busca curación en él en las pruebas, los deseos y las dificultades, y lo hace su guía y su camino hacia Alá."
+        }
+      ]
+    }
+  }
+}
