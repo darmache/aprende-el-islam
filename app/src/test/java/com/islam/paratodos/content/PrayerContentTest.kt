@@ -80,11 +80,11 @@ class PrayerContentTest {
     fun `cada paso tiene su ilustracion webp local`() {
         val assets = prayersInfo.flatMap { it.units }
             .flatMap { it.steps }
-            .map { it.image }
+            .flatMap { listOf(it.image, it.imageFemale) }
             .toSet()
-        assertEquals(11, assets.size)
+        assertEquals(22, assets.size)
         assets.forEach { asset ->
-            assertTrue(asset.startsWith("prayer/pos"))
+            assertTrue(asset.startsWith("prayer/") && asset.contains("pos"))
             val file = File("src/main/assets/$asset")
             assertTrue("falta $asset", file.isFile)
             val bytes = file.readBytes()
@@ -112,6 +112,10 @@ class PrayerContentTest {
             "prayer/audio/fatiha7.mp3",
             "prayer/audio/fatiha_full.mp3",
             "prayer/audio/ikhlas.mp3",
+            "prayer/audio/ikhlas1.mp3",
+            "prayer/audio/ikhlas2.mp3",
+            "prayer/audio/ikhlas3.mp3",
+            "prayer/audio/ikhlas4.mp3",
             "prayer/audio/closing.mp3",
         )
         expected.forEach { asset ->

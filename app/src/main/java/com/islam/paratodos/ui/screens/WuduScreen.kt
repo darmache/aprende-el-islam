@@ -41,6 +41,8 @@ import androidx.compose.material.icons.rounded.Stop
 import androidx.compose.material.icons.rounded.Warning
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -67,14 +69,25 @@ import androidx.compose.ui.unit.sp
 import com.islam.paratodos.R
 import com.islam.paratodos.ui.LessonStore
 import com.islam.paratodos.ui.lessons.LessonLang
+import com.islam.paratodos.ui.theme.currentIconPrimary
+
 import java.util.Locale
 
-/** Negro y dorado: paleta propia de esta ventana. */
-private val WuduBlack = Color(0xFF0B0B0D)
-private val WuduCard = Color(0xFF17171C)
-private val WuduGold = Color(0xFFD4AF37)
-private val WuduGoldSoft = Color(0xFFC9A227)
-private val WuduCream = Color(0xFFF5EED6)
+/** Colores de la ventana: siguen el tema de la app (claro/oscuro y color elegido). */
+@Composable
+private fun wuduBg(): Color = MaterialTheme.colorScheme.background
+
+@Composable
+private fun wuduCard(): Color = MaterialTheme.colorScheme.surface
+
+@Composable
+private fun wuduGold(): Color = currentIconPrimary()
+
+@Composable
+private fun wuduGoldSoft(): Color = MaterialTheme.colorScheme.secondary
+
+@Composable
+private fun wuduCream(): Color = MaterialTheme.colorScheme.onBackground
 
 enum class WuduKind(val ar: String, val es: String) {
     INTENTION("نيّة في القلب", "Intención en el corazón"),
@@ -561,7 +574,7 @@ fun WuduScreen(
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .background(WuduBlack)
+            .background(wuduBg())
             .verticalScroll(rememberScrollState())
             .padding(horizontal = 18.dp),
     ) {
@@ -579,7 +592,7 @@ fun WuduScreen(
                 Icon(
                     imageVector = Icons.AutoMirrored.Rounded.ArrowBack,
                     contentDescription = stringResource(R.string.action_back),
-                    tint = WuduCream,
+                    tint = wuduCream(),
                     modifier = Modifier.size(26.dp),
                 )
             }
@@ -588,14 +601,14 @@ fun WuduScreen(
                 fontSize = 19.sp,
                 fontWeight = FontWeight.Bold,
                 fontFamily = FontFamily.Serif,
-                color = WuduCream,
+                color = wuduCream(),
                 modifier = Modifier.weight(1f),
                 maxLines = 1,
             )
             Row(
                 modifier = Modifier
                     .clip(RoundedCornerShape(percent = 50))
-                    .border(1.dp, WuduGold.copy(alpha = 0.7f), RoundedCornerShape(percent = 50))
+                    .border(1.dp, wuduGold().copy(alpha = 0.7f), RoundedCornerShape(percent = 50))
                     .padding(3.dp),
                 horizontalArrangement = Arrangement.spacedBy(2.dp),
             ) {
@@ -604,7 +617,7 @@ fun WuduScreen(
                     Box(
                         modifier = Modifier
                             .clip(RoundedCornerShape(percent = 50))
-                            .background(if (selected) WuduGold else Color.Transparent)
+                            .background(if (selected) wuduGold() else Color.Transparent)
                             .clickable { lang = option }
                             .padding(horizontal = 12.dp, vertical = 6.dp),
                         contentAlignment = Alignment.Center,
@@ -613,7 +626,7 @@ fun WuduScreen(
                             text = if (option == LessonLang.AR) "عربي" else "ES",
                             fontSize = 13.sp,
                             fontWeight = FontWeight.Bold,
-                            color = if (selected) Color(0xFF1A1405) else WuduGold,
+                            color = if (selected) MaterialTheme.colorScheme.onPrimary else wuduGold(),
                         )
                     }
                 }
@@ -627,10 +640,10 @@ fun WuduScreen(
                 .clip(RoundedCornerShape(24.dp))
                 .background(
                     Brush.verticalGradient(
-                        listOf(Color(0xFF241E0E), Color(0xFF141210)),
+                        listOf(MaterialTheme.colorScheme.surfaceVariant, MaterialTheme.colorScheme.surface),
                     ),
                 )
-                .border(1.dp, WuduGold.copy(alpha = 0.65f), RoundedCornerShape(24.dp))
+                .border(1.dp, wuduGold().copy(alpha = 0.65f), RoundedCornerShape(24.dp))
                 .padding(horizontal = 18.dp, vertical = 16.dp),
         ) {
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
@@ -639,14 +652,14 @@ fun WuduScreen(
                     fontSize = 24.sp,
                     fontWeight = FontWeight.Bold,
                     fontFamily = FontFamily.Serif,
-                    color = WuduGold,
+                    color = wuduGold(),
                     textAlign = TextAlign.Center,
                 )
                 Spacer(modifier = Modifier.height(4.dp))
                 Text(
                     text = stringResource(R.string.wudu_step_of, index + 1, wuduSteps.size),
                     fontSize = 14.sp,
-                    color = WuduCream.copy(alpha = 0.85f),
+                    color = wuduCream().copy(alpha = 0.85f),
                     textAlign = TextAlign.Center,
                 )
                 Spacer(modifier = Modifier.height(10.dp))
@@ -656,8 +669,8 @@ fun WuduScreen(
                         .fillMaxWidth()
                         .height(8.dp)
                         .clip(RoundedCornerShape(percent = 50)),
-                    color = WuduGold,
-                    trackColor = WuduGold.copy(alpha = 0.22f),
+                    color = wuduGold(),
+                    trackColor = wuduGold().copy(alpha = 0.22f),
                 )
                 Spacer(modifier = Modifier.height(10.dp))
                 Row(
@@ -670,10 +683,10 @@ fun WuduScreen(
                             modifier = Modifier
                                 .size(if (active) 30.dp else 24.dp)
                                 .clip(CircleShape)
-                                .background(if (active) WuduGold else Color.Transparent)
+                                .background(if (active) wuduGold() else Color.Transparent)
                                 .border(
                                     1.dp,
-                                    if (active) WuduGold else WuduGold.copy(alpha = 0.55f),
+                                    if (active) wuduGold() else wuduGold().copy(alpha = 0.55f),
                                     CircleShape,
                                 )
                                 .clickable { goTo(dotIndex) },
@@ -683,7 +696,7 @@ fun WuduScreen(
                                 text = dotStep.number.toString(),
                                 fontSize = if (active) 13.sp else 11.sp,
                                 fontWeight = FontWeight.Bold,
-                                color = if (active) Color(0xFF1A1405) else WuduGold,
+                                color = if (active) MaterialTheme.colorScheme.onPrimary else wuduGold(),
                             )
                         }
                         if (dotIndex < wuduSteps.lastIndex) {
@@ -701,8 +714,8 @@ fun WuduScreen(
             modifier = Modifier
                 .fillMaxWidth()
                 .clip(RoundedCornerShape(24.dp))
-                .background(WuduCard)
-                .border(1.dp, WuduGold.copy(alpha = 0.7f), RoundedCornerShape(24.dp)),
+                .background(wuduCard())
+                .border(1.dp, wuduGold().copy(alpha = 0.7f), RoundedCornerShape(24.dp)),
         ) {
             if (bitmap != null) {
                 Image(
@@ -719,14 +732,14 @@ fun WuduScreen(
                     .align(Alignment.TopEnd)
                     .padding(12.dp)
                     .clip(RoundedCornerShape(percent = 50))
-                    .background(WuduGold)
+                    .background(wuduGold())
                     .padding(horizontal = 12.dp, vertical = 6.dp),
             ) {
                 Text(
                     text = step.kindLabel(lang),
                     fontSize = 12.sp,
                     fontWeight = FontWeight.Bold,
-                    color = Color(0xFF1A1405),
+                    color = MaterialTheme.colorScheme.onPrimary,
                 )
             }
         }
@@ -741,7 +754,7 @@ fun WuduScreen(
                 lineHeight = 30.sp,
                 fontWeight = FontWeight.Bold,
                 fontFamily = FontFamily.Serif,
-                color = WuduCream,
+                color = wuduCream(),
                 textAlign = TextAlign.Center,
                 modifier = Modifier.fillMaxWidth(),
             )
@@ -750,7 +763,7 @@ fun WuduScreen(
                 text = step.otherTitle(lang),
                 fontSize = 15.sp,
                 fontFamily = FontFamily.Serif,
-                color = WuduGold,
+                color = wuduGold(),
                 textAlign = TextAlign.Center,
                 modifier = Modifier.fillMaxWidth(),
             )
@@ -758,14 +771,14 @@ fun WuduScreen(
             Box(
                 modifier = Modifier
                     .clip(RoundedCornerShape(percent = 50))
-                    .border(1.dp, WuduGold, RoundedCornerShape(percent = 50))
+                    .border(1.dp, wuduGold(), RoundedCornerShape(percent = 50))
                     .padding(horizontal = 16.dp, vertical = 7.dp),
             ) {
                 Text(
                     text = step.count(lang),
                     fontSize = 14.sp,
                     fontWeight = FontWeight.Bold,
-                    color = WuduGold,
+                    color = wuduGold(),
                 )
             }
         }
@@ -777,15 +790,15 @@ fun WuduScreen(
             modifier = Modifier
                 .fillMaxWidth()
                 .clip(RoundedCornerShape(22.dp))
-                .background(WuduCard)
-                .border(1.dp, WuduGold.copy(alpha = 0.45f), RoundedCornerShape(22.dp))
+                .background(wuduCard())
+                .border(1.dp, wuduGold().copy(alpha = 0.45f), RoundedCornerShape(22.dp))
                 .padding(18.dp),
         ) {
             Text(
                 text = step.explanation(lang),
                 fontSize = 16.5.sp,
                 lineHeight = 27.sp,
-                color = WuduCream.copy(alpha = 0.95f),
+                color = wuduCream().copy(alpha = 0.95f),
                 textAlign = if (lang.rtl) TextAlign.End else TextAlign.Start,
                 modifier = Modifier.fillMaxWidth(),
             )
@@ -795,7 +808,7 @@ fun WuduScreen(
                     Text(
                         text = "◆",
                         fontSize = 12.sp,
-                        color = WuduGold,
+                        color = wuduGold(),
                         modifier = Modifier.padding(top = 5.dp),
                     )
                     Spacer(modifier = Modifier.width(8.dp))
@@ -803,7 +816,7 @@ fun WuduScreen(
                         text = detail,
                         fontSize = 15.sp,
                         lineHeight = 24.sp,
-                        color = WuduCream.copy(alpha = 0.88f),
+                        color = wuduCream().copy(alpha = 0.88f),
                         modifier = Modifier.weight(1f),
                     )
                 }
@@ -815,7 +828,7 @@ fun WuduScreen(
                 fontSize = 13.5.sp,
                 lineHeight = 21.sp,
                 fontStyle = androidx.compose.ui.text.font.FontStyle.Italic,
-                color = WuduGold.copy(alpha = 0.95f),
+                color = wuduGold().copy(alpha = 0.95f),
                 textAlign = if (lang.rtl) TextAlign.End else TextAlign.Start,
                 modifier = Modifier.fillMaxWidth(),
             )
@@ -828,7 +841,7 @@ fun WuduScreen(
             modifier = Modifier
                 .fillMaxWidth()
                 .clip(RoundedCornerShape(percent = 50))
-                .background(WuduGold)
+                .background(wuduGold())
                 .clickable { speak() }
                 .padding(horizontal = 20.dp, vertical = 14.dp),
             verticalAlignment = Alignment.CenterVertically,
@@ -837,7 +850,7 @@ fun WuduScreen(
             Icon(
                 imageVector = if (speaking) Icons.Rounded.Stop else Icons.Rounded.PlayArrow,
                 contentDescription = null,
-                tint = Color(0xFF1A1405),
+                tint = MaterialTheme.colorScheme.onPrimary,
                 modifier = Modifier.size(24.dp),
             )
             Spacer(modifier = Modifier.width(10.dp))
@@ -847,7 +860,7 @@ fun WuduScreen(
                 ),
                 fontSize = 16.sp,
                 fontWeight = FontWeight.Bold,
-                color = Color(0xFF1A1405),
+                color = MaterialTheme.colorScheme.onPrimary,
             )
         }
 
@@ -863,10 +876,10 @@ fun WuduScreen(
                 modifier = Modifier
                     .weight(1f)
                     .clip(RoundedCornerShape(percent = 50))
-                    .background(if (prevEnabled) WuduCard else WuduCard.copy(alpha = 0.45f))
+                    .background(if (prevEnabled) wuduCard() else wuduCard().copy(alpha = 0.45f))
                     .border(
                         1.dp,
-                        WuduGold.copy(alpha = if (prevEnabled) 0.8f else 0.3f),
+                        wuduGold().copy(alpha = if (prevEnabled) 0.8f else 0.3f),
                         RoundedCornerShape(percent = 50),
                     )
                     .clickable(enabled = prevEnabled) { goTo(index - 1) }
@@ -881,7 +894,7 @@ fun WuduScreen(
                         Icons.AutoMirrored.Rounded.KeyboardArrowLeft
                     },
                     contentDescription = null,
-                    tint = if (prevEnabled) WuduGold else WuduGold.copy(alpha = 0.4f),
+                    tint = if (prevEnabled) wuduGold() else wuduGold().copy(alpha = 0.4f),
                     modifier = Modifier.size(22.dp),
                 )
                 Spacer(modifier = Modifier.width(6.dp))
@@ -889,7 +902,7 @@ fun WuduScreen(
                     text = stringResource(R.string.wudu_previous),
                     fontSize = 15.sp,
                     fontWeight = FontWeight.Bold,
-                    color = if (prevEnabled) WuduCream else WuduCream.copy(alpha = 0.45f),
+                    color = if (prevEnabled) wuduCream() else wuduCream().copy(alpha = 0.45f),
                 )
             }
             val nextEnabled = index < wuduSteps.lastIndex
@@ -897,10 +910,10 @@ fun WuduScreen(
                 modifier = Modifier
                     .weight(1f)
                     .clip(RoundedCornerShape(percent = 50))
-                    .background(if (nextEnabled) WuduGoldSoft else WuduCard.copy(alpha = 0.45f))
+                    .background(if (nextEnabled) wuduGoldSoft() else wuduCard().copy(alpha = 0.45f))
                     .border(
                         1.dp,
-                        WuduGold.copy(alpha = if (nextEnabled) 1f else 0.3f),
+                        wuduGold().copy(alpha = if (nextEnabled) 1f else 0.3f),
                         RoundedCornerShape(percent = 50),
                     )
                     .clickable(enabled = nextEnabled) { goTo(index + 1) }
@@ -912,7 +925,7 @@ fun WuduScreen(
                     text = stringResource(R.string.wudu_next),
                     fontSize = 15.sp,
                     fontWeight = FontWeight.Bold,
-                    color = if (nextEnabled) Color(0xFF1A1405) else WuduCream.copy(alpha = 0.45f),
+                    color = if (nextEnabled) MaterialTheme.colorScheme.onSecondary else wuduCream().copy(alpha = 0.45f),
                 )
                 Spacer(modifier = Modifier.width(6.dp))
                 Icon(
@@ -922,7 +935,7 @@ fun WuduScreen(
                         Icons.AutoMirrored.Rounded.KeyboardArrowRight
                     },
                     contentDescription = null,
-                    tint = if (nextEnabled) Color(0xFF1A1405) else WuduGold.copy(alpha = 0.4f),
+                    tint = if (nextEnabled) MaterialTheme.colorScheme.onSecondary else wuduGold().copy(alpha = 0.4f),
                     modifier = Modifier.size(22.dp),
                 )
             }
@@ -935,15 +948,15 @@ fun WuduScreen(
             modifier = Modifier
                 .fillMaxWidth()
                 .clip(RoundedCornerShape(20.dp))
-                .background(WuduGold.copy(alpha = 0.14f))
-                .border(1.dp, WuduGold.copy(alpha = 0.6f), RoundedCornerShape(20.dp))
+                .background(wuduGold().copy(alpha = 0.14f))
+                .border(1.dp, wuduGold().copy(alpha = 0.6f), RoundedCornerShape(20.dp))
                 .padding(16.dp),
             verticalAlignment = Alignment.Top,
         ) {
             Icon(
                 imageVector = Icons.Rounded.CheckCircle,
                 contentDescription = null,
-                tint = WuduGold,
+                tint = wuduGold(),
                 modifier = Modifier.size(26.dp),
             )
             Spacer(modifier = Modifier.width(10.dp))
@@ -951,7 +964,7 @@ fun WuduScreen(
                 text = stringResource(R.string.wudu_once_note),
                 fontSize = 15.sp,
                 lineHeight = 24.sp,
-                color = WuduCream.copy(alpha = 0.95f),
+                color = wuduCream().copy(alpha = 0.95f),
                 modifier = Modifier.weight(1f),
             )
         }
@@ -964,7 +977,7 @@ fun WuduScreen(
             fontSize = 21.sp,
             fontWeight = FontWeight.Bold,
             fontFamily = FontFamily.Serif,
-            color = WuduGold,
+            color = wuduGold(),
             modifier = Modifier.fillMaxWidth(),
             textAlign = TextAlign.Center,
         )
@@ -976,8 +989,8 @@ fun WuduScreen(
                 modifier = Modifier
                     .fillMaxWidth()
                     .clip(RoundedCornerShape(20.dp))
-                    .background(WuduCard)
-                    .border(1.dp, WuduGold.copy(alpha = 0.5f), RoundedCornerShape(20.dp))
+                    .background(wuduCard())
+                    .border(1.dp, wuduGold().copy(alpha = 0.5f), RoundedCornerShape(20.dp))
                     .clickable {
                         expandedGuide = if (expanded) -1 else guideIndex
                     }
@@ -988,14 +1001,14 @@ fun WuduScreen(
                         modifier = Modifier
                             .size(44.dp)
                             .clip(CircleShape)
-                            .background(WuduGold.copy(alpha = 0.18f))
-                            .border(1.dp, WuduGold.copy(alpha = 0.7f), CircleShape),
+                            .background(wuduGold().copy(alpha = 0.18f))
+                            .border(1.dp, wuduGold().copy(alpha = 0.7f), CircleShape),
                         contentAlignment = Alignment.Center,
                     ) {
                         Icon(
                             imageVector = guide.icon,
                             contentDescription = null,
-                            tint = WuduGold,
+                            tint = wuduGold(),
                             modifier = Modifier.size(24.dp),
                         )
                     }
@@ -1005,12 +1018,12 @@ fun WuduScreen(
                             text = guide.title(lang),
                             fontSize = 17.sp,
                             fontWeight = FontWeight.Bold,
-                            color = WuduCream,
+                            color = wuduCream(),
                         )
                         Text(
                             text = if (lang == LessonLang.AR) guide.titleEs else guide.titleAr,
                             fontSize = 13.sp,
-                            color = WuduGold.copy(alpha = 0.9f),
+                            color = wuduGold().copy(alpha = 0.9f),
                         )
                     }
                     Icon(
@@ -1020,7 +1033,7 @@ fun WuduScreen(
                             if (expanded) Icons.AutoMirrored.Rounded.KeyboardArrowLeft else Icons.AutoMirrored.Rounded.KeyboardArrowRight
                         },
                         contentDescription = null,
-                        tint = WuduGold,
+                        tint = wuduGold(),
                         modifier = Modifier.size(26.dp),
                     )
                 }
@@ -1031,7 +1044,7 @@ fun WuduScreen(
                             Text(
                                 text = "◆",
                                 fontSize = 11.sp,
-                                color = WuduGold,
+                                color = wuduGold(),
                                 modifier = Modifier.padding(top = 5.dp),
                             )
                             Spacer(modifier = Modifier.width(8.dp))
@@ -1039,7 +1052,7 @@ fun WuduScreen(
                                 text = item,
                                 fontSize = 15.sp,
                                 lineHeight = 24.sp,
-                                color = WuduCream.copy(alpha = 0.92f),
+                                color = wuduCream().copy(alpha = 0.92f),
                                 modifier = Modifier.weight(1f),
                             )
                         }
@@ -1060,14 +1073,14 @@ fun WuduScreen(
             Icon(
                 imageVector = Icons.Rounded.Lightbulb,
                 contentDescription = null,
-                tint = WuduGoldSoft,
+                tint = wuduGoldSoft(),
                 modifier = Modifier.size(18.dp),
             )
             Spacer(modifier = Modifier.width(6.dp))
             Text(
                 text = stringResource(R.string.wudu_sources_note),
                 fontSize = 12.5.sp,
-                color = WuduCream.copy(alpha = 0.65f),
+                color = wuduCream().copy(alpha = 0.65f),
                 textAlign = TextAlign.Center,
             )
         }
@@ -1076,7 +1089,7 @@ fun WuduScreen(
             text = stringResource(R.string.wudu_photos_note),
             fontSize = 11.5.sp,
             lineHeight = 17.sp,
-            color = WuduGold.copy(alpha = 0.75f),
+            color = wuduGold().copy(alpha = 0.75f),
             textAlign = TextAlign.Center,
             modifier = Modifier
                 .fillMaxWidth()

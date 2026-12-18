@@ -41,6 +41,8 @@ import androidx.compose.material.icons.rounded.ContentCopy
 import androidx.compose.material.icons.rounded.Download
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.LightMode
+import androidx.compose.material.icons.rounded.Person
+import androidx.compose.material.icons.rounded.Woman
 import androidx.compose.material.icons.rounded.NightsStay
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Stop
@@ -48,6 +50,8 @@ import androidx.compose.material.icons.rounded.WbSunny
 import androidx.compose.material.icons.rounded.WbTwilight
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
@@ -75,23 +79,38 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.islam.paratodos.R
 import com.islam.paratodos.ui.lessons.LessonLang
+import com.islam.paratodos.ui.theme.currentIconPrimary
+
 import java.io.File
 import java.util.Locale
 
-/** Azul noche y dorado: paleta propia de la ventana de la oración. */
-private val PrayerBg = Color(0xFF0A0F1E)
-private val PrayerCard = Color(0xFF141C30)
-private val PrayerGold = Color(0xFFD4AF37)
-private val PrayerGoldSoft = Color(0xFFC9A227)
-private val PrayerCream = Color(0xFFF3EEDD)
+/** Colores de la ventana: siguen el tema de la app (claro/oscuro y color elegido). */
+@Composable
+private fun prayerBg(): Color = MaterialTheme.colorScheme.background
 
-/** Degradado y icono de cada una de las cinco oraciones, según su hora. */
-private fun prayerGradient(slug: String): List<Color> = when (slug) {
-    "fajr" -> listOf(Color(0xFF22314F), Color(0xFF8A6D2B))
-    "dhuhr" -> listOf(Color(0xFF1D3557), Color(0xFF2F6B8A))
-    "asr" -> listOf(Color(0xFF3A2B1E), Color(0xFF8A5A2B))
-    "maghrib" -> listOf(Color(0xFF35203F), Color(0xFF8A4B2B))
-    else -> listOf(Color(0xFF0E1630), Color(0xFF26365E))
+@Composable
+private fun prayerCard(): Color = MaterialTheme.colorScheme.surface
+
+@Composable
+private fun prayerGold(): Color = currentIconPrimary()
+
+@Composable
+private fun prayerGoldSoft(): Color = MaterialTheme.colorScheme.secondary
+
+@Composable
+private fun prayerCream(): Color = MaterialTheme.colorScheme.onBackground
+
+/** Degradado de cada casilla, construido con los colores contenedores del tema. */
+@Composable
+private fun prayerGradient(slug: String): List<Color> {
+    val scheme = MaterialTheme.colorScheme
+    return when (slug) {
+        "fajr" -> listOf(scheme.secondaryContainer, scheme.surfaceVariant)
+        "dhuhr" -> listOf(scheme.primaryContainer, scheme.secondaryContainer)
+        "asr" -> listOf(scheme.tertiaryContainer, scheme.surfaceVariant)
+        "maghrib" -> listOf(scheme.primaryContainer, scheme.tertiaryContainer)
+        else -> listOf(scheme.surfaceVariant, scheme.secondaryContainer)
+    }
 }
 
 private fun prayerIcon(slug: String): ImageVector = when (slug) {
@@ -181,19 +200,106 @@ private fun stepInstruction(kind: String, rakah: Int, langAr: Boolean): String =
     else -> ""
 }
 
-/** Texto breve tradicional que se recita en cada paso (en árabe). */
-private fun stepRecitation(kind: String, rakah: Int): String = when (kind) {
-    "takbir" -> "اللّهُ أَكْبَرُ"
-    "qiyam" -> if (rakah <= 1) "الفاتحة + سورة قصيرة" else "الفاتحة"
-    "ruku" -> "سُبْحَانَ رَبِّيَ الْعَظِيمِ ×3"
-    "qawmah" -> "سَمِعَ اللهُ لِمَنْ حَمِدَهُ — رَبَّنَا وَلَكَ الْحَمْدُ"
-    "sujood", "sujood2" -> "سُبْحَانَ رَبِّيَ الْأَعْلَى ×3"
-    "jalsa" -> "رَبِّ اغْفِرْ لِي"
-    "tashahhud1" -> "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ"
-    "tashahhud2" -> "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ"
-    "salam-right", "salam-left" -> "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ"
-    else -> ""
+/** Una línea de lo que se dice: árabe, pronunciación en letras latinas y traducción al español. */
+private data class RecitationLine(val ar: String, val tr: String, val es: String)
+
+/** Lo que se dice en cada paso, en árabe con su pronunciación y su significado en español. */
+private fun recitationLines(kind: String, rakah: Int): List<RecitationLine> = when (kind) {
+    "takbir" -> {
+        val lines = mutableListOf(
+            RecitationLine(
+                "اللّهُ أَكْبَرُ",
+                "Allahu Akbar",
+                "Dios es el más grande",
+            ),
+        )
+        if (rakah <= 1) {
+            lines += RecitationLine(
+                "سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَىٰ جَدُّكَ، وَلَا إِلَهَ غَيْرُكَ",
+                "Subhanaka Allahumma wa bihamdika, wa tabarakasmuka, wa ta'ala jadduka, wa la ilaha ghayruk",
+                "Gloria y alabanza a Ti, oh Dios; bendito es Tu nombre, exaltada es Tu majestad y no hay dios sino Tú",
+            )
+            lines += RecitationLine(
+                "أَعُوذُ بِاللّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+                "A'udhu billahi minash-shaytanir-rayim",
+                "Me refugio en Dios del diablo maldito",
+            )
+        }
+        lines
+    }
+
+    "ruku" -> listOf(
+        RecitationLine(
+            "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
+            "Subhana Rabbiyal Azim",
+            "Gloria a mi Señor, el Inmenso",
+        ),
+    )
+
+    "qawmah" -> listOf(
+        RecitationLine(
+            "سَمِعَ اللهُ لِمَنْ حَمِدَهُ",
+            "Sami'a Allahu liman hamidah",
+            "Dios escucha a quien Le alaba",
+        ),
+        RecitationLine(
+            "رَبَّنَا وَلَكَ الْحَمْدُ",
+            "Rabbana wa lakal-hamd",
+            "Señor nuestro, Tuya es la alabanza",
+        ),
+    )
+
+    "sujood", "sujood2" -> listOf(
+        RecitationLine(
+            "سُبْحَانَ رَبِّيَ الْأَعْلَى",
+            "Subhana Rabbiyal A'la",
+            "Gloria a mi Señor, el Altísimo",
+        ),
+    )
+
+    "jalsa" -> listOf(
+        RecitationLine(
+            "رَبِّ اغْفِرْ لِي",
+            "Rabbighfir li",
+            "Señor, perdóname",
+        ),
+    )
+
+    "tashahhud1" -> listOf(
+        RecitationLine(
+            "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+            "At-tahiyyatu lillahi was-salawatu wat-tayyibat. As-salamu alayka ayyuhan-nabiyyu wa rahmatullahi wa barakatuh. As-salamu alayna wa ala ibadillahis-salihin. Ash-hadu an la ilaha illa Allah, wa ash-hadu anna Muhammadan abduhu wa rasuluh",
+            "Saludos, oraciones y cosas buenas son para Dios. La paz sea contigo, ¡oh Profeta!, y la misericordia de Dios y Sus bendiciones. La paz sea sobre nosotros y sobre los siervos rectos de Dios. Atestiguo que no hay dios sino Dios y que Muhammad es Su siervo y Su mensajero",
+        ),
+    )
+
+    "tashahhud2" -> listOf(
+        RecitationLine(
+            "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+            "At-tahiyyatu lillahi was-salawatu wat-tayyibat. As-salamu alayka ayyuhan-nabiyyu wa rahmatullahi wa barakatuh. As-salamu alayna wa ala ibadillahis-salihin. Ash-hadu an la ilaha illa Allah, wa ash-hadu anna Muhammadan abduhu wa rasuluh",
+            "Saludos, oraciones y cosas buenas son para Dios. La paz sea contigo, ¡oh Profeta!, y la misericordia de Dios y Sus bendiciones. La paz sea sobre nosotros y sobre los siervos rectos de Dios. Atestiguo que no hay dios sino Dios y que Muhammad es Su siervo y Su mensajero",
+        ),
+        RecitationLine(
+            "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
+            "Allahumma salli 'ala Muhammadin wa 'ala ali Muhammadin kama sallayta 'ala Ibrahima wa 'ala ali Ibrahima innaka hamidum mayid. Allahumma barik 'ala Muhammadin wa 'ala ali Muhammadin kama barakta 'ala Ibrahima wa 'ala ali Ibrahima innaka hamidum mayid",
+            "Oh Dios, bendice a Muhammad y a la familia de Muhammad, como bendijiste a Ibrahim y a la familia de Ibrahim: Tú eres Alabado y Glorioso. Oh Dios, colma de bendiciones a Muhammad y a la familia de Muhammad, como colmaste a Ibrahim y a la familia de Ibrahim: Tú eres Alabado y Glorioso",
+        ),
+    )
+
+    "salam-right", "salam-left" -> listOf(
+        RecitationLine(
+            "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ",
+            "As-salamu 'alaykum wa rahmatullah",
+            "La paz y la misericordia de Dios sobre vosotros",
+        ),
+    )
+
+    else -> emptyList()
 }
+
+/** Texto árabe de lo que se dice en el paso, para la voz del dispositivo. */
+private fun stepRecitation(kind: String, rakah: Int): String =
+    recitationLines(kind, rakah).joinToString(" ") { it.ar }
 
 /**
  * Ventana «Aprende la oración»: cinco casillas para las cinco oraciones
@@ -209,12 +315,18 @@ fun PrayerScreen(
     val context = LocalContext.current
     var lang by remember { mutableStateOf(initialLang) }
     val langAr = lang == LessonLang.AR
+    val prayerPrefs = remember {
+        context.getSharedPreferences("islam_para_todos_prayer", Context.MODE_PRIVATE)
+    }
+    var female by remember {
+        mutableStateOf(prayerPrefs.getBoolean("prayer_female", false))
+    }
     var prayerIndex by remember { mutableStateOf(-1) }
 
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .background(PrayerBg)
+            .background(prayerBg())
             .verticalScroll(rememberScrollState())
             .padding(horizontal = 18.dp),
     ) {
@@ -236,7 +348,7 @@ fun PrayerScreen(
                 Icon(
                     imageVector = Icons.AutoMirrored.Rounded.ArrowBack,
                     contentDescription = stringResource(R.string.action_back),
-                    tint = PrayerCream,
+                    tint = prayerCream(),
                     modifier = Modifier.size(26.dp),
                 )
             }
@@ -245,14 +357,14 @@ fun PrayerScreen(
                 fontSize = 19.sp,
                 fontWeight = FontWeight.Bold,
                 fontFamily = FontFamily.Serif,
-                color = PrayerCream,
+                color = prayerCream(),
                 modifier = Modifier.weight(1f),
                 maxLines = 1,
             )
             Row(
                 modifier = Modifier
                     .clip(RoundedCornerShape(percent = 50))
-                    .border(1.dp, PrayerGold.copy(alpha = 0.7f), RoundedCornerShape(percent = 50))
+                    .border(1.dp, prayerGold().copy(alpha = 0.7f), RoundedCornerShape(percent = 50))
                     .padding(3.dp),
                 horizontalArrangement = Arrangement.spacedBy(2.dp),
             ) {
@@ -261,7 +373,7 @@ fun PrayerScreen(
                     Box(
                         modifier = Modifier
                             .clip(RoundedCornerShape(percent = 50))
-                            .background(if (selected) PrayerGold else Color.Transparent)
+                            .background(if (selected) prayerGold() else Color.Transparent)
                             .clickable { lang = option }
                             .padding(horizontal = 12.dp, vertical = 6.dp),
                         contentAlignment = Alignment.Center,
@@ -270,10 +382,36 @@ fun PrayerScreen(
                             text = if (option == LessonLang.AR) "عربي" else "ES",
                             fontSize = 13.sp,
                             fontWeight = FontWeight.Bold,
-                            color = if (selected) Color(0xFF1A1405) else PrayerGold,
+                            color = if (selected) MaterialTheme.colorScheme.onPrimary else prayerGold(),
                         )
                     }
                 }
+            }
+        }
+
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(bottom = 14.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
+            GenderChip(
+                selected = !female,
+                label = stringResource(R.string.prayer_male),
+                icon = Icons.Rounded.Person,
+                modifier = Modifier.weight(1f),
+            ) {
+                female = false
+                prayerPrefs.edit().putBoolean("prayer_female", false).apply()
+            }
+            GenderChip(
+                selected = female,
+                label = stringResource(R.string.prayer_female),
+                icon = Icons.Rounded.Woman,
+                modifier = Modifier.weight(1f),
+            ) {
+                female = true
+                prayerPrefs.edit().putBoolean("prayer_female", true).apply()
             }
         }
 
@@ -287,6 +425,7 @@ fun PrayerScreen(
                 prayer = prayersInfo[prayerIndex],
                 langAr = langAr,
                 lang = lang,
+                female = female,
                 context = context,
                 onPrev = {
                     prayerIndex = (prayerIndex - 1 + prayersInfo.size) % prayersInfo.size
@@ -302,13 +441,51 @@ fun PrayerScreen(
             text = stringResource(R.string.prayer_source_note),
             fontSize = 11.5.sp,
             lineHeight = 17.sp,
-            color = PrayerGold.copy(alpha = 0.75f),
+            color = prayerGold().copy(alpha = 0.75f),
             textAlign = TextAlign.Center,
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(horizontal = 12.dp),
         )
         Spacer(modifier = Modifier.height(18.dp))
+    }
+}
+
+@Composable
+private fun GenderChip(
+    selected: Boolean,
+    label: String,
+    icon: ImageVector,
+    modifier: Modifier = Modifier,
+    onClick: () -> Unit,
+) {
+    Row(
+        modifier = modifier
+            .clip(RoundedCornerShape(percent = 50))
+            .background(if (selected) prayerGold() else prayerCard())
+            .border(
+                1.dp,
+                if (selected) prayerGold() else prayerGold().copy(alpha = 0.55f),
+                RoundedCornerShape(percent = 50),
+            )
+            .clickable { onClick() }
+            .padding(horizontal = 14.dp, vertical = 10.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.Center,
+    ) {
+        Icon(
+            imageVector = icon,
+            contentDescription = null,
+            tint = if (selected) MaterialTheme.colorScheme.onPrimary else prayerGold(),
+            modifier = Modifier.size(20.dp),
+        )
+        Spacer(modifier = Modifier.width(7.dp))
+        Text(
+            text = label,
+            fontSize = 14.sp,
+            fontWeight = FontWeight.Bold,
+            color = if (selected) MaterialTheme.colorScheme.onPrimary else prayerCream(),
+        )
     }
 }
 
@@ -325,7 +502,7 @@ private fun PrayerHub(
             .background(
                 Brush.verticalGradient(listOf(Color(0xFF1A2440), Color(0xFF10182E))),
             )
-            .border(1.dp, PrayerGold.copy(alpha = 0.65f), RoundedCornerShape(24.dp))
+            .border(1.dp, prayerGold().copy(alpha = 0.65f), RoundedCornerShape(24.dp))
             .padding(horizontal = 18.dp, vertical = 18.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
@@ -334,7 +511,7 @@ private fun PrayerHub(
             fontSize = 25.sp,
             fontWeight = FontWeight.Bold,
             fontFamily = FontFamily.Serif,
-            color = PrayerGold,
+            color = prayerGold(),
             textAlign = TextAlign.Center,
         )
         Spacer(modifier = Modifier.height(6.dp))
@@ -342,7 +519,7 @@ private fun PrayerHub(
             text = stringResource(R.string.prayer_hub_subtitle),
             fontSize = 15.sp,
             lineHeight = 23.sp,
-            color = PrayerCream.copy(alpha = 0.9f),
+            color = prayerCream().copy(alpha = 0.9f),
             textAlign = TextAlign.Center,
         )
         Spacer(modifier = Modifier.height(10.dp))
@@ -355,7 +532,7 @@ private fun PrayerHub(
             fontSize = 13.sp,
             lineHeight = 20.sp,
             fontStyle = androidx.compose.ui.text.font.FontStyle.Italic,
-            color = PrayerGold.copy(alpha = 0.95f),
+            color = prayerGold().copy(alpha = 0.95f),
             textAlign = TextAlign.Center,
         )
     }
@@ -371,7 +548,7 @@ private fun PrayerHub(
                 .background(
                     Brush.horizontalGradient(prayerGradient(prayer.slug)),
                 )
-                .border(1.dp, PrayerGold.copy(alpha = 0.6f), RoundedCornerShape(24.dp))
+                .border(1.dp, prayerGold().copy(alpha = 0.6f), RoundedCornerShape(24.dp))
                 .clickable { onOpen(index) }
                 .padding(horizontal = 16.dp, vertical = 16.dp),
             verticalAlignment = Alignment.CenterVertically,
@@ -381,13 +558,13 @@ private fun PrayerHub(
                     .size(56.dp)
                     .clip(CircleShape)
                     .background(Color.Black.copy(alpha = 0.28f))
-                    .border(1.dp, PrayerGold, CircleShape),
+                    .border(1.dp, prayerGold(), CircleShape),
                 contentAlignment = Alignment.Center,
             ) {
                 Icon(
                     imageVector = prayerIcon(prayer.slug),
                     contentDescription = null,
-                    tint = PrayerGold,
+                    tint = prayerGold(),
                     modifier = Modifier.size(30.dp),
                 )
             }
@@ -398,26 +575,26 @@ private fun PrayerHub(
                     fontSize = 22.sp,
                     fontWeight = FontWeight.Bold,
                     fontFamily = FontFamily.Serif,
-                    color = PrayerCream,
+                    color = prayerCream(),
                 )
                 Text(
                     text = if (langAr) prayer.nameEs else prayer.nameAr,
                     fontSize = 13.sp,
-                    color = PrayerGold,
+                    color = prayerCream().copy(alpha = 0.8f),
                 )
                 Spacer(modifier = Modifier.height(6.dp))
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     Box(
                         modifier = Modifier
                             .clip(RoundedCornerShape(percent = 50))
-                            .background(PrayerGold)
+                            .background(prayerGold())
                             .padding(horizontal = 10.dp, vertical = 4.dp),
                     ) {
                         Text(
                             text = stringResource(R.string.prayer_fard_count, prayer.fardRakahs),
                             fontSize = 12.sp,
                             fontWeight = FontWeight.Bold,
-                            color = Color(0xFF1A1405),
+                            color = MaterialTheme.colorScheme.onPrimary,
                         )
                     }
                     Box(
@@ -429,7 +606,7 @@ private fun PrayerHub(
                         Text(
                             text = prayer.time(langAr),
                             fontSize = 12.sp,
-                            color = PrayerCream.copy(alpha = 0.92f),
+                            color = prayerCream().copy(alpha = 0.92f),
                             maxLines = 1,
                         )
                     }
@@ -442,7 +619,7 @@ private fun PrayerHub(
                     Icons.AutoMirrored.Rounded.KeyboardArrowRight
                 },
                 contentDescription = null,
-                tint = PrayerGold,
+                tint = prayerGold(),
                 modifier = Modifier.size(28.dp),
             )
         }
@@ -455,8 +632,8 @@ private fun PrayerHub(
         modifier = Modifier
             .fillMaxWidth()
             .clip(RoundedCornerShape(22.dp))
-            .background(PrayerCard)
-            .border(1.dp, PrayerGold.copy(alpha = 0.5f), RoundedCornerShape(22.dp))
+            .background(prayerCard())
+            .border(1.dp, prayerGold().copy(alpha = 0.5f), RoundedCornerShape(22.dp))
             .padding(18.dp),
     ) {
         Text(
@@ -464,7 +641,7 @@ private fun PrayerHub(
             fontSize = 19.sp,
             fontWeight = FontWeight.Bold,
             fontFamily = FontFamily.Serif,
-            color = PrayerGold,
+            color = prayerGold(),
             modifier = Modifier.fillMaxWidth(),
             textAlign = TextAlign.Center,
         )
@@ -494,14 +671,14 @@ private fun PrayerHub(
                     modifier = Modifier
                         .size(26.dp)
                         .clip(CircleShape)
-                        .background(PrayerGold),
+                        .background(prayerGold()),
                     contentAlignment = Alignment.Center,
                 ) {
                     Text(
                         text = (stepIndex + 1).toString(),
                         fontSize = 13.sp,
                         fontWeight = FontWeight.Bold,
-                        color = Color(0xFF1A1405),
+                        color = MaterialTheme.colorScheme.onPrimary,
                     )
                 }
                 Spacer(modifier = Modifier.width(10.dp))
@@ -509,7 +686,7 @@ private fun PrayerHub(
                     text = label,
                     fontSize = 15.sp,
                     lineHeight = 23.sp,
-                    color = PrayerCream.copy(alpha = 0.92f),
+                    color = prayerCream().copy(alpha = 0.92f),
                     modifier = Modifier.weight(1f),
                 )
             }
@@ -523,6 +700,7 @@ private fun PrayerDetail(
     prayer: PrayerInfo,
     langAr: Boolean,
     lang: LessonLang,
+    female: Boolean,
     context: Context,
     onPrev: () -> Unit,
     onNext: () -> Unit,
@@ -536,7 +714,20 @@ private fun PrayerDetail(
     val unit = prayer.units.firstOrNull { it.id == unitId } ?: prayer.units.first()
     var mediaPlayer by remember { mutableStateOf<MediaPlayer?>(null) }
     var playingKey by remember { mutableStateOf<String?>(null) }
-    var playingAyah by remember { mutableStateOf(-1) }
+    var playingFatiha by remember { mutableStateOf(-1) }
+    var playingIkhlas by remember { mutableStateOf(-1) }
+    var fatihaAyahs by remember { mutableStateOf<List<QuranAyah>>(emptyList()) }
+    var ikhlasAyahs by remember { mutableStateOf<List<QuranAyah>>(emptyList()) }
+    LaunchedEffect(Unit) {
+        try {
+            val all = QuranRepository.load(context.applicationContext)
+            fatihaAyahs = all.firstOrNull { it.n == 1 }?.ayahs.orEmpty()
+            ikhlasAyahs = all.firstOrNull { it.n == 112 }?.ayahs.orEmpty()
+        } catch (_: Exception) {
+            fatihaAyahs = emptyList()
+            ikhlasAyahs = emptyList()
+        }
+    }
 
     // Voz para escuchar el detalle de la oración seleccionada.
     var speaking by remember { mutableStateOf(false) }
@@ -613,12 +804,13 @@ private fun PrayerDetail(
         mediaPlayer?.release()
         mediaPlayer = null
         playingKey = null
-        playingAyah = -1
+        playingFatiha = -1
+        playingIkhlas = -1
         ttsState.value?.stop()
         speaking = false
     }
 
-    fun playQueue(assets: List<String>, key: String, ayahStart: Int = -1) {
+    fun playQueue(assets: List<String>, key: String, ayahStart: Int = -1, highlight: (Int) -> Unit = {}) {
         if (playingKey == key) {
             stopAudio()
             return
@@ -644,7 +836,7 @@ private fun PrayerDetail(
                 player.start()
                 mediaPlayer = player
                 playingKey = key
-                if (ayahStart >= 0) playingAyah = ayahStart + position
+                if (ayahStart >= 0) highlight(ayahStart + position)
             } catch (_: Exception) {
                 stopAudio()
             }
@@ -692,6 +884,24 @@ private fun PrayerDetail(
         )
     }
 
+    fun onPlayFatihaAyah(index: Int) {
+        playQueue(
+            listOf("prayer/audio/fatiha${index + 1}.mp3"),
+            "fatiha-ayah-$index",
+            ayahStart = index,
+            highlight = { playingFatiha = it },
+        )
+    }
+
+    fun onPlayIkhlasAyah(index: Int) {
+        playQueue(
+            listOf("prayer/audio/ikhlas${index + 1}.mp3"),
+            "ikhlas-ayah-$index",
+            ayahStart = index,
+            highlight = { playingIkhlas = it },
+        )
+    }
+
     androidx.compose.runtime.LaunchedEffect(unit.id, prayer.slug) {
         stopAudio()
     }
@@ -702,14 +912,14 @@ private fun PrayerDetail(
             .fillMaxWidth()
             .clip(RoundedCornerShape(26.dp))
             .background(Brush.horizontalGradient(prayerGradient(prayer.slug)))
-            .border(1.dp, PrayerGold, RoundedCornerShape(26.dp))
+            .border(1.dp, prayerGold(), RoundedCornerShape(26.dp))
             .padding(horizontal = 20.dp, vertical = 22.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Icon(
             imageVector = prayerIcon(prayer.slug),
             contentDescription = null,
-            tint = PrayerGold,
+            tint = prayerGold(),
             modifier = Modifier.size(44.dp),
         )
         Spacer(modifier = Modifier.height(8.dp))
@@ -718,14 +928,14 @@ private fun PrayerDetail(
             fontSize = 34.sp,
             fontWeight = FontWeight.Bold,
             fontFamily = FontFamily.Serif,
-            color = PrayerCream,
+            color = prayerCream(),
             textAlign = TextAlign.Center,
         )
         Text(
             text = if (langAr) prayer.nameEs else prayer.nameAr,
             fontSize = 16.sp,
             fontFamily = FontFamily.Serif,
-            color = PrayerGold,
+            color = prayerCream().copy(alpha = 0.85f),
             textAlign = TextAlign.Center,
         )
         Spacer(modifier = Modifier.height(12.dp))
@@ -736,14 +946,14 @@ private fun PrayerDetail(
             Box(
                 modifier = Modifier
                     .clip(RoundedCornerShape(percent = 50))
-                    .background(PrayerGold)
+                    .background(prayerGold())
                     .padding(horizontal = 12.dp, vertical = 6.dp),
             ) {
                 Text(
                     text = stringResource(R.string.prayer_fard_count, prayer.fardRakahs),
                     fontSize = 13.sp,
                     fontWeight = FontWeight.Bold,
-                    color = Color(0xFF1A1405),
+                    color = MaterialTheme.colorScheme.onPrimary,
                 )
             }
             Box(
@@ -756,7 +966,7 @@ private fun PrayerDetail(
                     text = loudLabel(prayer.slug, langAr),
                     fontSize = 13.sp,
                     fontWeight = FontWeight.Bold,
-                    color = PrayerCream,
+                    color = prayerCream(),
                 )
             }
         }
@@ -765,7 +975,7 @@ private fun PrayerDetail(
             text = prayer.time(langAr),
             fontSize = 14.5.sp,
             lineHeight = 22.sp,
-            color = PrayerCream.copy(alpha = 0.95f),
+            color = prayerCream().copy(alpha = 0.95f),
             textAlign = TextAlign.Center,
         )
     }
@@ -777,15 +987,15 @@ private fun PrayerDetail(
         modifier = Modifier
             .fillMaxWidth()
             .clip(RoundedCornerShape(22.dp))
-            .background(PrayerCard)
-            .border(1.dp, PrayerGold.copy(alpha = 0.5f), RoundedCornerShape(22.dp))
+            .background(prayerCard())
+            .border(1.dp, prayerGold().copy(alpha = 0.5f), RoundedCornerShape(22.dp))
             .padding(18.dp),
     ) {
         Text(
             text = prayer.description(langAr),
             fontSize = 16.sp,
             lineHeight = 26.sp,
-            color = PrayerCream.copy(alpha = 0.95f),
+            color = prayerCream().copy(alpha = 0.95f),
             textAlign = if (langAr) TextAlign.End else TextAlign.Start,
             modifier = Modifier.fillMaxWidth(),
         )
@@ -795,7 +1005,7 @@ private fun PrayerDetail(
                 Text(
                     text = "◆",
                     fontSize = 12.sp,
-                    color = PrayerGold,
+                    color = prayerGold(),
                     modifier = Modifier.padding(top = 5.dp),
                 )
                 Spacer(modifier = Modifier.width(8.dp))
@@ -803,7 +1013,7 @@ private fun PrayerDetail(
                     text = prayer.note(langAr),
                     fontSize = 14.5.sp,
                     lineHeight = 23.sp,
-                    color = PrayerGold.copy(alpha = 0.95f),
+                    color = prayerGold().copy(alpha = 0.95f),
                     modifier = Modifier.weight(1f),
                 )
             }
@@ -814,13 +1024,23 @@ private fun PrayerDetail(
 
     FatihaCard(
         context = context,
-        playingAyah = playingAyah,
+        playingAyah = playingFatiha,
         isPlaying = playingKey?.startsWith("fatiha-") == true,
         onPlayAll = {
-            playQueue((1..7).map { "prayer/audio/fatiha$it.mp3" }, "fatiha-all", ayahStart = 0)
+            playQueue(
+                (1..7).map { "prayer/audio/fatiha$it.mp3" },
+                "fatiha-all",
+                ayahStart = 0,
+                highlight = { playingFatiha = it },
+            )
         },
         onPlayAyah = { index ->
-            playQueue((index + 1..7).map { "prayer/audio/fatiha$it.mp3" }, "fatiha-$index", ayahStart = index)
+            playQueue(
+                (index + 1..7).map { "prayer/audio/fatiha$it.mp3" },
+                "fatiha-$index",
+                ayahStart = index,
+                highlight = { playingFatiha = it },
+            )
         },
     )
 
@@ -838,10 +1058,10 @@ private fun PrayerDetail(
             Box(
                 modifier = Modifier
                     .clip(RoundedCornerShape(percent = 50))
-                    .background(if (selected) PrayerGold else PrayerCard)
+                    .background(if (selected) prayerGold() else prayerCard())
                     .border(
                         1.dp,
-                        if (selected) PrayerGold else PrayerGold.copy(alpha = 0.55f),
+                        if (selected) prayerGold() else prayerGold().copy(alpha = 0.55f),
                         RoundedCornerShape(percent = 50),
                     )
                     .clickable {
@@ -855,7 +1075,7 @@ private fun PrayerDetail(
                     text = if (langAr) option.labelAr else option.labelEs,
                     fontSize = 13.5.sp,
                     fontWeight = FontWeight.Bold,
-                    color = if (selected) Color(0xFF1A1405) else PrayerCream,
+                    color = if (selected) MaterialTheme.colorScheme.onPrimary else prayerCream(),
                 )
             }
         }
@@ -868,7 +1088,7 @@ private fun PrayerDetail(
         modifier = Modifier
             .fillMaxWidth()
             .clip(RoundedCornerShape(percent = 50))
-            .background(PrayerGold)
+            .background(prayerGold())
             .clickable { speak() }
             .padding(horizontal = 20.dp, vertical = 13.dp),
         verticalAlignment = Alignment.CenterVertically,
@@ -877,7 +1097,7 @@ private fun PrayerDetail(
         Icon(
             imageVector = if (speaking) Icons.Rounded.Stop else Icons.Rounded.PlayArrow,
             contentDescription = null,
-            tint = Color(0xFF1A1405),
+            tint = MaterialTheme.colorScheme.onPrimary,
             modifier = Modifier.size(24.dp),
         )
         Spacer(modifier = Modifier.width(10.dp))
@@ -885,7 +1105,7 @@ private fun PrayerDetail(
             text = stringResource(if (speaking) R.string.prayer_stop else R.string.prayer_listen),
             fontSize = 16.sp,
             fontWeight = FontWeight.Bold,
-            color = Color(0xFF1A1405),
+            color = MaterialTheme.colorScheme.onPrimary,
         )
     }
 
@@ -906,7 +1126,7 @@ private fun PrayerDetail(
                 fontSize = 16.sp,
                 fontWeight = FontWeight.Bold,
                 fontFamily = FontFamily.Serif,
-                color = PrayerGold,
+                color = prayerGold(),
                 textAlign = if (langAr) TextAlign.End else TextAlign.Start,
                 modifier = Modifier.fillMaxWidth(),
             )
@@ -916,9 +1136,16 @@ private fun PrayerDetail(
             step = step,
             stepNumber = stepIndex + 1,
             langAr = langAr,
+            female = female,
             prayerSlug = prayer.slug,
             isPlaying = playingKey == "step-${stepIndex + 1}",
             onPlayRecitation = { s, num -> onPlayStep(s, num) },
+            fatihaAyahs = fatihaAyahs,
+            ikhlasAyahs = ikhlasAyahs,
+            playingFatiha = playingFatiha,
+            playingIkhlas = playingIkhlas,
+            onPlayFatihaAyah = { onPlayFatihaAyah(it) },
+            onPlayIkhlasAyah = { onPlayIkhlasAyah(it) },
         )
         Spacer(modifier = Modifier.height(10.dp))
     }
@@ -934,8 +1161,8 @@ private fun PrayerDetail(
             modifier = Modifier
                 .weight(1f)
                 .clip(RoundedCornerShape(percent = 50))
-                .background(PrayerCard)
-                .border(1.dp, PrayerGold.copy(alpha = 0.8f), RoundedCornerShape(percent = 50))
+                .background(prayerCard())
+                .border(1.dp, prayerGold().copy(alpha = 0.8f), RoundedCornerShape(percent = 50))
                 .clickable { onPrev() }
                 .padding(horizontal = 16.dp, vertical = 13.dp),
             verticalAlignment = Alignment.CenterVertically,
@@ -948,7 +1175,7 @@ private fun PrayerDetail(
                     Icons.AutoMirrored.Rounded.KeyboardArrowLeft
                 },
                 contentDescription = null,
-                tint = PrayerGold,
+                tint = prayerGold(),
                 modifier = Modifier.size(22.dp),
             )
             Spacer(modifier = Modifier.width(6.dp))
@@ -956,14 +1183,14 @@ private fun PrayerDetail(
                 text = stringResource(R.string.wudu_previous),
                 fontSize = 15.sp,
                 fontWeight = FontWeight.Bold,
-                color = PrayerCream,
+                color = prayerCream(),
             )
         }
         Row(
             modifier = Modifier
                 .weight(1f)
                 .clip(RoundedCornerShape(percent = 50))
-                .background(PrayerGoldSoft)
+                .background(prayerGoldSoft())
                 .clickable { onNext() }
                 .padding(horizontal = 16.dp, vertical = 13.dp),
             verticalAlignment = Alignment.CenterVertically,
@@ -973,7 +1200,7 @@ private fun PrayerDetail(
                 text = stringResource(R.string.wudu_next),
                 fontSize = 15.sp,
                 fontWeight = FontWeight.Bold,
-                color = Color(0xFF1A1405),
+                color = MaterialTheme.colorScheme.onPrimary,
             )
             Spacer(modifier = Modifier.width(6.dp))
             Icon(
@@ -983,7 +1210,7 @@ private fun PrayerDetail(
                     Icons.AutoMirrored.Rounded.KeyboardArrowRight
                 },
                 contentDescription = null,
-                tint = Color(0xFF1A1405),
+                tint = MaterialTheme.colorScheme.onPrimary,
                 modifier = Modifier.size(22.dp),
             )
         }
@@ -998,7 +1225,7 @@ private fun PrayerDetail(
         Icon(
             imageVector = Icons.Rounded.CheckCircle,
             contentDescription = null,
-            tint = PrayerGoldSoft,
+            tint = prayerGoldSoft(),
             modifier = Modifier.size(18.dp),
         )
         Spacer(modifier = Modifier.width(6.dp))
@@ -1007,7 +1234,7 @@ private fun PrayerDetail(
                 if (langAr) it else "«Guardad las oraciones» (La Vaca 2:238)"
             },
             fontSize = 13.sp,
-            color = PrayerCream.copy(alpha = 0.75f),
+            color = prayerCream().copy(alpha = 0.75f),
             textAlign = TextAlign.Center,
         )
     }
@@ -1018,28 +1245,36 @@ private fun PrayerStepRow(
     step: PrayerStep,
     stepNumber: Int,
     langAr: Boolean,
+    female: Boolean,
     prayerSlug: String,
     isPlaying: Boolean,
     onPlayRecitation: (PrayerStep, Int) -> Unit,
+    fatihaAyahs: List<QuranAyah>,
+    ikhlasAyahs: List<QuranAyah>,
+    playingFatiha: Int,
+    playingIkhlas: Int,
+    onPlayFatihaAyah: (Int) -> Unit,
+    onPlayIkhlasAyah: (Int) -> Unit,
 ) {
     val context = LocalContext.current
     val clipboard = LocalClipboardManager.current
-    val bitmap = remember(step.image) {
+    val imagePath = if (female && step.imageFemale.isNotBlank()) step.imageFemale else step.image
+    val bitmap = remember(imagePath) {
         try {
-            context.assets.open(step.image).use { BitmapFactory.decodeStream(it) }
+            context.assets.open(imagePath).use { BitmapFactory.decodeStream(it) }
         } catch (_: Exception) {
             null
         }
     }
     val instruction = stepInstruction(step.kind, step.rakah, langAr)
-    val recitation = stepRecitation(step.kind, step.rakah)
+    val lines = recitationLines(step.kind, step.rakah)
 
     Column(
         modifier = Modifier
             .fillMaxWidth()
             .clip(RoundedCornerShape(18.dp))
-            .background(PrayerCard)
-            .border(1.dp, PrayerGold.copy(alpha = 0.4f), RoundedCornerShape(18.dp)),
+            .background(prayerCard())
+            .border(1.dp, prayerGold().copy(alpha = 0.4f), RoundedCornerShape(18.dp)),
     ) {
         if (bitmap != null) {
             Box(
@@ -1063,14 +1298,14 @@ private fun PrayerStepRow(
                     modifier = Modifier
                         .size(34.dp)
                         .clip(CircleShape)
-                        .background(PrayerGold),
+                        .background(prayerGold()),
                     contentAlignment = Alignment.Center,
                 ) {
                     Text(
                         text = stepNumber.toString(),
                         fontSize = 14.sp,
                         fontWeight = FontWeight.Bold,
-                        color = Color(0xFF1A1405),
+                        color = MaterialTheme.colorScheme.onPrimary,
                     )
                 }
                 Spacer(modifier = Modifier.width(12.dp))
@@ -1080,94 +1315,142 @@ private fun PrayerStepRow(
                             text = if (langAr) step.titleAr else step.titleEs,
                             fontSize = 16.5.sp,
                             fontWeight = FontWeight.Bold,
-                            color = PrayerCream,
+                            color = prayerCream(),
                             modifier = Modifier.weight(1f),
                         )
                         Box(
                             modifier = Modifier
                                 .clip(RoundedCornerShape(percent = 50))
-                                .background(PrayerGold.copy(alpha = 0.16f))
-                                .border(1.dp, PrayerGold.copy(alpha = 0.7f), RoundedCornerShape(percent = 50))
+                                .background(prayerGold().copy(alpha = 0.16f))
+                                .border(1.dp, prayerGold().copy(alpha = 0.7f), RoundedCornerShape(percent = 50))
                                 .padding(horizontal = 9.dp, vertical = 3.dp),
                         ) {
                             Text(
                                 text = if (langAr) step.positionAr else step.positionEs,
                                 fontSize = 11.5.sp,
                                 fontWeight = FontWeight.Bold,
-                                color = PrayerGold,
+                                color = prayerGold(),
                             )
                         }
                     }
                     Text(
                         text = if (langAr) step.titleEs else step.titleAr,
                         fontSize = 12.5.sp,
-                        color = PrayerGold.copy(alpha = 0.85f),
+                        color = prayerGold().copy(alpha = 0.85f),
                     )
                     Spacer(modifier = Modifier.height(6.dp))
                     Text(
                         text = instruction,
                         fontSize = 15.sp,
                         lineHeight = 24.sp,
-                        color = PrayerCream.copy(alpha = 0.92f),
+                        color = prayerCream().copy(alpha = 0.92f),
                         textAlign = if (langAr) TextAlign.End else TextAlign.Start,
                         modifier = Modifier.fillMaxWidth(),
                     )
-                    if (recitation.isNotBlank()) {
+                    if (lines.isNotEmpty()) {
                         Spacer(modifier = Modifier.height(8.dp))
-                        Text(
-                            text = recitation,
-                            fontSize = 15.sp,
-                            lineHeight = 26.sp,
-                            fontFamily = FontFamily.Serif,
-                            color = PrayerGold,
-                            textAlign = TextAlign.End,
+                        Column(
                             modifier = Modifier
                                 .fillMaxWidth()
                                 .clip(RoundedCornerShape(12.dp))
-                                .background(PrayerGold.copy(alpha = 0.1f))
-                                .padding(horizontal = 12.dp, vertical = 8.dp),
+                                .background(prayerGold().copy(alpha = 0.1f))
+                                .padding(horizontal = 12.dp, vertical = 10.dp),
+                        ) {
+                            lines.forEachIndexed { lineIndex, line ->
+                                Text(
+                                    text = line.ar,
+                                    fontSize = 16.sp,
+                                    lineHeight = 27.sp,
+                                    fontFamily = FontFamily.Serif,
+                                    color = prayerGold(),
+                                    textAlign = TextAlign.End,
+                                    modifier = Modifier.fillMaxWidth(),
+                                )
+                                Text(
+                                    text = line.tr,
+                                    fontSize = 13.sp,
+                                    lineHeight = 19.sp,
+                                    color = prayerCream().copy(alpha = 0.9f),
+                                    modifier = Modifier.fillMaxWidth(),
+                                )
+                                Text(
+                                    text = line.es,
+                                    fontSize = 13.sp,
+                                    lineHeight = 19.sp,
+                                    fontStyle = androidx.compose.ui.text.font.FontStyle.Italic,
+                                    color = prayerGoldSoft(),
+                                    modifier = Modifier.fillMaxWidth(),
+                                )
+                                if (lineIndex < lines.lastIndex) {
+                                    Spacer(modifier = Modifier.height(8.dp))
+                                }
+                            }
+                        }
+                    }
+                    if (step.kind == "qiyam") {
+                        Spacer(modifier = Modifier.height(10.dp))
+                        AyahPanel(
+                            title = stringResource(R.string.prayer_fatiha_title),
+                            ayahs = fatihaAyahs,
+                            playingIndex = playingFatiha,
+                            onPlay = onPlayFatihaAyah,
                         )
+                        if (step.rakah <= 2) {
+                            Spacer(modifier = Modifier.height(8.dp))
+                            AyahPanel(
+                                title = stringResource(R.string.prayer_ikhlas_title),
+                                ayahs = ikhlasAyahs,
+                                playingIndex = playingIkhlas,
+                                onPlay = onPlayIkhlasAyah,
+                            )
+                        }
                     }
                     Spacer(modifier = Modifier.height(10.dp))
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Row(
-                            modifier = Modifier
-                                .clip(RoundedCornerShape(percent = 50))
-                                .background(PrayerGold)
-                                .clickable { onPlayRecitation(step, stepNumber) }
-                                .padding(horizontal = 12.dp, vertical = 8.dp),
-                            verticalAlignment = Alignment.CenterVertically,
-                        ) {
-                            Icon(
-                                imageVector = if (isPlaying) Icons.Rounded.Stop else Icons.Rounded.PlayArrow,
-                                contentDescription = stringResource(
-                                    if (isPlaying) R.string.prayer_stop else R.string.prayer_hear,
-                                ),
-                                tint = Color(0xFF1A1405),
-                                modifier = Modifier.size(18.dp),
-                            )
-                            Spacer(modifier = Modifier.width(5.dp))
-                            Text(
-                                text = stringResource(
-                                    if (isPlaying) R.string.prayer_stop else R.string.prayer_hear,
-                                ),
-                                fontSize = 12.5.sp,
-                                fontWeight = FontWeight.Bold,
-                                color = Color(0xFF1A1405),
-                            )
+                        if (step.kind != "niyyah") {
+                            Row(
+                                modifier = Modifier
+                                    .clip(RoundedCornerShape(percent = 50))
+                                    .background(prayerGold())
+                                    .clickable { onPlayRecitation(step, stepNumber) }
+                                    .padding(horizontal = 12.dp, vertical = 8.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                            ) {
+                                Icon(
+                                    imageVector = if (isPlaying) Icons.Rounded.Stop else Icons.Rounded.PlayArrow,
+                                    contentDescription = stringResource(
+                                        if (isPlaying) R.string.prayer_stop else R.string.prayer_hear,
+                                    ),
+                                    tint = MaterialTheme.colorScheme.onPrimary,
+                                    modifier = Modifier.size(18.dp),
+                                )
+                                Spacer(modifier = Modifier.width(5.dp))
+                                Text(
+                                    text = stringResource(
+                                        if (isPlaying) R.string.prayer_stop else R.string.prayer_hear,
+                                    ),
+                                    fontSize = 12.5.sp,
+                                    fontWeight = FontWeight.Bold,
+                                    color = MaterialTheme.colorScheme.onPrimary,
+                                )
+                            }
                         }
                         Row(
                             modifier = Modifier
                                 .clip(RoundedCornerShape(percent = 50))
-                                .border(1.dp, PrayerGold.copy(alpha = 0.7f), RoundedCornerShape(percent = 50))
+                                .border(1.dp, prayerGold().copy(alpha = 0.7f), RoundedCornerShape(percent = 50))
                                 .clickable {
                                     val text = buildString {
                                         append(if (langAr) step.titleAr else step.titleEs)
                                         append("\n")
                                         append(instruction)
-                                        if (recitation.isNotBlank()) {
+                                        lines.forEach { line ->
                                             append("\n")
-                                            append(recitation)
+                                            append(line.ar)
+                                            append("\n")
+                                            append(line.tr)
+                                            append("\n")
+                                            append(line.es)
                                         }
                                     }
                                     clipboard.setText(AnnotatedString(text))
@@ -1183,7 +1466,7 @@ private fun PrayerStepRow(
                             Icon(
                                 imageVector = Icons.Rounded.ContentCopy,
                                 contentDescription = stringResource(R.string.prayer_copy_short),
-                                tint = PrayerGold,
+                                tint = prayerGold(),
                                 modifier = Modifier.size(17.dp),
                             )
                             Spacer(modifier = Modifier.width(5.dp))
@@ -1191,13 +1474,13 @@ private fun PrayerStepRow(
                                 text = stringResource(R.string.prayer_copy_short),
                                 fontSize = 12.5.sp,
                                 fontWeight = FontWeight.Bold,
-                                color = PrayerCream,
+                                color = prayerCream(),
                             )
                         }
                         Row(
                             modifier = Modifier
                                 .clip(RoundedCornerShape(percent = 50))
-                                .border(1.dp, PrayerGold.copy(alpha = 0.7f), RoundedCornerShape(percent = 50))
+                                .border(1.dp, prayerGold().copy(alpha = 0.7f), RoundedCornerShape(percent = 50))
                                 .clickable {
                                     val current = bitmap
                                     val saved = current != null && saveBitmapToGallery(
@@ -1219,7 +1502,7 @@ private fun PrayerStepRow(
                             Icon(
                                 imageVector = Icons.Rounded.Download,
                                 contentDescription = stringResource(R.string.prayer_save_short),
-                                tint = PrayerGold,
+                                tint = prayerGold(),
                                 modifier = Modifier.size(17.dp),
                             )
                             Spacer(modifier = Modifier.width(5.dp))
@@ -1227,12 +1510,93 @@ private fun PrayerStepRow(
                                 text = stringResource(R.string.prayer_save_short),
                                 fontSize = 12.5.sp,
                                 fontWeight = FontWeight.Bold,
-                                color = PrayerCream,
+                                color = prayerCream(),
                             )
                         }
                     }
                 }
             }
+        }
+    }
+}
+
+/** Panel de una sura corta: cada aleya escrita (árabe, pronunciación y español) con su audio propio. */
+@Composable
+private fun AyahPanel(
+    title: String,
+    ayahs: List<QuranAyah>,
+    playingIndex: Int,
+    onPlay: (Int) -> Unit,
+) {
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(14.dp))
+            .background(prayerGold().copy(alpha = 0.08f))
+            .border(1.dp, prayerGold().copy(alpha = 0.45f), RoundedCornerShape(14.dp))
+            .padding(12.dp),
+    ) {
+        Text(
+            text = title,
+            fontSize = 15.sp,
+            fontWeight = FontWeight.Bold,
+            fontFamily = FontFamily.Serif,
+            color = prayerGold(),
+        )
+        Spacer(modifier = Modifier.height(8.dp))
+        ayahs.forEachIndexed { index, ayah ->
+            val active = index == playingIndex
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(RoundedCornerShape(10.dp))
+                    .background(if (active) prayerGold().copy(alpha = 0.2f) else Color.Transparent)
+                    .clickable { onPlay(index) }
+                    .padding(horizontal = 8.dp, vertical = 6.dp),
+            ) {
+                Row(verticalAlignment = Alignment.Top) {
+                    Box(
+                        modifier = Modifier
+                            .size(24.dp)
+                            .clip(CircleShape)
+                            .background(if (active) prayerGold() else prayerGold().copy(alpha = 0.25f)),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Text(
+                            text = ayah.n.toString(),
+                            fontSize = 11.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = if (active) MaterialTheme.colorScheme.onPrimary else prayerGold(),
+                        )
+                    }
+                    Spacer(modifier = Modifier.width(8.dp))
+                    Text(
+                        text = ayah.ar,
+                        fontSize = 17.sp,
+                        lineHeight = 27.sp,
+                        fontFamily = FontFamily.Serif,
+                        color = prayerCream(),
+                        textAlign = TextAlign.End,
+                        modifier = Modifier.weight(1f),
+                    )
+                }
+                Text(
+                    text = ayah.tr,
+                    fontSize = 12.5.sp,
+                    lineHeight = 18.sp,
+                    color = prayerCream().copy(alpha = 0.88f),
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                Text(
+                    text = ayah.es,
+                    fontSize = 12.5.sp,
+                    lineHeight = 18.sp,
+                    fontStyle = androidx.compose.ui.text.font.FontStyle.Italic,
+                    color = prayerGoldSoft(),
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            }
+            Spacer(modifier = Modifier.height(3.dp))
         }
     }
 }
@@ -1296,8 +1660,8 @@ private fun FatihaCard(
         modifier = Modifier
             .fillMaxWidth()
             .clip(RoundedCornerShape(22.dp))
-            .background(PrayerCard)
-            .border(1.dp, PrayerGold, RoundedCornerShape(22.dp))
+            .background(prayerCard())
+            .border(1.dp, prayerGold(), RoundedCornerShape(22.dp))
             .padding(16.dp),
     ) {
         Row(
@@ -1309,13 +1673,13 @@ private fun FatihaCard(
                 fontSize = 19.sp,
                 fontWeight = FontWeight.Bold,
                 fontFamily = FontFamily.Serif,
-                color = PrayerGold,
+                color = prayerGold(),
                 modifier = Modifier.weight(1f),
             )
             Row(
                 modifier = Modifier
                     .clip(RoundedCornerShape(percent = 50))
-                    .background(PrayerGold)
+                    .background(prayerGold())
                     .clickable { onPlayAll() }
                     .padding(horizontal = 12.dp, vertical = 8.dp),
                 verticalAlignment = Alignment.CenterVertically,
@@ -1323,7 +1687,7 @@ private fun FatihaCard(
                 Icon(
                     imageVector = if (isPlaying) Icons.Rounded.Stop else Icons.Rounded.PlayArrow,
                     contentDescription = null,
-                    tint = Color(0xFF1A1405),
+                    tint = MaterialTheme.colorScheme.onPrimary,
                     modifier = Modifier.size(18.dp),
                 )
                 Spacer(modifier = Modifier.width(5.dp))
@@ -1333,7 +1697,7 @@ private fun FatihaCard(
                     ),
                     fontSize = 12.5.sp,
                     fontWeight = FontWeight.Bold,
-                    color = Color(0xFF1A1405),
+                    color = MaterialTheme.colorScheme.onPrimary,
                 )
             }
         }
@@ -1344,7 +1708,7 @@ private fun FatihaCard(
                 modifier = Modifier
                     .fillMaxWidth()
                     .clip(RoundedCornerShape(14.dp))
-                    .background(if (active) PrayerGold.copy(alpha = 0.18f) else Color.Transparent)
+                    .background(if (active) prayerGold().copy(alpha = 0.18f) else Color.Transparent)
                     .clickable { onPlayAyah(index) }
                     .padding(horizontal = 10.dp, vertical = 8.dp),
             ) {
@@ -1353,14 +1717,14 @@ private fun FatihaCard(
                         modifier = Modifier
                             .size(26.dp)
                             .clip(CircleShape)
-                            .background(if (active) PrayerGold else PrayerGold.copy(alpha = 0.25f)),
+                            .background(if (active) prayerGold() else prayerGold().copy(alpha = 0.25f)),
                         contentAlignment = Alignment.Center,
                     ) {
                         Text(
                             text = ayah.n.toString(),
                             fontSize = 12.sp,
                             fontWeight = FontWeight.Bold,
-                            color = if (active) Color(0xFF1A1405) else PrayerGold,
+                            color = if (active) MaterialTheme.colorScheme.onPrimary else prayerGold(),
                         )
                     }
                     Spacer(modifier = Modifier.width(10.dp))
@@ -1369,7 +1733,7 @@ private fun FatihaCard(
                         fontSize = 20.sp,
                         lineHeight = 32.sp,
                         fontFamily = FontFamily.Serif,
-                        color = PrayerCream,
+                        color = prayerCream(),
                         textAlign = TextAlign.End,
                         modifier = Modifier.weight(1f),
                     )
@@ -1379,14 +1743,14 @@ private fun FatihaCard(
                     text = ayah.tr,
                     fontSize = 13.5.sp,
                     lineHeight = 20.sp,
-                    color = PrayerCream.copy(alpha = 0.88f),
+                    color = prayerCream().copy(alpha = 0.88f),
                     modifier = Modifier.fillMaxWidth(),
                 )
                 Text(
                     text = ayah.es,
                     fontSize = 13.5.sp,
                     lineHeight = 20.sp,
-                    color = PrayerGold.copy(alpha = 0.9f),
+                    color = prayerGold().copy(alpha = 0.9f),
                     modifier = Modifier.fillMaxWidth(),
                 )
             }
