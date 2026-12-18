@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0018",
+  "windowId": "morals",
+  "number": 18,
+  "status": "published",
+  "titles": {
+    "ar": "مساعدة صاحب سيارة معطلة",
+    "es": "Ayudar a quien tiene el coche averiado"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قد تتعطل سيارة في وسط الطريق فتحجز الممر وتوقف حركة السير وتجعل صاحبها في حيرة وتعب أمام الناس، فإذا مررت به ورأيته يحتاج مساعدة فلا تتركه وحده في زحمة الطريق، ومساعدة صاحب السيارة المعطلة خلق جميل يجمع بين إغاثة الملهوف وتنبيه السائقين وحفظ سلامة المارة من حوادث مفاجئة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Puede ocurrir que un coche se averíe en mitad de la calle, bloquee el paso, detenga la circulación y deje a su dueño confundido y cansado ante la gente. Si pasas junto a él y ves que necesita ayuda, no lo dejes solo en el bullicio de la calle. Ayudar a quien tiene el coche averiado es una hermosa conducta que une el auxilio al necesitado, el aviso a los conductores y la protección de los transeúntes frente a accidentes repentinos."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يبدأ أدب المساعدة من التوقف الآمن في مكان لا يزيد الازدحام، ثم السؤال عن حاجة صاحب السيارة بهدوء، فإن كان يحتاج دفعا خفيفا إلى جانب الطريق ساعدته مع من حوله حتى يبعد سيارته عن منتصف الشارع، وإن كان يحتاج وقودا أو ماء للمبرد أو أداة بسيطة أسرعنا بإحضار ما نملك إن وجد، ولا نكتفي بالنظر والتصوير بالهاتف كأن الأمر مشهد للفرجة، فالرجل الواقف تحت الشمس بسيارته المعطلة يحتاج يدا عملية لا فضولا باردا يزيد حيرته أمام المارة والسائقين في الشارع."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تُحِلُّوا۟ شَعَٰٓئِرَ ٱللَّهِ وَلَا ٱلشَّهْرَ ٱلْحَرَامَ وَلَا ٱلْهَدْىَ وَلَا ٱلْقَلَٰٓئِدَ وَلَآ ءَآمِّينَ ٱلْبَيْتَ ٱلْحَرَامَ يَبْتَغُونَ فَضْلًۭا مِّن رَّبِّهِمْ وَرِضْوَٰنًۭا ۚ وَإِذَا حَلَلْتُمْ فَٱصْطَادُوا۟ ۚ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ أَن صَدُّوكُمْ عَنِ ٱلْمَسْجِدِ ٱلْحَرَامِ أَن تَعْتَدُوا۟ ۘ وَتَعَاوَنُوا۟ عَلَى ٱلْبِرِّ وَٱلتَّقْوَىٰ ۖ وَلَا تَعَاوَنُوا۟ عَلَى ٱلْإِثْمِ وَٱلْعُدْوَٰنِ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۖ إِنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+          "ref": "المائـدة: 2"
+        },
+        {
+          "t": "h2",
+          "x": "المساعدة العملية أولى من الوقوف للفرجة"
+        },
+        {
+          "t": "p",
+          "x": "من أهم وجوه المساعدة تنبيه السائقين القادمين إلى وجود سيارة متوقفة في الطريق حتى لا يصطدموا بها فجأة، فنقف في مكان ظاهر ونلوح بإشارة واضحة لهم بالتمهل والانحراف إلى مسار آخر إن أمكن، ولا نعرض أنفسنا للخطر بالوقوف في منتصف الطريق دون انتباه، بل نختار زاوية آمنة وننبه من بعيد، فكثير من الحوادث تقع ليس لأن السيارة تعطلت وحدها بل لأن القادمين لم ينتبهوا إليها في الوقت المناسب فاصطدموا بها وهي ساكنة في الظلام أو الزحام."
+        },
+        {
+          "t": "q",
+          "x": "وَٱبْتَغِ فِيمَآ ءَاتَىٰكَ ٱللَّهُ ٱلدَّارَ ٱلْءَاخِرَةَ ۖ وَلَا تَنسَ نَصِيبَكَ مِنَ ٱلدُّنْيَا ۖ وَأَحْسِن كَمَآ أَحْسَنَ ٱللَّهُ إِلَيْكَ ۖ وَلَا تَبْغِ ٱلْفَسَادَ فِى ٱلْأَرْضِ ۖ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْمُفْسِدِينَ",
+          "ref": "القصص: 77"
+        },
+        {
+          "t": "h2",
+          "x": "تنبيه القادمين يمنع اصطداما كان وشيكا"
+        },
+        {
+          "t": "p",
+          "x": "قد يطول انتظار صاحب السيارة المعطلة حتى تأتيه المساعدة الفنية أو سيارة السحب، فمن الجميل أن نبقى قربه إن استطعنا أو نؤمن له ماء وظلا واتصالا بمن ينقذه، ولا نستغل حاجته لطلب أجر مبالغ فيه أو إذلاله أمام الناس، بل نساعد لوجه معروف أو نسأل أجرة معروفة دون ظلم، فإذا أصلحت سيارته انطلق شاكرا ودعا لمساعديه بالخير، وتعلم الأولاد الذين رأوا الموقف أن المروءة تظهر في الشدة لا في الرخاء وحده عند كل عطل مفاجئ في الطريق."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنفِقُوا۟ فِى سَبِيلِ ٱللَّهِ وَلَا تُلْقُوا۟ بِأَيْدِيكُمْ إِلَى ٱلتَّهْلُكَةِ ۛ وَأَحْسِنُوٓا۟ ۛ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُحْسِنِينَ",
+          "ref": "البقرة: 195"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La buena conducta al ayudar empieza por detenerse con seguridad en un lugar que no aumente la congestión, y luego preguntar con calma qué necesita el dueño del coche. Si necesita un empujón ligero hacia el lado de la calle, le ayudamos con quienes le rodean hasta apartar su coche del centro de la calzada; si necesita combustible, agua para el radiador o una herramienta sencilla, acudimos rápidamente a traer lo que tengamos si existe, sin limitarnos a mirar y fotografiar con el teléfono como si fuera un espectáculo. El hombre detenido bajo el sol junto a su coche averiado necesita una mano práctica y no una curiosidad fría que aumente su confusión ante transeúntes y conductores en la calle."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! No profanéis los símbolos que Dios ha establecido, ni el mes sagrado [de la Peregrinación], ni las ofrendas engalanadas, ni a quienes acuden al Templo Inviolable buscando el favor de su Sustentador y Su complacencia; y [sólo] una vez finalizada vuestra peregrinación podréis cazar.Y no dejéis que vuestro odio hacia aquellos que os impiden el acceso a la Casa Inviolable de Adoración os lleve a transgredir: sino al contrario, colaborad en fomentar la virtud y la consciencia de Dios, y no colaboréis en fomentar la maldad y la enemistad; y manteneos conscientes de Dios: ¡pues, ciertamente, Dios es severo castigando!",
+          "ref": "Corán 5:2"
+        },
+        {
+          "t": "h2",
+          "x": "La ayuda práctica vale más que quedarse mirando"
+        },
+        {
+          "t": "p",
+          "x": "Una de las formas más importantes de ayudar es avisar a los conductores que se acercan de que hay un coche detenido en la calle, para que no choquen con él de repente. Nos situamos en un lugar visible y les hacemos una señal clara de aminorar y desviarse a otro carril si es posible, sin exponernos al peligro poniéndonos en mitad de la calle sin atención, sino eligiendo un ángulo seguro y avisando desde lejos, porque muchos accidentes ocurren no porque el coche se averíe por sí solo, sino porque quienes se acercan no lo advierten a tiempo y chocan con él estando quieto, en la oscuridad o el bullicio."
+        },
+        {
+          "t": "q",
+          "x": "¡Busca, mejor, [el bien de] la Otra Vida, por medio de lo que Dios te ha dado, sin olvidar, no obstante, tu [justa] parte en este vida; y haz el bien [a los demás] como Dios ha hecho el bien contigo; y no quieras sembrar la corrupción en la tierra: pues, ciertamente, Dios no ama a los que siembran la corrupción!\"",
+          "ref": "Corán 28:77"
+        },
+        {
+          "t": "h2",
+          "x": "Avisar a quienes se acercan evita un choque inminente"
+        },
+        {
+          "t": "p",
+          "x": "La espera del dueño del coche averiado puede prolongarse hasta que llegue la asistencia técnica o la grúa, y es hermoso quedarse cerca de él si podemos, o procurarle agua, sombra y una llamada a quien lo rescate. No aprovechamos su necesidad para pedir un precio exagerado ni humillarlo ante la gente, sino que ayudamos por hacer un favor o pedimos un precio conocido sin injusticia. Si su coche se repara, se marcha agradecido y desea el bien a quienes le ayudaron, y los niños que vieron la escena aprenden que la caballerosidad se muestra en la adversidad y no solo en la prosperidad, ante cada avería repentina en la calle."
+        },
+        {
+          "t": "q",
+          "x": "Y gastad [de buen grado] en la causa de Dios, y que vuestras manos no os arrojen a la destrucción; y perseverad en hacer el bien: ciertamente, Dios ama a quienes hacen el bien.",
+          "ref": "Corán 2:195"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "مساعدة صاحب السيارة المعطلة تكون بالدفع الخفيف إلى جانب الطريق وتنبيه القادمين وإحضار ما يحتاجه من ماء أو أداة، فإذا فعلنا ذلك بلا ابتزاز ولا فرجة حفظنا الأرواح وخففنا حيرة الرجل، وتعلم الأولاد أن المروءة تظهر وقت الشدة في الشارع."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Ayudar a quien tiene el coche averiado consiste en empujarlo ligeramente hacia el lado de la calle, avisar a quienes se acercan y traerle lo que necesita de agua o herramientas. Si lo hacemos sin chantaje ni espectáculo, protegemos las vidas y aligeramos la confusión del hombre, y los niños aprenden que la caballerosidad se muestra en el momento de la adversidad en la calle."
+        }
+      ]
+    }
+  }
+}

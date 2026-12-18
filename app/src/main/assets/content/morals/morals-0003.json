@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0003",
+  "windowId": "morals",
+  "number": 3,
+  "status": "published",
+  "titles": {
+    "ar": "خدمة أهل البيت في الأعمال المنزلية",
+    "es": "Ayudar en las tareas de la casa"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الأعمال المنزلية كثيرة ولا تحملها امرأة واحدة أو شخص واحد، فهي تتكرر كل يوم وتحتاج إلى تعاون الأهل جميعا، ومن ساعد في المطبخ والتنظيف وترتيب الغرف كان ذلك خدمة لأسرته وعبادة خفية، لأنه يخفف التعب ويزرع المحبة ويجعل البيت مكانا للسكن لا ساحة للشجار على من يعمل ومن يجلس."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las tareas de la casa son muchas y no las lleva una sola mujer ni una sola persona, porque se repiten cada día y necesitan la cooperación de toda la familia. Quien ayuda en la cocina, en la limpieza y en el orden de las habitaciones sirve a su familia con un acto discreto que aligera el cansancio, siembra afecto y convierte la casa en un lugar de convivencia y no en un campo de discusiones sobre quién trabaja y quién se sienta."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "ينهض الابن بعد الطعام فيغسل الأطباق أو يجففها ويرتب المائدة، وتساعد الابنة في كنس الأرض وغسل الملابس ونشرها، ولا يعد ذلك نقصا في الرجولة أو خروج عن أدب الفتاة، بل هو تعاون أهل بيت واحد، فالنبي محمد كان يخدم أهله في الحديث المشهور بمعناه، وكان يساعد في أعمال البيت بنفسه، فمن جعل الخدمة عادة يومية تعلم الصبر وخدمة الآخرين منذ الصغر، ولم ينتظر أن يناديه أحد كل مرة، بل نظر حوله فرأى ما يحتاجه البيت فقام به قبل أن يطلب منه."
+        },
+        {
+          "t": "q",
+          "x": "يَٰبُنَىَّ أَقِمِ ٱلصَّلَوٰةَ وَأْمُرْ بِٱلْمَعْرُوفِ وَٱنْهَ عَنِ ٱلْمُنكَرِ وَٱصْبِرْ عَلَىٰ مَآ أَصَابَكَ ۖ إِنَّ ذَٰلِكَ مِنْ عَزْمِ ٱلْأُمُورِ",
+          "ref": "لقمان: 17"
+        },
+        {
+          "t": "h2",
+          "x": "خدمة الأهل تعاون لا نقص في الرجل أو المرأة"
+        },
+        {
+          "t": "p",
+          "x": "تنجح خدمة البيت حين توزع المهام بين الأهل بحسب العمر والقدرة، فيحمل الصغير ما خف من الأشياء ويرفع عنه ما ثقل، ويتولى الكبير شراء الحاجات وإصلاح ما تعطل، وتتشارك الأم والأب والبنات والأبناء في التنظيف والطبخ والترتيب، ولا يعني التعاون أن نراقب بعضنا لنتصيد التقصير، بل أن ننهض إذا رأينا حاجة واضحة، فإذا كان أحد الأهل مريضا أو متعبا قمنا عنه دون تذمر، وإذا أخطأ أحد في عمله علمناه برفق ولم نسخر منه أمام الآخرين، فالبيت الذي يتعاون أهله يبقى دافئا مهما كثرت أعماله اليومية."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَٱعْبُدُوا۟ ٱللَّهَ وَلَا تُشْرِكُوا۟ بِهِۦ شَيْـًۭٔا ۖ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًۭا وَبِذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَٱلْجَارِ ذِى ٱلْقُرْبَىٰ وَٱلْجَارِ ٱلْجُنُبِ وَٱلصَّاحِبِ بِٱلْجَنۢبِ وَٱبْنِ ٱلسَّبِيلِ وَمَا مَلَكَتْ أَيْمَٰنُكُمْ ۗ إِنَّ ٱللَّهَ لَا يُحِبُّ مَن كَانَ مُخْتَالًۭا فَخُورًا",
+          "ref": "النساء: 36"
+        },
+        {
+          "t": "h2",
+          "x": "توزيع العمل بحسب العمر والقدرة"
+        },
+        {
+          "t": "p",
+          "x": "من ثمرات خدمة أهل البيت أن يتعلم الإنسان المسؤولية منذ صغره، فيعرف قيمة الوقت والجهد ولا يستهين بما تفعله أمه أو أخته في الخفاء، كما يتعلم أن العمل النظيف ليس عيبا وأن خدمة الوالدين شرف، فإذا قام كل فرد بما يقدر عليه صار البيت أسرع في ترتيبه وأكثر هدوءا في أيامه، ولم يشعر أحد أنه وحده يحمل عبء الجميع، وتبقى النية الصالحة أهم من سرعة الإنجاز، فالقليل المقدم بمحبة خير من عمل كثير يقدم بتأفف وسخط على من نعيش معهم."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تُحِلُّوا۟ شَعَٰٓئِرَ ٱللَّهِ وَلَا ٱلشَّهْرَ ٱلْحَرَامَ وَلَا ٱلْهَدْىَ وَلَا ٱلْقَلَٰٓئِدَ وَلَآ ءَآمِّينَ ٱلْبَيْتَ ٱلْحَرَامَ يَبْتَغُونَ فَضْلًۭا مِّن رَّبِّهِمْ وَرِضْوَٰنًۭا ۚ وَإِذَا حَلَلْتُمْ فَٱصْطَادُوا۟ ۚ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ أَن صَدُّوكُمْ عَنِ ٱلْمَسْجِدِ ٱلْحَرَامِ أَن تَعْتَدُوا۟ ۘ وَتَعَاوَنُوا۟ عَلَى ٱلْبِرِّ وَٱلتَّقْوَىٰ ۖ وَلَا تَعَاوَنُوا۟ عَلَى ٱلْإِثْمِ وَٱلْعُدْوَٰنِ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۖ إِنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+          "ref": "المائـدة: 2"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Después de la comida, el hijo se levanta y lava los platos o los seca y ordena la mesa; la hija ayuda a barrer el suelo, a lavar la ropa y a tenderla. Esto no es una carencia en la virilidad ni una salida de la buena conducta de la joven, sino la cooperación de los miembros de una misma casa. El Profeta Muhammad (la paz sea con él) solía ayudar personalmente en las tareas de su hogar, y quien convierte el servicio en hábito diario aprende la paciencia y el servicio a los demás desde pequeño, sin esperar a que lo llamen cada vez, sino mirando a su alrededor y haciendo lo que la casa necesita antes de que se lo pidan."
+        },
+        {
+          "t": "q",
+          "x": "\"¡Oh mi querido hijo! Sé constante en la oración, ordena la conducta recta y prohibe la conducta inmoral, y soporta con paciencia lo [malo] que te suceda: ¡esto es, ciertamente, algo que requiere de la mayor determinación!",
+          "ref": "Corán 31:17"
+        },
+        {
+          "t": "h2",
+          "x": "Servir a la familia es cooperar, sin restar dignidad a nadie"
+        },
+        {
+          "t": "p",
+          "x": "El servicio en casa funciona cuando las tareas se reparten entre la familia según la edad y la capacidad: el pequeño lleva lo que pesa poco y se le retira lo que es demasiado para él, el mayor se encarga de las compras y de reparar lo averiado, y madre, padre, hijas e hijos comparten la limpieza, la cocina y el orden. Cooperar no significa vigilarnos para cazar cada descuido, sino levantarnos cuando vemos una necesidad clara. Si un familiar está enfermo o cansado, lo sustituimos sin quejarnos, y si alguien se equivoca en su tarea, le enseñamos con suavidad sin burlarnos ante los demás, porque una casa donde la familia coopera permanece cálida por muchas que sean sus tareas diarias."
+        },
+        {
+          "t": "q",
+          "x": "Y ADORAD [sólo] a Dios y no atribuyáis divinidad, en modo alguno, a nada junto con Él.Y haced el bien a vuestros padres, a los parientes, a los huérfanos, a los pobres, al vecino que es de vuestra gente y al vecino que es un extraño, al compañero que tenéis al lado, al viajero y a aquellos que vuestras diestras poseen.En verdad, Dios no ama a quienes, llenos de engreimiento, actúan de forma jactanciosa;",
+          "ref": "Corán 4:36"
+        },
+        {
+          "t": "h2",
+          "x": "Repartir el trabajo según la edad y la capacidad"
+        },
+        {
+          "t": "p",
+          "x": "Entre los frutos de servir a la familia está que la persona aprende la responsabilidad desde pequeña, valora el tiempo y el esfuerzo y no menosprecia lo que su madre o su hermana hacen en silencio. También aprende que el trabajo de limpieza no es una vergüenza y que servir a los padres es un honor. Cuando cada uno hace lo que puede, la casa se ordena más rápido y sus días son más tranquilos, y nadie siente que lleva solo la carga de todos. La intención sincera vale más que la rapidez al terminar: un poco ofrecido con cariño vale más que mucho hecho con fastidio hacia quienes conviven con nosotros."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! No profanéis los símbolos que Dios ha establecido, ni el mes sagrado [de la Peregrinación], ni las ofrendas engalanadas, ni a quienes acuden al Templo Inviolable buscando el favor de su Sustentador y Su complacencia; y [sólo] una vez finalizada vuestra peregrinación podréis cazar.Y no dejéis que vuestro odio hacia aquellos que os impiden el acceso a la Casa Inviolable de Adoración os lleve a transgredir: sino al contrario, colaborad en fomentar la virtud y la consciencia de Dios, y no colaboréis en fomentar la maldad y la enemistad; y manteneos conscientes de Dios: ¡pues, ciertamente, Dios es severo castigando!",
+          "ref": "Corán 5:2"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "خدمة أهل البيت تعاون يومي يخفف التعب ويزرع المحبة، فمن غسل طبقا أو نظف غرفة أو ساعد مريضا بلا تذمر، فهو يخدم أسرته ويتعلم المسؤولية والصبر، وإذا توزع العمل بحسب القدرة لم يشعر أحد أنه وحده يحمل البيت."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Servir a la familia en casa es una cooperación diaria que aligera el cansancio y siembra afecto: quien lava un plato, limpia una habitación o ayuda a un enfermo sin quejarse sirve a su familia y aprende responsabilidad y paciencia, y cuando el trabajo se reparte según la capacidad, nadie siente que lleva solo la casa."
+        }
+      ]
+    }
+  }
+}

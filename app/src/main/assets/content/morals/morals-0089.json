@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0089",
+  "windowId": "morals",
+  "number": 89,
+  "status": "published",
+  "titles": {
+    "ar": "ترك اللعب عند الأذان احترامًا للصلاة",
+    "es": "Dejar el juego al oírse la llamada a la oración"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يلعب الشباب مباراة حماسية في الحي فيرتفع صوت الأذان من مسجد بعيد بينما تستمر الكرة تتداول بين أقدامهم بلا توقف. ترك اللعب عند الأذان احتراما للصلاة يعني أن توقف المباراة فورا وتتوجه إلى المسجد تاركا الكرة حيث كانت حتى تنتهي الصلاة. من ترك لعبه لله علّم أولاده أن الصلاة قبل كل ترفيه وكل بطولة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los jóvenes juegan un partido en el barrio y se alza la llamada a la oración desde una mezquita, mientras el balón sigue pasando entre sus pies. Dejar el juego al oírse la llamada a la oración en respeto a la oración significa detener el partido y dirigirse a la mezquita dejando el balón hasta que termine la oración."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في ملعب رملي قرب المسجد اجتمع فريقان من أصدقاء الحي لمباراة العصر فاذا بالمؤذن يرفع الأذان لصلاة المغرب فجأة. يتوقف اللاعبون فورا ويجمعون كراتهم وأحذيتهم ويتجهون إلى المسجد القريب بأقدام مسرعة ليدركوا الصف الأول مع الجماعة. المباراة التي تركت لأجل الصلاة لم تخسر شيئا بل كسبت بركة الوقت لأن اللعب يعود بعد الصلاة والصلاة لا تعود إذا فات وقتها."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا نُودِىَ لِلصَّلَوٰةِ مِن يَوْمِ ٱلْجُمُعَةِ فَٱسْعَوْا۟ إِلَىٰ ذِكْرِ ٱللَّهِ وَذَرُوا۟ ٱلْبَيْعَ ۚ ذَٰلِكُمْ خَيْرٌۭ لَّكُمْ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "الجمعة: 9"
+        },
+        {
+          "t": "h2",
+          "x": "الأذان خط النهاية لكل لعب"
+        },
+        {
+          "t": "p",
+          "x": "بعض اللاعبين يؤجلون الصلاة حتى نهاية المباراة بحجة أنهم على وشك الفوز أو أن الخصم متقدم بهدف واحد فقط. هذا التأخير يعلّم الصغار أن اللعب أهم من الوقوف بين يدي الله وأن البطولات الصغيرة تستحق خرق مواعيد الصلاة. الأب الواعي يوقف اللعب بنفسه ويذهب بأولاده إلى المسجد حتى يرونه يترك الكرة طوعا لأجل ربه فيتعلمون الترتيب الصحيح للأولويات في حياتهم كلها."
+        },
+        {
+          "t": "q",
+          "x": "رِجَالٌۭ لَّا تُلْهِيهِمْ تِجَٰرَةٌۭ وَلَا بَيْعٌ عَن ذِكْرِ ٱللَّهِ وَإِقَامِ ٱلصَّلَوٰةِ وَإِيتَآءِ ٱلزَّكَوٰةِ ۙ يَخَافُونَ يَوْمًۭا تَتَقَلَّبُ فِيهِ ٱلْقُلُوبُ وَٱلْأَبْصَٰرُ",
+          "ref": "النور: 37"
+        },
+        {
+          "t": "h2",
+          "x": "الصلاة قبل المباراة لا بعدها"
+        },
+        {
+          "t": "p",
+          "x": "من أدب ترك اللعب عند الأذان أن لا يسخر الحاضرون بمن توقف للصلاة ولا يصفوه بالضعف أو قلة الحماس للفريق. على العكس يكرم اللاعب الملتزم بصلاته بين أصدقائه ويحبونه أكثر لأنه يجمع بين قوته الرياضية وأمانته الدينية. بعد الصلاة تعود المباراة بنفس الحماس والفرح لكن القلوب مطمئنة أن حق الله قدم على حق اللعب والبطولة."
+        },
+        {
+          "t": "q",
+          "x": "فَإِذَا قَضَيْتُمُ ٱلصَّلَوٰةَ فَٱذْكُرُوا۟ ٱللَّهَ قِيَٰمًۭا وَقُعُودًۭا وَعَلَىٰ جُنُوبِكُمْ ۚ فَإِذَا ٱطْمَأْنَنتُمْ فَأَقِيمُوا۟ ٱلصَّلَوٰةَ ۚ إِنَّ ٱلصَّلَوٰةَ كَانَتْ عَلَى ٱلْمُؤْمِنِينَ كِتَٰبًۭا مَّوْقُوتًۭا",
+          "ref": "النساء: 103"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En una cancha de arena cerca de la mezquita se reunieron dos equipos de amigos del barrio para el partido de la tarde, y de repente el almuédano alza la llamada a la oración del atardecer. Los jugadores se detienen enseguida, recogen sus balones y sus zapatos y se dirigen a la mezquita cercana con pasos apresurados para alcanzar la primera fila con la comunidad. El partido que se dejó por la oración no perdió nada, sino que ganó la bendición del tiempo, porque el juego vuelve tras la oración y la oración no vuelve si pasa su tiempo."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Cuando se llame a la oración en el día de la congregación, apresuraos al recuerdo de Dios, y dejad todo comercio mundano: esto es por vuestro propio bien, si lo supierais.",
+          "ref": "Corán 62:9"
+        },
+        {
+          "t": "h2",
+          "x": "La llamada es la línea final de todo juego"
+        },
+        {
+          "t": "p",
+          "x": "Algunos jugadores aplazan la oración hasta el final del partido con la excusa de que están a punto de ganar o de que el adversario va solo un gol por delante. Este aplazamiento enseña a los pequeños que el juego es más importante que ponerse ante Dios, y que los pequeños campeonatos merecen romper los horarios de la oración. El padre consciente detiene el juego él mismo y va con sus hijos a la mezquita, para que lo vean dejar el balón por voluntad propia por su Señor y aprendan el orden correcto de las prioridades en toda su vida."
+        },
+        {
+          "t": "q",
+          "x": "gentes a las que ni el comercio [mundano] ni la búsqueda de beneficio consiguen distraer del recuerdo de Dios, de ser constantes en la oración, y de la caridad: [gentes] que se llenan de temor [ante la idea] del Día en que los corazones y los ojos se desencajarán,",
+          "ref": "Corán 24:37"
+        },
+        {
+          "t": "h2",
+          "x": "La oración antes del partido, no después de él"
+        },
+        {
+          "t": "p",
+          "x": "Entre la educación de dejar el juego al oírse la llamada está que los presentes no se burlen de quien se detuvo para orar, ni lo describan como débil o poco entusiasta del equipo. Al contrario, el jugador comprometido con su oración es honrado entre sus amigos y lo quieren más, porque une su fuerza deportiva con su honestidad religiosa. Tras la oración, el partido vuelve con el mismo entusiasmo y alegría, pero los corazones están tranquilos de que el derecho de Dios se adelantó al derecho del juego y del campeonato."
+        },
+        {
+          "t": "q",
+          "x": "Y cuando hayáis acabado la oración, recordad a Dios --de pie, sentados y acostados; y cuando de nuevo os sintáis seguros, cumplid [plenamente] con vuestras oraciones. Ciertamente, para los creyentes la oración es en verdad un deber sagrado ligado a tiempos concretos [del día].",
+          "ref": "Corán 4:103"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "ترك اللعب عند الأذان احتراما للصلاة يعلّم الأولاد ترتيب الأولويات في الحياة بأن عبادة الله قبل كل لعب وبطولة. من أوقف مباراته وذهب إلى المسجد كسب بركة الوقت وحفظ لأولاده درسا لا ينسى عن مكانة الصلاة. الكرة تنتظر بعد الصلاة أما الصلاة فلا تنتظر أحدا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dejar el juego al oírse la llamada a la oración en respeto a la oración enseña a los hijos las prioridades: la adoración de Dios va antes que todo juego y campeonato. Quien va a la mezquita gana la bendición y preserva una lección sobre el lugar de la oración."
+        }
+      ]
+    }
+  }
+}

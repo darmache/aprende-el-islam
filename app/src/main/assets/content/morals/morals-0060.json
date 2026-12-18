@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0060",
+  "windowId": "morals",
+  "number": 60,
+  "status": "published",
+  "titles": {
+    "ar": "التوسط بحكمة لحل خلاف بين جيران",
+    "es": "Mediar con sabiduría entre vecinos en disputa"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قد يختلف جاران على جدار أو شجرة أو ضجيج أو موقف سيارة، فيكبر الخلاف بكلمات وشهادات حتى يصير البيتان عدوان لا يتبادلان السلام في الممرات، وقد يقف جار ثالث يتوسط بينهما بكلمة عدل تسمع الطرفين دون أن يظلم أحدهما، فالتوسط بحكمة لحل خلاف بين جيران عمل يجمع قلوبًا تتفرق ويعيد السكينة إلى حي كان يقف على خصومة لا تنتهي."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dos vecinos pueden disputar por una pared, un árbol, un ruido nocturno o una herencia entre familias del mismo edificio, y cada parte cuenta su versión con razones que cree justas. Mediar entre ellos con sabiduría y justicia, escuchando a ambos sin inclinarse por cariño ni por interés, puede devolver la paz a un barrio entero."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أول حكمة الوسيط أن يسمع الطرفين كلًا على حدة بهدوء تام، فلا يأخذ رواية الأول مسلمًا بها ثم يذهب للثاني يوبخه عليها، بل يجمع الوقائع كما يراها كل طرف ويميز بين الحق الثابت والشعور المجروح الذي يحتاج إلى اعتذار لا إلى حكم. فكثير من خلافات الجيران سببها سوء فهم بسيط تراكم شهورًا دون كلمة هادئة تجمع الطرفين على طاولة واحدة، والوسيط الذي يبدأ بالاستماع الكامل يوفر على الحي خصومة كان يمكن أن تنتهي بسؤال قصير واعتذار أبسط."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+          "ref": "الحجرات: 10"
+        },
+        {
+          "t": "h2",
+          "x": "اسمع الطرفين كلًا على حدة"
+        },
+        {
+          "t": "p",
+          "x": "ومن عدل الوساطة أن لا ينحاز الوسيط لصاحبه أو قريبه من أحد الطرفين مهما كانت قرابته، ولا يخفي عنه خطأه خوفًا من غضبه، بل يقول الحق لهما معًا ولو أزعج أحدهما ساعة. فالوسيط الذي يجامل طرفًا على حساب آخر يفسد الصلح من أوله، لأن الطرف المظلوم يشعر بالغدر ويعود أقسى مما كان، بينما الوسيط العادل يخرج من المجلس وقلباه الطرفين يعترفان له بالإنصاف حتى وإن لم يحصل كل منهما على كل ما طلب لنفسه."
+        },
+        {
+          "t": "q",
+          "x": "وَإِنْ خِفْتُمْ شِقَاقَ بَيْنِهِمَا فَٱبْعَثُوا۟ حَكَمًۭا مِّنْ أَهْلِهِۦ وَحَكَمًۭا مِّنْ أَهْلِهَآ إِن يُرِيدَآ إِصْلَٰحًۭا يُوَفِّقِ ٱللَّهُ بَيْنَهُمَآ ۗ إِنَّ ٱللَّهَ كَانَ عَلِيمًا خَبِيرًۭا",
+          "ref": "النساء: 35"
+        },
+        {
+          "t": "h2",
+          "x": "عدل بلا مجاملة لقريب"
+        },
+        {
+          "t": "p",
+          "x": "وإذا وجد الوسيط حلًا وسطًا كإزاحة غصن شجرة أو تحديد ساعات ضجيج أو تقاسم موقف بعدل، فليوثقه باتفاق واضح سهل التنفيذ لا بوعود مبهمة تنسى بعد أيام، وليتابع الطرفين بعد الصلح بكلمة اطمئنان تسأل هل بقي الخلاف. فالصلح الناجح بين الجيران ليس جملة تقال في جلسة حارة ثم تتبخر، بل عهد عملي صغير يصان بالمتابعة اللطيفة، وحين يشعر الطرفان أن وسيطهما يتذكرهما بالخير يسهل عليهما الوفاء بما اتفقا عليه أمام الله والناس جميعًا."
+        },
+        {
+          "t": "q",
+          "x": "وَإِن طَآئِفَتَانِ مِنَ ٱلْمُؤْمِنِينَ ٱقْتَتَلُوا۟ فَأَصْلِحُوا۟ بَيْنَهُمَا ۖ فَإِنۢ بَغَتْ إِحْدَىٰهُمَا عَلَى ٱلْأُخْرَىٰ فَقَٰتِلُوا۟ ٱلَّتِى تَبْغِى حَتَّىٰ تَفِىٓءَ إِلَىٰٓ أَمْرِ ٱللَّهِ ۚ فَإِن فَآءَتْ فَأَصْلِحُوا۟ بَيْنَهُمَا بِٱلْعَدْلِ وَأَقْسِطُوٓا۟ ۖ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الحجرات: 9"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La primera sabiduría del mediador es escuchar a ambas partes por separado con calma completa, sin tomar el relato del primero como verdad aceptada y luego ir al segundo a reprenderlo por él, sino reunir los hechos como los ve cada parte y distinguir entre el derecho firme y el sentimiento herido que necesita una disculpa y no una sentencia. Muchas disputas entre vecinos nacen de un malentendido sencillo acumulado meses sin una palabra tranquila que reúna a ambas partes en una mesa, y el mediador que empieza por escuchar por completo ahorra al barrio una disputa que pudo terminar con una pregunta breve y una disculpa más sencilla."
+        },
+        {
+          "t": "q",
+          "x": "Todos los creyentes son hermanos. Por tanto, reconciliad a vuestros hermanos [cuando estén enemistados], y sed conscientes de Dios, para que seáis agraciados con Su misericordia.",
+          "ref": "Corán 49:10"
+        },
+        {
+          "t": "h2",
+          "x": "Escucha a ambas partes por separado"
+        },
+        {
+          "t": "p",
+          "x": "Entre la justicia de la mediación está que el mediador no se incline por su amigo o pariente de una de las partes por cercana que sea la relación, ni le oculte su error por temor a su enfado, sino que diga la verdad a ambos aunque incomode a uno durante una hora. El mediador que complace a una parte a costa de la otra corrompe la reconciliación desde su principio, porque la parte perjudicada siente la traición y vuelve más dura que antes, mientras que el mediador justo sale de la sesión reconociéndole ambas partes equidad aunque ninguna obtenga todo lo que pidió para sí."
+        },
+        {
+          "t": "q",
+          "x": "Y si teméis que se produzca una ruptura entre ambos [esposos], nombrad un árbitro de la familia de él y otro de la familia de ella; si ambos desean un arreglo, Dios propiciará su reconciliación. Ciertamente, Dios es en verdad omnisciente, está bien informado.",
+          "ref": "Corán 4:35"
+        },
+        {
+          "t": "h2",
+          "x": "Justicia sin complacer al pariente"
+        },
+        {
+          "t": "p",
+          "x": "Si el mediador encuentra una solución intermedia, como retirar una rama de un árbol, fijar horas de ruido o repartir un estacionamiento, que la documente en un acuerdo claro y fácil de cumplir y no en promesas vagas, y siga a ambas partes tras la reconciliación con una palabra de tranquilidad que pregunte si queda el desacuerdo. La reconciliación entre vecinos no es una frase dicha en una sesión calurosa que luego se evapora, sino un pacto protegido con un seguimiento amable, y cuando ambas partes sienten que su mediador las recuerda les resulta fácil cumplir lo acordado ante Dios y ante la gente."
+        },
+        {
+          "t": "q",
+          "x": "Así pues, si dos grupos de creyentes luchan entre sí, reconciliadles; pero si luego uno de los dos [grupos] insiste en actuar injustamente con el otro, combatid a aquel que actúa injustamente hasta que vuelva al mandamiento de Dios; y si vuelven, reconciliadles con justicia, y sed equitativos [con ellos]: pues realmente, Dios ama a los que obran con equidad.",
+          "ref": "Corán 49:9"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التوسط بحكمة لحل خلاف بين جيران أن تسمع الطرفين على حدة وتميز الحق من الشعور المجروح، وألا تنحاز لقريب أو صديق من أحدهما بل تقول الحق لهما ولو أزعج أحدهما، وأن توثق الحل الوسط باتفاق واضح سهل وتتابع الوفاء به بعد الصلح، فيعود البيتان أخوين متصالحين ويستعيد الحي سكينته ومودته بين أهله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Mediar entre vecinos en disputa es escuchar a ambos con justicia, sin inclinarse por cariño ni interés, y buscar una salida que devuelva la paz sin humillar a ninguno. Así el barrio recobra su tranquilidad y las dos familias aprenden que la razón compartida vale más que ganar una discusión."
+        }
+      ]
+    }
+  }
+}

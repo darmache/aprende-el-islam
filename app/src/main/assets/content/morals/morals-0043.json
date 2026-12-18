@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0043",
+  "windowId": "morals",
+  "number": 43,
+  "status": "published",
+  "titles": {
+    "ar": "احترام وقت الناس في الرسائل الصوتية الطويلة",
+    "es": "Respetar el tiempo ajeno con audios largos"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يرسل بعض الناس رسائل صوتية طويلة تتجاوز عشر دقائق في موضوع كان يكفي فيه سطران مكتوبان، فيضطر المستمع إلى سماعها وهو في عمله أو بين أهله أو في طريقه، وقد تأتيه وهو لا يستطيع الرد ولا الإصغاء بهدوء، مع أن احترام وقت الناس يقتضي أن يختصر المرسل كلامه وأن يترك للمستمع حرية اختيار الوقت والطريقة المناسبة للاستماع الكامل."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Algunas personas envían audios largos de más de diez minutos sobre un asunto que pedía dos líneas escritas, y el oyente debe escucharlos en el trabajo, en familia o en camino, sin poder responder ni atender con calma, cuando respetar el tiempo ajeno exige resumir y dejar al otro elegir cuándo y cómo escuchar."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "من أرسل رسالة صوتية طويلة فليبدأ بذكر موضوعها ومدتها في سطر مكتوب قصير، كأن يقول إنها عن موعد العائلة ومدتها ثلاث دقائق، فإن كان موضوعها عاجلًا كتب خلاصتها في أول الرسالة حتى لا يضيع وقت المستمع في مقدمات مطولة. فالرسالة الصوتية نعمة لمن لا يحسن الكتابة أو لمن يريد نبرة الصوت، لكنها عبء إذا فرضت على الآخر سماع كل كلمة في وقت لا يناسبه ولا يستطيع معه التركيز."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَرْفَعُوٓا۟ أَصْوَٰتَكُمْ فَوْقَ صَوْتِ ٱلنَّبِىِّ وَلَا تَجْهَرُوا۟ لَهُۥ بِٱلْقَوْلِ كَجَهْرِ بَعْضِكُمْ لِبَعْضٍ أَن تَحْبَطَ أَعْمَٰلُكُمْ وَأَنتُمْ لَا تَشْعُرُونَ",
+          "ref": "الحجرات: 2"
+        },
+        {
+          "t": "h2",
+          "x": "أعلن الموضوع والمدة"
+        },
+        {
+          "t": "p",
+          "x": "والمرسل الحريص يختصر كلامه قبل أن يضغط زر التسجيل، فيجمع أفكاره في نقاط واضحة ولا يعيد الفكرة الواحدة بثلاث صيغ مختلفة، ولا يترك فراغات صمت طويلة ولا أصوات محيط مشوشة يصعب معها فهم المقصود. وإذا احتاج إلى شرح مطول في موضوع معقد كتب النص أولًا ثم أضاف الصوت لمن أراد تفصيله، فمن أعطى المستمع الاختيار بين القراءة السريعة والسماع الكامل صان وقته وشكر له حسن الأدب."
+        },
+        {
+          "t": "q",
+          "x": "وَٱقْصِدْ فِى مَشْيِكَ وَٱغْضُضْ مِن صَوْتِكَ ۚ إِنَّ أَنكَرَ ٱلْأَصْوَٰتِ لَصَوْتُ ٱلْحَمِيرِ",
+          "ref": "لقمان: 19"
+        },
+        {
+          "t": "h2",
+          "x": "اختصر قبل أن تسجل"
+        },
+        {
+          "t": "p",
+          "x": "وأما المستمع فمن حقه أن يؤجل سماع الرسالة الطويلة إلى وقت فراغه دون أن يشعر بالذنب، وأن يرد بطلب لطيف إن تكرر الإطالة بأن يلخص له المطلوب في سطور، فالطلب المهذب ليس رفضًا للتواصل بل تنظيمًا له. وبين مرسل يختصر ومستمع يمهل نفسه يتيسر الكلام ويبقى الود محفوظًا، بدل أن تتحول الرسائل الصوتية إلى امتحان صبر يومي يهرب منه الناس إلى الصمت الطويل."
+        },
+        {
+          "t": "q",
+          "x": "۞ لَّا خَيْرَ فِى كَثِيرٍۢ مِّن نَّجْوَىٰهُمْ إِلَّا مَنْ أَمَرَ بِصَدَقَةٍ أَوْ مَعْرُوفٍ أَوْ إِصْلَٰحٍۭ بَيْنَ ٱلنَّاسِ ۚ وَمَن يَفْعَلْ ذَٰلِكَ ٱبْتِغَآءَ مَرْضَاتِ ٱللَّهِ فَسَوْفَ نُؤْتِيهِ أَجْرًا عَظِيمًۭا",
+          "ref": "النساء: 114"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Quien envía un audio largo debe anunciar en una línea escrita su tema y duración, como que trata de la cita familiar y dura tres minutos, y si es urgente, escribir primero su resumen para no perder tiempo en preámbulos. El audio es un don para quien no escribe bien o quiere el tono de voz, pero es una carga si obliga a oír cada palabra en un momento inadecuado y sin poder concentrarse."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! No alcéis vuestra voz por encima de la voz del Profeta, ni le habléis en voz alta, como hacéis entre vosotros, no sea que se malogren vuestras [buenas] obras sin que os deis cuenta.",
+          "ref": "Corán 49:2"
+        },
+        {
+          "t": "h2",
+          "x": "Anuncia el tema y la duración"
+        },
+        {
+          "t": "p",
+          "x": "El remitente cuidadoso resume sus ideas antes de grabar, en puntos claros, sin repetir una idea en tres formas distintas ni dejar silencios largos o ruido que impida entender. Si el asunto es complejo y pide explicación larga, escribe primero el texto y añade el audio para quien quiera el detalle, porque dar al oyente la elección entre leer rápido o escuchar completo protege su tiempo y se agradece como cortesía."
+        },
+        {
+          "t": "q",
+          "x": "\"Así pues, camina con modestia, y baja la voz: pues, ciertamente, la voz más desagradable es la voz [estridente] del asno....\"",
+          "ref": "Corán 31:19"
+        },
+        {
+          "t": "h2",
+          "x": "Resume antes de grabar"
+        },
+        {
+          "t": "p",
+          "x": "El oyente tiene derecho a posponer el audio largo a su tiempo libre sin sentir culpa, y si se repite la extensión, pedir con amabilidad un resumen en pocas líneas, porque pedirlo con educación no es rechazar la comunicación sino ordenarla. Entre un remitente que resume y un oyente que se da su tiempo, el habla se facilita y el afecto se conserva, en vez de volverse una prueba diaria de paciencia de la que se huye al silencio."
+        },
+        {
+          "t": "q",
+          "x": "NADA BUENO sale, por lo general, de los conciliábulos secretos --salvo aquellos convocados para promover la caridad, la conducta honorable, o la reconciliación entre la gente: y a quien así actúe buscando la complacencia de Dios, le daremos en su momento una magnífica recompensa.",
+          "ref": "Corán 4:114"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "احترام وقت الناس في الرسائل الصوتية أن يعلن المرسل موضوع رسالته ومدتها ويختصر أفكاره ولا يعيدها، وأن يترك للمستمع حرية الوقت والطريقة وأن يقبل طلب التلخيص المهذب بلا ضيق، فيبقى الصوت وسيلة ود وراحة لا عبئًا مفروضًا على منشغل في عمله أو بين أهله، وتصان روابط الناس من الملل الذي يقطع التواصل نفسه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Respetar el tiempo ajeno en los audios es anunciar tema y duración, resumir las ideas sin repetirlas y dejar al oyente elegir cuándo escuchar. Si pide un resumen, acéptalo sin molestia, y la voz seguirá siendo afecto y descanso, no una carga impuesta."
+        }
+      ]
+    }
+  }
+}

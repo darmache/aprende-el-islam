@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0048",
+  "windowId": "morals",
+  "number": 48,
+  "status": "published",
+  "titles": {
+    "ar": "حفظ محادثات العملاء والمراجعين",
+    "es": "Guardar las conversaciones con clientes"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يستقبل العاملون في المتاجر والعيادات والمكاتب رسائل زبائن فيها أسماؤهم وعناوينهم وشكاواهم الصحية والمالية وحالاتهم العائلية الخاصة، وبعضهم يلتقط لقطة منها وينشرها بين أصدقائه للضحك أو الشكوى من قلة الأدب، مع أن محادثة العميل أمانة وصلت إلى العامل بحكم عمله، وحفظها من النشر والتندر شرط الأمانة المهنية وكرامة الإنسان الذي وثق بالمكان وشرح له حاجته بصراحة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los trabajadores de tiendas, clínicas y oficinas reciben mensajes con nombres, direcciones, problemas de salud y finanzas, y algunos capturan pantallas y las comparten entre amigos para reírse o quejarse, cuando la conversación del cliente es una confianza, y guardarla sin publicar ni burlarse es condición de la honestidad y de la dignidad de quien confió en el lugar."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "حفظ محادثات العملاء يبدأ من عدم تصويرها ونشرها، فلا ترسل لقطة شاشة لرسالة مؤلمة أو غاضبة إلى مجموعة الأصدقاء للسخرية من كاتبها، ولا تعلق على أخطائه اللغوية أمام زملاء العمل مداعبة. فالعميل كتب لكلامه توقع أن يصل إلى من يعينه على حاجته فقط، لا إلى مجلس ضحك تستهلك فيه أزمته المالية أو مرضه أو مشكلته العائلية كحديث مسل بعد انتهاء الدوام."
+        },
+        {
+          "t": "q",
+          "x": "قَالَ يَٰبُنَىَّ لَا تَقْصُصْ رُءْيَاكَ عَلَىٰٓ إِخْوَتِكَ فَيَكِيدُوا۟ لَكَ كَيْدًا ۖ إِنَّ ٱلشَّيْطَٰنَ لِلْإِنسَٰنِ عَدُوٌّۭ مُّبِينٌۭ",
+          "ref": "يوسف: 5"
+        },
+        {
+          "t": "h2",
+          "x": "محادثة العميل أمانة مهنية"
+        },
+        {
+          "t": "p",
+          "x": "ومن حفظها أيضًا ألا يستعمل العامل ما علمه من بيانات العميل في غير مصلحة المشروعة، فلا يتصل بعنوانه لمنفعة شخصية ولا يخبر شركة منافسة بخطته ولا يهدد زبونًا غاضبًا بنشر مراسلاته إذا نشر هو تقييمًا سيئًا عن المتجر. فالبيانات التي ائتمن عليها الموظف رهن خدمة صاحبها وحده، واستعمالها سلاحًا ضد صاحبها خيانة تجعل الزبائن يخافون الشرح الصادق لاحتياجاتهم في المستقبل."
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّ ٱللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا۟ ٱلْأَمَٰنَٰتِ إِلَىٰٓ أَهْلِهَا وَإِذَا حَكَمْتُم بَيْنَ ٱلنَّاسِ أَن تَحْكُمُوا۟ بِٱلْعَدْلِ ۚ إِنَّ ٱللَّهَ نِعِمَّا يَعِظُكُم بِهِۦٓ ۗ إِنَّ ٱللَّهَ كَانَ سَمِيعًۢا بَصِيرًۭا",
+          "ref": "النساء: 58"
+        },
+        {
+          "t": "h2",
+          "x": "البيانات لخدمة صاحبها فقط"
+        },
+        {
+          "t": "p",
+          "x": "والحفظ الناجح أن يحتفظ العامل بالمحادثات مدة حاجة العمل فقط ثم يحذف ما انتهى أجله، وأن يرد على الشكوى في القناة نفسها التي جاءت منها دون أن يجرها إلى منصة عامة فيها فضيحة للطرفين. فإذا اضطر لعرض الحالة على مديره أو مختص أخفى ما لا يعنيه من الأسماء والعناوين واقتصر على قدر الحاجة، فيبقى عمله نظيفًا وتثق الناس بأن أسرارهم عند المؤسسة مصونة لا تتحول إلى مادة للتندر بعد الدوام."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ أَسَرَّ ٱلنَّبِىُّ إِلَىٰ بَعْضِ أَزْوَٰجِهِۦ حَدِيثًۭا فَلَمَّا نَبَّأَتْ بِهِۦ وَأَظْهَرَهُ ٱللَّهُ عَلَيْهِ عَرَّفَ بَعْضَهُۥ وَأَعْرَضَ عَنۢ بَعْضٍۢ ۖ فَلَمَّا نَبَّأَهَا بِهِۦ قَالَتْ مَنْ أَنۢبَأَكَ هَٰذَا ۖ قَالَ نَبَّأَنِىَ ٱلْعَلِيمُ ٱلْخَبِيرُ",
+          "ref": "التحريم: 3"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Guardar las conversaciones de clientes empieza por no fotografiarlas ni publicarlas: no envíes la captura de un mensaje doloroso o enfadado al grupo de amigos para burlarte de su autor, ni comentes sus errores de idioma ante los compañeros como broma. El cliente escribió esperando llegar solo a quien le ayuda en su necesidad, no a una sesión de risa donde su crisis financiera, su enfermedad o su problema familiar se consume como conversación divertida tras el horario."
+        },
+        {
+          "t": "q",
+          "x": "[Jacob] respondió: “¡Oh hijo mío! No cuentes tu sueño a tus hermanos no sea que [por envidia] tramen una intriga contra ti; ¡en verdad, Satán es enemigo declarado del hombre!",
+          "ref": "Corán 12:5"
+        },
+        {
+          "t": "h2",
+          "x": "La conversación del cliente es confianza"
+        },
+        {
+          "t": "p",
+          "x": "Entre guardarla también está no usar lo sabido de los datos del cliente fuera de su interés legítimo: no llames a su dirección por beneficio personal, no informes a una empresa rival de sus planes y no amenaces a un cliente enfadado con publicar su correspondencia si él publica una mala reseña de la tienda. Los datos confiados al empleado son prenda del servicio a su dueño solo, y usarlos como arma contra él es una traición que hace temer a los clientes explicar con sinceridad sus necesidades en el futuro."
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, Dios os ordena restituir a sus dueños todo lo que os fue encomendado y que cuando juzguéis entre la gente lo hagáis con equidad. En verdad, Dios os exhorta a algo excelente: ciertamente, Dios en verdad todo lo oye, todo lo ve.",
+          "ref": "Corán 4:58"
+        },
+        {
+          "t": "h2",
+          "x": "Los datos solo sirven a su dueño"
+        },
+        {
+          "t": "p",
+          "x": "Guardar bien es conservar las conversaciones solo el tiempo que pide el trabajo y borrar luego lo caducado, y responder a la queja por el mismo canal de donde vino sin arrastrarla a una plataforma pública de escándalo para ambas partes. Si debes mostrar el caso a tu jefe o a un especialista, oculta los nombres y direcciones que no conciernen y limítate a la necesidad, de modo que tu trabajo quede limpio y la gente confíe en que sus secretos en la institución están protegidos y no se vuelven material de burla tras la jornada."
+        },
+        {
+          "t": "q",
+          "x": "Y, he ahí, que el Profeta confió un secreto a una de sus esposas; y cuando ella lo divulgó, y Dios le hubo informado de ello, él lo dio a conocer [a otros] en parte y omitió parte. Y tan pronto como se lo hizo saber a ella, ésta preguntó: “¿Quién te lo ha dicho?” –[a lo cual] respondió él: “Me lo ha dicho el Omnisciente, el Consciente de todo.”",
+          "ref": "Corán 66:3"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "حفظ محادثات العملاء أن لا تصورها ولا تنشرها للسخرية ولا تستعمل بيانات أصحابها في غير خدمتهم ولا تهددهم بها عند الخلاف، أن تحتفظ بها مدة الحاجة فقط ثم تحذف المنتهي، وأن تعرضها على مختص بقدر الحاجة مع إخفاء الأسماء والعناوين، فيثق الزبون بأن شرحه الصادق لحاجته أمانة مصونة عندك لا مادة تندر بعد العمل."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Guardar las conversaciones de clientes es no capturarlas ni publicarlas para burlarse, no usar los datos de sus dueños fuera de servirlos ni amenazarlos en disputas, conservarlas solo lo necesario, y mostrarlas ocultando nombres y direcciones. Así el cliente confía en que su explicación es confianza protegida, no materia de burla."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0073",
+  "windowId": "morals",
+  "number": 73,
+  "status": "published",
+  "titles": {
+    "ar": "احترام قوانين البلد المضيف وعاداته",
+    "es": "Respetar las leyes y costumbres del país anfitrión"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يسافر المسلم إلى بلد آخر فيجد قوانين مختلفة عن بلده وعادات في الشارع والسوق واللباس تحكمه وتحكم أهله. احترام قوانين البلد المضيف وعاداته جزء من أخلاق المسافر الذي يريد أن يكون سفيرا طيبا لدينه وأهله. من احترم نظام البلد الذي استضافه حفظ لنفسه الكرامة وللجميع الأمن والهدوء."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Un musulmán viaja a otro país y encuentra otras leyes y costumbres en la calle, el mercado y la ropa que lo rigen a él y a sus habitantes. Respetar las leyes y las costumbres del país anfitrión forma parte de la conducta del viajero que quiere ser un buen embajador de su religión y de su gente."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "عند وصول المسافر إلى مطار بلد غريب يجد لوحات تنظم الدخول والانتظار والتصوير في الأماكن العامة وقواعد مرورية تختلف عن المألوف عنده. احترام هذه التعليمات ليس ضعفا بل ذوق وأدب يجعلان السائح محبوبا بين الناس. من تجاوز طابور الجوازات أو ألقى نفاياته في الشارع أو خالف قواعد السير عرّض نفسه للغرامة وعرّض سمعة بلده ودينه لسوء ظن الناس به."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍۢ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًۭا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌۭ",
+          "ref": "الحجرات: 13"
+        },
+        {
+          "t": "h2",
+          "x": "الزائر يحترم نظام المضيف"
+        },
+        {
+          "t": "p",
+          "x": "البلد المضيف يستقبل الزائر بترحاب ويفتح له أسواقه ومتاحفه وحدائقه فأقل واجباته أن يحترم قانونه وعادات أهله. إذا كان أهل البلد يرتدون ملابس محتشمة في الأماكن الرسمية احترمهم الزائر ولم يسخر من عاداتهم. وإذا كانت قوانين المرور تلزم بحزام الأمان وحدود السرعة التزم بها حتى لو لم يكن شرطي قريبا منه لأن الأمانة لا تحتاج مراقبة دائمة."
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "h2",
+          "x": "احترام العادات دون تفريط في الدين"
+        },
+        {
+          "t": "p",
+          "x": "احترام عادات البلد لا يعني أن يترك المسلم دينه أو يقلد المحرم في بلده بل يعني أن يتصرف بأدب ولا يفرض عاداته على غيره بالقوة. في السوق يفاوض بهدوء ويحترم الأسعار المعلنة ويحفظ لسانه عن الشتائم والجدال الطويل. من عامله المضيفون باحترام رد عليهم بمثله وخرج من البلد بذكرى طيبة يرويها لأهله حين يعود. فيبقى احترامه لقوانين البلد محفوظا في ذاكرة أهله وأصدقائه."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَطِيعُوا۟ ٱللَّهَ وَأَطِيعُوا۟ ٱلرَّسُولَ وَأُو۟لِى ٱلْأَمْرِ مِنكُمْ ۖ فَإِن تَنَٰزَعْتُمْ فِى شَىْءٍۢ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ إِن كُنتُمْ تُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ ۚ ذَٰلِكَ خَيْرٌۭ وَأَحْسَنُ تَأْوِيلًا",
+          "ref": "النساء: 59"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Al llegar el viajero al aeropuerto de un país desconocido, encuentra carteles que regulan la entrada, la espera y la fotografía en lugares públicos, y normas de circulación distintas de las suyas habituales. Respetar estas instrucciones no es debilidad, sino delicadeza y educación que hacen al turista querido entre la gente. Quien se salta la cola de pasaportes, tira sus desperdicios en la calle o viola las normas de circulación se expone a la multa y expone la reputación de su país y de su religión a la mala sospecha de la gente."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh gentes! Ciertamente, os hemos creado a todos de varón y hembra, y os hemos hecho naciones y tribus, para que os reconozcáis unos a otros. Realmente, el más noble de vosotros ante Dios es aquel que es más profundamente consciente de Él. Ciertamente, Dios es omnisciente, consciente de todo.",
+          "ref": "Corán 49:13"
+        },
+        {
+          "t": "h2",
+          "x": "El visitante respeta el orden del anfitrión"
+        },
+        {
+          "t": "p",
+          "x": "El país anfitrión recibe al visitante con hospitalidad y le abre sus mercados, sus museos y sus jardines, y el menor de sus deberes es respetar su ley y las costumbres de su gente. Si los habitantes del país llevan ropa modesta en los lugares oficiales, el visitante los respeta y no se burla de sus costumbres. Y si las leyes de circulación obligan al cinturón de seguridad y a los límites de velocidad, se compromete con ellas aunque no haya ningún policía cerca de él, porque la honestidad no necesita vigilancia permanente."
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "h2",
+          "x": "Respetar las costumbres sin abandonar la religión"
+        },
+        {
+          "t": "p",
+          "x": "Respetar las costumbres del país no significa que el musulmán abandone su religión o imite lo ilícito en su tierra, sino que se comporte con educación y no imponga sus costumbres a los demás por la fuerza. En el mercado negocia con calma, respeta los precios anunciados y guarda su lengua de los insultos y las disputas largas. A quien los anfitriones han tratado con respeto le devuelve lo mismo, y sale del país con un buen recuerdo que cuenta a su familia cuando vuelve."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Obedeced a Dios, obedeced al Enviado y a aquellos de vosotros a quienes se ha dado autoridad; y si discrepáis en algo, referidlo a Dios y al Enviado, si [en verdad] creéis en Dios y en el Último Día. Esto es lo mejor [para vosotros], y lo mejor en definitiva.",
+          "ref": "Corán 4:59"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "احترام قوانين البلد المضيف وعاداته خلق السفير المسلم الذي يمثل أهله ودينه في كل مكان يحل فيه. من التزم بنظام الشارع والمطار والسوق كسب ثقة الناس وحفظ سمعة أهله من سوء الظن. البلد الذي يحترمه الزائر يفتح له قلبه قبل أبوابه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Respetar las leyes y las costumbres del país anfitrión es la conducta del embajador musulmán que representa a su gente y a su religión. Quien cumple el orden de la calle, el aeropuerto y el mercado gana la confianza de la gente y preserva la reputación de su pueblo de la mala sospecha."
+        }
+      ]
+    }
+  }
+}

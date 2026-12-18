@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0009",
+  "windowId": "morals",
+  "number": 9,
+  "status": "published",
+  "titles": {
+    "ar": "ترشيد الماء والكهرباء في البيت",
+    "es": "Ahorrar agua y luz en casa"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الماء والكهرباء نعمتان عظيمتان لا يشعر بقيمتهما إلا من فقدهما أو دفع ثمنهما الثقيل، وترشيدهما في البيت ليس بخلا بل حفظ للنعمة وحسن تدبير لمال الأسرة، فمن أغلق الصنبور وهو يتوضأ وأطفأ المصباح عند الخروج علم أبناءه أن النعمة تحفظ بالشكر والاعتدال لا بالإسراف والعبث كل يوم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El agua y la electricidad son dos grandes bendiciones cuyo valor solo se siente cuando se pierden o se paga su alto precio, y ahorrarlas en casa no es tacañería, sino conservar la bendición y administrar bien el dinero de la familia. Quien cierra el grifo al hacer la ablución y apaga la lámpara al salir enseña a sus hijos que la bendición se conserva con gratitud y moderación y no con derroche y juego cada día."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يظهر ترشيد الماء في البيت من أشياء يومية صغيرة، كإغلاق الصنبور أثناء غسل الأسنان والوضوء، وعدم ترك الماء يجري في الحوض وهو يفرك الصحون، وإصلاح ما يسرب من الأنابيب والحنفيات قبل أن يهدر كثيرا في الليل، فالماء المتساقط قطرة قطرة قد يملأ دلوا كبيرا في أيام قليلة دون أن نشعر، ومن علم أولاده أن الماء أمانة لم يتركهم يلعبون به في الحمام أو يملؤون الأواني عبثا، بل صاروا يحافظون عليه لأنهم فهموا أن غيرهم في أماكن بعيدة قد لا يجد شربة نظيفة."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلْمُبَذِّرِينَ كَانُوٓا۟ إِخْوَٰنَ ٱلشَّيَٰطِينِ ۖ وَكَانَ ٱلشَّيْطَٰنُ لِرَبِّهِۦ كَفُورًۭا",
+          "ref": "الإسراء: 27"
+        },
+        {
+          "t": "h2",
+          "x": "قطرة بعد قطرة في الليل تصير بحرا في شهر"
+        },
+        {
+          "t": "p",
+          "x": "أما ترشيد الكهرباء فيكون بإطفاء الأنوار في الغرف الخالية وإغلاق الأجهزة التي لا عمل لها، واستعمال الضوء الطبيعي في النهار قدر الإمكان، وعدم تشغيل مكيف قوي في غرفة فارغة، فكل جهاز يعمل بلا حاجة يستهلك مال الأسرة ويزيد العبء على من يدفع الفاتورة، ويتعلم الصغير أن يطفئ المصباح عند الخروج من غرفته كما يطفئه عند النوم، فبهذه العادات الصغيرة تنقص الفاتورة ويتعلم الأبناء الاعتدال لا البخل بل حفظ النعمة للبيت وللآخرين من حولنا."
+        },
+        {
+          "t": "q",
+          "x": "۞ يَٰبَنِىٓ ءَادَمَ خُذُوا۟ زِينَتَكُمْ عِندَ كُلِّ مَسْجِدٍۢ وَكُلُوا۟ وَٱشْرَبُوا۟ وَلَا تُسْرِفُوٓا۟ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ",
+          "ref": "الأعراف: 31"
+        },
+        {
+          "t": "h2",
+          "x": "إطفاء النور في الغرف الخالية عادة ذكية في البيت"
+        },
+        {
+          "t": "p",
+          "x": "الترشيد لا يعني حرمان الأهل من الراحة أو ترك البيت مظلما باردا، بل يعني استعمال النعمة في موضعها دون زيادة، فيضيء الطالب مصباحه للمذاكرة ولا يترك جميع الأنوار مشتعلة في البيت كله، ويسخن الماء بقدر الحاجة لا بزيادة، ويغسل الملابس حين تمتلئ الغسالة لا قطعة قطعة، فالاعتدال يحفظ الماء والمال معا ويعلم الصغير أن النعمة لا تتجدد وحدها، وأن شكرها يكون بصرفها في الخير لا بتبذيرها في اللهو والعبث والغفلة عن مصلحة الأسرة كلها."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَهُوَ ٱلَّذِىٓ أَنشَأَ جَنَّٰتٍۢ مَّعْرُوشَٰتٍۢ وَغَيْرَ مَعْرُوشَٰتٍۢ وَٱلنَّخْلَ وَٱلزَّرْعَ مُخْتَلِفًا أُكُلُهُۥ وَٱلزَّيْتُونَ وَٱلرُّمَّانَ مُتَشَٰبِهًۭا وَغَيْرَ مُتَشَٰبِهٍۢ ۚ كُلُوا۟ مِن ثَمَرِهِۦٓ إِذَآ أَثْمَرَ وَءَاتُوا۟ حَقَّهُۥ يَوْمَ حَصَادِهِۦ ۖ وَلَا تُسْرِفُوٓا۟ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ",
+          "ref": "الأنعام: 141"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El ahorro de agua en casa se muestra en cosas diarias pequeñas: cerrar el grifo mientras nos lavamos los dientes y al hacer la ablución, no dejar correr el agua en el fregadero mientras frotamos los platos y reparar lo que fugue de tuberías y grifos antes de que desperdicie mucho durante la noche. El agua que gotea gota a gota puede llenar un cubo grande en pocos días sin que lo notemos. Quien enseña a sus hijos que el agua es una responsabilidad no los deja jugar con ella en el baño ni llenar los recipientes en vano, sino que aprenden a conservarla porque entienden que otros, en lugares lejanos, quizá no encuentran un trago limpio."
+        },
+        {
+          "t": "q",
+          "x": "Ciertamente, quienes derrochan son hermanos de los satanes --ya que Satán se ha mostrado en verdad muy ingrato con su Sustentador.",
+          "ref": "Corán 17:27"
+        },
+        {
+          "t": "h2",
+          "x": "Gota a gota durante la noche se convierte en un mar en un mes"
+        },
+        {
+          "t": "p",
+          "x": "El ahorro de electricidad consiste en apagar las luces de las habitaciones vacías, apagar los aparatos que no se usan y aprovechar la luz natural de día en la medida de lo posible, sin encender un aire acondicionado potente en un cuarto vacío. Cada aparato que funciona sin necesidad consume el dinero de la familia y aumenta la carga de quien paga la factura. El pequeño aprende a apagar la lámpara al salir de su habitación igual que al dormir, y con estos hábitos sencillos disminuye la factura y los hijos aprenden la moderación: no la tacañería, sino la conservación de la bendición para la casa y para los demás."
+        },
+        {
+          "t": "q",
+          "x": "¡OH HIJOS de Adán! ¡Embelleced vuestro aspecto para cualquier acto de adoración, y comed y bebed [con libertad], pero no derrochéis: en verdad, Él no ama a los derrochadores!",
+          "ref": "Corán 7:31"
+        },
+        {
+          "t": "h2",
+          "x": "Apagar la luz en las habitaciones vacías es un hábito inteligente en casa"
+        },
+        {
+          "t": "p",
+          "x": "Ahorrar no significa privar a la familia del descanso ni dejar la casa a oscuras y con frío, sino usar la bendición en su lugar sin exceso. El estudiante enciende su lámpara para estudiar y no deja todas las luces de la casa encendidas, calienta el agua en la cantidad necesaria y no en exceso, y lava la ropa cuando la lavadora está llena y no pieza a pieza. La moderación conserva a la vez el agua y el dinero, y enseña al pequeño que la bendición no se renueva sola y que agradecerla consiste en gastarla en el bien y no en derrocharla en diversión, juego y descuido del interés de toda la familia."
+        },
+        {
+          "t": "q",
+          "x": "Y es Él quien ha creado los huertos cultivados y los silvestres --y la palmera, los cultivos de variadas cosechas, el olivo y el granado: ¡[todos] semejantes entre sí y sin embargo tan distintos! Comed de sus frutos cuando maduren y, cuando cosechéis, dad [a los pobres] la parte que corresponda. Y no derrochéis [los dones de Dios]: ¡ciertamente, Él no ama a los derrochadores!",
+          "ref": "Corán 6:141"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "ترشيد الماء والكهرباء في البيت حفظ للنعمة وحسن تدبير لمال الأسرة، فمن أغلق الصنبور وأصلح التسريب وأطفأ الأنوار في الغرف الخالية وغسل الملابس دفعة واحدة، علم أبناءه الاعتدال والشكر، ونقصت الفاتورة وبقيت النعمة موفورة للجميع."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El ahorro de agua y electricidad en casa conserva la bendición y administra bien el dinero de la familia: quien cierra el grifo, repara las fugas, apaga las luces de las habitaciones vacías y lava la ropa de una sola vez enseña a sus hijos la moderación y la gratitud, disminuye la factura y mantiene la bendición para todos."
+        }
+      ]
+    }
+  }
+}

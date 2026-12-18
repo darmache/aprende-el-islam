@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0038",
+  "windowId": "morals",
+  "number": 38,
+  "status": "published",
+  "titles": {
+    "ar": "الوفاء بموعد التسليم في الشراء",
+    "es": "Cumplir la fecha de entrega en la compra"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "كثير من البيوع اليوم تكون بطلب مسبق يحدد البائع فيه يوم التسليم، فينتظر المشتري القطعة أو الأثاث أو الجهاز في ذلك الموعد، وبعضهم يتعجل البائع أو يلومه على تأخير لا يد له فيه، وبعض المشترين يتأخرون في الاستلام فيتراكم العبء عند البائع، مع أن احترام موعد التسليم من الطرفين وعد يجب الوفاء به والاعتذار المبكر عند تعذره."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Muchas compras hoy son con pedido previo y fecha de entrega, y el comprador espera la pieza, el mueble o el aparato, pero algunos presionan o culpan por retrasos ajenos, y algunos tardan en recoger cargando al vendedor, cuando respetar la fecha mutua es un compromiso que se cumple o se avisa pronto si no puede cumplirse."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "من التزم بيوم للتسليم وجب أن يستعد له، فالبائع يهيئ السلعة قبل الموعد ويتأكد من اكتمالها وتغليفها، ولا يؤجل عملًا بيده وهو قادر على إنجازه، والمشتري يهيئ مكان التخزين والثمن المرافق أو من يستلم نيابة عنه عند غيابه. فالموعد ليس مجرد رقم في وصل الشراء، بل وعد يبني عليه الناس خططهم لبيت يفتتح أو محل يجهز أو مناسبة لا تحتمل التأخير."
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَقْرَبُوا۟ مَالَ ٱلْيَتِيمِ إِلَّا بِٱلَّتِى هِىَ أَحْسَنُ حَتَّىٰ يَبْلُغَ أَشُدَّهُۥ ۚ وَأَوْفُوا۟ بِٱلْعَهْدِ ۖ إِنَّ ٱلْعَهْدَ كَانَ مَسْـُٔولًۭا",
+          "ref": "الإسراء: 34"
+        },
+        {
+          "t": "h2",
+          "x": "الاستعداد للموعد طرفان"
+        },
+        {
+          "t": "p",
+          "x": "وإذا طرأ مانع حقيقي كعطل في الطريق أو نفاد قطعة عند المورد وجب إخبار الطرف الآخر قبل يوم التسليم لا بعده، مع الاعتذار الصادق وتحديد موعد جديد قريب يمكن الوفاء به فعلًا. أما الصمت حتى يصل الزبون أو يتعب بالانتظار فإنه إخلال بالوعد وخيانة صغيرة تفسد الثقة، وقد يترتب عليها خسائر لم تكن في الحسبان عند الطرف المتضرر من التأخير المفاجئ."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لِمَ تَقُولُونَ مَا لَا تَفْعَلُونَ",
+          "ref": "الصف: 2"
+        },
+        {
+          "t": "h2",
+          "x": "المانع الحقيقي يعلن مبكرًا"
+        },
+        {
+          "t": "p",
+          "x": "وكذلك على المشتري أن يستلم في الموعد المتفق عليه أو يعتذر قبل أن يحل، فلا يترك بضاعته محتجزة عند البائع أيامًا دون خبر فيضيق مكان العمل وتتعطل أموال صاحب الحق. فكل طرف يفي بموعد التسليم والاستلام يجعل السوق أسرع وأصدق، وتتحول المعاملة من قلق ومتابعة مرهقة إلى راحة واطمئنان يعود به الزبون إلى المتجر مرة بعد مرة بلا تردد."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَوْفُوا۟ بِٱلْعُقُودِ ۚ أُحِلَّتْ لَكُم بَهِيمَةُ ٱلْأَنْعَٰمِ إِلَّا مَا يُتْلَىٰ عَلَيْكُمْ غَيْرَ مُحِلِّى ٱلصَّيْدِ وَأَنتُمْ حُرُمٌ ۗ إِنَّ ٱللَّهَ يَحْكُمُ مَا يُرِيدُ",
+          "ref": "المائـدة: 1"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Quien se compromete a un día de entrega debe prepararse para él: el vendedor alista el producto antes, comprueba que está completo y bien embalado y no pospone lo que puede terminar, y el comprador prepara el lugar de almacenamiento, el dinero acordado o a quien recibirá en su ausencia. La fecha no es solo un número en el recibo, sino una promesa de la que dependen planes de casa, tienda u ocasión."
+        },
+        {
+          "t": "q",
+          "x": "Y no toquéis los bienes del huérfano --sino para mejorarlos-- antes de que este alcance la mayoría de edad. ¡Y cumplid todos los compromisos --pues, ciertamente, [en el Día del Juicio] habréis de dar cuenta de cada promesa que hayáis hecho!",
+          "ref": "Corán 17:34"
+        },
+        {
+          "t": "h2",
+          "x": "La fecha obliga a ambas partes"
+        },
+        {
+          "t": "p",
+          "x": "Si surge un impedimento real, como una avería en ruta o la falta de una pieza del proveedor, hay que avisar a la otra parte antes del día señalado, con disculpa sincera y una nueva fecha cercana y realmente cumplible. Callar hasta que el cliente llega o se cansa de esperar es faltar al compromiso y una pequeña traición que rompe la confianza, con pérdidas imprevistas para quien sufre el retraso."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! ¿Por qué decís una cosa y hacéis otra?",
+          "ref": "Corán 61:2"
+        },
+        {
+          "t": "h2",
+          "x": "El impedimento real se avisa pronto"
+        },
+        {
+          "t": "p",
+          "x": "También el comprador debe recoger en la fecha acordada o avisar antes de que llegue, sin dejar su mercancía retenida días en casa del vendedor estrechando el trabajo y bloqueando su dinero. Cuando cada parte cumple la entrega y la recogida, el mercado se vuelve más rápido y honesto, y el trato pasa de la inquietud y el seguimiento cansado a la tranquilidad con que el cliente vuelve una y otra vez sin dudar."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! ¡Sed fieles a vuestros compromisos!Os está permitida la [carne de toda] bestia que se alimente de plantas, a excepción de lo que se os menciona [más adelante] pero no se os permite cazar cuando estéis en estado de peregrinación. Ciertamente, Dios ordena según Su voluntad.",
+          "ref": "Corán 5:1"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الوفاء بموعد التسليم أن يستعد البائع بالسلعة قبل اليوم المحدد ويستعد المشتري للاستلام والدفع، فإذا طرأ مانع حقيقي أخبر الطرف الآخر قبل الموعد واعتذر وحدد يومًا قريبًا يمكن الوفاء به، فيبقى الوعد صادقًا والثقة محفوظة، ويتحول انتظار الناس من قلق وخسارة إلى اطمئنان يجعلهم يعودون إلى المتجر بلا تردد ولا شك."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Cumplir la fecha de entrega es prepararse antes: el vendedor alista el producto y el comprador se dispone a recoger y pagar, y si surge un impedimento real, se avisa antes con disculpa y nueva fecha. Así la promesa queda honrada y la confianza protegida, y la espera deja de ser inquietud."
+        }
+      ]
+    }
+  }
+}

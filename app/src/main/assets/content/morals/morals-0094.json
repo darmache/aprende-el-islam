@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0094",
+  "windowId": "morals",
+  "number": 94,
+  "status": "published",
+  "titles": {
+    "ar": "عدم نشر أخبار الكوارث قبل التأكد منها",
+    "es": "No difundir noticias de desastres sin verificar"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تنتشر أخبار الكوارث على الهواتف أسرع من وصول فرق الإنقاذ فتختلط الصادقة بالمبالغ فيها والمختلقة لجذب المشاهدات. خبر كاذب عن انهيار أو فيضان قد يثير ذعر الأسر أو يوجه المتطوعين إلى الطريق الخطأ. التحقق قبل النشر مسؤولية تحمي الأرواح وتمنع الذعر وتصون مصداقية الناقل وكرامة المنكوبين وأهلهم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las noticias de desastres se difunden por teléfonos más rápido que la llegada de los equipos de rescate, mezclando verdad con lo exagerado y lo inventado. Una noticia falsa puede sembrar pánico o enviar a voluntarios por el camino equivocado. Verificar antes de difundir protege vidas, evita el pánico y preserva la dignidad de los damnificados y sus familias."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الذي ينشر خبر كارثة دون مصدر موثوق يشارك في صناعة ذعر جماعي قد يخرج الناس من بيوتهم في وقت الخطر أو يدفعهم إلى شراء المؤن بجنون فيخلو السوق من الحاجات الأساسية. كثير من الرسائل المتداولة تعيد نشر صور كوارث قديمة على أنها حادث اليوم فيتضاعف خوف الناس وتتشوه صورة المكان المنكوب أمام العالم. التحقق يعني سؤال المصدر الرسمي ومقارنة الخبر بأكثر من جهة موثوقة والامتناع عن إضافة الأرقام من عند أنفسنا قبل صدور بيان واضح."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِن جَآءَكُمْ فَاسِقٌۢ بِنَبَإٍۢ فَتَبَيَّنُوٓا۟ أَن تُصِيبُوا۟ قَوْمًۢا بِجَهَٰلَةٍۢ فَتُصْبِحُوا۟ عَلَىٰ مَا فَعَلْتُمْ نَٰدِمِينَ",
+          "ref": "الحجرات: 6"
+        },
+        {
+          "t": "h2",
+          "x": "التثبت قبل نقل الخبر"
+        },
+        {
+          "t": "p",
+          "x": "عند الكوارث تصبح الكلمة التي تنطقها أو تكتبها فعلا له أثر فوري فقد توجه قافلة مساعدات إلى قرية سليمة بينما قرية أخرى مجاورة تنتظر جسرا مقطوعا أو طريقا غارقا. نشر أسماء الضحايا قبل إبلاغ أهلهم يجعل العائلات تعرف فاجعتها من شاشة هاتف غريب وهذا من أقسى صور قلة الرحمة. الواجب أن ننقل الخبر الرسمي مجردا من التهويل وأن نرشد الناس إلى أماكن التبرع والإيواء الموثوقة بدل أن نرشدهم إلى الخوف والشائعات."
+        },
+        {
+          "t": "q",
+          "x": "إِذْ تَلَقَّوْنَهُۥ بِأَلْسِنَتِكُمْ وَتَقُولُونَ بِأَفْوَاهِكُم مَّا لَيْسَ لَكُم بِهِۦ عِلْمٌۭ وَتَحْسَبُونَهُۥ هَيِّنًۭا وَهُوَ عِندَ ٱللَّهِ عَظِيمٌۭ",
+          "ref": "النور: 15"
+        },
+        {
+          "t": "h2",
+          "x": "الإشاعة تصنع ذعرا"
+        },
+        {
+          "t": "p",
+          "x": "من عادة منصات التواصل أن تكافئ الخبر الصادم بمشاهدات كثيرة فتنشأ تجارة رخيصة بأوجاع الناس تحركها عدادات الإعجاب وعدد المشاركات. المؤمن يدرك أن سمعه وبصره ولسانه مسؤولية أمام الله فلا يجعلها أداة مطاردة للسبق الصحفي على حساب الحقيقة وآلام المنكوبين. تأخير الخبر ساعة للتحقق أكرم من نشره في لحظة فيرتد على ناقله ندم واختناق وخجل حين يتبين كذبه لأهل المصيبة."
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِۦ عِلْمٌ ۚ إِنَّ ٱلسَّمْعَ وَٱلْبَصَرَ وَٱلْفُؤَادَ كُلُّ أُو۟لَٰٓئِكَ كَانَ عَنْهُ مَسْـُٔولًۭا",
+          "ref": "الإسراء: 36"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Quien difunde la noticia de un desastre sin fuente fiable participa en crear un pánico colectivo que puede sacar a la gente de sus casas en el momento del peligro o llevarla a comprar provisiones con locura, vaciando el mercado de lo esencial. Muchos mensajes reenvían imágenes de desastres antiguos como si fueran de hoy, multiplicando el miedo y deformando la imagen del lugar ante el mundo. Verificar significa preguntar a la fuente oficial, comparar la noticia en más de un medio fiable y abstenerse de añadir cifras por cuenta propia antes de un comunicado claro."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Si una persona malvada viene a vosotros con una información [deshonrosa], usad vuestro discernimiento, no sea que causéis daño a una gente por ignorancia y luego tengáis remordimientos por lo que habéis hecho.",
+          "ref": "Corán 49:6"
+        },
+        {
+          "t": "h2",
+          "x": "Verificar antes de transmitir"
+        },
+        {
+          "t": "p",
+          "x": "En los desastres la palabra que se pronuncia o se escribe se convierte en un acto de efecto inmediato, pues puede dirigir un convoy de ayudas a una aldea intacta mientras otra vecina espera un puente cortado o una carretera inundada. Publicar los nombres de las víctimas antes de avisar a sus familias hace que conozcan la tragedia por la pantalla de un desconocido, una de las formas más duras de falta de misericordia. El deber es transmitir la noticia oficial sin exageración y orientar a la gente hacia lugares fiables de donación y refugio, en vez de hacia el miedo y los rumores."
+        },
+        {
+          "t": "q",
+          "x": "cuando la recogéis en vuestras lenguas, profiriendo con vuestras bocas algo de lo que no tenéis conocimiento, y tomándolo por algo nimio, cuando ante Dios es algo enorme!",
+          "ref": "Corán 24:15"
+        },
+        {
+          "t": "h2",
+          "x": "El rumor crea pánico"
+        },
+        {
+          "t": "p",
+          "x": "Las redes suelen recompensar la noticia impactante con muchas visitas, y así surge un comercio barato con el dolor ajeno movido por contadores de reacciones y de reenvíos. El creyente sabe que su oído, su vista y su lengua son una responsabilidad ante Dios y no los convierte en herramientas para perseguir la primicia a costa de la verdad y del sufrimiento de los damnificados. Retrasar una hora la noticia para verificarla es más digno que publicarla al instante y arrepentirse después, cuando se descubra la mentira ante la familia afligida."
+        },
+        {
+          "t": "q",
+          "x": "Y no te ocupes de aquello de lo que no tienes conocimiento: ¡en verdad, el oído, la vista y el corazón --todos ellos-- habrán de responder por ello [en el Día del Juicio]!",
+          "ref": "Corán 17:36"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التحقق من أخبار الكوارث قبل نشرها يحمي الناس من الذعر ويوجه المساعدات إلى أصحاب الحاجة الحقيقية ويصون كرامة الضحايا وعائلاتهم. مصدر رسمي واحد موثوق خير من ألف رسالة متداولة مجهولة المصدر فالكلمة في زمن الكارثة قد تنقذ أو تدمر ولذلك ينبغي أن تسبقها مراجعة هادئة وسؤال دقيق عن الحقيقة قبل أي مشاركة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Verificar las noticias de desastres antes de difundirlas protege a la gente del pánico, dirige las ayudas a quien tiene la necesidad real y preserva la dignidad de las víctimas y sus familias. Una fuente oficial fiable vale más que mil mensajes anónimos, porque la palabra en tiempo de desastre puede salvar o destruir."
+        }
+      ]
+    }
+  }
+}

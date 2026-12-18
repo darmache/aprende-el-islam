@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0021",
+  "windowId": "morals",
+  "number": 21,
+  "status": "published",
+  "titles": {
+    "ar": "أخلاق الطالب مع معلمه",
+    "es": "La conducta del estudiante con su maestro"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "المعلم يبذل جهده ليفتح للطالب أبواب العلم والفهم، وأخلاق الطالب مع معلمه تبدأ بالإنصات والاحترام وطرح السؤال بأدب، فمن جلس متكاسلا يعبث بهاتفه أو يقاطع شرح الدرس أضاع على نفسه فائدة كبيرة، أما الطالب المؤدب فيجلس منتبها ويدون الملاحظات ويسأل عما أشكل عليه في وقته المناسب فيستفيد هو ويفيد زملاءه من حوله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El maestro se esfuerza por abrir al estudiante las puertas del conocimiento y la comprensión, y la conducta del estudiante con su maestro empieza por la escucha, el respeto y la pregunta cortés. Quien se sienta perezoso jugando con su teléfono o interrumpe la explicación de la lección pierde un gran beneficio para sí mismo, mientras que el estudiante cortés se sienta atento, anota las observaciones y pregunta lo que no entiende en su momento adecuado, y así se beneficia él y beneficia a sus compañeros."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يظهر أدب الطالب مع معلمه أولا في جلسته واستعداد، فيدخل الفصل في وقته ويجلس في مكانه بهدوء ويفتح كتابه وأداته قبل بدء الدرس، فلا يشوش على زملائه بحديث جانبي ولا يعبث بأدراج المكتب أثناء الشرح، وإذا لم يفهم مسألة سجلها في دفتره وسأل عنها بعد انتهاء الفكرة أو في وقت الأسئلة، فالمقاطعة أثناء الكلام تقطع تسلسل الشرح وتضيع على جميع الطلاب فكرة مهمة، أما السؤال الهادئ في وقته فهو دليل حرص لا قلة أدب، والمعلم الحكيم يحب الطالب الذي يسأل ليفهم لا الذي يسأل ليعطل الدرس."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا قِيلَ لَكُمْ تَفَسَّحُوا۟ فِى ٱلْمَجَٰلِسِ فَٱفْسَحُوا۟ يَفْسَحِ ٱللَّهُ لَكُمْ ۖ وَإِذَا قِيلَ ٱنشُزُوا۟ فَٱنشُزُوا۟ يَرْفَعِ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ مِنكُمْ وَٱلَّذِينَ أُوتُوا۟ ٱلْعِلْمَ دَرَجَٰتٍۢ ۚ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌۭ",
+          "ref": "المجادلة: 11"
+        },
+        {
+          "t": "h2",
+          "x": "الانتباه في الجلوس والسؤال في وقته أدب الطالب"
+        },
+        {
+          "t": "p",
+          "x": "من آداب الطالب مع معلمه ألا يسخر من رأيه أمامه ولا يجادله بعناد ليظهر نفسه عالما، فإذا اختلف معه في فهم مسألة عرض رأيه بأدب وقال أظن الأمر هكذا يا أستاذ فما رأيك، وإن أخطأ المعلم دون قصد نبهه برفق وبين له الدليل دون إحراج أمام الزملاء، فالمعلم إنسان قد يسهو كما يسهو غيره، وحق التصحيح يكون باللطف والاحترام لا بالصوت العالي والضحك، فالطالب الذي يحترم معلمه يحفظ للعلم هيبته ويحفظ نفسه من كراهية الدرس والبعد عن فائدته في حياته المدرسية."
+        },
+        {
+          "t": "q",
+          "x": "هُوَ ٱلَّذِى بَعَثَ فِى ٱلْأُمِّيِّۦنَ رَسُولًۭا مِّنْهُمْ يَتْلُوا۟ عَلَيْهِمْ ءَايَٰتِهِۦ وَيُزَكِّيهِمْ وَيُعَلِّمُهُمُ ٱلْكِتَٰبَ وَٱلْحِكْمَةَ وَإِن كَانُوا۟ مِن قَبْلُ لَفِى ضَلَٰلٍۢ مُّبِينٍۢ",
+          "ref": "الجمعة: 2"
+        },
+        {
+          "t": "h2",
+          "x": "الاختلاف مع المعلم يطرح بأدب لا بجدال وعناد"
+        },
+        {
+          "t": "p",
+          "x": "قد يختبر المعلم طلابه بحفظ درس أو فهم مسألة فيظهر اجتهاد كل طالب أو كسله، فالطالب المؤدب يذاكر قبل الحصة ويحضر ما طلب منه في وقته، ولا ينقل عن غيره ولا يدعي فهم ما لم يفهم، وإذا رأى معلمه متعبا أو مريضا قدر ذلك ولم يزد الضجيج في فصله، فاحترام المعلم يشمل مراعاة ظروفه كما يراعي هو ظروف طلابه في التكليف والتصحيح، وبهذا التبادل يحب الطلاب العلم ويحب المعلم طلابه فيبذل لهم أجمل جهده كل يوم في الفصل."
+        },
+        {
+          "t": "q",
+          "x": "أَمَّنْ هُوَ قَٰنِتٌ ءَانَآءَ ٱلَّيْلِ سَاجِدًۭا وَقَآئِمًۭا يَحْذَرُ ٱلْءَاخِرَةَ وَيَرْجُوا۟ رَحْمَةَ رَبِّهِۦ ۗ قُلْ هَلْ يَسْتَوِى ٱلَّذِينَ يَعْلَمُونَ وَٱلَّذِينَ لَا يَعْلَمُونَ ۗ إِنَّمَا يَتَذَكَّرُ أُو۟لُوا۟ ٱلْأَلْبَٰبِ",
+          "ref": "الزمر: 9"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La buena conducta del estudiante con su maestro se muestra primero en su postura y su preparación: entra en clase a su hora, se sienta en su lugar con calma y abre su libro y sus útiles antes de que empiece la lección. No molesta a sus compañeros con conversaciones laterales ni juega con los cajones del pupitre durante la explicación. Si no entiende una cuestión, la anota en su cuaderno y pregunta por ella cuando termina la idea o en el tiempo de preguntas, porque interrumpir durante la explicación corta la secuencia y hace perder a todos los estudiantes una idea importante. En cambio, la pregunta tranquila en su momento es señal de interés y no de mala conducta, y el maestro sabio ama al estudiante que pregunta para entender y no al que pregunta para retrasar la lección."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Cuando se os diga: “Haceos sitio unos a otros en vuestra vida colectiva”, haceos sitio: [y a cambio,] Dios os hará sitio [en Su misericordia]. Y cuando se os diga: “Levantaos [para una buena acción]”, levantaos; [y] Dios elevará en [muchos] grados a quienes de vosotros hayan llegado a creer y, [sobre todo,] a quienes se haya dado [verdadero] conocimiento: pues Dios es plenamente consciente de lo que hacéis.",
+          "ref": "Corán 58:11"
+        },
+        {
+          "t": "h2",
+          "x": "Atención en el asiento y pregunta a su tiempo es la conducta del estudiante"
+        },
+        {
+          "t": "p",
+          "x": "Entre los modales del estudiante con su maestro está no burlarse de su opinión ante él ni discutir con obstinación para mostrarse sabio. Si difiere de él en la comprensión de una cuestión, expone su opinión con cortesía y dice: creo que el asunto es así, maestro, ¿qué opina usted? Y si el maestro se equivoca sin intención, le avisa con suavidad y le muestra la prueba sin avergonzarlo ante los compañeros, porque el maestro es un ser humano que puede distraerse igual que otros, y el derecho de corregir se ejerce con amabilidad y respeto y no con voz alta ni risas. El estudiante que respeta a su maestro conserva para el conocimiento su dignidad y se protege de odiar la lección y alejarse de su beneficio en su vida escolar."
+        },
+        {
+          "t": "q",
+          "x": "Él es quien ha suscitado para el pueblo iletrado un enviado de entre ellos, para que les transmita Sus mensajes, y les ayude a crecer en pureza, y les enseñe la escritura divina y la sabiduría –mientras que antes de eso se encontraban, ciertamente, en un claro extravío--;",
+          "ref": "Corán 62:2"
+        },
+        {
+          "t": "h2",
+          "x": "La diferencia con el maestro se expone con cortesía y no con discusión obstinada"
+        },
+        {
+          "t": "p",
+          "x": "Puede ocurrir que el maestro ponga a prueba a sus estudiantes con la memorización de una lección o la comprensión de una cuestión, y así se muestra el esfuerzo de cada estudiante o su pereza. El estudiante cortés repasa antes de la clase y trae lo que se le pidió a su hora, sin copiar de otros ni fingir que entiende lo que no ha entendido. Y si ve a su maestro cansado o enfermo, lo valora y no aumenta el ruido en su clase, porque respetar al maestro incluye atender también sus circunstancias igual que él atiende las circunstancias de sus estudiantes en la tarea y la corrección. Con este intercambio mutuo los estudiantes aman el conocimiento y el maestro ama a sus estudiantes, y les ofrece cada día en el aula su esfuerzo más hermoso."
+        },
+        {
+          "t": "q",
+          "x": "O [¿es que te consideras igual a] aquel que adora [a Dios] con devoción durante la noche, postrado o de pie [en oración], temiendo la Otra Vida, y anhelando la gracia de su Sustentador?”Di: “¿Pueden ser considerados iguales los que saben y los que no saben?”¡[Pero] sólo tienen presente esto los dotados de perspicacia!",
+          "ref": "Corán 39:9"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أخلاق الطالب مع معلمه تظهر في الحضور في الوقت والجلوس منتبها والإنصات والسؤال في وقته بأدب، فمن اختلف معه ناقشه بلطف لا بعناد وسخرية، ومن راعى تعبه وظروفه أحبه المعلم وبذل له جهده، فيزداد علم الطالب هيبة وفائدة في حياته."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La conducta del estudiante con su maestro se muestra llegando a su hora, sentándose atento, escuchando y preguntando a su tiempo con cortesía. Quien difiere de él lo discute con amabilidad y no con obstinación ni burla, y quien atiende su cansancio y sus circunstancias hace que el maestro lo ame y le ofrezca su esfuerzo, de modo que el conocimiento del estudiante gana dignidad y beneficio en su vida."
+        }
+      ]
+    }
+  }
+}

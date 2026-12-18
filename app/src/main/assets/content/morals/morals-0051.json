@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0051",
+  "windowId": "morals",
+  "number": 51,
+  "status": "published",
+  "titles": {
+    "ar": "مشاركة الجار في المناسبات والأعياد",
+    "es": "Compartir con el vecino en fiestas y ocasiones"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "العيد والمناسبات السعيدة تكشف حقيقة الجوار، فحين تطبخ الأسرة أطيب أطباقها وتزين بيتها وتفتح بابها للأهل تذكر جارها الذي قد يجلس وحيدًا في يوم الفرح خلف جدار رقيق، ومشاركة الجار في المناسبات لا تكلف إلا طبقًا يزيد عن الحاجة وكلمة تهنئة تطرق الباب بابتسامة، فتتحول الفرحة الخاصة إلى فرحة تملأ الحي كله دفئًا وسرورًا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las fiestas revelan la verdad de la vecindad: cuando una familia cocina y abre su puerta a los suyos, recuerda al vecino que quizá está solo tras una pared delgada. Compartir con él solo cuesta un plato de más y una felicitación con sonrisa, y la alegría privada se vuelve calidez del barrio."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "مشاركة الجار في العيد تبدأ قبل يوم الفرح نفسه، فيسأله الإنسان عن موعد عيده وعاداته في الطعام قبل أن يعد طبقًا ليرسله إليه، فإن كان صائمًا أو له تحفظ ديني أحترم صيامه وانتظر إفطاره، وإن كان له حساسية من طعام معين سأل أهله قبل الطبخ لا بعده. فالهدية التي تحترم دين الجار وعاداته وصحته تصل إلى القلب قبل أن تصل إلى المائدة، والهدية العمياء قد تحرج صاحبها أكثر مما تسره."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَٱعْبُدُوا۟ ٱللَّهَ وَلَا تُشْرِكُوا۟ بِهِۦ شَيْـًۭٔا ۖ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًۭا وَبِذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَٱلْجَارِ ذِى ٱلْقُرْبَىٰ وَٱلْجَارِ ٱلْجُنُبِ وَٱلصَّاحِبِ بِٱلْجَنۢبِ وَٱبْنِ ٱلسَّبِيلِ وَمَا مَلَكَتْ أَيْمَٰنُكُمْ ۗ إِنَّ ٱللَّهَ لَا يُحِبُّ مَن كَانَ مُخْتَالًۭا فَخُورًا",
+          "ref": "النساء: 36"
+        },
+        {
+          "t": "h2",
+          "x": "هدية تحترم دين الجار وعاداته"
+        },
+        {
+          "t": "p",
+          "x": "ومن المشاركة أن يدعى الجار الوحيد أو الكبير في السن إلى مائدة العيد إن رضي بذلك، دون إصرار يحرجه إن رفض لمرض أو تعب، وأن تقدم له الحلوى والفاكهة في بيته إن لم يقدر على الخروج إلى الجيران. فالفرح يكتمل حين لا يشعر أحد في الحي أنه غريب في يوم البهجة، وكلمة عيد مبارك على الباب بلا انتظار رد طويل قد تكون أجمل ما يسمعه الجار في ذلك اليوم كله."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ أَخَذْنَا مِيثَٰقَ بَنِىٓ إِسْرَٰٓءِيلَ لَا تَعْبُدُونَ إِلَّا ٱللَّهَ وَبِٱلْوَٰلِدَيْنِ إِحْسَانًۭا وَذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَقُولُوا۟ لِلنَّاسِ حُسْنًۭا وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ ثُمَّ تَوَلَّيْتُمْ إِلَّا قَلِيلًۭا مِّنكُمْ وَأَنتُم مُّعْرِضُونَ",
+          "ref": "البقرة: 83"
+        },
+        {
+          "t": "h2",
+          "x": "دعوة بلا إصرار محرج"
+        },
+        {
+          "t": "p",
+          "x": "وأما في مناسبات الجيران أنفسهم كفرح ابنهم أو نجاح طفلهم فالواجب أن يشارك الإنسان فرحهم بالتهنئة الحاضرة والمباركة الصادقة، لا أن يكتفي بسماع الخبر من بعيد مع الحائط. فمشاركة الفرح تزرع مودة تبقى عند الحاجة، وحين يمرض الجار أو يفقد عزيزًا يجد الجيران الذين شاركوه فرحه لا غرباء لا يعرفون اسمه ولا يعرف هو أسماءهم في الحي."
+        },
+        {
+          "t": "q",
+          "x": "وَيُطْعِمُونَ ٱلطَّعَامَ عَلَىٰ حُبِّهِۦ مِسْكِينًۭا وَيَتِيمًۭا وَأَسِيرًا",
+          "ref": "الإنسان: 8"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Compartir con el vecino en la fiesta empieza antes del mismo día de alegría: pregúntale por la fecha de su fiesta y sus costumbres al comer antes de preparar el plato que le enviarás, y si ayuna o tiene una reserva religiosa respeta su ayuno y espera su ruptura, y si es alérgico a algo pregunta a su familia antes de cocinar y no después. El regalo que respeta la religión, las costumbres y la salud del vecino llega al corazón antes que a la mesa, y el regalo a ciegas puede avergonzar a su dueño más que alegrarlo."
+        },
+        {
+          "t": "q",
+          "x": "Y ADORAD [sólo] a Dios y no atribuyáis divinidad, en modo alguno, a nada junto con Él.Y haced el bien a vuestros padres, a los parientes, a los huérfanos, a los pobres, al vecino que es de vuestra gente y al vecino que es un extraño, al compañero que tenéis al lado, al viajero y a aquellos que vuestras diestras poseen.En verdad, Dios no ama a quienes, llenos de engreimiento, actúan de forma jactanciosa;",
+          "ref": "Corán 4:36"
+        },
+        {
+          "t": "h2",
+          "x": "Un regalo que respeta al vecino"
+        },
+        {
+          "t": "p",
+          "x": "Entre compartir está invitar a la mesa de la fiesta al vecino solo o mayor si acepta, sin insistir de un modo que lo avergüence si rechaza por enfermedad o cansancio, y llevarle dulces y fruta a su casa si no puede salir a los vecinos. La alegría se completa cuando nadie en el barrio se siente extraño en el día de gozo, y una felicitación en la puerta sin esperar larga respuesta puede ser lo más hermoso que el vecino escuche en todo ese día."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que aceptamos este solemne compromiso de [vosotros,] los hijos de Israel: “No adoraréis sino a Dios; haréis el bien a vuestros padres y parientes, a los huérfanos y a los pobres; hablaréis a la gente de buena manera; seréis constantes en la oración; y gastaréis en limosnas.” Y sin embargo, a excepción de unos pocos, os apartasteis: pues sois gente obstinada.",
+          "ref": "Corán 2:83"
+        },
+        {
+          "t": "h2",
+          "x": "Invitación sin insistencia incómoda"
+        },
+        {
+          "t": "p",
+          "x": "En las ocasiones de los propios vecinos, como la alegría por un hijo o el éxito de un niño, debes participar en su gozo con felicitación presente y bendición sincera, no conformarte con oír la noticia al otro lado de la pared. Compartir la alegría siembra un afecto que permanece en la necesidad, y cuando el vecino enferme o pierda a un ser querido encontrará a vecinos que compartieron su gozo, y no a desconocidos que no saben su nombre ni él los suyos en el barrio."
+        },
+        {
+          "t": "q",
+          "x": "y proveen de comida –sin importar cuan necesitados estén de ella -- al necesitado, al huérfano y al cautivo,",
+          "ref": "Corán 76:8"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "مشاركة الجار في المناسبات أن تسأل قبل العيد عن عاداته وطعام يضره فلا ترسل طبقًا أعمى، وأن تدعو الوحيد والكبير إلى مائدتك بلا إصرار إن رفض، وأن تهنئه في فرح أبنائه على بابه، فتتحول فرحة بيت إلى دفء الحي، ويعلم الأطفال أن الجار له في الفرح نصيب لا يقل عن نصيبه في الحاجة والشدة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Compartir con el vecino en las fiestas es preguntar antes por sus costumbres y alimentos que le dañan, invitar al solo y al mayor sin insistencia si rechaza, y felicitar en su puerta las alegrías de sus hijos. Así la alegría de una casa se vuelve calidez de todo el barrio."
+        }
+      ]
+    }
+  }
+}

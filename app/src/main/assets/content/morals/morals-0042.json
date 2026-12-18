@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0042",
+  "windowId": "morals",
+  "number": 42,
+  "status": "published",
+  "titles": {
+    "ar": "عدم نشر الشائعات قبل التأكد",
+    "es": "No difundir rumores sin verificar"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تنتقل الشائعة على الهاتف من شخص إلى آلاف، خبر عن إغلاق مدرسة أو فصل موظف أو ارتفاع سعر أو حادث وقع في مدينة مجاورة، ومع كل إعادة نشر يزداد الخبر ثباتًا في النفوس رغم أنه لم يتحقق منه أحد، فينبني خوف الناس وقراراتهم على كلام لم تثبت صحته، ويصير كل ناقل شريكًا في نشر ما لم يتيقن منه بنفسه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Un rumor pasa en minutos de una persona a miles: cierre de una escuela, despido de un empleado, subida de precio o accidente en otra ciudad, y con cada reenvío gana firmeza sin que nadie lo haya verificado, y las decisiones se basan en palabras no comprobadas."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أول أدب الخبر أن يسأل الناقل نفسه من أين جاء هذا الكلام ومن قاله أولًا ومتى وقع، فإن لم يجد مصدرًا معروفًا سكت ولم يعده إلى قائمته، فإعادة النشر نفسها فعل له وزن، ومن أعاد خبرًا كاذبًا وهو لا يدري فقد شارك في إزعاج الناس وخوفهم بلا ذنب اقترفه بنفسه، لكنه ذنب النقل المتعجل الذي حذر منه الشرع وذمته أخلاق العقلاء."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِن جَآءَكُمْ فَاسِقٌۢ بِنَبَإٍۢ فَتَبَيَّنُوٓا۟ أَن تُصِيبُوا۟ قَوْمًۢا بِجَهَٰلَةٍۢ فَتُصْبِحُوا۟ عَلَىٰ مَا فَعَلْتُمْ نَٰدِمِينَ",
+          "ref": "الحجرات: 6"
+        },
+        {
+          "t": "h2",
+          "x": "اسأل عن المصدر أولًا"
+        },
+        {
+          "t": "p",
+          "x": "وإذا وصل خبر يمس سمعة شخص أو مؤسسة وجب التثبت مضاعفًا، فالسمعة لا تعود كاملة بعد أن تتلوث بكلمة عابرة في مجموعة مغلقة، وقد يصدق واحد الخبر لأنه جاءه من صديق يثق به فينقله بثقة مضاعفة دون أن يدري أن الصديق نفسه نقله عن غيره. فاليقين هنا سلسلة إذا انقطعت حلقتها الأولى سقطت كل الحلقات بعدها، ولا يجوز بناء حكم على كلام مجهول المصدر."
+        },
+        {
+          "t": "q",
+          "x": "إِذْ تَلَقَّوْنَهُۥ بِأَلْسِنَتِكُمْ وَتَقُولُونَ بِأَفْوَاهِكُم مَّا لَيْسَ لَكُم بِهِۦ عِلْمٌۭ وَتَحْسَبُونَهُۥ هَيِّنًۭا وَهُوَ عِندَ ٱللَّهِ عَظِيمٌۭ",
+          "ref": "النور: 15"
+        },
+        {
+          "t": "h2",
+          "x": "السمعة لا تبنى على عابر"
+        },
+        {
+          "t": "p",
+          "x": "ومن أدب التحقق أن يقارن الإنسان الخبر بما يعرفه من المكان والزمان والأشخاص، فإن ذكر حادثًا في مدينة لا يعرف فيها شهودًا معروفين توقف حتى يرى بيانًا رسميًا أو شهادة موثوقة. وإذا تبين كذب خبر سبق نشره فليصححه الناقل في الموضع نفسه الذي نشره وليعتذر لمن أزعجهم، فتصحيح الشائعة بعد انتشارها واجب يوقف ضررها عند حدها ولا يتركها تتغذى على صمت من علم كذبها وسكت عنه."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱجْتَنِبُوا۟ كَثِيرًۭا مِّنَ ٱلظَّنِّ إِنَّ بَعْضَ ٱلظَّنِّ إِثْمٌۭ ۖ وَلَا تَجَسَّسُوا۟ وَلَا يَغْتَب بَّعْضُكُم بَعْضًا ۚ أَيُحِبُّ أَحَدُكُمْ أَن يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًۭا فَكَرِهْتُمُوهُ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ تَوَّابٌۭ رَّحِيمٌۭ",
+          "ref": "الحجرات: 12"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Ante una noticia pregúntate de dónde viene, quién la dijo primero y cuándo ocurrió, y si no hallas una fuente conocida, calla y no la reenvíes, porque reenviar es un acto con peso. Quien repite una falsedad sin saberlo comparte el temor que siembra, aunque no la inventara, y esa prisa al transmitir es lo que la razón y la religión reprueban en quien no verifica."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Si una persona malvada viene a vosotros con una información [deshonrosa], usad vuestro discernimiento, no sea que causéis daño a una gente por ignorancia y luego tengáis remordimientos por lo que habéis hecho.",
+          "ref": "Corán 49:6"
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta primero por la fuente"
+        },
+        {
+          "t": "p",
+          "x": "Si la noticia toca la reputación de una persona o institución, la verificación debe ser doble, porque el buen nombre no se restaura completo tras mancharlo una palabra en un grupo cerrado. Alguien puede creerla porque vino de un amigo en quien confía y reenviarla con confianza mayor, sin saber que el amigo también la copió de otro, y una cadena cuya primera eslabón falta no sostiene ningún juicio."
+        },
+        {
+          "t": "q",
+          "x": "cuando la recogéis en vuestras lenguas, profiriendo con vuestras bocas algo de lo que no tenéis conocimiento, y tomándolo por algo nimio, cuando ante Dios es algo enorme!",
+          "ref": "Corán 24:15"
+        },
+        {
+          "t": "h2",
+          "x": "La reputación no se basa en lo pasajero"
+        },
+        {
+          "t": "p",
+          "x": "Compara el rumor con lo que sabes del lugar, la fecha y las personas, y si habla de un accidente sin testigos conocidos, espera una declaración oficial o un testimonio fiable. Si resulta falso algo que difundiste, corrígelo en el mismo lugar y discúlpate con quienes alarmaste, porque desmentir detiene el daño y no deja que la mentira se alimente del silencio de quien ya supo que era falsa."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Evitad la mayoría de las conjeturas [sobre otra gente] –pues, ciertamente, una parte de [esas] conjeturas es [en sí] pecado; y no os espiéis unos a otros, ni murmuréis unos de otros. ¿Le gustaría a alguno de vosotros comer la carne de su hermano muerto? ¡Os resultaría repugnante!Y sed conscientes de Dios. ¡Realmente, Dios acepta el arrepentimiento y es dispensador de gracia!",
+          "ref": "Corán 49:12"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "عدم نشر الشائعات أن تسأل عن مصدر الخبر ووقته وقائله قبل إعادته، وتتوقف عند المجهول ولا تبني حكمًا على سمعة أحد من كلام عابر، فإن كان الخبر صحيحًا من مصدر موثوق نقلته بحدوده، وإن تبين كذب ما نشرت صححته واعتذرت في الموضع نفسه، فلا تكون حلقة في سلسلة خوف لا أساس لها بين الناس."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "No difundir rumores es preguntar por la fuente, el momento y el autor antes de reenviar, y detenerte ante lo anónimo sin juzgar la reputación de nadie por palabras pasajeras. Si era falso lo que enviaste, corrígelo y discúlpate en el lugar, para no ser eslabón de un temor sin base."
+        }
+      ]
+    }
+  }
+}

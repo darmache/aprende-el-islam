@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0102",
+  "windowId": "morals",
+  "number": 102,
+  "status": "published",
+  "titles": {
+    "ar": "إصغاء القائد للآراء قبل القرار",
+    "es": "El líder escucha opiniones antes de decidir"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يستدعي القائد فريقه لاجتماع عاجل ثم يعلن قراره قبل أن يتكلم أحد فتتحول المشاورة إلى تمثيل شكلي لا قيمة له. الأعضاء الذين يعرفون تفاصيل العمل اليومي قد يرون مخاطر لا يراها القائد من مكتبه البعيد. الإصغاء الحقيقي قبل القرار يحفظ الفريق من أخطاء كبيرة كانت ستكلف وقتا ومالا. الرجل الرشيد يجمع الآراء ثم يزنها بميزان الحق والمصلحة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El líder convoca una reunión urgente y anuncia su decisión antes de que hable nadie en el equipo reunido. Los miembros que conocen el trabajo diario pueden ver riesgos que el líder no ve desde su despacho lejano y tranquilo. Escuchar antes de decidir evita grandes errores y reúne opiniones que el líder pesa con justicia y prudencia."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الإصغاء الفعال يبدأ بأن يصمت القائد حين يتكلم أعضاء فريقه ولا يقاطعهم بجمل من نوع أعرف هذا وأعرف صاحبه قبل أن ينتهوا. بعض الأفكار الجيدة تموت في مهدها لأن صاحبها يقاطع مرتين فيتعلم أن الصمت أكرم من الكلام. على القائد أن يطلب من كل عضو أن يعرض رأيه باختصار وأن يدون النقاط الخلافية على سبورة ظاهرة يراها الجميع. التدوين العلني يجعل الحوار منظمًا ويمنع تحول الاجتماع إلى ساحة تنافس على قوة الصوت وسرعة الكلام."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ ٱسْتَجَابُوا۟ لِرَبِّهِمْ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ",
+          "ref": "الشورى: 38"
+        },
+        {
+          "t": "h2",
+          "x": "الشورى قبل اتخاذ القرار"
+        },
+        {
+          "t": "p",
+          "x": "من أراد سماع الحقيقة كاملة فعليه أن يسأل عن المخاطر قبل المزايا وأن يوجه أسئلة مفتوحة لا أسئلة تنتظر إجابة نعم وحدها. الموظف الجديد قد يلاحظ عيبا في الخطة لا يجرؤ أصحاب الخبرة على ذكره خوفا من إغضاب القائد أو إحراجه أمام الزملاء. لذلك ينبغي تشجيع النقد البناء وحماية صاحبه من السخرية حتى يتكلم الجميع بلا خوف ولا مجاملة كاذبة."
+        },
+        {
+          "t": "q",
+          "x": "فَبِمَا رَحْمَةٍۢ مِّنَ ٱللَّهِ لِنتَ لَهُمْ ۖ وَلَوْ كُنتَ فَظًّا غَلِيظَ ٱلْقَلْبِ لَٱنفَضُّوا۟ مِنْ حَوْلِكَ ۖ فَٱعْفُ عَنْهُمْ وَٱسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِى ٱلْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَوَكِّلِينَ",
+          "ref": "ال عمران: 159"
+        },
+        {
+          "t": "h2",
+          "x": "اللين في المشاورة والتوكل بعدها"
+        },
+        {
+          "t": "p",
+          "x": "بعد سماع الآراء يلخص القائد ما قيل بتجرد ثم يعلن قراره معللاً بالأسباب التي دفعته إلى ترجيح رأي على آخر. لا يعني الإصغاء أن يأخذ برأي الأغلبية دائمًا ولا أن يتنازل عن مسؤوليته في الترجيح عند تضارب الآراء. القرار الواضح المعلل يحترمه الفريق حتى من خالفه في الرأي لأنه شعر بأن صوته وصل وأن قائده لم يتجاهله عبثًا."
+        },
+        {
+          "t": "q",
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La escucha eficaz empieza porque el líder calle cuando hablan los miembros de su equipo y no les interrumpa con frases como ya sé esto y conozco a su autor antes de que terminen. Algunas buenas ideas mueren en su cuna porque a su autor se le interrumpe dos veces y aprende que el silencio es más digno que hablar. El líder debe pedir a cada miembro que exponga su opinión y anotar los puntos controvertidos en una pizarra visible. La anotación pública organiza el diálogo e impide que la reunión se convierta en un campo de competición por la fuerza de la voz y la rapidez al hablar."
+        },
+        {
+          "t": "q",
+          "x": "y que responden a [la llamada de] su Sustentador y son constantes en la oración; y que tienen por norma consultarse entre sí [en todos los asuntos de interés común]; y que gastan en los demás de lo que les damos como sustento;",
+          "ref": "Corán 42:38"
+        },
+        {
+          "t": "h2",
+          "x": "La consulta antes de decidir"
+        },
+        {
+          "t": "p",
+          "x": "Quien quiera oír la verdad completa debe preguntar por los riesgos antes que por las ventajas y dirigir preguntas abiertas, no preguntas que esperan un sí como única respuesta. El empleado nuevo puede advertir un defecto en el plan que los experimentados no se atreven a mencionar por temor a enfadar al líder o avergonzarle ante los compañeros. Por ello hay que animar la crítica constructiva y proteger a quien la hace de la burla, para que todos hablen sin miedo ni adulación falsa."
+        },
+        {
+          "t": "q",
+          "x": "Y fue por una misericordia de Dios, que trataste [Oh Profeta] con suavidad a tus seguidores: porque si hubieras sido severo y duro de corazón, ciertamente, se habrían apartado de ti. Así pues, perdónales y pide perdón por ellos.Y consulta con ellos en todos los asuntos de interés público; luego, cuando hayas tomado una decisión, pon tu confianza en Dios: pues, ciertamente, Dios ama a quienes ponen su confianza en Él.",
+          "ref": "Corán 3:159"
+        },
+        {
+          "t": "h2",
+          "x": "Suavidad en la consulta y confianza tras ella"
+        },
+        {
+          "t": "p",
+          "x": "Tras escuchar las opiniones, el líder resume lo dicho con imparcialidad y luego anuncia su decisión explicando las razones que le llevaron a preferir una opinión sobre otra. Escuchar no significa adoptar siempre la opinión de la mayoría ni renunciar a su responsabilidad de ponderar cuando las opiniones chocan. El equipo respeta la decisión clara y explicada incluso quien discrepó, porque sintió que su voz llegó y que su líder no la ignoró en vano."
+        },
+        {
+          "t": "q",
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "إصغاء القائد قبل القرار يعني صمته عن المقاطعة وتدوين الآراء وسؤاله عن المخاطر قبل المزايا وحمايته للنقد البناء من السخرية. بعد ذلك يلخص ويرجح ويعلل قراره بصدق فيشعر كل عضو أن صوته سمع وأن الفريق اتخذ قراره عن بينة لا عن انفعال مفاجئ."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Escuchar antes de decidir significa no interrumpir, anotar las opiniones y preguntar por los riesgos antes que por las ventajas. Después el líder resume, pondera y explica su decisión, y cada miembro siente que su voz fue oída con respeto."
+        }
+      ]
+    }
+  }
+}

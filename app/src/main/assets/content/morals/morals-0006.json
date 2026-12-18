@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0006",
+  "windowId": "morals",
+  "number": 6,
+  "status": "published",
+  "titles": {
+    "ar": "احترام وقت راحة أهل البيت",
+    "es": "Respetar el descanso de la familia"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الراحة حاجة للجسد والنفس، فمن نام بعد تعب طويل أو قيل في نصف النهار احتاج إلى هدوء يحفظ قوته لما بعده من عمل ودراسة، واحترام وقت راحة أهل البيت يعني ألا نزعج النائم بضجيج ولا نوقظه لأمر تافه ولا نقتحم غرفته بلا إذن، بل نترك له ساعة سكون يتجدد فيها نشاطه وقدرته على تحمل أعباء يومه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El descanso es una necesidad del cuerpo y del alma: quien duerme tras un largo cansancio o hace la siesta al mediodía necesita una calma que conserve su fuerza para el trabajo y el estudio posteriores. Respetar el tiempo de descanso de la familia significa no molestar al que duerme con ruido, no despertarlo por algo trivial ni entrar en su habitación sin permiso, sino dejarle una hora de quietud en la que renovar su energía y su capacidad para las cargas del día."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يختلف وقت راحة كل فرد في البيت، فالأم قد ترتاح بعد أعمال الصباح، والأب قد ينام ليلا بعد عمل طويل، والطالب قد يقيل قبل المذاكرة، فإذا عرفنا مواعيد راحة أهلنا اجتنبنا إزعاجهم في تلك الأوقات، فلا نشغل جهازا بصوت عال قرب غرفة النائم، ولا نطرق الباب بقوة، ولا نجمع الأولاد للعب الصاخب في الممر الضيق خلف باب غرفته، ومن فعل ذلك مرة سهوا اعتذر بصوت منخفض، فالاعتذار الهادئ يحفظ النوم ولا يحوله إلى مصدر توتر بين الأهل في بقية اليوم الطويل."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لِيَسْتَـْٔذِنكُمُ ٱلَّذِينَ مَلَكَتْ أَيْمَٰنُكُمْ وَٱلَّذِينَ لَمْ يَبْلُغُوا۟ ٱلْحُلُمَ مِنكُمْ ثَلَٰثَ مَرَّٰتٍۢ ۚ مِّن قَبْلِ صَلَوٰةِ ٱلْفَجْرِ وَحِينَ تَضَعُونَ ثِيَابَكُم مِّنَ ٱلظَّهِيرَةِ وَمِنۢ بَعْدِ صَلَوٰةِ ٱلْعِشَآءِ ۚ ثَلَٰثُ عَوْرَٰتٍۢ لَّكُمْ ۚ لَيْسَ عَلَيْكُمْ وَلَا عَلَيْهِمْ جُنَاحٌۢ بَعْدَهُنَّ ۚ طَوَّٰفُونَ عَلَيْكُم بَعْضُكُمْ عَلَىٰ بَعْضٍۢ ۚ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمُ ٱلْءَايَٰتِ ۗ وَٱللَّهُ عَلِيمٌ حَكِيمٌۭ",
+          "ref": "النور: 58"
+        },
+        {
+          "t": "h2",
+          "x": "معرفة مواعيد راحة كل فرد داخل البيت"
+        },
+        {
+          "t": "p",
+          "x": "يبدأ احترام الراحة من خارج الغرفة قبل داخلها، فنخفض أصواتنا في الممر ونلقي السلام بهدوء ونؤجل طلب الحاجات إلى أن يستيقظ صاحب الراحة إن كان الأمر يحتمل الانتظار، ولا نطلب منه أن يقوم ليفتح لنا بابا أو يحضر شيئا يستطيع غيره إحضاره، فمن يوقظ أمه لأجل كوب ماء وهو قادر على القيام بنفسه فقد أساء الأدب معها، أما الحاجة العاجلة كمرض شديد أو دخان أو أمر خطير فلا بأس من الإيقاظ والنداء الواضح، لأن حفظ النفس مقدم على حفظ النوم في كل حال من الأحوال."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًا ۚ إِمَّا يَبْلُغَنَّ عِندَكَ ٱلْكِبَرَ أَحَدُهُمَآ أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفٍّۢ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًۭا كَرِيمًۭا",
+          "ref": "الإسراء: 23"
+        },
+        {
+          "t": "h2",
+          "x": "تأجيل الحاجات غير العاجلة إلى ما بعد الاستيقاظ"
+        },
+        {
+          "t": "p",
+          "x": "عندما يراعي الصغار راحة الكبار يتعلمون أن البيت ليس ملكا لصوت واحد، وأن لكل جسد حقا في السكون، فلا يصرخ الطفل مطالبا بالخروج ولا يطرق الباب مرارا ليلعب مع أبيه النائم، بل ينتظر أو ينشغل بغيره من الأهل، وإذا كبر تعلم أن يحفظ راحة زوجته وأولاده كما حفظ راحة والديه، فالراحة المحترمة في البيت تصنع أجسادا نشيطة وقلوبا هادئة، وتجعل الليل والنهار مرتبين بلا فوضى، ومن نام مرتاحا قام إلى عمله وصلاته ودراسته بوجه منشرح وطاقة أطيب لأسرته."
+        },
+        {
+          "t": "q",
+          "x": "وَجَعَلْنَا نَوْمَكُمْ سُبَاتًۭا",
+          "ref": "النبإ: 9"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El tiempo de descanso de cada persona en casa es distinto: la madre puede descansar tras las tareas de la mañana, el padre puede dormir de noche tras un trabajo largo y el estudiante puede hacer la siesta antes de estudiar. Si conocemos los horarios de descanso de nuestra familia, evitamos molestarla en esos momentos: no encendemos aparatos con volumen alto cerca de la habitación del que duerme, no llamamos a la puerta con fuerza y no reunimos a los niños para jugar con estruendo en el pasillo estrecho tras su puerta. Quien lo haga una vez por descuido se disculpa en voz baja, porque una disculpa tranquila protege el sueño y no lo convierte en fuente de tensión entre la familia durante el resto del largo día."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Que los que poseen vuestras diestras, y aquellos de entre vosotros que no hayan alcanzado aún la pubertad, os pidan permiso [antes de acceder a vuestra intimidad] en tres momentos: antes de la oración del amanecer, cuando os despojáis de vuestros vestidos en medio del día, y después de la oración de la noche: tres ocasiones en las que vuestra desnudez podría quedar al descubierto. Fuera de estas [ocasiones], ni vosotros ni ellos incurriréis en falta si se mueven [con libertad] en vuestro entorno, atendiendo unos a [las necesidades de] los otros.De este modo os aclara Dios Sus mensajes: ¡pues Dios es omnisciente, sabio!",
+          "ref": "Corán 24:58"
+        },
+        {
+          "t": "h2",
+          "x": "Conocer los horarios de descanso de cada persona en casa"
+        },
+        {
+          "t": "p",
+          "x": "El respeto al descanso empieza fuera de la habitación antes que dentro: bajamos la voz en el pasillo, saludamos con tranquilidad y posponemos los pedidos hasta que despierte quien descansa, si el asunto puede esperar. No le pedimos que se levante para abrirnos una puerta o traer algo que otro puede traer, porque quien despierta a su madre por un vaso de agua pudiendo levantarse él mismo le falta al respeto. En cambio, ante una necesidad urgente como una enfermedad grave, humo o un peligro, se puede despertar y llamar con claridad, ya que proteger la vida tiene prioridad sobre proteger el sueño en cualquier circunstancia."
+        },
+        {
+          "t": "q",
+          "x": "pues tu Sustentador ha ordenado que no adoréis a nada excepto a Él.Y haced el bien a [vuestros] padres. Si a uno de ellos, o a ambos, les llega la vejez estando contigo, jamás les digas “¡Uf!” ni les riñas, sino háblales [siempre] con respeto,",
+          "ref": "Corán 17:23"
+        },
+        {
+          "t": "h2",
+          "x": "Posponer lo que no urge hasta después del despertar"
+        },
+        {
+          "t": "p",
+          "x": "Cuando los pequeños respetan el descanso de los mayores aprenden que la casa no pertenece a una sola voz y que cada cuerpo tiene derecho a la quietud. El niño no grita exigiendo salir ni golpea la puerta una y otra vez para jugar con su padre dormido, sino que espera o se ocupa con otros familiares. Al crecer, aprende a proteger el descanso de su esposa y de sus hijos como protegió el de sus padres. El descanso respetado en casa crea cuerpos activos y corazones tranquilos, ordena la noche y el día sin caos, y quien duerme descansado se levanta a su trabajo, su oración y su estudio con rostro alegre y una energía más amable para su familia."
+        },
+        {
+          "t": "q",
+          "x": "y hemos hecho de vuestro sueño [símbolo de la] muerte",
+          "ref": "Corán 78:9"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "احترام وقت راحة أهل البيت يعني خفض الصوت قرب غرف النائمين وتأجيل الحاجات غير العاجلة وعدم إيقاظ أحد لأمر تافه، فإذا عرفنا مواعيد راحة كل فرد وحفظناها صنعت الأسرة أياما هادئة وأجسادا نشيطة وقلوبا قادرة على العمل والدراسة والصلاة براحة ونشاط."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Respetar el tiempo de descanso de la familia significa bajar la voz cerca de las habitaciones de quienes duermen, posponer lo que no urge y no despertar a nadie por algo trivial. Cuando conocemos y protegemos los horarios de descanso de cada persona, la familia crea días tranquilos, cuerpos activos y corazones capaces de trabajar, estudiar y rezar con sosiego y energía."
+        }
+      ]
+    }
+  }
+}

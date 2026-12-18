@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0004",
+  "windowId": "morals",
+  "number": 4,
+  "status": "published",
+  "titles": {
+    "ar": "العناية بنظافة اللباس في البيت",
+    "es": "Cuidar la limpieza de la ropa en casa"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "اللباس أول ما يراه الناس منا في البيت وخارجه، فإذا كان نظيفا مهذبا أحس أهل البيت بالراحة وظهر احترامنا لأنفسنا وللضيوف، أما الملابس الوسخة المبعثرة فتملأ المكان برائحة كريهة وتزعج من يجلس قريبا، والعناية باللباس داخل البيت تعويد للصغار على النظافة قبل الخروج إلى المدرسة والعمل والسوق."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La ropa es lo primero que la gente ve de nosotros dentro y fuera de casa; si está limpia y bien cuidada, la familia se siente cómoda y mostramos respeto por nosotros mismos y por las visitas. En cambio, la ropa sucia y desordenada llena el lugar de mal olor y molesta a quien se sienta cerca, y cuidar la ropa dentro de casa acostumbra a los niños a la limpieza antes de salir a la escuela, al trabajo o al mercado."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يبدأ الاعتناء باللباس من خلعه وتعليقه في مكانه بدل رميه على الكرسي أو الأرض، ومن وضع الملابس المتسخة في سلة الغسيل لا في زوايا الغرفة، فهذه العادة البسيطة تحفظ رائحة البيت طيبة وتسهل الغسل حين يأتي وقته، ويتعلم الصغير أن يضع قميصه وجوربه وحذاءه في أماكنها لأن النظافة ليست للمظهر أمام الناس فقط، بل هي أدب في الخلوة والاجتماع، ومن اعتاد أن يهتم بملابسه في بيته ظهر ذلك الاهتمام عليه حين يخرج مرتبا نظيفا يحترم نفسه ويحترم من يلقاه."
+        },
+        {
+          "t": "q",
+          "x": "وَثِيَابَكَ فَطَهِّرْ",
+          "ref": "المدثر: 4"
+        },
+        {
+          "t": "h2",
+          "x": "تعليق اللباس في مكانه بدل رميه على الأرض"
+        },
+        {
+          "t": "p",
+          "x": "لا تقتصر نظافة اللباس على الغسل وحده، بل تشمل تهويته ونفض الغبار عنه وترتيبه في الخزانة وإصلاح ما تمزق منه قليلا، فالقميص النظيف إذا ترك مكوما في ركن صار مجعدا رغم نظافته، والثوب المرتب إذا علق في مكانه بقي جميلا جاهزا للبس، ويتولى كل فرد ترتيب ملابسه بحسب عمره، فيجمع الصغير جواربه ويرتبها، والكبير يغسل ويكوي ويصلح، ولا يليق أن نترك الغسيل يتكدس أياما طويلة حتى يسد المكان، لأن التأجيل يزيد العمل ويجعل الرائحة أسوأ ويعلم الصغار الإهمال الذي يفسد مظهرهم في المدرسة."
+        },
+        {
+          "t": "q",
+          "x": "۞ يَٰبَنِىٓ ءَادَمَ خُذُوا۟ زِينَتَكُمْ عِندَ كُلِّ مَسْجِدٍۢ وَكُلُوا۟ وَٱشْرَبُوا۟ وَلَا تُسْرِفُوٓا۟ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ",
+          "ref": "الأعراف: 31"
+        },
+        {
+          "t": "h2",
+          "x": "اللباس النظيف يحتاج إلى تهوية وترتيب وخزانة منظمة"
+        },
+        {
+          "t": "p",
+          "x": "قد لا يملك بعض الأهل ثيابا كثيرة فاخرة، ولا حرج في ذلك، فالنظافة والترتيب أجمل من الغالي الوسخ، ويكفي أن يكون اللباس مغسولا مرتبا لا يزعج من حولنا برائحته، ومن لبس ثوبا قديما نظيفا كان أكرم من صاحب ثوب جديد متسخ ممزق، وينبغي أن نعلم أبناءنا أن قيمة الإنسان ليست في نوع قماشه بل في نظافته وأدبه وكلامه، فإذا لبسنا في البيت لباسا طيبا استحيينا أن نخرج بغيره، وصارت النظافة عادة ثابتة لا مظهرا عابرا أمام الضيوف والجيران في المناسبات القريبة والبعيدة."
+        },
+        {
+          "t": "q",
+          "x": "لَا تَقُمْ فِيهِ أَبَدًۭا ۚ لَّمَسْجِدٌ أُسِّسَ عَلَى ٱلتَّقْوَىٰ مِنْ أَوَّلِ يَوْمٍ أَحَقُّ أَن تَقُومَ فِيهِ ۚ فِيهِ رِجَالٌۭ يُحِبُّونَ أَن يَتَطَهَّرُوا۟ ۚ وَٱللَّهُ يُحِبُّ ٱلْمُطَّهِّرِينَ",
+          "ref": "التوبة: 108"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El cuidado de la ropa empieza al quitársela y colgarla en su sitio en lugar de tirarla sobre una silla o sobre el suelo, y al poner la ropa sucia en el cesto de la colada y no en los rincones de la habitación. Este hábito sencillo mantiene buen olor en la casa y facilita el lavado cuando llega su momento. El niño aprende a guardar su camisa, sus calcetines y sus zapatos en su lugar, porque la limpieza no es solo apariencia ante la gente, sino una buena conducta en privado y en público, y quien se acostumbra a cuidar su ropa en casa se muestra al salir limpio y ordenado, respetándose a sí mismo y a quienes encuentra."
+        },
+        {
+          "t": "q",
+          "x": "¡Y purifícate interiormente!",
+          "ref": "Corán 74:4"
+        },
+        {
+          "t": "h2",
+          "x": "Colgar la ropa en su sitio en lugar de tirarla al suelo"
+        },
+        {
+          "t": "p",
+          "x": "La limpieza de la ropa no consiste solo en lavarla: incluye ventilarla, sacudirle el polvo, ordenarla en el armario y remendar lo que se haya roto ligeramente. Una camisa limpia, si se deja amontonada en un rincón, se arruga aunque esté limpia, y una prenda ordenada, si se cuelga en su sitio, permanece bonita y lista para usar. Cada persona ordena su ropa según su edad: el niño recoge y ordena sus calcetines, y el mayor lava, plancha y remienda. No conviene dejar la colada amontonada muchos días hasta ocupar el lugar, porque el aplazamiento aumenta el trabajo, empeora el olor y enseña a los pequeños el descuido que arruina su aspecto en la escuela."
+        },
+        {
+          "t": "q",
+          "x": "¡OH HIJOS de Adán! ¡Embelleced vuestro aspecto para cualquier acto de adoración, y comed y bebed [con libertad], pero no derrochéis: en verdad, Él no ama a los derrochadores!",
+          "ref": "Corán 7:31"
+        },
+        {
+          "t": "h2",
+          "x": "La ropa limpia necesita aire, orden y un armario cuidado"
+        },
+        {
+          "t": "p",
+          "x": "Puede ocurrir que algunas familias no tengan ropa abundante ni lujosa, y eso no es ninguna vergüenza, porque la limpieza y el orden son más hermosos que lo caro y sucio. Basta con que la ropa esté lavada y ordenada y no moleste a quienes nos rodean con su olor. Quien viste una prenda antigua pero limpia es más digno que quien lleva una prenda nueva, sucia y rota. Debemos enseñar a nuestros hijos que el valor de una persona no está en el tipo de tela que lleva, sino en su limpieza, su conducta y sus palabras, de modo que si en casa vestimos con ropa cuidada, nos dé reparo salir de otra manera y la limpieza se convierta en un hábito constante y no en una apariencia pasajera ante visitas y vecinos en las ocasiones cercanas y lejanas."
+        },
+        {
+          "t": "q",
+          "x": "¡No entres jamás en ese lugar!Sólo una casa de adoración fundada, desde el primer día, sobre la consciencia de Dios merece que entres en ella--[una casa de adoración] en la que hay hombres que desean crecer en pureza: pues Dios ama a quienes se purifican.",
+          "ref": "Corán 9:108"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "اللباس النظيف المرتب يجعل البيت طيب الرائحة ويظهر احترام الإنسان لنفسه وللضيوف، فمن علق ثوبه في مكانه ووضع المتسخ في سلة الغسيل واعتنى بخزانته كان نظيفا في الخلوة والعلن، ولا قيمة لثوب غال وسخ مع ثوب قديم نظيف مرتب."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La ropa limpia y ordenada hace que la casa huela bien y muestra el respeto de la persona por sí misma y por las visitas: quien cuelga su ropa en su sitio, pone la sucia en el cesto de la colada y cuida su armario está limpio en privado y en público, y una prenda cara y sucia no vale más que una antigua, limpia y ordenada."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0031",
+  "windowId": "morals",
+  "number": 31,
+  "status": "published",
+  "titles": {
+    "ar": "آداب المساومة في السوق بلا إحراج",
+    "es": "La negociación en el mercado sin avergonzar"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "المساومة في السوق عادة قديمة لا حرج فيها إذا جرت بصدق ولطف، لكنها تتحول إلى إحراج مذموم حين يرفع المشتري صوته ليستهزئ بالبائع أو يفضح حاجته أمام الناس، أو يلح في طلب السعر الرخيص بعد أن أعلن البائع حدّه، فيخرج الطرفان من المعاملة غاضبين وقد فسدت المودة بينهما رغم أن البيع في أصله مباح بالتراضي."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Negociar en el mercado es costumbre antigua sin reproche cuando se hace con sinceridad y amabilidad, pero se vuelve vergüenza cuando el comprador alza la voz para burlarse del vendedor o insiste en el precio barato tras oír su límite, y ambos salen enfadados y con la cordialidad dañada."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "من حق المشتري أن يسأل عن الثمن بهدوء وأن يعرض مقدارًا أقل إذا كان السعر فوق طاقته، ومن حق البائع أن يرفض أو يثبت على قوله دون أن يشعر بالإهانة أمام الزبائن. فالمساومة النبيلة تعني أن يفاوض الإنسان على السلعة لا على كرامة صاحبها، وأن يذكر سبب طلبه بصدق مثل ضيق اليد أو علمه ببديل أرخص في مكان آخر. أما الكذب بادعاء العجز وهو قادر، أو المبالغة في تصغير قيمة البضاعة لخفض ثمنها، فإنه يفسد التراضي ويحول التجارة إلى خداع لا يليق بالمؤمن."
+        },
+        {
+          "t": "q",
+          "x": "وَيْلٌۭ لِّلْمُطَفِّفِينَ",
+          "ref": "المطففين: 1"
+        },
+        {
+          "t": "h2",
+          "x": "المساومة حق بلا إهانة"
+        },
+        {
+          "t": "p",
+          "x": "وتجري المفاوضة بين الطرفين في همس مقبول دون أن يجهر أحدهما بعيب الآخر أمام الزحام، فلا يوصف البائع بالطمع أمام الناس، ولا يوصف المشتري بالبخل أمام جيرانه، بل تذكر الأرقام في هدوء وتعرض الحجج في أدب. فإذا قبل البائع العرض تم البيع برضا الطرفين وانصرف كل منهما راضيًا، وإذا رفض بقيت الحرمة محفوظة وبقي الباب مفتوحًا لمعاملة أخرى في يوم آخر بلا خجل ولا قطيعة بينهما."
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَأْكُلُوٓا۟ أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ وَتُدْلُوا۟ بِهَآ إِلَى ٱلْحُكَّامِ لِتَأْكُلُوا۟ فَرِيقًۭا مِّنْ أَمْوَٰلِ ٱلنَّاسِ بِٱلْإِثْمِ وَأَنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 188"
+        },
+        {
+          "t": "h2",
+          "x": "متى تتوقف المفاوضة"
+        },
+        {
+          "t": "p",
+          "x": "ومن تمام المروءة أن يقبل المشتري جواب الرفض بوجه منبسط فلا يلح بالطلب ولا يهدد بالانصراف علنًا ليحرج البائع أمام زبائنه، ولا يطيل الوقوف عند الكشك ليعطل غيره ممن ينتظر دوره في الشراء. بل يشكر البائع على وقته وشرحه، ويتركه لعمله مكرمًا، فإن عاد إليه من الغد وجد ترحيبًا لا ذكرى مريرة، وهكذا يبقى السوق مكان رزق وسكينة لا ساحة خصومة وتلاوم بين الناس."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَأْكُلُوٓا۟ أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ إِلَّآ أَن تَكُونَ تِجَٰرَةً عَن تَرَاضٍۢ مِّنكُمْ ۚ وَلَا تَقْتُلُوٓا۟ أَنفُسَكُمْ ۚ إِنَّ ٱللَّهَ كَانَ بِكُمْ رَحِيمًۭا",
+          "ref": "النساء: 29"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El comprador puede preguntar en voz baja y ofrecer menos si el precio supera sus posibilidades, y el vendedor puede rechazar o mantenerse en su palabra sin sentirse humillado. Negociar con nobleza es negociar sobre el producto, no sobre la dignidad de su dueño, dando una razón sincera, como la estrechez o una alternativa más barata. Mentir fingiendo incapacidad o empequeñecer la mercancía corrompe el consentimiento y convierte el comercio en engaño."
+        },
+        {
+          "t": "q",
+          "x": "¡AY de los defraudadores:",
+          "ref": "Corán 83:1"
+        },
+        {
+          "t": "h2",
+          "x": "Negociar es un derecho sin humillación"
+        },
+        {
+          "t": "p",
+          "x": "La negociación ocurre entre ambos con discreción, sin proclamar el defecto del otro ante la multitud, sin llamar codicioso al vendedor ni tacaño al comprador ante sus vecinos. Las cifras se dicen con calma y las razones con cortesía. Si el vendedor acepta, la venta se hace con consentimiento y cada uno se marcha satisfecho; si rechaza, el respeto queda intacto y la puerta abierta a otro trato sin vergüenza."
+        },
+        {
+          "t": "q",
+          "x": "NO OS DEVORÉIS la hacienda injustamente unos a otros, ni empleéis artimañas legales tratando de devorar injusta y deliberadamente lo que por derecho pertenece a otros.",
+          "ref": "Corán 2:188"
+        },
+        {
+          "t": "h2",
+          "x": "Cuándo debe detenerse la negociación"
+        },
+        {
+          "t": "p",
+          "x": "La caballerosidad exige aceptar el rechazo con serenidad, sin insistir ni amenazar con marcharse en público para avergonzar al vendedor, y sin ocupar el puesto retrasando a quienes esperan. Se agradece su tiempo y su explicación y se le deja trabajar con dignidad. Así, si el comprador vuelve mañana encuentra acogida y no un recuerdo amargo, y el mercado sigue siendo lugar de sustento y tranquilidad, no de disputa."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! No os arrebatéis los bienes injustamente unos a otros --ni siquiera mediante transacciones basadas en acuerdo mutuo y no os destruyáis unos a otros: pues, ciertamente, Dios es en verdad un dispensador de gracia para vosotros.",
+          "ref": "Corán 4:29"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "المساومة المشروعة تفاوض على السلعة بصدق وهدوء لا على كرامة البائع أمام الناس، فمن طلب بسعر أقل فليذكر سببًا صادقًا وليقبل الرفض بأدب، ومن باع فليثبت على قوله دون غضب، فيتم البيع بالتراضي أو يفترق الطرفان مكرمين، ويبقى السوق مكان أمانة ورزق ومودة بين الجيران والغرباء."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Negociar legítimamente es tratar el precio con sinceridad y calma, no la dignidad del vendedor ante la gente. Quien pide menos da una razón sincera y acepta el rechazo con cortesía; quien vende se mantiene en su palabra sin enfado. Así hay venta consentida o separación digna, y el mercado sigue siendo honestidad y afecto."
+        }
+      ]
+    }
+  }
+}

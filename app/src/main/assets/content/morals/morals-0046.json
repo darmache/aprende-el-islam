@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0046",
+  "windowId": "morals",
+  "number": 46,
+  "status": "published",
+  "titles": {
+    "ar": "مسح البيانات قبل بيع الهاتف",
+    "es": "Borrar los datos antes de vender el móvil"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يحمل الهاتف صور العائلة ورسائل الأصدقاء وأرقام الحسابات وكلمات المرور وذكريات السنوات كلها في جيب صغير، فإذا باعه صاحبه دون أن يمسح ما فيه سلّم حياته الخاصة إلى غريب قد يفتحها أو يبيعها أو يتداولها، مع أن مسح البيانات قبل البيع حفظ للأمانة وصون لستر البائع وأهله من اطلاع لا حق لغيرهم فيه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El móvil guarda fotos familiares, mensajes de amigos, números de cuentas, contraseñas y recuerdos de años en un bolsillo pequeño, y quien lo vende sin borrar su contenido entrega su vida privada a un desconocido que puede abrirla o difundirla, cuando borrar los datos antes de vender protege la confianza y el pudor del vendedor y su familia."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قبل بيع الهاتف ينقل صاحبه صوره وملفاته المهمة إلى جهاز آمن يعرفه، ثم يخرج من حساباته كلها ويسجل الخروج من التطبيقات المصرفية والبريد والمحادثات، ويزيل بطاقة الذاكرة إن وجدت ويسترجع ما كان عليها من نسخ خاصة. فالهاتف اليوم ليس قطعة معدن بلا ذاكرة كما كان الهاتف القديم، بل خزانة أسرار متنقلة لا يجوز تسليم مفاتيحها مع الجهاز لمن يشتريه بثمن بخس."
+        },
+        {
+          "t": "q",
+          "x": "قَالَ يَٰبُنَىَّ لَا تَقْصُصْ رُءْيَاكَ عَلَىٰٓ إِخْوَتِكَ فَيَكِيدُوا۟ لَكَ كَيْدًا ۖ إِنَّ ٱلشَّيْطَٰنَ لِلْإِنسَٰنِ عَدُوٌّۭ مُّبِينٌۭ",
+          "ref": "يوسف: 5"
+        },
+        {
+          "t": "h2",
+          "x": "الهاتف خزانة أسرار متنقلة"
+        },
+        {
+          "t": "p",
+          "x": "وبعد نقل ما يلزم يمسح البائع بيانات الهاتف مسحًا كاملًا ثم يعيده إلى ضبط المصنع، ويتأكد بيده أن الصور والرسائل وجهات الاتصال قد اختفت قبل أن يسلمه للمشتري، فإن بقيت نسخ في خدمة سحابية ربطها بحسابه فليحذفها من الجهاز القديم أيضًا. ولا بأس أن يري المشتري الهاتف يعمل فارغًا أمام عينيه، فهذا الإظهار يطمئن المشتري إلى سلامة الجهاز ويطمئن البائع إلى أن أسراره لم تسافر معه."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ أَسَرَّ ٱلنَّبِىُّ إِلَىٰ بَعْضِ أَزْوَٰجِهِۦ حَدِيثًۭا فَلَمَّا نَبَّأَتْ بِهِۦ وَأَظْهَرَهُ ٱللَّهُ عَلَيْهِ عَرَّفَ بَعْضَهُۥ وَأَعْرَضَ عَنۢ بَعْضٍۢ ۖ فَلَمَّا نَبَّأَهَا بِهِۦ قَالَتْ مَنْ أَنۢبَأَكَ هَٰذَا ۖ قَالَ نَبَّأَنِىَ ٱلْعَلِيمُ ٱلْخَبِيرُ",
+          "ref": "التحريم: 3"
+        },
+        {
+          "t": "h2",
+          "x": "مسح كامل ثم ضبط المصنع"
+        },
+        {
+          "t": "p",
+          "x": "ومن الأمانة أيضًا أن يبين البائع عيوب الهاتف المعروفة كشاشة مشروخة أو بطارية ضعيفة ولا يخفيها بزينة المظهر، فبيع الجهاز بصفته الحقيقية يحفظ ثقة المشتري ولا يعرضه لخداع يجعل البيع كله محل نزاع بعد أيام. فمن باع هاتفه ممسوحًا صادقًا في وصفه خرج منه بثمن حلال وقلب مطمئن، ومن باعه ممتلئًا بالأسرار المخفية باع راحة أهله مع معدن الجهاز في صفقة واحدة خاسرة."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱجْتَنِبُوا۟ كَثِيرًۭا مِّنَ ٱلظَّنِّ إِنَّ بَعْضَ ٱلظَّنِّ إِثْمٌۭ ۖ وَلَا تَجَسَّسُوا۟ وَلَا يَغْتَب بَّعْضُكُم بَعْضًا ۚ أَيُحِبُّ أَحَدُكُمْ أَن يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًۭا فَكَرِهْتُمُوهُ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ تَوَّابٌۭ رَّحِيمٌۭ",
+          "ref": "الحجرات: 12"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Antes de vender el móvil, traslada su dueño las fotos y archivos importantes a un aparato seguro conocido, luego sale de todas sus cuentas, cierra aplicaciones bancarias, correo y conversaciones, retira la tarjeta de memoria si la hay y recupera lo privado que contenía. El móvil de hoy no es una pieza sin memoria como el antiguo, sino una caja móvil de secretos cuyas llaves no se entregan con el aparato a quien lo compra por poco dinero."
+        },
+        {
+          "t": "q",
+          "x": "[Jacob] respondió: “¡Oh hijo mío! No cuentes tu sueño a tus hermanos no sea que [por envidia] tramen una intriga contra ti; ¡en verdad, Satán es enemigo declarado del hombre!",
+          "ref": "Corán 12:5"
+        },
+        {
+          "t": "h2",
+          "x": "El móvil es una caja de secretos"
+        },
+        {
+          "t": "p",
+          "x": "Después de guardar lo necesario, el vendedor borra los datos por completo y restaura el aparato a los valores de fábrica, y comprueba con su mano que fotos, mensajes y contactos han desaparecido antes de entregarlo al comprador. Si quedan copias en una cuenta en la nube vinculada a él, las elimina también del aparato viejo, y no hay inconveniente en mostrar el móvil funcionando y vacío ante los ojos del comprador, porque así se tranquiliza al vendedor sobre sus secretos y al comprador sobre el aparato."
+        },
+        {
+          "t": "q",
+          "x": "Y, he ahí, que el Profeta confió un secreto a una de sus esposas; y cuando ella lo divulgó, y Dios le hubo informado de ello, él lo dio a conocer [a otros] en parte y omitió parte. Y tan pronto como se lo hizo saber a ella, ésta preguntó: “¿Quién te lo ha dicho?” –[a lo cual] respondió él: “Me lo ha dicho el Omnisciente, el Consciente de todo.”",
+          "ref": "Corán 66:3"
+        },
+        {
+          "t": "h2",
+          "x": "Borrado completo y restablecimiento"
+        },
+        {
+          "t": "p",
+          "x": "Entre la honestidad también está mostrar los defectos conocidos del móvil, como una pantalla rota o una batería débil, sin ocultarlos con adornos de apariencia, porque venderlo tal como es protege la confianza del comprador y evita disputas días después. Quien vende su móvil borrado y descrito con sinceridad sale con un precio lícito y el corazón tranquilo, y quien lo vende lleno de secretos ocultos vende la tranquilidad de su familia junto con el metal del aparato en un solo trato perdedor."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Evitad la mayoría de las conjeturas [sobre otra gente] –pues, ciertamente, una parte de [esas] conjeturas es [en sí] pecado; y no os espiéis unos a otros, ni murmuréis unos de otros. ¿Le gustaría a alguno de vosotros comer la carne de su hermano muerto? ¡Os resultaría repugnante!Y sed conscientes de Dios. ¡Realmente, Dios acepta el arrepentimiento y es dispensador de gracia!",
+          "ref": "Corán 49:12"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "مسح البيانات قبل بيع الهاتف أن تنقل ما يلزم إلى مكان آمن وتخرج من حساباتك كلها وتزيل الذاكرة ثم تمسح الجهاز مسحًا كاملًا وتعيده لضبط المصنع وتتأكد من خلوه، وأن تصف عيوبه بصدق دون زينة خادعة، فتدخل بثمن حلال وقلب مطمئن دون أن تسافر أسرار أهلك مع معدن الجهاز إلى غريب لا حق له."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Borrar los datos antes de vender el móvil es guardar lo necesario en un lugar seguro, salir de tus cuentas, retirar la memoria y restablecer el aparato comprobando que está vacío. Describe sus defectos con sinceridad, y obtendrás un precio lícito con el corazón tranquilo, sin entregar tus secretos a un desconocido."
+        }
+      ]
+    }
+  }
+}

@@ -1,6 +1,1087 @@
 {
   "schemaVersion": 1,
   "windowId": "morals",
-  "count": 0,
-  "lessons": []
+  "count": 120,
+  "lessons": [
+    {
+      "id": "morals-0001",
+      "number": 1,
+      "status": "published",
+      "titles": {
+        "ar": "أخلاقنا في ترتيب البيت ونظافته",
+        "es": "Nuestra conducta al ordenar y limpiar la casa"
+      }
+    },
+    {
+      "id": "morals-0002",
+      "number": 2,
+      "status": "published",
+      "titles": {
+        "ar": "الاستئذان داخل البيت لأهل البيت",
+        "es": "Pedir permiso en casa a la propia familia"
+      }
+    },
+    {
+      "id": "morals-0003",
+      "number": 3,
+      "status": "published",
+      "titles": {
+        "ar": "خدمة أهل البيت في الأعمال المنزلية",
+        "es": "Ayudar en las tareas de la casa"
+      }
+    },
+    {
+      "id": "morals-0004",
+      "number": 4,
+      "status": "published",
+      "titles": {
+        "ar": "العناية بنظافة اللباس في البيت",
+        "es": "Cuidar la limpieza de la ropa en casa"
+      }
+    },
+    {
+      "id": "morals-0005",
+      "number": 5,
+      "status": "published",
+      "titles": {
+        "ar": "ضبط نبرة الصوت في البيت",
+        "es": "Modular el tono de voz en casa"
+      }
+    },
+    {
+      "id": "morals-0006",
+      "number": 6,
+      "status": "published",
+      "titles": {
+        "ar": "احترام وقت راحة أهل البيت",
+        "es": "Respetar el descanso de la familia"
+      }
+    },
+    {
+      "id": "morals-0007",
+      "number": 7,
+      "status": "published",
+      "titles": {
+        "ar": "خدمة الوالدين في أعمال البيت اليومية",
+        "es": "Servir a los padres en las tareas diarias"
+      }
+    },
+    {
+      "id": "morals-0008",
+      "number": 8,
+      "status": "published",
+      "titles": {
+        "ar": "تعليم الأبناء ترتيب أماكنهم",
+        "es": "Enseñar a los hijos a ordenar sus espacios"
+      }
+    },
+    {
+      "id": "morals-0009",
+      "number": 9,
+      "status": "published",
+      "titles": {
+        "ar": "ترشيد الماء والكهرباء في البيت",
+        "es": "Ahorrar agua y luz en casa"
+      }
+    },
+    {
+      "id": "morals-0010",
+      "number": 10,
+      "status": "published",
+      "titles": {
+        "ar": "استقبال العائدين إلى البيت ببشاشة",
+        "es": "Recibir a quienes vuelven a casa con alegría"
+      }
+    },
+    {
+      "id": "morals-0011",
+      "number": 11,
+      "status": "published",
+      "titles": {
+        "ar": "أخلاق السائق مع المشاة",
+        "es": "La conducta del conductor con los peatones"
+      }
+    },
+    {
+      "id": "morals-0012",
+      "number": 12,
+      "status": "published",
+      "titles": {
+        "ar": "إعطاء الطريق حقه وإماطة الأذى عنه",
+        "es": "Dar al camino su derecho y quitar el daño"
+      }
+    },
+    {
+      "id": "morals-0013",
+      "number": 13,
+      "status": "published",
+      "titles": {
+        "ar": "مساعدة العابرين وكبار السن في الطريق",
+        "es": "Ayudar a cruzar la calle a mayores"
+      }
+    },
+    {
+      "id": "morals-0014",
+      "number": 14,
+      "status": "published",
+      "titles": {
+        "ar": "عدم إزعاج السكان بضجيج السيارة",
+        "es": "No molestar al vecindario con el ruido del coche"
+      }
+    },
+    {
+      "id": "morals-0015",
+      "number": 15,
+      "status": "published",
+      "titles": {
+        "ar": "احترام الدور في الطابور",
+        "es": "Respetar el turno en la fila"
+      }
+    },
+    {
+      "id": "morals-0016",
+      "number": 16,
+      "status": "published",
+      "titles": {
+        "ar": "إيثار المقعد لكبير السن في الحافلة",
+        "es": "Ceder el asiento al mayor en el autobús"
+      }
+    },
+    {
+      "id": "morals-0017",
+      "number": 17,
+      "status": "published",
+      "titles": {
+        "ar": "آداب ركوب الدراجة في الطريق",
+        "es": "Los modales al montar en bicicleta"
+      }
+    },
+    {
+      "id": "morals-0018",
+      "number": 18,
+      "status": "published",
+      "titles": {
+        "ar": "مساعدة صاحب سيارة معطلة",
+        "es": "Ayudar a quien tiene el coche averiado"
+      }
+    },
+    {
+      "id": "morals-0019",
+      "number": 19,
+      "status": "published",
+      "titles": {
+        "ar": "عدم رمي النفايات من نافذة السيارة",
+        "es": "No tirar basura desde la ventanilla"
+      }
+    },
+    {
+      "id": "morals-0020",
+      "number": 20,
+      "status": "published",
+      "titles": {
+        "ar": "التبسم للغرباء في الأماكن العامة",
+        "es": "Sonreír a los desconocidos en lugares públicos"
+      }
+    },
+    {
+      "id": "morals-0021",
+      "number": 21,
+      "status": "published",
+      "titles": {
+        "ar": "أخلاق الطالب مع معلمه",
+        "es": "La conducta del estudiante con su maestro"
+      }
+    },
+    {
+      "id": "morals-0022",
+      "number": 22,
+      "status": "published",
+      "titles": {
+        "ar": "أداء الواجبات المدرسية في وقتها",
+        "es": "Entregar las tareas a su tiempo"
+      }
+    },
+    {
+      "id": "morals-0023",
+      "number": 23,
+      "status": "published",
+      "titles": {
+        "ar": "ترك الغش في الامتحانات",
+        "es": "Dejar el engaño en los exámenes"
+      }
+    },
+    {
+      "id": "morals-0024",
+      "number": 24,
+      "status": "published",
+      "titles": {
+        "ar": "احترام مواعيد العمل وعدم التأخر",
+        "es": "Respetar los horarios de trabajo"
+      }
+    },
+    {
+      "id": "morals-0025",
+      "number": 25,
+      "status": "published",
+      "titles": {
+        "ar": "أدب الاجتماعات والمكالمات المهنية",
+        "es": "Los modales en reuniones y llamadas laborales"
+      }
+    },
+    {
+      "id": "morals-0026",
+      "number": 26,
+      "status": "published",
+      "titles": {
+        "ar": "حفظ أسرار جهة العمل",
+        "es": "Guardar los secretos del lugar de trabajo"
+      }
+    },
+    {
+      "id": "morals-0027",
+      "number": 27,
+      "status": "published",
+      "titles": {
+        "ar": "الرد السريع على رسائل العمل",
+        "es": "Responder pronto a los mensajes de trabajo"
+      }
+    },
+    {
+      "id": "morals-0028",
+      "number": 28,
+      "status": "published",
+      "titles": {
+        "ar": "مساعدة الزميل الجديد في الاندماج",
+        "es": "Ayudar al nuevo compañero a integrarse"
+      }
+    },
+    {
+      "id": "morals-0029",
+      "number": 29,
+      "status": "published",
+      "titles": {
+        "ar": "الاعتذار عند الخطأ المهني",
+        "es": "Disculparse ante un error laboral"
+      }
+    },
+    {
+      "id": "morals-0030",
+      "number": 30,
+      "status": "published",
+      "titles": {
+        "ar": "التوازن بين العمل والراحة",
+        "es": "El equilibrio entre el trabajo y el descanso"
+      }
+    },
+    {
+      "id": "morals-0031",
+      "number": 31,
+      "status": "published",
+      "titles": {
+        "ar": "آداب المساومة في السوق بلا إحراج",
+        "es": "La negociación en el mercado sin avergonzar"
+      }
+    },
+    {
+      "id": "morals-0032",
+      "number": 32,
+      "status": "published",
+      "titles": {
+        "ar": "إرجاع السلعة المعيبة بلا مماطلة",
+        "es": "Devolver el producto defectuoso sin demora"
+      }
+    },
+    {
+      "id": "morals-0033",
+      "number": 33,
+      "status": "published",
+      "titles": {
+        "ar": "احترام البائع الصغير وعدم التقليل منه",
+        "es": "Respetar al vendedor pequeño"
+      }
+    },
+    {
+      "id": "morals-0034",
+      "number": 34,
+      "status": "published",
+      "titles": {
+        "ar": "خفض الصوت وترك الصراخ في السوق",
+        "es": "Bajar la voz y no gritar en el mercado"
+      }
+    },
+    {
+      "id": "morals-0035",
+      "number": 35,
+      "status": "published",
+      "titles": {
+        "ar": "ترك مكان البائع نظيفًا بعد الشراء",
+        "es": "Dejar limpio el puesto del vendedor"
+      }
+    },
+    {
+      "id": "morals-0036",
+      "number": 36,
+      "status": "published",
+      "titles": {
+        "ar": "احترام عامل التوصيل وشكره",
+        "es": "Respetar y agradecer al repartidor"
+      }
+    },
+    {
+      "id": "morals-0037",
+      "number": 37,
+      "status": "published",
+      "titles": {
+        "ar": "عدم تأخير أجرة الحرفي والعامل",
+        "es": "No retrasar el pago al artesano y al trabajador"
+      }
+    },
+    {
+      "id": "morals-0038",
+      "number": 38,
+      "status": "published",
+      "titles": {
+        "ar": "الوفاء بموعد التسليم في الشراء",
+        "es": "Cumplir la fecha de entrega en la compra"
+      }
+    },
+    {
+      "id": "morals-0039",
+      "number": 39,
+      "status": "published",
+      "titles": {
+        "ar": "احترام قوائم الانتظار في المتاجر",
+        "es": "Respetar las colas en las tiendas"
+      }
+    },
+    {
+      "id": "morals-0040",
+      "number": 40,
+      "status": "published",
+      "titles": {
+        "ar": "شكر البائع والتبسم عند الشراء",
+        "es": "Agradecer al vendedor y sonreír al comprar"
+      }
+    },
+    {
+      "id": "morals-0041",
+      "number": 41,
+      "status": "published",
+      "titles": {
+        "ar": "آداب كتابة التعليقات على الإنترنت",
+        "es": "La etiqueta al escribir comentarios en internet"
+      }
+    },
+    {
+      "id": "morals-0042",
+      "number": 42,
+      "status": "published",
+      "titles": {
+        "ar": "عدم نشر الشائعات قبل التأكد",
+        "es": "No difundir rumores sin verificar"
+      }
+    },
+    {
+      "id": "morals-0043",
+      "number": 43,
+      "status": "published",
+      "titles": {
+        "ar": "احترام وقت الناس في الرسائل الصوتية الطويلة",
+        "es": "Respetar el tiempo ajeno con audios largos"
+      }
+    },
+    {
+      "id": "morals-0044",
+      "number": 44,
+      "status": "published",
+      "titles": {
+        "ar": "عدم إرسال الرسائل المزعجة في الليل",
+        "es": "No enviar mensajes molestos de noche"
+      }
+    },
+    {
+      "id": "morals-0045",
+      "number": 45,
+      "status": "published",
+      "titles": {
+        "ar": "الرد على الرسائل في وقت مناسب",
+        "es": "Responder a los mensajes a su tiempo"
+      }
+    },
+    {
+      "id": "morals-0046",
+      "number": 46,
+      "status": "published",
+      "titles": {
+        "ar": "مسح البيانات قبل بيع الهاتف",
+        "es": "Borrar los datos antes de vender el móvil"
+      }
+    },
+    {
+      "id": "morals-0047",
+      "number": 47,
+      "status": "published",
+      "titles": {
+        "ar": "عدم تصوير الناس دون إذن",
+        "es": "No fotografiar a las personas sin permiso"
+      }
+    },
+    {
+      "id": "morals-0048",
+      "number": 48,
+      "status": "published",
+      "titles": {
+        "ar": "حفظ محادثات العملاء والمراجعين",
+        "es": "Guardar las conversaciones con clientes"
+      }
+    },
+    {
+      "id": "morals-0049",
+      "number": 49,
+      "status": "published",
+      "titles": {
+        "ar": "الاعتذار عن الرد المتأخر بأدب",
+        "es": "Disculparse por responder tarde con cortesía"
+      }
+    },
+    {
+      "id": "morals-0050",
+      "number": 50,
+      "status": "published",
+      "titles": {
+        "ar": "ترك المجموعات الرقمية المؤذية",
+        "es": "Abandonar los grupos digitales dañinos"
+      }
+    },
+    {
+      "id": "morals-0051",
+      "number": 51,
+      "status": "published",
+      "titles": {
+        "ar": "مشاركة الجار في المناسبات والأعياد",
+        "es": "Compartir con el vecino en fiestas y ocasiones"
+      }
+    },
+    {
+      "id": "morals-0052",
+      "number": 52,
+      "status": "published",
+      "titles": {
+        "ar": "خفض التلفاز لئلا يزعج الجيران",
+        "es": "Bajar la televisión para no molestar a los vecinos"
+      }
+    },
+    {
+      "id": "morals-0053",
+      "number": 53,
+      "status": "published",
+      "titles": {
+        "ar": "مساعدة الجار عند السفر: سقي النباتات والبريد",
+        "es": "Ayudar al vecino cuando viaja: plantas y correo"
+      }
+    },
+    {
+      "id": "morals-0054",
+      "number": 54,
+      "status": "published",
+      "titles": {
+        "ar": "احترام مواقف السيارات في الحي",
+        "es": "Respetar los estacionamientos del barrio"
+      }
+    },
+    {
+      "id": "morals-0055",
+      "number": 55,
+      "status": "published",
+      "titles": {
+        "ar": "المشاركة في نظافة الحي والحي",
+        "es": "Participar en la limpieza del barrio"
+      }
+    },
+    {
+      "id": "morals-0056",
+      "number": 56,
+      "status": "published",
+      "titles": {
+        "ar": "الترحيب بالجار الجديد في الحي",
+        "es": "Dar la bienvenida al nuevo vecino"
+      }
+    },
+    {
+      "id": "morals-0057",
+      "number": 57,
+      "status": "published",
+      "titles": {
+        "ar": "تبادل الأطباق والهدايا بين الجيران",
+        "es": "Intercambiar platos y regalos entre vecinos"
+      }
+    },
+    {
+      "id": "morals-0058",
+      "number": 58,
+      "status": "published",
+      "titles": {
+        "ar": "الصبر على إزعاج أطفال الجيران",
+        "es": "Paciencia ante las travesuras de los niños vecinos"
+      }
+    },
+    {
+      "id": "morals-0059",
+      "number": 59,
+      "status": "published",
+      "titles": {
+        "ar": "مواساة الجار عند المصيبة والمرض",
+        "es": "Consolar al vecino en la desgracia y la enfermedad"
+      }
+    },
+    {
+      "id": "morals-0060",
+      "number": 60,
+      "status": "published",
+      "titles": {
+        "ar": "التوسط بحكمة لحل خلاف بين جيران",
+        "es": "Mediar con sabiduría entre vecinos en disputa"
+      }
+    },
+    {
+      "id": "morals-0061",
+      "number": 61,
+      "status": "published",
+      "titles": {
+        "ar": "إفساح المجلس لكبير السن",
+        "es": "Ceder el asiento al mayor"
+      }
+    },
+    {
+      "id": "morals-0062",
+      "number": 62,
+      "status": "published",
+      "titles": {
+        "ar": "مساعدة كبير السن في حمل الأغراض",
+        "es": "Ayudar al mayor con las bolsas"
+      }
+    },
+    {
+      "id": "morals-0063",
+      "number": 63,
+      "status": "published",
+      "titles": {
+        "ar": "مرافقة كبير السن في المستشفى",
+        "es": "Acompañar al mayor en el hospital"
+      }
+    },
+    {
+      "id": "morals-0064",
+      "number": 64,
+      "status": "published",
+      "titles": {
+        "ar": "الإنصات بصبر لذكريات كبار السن",
+        "es": "Escuchar con paciencia los recuerdos de los mayores"
+      }
+    },
+    {
+      "id": "morals-0065",
+      "number": 65,
+      "status": "published",
+      "titles": {
+        "ar": "خدمة كبار السن من غير الأقارب في بيوتهم",
+        "es": "Servir a mayores no familiares en sus casas"
+      }
+    },
+    {
+      "id": "morals-0066",
+      "number": 66,
+      "status": "published",
+      "titles": {
+        "ar": "مساعدة ذوي الإعاقة في الأماكن العامة",
+        "es": "Ayudar a personas con discapacidad en público"
+      }
+    },
+    {
+      "id": "morals-0067",
+      "number": 67,
+      "status": "published",
+      "titles": {
+        "ar": "إعطاء الأولوية لأصحاب الاحتياجات الخاصة في الطابور",
+        "es": "Dar prioridad a quienes tienen necesidades especiales"
+      }
+    },
+    {
+      "id": "morals-0068",
+      "number": 68,
+      "status": "published",
+      "titles": {
+        "ar": "احترام بطء خطوات المسن عند المشي",
+        "es": "Respetar el paso lento del anciano al caminar"
+      }
+    },
+    {
+      "id": "morals-0069",
+      "number": 69,
+      "status": "published",
+      "titles": {
+        "ar": "زيارة مريض الحي والاطمئنان عليه",
+        "es": "Visitar al enfermo del barrio y preguntar por él"
+      }
+    },
+    {
+      "id": "morals-0070",
+      "number": 70,
+      "status": "published",
+      "titles": {
+        "ar": "الدعاء لكبار السن بظهر الغيب",
+        "es": "Suplicar por los mayores en su ausencia"
+      }
+    },
+    {
+      "id": "morals-0071",
+      "number": 71,
+      "status": "published",
+      "titles": {
+        "ar": "أخلاق المسافر مع رفاق السفر",
+        "es": "La conducta del viajero con sus compañeros"
+      }
+    },
+    {
+      "id": "morals-0072",
+      "number": 72,
+      "status": "published",
+      "titles": {
+        "ar": "تقاسم المؤونة والشراب مع الرفقاء",
+        "es": "Compartir la comida y la bebida con los compañeros"
+      }
+    },
+    {
+      "id": "morals-0073",
+      "number": 73,
+      "status": "published",
+      "titles": {
+        "ar": "احترام قوانين البلد المضيف وعاداته",
+        "es": "Respetar las leyes y costumbres del país anfitrión"
+      }
+    },
+    {
+      "id": "morals-0074",
+      "number": 74,
+      "status": "published",
+      "titles": {
+        "ar": "الحفاظ على نظافة الأماكن السياحية",
+        "es": "Mantener limpios los lugares turísticos"
+      }
+    },
+    {
+      "id": "morals-0075",
+      "number": 75,
+      "status": "published",
+      "titles": {
+        "ar": "عدم إزعاج ركاب الطائرة والقطار",
+        "es": "No molestar a los pasajeros del avión y el tren"
+      }
+    },
+    {
+      "id": "morals-0076",
+      "number": 76,
+      "status": "published",
+      "titles": {
+        "ar": "مساعدة التائه على الطريق",
+        "es": "Ayudar al viajero perdido en el camino"
+      }
+    },
+    {
+      "id": "morals-0077",
+      "number": 77,
+      "status": "published",
+      "titles": {
+        "ar": "احترام عادات أهل البلد المضيف في اللباس",
+        "es": "Respetar las costumbres de vestimenta del país anfitrión"
+      }
+    },
+    {
+      "id": "morals-0078",
+      "number": 78,
+      "status": "published",
+      "titles": {
+        "ar": "الوفاء بالديون والوعود أثناء السفر",
+        "es": "Cumplir deudas y promesas durante el viaje"
+      }
+    },
+    {
+      "id": "morals-0079",
+      "number": 79,
+      "status": "published",
+      "titles": {
+        "ar": "التواصل مع الأهل أثناء السفر للاطمئنان",
+        "es": "Comunicarse con la familia viajando para tranquilizarla"
+      }
+    },
+    {
+      "id": "morals-0080",
+      "number": 80,
+      "status": "published",
+      "titles": {
+        "ar": "العودة بالهدايا للأهل والجيران من السفر",
+        "es": "Volver con regalos para familia y vecinos"
+      }
+    },
+    {
+      "id": "morals-0081",
+      "number": 81,
+      "status": "published",
+      "titles": {
+        "ar": "الروح الرياضية عند الهزيمة في اللعب",
+        "es": "El espíritu deportivo ante la derrota en el juego"
+      }
+    },
+    {
+      "id": "morals-0082",
+      "number": 82,
+      "status": "published",
+      "titles": {
+        "ar": "عدم السخرية من الفريق الخاسر",
+        "es": "No burlarse del equipo perdedor"
+      }
+    },
+    {
+      "id": "morals-0083",
+      "number": 83,
+      "status": "published",
+      "titles": {
+        "ar": "احترام حكم المباراة وقراراته",
+        "es": "Respetar al árbitro y sus decisiones"
+      }
+    },
+    {
+      "id": "morals-0084",
+      "number": 84,
+      "status": "published",
+      "titles": {
+        "ar": "الاعتدال في تشجيع الفرق الرياضية",
+        "es": "Moderación al animar a los equipos"
+      }
+    },
+    {
+      "id": "morals-0085",
+      "number": 85,
+      "status": "published",
+      "titles": {
+        "ar": "ترك الشغب والمشاجرة في الملاعب",
+        "es": "Dejar el alboroto y las peleas en los estadios"
+      }
+    },
+    {
+      "id": "morals-0086",
+      "number": 86,
+      "status": "published",
+      "titles": {
+        "ar": "مشاركة الأدوات الرياضية مع الأصدقاء",
+        "es": "Compartir el material deportivo con los amigos"
+      }
+    },
+    {
+      "id": "morals-0087",
+      "number": 87,
+      "status": "published",
+      "titles": {
+        "ar": "تهنئة الفائز بصدق وبلا حسد",
+        "es": "Felicitar al ganador con sinceridad y sin envidia"
+      }
+    },
+    {
+      "id": "morals-0088",
+      "number": 88,
+      "status": "published",
+      "titles": {
+        "ar": "قبول اللعب مع الأضعف مهارة دون استعلاء",
+        "es": "Jugar con quien tiene menos habilidad sin altivez"
+      }
+    },
+    {
+      "id": "morals-0089",
+      "number": 89,
+      "status": "published",
+      "titles": {
+        "ar": "ترك اللعب عند الأذان احترامًا للصلاة",
+        "es": "Dejar el juego al oírse la llamada a la oración"
+      }
+    },
+    {
+      "id": "morals-0090",
+      "number": 90,
+      "status": "published",
+      "titles": {
+        "ar": "التنافس الشريف بلا تعصب للألوان",
+        "es": "Competir con honor sin fanatismo por los colores"
+      }
+    },
+    {
+      "id": "morals-0091",
+      "number": 91,
+      "status": "published",
+      "titles": {
+        "ar": "الهدوء عند الطوارئ والإبلاغ السريع عن الحريق",
+        "es": "La calma en emergencias y avisar pronto de un incendio"
+      }
+    },
+    {
+      "id": "morals-0092",
+      "number": 92,
+      "status": "published",
+      "titles": {
+        "ar": "إفساح الطريق لسيارات الإسعاف والنجدة",
+        "es": "Abrir paso a ambulancias y socorro"
+      }
+    },
+    {
+      "id": "morals-0093",
+      "number": 93,
+      "status": "published",
+      "titles": {
+        "ar": "مساعدة المصابين قبل التفرج والتصوير",
+        "es": "Ayudar a los heridos antes de mirar y fotografiar"
+      }
+    },
+    {
+      "id": "morals-0094",
+      "number": 94,
+      "status": "published",
+      "titles": {
+        "ar": "عدم نشر أخبار الكوارث قبل التأكد منها",
+        "es": "No difundir noticias de desastres sin verificar"
+      }
+    },
+    {
+      "id": "morals-0095",
+      "number": 95,
+      "status": "published",
+      "titles": {
+        "ar": "مواساة أهل المصابين المنكوبين",
+        "es": "Consolar a las familias de las víctimas"
+      }
+    },
+    {
+      "id": "morals-0096",
+      "number": 96,
+      "status": "published",
+      "titles": {
+        "ar": "التبرع للمنكوبين عند الكوارث الطبيعية",
+        "es": "Donar para los damnificados en desastres naturales"
+      }
+    },
+    {
+      "id": "morals-0097",
+      "number": 97,
+      "status": "published",
+      "titles": {
+        "ar": "احترام جهود رجال الإنقاذ والمتطوعين",
+        "es": "Respetar el trabajo de rescatistas y voluntarios"
+      }
+    },
+    {
+      "id": "morals-0098",
+      "number": 98,
+      "status": "published",
+      "titles": {
+        "ar": "عدم استغلال الأزمات لرفع الأسعار",
+        "es": "No aprovechar las crisis para subir precios"
+      }
+    },
+    {
+      "id": "morals-0099",
+      "number": 99,
+      "status": "published",
+      "titles": {
+        "ar": "الصبر عند انقطاع الماء والكهرباء",
+        "es": "La paciencia ante cortes de agua y luz"
+      }
+    },
+    {
+      "id": "morals-0100",
+      "number": 100,
+      "status": "published",
+      "titles": {
+        "ar": "شكر عمال النظافة والمرافق في الأزمات",
+        "es": "Agradecer a los trabajadores de servicios en las crisis"
+      }
+    },
+    {
+      "id": "morals-0101",
+      "number": 101,
+      "status": "published",
+      "titles": {
+        "ar": "عدل القائد مع أعضاء فريقه",
+        "es": "La justicia del líder con su equipo"
+      }
+    },
+    {
+      "id": "morals-0102",
+      "number": 102,
+      "status": "published",
+      "titles": {
+        "ar": "إصغاء القائد للآراء قبل القرار",
+        "es": "El líder escucha opiniones antes de decidir"
+      }
+    },
+    {
+      "id": "morals-0103",
+      "number": 103,
+      "status": "published",
+      "titles": {
+        "ar": "اعتراف القائد بخطئه أمام فريقه",
+        "es": "El líder reconoce su error ante su equipo"
+      }
+    },
+    {
+      "id": "morals-0104",
+      "number": 104,
+      "status": "published",
+      "titles": {
+        "ar": "توزيع المهام بعدل على أعضاء الفريق",
+        "es": "Repartir las tareas con justicia en el equipo"
+      }
+    },
+    {
+      "id": "morals-0105",
+      "number": 105,
+      "status": "published",
+      "titles": {
+        "ar": "تحفيز الفريق بالتشجيع الصادق بلا إحراج",
+        "es": "Motivar al equipo con ánimo sincero sin avergonzar"
+      }
+    },
+    {
+      "id": "morals-0106",
+      "number": 106,
+      "status": "published",
+      "titles": {
+        "ar": "حماية أعضاء الفريق من الظلم والتنمر",
+        "es": "Proteger al equipo de la injusticia y el acoso"
+      }
+    },
+    {
+      "id": "morals-0107",
+      "number": 107,
+      "status": "published",
+      "titles": {
+        "ar": "أمانة المنصب وعدم استغلاله للمنفعة",
+        "es": "La fidelidad al cargo sin aprovecharlo"
+      }
+    },
+    {
+      "id": "morals-0108",
+      "number": 108,
+      "status": "published",
+      "titles": {
+        "ar": "الوفاء بوعود الإدارة للموظفين",
+        "es": "Cumplir las promesas de la dirección a los empleados"
+      }
+    },
+    {
+      "id": "morals-0109",
+      "number": 109,
+      "status": "published",
+      "titles": {
+        "ar": "احترام خصوصية الموظفين وعدم التجسس عليهم",
+        "es": "Respetar la privacidad de los empleados sin espiarlos"
+      }
+    },
+    {
+      "id": "morals-0110",
+      "number": 110,
+      "status": "published",
+      "titles": {
+        "ar": "القدوة العملية قبل التعليمات والكلام",
+        "es": "El ejemplo práctico antes que las instrucciones"
+      }
+    },
+    {
+      "id": "morals-0111",
+      "number": 111,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة أخلاق البيت والطريق",
+        "es": "Repaso: la conducta en casa y en la calle"
+      }
+    },
+    {
+      "id": "morals-0112",
+      "number": 112,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة أخلاق العمل والسوق",
+        "es": "Repaso: la conducta en el trabajo y el mercado"
+      }
+    },
+    {
+      "id": "morals-0113",
+      "number": 113,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة الأخلاق الرقمية والجيران",
+        "es": "Repaso: la conducta digital y con los vecinos"
+      }
+    },
+    {
+      "id": "morals-0114",
+      "number": 114,
+      "status": "published",
+      "titles": {
+        "ar": "خطة أسبوع لبناء عادة أخلاقية واحدة",
+        "es": "Plan semanal para construir un hábito moral"
+      }
+    },
+    {
+      "id": "morals-0115",
+      "number": 115,
+      "status": "published",
+      "titles": {
+        "ar": "محاسبة النفس في دفتر يومي بسيط",
+        "es": "Examinarse en un diario sencillo cada día"
+      }
+    },
+    {
+      "id": "morals-0116",
+      "number": 116,
+      "status": "published",
+      "titles": {
+        "ar": "تقليل الأذى من الأصدقاء السيئين بحكمة",
+        "es": "Reducir con sabiduría el daño de malas amistades"
+      }
+    },
+    {
+      "id": "morals-0117",
+      "number": 117,
+      "status": "published",
+      "titles": {
+        "ar": "بناء شخصية المسلم المتكاملة",
+        "es": "Construir la personalidad íntegra del musulmán"
+      }
+    },
+    {
+      "id": "morals-0118",
+      "number": 118,
+      "status": "published",
+      "titles": {
+        "ar": "مواجهة الخطأ المتكرر بخطة عملية",
+        "es": "Afrontar el error repetido con un plan práctico"
+      }
+    },
+    {
+      "id": "morals-0119",
+      "number": 119,
+      "status": "published",
+      "titles": {
+        "ar": "الأخلاق زاد المسلم في كل مكان",
+        "es": "El carácter, provisión del musulmán en todo lugar"
+      }
+    },
+    {
+      "id": "morals-0120",
+      "number": 120,
+      "status": "published",
+      "titles": {
+        "ar": "خاتمة: الأخلاق طريق محبة الله والناس",
+        "es": "Conclusión: el carácter, camino al amor de Dios y de la gente"
+      }
+    }
+  ]
 }

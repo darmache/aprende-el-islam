@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0032",
+  "windowId": "morals",
+  "number": 32,
+  "status": "published",
+  "titles": {
+    "ar": "إرجاع السلعة المعيبة بلا مماطلة",
+    "es": "Devolver el producto defectuoso sin demora"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قد يشتري الإنسان سلعة يظهر فيها عيب لم ينتبه إليه عند الشراء، فيحتاج إلى إرجاعها دون تأخير أو مماطلة تزيد الخلاف، وبعض الباعة يماطلون المشتري بالأعذار حتى ييأس من حقه، وبعض المشترين يخفون سوء استعمالهم للسلعة ثم يطالبون برد ثمنها كاملًا، وكل ذلك يفسد الثقة في السوق ويحول الخلاف الصغير إلى نزاع طويل بين الطرفين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "A veces aparece en un producto comprado un defecto que no se notó al comprarlo y hay que devolverlo sin demora, pero algunos vendedores dan excusas hasta que el comprador desiste, y algunos compradores ocultan su mal uso y exigen todo el precio, lo que corrompe la confianza del mercado."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الحق في الإرجاع يبدأ من صدق البائع الذي يبين عيب السلعة قبل البيع ولا يخفيه تحت الزينة أو التغليف الجميل، فإذا باع جهازًا معطوبًا وهو يعلم عطبه فقد خان الأمانة حتى لو أخذ ثمنًا بخسًا، وإذا اكتشف المشتري العيب بعد الشراء فليبادر إلى إخبار البائع في أقرب وقت قبل أن يستعمل السلعة استعمالًا طويلًا يتلف معه الدليل على العيب الأصلي. والسرعة هنا تحفظ حق الطرفين وتمنع الشكوك التي تنشأ من طول الانتظار."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَأْكُلُوٓا۟ أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ إِلَّآ أَن تَكُونَ تِجَٰرَةً عَن تَرَاضٍۢ مِّنكُمْ ۚ وَلَا تَقْتُلُوٓا۟ أَنفُسَكُمْ ۚ إِنَّ ٱللَّهَ كَانَ بِكُمْ رَحِيمًۭا",
+          "ref": "النساء: 29"
+        },
+        {
+          "t": "h2",
+          "x": "الإرجاع السريع يحفظ الثقة"
+        },
+        {
+          "t": "p",
+          "x": "وعند الإرجاع يأتي المشتري بالسلعة كما هي مع وصل الشراء إن وجد، دون أن يضيف إليها ضررًا جديدًا من إهماله هو، ويشرح العيب بهدوء وبلا اتهام للنية، فينظر البائع ويتحقق بنفسه ثم يرد الثمن أو يبدل السلعة بغيرها بلا تسويف. فإن كان العيب من سوء الاستعمال بيّنه البائع بالحجة والدليل، وإن كان العيب أصليًا قبله بلا جدال، فالمال الذي يرجع بكرامة خير من مكسب يبقى وقلب صاحبه ممتلئ بالغيظ."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا كَالُوهُمْ أَو وَّزَنُوهُمْ يُخْسِرُونَ",
+          "ref": "المطففين: 3"
+        },
+        {
+          "t": "h2",
+          "x": "كيف يكون الإرجاع بأدب"
+        },
+        {
+          "t": "p",
+          "x": "وإذا اختلف الطرفان في سبب العيب فالطريق المستقيم أن يقبلا رأي خبير محايد يعرف الصنعة ويقدر الضرر، لا أن يرفع أحدهما صوته في السوق أو يهدد السمعة بالكلام الجارح أمام الزبائن. ومن ردّ السلعة المعيبة إلى بائعها بأمانة ولم يبعها لغيره مع كتمان عيبها فقد صان نفسه وصان السوق كله، فالثقة التي تولد من المعاملة الصادقة أبقى من ربح يوم واحد يقوم على الكتمان والمماطلة."
+        },
+        {
+          "t": "q",
+          "x": "وَأَوْفُوا۟ ٱلْكَيْلَ إِذَا كِلْتُمْ وَزِنُوا۟ بِٱلْقِسْطَاسِ ٱلْمُسْتَقِيمِ ۚ ذَٰلِكَ خَيْرٌۭ وَأَحْسَنُ تَأْوِيلًۭا",
+          "ref": "الإسراء: 35"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El derecho a devolver empieza cuando el vendedor muestra el defecto antes de vender y no lo oculta bajo adornos o embalaje atractivo, pues vender un aparato averiado sabiéndolo es traicionar la confianza aunque cobre poco. Si el comprador descubre el defecto, avisa cuanto antes, antes de usar mucho el producto y borrar la prueba del defecto original. La rapidez protege a ambas partes y evita sospechas."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! No os arrebatéis los bienes injustamente unos a otros --ni siquiera mediante transacciones basadas en acuerdo mutuo y no os destruyáis unos a otros: pues, ciertamente, Dios es en verdad un dispensador de gracia para vosotros.",
+          "ref": "Corán 4:29"
+        },
+        {
+          "t": "h2",
+          "x": "Devolver pronto protege la confianza"
+        },
+        {
+          "t": "p",
+          "x": "Al devolver, el comprador trae el producto tal como está, con el recibo si lo tiene, sin añadir un daño por su negligencia, y explica el defecto con calma sin acusar intenciones. El vendedor lo examina y comprueba, y luego devuelve el dinero o cambia el producto sin dilación. Si el defecto fue por mal uso, lo prueba y lo muestra; si era original, lo acepta sin discusión, porque el dinero que vuelve con dignidad vale más que una ganancia guardada con rencor."
+        },
+        {
+          "t": "q",
+          "x": "pero cuando ellos miden o pesan lo que deben a otros, dan menos de lo debido!",
+          "ref": "Corán 83:3"
+        },
+        {
+          "t": "h2",
+          "x": "Cómo devolver con cortesía"
+        },
+        {
+          "t": "p",
+          "x": "Si discrepan sobre la causa, lo recto es aceptar a un experto neutral que conozca el oficio y valore el daño, no levantar la voz en el mercado ni amenazar la reputación ante los clientes. Quien devuelve un producto defectuoso con honestidad y no lo revende ocultando el defecto protege su alma y todo el mercado, pues la confianza del trato sincero dura más que una ganancia de un día."
+        },
+        {
+          "t": "q",
+          "x": "Y dad la medida completa cuando midáis, y pesad con una balanza justa: esto será [por vuestro propio] bien, y lo mejor en definitiva.",
+          "ref": "Corán 17:35"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "إرجاع السلعة المعيبة حق يحفظه الصدق والسرعة معًا، فالبائع يبين العيب قبل البيع ولا يماطل عند الرد، والمشتري يبادر بالإخبار ويحفظ السلعة والوصل ويشرح بهدوء، فإذا تم الرد أو التبديل بالتراضي بقيت الثقة في السوق، وصارت المعاملة النزيهة درسًا للجميع في أن الربح الحقيقي يقوم على الأمانة لا على الكتمان."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Devolver lo defectuoso exige sinceridad y rapidez: el vendedor muestra el defecto antes de vender y no se demora al devolver; el comprador avisa pronto, guarda producto y recibo y explica con calma. Con devolución o cambio consentido, la confianza queda y el trato honesto enseña que la ganancia verdadera nace de la honradez."
+        }
+      ]
+    }
+  }
+}

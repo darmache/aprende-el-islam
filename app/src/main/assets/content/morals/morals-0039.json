@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0039",
+  "windowId": "morals",
+  "number": 39,
+  "status": "published",
+  "titles": {
+    "ar": "احترام قوائم الانتظار في المتاجر",
+    "es": "Respetar las colas en las tiendas"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الطابور في المتجر والمخبز والصيدلية نظام صامت يحفظ حق كل إنسان وصل قبلك، لكن بعض الزبائن يتجاوزونه بحجة يعرفون البائع أو يستعجلون أمرًا بسيطًا، أو يتركون مكانهم لصديق لم يصل بعد فيحجزون به مكانين، فيشعر الواقفون أن وقتهم لا قيمة له، ويسود السوق شعور بالظلم الصغير الذي يتكرر كل يوم حتى يملأ القلوب غيظًا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La cola en la tienda, la panadería y la farmacia es un orden silencioso que protege el derecho de quien llegó antes, pero algunos la saltan diciendo que conocen al vendedor o que tienen prisa por algo menor, o guardan su lugar para un amigo que aún no llegó ocupando dos sitios, y quienes esperan sienten su tiempo menospreciado."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "احترام الصف أن يقف الإنسان حيث انتهى الصف تمامًا وأن ينتظر دوره كما انتظر غيره قبله، فلا يتسلل إلى الأمام بحجة سؤال سريع ولا يرسل طفلًا ليحجز مكانه ثم يعود متأخرًا، ومن كان له حاجة عاجلة كدواء طارئ فلينبه القائمين وليطلب الإذن من من هم قبله بأدب، فإن أذنوا تقدم مشكورًا وإن لم يأذنوا بقي مكانه راضيًا بانتظاره."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+          "ref": "الحجرات: 10"
+        },
+        {
+          "t": "h2",
+          "x": "مكانك حيث انتهى الصف"
+        },
+        {
+          "t": "p",
+          "x": "ومن أدب الانتظار أن لا يحجز أحد مكانًا لغائب مهما كانت قرابته، فالمكان في الصف ينال بالحضور لا بالنيابة، وحجز المكان الطويل يضيع على من وصلوا بعد الغائب وقبل الحاجز ظلمًا لا يراه الحاجز كبيرًا. وإذا جاءت امرأة حامل أو شيخ كبير ضعف عن الوقوف فإن تقديمهم من أهل الصف كرم بشري، لكنه يبقى تفضلًا من الواقفين لا حقًا يفرضه القادم المتأخر على من سبقوه."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ أَخَذْنَا مِيثَٰقَ بَنِىٓ إِسْرَٰٓءِيلَ لَا تَعْبُدُونَ إِلَّا ٱللَّهَ وَبِٱلْوَٰلِدَيْنِ إِحْسَانًۭا وَذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَقُولُوا۟ لِلنَّاسِ حُسْنًۭا وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ ثُمَّ تَوَلَّيْتُمْ إِلَّا قَلِيلًۭا مِّنكُمْ وَأَنتُم مُّعْرِضُونَ",
+          "ref": "البقرة: 83"
+        },
+        {
+          "t": "h2",
+          "x": "لا حجز لغائب"
+        },
+        {
+          "t": "p",
+          "x": "والبائع نفسه يحفظ نظام الصف بأن يخدم من حضر أولًا وإن كان يعرفه جيدًا، ولا يقدم قريبًا أو صديقًا على من وصلوا قبله إلا بحاجة ملحة معلنة. فحين يحترم الجميع الدور يصبح الانتظار أخف لأن الإنسان يعلم أن حقه محفوظ وأنه سيصل في وقته، وينعدم التزاحم والأصوات المرتفعة، ويبقى السوق مكانًا منظمًا يخرج منه كل إنسان راضيًا بقضاء حاجته دون أن يظلم غيره."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تُحِلُّوا۟ شَعَٰٓئِرَ ٱللَّهِ وَلَا ٱلشَّهْرَ ٱلْحَرَامَ وَلَا ٱلْهَدْىَ وَلَا ٱلْقَلَٰٓئِدَ وَلَآ ءَآمِّينَ ٱلْبَيْتَ ٱلْحَرَامَ يَبْتَغُونَ فَضْلًۭا مِّن رَّبِّهِمْ وَرِضْوَٰنًۭا ۚ وَإِذَا حَلَلْتُمْ فَٱصْطَادُوا۟ ۚ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ أَن صَدُّوكُمْ عَنِ ٱلْمَسْجِدِ ٱلْحَرَامِ أَن تَعْتَدُوا۟ ۘ وَتَعَاوَنُوا۟ عَلَى ٱلْبِرِّ وَٱلتَّقْوَىٰ ۖ وَلَا تَعَاوَنُوا۟ عَلَى ٱلْإِثْمِ وَٱلْعُدْوَٰنِ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۖ إِنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+          "ref": "المائـدة: 2"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Respetar la fila es pararse justo donde termina y esperar el turno como esperaron los demás, sin colarse con la excusa de una pregunta rápida ni enviar a un niño a guardar el sitio para volver tarde. Si tienes una urgencia, como una medicina urgente, avisa a los responsables y pide permiso a quienes están delante con cortesía: si lo conceden, avanzas agradecido, y si no, permaneces en tu lugar aceptando la espera."
+        },
+        {
+          "t": "q",
+          "x": "Todos los creyentes son hermanos. Por tanto, reconciliad a vuestros hermanos [cuando estén enemistados], y sed conscientes de Dios, para que seáis agraciados con Su misericordia.",
+          "ref": "Corán 49:10"
+        },
+        {
+          "t": "h2",
+          "x": "Tu lugar es donde termina la fila"
+        },
+        {
+          "t": "p",
+          "x": "Nadie debe guardar el sitio a un ausente, por cercano que sea, porque el lugar en la fila se gana llegando, no por delegación, y guardarlo mucho tiempo perjudica injustamente a quienes llegaron después del ausente y antes del que guarda, sin que este lo vea grande. Que un anciano débil o una embarazada pasen adelante es generosidad de la fila, pero como favor de quienes esperan, no como derecho que el tardío impone a quienes llegaron antes."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que aceptamos este solemne compromiso de [vosotros,] los hijos de Israel: “No adoraréis sino a Dios; haréis el bien a vuestros padres y parientes, a los huérfanos y a los pobres; hablaréis a la gente de buena manera; seréis constantes en la oración; y gastaréis en limosnas.” Y sin embargo, a excepción de unos pocos, os apartasteis: pues sois gente obstinada.",
+          "ref": "Corán 2:83"
+        },
+        {
+          "t": "h2",
+          "x": "Sin reservar para ausentes"
+        },
+        {
+          "t": "p",
+          "x": "El propio vendedor protege el orden sirviendo primero a quien llegó primero, aunque conozca bien a otro, y no adelanta a un pariente o amigo salvo necesidad urgente y declarada. Cuando todos respetan el turno, la espera pesa menos porque cada uno sabe que su derecho está guardado y llegará a tiempo, desaparecen empujones y voces altas, y el mercado queda como un lugar ordenado del que todos salen satisfechos sin haberlos perjudicado."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! No profanéis los símbolos que Dios ha establecido, ni el mes sagrado [de la Peregrinación], ni las ofrendas engalanadas, ni a quienes acuden al Templo Inviolable buscando el favor de su Sustentador y Su complacencia; y [sólo] una vez finalizada vuestra peregrinación podréis cazar.Y no dejéis que vuestro odio hacia aquellos que os impiden el acceso a la Casa Inviolable de Adoración os lleve a transgredir: sino al contrario, colaborad en fomentar la virtud y la consciencia de Dios, y no colaboréis en fomentar la maldad y la enemistad; y manteneos conscientes de Dios: ¡pues, ciertamente, Dios es severo castigando!",
+          "ref": "Corán 5:2"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "احترام الصف في المتجر أن تقف حيث انتهى الصف وتنتظر دورك كما انتظر غيرك، فلا تتسلل بسؤال سريع ولا تحجز مكانًا لغائب ولا ترسل طفلًا ليحجز ثم تعود متأخرًا، وإن قدمت ضعيفًا فبفضلك لا بحقه المفروض، فيبقى حق كل إنسان في وقته محفوظًا، ويخرج الواقفون من السوق راضين بلا تزاحم ولا ظلم صغير يتكرر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Respetar la fila es pararte donde termina, esperar tu turno como los demás, sin colarte ni guardar sitio a un ausente, y si adelantas a un débil que sea por tu generosidad y no por imposición. Así el derecho de cada uno a su tiempo queda protegido y todos salen satisfechos y sin empujones."
+        }
+      ]
+    }
+  }
+}

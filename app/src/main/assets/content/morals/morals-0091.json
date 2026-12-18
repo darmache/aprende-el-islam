@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0091",
+  "windowId": "morals",
+  "number": 91,
+  "status": "published",
+  "titles": {
+    "ar": "الهدوء عند الطوارئ والإبلاغ السريع عن الحريق",
+    "es": "La calma en emergencias y avisar pronto de un incendio"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "عندما يشتعل حريق فجأة في بيت أو مدرسة أو سوق يختلط الخوف بالارتباك ويتردد كثيرون بين الهرب الصامت والصراخ الذي لا يفيد أحدا. الإيمان يعلمنا أن الهدوء ليس برودا بل ضبط للنفس يحفظ الأرواح ويوجه العقل إلى التصرف الصحيح. معرفة أول خطوات الإنذار المبكر والإبلاغ السريع قد تنقذ عائلة وتمنح رجال الإطفاء وقتا للوصول والسيطرة قبل انتشار النيران."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Cuando un incendio estalla de repente, el miedo se mezcla con la confusión y muchos gritan sin ayudar a nadie. La fe enseña que la calma no es frialdad, sino dominio de sí que protege vidas y orienta la mente a actuar bien. Avisar pronto puede salvar vidas y dar tiempo a los bomberos para controlar el fuego."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أول ما ينبغي فعله عند رؤية الدخان أو اللهب هو إيقاظ من في المكان وتنبيه الجيران بأي وسيلة متاحة ثم الخروج بهدوء من أقرب مخرج آمن. لا يجوز أن يعود أحد من أجل متاع أو أوراق أو هاتف بعد أن بدأ الإخلاء لأن الثواني القليلة قد تتحول إلى دخان كثيف يحجب الرؤية ويخنق الأنفاس. على الأم أن تمسك بيد أطفالها وعلى الأب أن يتأكد من غرف النوم والحمام وأن ينبه كبار السن الذين يتحركون ببطء أو يستخدمون العكاز."
+        },
+        {
+          "t": "q",
+          "x": "وَأَطِيعُوا۟ ٱللَّهَ وَرَسُولَهُۥ وَلَا تَنَٰزَعُوا۟ فَتَفْشَلُوا۟ وَتَذْهَبَ رِيحُكُمْ ۖ وَٱصْبِرُوٓا۟ ۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ",
+          "ref": "الأنفال: 46"
+        },
+        {
+          "t": "h2",
+          "x": "الهدوء يحفظ الأرواح"
+        },
+        {
+          "t": "p",
+          "x": "الصراخ والتدافع عند السلالم يسببان إصابات لا علاقة لها بالنار نفسها ولذلك ينبغي السير بترتيب وعدم استخدام المصعد الذي قد يتوقف فجأة بين الطوابق. من وجد بابا ساخنا فلا يفتحه لأنه يعلم أن النار خلفه ومن وجد دخانا كثيفا زحف على ركبتيه لأن الهواء النقي يبقى قريبا من الأرض مدة أطول. إغلاق الأبواب أثناء الخروج يبطئ انتشار الدخان واللهب ويمنح فرق الإنقاذ فرصة أكبر للعمل دون أن تتسع رقعة الحريق بسرعة مخيفة."
+        },
+        {
+          "t": "q",
+          "x": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًۭا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
+          "ref": "البقرة: 286"
+        },
+        {
+          "t": "h2",
+          "x": "الإبلاغ السريع واجب"
+        },
+        {
+          "t": "p",
+          "x": "بعد الوصول إلى مكان آمن بعيد عن المبنى يتصل أحد الحاضرين فورا برقم الطوارئ المحلي ويذكر العنوان بوضوح وعدد الطوابق وما يعرفه عن مكان الحريق ووجود أشخاص محاصرين. لا يكتفي الشاهد بمشاهدة النيران من الشارع ولا يترك البلاغ لغيره ظنا أن شخصا آخر سيتصل بالتأكيد فكثير من الحرائق تتأخر بسبب هذا التواكل. الهدوء عند الاتصال يساعد الموظف على تسجيل المعلومات بدقة وإرسال سيارات الإطفاء والإسعاف إلى المكان الصحيح دون ضياع وقت."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ ۗ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ",
+          "ref": "الرعد: 28"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Lo primero al ver humo o llamas es despertar a quienes estén dentro, alertar a los vecinos por cualquier medio disponible y salir con calma por la salida segura más cercana. Nadie debe volver por objetos, papeles o un teléfono una vez iniciado el desalojo, porque unos segundos pueden convertirse en humo denso que oculta la salida y corta la respiración. La madre debe tomar de la mano a sus hijos y el padre comprobar dormitorios y baños, avisando a los mayores que caminan despacio o usan bastón."
+        },
+        {
+          "t": "q",
+          "x": "Y obedeced a Dios y a Su Enviado y no disputéis entre vosotros, no sea que os desaniméis y vuestra fuerza moral os abandone. Y sed pacientes en la adversidad: pues, ciertamente, Dios está con los que son pacientes en la adversidad.",
+          "ref": "Corán 8:46"
+        },
+        {
+          "t": "h2",
+          "x": "La calma protege vidas"
+        },
+        {
+          "t": "p",
+          "x": "Gritar y empujar en las escaleras causa lesiones ajenas al fuego mismo, por lo que hay que avanzar en orden y no usar el ascensor, que puede detenerse entre plantas. Quien encuentre una puerta caliente no debe abrirla, porque sabe que el fuego está detrás, y quien vea humo espeso debe avanzar a gatas, ya que el aire respirable permanece junto al suelo más tiempo. Cerrar las puertas al salir frena la propagación del humo y las llamas y da a los equipos más margen de trabajo."
+        },
+        {
+          "t": "q",
+          "x": "\"Dios no impone a nadie sino en la medida de su capacidad: a su favor tendrá el bien que haga, y en su contra el mal que haga.\"¡Oh Sustentador nuestro! ¡No nos culpes si olvidamos o erramos, sin querer!\"¡Oh Sustentador nuestro! ¡No nos impongas una carga como la que impusiste sobre los que nos precedieron! ¡Oh Sustentador nuestro! ¡No nos hagas llevar una carga que no podamos soportar!\"¡Y borra nuestras faltas, perdónanos y concédenos Tu misericordia! ¡Tú eres nuestro Supremo Señor: auxílianos, pues, contra las gentes que rechazan la verdad!\"",
+          "ref": "Corán 2:286"
+        },
+        {
+          "t": "h2",
+          "x": "Avisar pronto es un deber"
+        },
+        {
+          "t": "p",
+          "x": "Tras llegar a un lugar seguro, lejos del edificio, uno de los presentes llama de inmediato al número local de emergencias y dice con claridad la dirección, el número de plantas y lo que sabe sobre el foco y posibles atrapados. El testigo no debe limitarse a mirar desde la calle ni dejar el aviso a otro creyendo que seguro llamará alguien, pues muchos incendios se agravan por esa espera. Hablar con calma ayuda a registrar bien los datos y enviar bomberos y ambulancias al lugar correcto sin perder tiempo."
+        },
+        {
+          "t": "q",
+          "x": "aquellos que creen, y cuyos corazones encuentran sosiego en el recuerdo de Dios-- pues, en verdad, en el recuerdo de Dios encuentran los corazones [de los hombres] su sosiego --:",
+          "ref": "Corán 13:28"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الهدوء عند الحريق يعني إخلاء مرتبا وإنذارا مبكرا وبلاغا واضحا لرقم الطوارئ المحلي دون عودة من أجل المتاع ودون تدافع على السلالم. إغلاق الأبواب والزحف تحت الدخان الكثيف وعدم استخدام المصعد وسائل بسيطة تحفظ الأرواح وتمنح فرق الإطفاء وقتا أطول للسيطرة على النيران وإنقاذ من بقي داخل المبنى قبل أن يشتد الخطر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La calma ante un incendio significa evacuar en orden, dar la alarma temprano y avisar al número local de emergencias sin volver por objetos ni empujarse en las escaleras. Cerrar puertas, avanzar bajo el humo y no usar el ascensor protegen vidas y dan a los bomberos más tiempo para dominar el fuego."
+        }
+      ]
+    }
+  }
+}

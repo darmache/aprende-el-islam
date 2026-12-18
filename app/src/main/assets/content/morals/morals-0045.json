@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "morals-0045",
+  "windowId": "morals",
+  "number": 45,
+  "status": "published",
+  "titles": {
+    "ar": "الرد على الرسائل في وقت مناسب",
+    "es": "Responder a los mensajes a su tiempo"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تصل الرسالة في أثناء الصلاة أو العمل أو اجتماع العائلة، فينظر إليها الإنسان فيقرأها ولا يرد لأن الوقت لا يناسبه، ثم ينساها أيامًا فيبقى صاحبها منتظرًا جوابًا لا يأتي وهو يحتاجه لترتيب عمله أو لطمأنينة قلبه، مع أن الرد في الوقت المناسب أدب يجمع بين حفظ وقت المجيب واحترام حاجة السائل فلا يطول الانتظار ولا يقطع الحضور."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El mensaje llega durante la oración, el trabajo o la reunión familiar, y uno lo lee sin responder porque el momento no conviene, y luego lo olvida días mientras quien lo envió espera una respuesta para ordenar su trabajo o tranquilizar su corazón, cuando responder a su tiempo une el cuidado del momento y respeto por necesidad ajena."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أدب الرد أن يقرأ الإنسان الغرض من الرسالة قبل أن يقرر التوقيت، فإن كان سؤالًا عاجلًا عن موعد أو قرار ينتظره آخرون رد باختصار في الحال ولو بسطر واحد يحدد الموعد، وإن كان مجرد تبادل أخبار أو تهنئة أجله إلى فراغه دون حرج. فالفطنة هنا أن يميز بين ما يحتاج صاحبه جوابك الآن وما يمكنه الانتظار إلى المساء حتى يجتمع له ذهنك الحاضر."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا حُيِّيتُم بِتَحِيَّةٍۢ فَحَيُّوا۟ بِأَحْسَنَ مِنْهَآ أَوْ رُدُّوهَآ ۗ إِنَّ ٱللَّهَ كَانَ عَلَىٰ كُلِّ شَىْءٍ حَسِيبًا",
+          "ref": "النساء: 86"
+        },
+        {
+          "t": "h2",
+          "x": "ميّز العاجل من المؤجل"
+        },
+        {
+          "t": "p",
+          "x": "ومن أحسن الأجوبة الرد القصير المطمئن، كأن يقول وصلتني رسالتك وسأرد عليك بعد ساعة أو في المساء، فهذا السطر الصغير يوقف قلق المرسل ويمنعه من إرسال رسائل متكررة يملأ بها هاتفه. ثم يفي بوعده في الوقت الذي حدده ولا يدع الوعد يذهب منسيًا، فكلمة الاستلام وحدها لا تكفي إذا لم يتبعها جواب كامل في موعده حتى لا يتحول التأدب الصغير إلى انتظار أطول من الصمت نفسه."
+        },
+        {
+          "t": "q",
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
+        },
+        {
+          "t": "h2",
+          "x": "رد قصير يطمئن قبل الجواب"
+        },
+        {
+          "t": "p",
+          "x": "وأما الرد في الغضب فليس من الوقت المناسب وإن كان سريعًا، فقد يكتب الإنسان كلامًا يندم عليه بعد دقائق لو أمهله ساعة لنفسه، فالأولى أن يقرأ الرسالة المستفزة ثم يؤجل الجواب حتى يبرد قلبه ويختار ألفاظًا عادلة لا تزيد الخلاف. فالرد المناسب زمانًا وكلامًا يجمع فضيلتين: سرعة تحفظ حاجة السائل، وبطء يحفظ لسان المجيب من زلة يعتذر عنها طويلًا."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تُحِلُّوا۟ شَعَٰٓئِرَ ٱللَّهِ وَلَا ٱلشَّهْرَ ٱلْحَرَامَ وَلَا ٱلْهَدْىَ وَلَا ٱلْقَلَٰٓئِدَ وَلَآ ءَآمِّينَ ٱلْبَيْتَ ٱلْحَرَامَ يَبْتَغُونَ فَضْلًۭا مِّن رَّبِّهِمْ وَرِضْوَٰنًۭا ۚ وَإِذَا حَلَلْتُمْ فَٱصْطَادُوا۟ ۚ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ أَن صَدُّوكُمْ عَنِ ٱلْمَسْجِدِ ٱلْحَرَامِ أَن تَعْتَدُوا۟ ۘ وَتَعَاوَنُوا۟ عَلَى ٱلْبِرِّ وَٱلتَّقْوَىٰ ۖ وَلَا تَعَاوَنُوا۟ عَلَى ٱلْإِثْمِ وَٱلْعُدْوَٰنِ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۖ إِنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+          "ref": "المائـدة: 2"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Al responder, discierne primero el propósito del mensaje: si es una pregunta urgente sobre una cita o una decisión esperada por otros, contesta ya aunque sea con una línea que fije el plazo, y si es solo intercambio de noticias o felicitaciones, déjalo para tu tiempo libre sin vergüenza. La prudencia está en distinguir lo que necesita respuesta ahora de lo que puede esperar a la tarde con tu mente presente."
+        },
+        {
+          "t": "q",
+          "x": "Si os saludan con un saludo [de paz], corresponded con un saludo aún mejor, o [al menos] con otro igual. Ciertamente, Dios lleva cuenta en verdad de todas las cosas.",
+          "ref": "Corán 4:86"
+        },
+        {
+          "t": "h2",
+          "x": "Distingue lo urgente de lo aplazable"
+        },
+        {
+          "t": "p",
+          "x": "Entre las mejores respuestas está la breve y tranquilizadora, como decir que recibiste el mensaje y responderás en una hora o por la tarde, porque esa línea detiene la inquietud del remitente y le evita enviar mensajes repetidos. Luego cumple tu promesa en el plazo dado y no la dejes olvidada, porque el acuse de recibo no basta si no le sigue una respuesta completa a su tiempo."
+        },
+        {
+          "t": "q",
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
+        },
+        {
+          "t": "h2",
+          "x": "Una respuesta breve antes de responder"
+        },
+        {
+          "t": "p",
+          "x": "Responder en el enfado no es el momento adecuado aunque sea rápido, porque puedes escribir palabras de las que te arrepientas minutos después si te dieras una hora. Mejor lee el mensaje provocador y pospón la respuesta hasta que tu corazón se enfríe y elijas términos justos que no aumenten la disputa, uniendo rapidez que protege la necesidad ajena y lentitud que protege tu lengua."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! No profanéis los símbolos que Dios ha establecido, ni el mes sagrado [de la Peregrinación], ni las ofrendas engalanadas, ni a quienes acuden al Templo Inviolable buscando el favor de su Sustentador y Su complacencia; y [sólo] una vez finalizada vuestra peregrinación podréis cazar.Y no dejéis que vuestro odio hacia aquellos que os impiden el acceso a la Casa Inviolable de Adoración os lleve a transgredir: sino al contrario, colaborad en fomentar la virtud y la consciencia de Dios, y no colaboréis en fomentar la maldad y la enemistad; y manteneos conscientes de Dios: ¡pues, ciertamente, Dios es severo castigando!",
+          "ref": "Corán 5:2"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الرد على الرسائل في وقت مناسب أن تميز العاجل من المؤجل فترد على العاجل بسطر يحدد الموعد، وأن تطمئن المرسل برسالة قصيرة إن أجلت الجواب ثم تفي بوعدك في وقته، وألا ترد في الغضب حتى يبرد قلبك وتختار ألفاظًا عادلة، فيحفظ الوقت حقين معًا: حاجة السائل وحضور المجيب ولسانه من الزلل."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Responder a su tiempo es distinguir lo urgente de lo aplazable, dar una línea breve si hay urgencia y tranquilizar con un acuse si aplazas, cumpliendo luego tu promesa. No respondas en el enfado, espera a enfriarte y elige palabras justas, protegiendo la necesidad ajena y tu propia lengua de errores."
+        }
+      ]
+    }
+  }
+}
