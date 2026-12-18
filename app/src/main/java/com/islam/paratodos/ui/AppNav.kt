@@ -175,8 +175,18 @@ fun AppNav(
             }
         }
         onDeepLinkConsumed()
+        // فتح مباشر: حصر الوجهة في الرئيسية ثم القسم المطلوب،
+        // وإزالة شاشة الترحيب من المكدس إن وُجدت حتى لا تظهر أبدًا.
+        val welcomePresent = try {
+            navController.getBackStackEntry(Routes.WELCOME)
+            true
+        } catch (_: Exception) {
+            false
+        }
         navController.navigate(Routes.INICIO) {
-            popUpTo(Routes.WELCOME) { inclusive = true }
+            if (welcomePresent) {
+                popUpTo(Routes.WELCOME) { inclusive = true }
+            }
             launchSingleTop = true
         }
         if (target != Routes.INICIO) {
@@ -219,7 +229,9 @@ fun AppNav(
         ) { padding ->
             NavHost(
                 navController = navController,
-                startDestination = Routes.WELCOME,
+                // فتح مباشر: عند الوصول برابط عميق نبدأ من الرئيسية مباشرة
+                // دون المرور بشاشة الترحيب، ثم يوجه الرابط إلى القسم المطلوب.
+                startDestination = if (deepLink != null) Routes.INICIO else Routes.WELCOME,
                 modifier = Modifier.padding(padding),
                 enterTransition = { fadeIn(tween(320)) },
                 exitTransition = { fadeOut(tween(220)) },
