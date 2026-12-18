@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "history-0001",
+  "windowId": "history",
+  "number": 1,
+  "status": "published",
+  "titles": {
+    "ar": "بيعة أبي بكر الصديق وبداية الخلافة",
+    "es": "La bay'a de Abu Bakr y el inicio del califato"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "بعد وفاة النبي محمد في المدينة اجتمع المسلمون لاختيار من يقود الشؤون العامة ويجمع الكلمة ويحفظ وحدة الجماعة في وقت حساس. تذكر المصادر أن أبا بكر الصديق بويع في السقيفة ثم جاءت البيعة العامة في المسجد، فبدأت الخلافة بترتيب الشؤون وحماية الحقوق واستقرار الأوضاع دون أن تتوقف الدعوة والتعليم وخدمة الناس."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Tras la muerte del Profeta Muhammad (la paz sea con él) en Medina, los musulmanes se reunieron para elegir a quien dirigiera la comunidad y preservara su unidad en un momento delicado. Las fuentes recuerdan la aceptación de Abu Bakr en la Saqifa y después en la mezquita, como inicio de un gobierno ordenado al servicio de todos."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تذكر كتب السيرة والتاريخ أن اجتماع السقيفة جاء عقب وفاة النبي مباشرة، حين كان المسلمون في المدينة يتداولون أمر القيادة بعد رحيله. برز اسم أبي بكر الصديق لما عرف عنه من سبق في الإسلام وقرب من النبي وثقة الناس به. لم يكن الاختيار في فراغ، بل في سياق جماعة جديدة تحتاج من يحفظ أمنها ويوجه شؤونها العامة ويحفظ وحدة كلمتها. لذلك بدأت البيعة الأولى في السقيفة ثم أكدها الناس في المسجد."
+        },
+        {
+          "t": "q",
+          "x": "يَٰدَاوُۥدُ إِنَّا جَعَلْنَٰكَ خَلِيفَةًۭ فِى ٱلْأَرْضِ فَٱحْكُم بَيْنَ ٱلنَّاسِ بِٱلْحَقِّ وَلَا تَتَّبِعِ ٱلْهَوَىٰ فَيُضِلَّكَ عَن سَبِيلِ ٱللَّهِ ۚ إِنَّ ٱلَّذِينَ يَضِلُّونَ عَن سَبِيلِ ٱللَّهِ لَهُمْ عَذَابٌۭ شَدِيدٌۢ بِمَا نَسُوا۟ يَوْمَ ٱلْحِسَابِ",
+          "ref": "ص: 26"
+        },
+        {
+          "t": "h2",
+          "x": "السقيفة ثم البيعة العامة"
+        },
+        {
+          "t": "p",
+          "x": "جاءت البيعة العامة لتثبيت ما تم في السقيفة، فقبل الناس أبا بكر خليفة وقائدا للمسلمين في المدينة وما يتصل بها. كان خطابه الأول، كما تروي المصادر، دعوة إلى طاعة الحق ومراجعة الحاكم عند الخطأ وحماية الضعفاء وأداء الحقوق. هذا التصور جعل القيادة مسؤولية مقيدة بالعدل والشورى لا امتيازا شخصيا، وأعطى الجماعة الجديدة مرجعية واضحة في زمن ما تزال فيه التحديات الداخلية والخارجية كثيرة ومتلاحقة."
+        },
+        {
+          "t": "q",
+          "x": "۞ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ بِٱلْقِسْطِ شُهَدَآءَ لِلَّهِ وَلَوْ عَلَىٰٓ أَنفُسِكُمْ أَوِ ٱلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ ۚ إِن يَكُنْ غَنِيًّا أَوْ فَقِيرًۭا فَٱللَّهُ أَوْلَىٰ بِهِمَا ۖ فَلَا تَتَّبِعُوا۟ ٱلْهَوَىٰٓ أَن تَعْدِلُوا۟ ۚ وَإِن تَلْوُۥٓا۟ أَوْ تُعْرِضُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًۭا",
+          "ref": "النساء: 135"
+        },
+        {
+          "t": "h2",
+          "x": "مسؤولية مقيدة بالعدل"
+        },
+        {
+          "t": "p",
+          "x": "منذ الأيام الأولى ظهر اهتمام الخليفة بضبط الشؤون المالية وجمع الزكاة وتنظيم الجيوش وإرسال الوفود إلى القبائل. لم تكن الخلافة لقبا تشريفا، بل مهام يومية تشمل القضاء والأمن والتعليم وإدارة الموارد. وحين واجهت الدولة اضطرابات الردة واجهها بحزم مع الدعوة إلى الرجوع عن الانقطاع. وقد مهدت هذه البداية لتجربة قيادة حافظت على وحدة المدينة وانتقلت بالجماعة من مرحلة التأسيس إلى مرحلة الدولة المنظمة."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ ٱسْتَجَابُوا۟ لِرَبِّهِمْ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ",
+          "ref": "الشورى: 38"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las obras de biografía e historia recuerdan que la reunión de la Saqifa tuvo lugar tras la muerte del Profeta, cuando los musulmanes de Medina deliberaban sobre la dirección de la comunidad. Destacó el nombre de Abu Bakr por su temprana presencia en el islam, su cercanía al Profeta y la confianza que inspiraba. La elección no surgió en el vacío, sino en una comunidad nueva que necesitaba seguridad, orientación pública y palabras de unidad compartidas por todos."
+        },
+        {
+          "t": "q",
+          "x": "[Y dijimos:] “¡Oh David! Ciertamente, te hemos hecho [profeta y, con ello, Nuestro] vice-gerente en la tierra: juzga, pues, entre los hombres con justicia, y no sigas vanos deseos, no sea que te aparten del camino de Dios: ¡ciertamente, a quienes se apartan del camino de Dios les aguarda un severo castigo por haber olvidado el Día del Ajuste de Cuentas!”",
+          "ref": "Corán 38:26"
+        },
+        {
+          "t": "h2",
+          "x": "La Saqifa y la aceptación general"
+        },
+        {
+          "t": "p",
+          "x": "La aceptación general confirmó lo decidido en la Saqifa, y la gente aceptó a Abu Bakr como dirigente de los musulmanes en Medina y en lo vinculado a ella. Su primer discurso, según relatan las fuentes, invitaba a obedecer la verdad, corregir al gobernante si erraba, proteger a los débiles y cumplir los derechos. Esta visión presentó el mando como una responsabilidad limitada por la justicia y la consulta, no como un privilegio personal, en tiempos de desafíos constantes."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Sed firmes en establecer la justicia, dando testimonio de la verdad por Dios, aunque sea en contra vuestra o de vuestros padres y parientes. Tanto si la persona es rica o pobre, el derecho de Dios está por encima de los [derechos] de ambos. No sigáis, pues, vuestros propios deseos, no sea que os apartéis de la justicia: porque si alteráis [la verdad], u os evadís, ¡ciertamente, Dios está bien informado de todo cuanto hacéis!",
+          "ref": "Corán 4:135"
+        },
+        {
+          "t": "h2",
+          "x": "Una responsabilidad limitada por la justicia"
+        },
+        {
+          "t": "p",
+          "x": "Desde los primeros días el califa atendió las finanzas, la recogida del zakat, la organización de los ejércitos y el envío de delegaciones a las tribus. El califato no fue un título honorífico, sino tareas diarias que incluían la justicia, la seguridad, la enseñanza y la gestión de los recursos. Cuando surgieron los trastornos de la apostasía, los afrontó con firmeza invitando al retorno. Así comenzó un gobierno que preservó la unidad de Medina y pasó de la fundación a la organización estatal."
+        },
+        {
+          "t": "q",
+          "x": "y que responden a [la llamada de] su Sustentador y son constantes en la oración; y que tienen por norma consultarse entre sí [en todos los asuntos de interés común]; y que gastan en los demás de lo que les damos como sustento;",
+          "ref": "Corán 42:38"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "بدأت خلافة أبي بكر بالسقيفة ثم البيعة العامة في المسجد، فكان الاختيار مبنيا على الثقة والسبق والشورى. جعل الخليفة القيادة مسؤولية عدل وحقوق وخدمة للناس، ونظم الشؤون المالية والعسكرية والإدارية منذ اليوم الأول. هذه البداية أسست لمرحلة دولة منظمة تواجه التحديات الداخلية وتحفظ وحدة الجماعة واستقرار المدينة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El califato de Abu Bakr comenzó en la Saqifa y se confirmó en la mezquita, sobre la confianza, la precedencia y la consulta. Presentó el mando como responsabilidad de justicia y servicio, y organizó finanzas, ejército y administración desde el primer día."
+        }
+      ]
+    }
+  }
+}

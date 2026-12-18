@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "history-0031",
+  "windowId": "history",
+  "number": 31,
+  "status": "published",
+  "titles": {
+    "ar": "ابن الهيثم والبصريات والتجريب العلمي",
+    "es": "Ibn al-Haytham, la óptica y el experimento científico"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "نشأ ابن الهيثم في البصرة في بيئة عربية علمية نشيطة، ثم انتقل إلى بغداد والقاهرة حيث عمل في الرياضيات والفلك والطب والبصريات. عرف في التاريخ العلمي بمنهج يجمع بين الملاحظة والقياس والاستدلال، وبكتابه الكبير في البصريات الذي غيّر فهم كيفية الرؤية وتفاعل الضوء مع الأجسام والعين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La obra de Ibn al-Haytham se desarrolló entre Basora, Bagdad y El Cairo, en un ambiente donde la matemática, la astronomía, la medicina y la óptica se cultivaban con intensidad. Es recordado por unir observación, medición y razonamiento, y por su gran libro de óptica, que transformó la comprensión de la visión y de la luz."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "بدأ ابن الهيثم مسيرته العلمية بدراسة الظواهر الطبيعية بسؤال دقيق: كيف ندرك الأشكال والألوان والمسافات؟ رفض الاعتماد على الانطباعات العامة وحدها، ودعا إلى بناء أدوات للتجربة وتسجيل النتائج بانتظام. في البصريات نقض الفكرة القديمة القائلة إن العين ترسل شعاعا إلى المرئي، وبين أن الضوء ينتقل من الجسم إلى العين، وأن الإبصار عملية مركبة تشترك فيها الحواس والعقل، فجاءت فكرته ثورة في تفسير الرؤية وفي طريقة اختبار الفروض."
+        },
+        {
+          "t": "q",
+          "x": "أَمَّنْ هُوَ قَٰنِتٌ ءَانَآءَ ٱلَّيْلِ سَاجِدًۭا وَقَآئِمًۭا يَحْذَرُ ٱلْءَاخِرَةَ وَيَرْجُوا۟ رَحْمَةَ رَبِّهِۦ ۗ قُلْ هَلْ يَسْتَوِى ٱلَّذِينَ يَعْلَمُونَ وَٱلَّذِينَ لَا يَعْلَمُونَ ۗ إِنَّمَا يَتَذَكَّرُ أُو۟لُوا۟ ٱلْأَلْبَٰبِ",
+          "ref": "الزمر: 9"
+        },
+        {
+          "t": "h2",
+          "x": "التجريب والقياس في البصريات"
+        },
+        {
+          "t": "p",
+          "x": "اعتمد ابن الهيثم تجارب منظمة على المرايا والمنشورات والفتحات الضيقة وانكسار الضوء، ودوّن ما يحدث عند تغير الزاوية والمسافة والمادة. لم يكتف بالوصف اللفظي، بل صار إلى قياس كمي وربط النتائج بقواعد رياضية، ثم عاد ليتحقق من التجربة مرة أخرى. هذا المنهج جعل البصريات فرعا تجريبيا مستقلا، وأثر لاحقا في الدراسات الأوروبية عندما ترجم كتابه ولقي انتشارا واسعا في الجامعات والمدارس العلمية."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِى خَلَقَ سَبْعَ سَمَٰوَٰتٍۢ طِبَاقًۭا ۖ مَّا تَرَىٰ فِى خَلْقِ ٱلرَّحْمَٰنِ مِن تَفَٰوُتٍۢ ۖ فَٱرْجِعِ ٱلْبَصَرَ هَلْ تَرَىٰ مِن فُطُورٍۢ",
+          "ref": "الملك: 3"
+        },
+        {
+          "t": "h2",
+          "x": "أثره العلمي وانتقال المعرفة"
+        },
+        {
+          "t": "p",
+          "x": "لم يقتصر أثر ابن الهيثم على البصريات، فقد كتب في الهندسة والفلك والمنطق ومسائل الحركة، وكان يرى أن النظر العقلي يحتاج إلى ترتيب وأدلة لا إلى تقليد الأقوال. انتقلت آثاره عبر الترجمة إلى اللاتينية، فأسهمت في تطوير علم الضوء والمنهج التجريبي في أوروبا، مع بقاء اسمه مرتبطا بالدقة والملاحظة. تبقى سيرته نموذجا على أن المعرفة تنمو حين تجتمع الأمانة في النقل مع الشجاعة في الاختبار والمراجعة."
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِۦ عِلْمٌ ۚ إِنَّ ٱلسَّمْعَ وَٱلْبَصَرَ وَٱلْفُؤَادَ كُلُّ أُو۟لَٰٓئِكَ كَانَ عَنْهُ مَسْـُٔولًۭا",
+          "ref": "الإسراء: 36"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Empezó estudiando los fenómenos naturales con una pregunta precisa: ¿cómo percibimos formas, colores y distancias? Rechazó apoyarse solo en impresiones generales y propuso construir instrumentos, registrar resultados y repetir las pruebas. En óptica criticó la idea antigua de que el ojo envía un rayo hacia lo visible y mostró que la luz va del objeto al ojo, en un proceso donde intervienen sentidos y razón. Así cambió la explicación de la visión y el modo de comprobar hipótesis."
+        },
+        {
+          "t": "q",
+          "x": "O [¿es que te consideras igual a] aquel que adora [a Dios] con devoción durante la noche, postrado o de pie [en oración], temiendo la Otra Vida, y anhelando la gracia de su Sustentador?”Di: “¿Pueden ser considerados iguales los que saben y los que no saben?”¡[Pero] sólo tienen presente esto los dotados de perspicacia!",
+          "ref": "Corán 39:9"
+        },
+        {
+          "t": "h2",
+          "x": "Experimento y medida en óptica"
+        },
+        {
+          "t": "p",
+          "x": "Ibn al-Haytham realizó experimentos ordenados con espejos, prismas, aberturas estrechas y refracción de la luz, anotando qué ocurría al cambiar el ángulo, la distancia o el material. No se contentó con descripciones verbales: midió, relacionó los resultados con reglas matemáticas y volvió a comprobarlos. Ese método convirtió la óptica en una ciencia experimental autónoma e influyó después en Europa cuando su libro fue traducido al latín y difundido en escuelas y universidades."
+        },
+        {
+          "t": "q",
+          "x": "[Bendito] Aquel que ha creado siete cielos en perfecta armonía entre sí: no hallarás el menor fallo en la creación del Más Misericordioso. Mira de nuevo: ¿puedes ver alguna fisura?",
+          "ref": "Corán 67:3"
+        },
+        {
+          "t": "h2",
+          "x": "Su huella y la transmisión del saber"
+        },
+        {
+          "t": "p",
+          "x": "Su influencia no se limitó a la óptica: escribió sobre geometría, astronomía, lógica y movimiento, convencido de que el razonamiento necesita orden y pruebas, no mera repetición de autoridades. Sus obras pasaron al latín y contribuyeron al desarrollo de la ciencia de la luz y del método experimental en Europa. Su nombre queda asociado a la precisión y a la observación, ejemplo de que el conocimiento crece cuando la fidelidad al registrar se une a la revisión valiente."
+        },
+        {
+          "t": "q",
+          "x": "Y no te ocupes de aquello de lo que no tienes conocimiento: ¡en verdad, el oído, la vista y el corazón --todos ellos-- habrán de responder por ello [en el Día del Juicio]!",
+          "ref": "Corán 17:36"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يظهر ابن الهيثم كيف يتحول الفضول إلى علم إذا صاحبه قياس وتجريب ومراجعة. نقد الأفكار الموروثة بالدليل لا بالخصومة، فأسس فهما جديدا للرؤية والضوء، وترك إرثا انتقل إلى جامعات أوروبا. درسه اليومي أن المعرفة القوية تبنى بالسؤال الدقيق والتجربة الصادقة والتوثيق الأمين للنتائج قبل إعلان الحكم النهائي على الظواهر الطبيعية المختلفة دائما."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección de Ibn al-Haytham es que la curiosidad se vuelve ciencia cuando la acompaña la medida, el experimento y la revisión. Criticó las ideas heredadas con pruebas, no con disputas, y dejó una huella que llegó a las universidades europeas. Su ejemplo enseña que el conocimiento sólido nace de preguntas precisas, registros fieles y repetición paciente antes de afirmar una conclusión sobre los fenómenos observados."
+        }
+      ]
+    }
+  }
+}

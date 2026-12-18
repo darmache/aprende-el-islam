@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "history-0005",
+  "windowId": "history",
+  "number": 5,
+  "status": "published",
+  "titles": {
+    "ar": "فتوحات الشام والعراق في خلافة عمر",
+    "es": "Las conquistas de Sham e Irak con Umar"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في خلافة عمر بن الخطاب انطلقت جيوش المسلمين إلى الشام والعراق فواجهت دولتين كبيرتين هما الروم والفرس. لم تكن الفتوحات مجرد معارك، بل إدارة مدن وعودة أمن وحفظ حقوق لأهل البلاد. بقيادة قادة مجربين مثل خالد بن الوليد وأبي عبيدة بن الجراح وسعد بن أبي وقاص انتشر الأمن وتحولت أراض واسعة إلى ولايات منظمة تابعة للمدينة في زمن قصير نسبيا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En el califato de Umar ibn al-Jattab los ejércitos marcharon a Sham e Irak contra bizantinos y persas. Las conquistas no fueron solo batallas, sino gestión de ciudades, seguridad y derechos de la población. Con jefes como Jalid ibn al-Walid y Sad ibn Abi Waqqas, vastas tierras se volvieron provincias organizadas de Medina."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "بدأت فتوحات الشام بعد وفاة النبي بقيادة أبي بكر ثم اشتدت في عهد عمر، فتوجهت الجيوش إلى دمشق والأردن وفلسطين وساحل البحر. انتصر المسلمون في اليرموك وفتحوا المدن الكبرى بالصلح غالبا، فحفظوا الكنائس والأموال وحقوق السكان. أدرك القادة أن أهل الشام أهل حضارة وتجارة، فعاملوهم بعدل وتركوا لهم دينهم وأموالهم مقابل خراج معلوم يحفظ الأمن والطرق والأسواق في البلاد."
+        },
+        {
+          "t": "q",
+          "x": "غُلِبَتِ ٱلرُّومُ",
+          "ref": "الروم: 2"
+        },
+        {
+          "t": "h2",
+          "x": "فتح الشام وإدارة المدن المفتوحة"
+        },
+        {
+          "t": "p",
+          "x": "في العراق واجه المسلمون الفرس في القادسية ونهاوند، وانتهى الأمر إلى سقوط دولة فارس وانتقال أرض السواد إلى إدارة المسلمين. نظم عمر الأرض والخراج وترك الفلاحين على أعمالهم يحصدون ويبيعون بحرية. بهذا لم يكن الفتح تغييرا في الحكام فقط، بل تنظيما للزراعة والضرائب والمال، فاستمرت الحياة اليومية للناس واستفادت الدولة من موارد غنية منظمة في الأقاليم."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ لِلَّهِ شُهَدَآءَ بِٱلْقِسْطِ ۖ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ عَلَىٰٓ أَلَّا تَعْدِلُوا۟ ۚ ٱعْدِلُوا۟ هُوَ أَقْرَبُ لِلتَّقْوَىٰ ۖ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ خَبِيرٌۢ بِمَا تَعْمَلُونَ",
+          "ref": "المائـدة: 8"
+        },
+        {
+          "t": "h2",
+          "x": "العراق وسقوط فارس وتنظيم السواد"
+        },
+        {
+          "t": "p",
+          "x": "نجاح فتوحات عمر يعود إلى التخطيط والشورى واختيار القادة الأكفاء وربط الجيوش بالدواوين والخزينة المركزية. كان الخليفة يوجه رسائله إلى القادة ويحاسب العمال ويعزل من ثبت ظلمه، فاجتمعت القوة العسكرية مع الرقابة الإدارية. لذلك تحولت الفتوحات من انتصارات ميدانية إلى دولة مترامية تحفظ الأمن وتدير المدن والقرى بنظام واحد عادل نسبيا في ذلك العصر على امتداد الأقاليم الواسعة."
+        },
+        {
+          "t": "q",
+          "x": "وَأَعِدُّوا۟ لَهُم مَّا ٱسْتَطَعْتُم مِّن قُوَّةٍۢ وَمِن رِّبَاطِ ٱلْخَيْلِ تُرْهِبُونَ بِهِۦ عَدُوَّ ٱللَّهِ وَعَدُوَّكُمْ وَءَاخَرِينَ مِن دُونِهِمْ لَا تَعْلَمُونَهُمُ ٱللَّهُ يَعْلَمُهُمْ ۚ وَمَا تُنفِقُوا۟ مِن شَىْءٍۢ فِى سَبِيلِ ٱللَّهِ يُوَفَّ إِلَيْكُمْ وَأَنتُمْ لَا تُظْلَمُونَ",
+          "ref": "الأنفال: 60"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las conquistas de Sham comenzaron tras la muerte del Profeta en tiempos de Abu Bakr y se intensificaron con Umar, y los ejércitos avanzaron hacia Damasco, Jordania, Palestina y la costa. Los musulmanes vencieron en el Yarmuk y abrieron las grandes ciudades, a menudo por acuerdo, preservando iglesias, bienes y derechos de la población. Los jefes comprendieron que la gente de Sham era culta y comerciante, y la trataron con justicia dejándole su religión y sus bienes a cambio de un jarach conocido que preservara seguridad, caminos y mercados."
+        },
+        {
+          "t": "q",
+          "x": "LOS BIZANTINOS han sido vencidos",
+          "ref": "Corán 30:2"
+        },
+        {
+          "t": "h2",
+          "x": "La conquista de Sham y la gestión de las ciudades"
+        },
+        {
+          "t": "p",
+          "x": "En Irak los musulmanes se enfrentaron a los persas en al-Qadisiyya y Nahawand, y el resultado fue la caída del Estado persa y el paso de la tierra de Sawad a la administración musulmana. Umar organizó la tierra y el jarach y dejó a los campesinos en sus trabajos cosechando y vendiendo con libertad. Así, la conquista no fue solo un cambio de gobernantes, sino una organización de la agricultura, los impuestos y las finanzas que mantuvo la vida diaria."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Sed firmes en vuestra lealtad a Dios, dando testimonio de la verdad con toda equidad; y que el odio hacia otros no os haga desviaros de la justicia. Sed justos: esto es lo más afín a la consciencia de Dios. Y manteneos conscientes de Dios: en verdad, Dios está bien informado de todo cuanto hacéis.",
+          "ref": "Corán 5:8"
+        },
+        {
+          "t": "h2",
+          "x": "Irak, la caída de Persia y la organización de Sawad"
+        },
+        {
+          "t": "p",
+          "x": "El éxito de las conquistas de Umar se debió a la planificación, a la consulta, a la elección de jefes capaces y a vincular los ejércitos con los diwanes y el tesoro central. El califa enviaba mensajes a los comandantes, supervisaba a los funcionarios y destituía a quien resultaba injusto, uniendo la fuerza militar con el control administrativo. Por eso las conquistas se transformaron en un Estado extenso que preservaba la seguridad y administraba ciudades y aldeas con un orden relativamente justo para su época."
+        },
+        {
+          "t": "q",
+          "x": "Así pues, preparad contra ellos todas las fuerzas y caballos de batalla que podáis reunir, para desalentar con ello a los enemigos de Dios, que son también enemigos vuestros, y a otros aparte de ellos que no conocéis, [pero que] Dios si conoce; y cualquier bien que gastéis por la causa de Dios os será devuelto cumplidamente, y no se os hará injusticia.",
+          "ref": "Corán 8:60"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "فتح المسلمون الشام والعراق في خلافة عمر بن الخطاب بعد مواجهة الروم والفرس، فلم تقتصر الفتوحات على المعارك بل شملت إدارة المدن والأرض والضرائب. حافظ القادة على حقوق السكان وأموالهم وكنائسهم، ونظمت الأرض والخراج بعدل. نجحت هذه المرحلة بالتخطيط والشورى واختيار القادة وربط الجيوش بالخزينة والدواوين المنظمة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los musulmanes conquistaron Sham e Irak con Umar tras vencer a bizantinos y persas. No vencieron solo en batallas: administraron ciudades, tierras e impuestos y preservaron derechos y bienes de la población. El éxito vino de planificación, consulta y ejércitos vinculados al tesoro y los registros."
+        }
+      ]
+    }
+  }
+}

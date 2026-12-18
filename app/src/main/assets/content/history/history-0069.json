@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "history-0069",
+  "windowId": "history",
+  "number": 69,
+  "status": "published",
+  "titles": {
+    "ar": "الحرب العالمية الأولى ونهاية الدولة العثمانية",
+    "es": "La Primera Guerra Mundial y el fin del Estado otomano"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "دخلت الدولة العثمانية الحرب العالمية الأولى سنة ألف وتسعمائة وأربعة عشر إلى جانب دول الوسط، فخاضت معارك على جبهات بعيدة من القفقاس إلى قناة السويس ومن غاليبولي إلى بلاد الرافدين وفلسطين. أدت سنوات الحرب إلى خسائر بشرية ومجاعات وأوبئة وتعبئة قاسية، ثم انتهت بهدنة مودروس سنة ألف وتسعمائة وثمانية عشر وتفكيك أراضي الدولة تدريجيًا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Estado otomano entró en la Primera Guerra Mundial en mil novecientos catorce junto a las Potencias Centrales y combatió desde el Cáucaso hasta Suez y desde Galípoli hasta Mesopotamia y Palestina. Años de guerra trajeron pérdidas, hambrunas y epidemias, hasta el armisticio de Mudros en mil novecientos dieciocho."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "اتخذت قيادة الاتحاد والترقي قرار الارتباط بألمانيا في صيف سنة ألف وتسعمائة وأربعة عشر، فدخلت البحرية العثمانية العمليات في البحر الأسود. واجهت الدولة جبهات متزامنة استنزفت جنودها ومواردها، ففي القفقاس هزمت الجيوش العثمانية هزائم ثقيلة أمام الروس، بينما صدت الغزو البحري في غاليبولي سنة ألف وتسعمائة وخمسة عشر. كان النجاح في المضائق انتصارًا عسكريًا مهمًا، لكنه لم يعوض خسائر الجبهات الأخرى ولا أزمة التموين في المدن."
+        },
+        {
+          "t": "q",
+          "x": "ظَهَرَ ٱلْفَسَادُ فِى ٱلْبَرِّ وَٱلْبَحْرِ بِمَا كَسَبَتْ أَيْدِى ٱلنَّاسِ لِيُذِيقَهُم بَعْضَ ٱلَّذِى عَمِلُوا۟ لَعَلَّهُمْ يَرْجِعُونَ",
+          "ref": "الروم: 41"
+        },
+        {
+          "t": "h2",
+          "x": "جبهات كثيرة وموارد مستنزفة"
+        },
+        {
+          "t": "p",
+          "x": "في بلاد الرافدين حقق العثمانيون نصرًا في كوت ثم فقدوا بغداد سنة ألف وتسعمائة وسبع عشرة، وفي فلسطين تراجعت قواتهم أمام البريطانيين حتى سقطت القدس ودمشق. اندلعت الثورة العربية سنة ألف وتسعمائة وست عشرة بدعم بريطاني، فتعقد الموقف العثماني في الحجاز والشام. وفي الداخل عانى السكان من حصار بحري وانهيار نقل ومجاعة ضربت لبنان وسوريا وبعض مناطق الأناضول، فمات مئات الآلاف بحسب تقديرات المؤرخين."
+        },
+        {
+          "t": "q",
+          "x": "قَدْ خَلَتْ مِن قَبْلِكُمْ سُنَنٌۭ فَسِيرُوا۟ فِى ٱلْأَرْضِ فَٱنظُرُوا۟ كَيْفَ كَانَ عَٰقِبَةُ ٱلْمُكَذِّبِينَ",
+          "ref": "ال عمران: 137"
+        },
+        {
+          "t": "h2",
+          "x": "انهيار الجبهات والأزمة الداخلية"
+        },
+        {
+          "t": "p",
+          "x": "وقعت هدنة مودروس في الثلاثين من أكتوبر سنة ألف وتسعمائة وثمانية عشر، فانسحبت الجيوش العثمانية واحتل الحلفاء إسطنبول وبعض المضائق والمدن. قسمت المعاهدات والاتفاقات السرية مناطق الدولة بين بريطانيا وفرنسا وإيطاليا، وأنشئت انتدابات فوق الشام والعراق. ألغيت السلطنة سنة ألف وتسعمائة واثنتين وعشرين، ثم أعلنت الجمهورية التركية سنة ألف وتسعمائة وثلاث وعشرين، فانتهى الكيان العثماني الذي دام أكثر من ستة قرون."
+        },
+        {
+          "t": "q",
+          "x": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًۭا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
+          "ref": "البقرة: 286"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La dirección del Comité de Unión y Progreso decidió vincularse a Alemania en el verano de mil novecientos catorce, y la marina otomana entró en operaciones en el mar Negro. El Estado afrontó frentes simultáneos que agotaron soldados y recursos: en el Cáucaso los ejércitos otomanos sufrieron duras derrotas ante Rusia, mientras rechazaban la invasión naval en Galípoli en mil novecientos quince. El éxito en los estrechos fue una victoria militar importante, pero no compensó las pérdidas de otros frentes ni la crisis de abastecimiento en las ciudades."
+        },
+        {
+          "t": "q",
+          "x": "[Dado que se han olvidado de Dios,] la corrupción ha hecho su aparición en la tierra y en el mar como consecuencia de lo que ha hecho la mano del hombre: y por ello les hará saborear [el daño de] algunas de sus obras, para que vuelvan [al camino recto].",
+          "ref": "Corán 30:41"
+        },
+        {
+          "t": "h2",
+          "x": "Muchos frentes y recursos agotados"
+        },
+        {
+          "t": "p",
+          "x": "En Mesopotamia los otomanos lograron una victoria en Kut y luego perdieron Bagdad en mil novecientos diecisiete, y en Palestina sus fuerzas retrocedieron ante los británicos hasta caer Jerusalén y Damasco. La Revuelta Árabe estalló en mil novecientos dieciséis con apoyo británico, y la situación otomana se complicó en el Hiyaz y el Levante. En el interior, la población sufrió bloqueo naval, colapso del transporte y una hambruna que golpeó el Líbano, Siria y partes de Anatolia, con cientos de miles de muertos según estimaciones de los historiadores."
+        },
+        {
+          "t": "q",
+          "x": "[MUCHOS] MODOS de vida han desaparecido antes de vosotros. Recorred, pues, la tierra y contemplad cual fue el fin de quienes desmintieron la verdad:",
+          "ref": "Corán 3:137"
+        },
+        {
+          "t": "h2",
+          "x": "Colapso de los frentes y crisis interior"
+        },
+        {
+          "t": "p",
+          "x": "El armisticio de Mudros se firmó el treinta de octubre de mil novecientos dieciocho, y los ejércitos otomanos se retiraron, mientras los aliados ocupaban Estambul y partes de los estrechos y las ciudades. Los tratados y acuerdos secretos dividieron las regiones del Estado entre Gran Bretaña, Francia e Italia, y se crearon mandatos sobre el Levante e Irak. El sultanato fue abolido en mil novecientos veintidós, y en mil novecientos veintitrés se proclamó la República de Turquía, terminando así la entidad otomana que había durado más de seis siglos."
+        },
+        {
+          "t": "q",
+          "x": "\"Dios no impone a nadie sino en la medida de su capacidad: a su favor tendrá el bien que haga, y en su contra el mal que haga.\"¡Oh Sustentador nuestro! ¡No nos culpes si olvidamos o erramos, sin querer!\"¡Oh Sustentador nuestro! ¡No nos impongas una carga como la que impusiste sobre los que nos precedieron! ¡Oh Sustentador nuestro! ¡No nos hagas llevar una carga que no podamos soportar!\"¡Y borra nuestras faltas, perdónanos y concédenos Tu misericordia! ¡Tú eres nuestro Supremo Señor: auxílianos, pues, contra las gentes que rechazan la verdad!\"",
+          "ref": "Corán 2:286"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أنهت الحرب العالمية الأولى الدولة العثمانية بعد خسائر بشرية وضغط اقتصادي على جبهات واسعة من القفقاس إلى فلسطين. بهدنة مودروس سنة ألف وتسعمائة وثمانية عشر بدأ تفكيك الأراضي، ثم ألغيت السلطنة وأعلنت الجمهورية التركية، فكتبت نهاية ستة قرون من الحكم العثماني وبداية كيانات سياسية جديدة في المنطقة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La Primera Guerra Mundial puso fin al Estado otomano tras pérdidas y presión económica en frentes desde el Cáucaso hasta Palestina. Con Mudros en mil novecientos dieciocho comenzó el desmantelamiento territorial, luego se abolió el sultanato y se proclamó la República de Turquía."
+        }
+      ]
+    }
+  }
+}

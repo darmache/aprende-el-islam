@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "history-0010",
+  "windowId": "history",
+  "number": 10,
+  "status": "published",
+  "titles": {
+    "ar": "الشورى في اختيار الخلفاء الراشدين",
+    "es": "La consulta en la elección de los califas rectos"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قامت الخلافة الراشدة على الشورى في اختيار القائد وتدبير الشؤون. لم يورث أبو بكر ولا عمر الحكم لأبنائهما، بل اتبعت طرق مختلفة، من البيعة العامة إلى ترشيح أهل الحل والعقد. جعل هذا النظام القيادة مشروطة بالكفاءة والعدل والقبول، وحفظ للأمة حق المشاركة والنصح والمراجعة الهادئة في المجتمع."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El califato recto se basó en la consulta para elegir al dirigente y gestionar asuntos públicos. Abu Bakr y Umar no heredaron el gobierno a sus hijos, sino que se siguieron caminos distintos, desde la aceptación general hasta un consejo. El mando quedó sujeto a capacidad, justicia y aceptación."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "بدأت الشورى في السقيفة حين اجتمع الأنصار والمهاجرون للتشاور في أمر القيادة بعد وفاة النبي، ثم انتهوا إلى بيعة أبي بكر لما عرف عنه من سبق وثقة. لم يكن القرار فرديا، بل نابعا من تداول بين رجال المدينة وقادتها. وبعد بيعة أبي بكر في السقيفة جاءت البيعة العامة في المسجد فأكدت أن القيادة في الإسلام عقد يقوم على القبول والثقة المتبادلة بين الحاكم والمحكومين."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ ٱسْتَجَابُوا۟ لِرَبِّهِمْ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ",
+          "ref": "الشورى: 38"
+        },
+        {
+          "t": "h2",
+          "x": "الشورى تبدأ في السقيفة"
+        },
+        {
+          "t": "p",
+          "x": "عهد أبو بكر إلى عمر بن الخطاب بعد مشاورة كبار الصحابة، وقبل الناس ذلك الترشيح في المسجد. أما عمر فلم يعهد لابنه بل جعل الأمر شورى بين ستة من كبار الصحابة هم عثمان وعلي وطلحة والزبير وعبد الرحمن بن عوف وسعد بن أبي وقاص. انتهى اختيار عثمان ثم جاء علي ببيعة عامة، فتنوعت طرق الاختيار وبقي مبدأ التشاور وقبول الجماعة حاكما في كل مرة."
+        },
+        {
+          "t": "q",
+          "x": "فَبِمَا رَحْمَةٍۢ مِّنَ ٱللَّهِ لِنتَ لَهُمْ ۖ وَلَوْ كُنتَ فَظًّا غَلِيظَ ٱلْقَلْبِ لَٱنفَضُّوا۟ مِنْ حَوْلِكَ ۖ فَٱعْفُ عَنْهُمْ وَٱسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِى ٱلْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَوَكِّلِينَ",
+          "ref": "ال عمران: 159"
+        },
+        {
+          "t": "h2",
+          "x": "طرق مختلفة ومبدأ واحد"
+        },
+        {
+          "t": "p",
+          "x": "ليست الشورى مجرد اجتماع شكلي، بل ثقافة تحترم النصح العلني وتقبل مراجعة الحاكم عند الخطأ وتصون حقوق الناس. وقد مارسها الراشدون بدرجات مختلفة، فكانوا يستمعون للناس في المسجد ويشاورون الولاة والقضاة والعلماء في قضايا الأموال والحروب والأرض. هذا الإرث يعلمنا اليوم أن شرعية القيادة تحتاج كفاءة وعدلا وقبولا واسعا، وأن استمرارها يتطلب مؤسسات تشاور حقيقية تحفظ الوحدة وتمنع الاستبداد الفردي."
+        },
+        {
+          "t": "q",
+          "x": "يَٰدَاوُۥدُ إِنَّا جَعَلْنَٰكَ خَلِيفَةًۭ فِى ٱلْأَرْضِ فَٱحْكُم بَيْنَ ٱلنَّاسِ بِٱلْحَقِّ وَلَا تَتَّبِعِ ٱلْهَوَىٰ فَيُضِلَّكَ عَن سَبِيلِ ٱللَّهِ ۚ إِنَّ ٱلَّذِينَ يَضِلُّونَ عَن سَبِيلِ ٱللَّهِ لَهُمْ عَذَابٌۭ شَدِيدٌۢ بِمَا نَسُوا۟ يَوْمَ ٱلْحِسَابِ",
+          "ref": "ص: 26"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La consulta comenzó en la Saqifa, cuando los ansar y los muhayirun se reunieron para deliberar sobre la dirección tras la muerte del Profeta Muhammad (la paz sea con él) y terminaron aceptando a Abu Bakr por su precedencia y confianza. La decisión no fue individual, sino fruto de deliberación entre los hombres y jefes de Medina. Después de la aceptación en la Saqifa vino la aceptación general en la mezquita, que confirmó que el gobierno en el islam es un pacto basado en la aceptación y la confianza mutua entre gobernante y gobernados."
+        },
+        {
+          "t": "q",
+          "x": "y que responden a [la llamada de] su Sustentador y son constantes en la oración; y que tienen por norma consultarse entre sí [en todos los asuntos de interés común]; y que gastan en los demás de lo que les damos como sustento;",
+          "ref": "Corán 42:38"
+        },
+        {
+          "t": "h2",
+          "x": "La consulta comienza en la Saqifa"
+        },
+        {
+          "t": "p",
+          "x": "Abu Bakr confió el gobierno a Umar ibn al-Jattab tras consultar a los grandes compañeros, y la gente aceptó esa designación en la mezquita. Umar, en cambio, no lo confió a su hijo, sino que sometió el asunto a consulta entre seis grandes compañeros: Uzman, Ali, Talha, al-Zubayr, Abd al-Rahman ibn Awf y Sad ibn Abi Waqqas. La elección recayó en Uzman, y después Ali llegó mediante aceptación general, de modo que variaron los caminos pero permaneció en cada caso el principio de consulta y aceptación comunitaria."
+        },
+        {
+          "t": "q",
+          "x": "Y fue por una misericordia de Dios, que trataste [Oh Profeta] con suavidad a tus seguidores: porque si hubieras sido severo y duro de corazón, ciertamente, se habrían apartado de ti. Así pues, perdónales y pide perdón por ellos.Y consulta con ellos en todos los asuntos de interés público; luego, cuando hayas tomado una decisión, pon tu confianza en Dios: pues, ciertamente, Dios ama a quienes ponen su confianza en Él.",
+          "ref": "Corán 3:159"
+        },
+        {
+          "t": "h2",
+          "x": "Caminos distintos y un solo principio"
+        },
+        {
+          "t": "p",
+          "x": "La consulta no es una simple reunión formal, sino una cultura que respeta el consejo público, acepta revisar al gobernante cuando yerra y protege los derechos de la gente. Los califas rectos la practicaron en grados distintos, escuchando a la población en la mezquita y consultando a gobernadores, jueces y sabios sobre fondos, guerras y tierras. Este legado enseña hoy que la legitimidad del mando necesita capacidad, justicia y amplia aceptación, y que su continuidad exige instituciones reales de consulta que preserven la unidad e impidan el autoritarismo individual."
+        },
+        {
+          "t": "q",
+          "x": "[Y dijimos:] “¡Oh David! Ciertamente, te hemos hecho [profeta y, con ello, Nuestro] vice-gerente en la tierra: juzga, pues, entre los hombres con justicia, y no sigas vanos deseos, no sea que te aparten del camino de Dios: ¡ciertamente, a quienes se apartan del camino de Dios les aguarda un severo castigo por haber olvidado el Día del Ajuste de Cuentas!”",
+          "ref": "Corán 38:26"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قامت الخلافة الراشدة على الشورى في اختيار القادة وتدبير الشؤون، فتنوعت الطرق من السقيفة والبيعة العامة إلى ترشيح عمر وشورى الستة. لم يورث الحكم لأبناء، بل بقي مشروطا بالكفاءة والعدل والقبول العام. هذا الإرث يعلم اليوم أن القيادة تحتاج تشاورا حقيقيا ونصحا محترما ومراجعة عند الخطأ لحفظ الوحدة ومنع الاستبداد."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El califato recto se basó en la consulta, con caminos variados desde la Saqifa hasta el consejo de los seis. El gobierno no se heredó, sino que exigió capacidad, justicia y aceptación. Hoy enseña consulta real y revisión ante el error para preservar la unidad."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "history-0066",
+  "windowId": "history",
+  "number": 66,
+  "status": "published",
+  "titles": {
+    "ar": "إدارة الولايات العثمانية والأيالات الكبرى",
+    "es": "La administración de las provincias otomanas"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قسم العثمانيون أراضيهم الواسعة إلى ولايات كبيرة تعرف بالأيالات، يدير كل واحدة منها والٍ يعينه السلطان ويحاسبه عند الحاجة. لم تكن السيطرة المركزية متماثلة في كل مكان، فبينما كانت الأناضول والبلقان قريبتين من العاصمة وتحت رقابة مباشرة، تمتعت مناطق بعيدة مثل مصر والحجاز بقدر أكبر من الاستقلال العملي."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los otomanos dividieron sus vastas tierras en grandes provincias llamadas eyalets, cada una gobernada por un beylerbey nombrado por el sultán y responsable ante él. El control central no fue uniforme, pues Anatolia y los Balcanes, cercanos a la capital, quedaron bajo vigilancia directa, mientras regiones lejanas como Egipto y el Hiyaz disfrutaron de mayor autonomía práctica."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تكونت الإيالة عادة من عدة سناجق صغيرة، على رأس كل منها سنجق باي مسؤول عن الأمن وجمع الفرسان المحليين. كان الوالي الكبير يجمع بين الإدارة والجيش والقضاء الإداري، ويعاونه دفتردار للمالية وقاضٍ للشرع وكاتب للمراسلات. أرسلت السجلات من الولايات إلى العاصمة لتوثيق الضرائب والتعيينات، ورفعت التقارير عن التمردات والفيضانات ونقص المحاصيل حتى تستطيع الحكومة المركزية التدخل متى تعطلت الأمور."
+        },
+        {
+          "t": "q",
+          "x": "يَٰدَاوُۥدُ إِنَّا جَعَلْنَٰكَ خَلِيفَةًۭ فِى ٱلْأَرْضِ فَٱحْكُم بَيْنَ ٱلنَّاسِ بِٱلْحَقِّ وَلَا تَتَّبِعِ ٱلْهَوَىٰ فَيُضِلَّكَ عَن سَبِيلِ ٱللَّهِ ۚ إِنَّ ٱلَّذِينَ يَضِلُّونَ عَن سَبِيلِ ٱللَّهِ لَهُمْ عَذَابٌۭ شَدِيدٌۢ بِمَا نَسُوا۟ يَوْمَ ٱلْحِسَابِ",
+          "ref": "ص: 26"
+        },
+        {
+          "t": "h2",
+          "x": "الوالِي والسنجق والقاضي"
+        },
+        {
+          "t": "p",
+          "x": "ارتبطت إدارة الولايات بنظام الإقطاع العسكري وسجلات التحرير التي تحدد دخل كل قرية وحصة فرسانها من التيمار. في القرون الأولى كان الفرسان ملزمين بالحضور للحملات بأسلحة وخيول تناسب دخلهم، فشكلت الولايات مصدرًا بشريًا وماليًا للدولة. ومع مرور الزمن تحول كثير من الإقطاعات إلى التزام ضريبي يجمعه ملتزمون مقابل مبلغ ثابت، فازداد نفوذ الأعيان المحليين وظهرت صعوبات في مراقبة الجباية."
+        },
+        {
+          "t": "q",
+          "x": "مَّآ أَفَآءَ ٱللَّهُ عَلَىٰ رَسُولِهِۦ مِنْ أَهْلِ ٱلْقُرَىٰ فَلِلَّهِ وَلِلرَّسُولِ وَلِذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَٱبْنِ ٱلسَّبِيلِ كَىْ لَا يَكُونَ دُولَةًۢ بَيْنَ ٱلْأَغْنِيَآءِ مِنكُمْ ۚ وَمَآ ءَاتَىٰكُمُ ٱلرَّسُولُ فَخُذُوهُ وَمَا نَهَىٰكُمْ عَنْهُ فَٱنتَهُوا۟ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۖ إِنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+          "ref": "الحشر: 7"
+        },
+        {
+          "t": "h2",
+          "x": "الإقطاع والضرائب في الولايات"
+        },
+        {
+          "t": "p",
+          "x": "عدلت المسافات الشاسعة طبيعة الحكم، ففي مصر مثلًا بقيت أسر محلية وموظفون أقباط وعرب يديرون شؤونًا يومية كبرى، بينما احتفظت الحجاز بعلاقة خاصة مع خدمة الحج ومكة والمدينة. وكان الأعيان والشيوخ والقضاة وسطاء بين السكان والحكومة يفصلون في النزاعات ويرفعون الشكاوى عبر العرائض إلى الوالي أو الديوان. بهذه الوساطات استطاعت إمبراطورية مترامية أن تعمل دون حضور دائم للسلطان في كل مدينة وقرية."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍۢ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًۭا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌۭ",
+          "ref": "الحجرات: 13"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Cada eyalet solía componerse de varios distritos menores, al frente de cada uno de los cuales había un sanjakbey responsable de la seguridad y de reunir a los jinetes locales. El gran gobernador unía administración, ejército y justicia administrativa, auxiliado por un tesorero, un juez y escribanos. Los registros viajaban desde las provincias a la capital para documentar impuestos y nombramientos, y se informaba de rebeliones, inundaciones y malas cosechas para que el gobierno central pudiera intervenir cuando fallaban las cosas."
+        },
+        {
+          "t": "q",
+          "x": "[Y dijimos:] “¡Oh David! Ciertamente, te hemos hecho [profeta y, con ello, Nuestro] vice-gerente en la tierra: juzga, pues, entre los hombres con justicia, y no sigas vanos deseos, no sea que te aparten del camino de Dios: ¡ciertamente, a quienes se apartan del camino de Dios les aguarda un severo castigo por haber olvidado el Día del Ajuste de Cuentas!”",
+          "ref": "Corán 38:26"
+        },
+        {
+          "t": "h2",
+          "x": "El gobernador, el distrito y el juez"
+        },
+        {
+          "t": "p",
+          "x": "La administración provincial se vinculó al sistema de concesiones militares y a los registros catastrales que determinaban los ingresos de cada aldea y la parte de sus jinetes en el timar. En los primeros siglos, los jinetes debían acudir a campaña con armas y caballos acordes con sus ingresos, y las provincias fueron fuente humana y financiera del Estado. Con el tiempo, muchas concesiones se convirtieron en arrendamiento fiscal recogido por recaudadores a cambio de una suma fija, y creció el poder de los notables locales."
+        },
+        {
+          "t": "q",
+          "x": "Todo lo que Dios entregue a Su Enviado de [el botín capturado a] la gente de las ciudades pertenece a Dios y al Enviado, y a los parientes [de creyentes fallecidos], a los huérfanos, a los necesitados, y al viajero, para que no [sea un beneficio que] circule entre aquellos de vosotros que sean [ya] ricos. Así pues, aceptad [complacidos] lo que el Enviado os dé [de ello], y absteneos de [exigir] lo que os niegue; y sed conscientes de Dios: pues, ciertamente, Dios es severo dando escarmiento.",
+          "ref": "Corán 59:7"
+        },
+        {
+          "t": "h2",
+          "x": "Concesiones e impuestos en las provincias"
+        },
+        {
+          "t": "p",
+          "x": "Las enormes distancias modificaron la naturaleza del gobierno: en Egipto, por ejemplo, familias locales y funcionarios coptos y árabes gestionaban grandes asuntos cotidianos, mientras el Hiyaz conservaba un vínculo especial con el servicio de la peregrinación y con La Meca y Medina. Los notables, los jeques y los jueces mediaban entre la población y el gobierno, resolvían pleitos y elevaban quejas mediante peticiones. Con estas mediaciones, un imperio extenso pudo funcionar sin la presencia permanente del sultán en cada ciudad y aldea."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh gentes! Ciertamente, os hemos creado a todos de varón y hembra, y os hemos hecho naciones y tribus, para que os reconozcáis unos a otros. Realmente, el más noble de vosotros ante Dios es aquel que es más profundamente consciente de Él. Ciertamente, Dios es omnisciente, consciente de todo.",
+          "ref": "Corán 49:13"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أدار العثمانيون الولايات عبر إيالات يرأسها ولاة معينون، وسناجق يشرف عليها أمراء محليون، وقضاة وموظفو مالية يسجلون الضرائب والتعيينات. ضمن هذا النظام موارد البلاد وجنانها، لكنه سمح أيضًا باستقلال عملي في المناطق البعيدة وبنفوذ متزايد للأعيان مع تحول الإقطاعات إلى التزامات ضريبية عبر القرون."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los otomanos administraron las provincias mediante eyalets con gobernadores nombrados, distritos locales, jueces y funcionarios que registraban impuestos. El sistema aseguró recursos, pero permitió autonomía en regiones lejanas y creció el poder de los notables al convertirse las concesiones en arrendamientos fiscales."
+        }
+      ]
+    }
+  }
+}

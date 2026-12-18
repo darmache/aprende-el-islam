@@ -1,6 +1,1087 @@
 {
   "schemaVersion": 1,
   "windowId": "history",
-  "count": 0,
-  "lessons": []
+  "count": 120,
+  "lessons": [
+    {
+      "id": "history-0001",
+      "number": 1,
+      "status": "published",
+      "titles": {
+        "ar": "بيعة أبي بكر الصديق وبداية الخلافة",
+        "es": "La bay'a de Abu Bakr y el inicio del califato"
+      }
+    },
+    {
+      "id": "history-0002",
+      "number": 2,
+      "status": "published",
+      "titles": {
+        "ar": "حروب الردة وتوحيد شبه الجزيرة",
+        "es": "Las guerras de la apostasía y la unificación de la península"
+      }
+    },
+    {
+      "id": "history-0003",
+      "number": 3,
+      "status": "published",
+      "titles": {
+        "ar": "انتشار المصاحف العثمانية في الأمصار",
+        "es": "La difusión de los mushafs uzmaníes por las regiones"
+      }
+    },
+    {
+      "id": "history-0004",
+      "number": 4,
+      "status": "published",
+      "titles": {
+        "ar": "تدوين الدواوين في عهد عمر بن الخطاب",
+        "es": "La creación de los registros estatales con Umar"
+      }
+    },
+    {
+      "id": "history-0005",
+      "number": 5,
+      "status": "published",
+      "titles": {
+        "ar": "فتوحات الشام والعراق في خلافة عمر",
+        "es": "Las conquistas de Sham e Irak con Umar"
+      }
+    },
+    {
+      "id": "history-0006",
+      "number": 6,
+      "status": "published",
+      "titles": {
+        "ar": "فتح مصر وبرقة في عهد عمرو بن العاص",
+        "es": "La conquista de Egipto y Cirenaica con Amr ibn al-As"
+      }
+    },
+    {
+      "id": "history-0007",
+      "number": 7,
+      "status": "published",
+      "titles": {
+        "ar": "أسباب الفتنة الكبرى ومقتل عثمان بن عفان",
+        "es": "Las causas de la gran discordia y la muerte de Uzman"
+      }
+    },
+    {
+      "id": "history-0008",
+      "number": 8,
+      "status": "published",
+      "titles": {
+        "ar": "معركة صفين والتحكيم: قراءة هادئة للتاريخ",
+        "es": "La batalla de Siffin y el arbitraje: una lectura serena"
+      }
+    },
+    {
+      "id": "history-0009",
+      "number": 9,
+      "status": "published",
+      "titles": {
+        "ar": "مقتل علي بن أبي طالب ونهاية عصر الراشدين",
+        "es": "La muerte de Ali y el fin de la era de los califas rectos"
+      }
+    },
+    {
+      "id": "history-0010",
+      "number": 10,
+      "status": "published",
+      "titles": {
+        "ar": "الشورى في اختيار الخلفاء الراشدين",
+        "es": "La consulta en la elección de los califas rectos"
+      }
+    },
+    {
+      "id": "history-0011",
+      "number": 11,
+      "status": "published",
+      "titles": {
+        "ar": "إنجازات إدارية راشدة: التقويم والخزينة والأرزاق",
+        "es": "Logros administrativos rectos: calendario, tesoro y provisiones"
+      }
+    },
+    {
+      "id": "history-0012",
+      "number": 12,
+      "status": "published",
+      "titles": {
+        "ar": "دروس إدارية من عصر الخلافة الراشدة",
+        "es": "Lecciones administrativas de la era de los califas rectos"
+      }
+    },
+    {
+      "id": "history-0013",
+      "number": 13,
+      "status": "published",
+      "titles": {
+        "ar": "تأسيس الدولة الأموية ونقل العاصمة إلى دمشق",
+        "es": "Fundación del Estado omeya y traslado a Damasco"
+      }
+    },
+    {
+      "id": "history-0014",
+      "number": 14,
+      "status": "published",
+      "titles": {
+        "ar": "معاوية بن أبي سفيان وتنظيم إدارة الدولة",
+        "es": "Muawiya y la organización del Estado"
+      }
+    },
+    {
+      "id": "history-0015",
+      "number": 15,
+      "status": "published",
+      "titles": {
+        "ar": "تعريب الدواوين في عهد عبد الملك بن مروان",
+        "es": "La arabización de los registros con Abd al-Malik"
+      }
+    },
+    {
+      "id": "history-0016",
+      "number": 16,
+      "status": "published",
+      "titles": {
+        "ar": "سك النقود الأموية وسيادة الدولة",
+        "es": "La acuñación omeya y la soberanía monetaria"
+      }
+    },
+    {
+      "id": "history-0017",
+      "number": 17,
+      "status": "published",
+      "titles": {
+        "ar": "فتح الأندلس: طارق بن زياد وموسى بن نصير",
+        "es": "La conquista de al-Ándalus: Tárik ibn Ziyad y Musa ibn Nusayr"
+      }
+    },
+    {
+      "id": "history-0018",
+      "number": 18,
+      "status": "published",
+      "titles": {
+        "ar": "فتح المغرب الكبير وجبال الأطلس",
+        "es": "La conquista del Magreb y el Atlas"
+      }
+    },
+    {
+      "id": "history-0019",
+      "number": 19,
+      "status": "published",
+      "titles": {
+        "ar": "فتح ما وراء النهر وخراسان",
+        "es": "La conquista de Transoxiana y Jorasán"
+      }
+    },
+    {
+      "id": "history-0020",
+      "number": 20,
+      "status": "published",
+      "titles": {
+        "ar": "عمر بن عبد العزيز وإصلاحاته المشهودة",
+        "es": "Umar ibn Abd al-Aziz y sus reformas conocidas"
+      }
+    },
+    {
+      "id": "history-0021",
+      "number": 21,
+      "status": "published",
+      "titles": {
+        "ar": "الحجاج بن يوسف ودوره في العراق",
+        "es": "Al-Hachay ibn Yusuf y su papel en Irak"
+      }
+    },
+    {
+      "id": "history-0022",
+      "number": 22,
+      "status": "published",
+      "titles": {
+        "ar": "سقوط الدولة الأموية وأسبابها عند المؤرخين",
+        "es": "La caída del Estado omeya y sus causas según los historiadores"
+      }
+    },
+    {
+      "id": "history-0023",
+      "number": 23,
+      "status": "published",
+      "titles": {
+        "ar": "عبد الرحمن الداخل وبقاء الأمويين في الأندلس",
+        "es": "Abd al-Rahman al-Dajil y la permanencia omeya en al-Ándalus"
+      }
+    },
+    {
+      "id": "history-0024",
+      "number": 24,
+      "status": "published",
+      "titles": {
+        "ar": "قرطبة عاصمة الأمويين في الغرب الإسلامي",
+        "es": "Córdoba, capital omeya del Occidente islámico"
+      }
+    },
+    {
+      "id": "history-0025",
+      "number": 25,
+      "status": "published",
+      "titles": {
+        "ar": "قيام الدولة العباسية وبناء مدينة بغداد",
+        "es": "El levantamiento abasí y la fundación de Bagdad"
+      }
+    },
+    {
+      "id": "history-0026",
+      "number": 26,
+      "status": "published",
+      "titles": {
+        "ar": "هارون الرشيد وعصر بغداد الذهبي",
+        "es": "Harun al-Rashid y la edad de oro de Bagdad"
+      }
+    },
+    {
+      "id": "history-0027",
+      "number": 27,
+      "status": "published",
+      "titles": {
+        "ar": "حركة الترجمة وبيت الحكمة في بغداد",
+        "es": "El movimiento de traducción y la Casa de la Sabiduría"
+      }
+    },
+    {
+      "id": "history-0028",
+      "number": 28,
+      "status": "published",
+      "titles": {
+        "ar": "المأمون ومراكز العلم في الدولة العباسية",
+        "es": "Al-Mamun y los centros del saber abasíes"
+      }
+    },
+    {
+      "id": "history-0029",
+      "number": 29,
+      "status": "published",
+      "titles": {
+        "ar": "الخوارزمي وعلم الجبر والحساب",
+        "es": "Al-Juarismi y el álgebra y el cálculo"
+      }
+    },
+    {
+      "id": "history-0030",
+      "number": 30,
+      "status": "published",
+      "titles": {
+        "ar": "المكتبات والوراقة في بغداد العباسية",
+        "es": "Las bibliotecas y los copistas en la Bagdad abasí"
+      }
+    },
+    {
+      "id": "history-0031",
+      "number": 31,
+      "status": "published",
+      "titles": {
+        "ar": "ابن الهيثم والبصريات والتجريب العلمي",
+        "es": "Ibn al-Haytham, la óptica y el experimento científico"
+      }
+    },
+    {
+      "id": "history-0032",
+      "number": 32,
+      "status": "published",
+      "titles": {
+        "ar": "ازدهار الطب في بغداد وقرطبة",
+        "es": "El florecimiento de la medicina en Bagdad y Córdoba"
+      }
+    },
+    {
+      "id": "history-0033",
+      "number": 33,
+      "status": "published",
+      "titles": {
+        "ar": "ضعف الخلافة العباسية وصعود السلاجقة",
+        "es": "Debilitamiento abasí y ascenso de los selyúcidas"
+      }
+    },
+    {
+      "id": "history-0034",
+      "number": 34,
+      "status": "published",
+      "titles": {
+        "ar": "العباسيون في القاهرة: خلافة اسمية وتاريخ رمزي",
+        "es": "Los abasíes en El Cairo: califato nominal y símbolo histórico"
+      }
+    },
+    {
+      "id": "history-0035",
+      "number": 35,
+      "status": "published",
+      "titles": {
+        "ar": "أسباب ضعف الدول الكبرى تاريخيًا",
+        "es": "Causas históricas de la debilidad de los grandes Estados"
+      }
+    },
+    {
+      "id": "history-0036",
+      "number": 36,
+      "status": "published",
+      "titles": {
+        "ar": "قراءة في أسباب ضعف الدول: بغداد نموذجًا",
+        "es": "Leer las causas de la debilidad estatal: Bagdad como ejemplo"
+      }
+    },
+    {
+      "id": "history-0037",
+      "number": 37,
+      "status": "published",
+      "titles": {
+        "ar": "دخول الإسلام الأندلس وبناء المدن الأولى",
+        "es": "La entrada del islam en al-Ándalus y las primeras ciudades"
+      }
+    },
+    {
+      "id": "history-0038",
+      "number": 38,
+      "status": "published",
+      "titles": {
+        "ar": "عبد الرحمن الناصر وإعلان الخلافة في قرطبة",
+        "es": "Abd al-Rahman al-Nasir y el califato de Córdoba"
+      }
+    },
+    {
+      "id": "history-0039",
+      "number": 39,
+      "status": "published",
+      "titles": {
+        "ar": "مكتبة الحكم المستنصر في قرطبة",
+        "es": "La biblioteca de Alhakén II en Córdoba"
+      }
+    },
+    {
+      "id": "history-0040",
+      "number": 40,
+      "status": "published",
+      "titles": {
+        "ar": "علماء الأندلس: ابن حزم وابن رشد",
+        "es": "Los sabios de al-Ándalus: Ibn Hazm e Ibn Rushd"
+      }
+    },
+    {
+      "id": "history-0041",
+      "number": 41,
+      "status": "published",
+      "titles": {
+        "ar": "الزهراوي وتجديد الطب الجراحي في الأندلس",
+        "es": "Alzahravi y la renovación de la cirugía en al-Ándalus"
+      }
+    },
+    {
+      "id": "history-0042",
+      "number": 42,
+      "status": "published",
+      "titles": {
+        "ar": "ملوك الطوائف وسقوط مدن الأندلس الكبرى",
+        "es": "Los reinos de taifas y la caída de las grandes ciudades andalusíes"
+      }
+    },
+    {
+      "id": "history-0043",
+      "number": 43,
+      "status": "published",
+      "titles": {
+        "ar": "المرابطون والموحدون في المغرب والأندلس",
+        "es": "Almorávides y almohades en el Magreb y al-Ándalus"
+      }
+    },
+    {
+      "id": "history-0044",
+      "number": 44,
+      "status": "published",
+      "titles": {
+        "ar": "غرناطة وبنو الأحمر وبناء قصر الحمراء",
+        "es": "Granada, los nasríes y la construcción de la Alhambra"
+      }
+    },
+    {
+      "id": "history-0045",
+      "number": 45,
+      "status": "published",
+      "titles": {
+        "ar": "سقوط غرناطة وبقاء المسلمين بعدها",
+        "es": "La caída de Granada y la permanencia musulmana posterior"
+      }
+    },
+    {
+      "id": "history-0046",
+      "number": 46,
+      "status": "published",
+      "titles": {
+        "ar": "الموريسكيون بين الإدماج القسري والتهجير",
+        "es": "Los moriscos entre la integración forzada y la expulsión"
+      }
+    },
+    {
+      "id": "history-0047",
+      "number": 47,
+      "status": "published",
+      "titles": {
+        "ar": "التراث الأندلسي في الأسماء والأنهار والأطعمة",
+        "es": "La herencia andalusí en nombres, ríos y alimentos"
+      }
+    },
+    {
+      "id": "history-0048",
+      "number": 48,
+      "status": "published",
+      "titles": {
+        "ar": "أسباب الحملات الصليبية على المشرق الإسلامي",
+        "es": "Las causas de las cruzadas contra el Oriente islámico"
+      }
+    },
+    {
+      "id": "history-0049",
+      "number": 49,
+      "status": "published",
+      "titles": {
+        "ar": "مملكة القدس الصليبية ومدن الساحل الشامي",
+        "es": "El reino cruzado de Jerusalén y las ciudades costeras"
+      }
+    },
+    {
+      "id": "history-0050",
+      "number": 50,
+      "status": "published",
+      "titles": {
+        "ar": "عماد الدين زنكي ونور الدين: توحيد الجبهة",
+        "es": "Imad al-Din Zengi y Nur al-Din: la unidad del frente"
+      }
+    },
+    {
+      "id": "history-0051",
+      "number": 51,
+      "status": "published",
+      "titles": {
+        "ar": "معركة حطين وتحرير القدس في عصر صلاح الدين",
+        "es": "La batalla de Hattin y la liberación de Jerusalén"
+      }
+    },
+    {
+      "id": "history-0052",
+      "number": 52,
+      "status": "published",
+      "titles": {
+        "ar": "الدولة الأيوبية بعد صلاح الدين وتفككها التدريجي",
+        "es": "El Estado ayubí después de Saladino y su fragmentación"
+      }
+    },
+    {
+      "id": "history-0053",
+      "number": 53,
+      "status": "published",
+      "titles": {
+        "ar": "المماليك: دولة الجيش والبحر في مصر والشام",
+        "es": "Los mamelucos: Estado del ejército y del mar"
+      }
+    },
+    {
+      "id": "history-0054",
+      "number": 54,
+      "status": "published",
+      "titles": {
+        "ar": "معركة عين جالوت ووقف الزحف المغولي",
+        "es": "La batalla de Ain Yalut y el alto a la invasión mongola"
+      }
+    },
+    {
+      "id": "history-0055",
+      "number": 55,
+      "status": "published",
+      "titles": {
+        "ar": "المغول في إيران والعراق ثم دخولهم الإسلام",
+        "es": "Los mongoles en Irán e Irak y su posterior islamización"
+      }
+    },
+    {
+      "id": "history-0056",
+      "number": 56,
+      "status": "published",
+      "titles": {
+        "ar": "سقوط بغداد سنة 1258 وآثارها العلمية",
+        "es": "La caída de Bagdad en 1258 y sus efectos científicos"
+      }
+    },
+    {
+      "id": "history-0057",
+      "number": 57,
+      "status": "published",
+      "titles": {
+        "ar": "تيمورلنك وبناء سمرقند الثقافية والعلمية",
+        "es": "Tamerlán y la Samarcanda cultural y científica"
+      }
+    },
+    {
+      "id": "history-0058",
+      "number": 58,
+      "status": "published",
+      "titles": {
+        "ar": "مواجهة المغول الثانية في الشام عند حمص",
+        "es": "El segundo choque con los mongoles en Sham (Homs)"
+      }
+    },
+    {
+      "id": "history-0059",
+      "number": 59,
+      "status": "published",
+      "titles": {
+        "ar": "الدولة البيزنطية قبل السقوط وعلاقاتها مع المسلمين",
+        "es": "Bizancio antes de la caída y sus relaciones con los musulmanes"
+      }
+    },
+    {
+      "id": "history-0060",
+      "number": 60,
+      "status": "published",
+      "titles": {
+        "ar": "دروس الحروب الطويلة على المجتمعات الإسلامية",
+        "es": "Lecciones de las guerras largas para las sociedades islámicas"
+      }
+    },
+    {
+      "id": "history-0061",
+      "number": 61,
+      "status": "published",
+      "titles": {
+        "ar": "قيام الدولة العثمانية في الأناضول",
+        "es": "El nacimiento del Estado otomano en Anatolia"
+      }
+    },
+    {
+      "id": "history-0062",
+      "number": 62,
+      "status": "published",
+      "titles": {
+        "ar": "فتح القسطنطينية على يد محمد الفاتح",
+        "es": "La conquista de Constantinopla por Mehmed II"
+      }
+    },
+    {
+      "id": "history-0063",
+      "number": 63,
+      "status": "published",
+      "titles": {
+        "ar": "محمد الفاتح وتنظيم إدارة الدولة العثمانية",
+        "es": "Mehmed el Conquistador y la organización del Estado"
+      }
+    },
+    {
+      "id": "history-0064",
+      "number": 64,
+      "status": "published",
+      "titles": {
+        "ar": "سليمان القانوني وذروة القوة العثمانية",
+        "es": "Solimán el Magnífico y el apogeo otomano"
+      }
+    },
+    {
+      "id": "history-0065",
+      "number": 65,
+      "status": "published",
+      "titles": {
+        "ar": "البحرية العثمانية في البحر المتوسط",
+        "es": "La marina otomana en el Mediterráneo"
+      }
+    },
+    {
+      "id": "history-0066",
+      "number": 66,
+      "status": "published",
+      "titles": {
+        "ar": "إدارة الولايات العثمانية والأيالات الكبرى",
+        "es": "La administración de las provincias otomanas"
+      }
+    },
+    {
+      "id": "history-0067",
+      "number": 67,
+      "status": "published",
+      "titles": {
+        "ar": "نظام الملل والتعدد الإداري في الدولة العثمانية",
+        "es": "El sistema de comunidades y la pluralidad otomana"
+      }
+    },
+    {
+      "id": "history-0068",
+      "number": 68,
+      "status": "published",
+      "titles": {
+        "ar": "الإصلاحات العثمانية في القرن التاسع عشر: التنظيمات",
+        "es": "Las reformas otomanas del siglo XIX: las Tanzimat"
+      }
+    },
+    {
+      "id": "history-0069",
+      "number": 69,
+      "status": "published",
+      "titles": {
+        "ar": "الحرب العالمية الأولى ونهاية الدولة العثمانية",
+        "es": "La Primera Guerra Mundial y el fin del Estado otomano"
+      }
+    },
+    {
+      "id": "history-0070",
+      "number": 70,
+      "status": "published",
+      "titles": {
+        "ar": "أثر العثمانيين في العمارة والفنون الإسلامية",
+        "es": "La influencia otomana en la arquitectura y las artes"
+      }
+    },
+    {
+      "id": "history-0071",
+      "number": 71,
+      "status": "published",
+      "titles": {
+        "ar": "الأوقاف العثمانية والمؤسسات الخيرية الكبرى",
+        "es": "Los waqfs otomanos y las grandes instituciones benéficas"
+      }
+    },
+    {
+      "id": "history-0072",
+      "number": 72,
+      "status": "published",
+      "titles": {
+        "ar": "دروس صعود الإمبراطوريات وسقوطها في التاريخ",
+        "es": "Lecciones del auge y la caída de los imperios en la historia"
+      }
+    },
+    {
+      "id": "history-0073",
+      "number": 73,
+      "status": "published",
+      "titles": {
+        "ar": "الدولة الفاطمية وبناء مدينة القاهرة",
+        "es": "El Estado fatimí y la fundación de El Cairo"
+      }
+    },
+    {
+      "id": "history-0074",
+      "number": 74,
+      "status": "published",
+      "titles": {
+        "ar": "المرابطون: من الصحراء الكبرى إلى الأندلس",
+        "es": "Los almorávides: del gran desierto a al-Ándalus"
+      }
+    },
+    {
+      "id": "history-0075",
+      "number": 75,
+      "status": "published",
+      "titles": {
+        "ar": "الموحدون: دعوة وتوحيد المغرب الكبير",
+        "es": "Los almohades: predicación y unidad del Magreb"
+      }
+    },
+    {
+      "id": "history-0076",
+      "number": 76,
+      "status": "published",
+      "titles": {
+        "ar": "إمبراطورية مالي وحج منسى موسى",
+        "es": "El imperio de Malí y la peregrinación de Mansa Musa"
+      }
+    },
+    {
+      "id": "history-0077",
+      "number": 77,
+      "status": "published",
+      "titles": {
+        "ar": "تمبكتو ومدارس العلم في غرب إفريقيا",
+        "es": "Tombuctú y sus escuelas en África Occidental"
+      }
+    },
+    {
+      "id": "history-0078",
+      "number": 78,
+      "status": "published",
+      "titles": {
+        "ar": "الصفويون في إيران وبناء دولتهم",
+        "es": "Los safávidas en Irán y la construcción de su Estado"
+      }
+    },
+    {
+      "id": "history-0079",
+      "number": 79,
+      "status": "published",
+      "titles": {
+        "ar": "المغول المسلمون في الهند: الدولة البابرية",
+        "es": "Los mongoles musulmanes en la India: el imperio mogol"
+      }
+    },
+    {
+      "id": "history-0080",
+      "number": 80,
+      "status": "published",
+      "titles": {
+        "ar": "تاج محل وعمارة المغول في الهند",
+        "es": "El Taj Mahal y la arquitectura mogola en la India"
+      }
+    },
+    {
+      "id": "history-0081",
+      "number": 81,
+      "status": "published",
+      "titles": {
+        "ar": "انتشار الإسلام في جنوب شرق آسيا بالتجارة",
+        "es": "La expansión del islam en el Sudeste Asiático por el comercio"
+      }
+    },
+    {
+      "id": "history-0082",
+      "number": 82,
+      "status": "published",
+      "titles": {
+        "ar": "سواحل شرق إفريقيا وحضارة السواحيل البحرية",
+        "es": "Las costas de África Oriental y la civilización suajili"
+      }
+    },
+    {
+      "id": "history-0083",
+      "number": 83,
+      "status": "published",
+      "titles": {
+        "ar": "الدولة السعودية الأولى ونشأتها في نجد",
+        "es": "El primer Estado saudí y su nacimiento en Nayd"
+      }
+    },
+    {
+      "id": "history-0084",
+      "number": 84,
+      "status": "published",
+      "titles": {
+        "ar": "محمد علي وبناء مصر الحديثة",
+        "es": "Muhammad Alí y la construcción del Egipto moderno"
+      }
+    },
+    {
+      "id": "history-0085",
+      "number": 85,
+      "status": "published",
+      "titles": {
+        "ar": "المدارس والجامعات الإسلامية الأولى في التاريخ",
+        "es": "Las primeras escuelas y universidades islámicas de la historia"
+      }
+    },
+    {
+      "id": "history-0086",
+      "number": 86,
+      "status": "published",
+      "titles": {
+        "ar": "ابن سينا والطب النظري والتجريبي",
+        "es": "Ibn Sina y la medicina teórica y experimental"
+      }
+    },
+    {
+      "id": "history-0087",
+      "number": 87,
+      "status": "published",
+      "titles": {
+        "ar": "البيروني: جغرافية وفلك ومقارنة حضارات",
+        "es": "Al-Biruni: geografía, astronomía y comparación de civilizaciones"
+      }
+    },
+    {
+      "id": "history-0088",
+      "number": 88,
+      "status": "published",
+      "titles": {
+        "ar": "ابن النفيس واكتشاف الدورة الدموية الصغرى",
+        "es": "Ibn al-Nafis y el descubrimiento de la circulación pulmonar"
+      }
+    },
+    {
+      "id": "history-0089",
+      "number": 89,
+      "status": "published",
+      "titles": {
+        "ar": "ابن رشد والفلسفة والفقه في قرطبة",
+        "es": "Ibn Rushd y la filosofía y la jurisprudencia en Córdoba"
+      }
+    },
+    {
+      "id": "history-0090",
+      "number": 90,
+      "status": "published",
+      "titles": {
+        "ar": "ابن خلدون والمقدمة وعلم الاجتماع الحضاري",
+        "es": "Ibn Jaldún, la Muqaddima y la sociología civilizadora"
+      }
+    },
+    {
+      "id": "history-0091",
+      "number": 91,
+      "status": "published",
+      "titles": {
+        "ar": "ابن بطوطة ورحلاته حول العالم الإسلامي",
+        "es": "Ibn Battuta y sus viajes por el mundo islámico"
+      }
+    },
+    {
+      "id": "history-0092",
+      "number": 92,
+      "status": "published",
+      "titles": {
+        "ar": "الخط العربي والزخرفة في الحضارة الإسلامية",
+        "es": "La caligrafía árabe y la ornamentación en la civilización islámica"
+      }
+    },
+    {
+      "id": "history-0093",
+      "number": 93,
+      "status": "published",
+      "titles": {
+        "ar": "العمارة الإسلامية: مساجد وقباب ومآذن",
+        "es": "La arquitectura islámica: mezquitas, cúpulas y minaretes"
+      }
+    },
+    {
+      "id": "history-0094",
+      "number": 94,
+      "status": "published",
+      "titles": {
+        "ar": "الملاحة والفلك عند البحارة المسلمين",
+        "es": "La navegación y la astronomía de los marinos musulmanes"
+      }
+    },
+    {
+      "id": "history-0095",
+      "number": 95,
+      "status": "published",
+      "titles": {
+        "ar": "بغداد: مدينة السلام عبر العصور",
+        "es": "Bagdad, la Ciudad de la Paz, a través de las épocas"
+      }
+    },
+    {
+      "id": "history-0096",
+      "number": 96,
+      "status": "published",
+      "titles": {
+        "ar": "دمشق عبر العصور الإسلامية المتعاقبة",
+        "es": "Damasco a través de las sucesivas épocas islámicas"
+      }
+    },
+    {
+      "id": "history-0097",
+      "number": 97,
+      "status": "published",
+      "titles": {
+        "ar": "القاهرة بين الفاطميين والمماليك والعثمانيين",
+        "es": "El Cairo entre fatimíes, mamelucos y otomanos"
+      }
+    },
+    {
+      "id": "history-0098",
+      "number": 98,
+      "status": "published",
+      "titles": {
+        "ar": "القدس عبر التاريخ الإسلامي الطويل",
+        "es": "Jerusalén a través de la larga historia islámica"
+      }
+    },
+    {
+      "id": "history-0099",
+      "number": 99,
+      "status": "published",
+      "titles": {
+        "ar": "مكة والمدينة عبر العصور الإسلامية",
+        "es": "La Meca y Medina a través de las épocas islámicas"
+      }
+    },
+    {
+      "id": "history-0100",
+      "number": 100,
+      "status": "published",
+      "titles": {
+        "ar": "إسطنبول بعد الفتح العثماني وتحولها الحضري",
+        "es": "Estambul después de la conquista otomana y su transformación urbana"
+      }
+    },
+    {
+      "id": "history-0101",
+      "number": 101,
+      "status": "published",
+      "titles": {
+        "ar": "سمرقند وبخارى: مدن العلم في آسيا الوسطى",
+        "es": "Samarcanda y Bujará: ciudades del saber en Asia Central"
+      }
+    },
+    {
+      "id": "history-0102",
+      "number": 102,
+      "status": "published",
+      "titles": {
+        "ar": "القيروان وجامع الزيتونة في المغرب الكبير",
+        "es": "Cairuán y la mezquita-universidad de la Zeituna en el Magreb"
+      }
+    },
+    {
+      "id": "history-0103",
+      "number": 103,
+      "status": "published",
+      "titles": {
+        "ar": "صنعاء ومدن اليمن القديمة عبر التاريخ",
+        "es": "Saná y las antiguas ciudades de Yemen a través de la historia"
+      }
+    },
+    {
+      "id": "history-0104",
+      "number": 104,
+      "status": "published",
+      "titles": {
+        "ar": "غرناطة وقصر الحمراء شاهدان على عصر كامل",
+        "es": "Granada y la Alhambra, testigos de toda una época"
+      }
+    },
+    {
+      "id": "history-0105",
+      "number": 105,
+      "status": "published",
+      "titles": {
+        "ar": "الاستعمار الأوروبي في العالم الإسلامي الحديث",
+        "es": "El colonialismo europeo en el mundo islámico moderno"
+      }
+    },
+    {
+      "id": "history-0106",
+      "number": 106,
+      "status": "published",
+      "titles": {
+        "ar": "النهضة العربية في القرن التاسع عشر الميلادي",
+        "es": "El renacimiento árabe en el siglo XIX"
+      }
+    },
+    {
+      "id": "history-0107",
+      "number": 107,
+      "status": "published",
+      "titles": {
+        "ar": "حركات الاستقلال في المغرب والجزائر الحديثة",
+        "es": "Los movimientos de independencia en Marruecos y la Argelia moderna"
+      }
+    },
+    {
+      "id": "history-0108",
+      "number": 108,
+      "status": "published",
+      "titles": {
+        "ar": "فلسطين والنكبة: قراءة تاريخية هادئة وموثقة",
+        "es": "Palestina y la Nakba: una lectura histórica serena y documentada"
+      }
+    },
+    {
+      "id": "history-0109",
+      "number": 109,
+      "status": "published",
+      "titles": {
+        "ar": "النفط وتغيّر مدن الخليج في العصر الحديث",
+        "es": "El petróleo y la transformación de las ciudades del Golfo moderno"
+      }
+    },
+    {
+      "id": "history-0110",
+      "number": 110,
+      "status": "published",
+      "titles": {
+        "ar": "التعليم الحديث والجامعات في العالم الإسلامي",
+        "es": "La educación moderna y las universidades en el mundo islámico"
+      }
+    },
+    {
+      "id": "history-0111",
+      "number": 111,
+      "status": "published",
+      "titles": {
+        "ar": "الثورة الرقمية والشباب المسلم اليوم",
+        "es": "La revolución digital y los jóvenes musulmanes hoy"
+      }
+    },
+    {
+      "id": "history-0112",
+      "number": 112,
+      "status": "published",
+      "titles": {
+        "ar": "الهجرة المسلمة إلى أوروبا وأمريكا: تاريخ وحاضر",
+        "es": "La inmigración musulmana a Europa y América: historia y presente"
+      }
+    },
+    {
+      "id": "history-0113",
+      "number": 113,
+      "status": "published",
+      "titles": {
+        "ar": "الترجمة من العربية إلى اللاتينية وأثرها في أوروبا",
+        "es": "La traducción del árabe al latín y su efecto en Europa"
+      }
+    },
+    {
+      "id": "history-0114",
+      "number": 114,
+      "status": "published",
+      "titles": {
+        "ar": "قراءة التاريخ بلا تقديس ولا جلد ذات",
+        "es": "Leer la historia sin santificarla ni flagelarte"
+      }
+    },
+    {
+      "id": "history-0115",
+      "number": 115,
+      "status": "published",
+      "titles": {
+        "ar": "العبرة من قصص القرآن في فهم التاريخ",
+        "es": "La lección de las historias del Corán para entender la historia"
+      }
+    },
+    {
+      "id": "history-0116",
+      "number": 116,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة: الخلافة والدول الكبرى في التاريخ",
+        "es": "Repaso: el califato y los grandes Estados de la historia"
+      }
+    },
+    {
+      "id": "history-0117",
+      "number": 117,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة: الأندلس والمغرب الكبير عبر القرون",
+        "es": "Repaso: al-Ándalus y el Magreb a través de los siglos"
+      }
+    },
+    {
+      "id": "history-0118",
+      "number": 118,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة: الحضارة والعلوم والمدن الإسلامية",
+        "es": "Repaso: civilización, ciencias y ciudades islámicas"
+      }
+    },
+    {
+      "id": "history-0119",
+      "number": 119,
+      "status": "published",
+      "titles": {
+        "ar": "أسئلة وأجوبة في تواريخ المسلمين الكبرى",
+        "es": "Preguntas y respuestas sobre las grandes fechas musulmanas"
+      }
+    },
+    {
+      "id": "history-0120",
+      "number": 120,
+      "status": "published",
+      "titles": {
+        "ar": "خاتمة: التاريخ مرآة الأمم وذاكرتها الحية",
+        "es": "Conclusión: la historia, espejo y memoria viva de las naciones"
+      }
+    }
+  ]
 }

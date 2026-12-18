@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "history-0072",
+  "windowId": "history",
+  "number": 72,
+  "status": "published",
+  "titles": {
+    "ar": "دروس صعود الإمبراطوريات وسقوطها في التاريخ",
+    "es": "Lecciones del auge y la caída de los imperios en la historia"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "عندما ننظر إلى صعود الإمبراطوريات وسقوطها لا نجد سببًا واحدًا يفسر كل شيء، بل عوامل متداخلة سياسية واقتصادية واجتماعية. تبقى العبرة في فهم كيف تتحول القوة إلى مؤسسات عادلة أو إلى عبء ثقيل، وكيف تؤثر المسافة والضرائب والخلافة والتكيف بين الشعوب في قدرة الدولة على الاستمرار والبقاء عبر القرون."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Al contemplar el auge y la caída de los imperios no hallamos una sola causa que lo explique todo, sino factores entrelazados políticos, económicos y sociales. La lección permanece en comprender cómo el poder se convierte en instituciones justas o en una carga pesada, y cómo la distancia, los impuestos, la sucesión y la adaptación entre pueblos afectan la capacidad del Estado para continuar durante los siglos."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تصعد الإمبراطوريات عادة حين تجمع بين جيش منظم ومالية مستقرة وإدارة تكتب السجلات وتحترم القانون المحلي في الولايات. في اللحظة الأولى يرحب السكان بالأمن وانتظام الطرق والأسواق، فتزداد الإيرادات وتتسع المدن. لكن النجاح نفسه قد يولد غرور الحكم، فيرتفع الإنفاق العسكري وتتضاعف الضرائب ويضعف احترام الشكاوى، فتتحول الهيبة إلى خوف صامت ينتظر فرصة للانفجار في أطراف بعيدة لا تصلها عدالة العاصمة."
+        },
+        {
+          "t": "q",
+          "x": "قَدْ خَلَتْ مِن قَبْلِكُمْ سُنَنٌۭ فَسِيرُوا۟ فِى ٱلْأَرْضِ فَٱنظُرُوا۟ كَيْفَ كَانَ عَٰقِبَةُ ٱلْمُكَذِّبِينَ",
+          "ref": "ال عمران: 137"
+        },
+        {
+          "t": "h2",
+          "x": "من التنظيم إلى الغرور والعبء"
+        },
+        {
+          "t": "p",
+          "x": "تلعب الخلافة دورًا حاسمًا في مصير الدول الكبرى، لأن موت حاكم قوي قد يفتح باب التنازع بين الأمراء والوزراء والجيوش. كما تؤثر المسافة في الإمبراطوريات الممتدة بقارات ثلاث، إذ يصعب على المركز مراقبة الولاة وجمع الأخبار الصحيحة في الوقت المناسب. وعندما تظهر مجاعات أو أوبئة أو هزائم خارجية، تتآكل الشرعية بسرعة إن لم تكن هناك مؤسسات قادرة على التكيف والإصلاح دون انتظار معجزة خارجية."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ سِيرُوا۟ فِى ٱلْأَرْضِ فَٱنظُرُوا۟ كَيْفَ كَانَ عَٰقِبَةُ ٱلَّذِينَ مِن قَبْلُ ۚ كَانَ أَكْثَرُهُم مُّشْرِكِينَ",
+          "ref": "الروم: 42"
+        },
+        {
+          "t": "h2",
+          "x": "الخلافة والمسافة والأزمات"
+        },
+        {
+          "t": "p",
+          "x": "يستخلص المؤرخون أن بقاء الدول لا يعتمد على اتساع الخريطة وحده، بل على عدالة توزيع العبء وصدق المعلومات وقدرة المؤسسات على تجديد نفسها. الإمبراطوريات الناجحة تعلمت من هزائمها، فأصلحت جيوشها ومدارسها وضرائبها، بينما جمدت أخرى على امتيازات الماضي حتى فاجأتها تغيرات اقتصادية كالتضخم وطرق التجارة الجديدة. لذلك تظل دراسة الصعود والسقوط تذكيرًا أخلاقيًا وسياسيًا بأن القوة دون عدل وإصلاح مؤسسي لا تدوم طويلًا."
+        },
+        {
+          "t": "q",
+          "x": "لَهُۥ مُعَقِّبَٰتٌۭ مِّنۢ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهِۦ يَحْفَظُونَهُۥ مِنْ أَمْرِ ٱللَّهِ ۗ إِنَّ ٱللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا۟ مَا بِأَنفُسِهِمْ ۗ وَإِذَآ أَرَادَ ٱللَّهُ بِقَوْمٍۢ سُوٓءًۭا فَلَا مَرَدَّ لَهُۥ ۚ وَمَا لَهُم مِّن دُونِهِۦ مِن وَالٍ",
+          "ref": "الرعد: 11"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los imperios suelen ascender cuando combinan un ejército organizado, finanzas estables y una administración que escribe registros y respeta el derecho local en las provincias. Al principio, la población acoge la seguridad y el orden de caminos y mercados, aumentan los ingresos y crecen las ciudades. Pero el éxito mismo puede engendrar arrogancia en el gobierno, se eleva el gasto militar y se multiplican los impuestos, y se debilita el respeto a las quejas, transformándose el prestigio en un miedo silencioso que espera una ocasión para estallar en periferias lejanas adonde no llega la justicia de la capital."
+        },
+        {
+          "t": "q",
+          "x": "[MUCHOS] MODOS de vida han desaparecido antes de vosotros. Recorred, pues, la tierra y contemplad cual fue el fin de quienes desmintieron la verdad:",
+          "ref": "Corán 3:137"
+        },
+        {
+          "t": "h2",
+          "x": "De la organización a la arrogancia y la carga"
+        },
+        {
+          "t": "p",
+          "x": "La sucesión desempeña un papel decisivo en el destino de los grandes Estados, porque la muerte de un gobernante fuerte puede abrir la puerta al conflicto entre príncipes, ministros y ejércitos. La distancia también influye en imperios extendidos por tres continentes, pues al centro le cuesta vigilar a los gobernadores y recibir noticias veraces a tiempo. Y cuando aparecen hambrunas, epidemias o derrotas exteriores, la legitimidad se erosiona rápidamente si no existen instituciones capaces de adaptarse y reformarse sin esperar un milagro externo."
+        },
+        {
+          "t": "q",
+          "x": "Di: \"Id por la tierra y contemplad cómo acabaron esos [pecadores] que vivieron antes [que vosotros]: la mayoría de ellos solían atribuir cualidades divinas a cosas o seres distintos de Dios.\"",
+          "ref": "Corán 30:42"
+        },
+        {
+          "t": "h2",
+          "x": "Sucesión, distancia y crisis"
+        },
+        {
+          "t": "p",
+          "x": "Los historiadores concluyen que la permanencia de los Estados no depende solo de la amplitud del mapa, sino de la justicia en el reparto de cargas, la veracidad de la información y la capacidad de las instituciones para renovarse. Los imperios exitosos aprendieron de sus derrotas y reformaron ejércitos, escuelas e impuestos, mientras otros se congelaron en privilegios del pasado hasta que cambios económicos como la inflación y las nuevas rutas comerciales los sorprendieron. Por ello el estudio del auge y la caída sigue siendo un recordatorio moral y político de que la fuerza sin justicia y reforma institucional no dura mucho."
+        },
+        {
+          "t": "q",
+          "x": "[pensando que] tiene multitud de ayudantes --tanto de aquellos que él puede percibir como de aquellos que le están ocultos --que pueden protegerle de cuanto Dios haya dispuesto.En verdad, Dios no cambia la condición de una gente mientras estos no se cambien a sí mismos; y cuando dispone una calamidad para una gente [como consecuencia de sus malas acciones], no hay nadie capaz de evitarla: pues no tienen a nadie que pueda protegerles de Él.",
+          "ref": "Corán 13:11"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تعلم الإمبراطوريات أن الصعود يحتاج أكثر من القوة العسكرية، إذ يتطلب عدالة في الضرائب وصدقًا في المعلومات ومؤسسات قادرة على الإصلاح والخلافة المنظمة. عندما يجمد الحكم على امتيازات الماضي وتتآكل الثقة في الأطراف، تظهر الأزمات متزامنة، فيصعب إنقاذ الدولة حتى لو اتسعت خريطتها على الورق."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los imperios enseñan que el ascenso necesita más que fuerza militar, pues exige justicia en los impuestos, veracidad en la información e instituciones capaces de reformarse con una sucesión ordenada. Cuando el gobierno se congela en privilegios del pasado y se erosiona la confianza en las periferias, las crisis aparecen a la vez y resulta difícil salvar al Estado aunque su mapa sea amplio en el papel."
+        }
+      ]
+    }
+  }
+}

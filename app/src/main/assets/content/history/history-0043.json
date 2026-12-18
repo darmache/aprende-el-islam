@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "history-0043",
+  "windowId": "history",
+  "number": 43,
+  "status": "published",
+  "titles": {
+    "ar": "المرابطون والموحدون في المغرب والأندلس",
+    "es": "Almorávides y almohades en el Magreb y al-Ándalus"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قامت في المغرب الكبير دولتان مؤثرتان عبرتا إلى الأندلس: المرابطون في القرن الحادي عشر والموحدون في القرن الثاني عشر الميلاديين. جمعتا بين حركة إصلاح دينية وتنظيم عسكري وإدارة مدن واسعة، وتعاملتا مع ملوك الطوائف والثورات المحلية بدرجات متفاوتة من الحزم والمرونة السياسية. أثر عصرهما في حدود الأندلس ومدنها وعمارتها ومكتباتها، مع بقاء التفاعل الثقافي بين ضفتي المتوسط والمغرب والأندلس مستمرا عبر التجارة والعلم والهجرة المتبادلة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En el gran Magreb surgieron dos Estados influyentes que cruzaron a al-Ándalus: almorávides en el siglo XI y almohades en el XII. Unieron movimiento de reforma religiosa, organización militar y administración de ciudades extensas, y trataron a los reinos de taifas y rebeliones locales con grados diversos de firmeza y flexibilidad política. Su época influyó en fronteras, ciudades, arquitectura y bibliotecas andalusíes, mientras la interacción cultural entre ambas orillas del Mediterráneo, el Magreb y al-Ándalus continuó por comercio, ciencia y migraciones recíprocas."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "نشأت حركة المرابطين في الصحراء الكبرى حول عبد الله بن ياسين ويوسف بن تاشفين، فتوحدت قبائل صنهاجة وبنت إمبراطورية امتدت من المغرب إلى الأندلس. عبرت قواتهم بعد سقوط طليطلة وحققت انتصار الزلاقة سنة 1086، ثم وحد ابن تاشفين وخلفاؤه دويلات الطوائف وفرضوا ضرائب وإدارة مركزية أكثر تماسكا. يذكر المؤرخون أن هذا التوحيد أنقذ الأندلس من سقوط سريع، لكن إقامته الطويلة أثارت مقاومة محلية واعتراضات فقهية وسياسية متزايدة في مدن الأندلس."
+        },
+        {
+          "t": "q",
+          "x": "فَبِمَا رَحْمَةٍۢ مِّنَ ٱللَّهِ لِنتَ لَهُمْ ۖ وَلَوْ كُنتَ فَظًّا غَلِيظَ ٱلْقَلْبِ لَٱنفَضُّوا۟ مِنْ حَوْلِكَ ۖ فَٱعْفُ عَنْهُمْ وَٱسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِى ٱلْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَوَكِّلِينَ",
+          "ref": "ال عمران: 159"
+        },
+        {
+          "t": "h2",
+          "x": "الموحدون وإمبراطورية أوسع"
+        },
+        {
+          "t": "p",
+          "x": "جاء الموحدون بعد قرن على يد محمد بن تومرت وعبد المؤمن، فواجهوا المرابطين وسيطروا على المغرب والأندلس في منتصف القرن الثاني عشر. بنوا مدنا ومساجد وأسوارا في مراكش وإشبيلية وغرناطة وغيرها، واعتمدوا دعوة إصلاحية توحيدية وعقيدة سياسية خاصة بهم. عاصرهم ابن رشد وغيره من العلماء في قرطبة وإشبيلية، وحافظت إدارتهم على شبكات تجارة وعلم واسعة، رغم ثورات متكررة في المدن والجبال والثغور الشمالية الأندلسية."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ ٱسْتَجَابُوا۟ لِرَبِّهِمْ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ",
+          "ref": "الشورى: 38"
+        },
+        {
+          "t": "h2",
+          "x": "إرث الضفتين بعد قرنين"
+        },
+        {
+          "t": "p",
+          "x": "ترك المرابطون والموحدون أثرا واضحا في مساجد مراكش وإشبيلية وحصون الثغور وطرق التجارة الصحراوية، وفي لغة الإدارة والفقه والعمارة عبر المغرب والأندلس. لم يلغ وجودهم خصوصية المدن الأندلسية، بل أعاد ترتيب علاقاتها بمركز مغاربي قوي لعقود. عندما تراجعت قوتهم في القرنين الثالث عشر والرابع عشر ظهرت دويلات جديدة في المغرب وغرناطة، لكن التجربة تبقى مثالا على وحدة حوض المتوسط الغربي سياسيا وثقافيا عبر قرون."
+        },
+        {
+          "t": "q",
+          "x": "وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًۭا وَلَا تَفَرَّقُوا۟ ۚ وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءًۭ فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِۦٓ إِخْوَٰنًۭا وَكُنتُمْ عَلَىٰ شَفَا حُفْرَةٍۢ مِّنَ ٱلنَّارِ فَأَنقَذَكُم مِّنْهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَهْتَدُونَ",
+          "ref": "ال عمران: 103"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El movimiento almorávide nació en el gran desierto en torno a Abdallah ibn Yasin y Yusuf ibn Tashufin, y unificó confederaciones sanhaya creando un imperio del Magreb a al-Ándalus. Sus fuerzas cruzaron tras la caída de Toledo y vencieron en Sagrajas en 1086; después Ibn Tashufin y sus sucesores unificaron las taifas e impusieron impuestos y administración más cohesionada. Los historiadores citan que esa unificación salvó a al-Ándalus de una caída rápida, pero su larga presencia suscitó resistencia local y objeciones jurídicas y políticas crecientes en ciudades andalusíes."
+        },
+        {
+          "t": "q",
+          "x": "Y fue por una misericordia de Dios, que trataste [Oh Profeta] con suavidad a tus seguidores: porque si hubieras sido severo y duro de corazón, ciertamente, se habrían apartado de ti. Así pues, perdónales y pide perdón por ellos.Y consulta con ellos en todos los asuntos de interés público; luego, cuando hayas tomado una decisión, pon tu confianza en Dios: pues, ciertamente, Dios ama a quienes ponen su confianza en Él.",
+          "ref": "Corán 3:159"
+        },
+        {
+          "t": "h2",
+          "x": "Los almohades y un imperio más amplio"
+        },
+        {
+          "t": "p",
+          "x": "Los almohades llegaron un siglo después con Muhámmad ibn Tumart y Abd al-Mumin, enfrentaron a los almorávides y dominaron el Magreb y al-Ándalus a mediados del siglo XII. Construyeron ciudades, mezquitas y murallas en Marrakech, Sevilla, Granada y otras urbes, y adoptaron una predicación reformista unitaria y una doctrina política propia. En su tiempo vivieron Ibn Rushd y otros sabios en Córdoba y Sevilla, y su administración mantuvo amplias redes de comercio y ciencia, pese a rebeliones repetidas en ciudades, montañas y marcas septentrionales andalusíes."
+        },
+        {
+          "t": "q",
+          "x": "y que responden a [la llamada de] su Sustentador y son constantes en la oración; y que tienen por norma consultarse entre sí [en todos los asuntos de interés común]; y que gastan en los demás de lo que les damos como sustento;",
+          "ref": "Corán 42:38"
+        },
+        {
+          "t": "h2",
+          "x": "Legado de ambas orillas tras dos siglos"
+        },
+        {
+          "t": "p",
+          "x": "Almorávides y almohades dejaron huella clara en mezquitas de Marrakech y Sevilla, fortalezas de frontera, rutas comerciales saharianas, lengua administrativa, derecho y arquitectura del Magreb y al-Ándalus. Su presencia no borró la particularidad de las ciudades andalusíes, sino que reordenó sus relaciones con un centro magrebí fuerte durante décadas. Cuando su fuerza decayó en los siglos XIII y XIV surgieron nuevos Estados en el Magreb y en Granada, pero la experiencia sigue siendo ejemplo de unidad política y cultural del Mediterráneo occidental durante siglos."
+        },
+        {
+          "t": "q",
+          "x": "Y aferráos, todos juntos, al pacto con Dios y no os separéis. Y recordad las bendiciones que Dios os ha concedido: y cómo, cuando erais enemigos, unió vuestros corazones, de forma que por Su bendición habéis llegado a ser hermanos; y [cómo, cuando] estabais al borde de un abismo de fuego, os libró de él.Así os explica Dios Sus mensajes, para que podáis hallar la guía,",
+          "ref": "Corán 3:103"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "وحد المرابطون الأندلس بعد سقوط طليطلة وحموها من سقوط سريع، ثم جاء الموحدون فبنوا إمبراطورية أوسع في المغرب والأندلس لعقود طويلة. تركتا مساجد وأسوارا وتجارة منظمة ومدارس، مع مقاومة محلية وثورات متكررة في المدن والثغور. يعلّمنا عصرهما أن الوحدة السياسية قد تدعم الدفاع والثقافة، لكن استمرارها يتطلب عدالة إدارية وقبولا محليا ومرونة مع خصوصيات المدن المختلفة عبر البحر والجبال والصحارى المترامية الأطراف في الغرب الإسلامي."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los almorávides unificaron al-Ándalus tras la caída de Toledo y la salvaron de un desplome rápido, y luego los almohades construyeron un imperio más amplio en el Magreb y al-Ándalus durante largas décadas. Dejaron mezquitas, murallas, comercio organizado y escuelas, con resistencia local y rebeliones repetidas en ciudades y marcas. Su época enseña que la unidad política puede apoyar defensa y cultura, pero su continuidad exige justicia administrativa, aceptación local y flexibilidad ante las particularidades de ciudades diversas a través del mar, las montañas y los desiertos extensos del islam occidental."
+        }
+      ]
+    }
+  }
+}

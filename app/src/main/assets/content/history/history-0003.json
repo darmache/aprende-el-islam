@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "history-0003",
+  "windowId": "history",
+  "number": 3,
+  "status": "published",
+  "titles": {
+    "ar": "انتشار المصاحف العثمانية في الأمصار",
+    "es": "La difusión de los mushafs uzmaníes por las regiones"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "حفظ المسلمون القرآن في الصدور والصحف منذ عهد النبي، وعهد أبو بكر بجمعه بعد اليمامة. في خلافة عثمان بن عفان جرى توحيد النسخ وإرسال مصاحف رسمية إلى الأمصار الكبرى ليقرأ الناس من نسخة واحدة متقنة ويحفظوا النص من اختلاف الروايات الناشئ مع اتساع الدولة وانتقال القراء إلى مدن بعيدة عن المدينة المنورة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los musulmanes preservaron el Corán en la memoria y en hojas desde los tiempos del Profeta Muhammad (la paz sea con él), y Abu Bakr lo recopiló tras Yamama. Con Uzman se unificó y se enviaron mushafs oficiales a las regiones, para leer desde una sola versión cuidada ante la expansión del Estado por ciudades alejadas de Medina."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "كان القرآن محفوظا لدى الصحابة في الصدور وكتبا على الرقاع والعظام والأكتاف، فحين كثر القتل في اليمامة خشي عمر بن الخطاب على ضياع الحفاظ. أشار على أبي بكر بجمع النص في مكان واحد، فكلف الخلافة زيد بن ثابت بهذه المهمة الدقيقة. جمع زيد النصوص من الحفظة والكتب الموثوقة حتى اكتملت الصورة، وحفظت الصحف عند الخليفة ثم صارت أساسا لما جاء بعدها من نسخ رسمية موحدة."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّا نَحْنُ نَزَّلْنَا ٱلذِّكْرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ",
+          "ref": "الحجر: 9"
+        },
+        {
+          "t": "h2",
+          "x": "الجمع الأول وحفظ النص"
+        },
+        {
+          "t": "p",
+          "x": "مع اتساع الفتوحات اختلفت قراءات الناس في الأمصار بحسب اختلاف القراء المرافقين للجيوش، فخشي عثمان من تفرق الأمة في تلاوة كتابها. لذلك شكل لجنة من كبار القراء لنسخ المصحف على حرف واحد موافق لصحف أبي بكر، وأرسل النسخ إلى الشام والعراق ومصر والحجاز واليمن. بهذه الخطوة توحدت الكتابة وحفظت تلاوة الأجيال من التحريف والزيادة والضياع عبر القرون الطويلة."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّهُۥ لَقُرْءَانٌۭ كَرِيمٌۭ",
+          "ref": "الواقعة: 77"
+        },
+        {
+          "t": "h2",
+          "x": "التوحيد العثماني وإرسال النسخ"
+        },
+        {
+          "t": "p",
+          "x": "لم تكن النسخ العثمانية مجرد كتب جديدة، بل مشروعا لحفظ وحدة الأمة في عبادتها وقراءتها عبر القارات. احتفظت كل مدينة كبرى بنسخة رسمية يقرأ منها الأئمة والقراء، وبقيت نسخ أخرى في أيدي الناس لا تتعارض في الرسم. لذلك ما يزال المصحف اليوم شاهدا على عناية مبكرة بالنص المقدس، وعلى إدارة راشدة حولت الحفظ الفردي إلى تراث جماعي موحد لأجيال طويلة تالية."
+        },
+        {
+          "t": "q",
+          "x": "فِى لَوْحٍۢ مَّحْفُوظٍۭ",
+          "ref": "البروج: 22"
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán estaba preservado entre los compañeros en la memoria y escrito en hojas, huesos y hombros de animales, y cuando muchos murieron en Yamama, Umar ibn al-Jattab temió la pérdida de los memorizadores. Propuso a Abu Bakr reunir el texto en un solo lugar, y el califa encargó esa tarea delicada a Zayd ibn Zabit. Zayd reunió los textos de los memorizadores y de escritos fiables hasta completar la recopilación, que quedó guardada y sirvió después de base para los códices oficiales unificados."
+        },
+        {
+          "t": "q",
+          "x": "Ciertamente, somos Nosotros quienes hemos hecho descender, gradualmente, este recordatorio: y, ciertamente, somos Nosotros quienes en verdad lo protegemos [de toda alteración].",
+          "ref": "Corán 15:9"
+        },
+        {
+          "t": "h2",
+          "x": "La primera recopilación y la preservación del texto"
+        },
+        {
+          "t": "p",
+          "x": "Con la expansión de las conquistas, las lecturas de la gente en las regiones variaron según los recitadores que acompañaban a los ejércitos, y Uzman temió que la comunidad se dividiera en la lectura de su Libro. Formó entonces una comisión de grandes recitadores para copiar el mushaf en una sola forma conforme a las hojas de Abu Bakr, y envió los ejemplares a Sham, Irak, Egipto, el Hiyaz y Yemen. Con ello se unificó la escritura y se protegió la recitación."
+        },
+        {
+          "t": "q",
+          "x": "¡En verdad, es un discurso realmente noble,",
+          "ref": "Corán 56:77"
+        },
+        {
+          "t": "h2",
+          "x": "La unificación uzmaní y el envío de ejemplares"
+        },
+        {
+          "t": "p",
+          "x": "Los mushafs uzmaníes no fueron solo libros nuevos, sino un proyecto para preservar la unidad de la comunidad en su culto y lectura a través de continentes. Cada gran ciudad conservó un ejemplar oficial del que leían imames y recitadores, sin que otros códices en manos de la gente contradijeran la forma general. Por eso el mushaf sigue siendo hoy testimonio de un cuidado temprano por el texto sagrado y de una administración recta que convirtió la memorización individual en patrimonio colectivo."
+        },
+        {
+          "t": "q",
+          "x": "[inscrito] en una tabla imperecedera!",
+          "ref": "Corán 85:22"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "جمع القرآن أولا في عهد أبي بكر للحفاظ على النص بعد اليمامة، ثم وحده عثمان بن عفان وأرسل نسخه الرسمية إلى الأمصار. حفظت هذه الخطوة وحدة التلاوة والرسم وقللت اختلاف القراءات الناشئ عن اتساع الدولة. وبقي المصحف شاهدا على عناية المسلمين المبكرة بحفظ كتابهم ونقله جيلا بعد جيل بأمانة وانتظام."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán se recopiló con Abu Bakr tras Yamama y Uzman lo unificó enviando ejemplares a las regiones. Así se preservó la unidad de recitación y escritura ante la expansión del Estado, y el mushaf quedó como testimonio de fidelidad colectiva."
+        }
+      ]
+    }
+  }
+}
