@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "limits": {
-    "maxWindows": 15,
+    "maxWindows": 20,
     "maxLessonsPerWindow": 120,
-    "maxLessons": 1800
+    "maxLessons": 2400
   },
   "windows": [
     {
@@ -139,6 +139,51 @@
       "titles": {
         "ar": "الفقه",
         "es": "La jurisprudencia"
+      }
+    },
+    {
+      "id": "learn_arabic",
+      "order": 16,
+      "sectionIndex": 15,
+      "titles": {
+        "ar": "تعلم اللغة العربية",
+        "es": "Aprende el idioma árabe"
+      }
+    },
+    {
+      "id": "morals",
+      "order": 17,
+      "sectionIndex": 16,
+      "titles": {
+        "ar": "الأخلاق الإسلامية",
+        "es": "La moral islámica"
+      }
+    },
+    {
+      "id": "family",
+      "order": 18,
+      "sectionIndex": 17,
+      "titles": {
+        "ar": "الأسرة والتربية",
+        "es": "La familia y la crianza"
+      }
+    },
+    {
+      "id": "history",
+      "order": 19,
+      "sectionIndex": 18,
+      "titles": {
+        "ar": "التاريخ الإسلامي",
+        "es": "La historia del Islam"
+      }
+    },
+    {
+      "id": "money",
+      "order": 20,
+      "sectionIndex": 19,
+      "titles": {
+        "ar": "المال والاقتصاد الإسلامي",
+        "es": "El dinero y la economía islámica"
       }
     }
   ]

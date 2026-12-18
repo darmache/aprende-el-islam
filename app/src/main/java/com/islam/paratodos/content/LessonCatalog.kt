@@ -23,7 +23,7 @@ object LessonCatalog {
     fun titles(context: Context, lang: LessonLang, sectionIndex: Int): List<LessonTitle> {
         val window = window(context, sectionIndex)
         val published = window?.let { ContentRepository.published(context, it.id) }.orEmpty()
-        if (window == null || published.isEmpty()) {
+        if (window == null) {
             return RichLessonRepository.titles(context, lang, sectionIndex)
         }
         val contentLang = lang.toContentLang()
@@ -39,7 +39,7 @@ object LessonCatalog {
     fun availableCount(context: Context, sectionIndex: Int): Int {
         val window = window(context, sectionIndex)
         val published = window?.let { ContentRepository.published(context, it.id) }.orEmpty()
-        return if (window == null || published.isEmpty()) {
+        return if (window == null) {
             RichLessonRepository.availableCount(context, sectionIndex)
         } else {
             published.size
@@ -55,7 +55,7 @@ object LessonCatalog {
     ): RichLesson? {
         val window = window(context, sectionIndex)
         val published = window?.let { ContentRepository.published(context, it.id) }.orEmpty()
-        if (window == null || published.isEmpty()) {
+        if (window == null) {
             return RichLessonRepository.load(context, lessonNumber, lang, sectionIndex)
         }
         val lesson = ContentRepository.loadByPosition(context, window.id, lessonNumber)
