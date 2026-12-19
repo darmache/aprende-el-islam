@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "afterlife",
-  "count": 57,
+  "count": 60,
   "lessons": [
     {
       "id": "afterlife-0001",
@@ -469,6 +469,33 @@
       "titles": {
         "ar": "النفاق ومصير المنافقين",
         "es": "La hipocresía y el destino de los hipócritas"
+      }
+    },
+    {
+      "id": "afterlife-0053",
+      "number": 53,
+      "status": "published",
+      "titles": {
+        "ar": "الأمانة والخيانة في الحساب الأخروي",
+        "es": "La confianza y la traición en la cuenta escatológica"
+      }
+    },
+    {
+      "id": "afterlife-0054",
+      "number": 54,
+      "status": "published",
+      "titles": {
+        "ar": "أصحاب اليمين وأصحاب الشمال يوم الحساب",
+        "es": "Los de la derecha y los de la izquierda en el Día de la Cuenta"
+      }
+    },
+    {
+      "id": "afterlife-0055",
+      "number": 55,
+      "status": "published",
+      "titles": {
+        "ar": "السابقون المقربون عند الله",
+        "es": "Los primeros allegados junto a Dios"
       }
     },
     {
