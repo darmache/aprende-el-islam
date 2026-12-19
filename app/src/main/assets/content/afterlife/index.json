@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "afterlife",
-  "count": 86,
+  "count": 90,
   "lessons": [
     {
       "id": "afterlife-0001",
@@ -775,6 +775,42 @@
       "titles": {
         "ar": "المؤمن الصالح في مقام الصدق",
         "es": "El creyente justo en la morada de la verdad"
+      }
+    },
+    {
+      "id": "afterlife-0087",
+      "number": 87,
+      "status": "published",
+      "titles": {
+        "ar": "ذنوب الصالحين ومحوها قبل الجنة",
+        "es": "Los pecados de los justos y su borrado antes del Paraíso"
+      }
+    },
+    {
+      "id": "afterlife-0088",
+      "number": 88,
+      "status": "published",
+      "titles": {
+        "ar": "الشفاعة ودخول الجنة",
+        "es": "La intercesión y la entrada en el Paraíso"
+      }
+    },
+    {
+      "id": "afterlife-0089",
+      "number": 89,
+      "status": "published",
+      "titles": {
+        "ar": "آخر من يدخل الجنة وأهون أهل النار عذابًا",
+        "es": "El último que entre en el Paraíso y el menos castigado del infierno"
+      }
+    },
+    {
+      "id": "afterlife-0090",
+      "number": 90,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة: الجنة ودرجاتها",
+        "es": "Repaso: el Paraíso y sus grados"
       }
     }
   ]
