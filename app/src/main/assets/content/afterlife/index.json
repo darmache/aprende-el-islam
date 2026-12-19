@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "afterlife",
-  "count": 60,
+  "count": 65,
   "lessons": [
     {
       "id": "afterlife-0001",
@@ -496,6 +496,51 @@
       "titles": {
         "ar": "السابقون المقربون عند الله",
         "es": "Los primeros allegados junto a Dios"
+      }
+    },
+    {
+      "id": "afterlife-0056",
+      "number": 56,
+      "status": "published",
+      "titles": {
+        "ar": "نهاية الظالمين وحتمية سقوطهم",
+        "es": "El fin de los injustos y la certeza de su caída"
+      }
+    },
+    {
+      "id": "afterlife-0057",
+      "number": 57,
+      "status": "published",
+      "titles": {
+        "ar": "الرحمة الإلهية وعدله في الجزاء",
+        "es": "La misericordia divina y Su justicia en la retribución"
+      }
+    },
+    {
+      "id": "afterlife-0058",
+      "number": 58,
+      "status": "published",
+      "titles": {
+        "ar": "يوم طويل مقداره خمسون ألف سنة",
+        "es": "Un día cuya duración es de cincuenta mil años"
+      }
+    },
+    {
+      "id": "afterlife-0059",
+      "number": 59,
+      "status": "published",
+      "titles": {
+        "ar": "أهوال يوم القيامة وانشقاق السماء",
+        "es": "Los horrores del Día de la Resurrección y la hendidura del cielo"
+      }
+    },
+    {
+      "id": "afterlife-0060",
+      "number": 60,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة: القبر والحساب والميزان",
+        "es": "Repaso: la tumba, la Cuenta y la Balanza"
       }
     },
     {
