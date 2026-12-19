@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "afterlife",
-  "count": 52,
+  "count": 57,
   "lessons": [
     {
       "id": "afterlife-0001",
@@ -424,6 +424,51 @@
       "titles": {
         "ar": "المظالم والقصاص يوم القيامة",
         "es": "Las injusticias y la retribución en el Día del Juicio"
+      }
+    },
+    {
+      "id": "afterlife-0048",
+      "number": 48,
+      "status": "published",
+      "titles": {
+        "ar": "الاستغفار ودوره في مغفرة الذنوب",
+        "es": "Pedir perdón y su papel en la remisión de los pecados"
+      }
+    },
+    {
+      "id": "afterlife-0049",
+      "number": 49,
+      "status": "published",
+      "titles": {
+        "ar": "حسن الظن بالله وعدم اليأس من رحمته",
+        "es": "El buen concepto de Dios y no desesperar de Su misericordia"
+      }
+    },
+    {
+      "id": "afterlife-0050",
+      "number": 50,
+      "status": "published",
+      "titles": {
+        "ar": "الكبائر والصغائر في ميزان الحساب",
+        "es": "Los pecados mayores y menores en la balanza del Juicio"
+      }
+    },
+    {
+      "id": "afterlife-0051",
+      "number": 51,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان والكفر وأثرهما في المصير",
+        "es": "Fe e incredulidad y su efecto en el destino"
+      }
+    },
+    {
+      "id": "afterlife-0052",
+      "number": 52,
+      "status": "published",
+      "titles": {
+        "ar": "النفاق ومصير المنافقين",
+        "es": "La hipocresía y el destino de los hipócritas"
       }
     },
     {

@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "id": "afterlife-0050",
+  "windowId": "afterlife",
+  "number": 50,
+  "status": "published",
+  "titles": {
+    "ar": "الكبائر والصغائر في ميزان الحساب",
+    "es": "Los pecados mayores y menores en la balanza del Juicio"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يفرق القرآن بين الكبائر التي نهى الله عنها وبين اللمم والصغائر، فيقول إن الذين يجتنبون كبائر الإثم والفواحش ما خلا اللمم إن ربك واسع المغفرة، ويعد بعض الكبائر كالشرك وعقوق الوالدين والقتل وأكل الربا والزنا وقذف المحصنات. ويبين أن الصغائر قد تصير عظيمة بالإصرار والاستهانة، وأن الكبيرة لا تُحقَّر بالتوبة. والميزان يوم القيامة لا يفرق بين صغير وكبير إذا لم يُتب منه، لكن التوبة والاستغفار يمحوان. فالمؤمن يجتنب الكبائر ويتوب من الصغائر ولا يستصغر ذنبًا، لأن الله يرى ويحصي، والكبائر لا تُكفَّر إلا بالتوبة ورد الحقوق."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán distingue entre los pecados mayores, que Dios prohíbe, y las faltas leves: dice que quienes evitan los grandes pecados y las infamias, salvo las faltas leves, tu Señor es amplio en perdón; y enumera como mayores la asociación, desobedecer a los padres, matar, la usura, la fornicación y calumniar a las mujeres castas. Aclara que las leves pueden volverse graves por la insistencia y el desprecio, y que el mayor no se menosprecia con el arrepentimiento. La balanza del Día del Juicio no distingue pequeño de grande si no se ha reparado, pero el arrepentimiento y pedir perdón los borran. El creyente evita los mayores, se arrepiente de los leves, no menosprecia pecado alguno, pues Dios ve y cuenta, y los mayores no se expían sino con el arrepentimiento y la devolución de derechos."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "الفرق بين الكبيرة والصغيرة"
+        },
+        {
+          "t": "p",
+          "x": "القرآن يذكر أن من يجتنب كبائر الإثم والفواحش يُغفر له ما دونها، وقد عرف العلماء الكبيرة بأنها كل ذنب رتب الشرع عليه حدًّا أو لعنة أو نارًا أو غضبًا، والصغيرة ما لم تكن كذلك، لكن الاستهانة تصير فتنة."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ يَجْتَنِبُونَ كَبَٰٓئِرَ ٱلْإِثْمِ وَٱلْفَوَٰحِشَ إِلَّا ٱللَّمَمَ ۚ إِنَّ رَبَّكَ وَٰسِعُ ٱلْمَغْفِرَةِ ۚ هُوَ أَعْلَمُ بِكُمْ إِذْ أَنشَأَكُم مِّنَ ٱلْأَرْضِ وَإِذْ أَنتُمْ أَجِنَّةٌۭ فِى بُطُونِ أُمَّهَٰتِكُمْ ۖ فَلَا تُزَكُّوٓا۟ أَنفُسَكُمْ ۖ هُوَ أَعْلَمُ بِمَنِ ٱتَّقَىٰٓ",
+          "ref": "النجم: 32"
+        },
+        {
+          "t": "q",
+          "x": "إِن تَجْتَنِبُوا۟ كَبَآئِرَ مَا تُنْهَوْنَ عَنْهُ نُكَفِّرْ عَنكُمْ سَيِّـَٔاتِكُمْ وَنُدْخِلْكُم مُّدْخَلًۭا كَرِيمًۭا",
+          "ref": "النساء: 31"
+        },
+        {
+          "t": "p",
+          "x": "والمعيار ليس حجم الفعل فقط بل العظمة المنتهَكة: فالكبيرة ذنب عظيم في حق الله أو الخلق، والصغيرة لا تُحقر، والمؤمن يعظم الذنب لعظمة من عصاه."
+        },
+        {
+          "t": "h2",
+          "x": "الإصرار يصير الكبيرة"
+        },
+        {
+          "t": "p",
+          "x": "يحذر القرآن من الذين يعملون السيئة ثم يقولون نستغفر، ويقرر أن السيئة يُجزى بها إلا أن يتوب، وأن الإصرار على الصغيرة أعظم من الكبيرة مع التوبة، وأن الاستغفار بلا إقلاع لا يغفر."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ إِذَا فَعَلُوا۟ فَٰحِشَةً أَوْ ظَلَمُوٓا۟ أَنفُسَهُمْ ذَكَرُوا۟ ٱللَّهَ فَٱسْتَغْفَرُوا۟ لِذُنُوبِهِمْ وَمَن يَغْفِرُ ٱلذُّنُوبَ إِلَّا ٱللَّهُ وَلَمْ يُصِرُّوا۟ عَلَىٰ مَا فَعَلُوا۟ وَهُمْ يَعْلَمُونَ",
+          "ref": "ال عمران: 135"
+        },
+        {
+          "t": "q",
+          "x": "وَمَن يَعْمَلْ سُوٓءًا أَوْ يَظْلِمْ نَفْسَهُۥ ثُمَّ يَسْتَغْفِرِ ٱللَّهَ يَجِدِ ٱللَّهَ غَفُورًۭا رَّحِيمًۭا",
+          "ref": "النساء: 110"
+        },
+        {
+          "t": "q",
+          "x": "وَمَن يَكْسِبْ إِثْمًۭا فَإِنَّمَا يَكْسِبُهُۥ عَلَىٰ نَفْسِهِۦ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+          "ref": "النساء: 111"
+        },
+        {
+          "t": "p",
+          "x": "فالعبرة بالتوبة الصادقة والندم والإصلاح، ومن أذنب ثم أقلع فله الرجاء، ومن أصر واستهان فعليه الخوف، والله يقبل توبة عباده ويعذب من ظلم بعد العلم."
+        },
+        {
+          "t": "h2",
+          "x": "الميزان يوم القيامة"
+        },
+        {
+          "t": "p",
+          "x": "توزن الأعمال يوم القيامة، فمن ثقلت موازينه فاز ومن خفت خسر، ولا يظلم ربك أحدًا، والكتاب يحصي الصغير والكبير، والصغيرة المحقرة قد تكون سبب خسران، والحسنة الصغيرة قد تكبر بالإخلاص."
+        },
+        {
+          "t": "q",
+          "x": "وَوُضِعَ ٱلْكِتَٰبُ فَتَرَى ٱلْمُجْرِمِينَ مُشْفِقِينَ مِمَّا فِيهِ وَيَقُولُونَ يَٰوَيْلَتَنَا مَالِ هَٰذَا ٱلْكِتَٰبِ لَا يُغَادِرُ صَغِيرَةًۭ وَلَا كَبِيرَةً إِلَّآ أَحْصَىٰهَا ۚ وَوَجَدُوا۟ مَا عَمِلُوا۟ حَاضِرًۭا ۗ وَلَا يَظْلِمُ رَبُّكَ أَحَدًۭا",
+          "ref": "الكهف: 49"
+        },
+        {
+          "t": "q",
+          "x": "وَٱلْوَزْنُ يَوْمَئِذٍ ٱلْحَقُّ ۚ فَمَن ثَقُلَتْ مَوَٰزِينُهُۥ فَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+          "ref": "الأعراف: 8"
+        },
+        {
+          "t": "q",
+          "x": "وَمَنْ خَفَّتْ مَوَٰزِينُهُۥ فَأُو۟لَٰٓئِكَ ٱلَّذِينَ خَسِرُوٓا۟ أَنفُسَهُم بِمَا كَانُوا۟ بِـَٔايَٰتِنَا يَظْلِمُونَ",
+          "ref": "الأعراف: 9"
+        },
+        {
+          "t": "p",
+          "x": "فالمؤمن لا يحتقر صغيرة ولا يعتذر عن كبيرة، ويتوب من الجميع، ويرجو رحمة الله، ويستكثر من الحسنات، فإن الله واسع المغفرة يحب التوابين ويجزي بالحسنى."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Diferencia entre pecado mayor y menor"
+        },
+        {
+          "t": "p",
+          "x": "El Corán dice que a quien evita los grandes pecados e infamias se le perdona lo demás; los sabios definen el mayor como todo pecado al que la ley impone una pena, una maldición, el fuego o la ira, y el menor como el que no, pero el menosprecio se vuelve tentación."
+        },
+        {
+          "t": "q",
+          "x": "Aquellos que evitan los pecados [realmente] graves y los actos inmorales –aunque a veces caigan --ciertamente, tu Sustentador es [con ellos] sumamente indulgente.Él es plenamente consciente de vosotros cuando os crea de la tierra, y cuando estáis ocultos aún en el vientre de vuestras madres: no os tengáis, pues, por puros –[porque] Él sabe bien quien es consciente de Él.",
+          "ref": "Corán 53:32"
+        },
+        {
+          "t": "q",
+          "x": "Si evitáis las ofensas graves que os han sido prohibidas, os perdonaremos vuestras ofensas [leves], y os haremos entrar en una morada de gloria.",
+          "ref": "Corán 4:31"
+        },
+        {
+          "t": "p",
+          "x": "El criterio no es solo el tamaño del acto, sino la grandeza del derecho violado: el mayor es un pecado grave contra Dios o la gente, el menor no se desprecia, y el creyente engrandece la falta por la grandeza de Aquel a quien desobedece."
+        },
+        {
+          "t": "h2",
+          "x": "La persistencia convierte lo menor en mayor"
+        },
+        {
+          "t": "p",
+          "x": "El Corán advierte de quienes hacen el mal y luego dicen «pedimos perdón», afirma que el mal se retribuye salvo que se arrepienta, que persistir en el menor es peor que el mayor con arrepentimiento, y que pedir perdón sin dejar la falta no perdona."
+        },
+        {
+          "t": "q",
+          "x": "y que, cuando han cometido un acto vergonzoso o han sido injustos consigo mismos, recuerdan a Dios y piden perdón por sus faltas --¿pues quien puede perdonar las faltas sino Dios?-- y no reinciden a sabiendas en el [mal] que hicieron.",
+          "ref": "Corán 3:135"
+        },
+        {
+          "t": "q",
+          "x": "Sin embargo, quien obre mal o sea injusto consigo mismo y luego pida perdón a Dios, hallará que Dios es indulgente, dispensador de gracia:",
+          "ref": "Corán 4:110"
+        },
+        {
+          "t": "q",
+          "x": "pues quien comete una falta, la comete sólo en detrimento propio; y Dios es ciertamente omnisciente, sabio.",
+          "ref": "Corán 4:111"
+        },
+        {
+          "t": "p",
+          "x": "Lo que cuenta es el arrepentimiento sincero, el lamento y la reforma: quien peca y deja tiene esperanza, quien persiste y menosprecia tiene temor, y Dios acepta el arrepentimiento de sus siervos y castiga a quien obra injustamente después de saber."
+        },
+        {
+          "t": "h2",
+          "x": "La Balanza en el Día del Juicio"
+        },
+        {
+          "t": "p",
+          "x": "Las obras se pesan: quien pesa mucho gana y quien pesa poco pierde, y tu Señor no agravia a nadie. El Libro cuenta lo pequeño y lo grande: una falta menospreciada puede causar la pérdida y una buena obra pequeña puede crecer por la sinceridad."
+        },
+        {
+          "t": "q",
+          "x": "Y será presentado el registro [de las acciones de cada uno]; y verás a los culpables atemorizados por lo que [ven] en él; y exclamarán: “¡Ay de nosotros! ¡Qué registro es este! No omite nada, ni pequeño ni grande, sino que lo detalla todo!Pues encontrarán [ahora] frente a ellos todo lo que hicieron, y [sabrán que] tu Sustentador no es injusto con nadie.",
+          "ref": "Corán 18:49"
+        },
+        {
+          "t": "q",
+          "x": "Y el peso de la balanza en ese Día será la verdad: y aquellos cuyo peso [de buenas acciones] sea grande en la balanza --esos, precisamente, son los que alcanzarán la felicidad;",
+          "ref": "Corán 7:8"
+        },
+        {
+          "t": "q",
+          "x": "mientras que aquellos cuyo peso sea leve en la balanza --esos son los que se habrán malogrado a sí mismos por su obstinado rechazo de Nuestros mensajes.",
+          "ref": "Corán 7:9"
+        },
+        {
+          "t": "p",
+          "x": "El creyente no desprecia lo pequeño ni se excusa de lo grande, se arrepiente de todo, espera la misericordia de Dios, abunda en buenas obras, pues Dios es amplio en perdón, ama a los que se arrepienten y retribuye con generosidad."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الكبائر ذنوب عظيمة نهى الله عنها، والصغائر تُغفر باجتنابها، لكن الإصرار والاستهانة يجعلان الصغيرة كالكبيرة، والتوبة تمحو الجميع. والميزان يوم القيامة عدل تام: الكتاب يحصي الصغير والكبير. فالمؤمن يجتنب الكبائر، ويتوب من الصغائر، ولا يحقر ذنبًا، ويستكثر الحسنات، ويرجو واسع مغفرة الله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los pecados mayores son graves y Dios los prohibió; los menores se perdonan al evitarlos, pero la persistencia y el menosprecio hacen del menor como el mayor, y el arrepentimiento borra todos. La Balanza del Día del Juicio es justicia perfecta: el Libro cuenta lo pequeño y lo grande. El creyente evita los mayores, se arrepiente de los menores, no menosprecia pecado, abunda en buenas obras y espera la amplia misericordia de Dios."
+        }
+      ]
+    }
+  }
+}
