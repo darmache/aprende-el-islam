@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "afterlife-0040",
+  "windowId": "afterlife",
+  "number": 40,
+  "status": "published",
+  "titles": {
+    "ar": "كتاب الأعمال يمينًا وشمالًا",
+    "es": "El libro de las obras a la derecha y a la izquierda"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتحدث القرآن عن كتاب الأعمال: كتاب لا يغادر صغيرة ولا كبيرة إلا أحصاها، يوضع لكل نفس، فمن أوتي كتابه بيمينه يقول هاؤم اقرؤوا كتابيه، إني ظننت أني ملاق حسابيه، ومن أوتي كتابه بشماله يقول يا ليتني لم أوت كتابيه. والكتاب تسجيل للعمل لا اضطهاد، واليمين رمز الفلاح والشمال رمز الخسارة. ويذكر القرآن أن الملائكة تكتب ما تقولون وتعملون، وأن الله يعلم ما يفعلون. وأثر ذلك: حفظ اللسان، والتوبة، والصدق، والعمل الصالح، وعدم الاستهانة بالذنوب الصغيرة، لأنها محفوظة في كتاب."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán habla del libro de las obras: un libro que no deja ni pequeña ni gran cosa sin enumerar, que se pone para cada alma. Quien recibe su libro en la derecha dice: ¡aquí, leed mi libro!, yo esperaba encontrar mi cuenta; y quien lo recibe en la izquierda dice: ¡ojalá no se me hubiera dado!. El libro registra la obra, no oprime, y la derecha simboliza el éxito y la izquierda la pérdida. El Corán recuerda que los ángeles escriben lo que decís y hacéis, y que Dios sabe lo que hacen. Su efecto: guardar la lengua, arrepentirse, ser veraz, obrar bien y no menospreciar los pecados pequeños, porque quedan guardados en un libro."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "كتاب محفوظ لكل نفس"
+        },
+        {
+          "t": "p",
+          "x": "يقرر القرآن أن لكل إنسان كتابًا يلقاه يوم القيامة منشورًا، يقرأ فيه ما قدم وأخر، وأنه لا يظلم أحد فيُحاسب على ما لم يفعل، وقد أُحصي فيه كل شيء."
+        },
+        {
+          "t": "q",
+          "x": "وَوُضِعَ ٱلْكِتَٰبُ فَتَرَى ٱلْمُجْرِمِينَ مُشْفِقِينَ مِمَّا فِيهِ وَيَقُولُونَ يَٰوَيْلَتَنَا مَالِ هَٰذَا ٱلْكِتَٰبِ لَا يُغَادِرُ صَغِيرَةًۭ وَلَا كَبِيرَةً إِلَّآ أَحْصَىٰهَا ۚ وَوَجَدُوا۟ مَا عَمِلُوا۟ حَاضِرًۭا ۗ وَلَا يَظْلِمُ رَبُّكَ أَحَدًۭا",
+          "ref": "الكهف: 49"
+        },
+        {
+          "t": "q",
+          "x": "وَكُلَّ إِنسَٰنٍ أَلْزَمْنَٰهُ طَٰٓئِرَهُۥ فِى عُنُقِهِۦ ۖ وَنُخْرِجُ لَهُۥ يَوْمَ ٱلْقِيَٰمَةِ كِتَٰبًۭا يَلْقَىٰهُ مَنشُورًا",
+          "ref": "الإسراء: 13"
+        },
+        {
+          "t": "q",
+          "x": "ٱقْرَأْ كِتَٰبَكَ كَفَىٰ بِنَفْسِكَ ٱلْيَوْمَ عَلَيْكَ حَسِيبًۭا",
+          "ref": "الإسراء: 14"
+        },
+        {
+          "t": "p",
+          "x": "فالمعنى أن الإنسان مسؤول أمام نفسه: اقرأ كتابك كفى بنفسك اليوم عليك حسيبًا، فالعدل الإلهي لا يحتاج شاهدًا غير العمل."
+        },
+        {
+          "t": "h2",
+          "x": "اليمين والشمال"
+        },
+        {
+          "t": "p",
+          "x": "يصور القرآن فرحة من أوتي كتابه بيمينه وحسرته من أوتيه بشماله، ويجعل ذلك فاصلًا بين الفريقين. فالكتاب ليس هو السبب، بل الأعمال التي سُجلت فيه."
+        },
+        {
+          "t": "q",
+          "x": "فَأَمَّا مَنْ أُوتِىَ كِتَٰبَهُۥ بِيَمِينِهِۦ فَيَقُولُ هَآؤُمُ ٱقْرَءُوا۟ كِتَٰبِيَهْ",
+          "ref": "الحاقة: 19"
+        },
+        {
+          "t": "q",
+          "x": "وَأَمَّا مَنْ أُوتِىَ كِتَٰبَهُۥ بِشِمَالِهِۦ فَيَقُولُ يَٰلَيْتَنِى لَمْ أُوتَ كِتَٰبِيَهْ",
+          "ref": "الحاقة: 25"
+        },
+        {
+          "t": "q",
+          "x": "يَٰلَيْتَهَا كَانَتِ ٱلْقَاضِيَةَ",
+          "ref": "الحاقة: 27"
+        },
+        {
+          "t": "p",
+          "x": "ويعلم المسلم أن الفوز ليس بالتمني، فيعمل صالحًا ويستغفر، ويجعل من خوفه دافعًا لا قنوطًا، ومن رجائه طاعة لا تسويفًا."
+        },
+        {
+          "t": "h2",
+          "x": "حفظ اللسان والعمل الصغير"
+        },
+        {
+          "t": "p",
+          "x": "لما كان الكتاب يحصي الصغيرة والكبيرة، كان حفظ اللسان والنية والعمل الصغير من التقوى، فالكلمة قد تُكتب، والنظرة قد تُحفظ، والصدقة الصغيرة قد تُضاعف."
+        },
+        {
+          "t": "q",
+          "x": "إِذْ يَتَلَقَّى ٱلْمُتَلَقِّيَانِ عَنِ ٱلْيَمِينِ وَعَنِ ٱلشِّمَالِ قَعِيدٌۭ",
+          "ref": "ق: 17"
+        },
+        {
+          "t": "q",
+          "x": "مَّا يَلْفِظُ مِن قَوْلٍ إِلَّا لَدَيْهِ رَقِيبٌ عَتِيدٌۭ",
+          "ref": "ق: 18"
+        },
+        {
+          "t": "q",
+          "x": "مَن جَآءَ بِٱلْحَسَنَةِ فَلَهُۥ عَشْرُ أَمْثَالِهَا ۖ وَمَن جَآءَ بِٱلسَّيِّئَةِ فَلَا يُجْزَىٰٓ إِلَّا مِثْلَهَا وَهُمْ لَا يُظْلَمُونَ",
+          "ref": "الأنعام: 160"
+        },
+        {
+          "t": "p",
+          "x": "فالحسنة تُكتب بعشر أمثالها أو تضاعف، والسيئة بعقابها أو بعفو الله، والتوبة تمحو، والقرآن يطمئن المتقي ويحذر المصر، والله يجزي بالحسنى ويزيد من فضله."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Un libro guardado para cada alma"
+        },
+        {
+          "t": "p",
+          "x": "El Corán afirma que cada persona tiene un libro que encontrará extendido el Día del Juicio, leerá en él lo que adelantó y lo que dejó, y nadie es agraviado: se le juzga por lo que hizo, y en él se enumera todo."
+        },
+        {
+          "t": "q",
+          "x": "Y será presentado el registro [de las acciones de cada uno]; y verás a los culpables atemorizados por lo que [ven] en él; y exclamarán: “¡Ay de nosotros! ¡Qué registro es este! No omite nada, ni pequeño ni grande, sino que lo detalla todo!Pues encontrarán [ahora] frente a ellos todo lo que hicieron, y [sabrán que] tu Sustentador no es injusto con nadie.",
+          "ref": "Corán 18:49"
+        },
+        {
+          "t": "q",
+          "x": "Y a cada ser humano le hemos atado al cuello su destino; y en el Día de la Resurrección le sacaremos un registro que encontrará abierto;",
+          "ref": "Corán 17:13"
+        },
+        {
+          "t": "q",
+          "x": "[y se le dirá:] “¡Lee este registro tuyo! ¡Hoy te bastas tú mismo para ajustarte cuentas!”",
+          "ref": "Corán 17:14"
+        },
+        {
+          "t": "p",
+          "x": "El sentido es que el ser humano es responsable ante sí: lee tu libro, basta tu alma hoy para juzgarte. La justicia divina no necesita otro testigo que la obra."
+        },
+        {
+          "t": "h2",
+          "x": "La derecha y la izquierda"
+        },
+        {
+          "t": "p",
+          "x": "El Corán representa la alegría del que recibe su libro en la derecha y el lamento del que lo recibe en la izquierda, y hace de ello la separación entre los dos grupos. El libro no es la causa, sino las obras que en él se registraron."
+        },
+        {
+          "t": "q",
+          "x": "Aquel cuyo registro le sea entregado en su mano derecha, exclamará: “¡Venid todos! ¡Leed mi registro!",
+          "ref": "Corán 69:19"
+        },
+        {
+          "t": "q",
+          "x": "Pero aquel cuyo registro le sea entregado en su mano izquierda, exclamará: “¡Ojalá no me hubiera sido mostrado mi registro,",
+          "ref": "Corán 69:25"
+        },
+        {
+          "t": "q",
+          "x": "¡Ojalá esta [muerte mía] hubiera sido el fin de mí!",
+          "ref": "Corán 69:27"
+        },
+        {
+          "t": "p",
+          "x": "El musulmán sabe que el éxito no es por desear, sino obrando bien y pidiendo perdón; hace de su temor impulso y no desesperación, y de su esperanza obediencia y no procrastinación."
+        },
+        {
+          "t": "h2",
+          "x": "Guardar la lengua y la obra pequeña"
+        },
+        {
+          "t": "p",
+          "x": "Si el libro enumera lo pequeño y lo grande, guardar la lengua, la intención y la obra pequeña es parte de la piedad: una palabra puede registrarse, una mirada guardarse y una limosna pequeña multiplicarse."
+        },
+        {
+          "t": "q",
+          "x": "[Y así,] cada vez que se encuentran cara a cara las dos exigencias [de su naturaleza], enfrentadas una a la derecha y otra a la izquierda,",
+          "ref": "Corán 50:17"
+        },
+        {
+          "t": "q",
+          "x": "no pronuncia palabra sin que haya junto a él un vigilante, siempre presente.",
+          "ref": "Corán 50:18"
+        },
+        {
+          "t": "q",
+          "x": "Quien se presente [ante Dios] con una buena acción recibirá una recompensa diez veces mayor; pero quien se presente con una mala acción será retribuido sólo con otro tanto: y nadie será tratado injustamente.",
+          "ref": "Corán 6:160"
+        },
+        {
+          "t": "p",
+          "x": "La buena acción se escribe diez veces o más, y la mala recibe su castigo o el perdón de Dios; el arrepentimiento borra, el Corán alienta al piadoso y advierte al perseverante en el mal, y Dios retribuye con generosidad y aumenta de su favor."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "كتاب الأعمال يحصي كل شيء، فيؤتاه المؤمن بيمينه فرحًا والمسيء بشماله نادمًا. والكتاب تسجيل لا ظلم، والفرق بالإيمان والعمل لا بالتمني. فالمؤمن يحفظ لسانه ونيته، ولا يستهين بالذنب الصغير ولا بالحسنة الصغيرة، ويتوب ويستغفر ويعمل الصالحات، ويرجو رحمة الله وفضله الذي يضاعف الحسنات ويعفو عن السيئات بمغفرته."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El libro de las obras enumera todo: el creyente lo recibe alegre en la derecha y el malhechor arrepentido en la izquierda. El libro registra, no oprime, y la diferencia es la fe y la obra, no los deseos. El creyente guarda su lengua y su intención, no menosprecia ni el pecado pequeño ni la buena acción pequeña, se arrepiente, pide perdón y obra bien, y espera la misericordia y el favor de Dios, que multiplica las buenas y perdona los males."
+        }
+      ]
+    }
+  }
+}

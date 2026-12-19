@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "afterlife",
-  "count": 40,
+  "count": 52,
   "lessons": [
     {
       "id": "afterlife-0001",
@@ -316,6 +316,114 @@
       "titles": {
         "ar": "الصيحة والنفخ في الصور يوم القيامة",
         "es": "El grito y el soplo de la Trompeta en el Día de la Resurrección"
+      }
+    },
+    {
+      "id": "afterlife-0036",
+      "number": 36,
+      "status": "published",
+      "titles": {
+        "ar": "الحشر وجمع الخلائق يوم القيامة",
+        "es": "La reunión y congregación de las criaturas en el Día de la Resurrección"
+      }
+    },
+    {
+      "id": "afterlife-0037",
+      "number": 37,
+      "status": "published",
+      "titles": {
+        "ar": "عرض الأعمال على الله يوم القيامة",
+        "es": "La presentación de las obras ante Dios en el Día del Juicio"
+      }
+    },
+    {
+      "id": "afterlife-0038",
+      "number": 38,
+      "status": "published",
+      "titles": {
+        "ar": "الحساب الدقيق واليسير في القرآن",
+        "es": "La cuenta minuciosa y la cuenta fácil en el Corán"
+      }
+    },
+    {
+      "id": "afterlife-0039",
+      "number": 39,
+      "status": "published",
+      "titles": {
+        "ar": "الميزان يوم القيامة ووزن الأعمال",
+        "es": "La Balanza del Día de la Resurrección y el peso de las obras"
+      }
+    },
+    {
+      "id": "afterlife-0040",
+      "number": 40,
+      "status": "published",
+      "titles": {
+        "ar": "كتاب الأعمال يمينًا وشمالًا",
+        "es": "El libro de las obras a la derecha y a la izquierda"
+      }
+    },
+    {
+      "id": "afterlife-0041",
+      "number": 41,
+      "status": "published",
+      "titles": {
+        "ar": "الشهود يوم القيامة: اللسان والجوارح والأرض",
+        "es": "Los testigos en el Día de la Resurrección: lengua, miembros y tierra"
+      }
+    },
+    {
+      "id": "afterlife-0042",
+      "number": 42,
+      "status": "published",
+      "titles": {
+        "ar": "شفاعة النبي ﷺ وأصناف الشفعاء",
+        "es": "La intercesión del Profeta (la paz sea con él) y clases de intercesores"
+      }
+    },
+    {
+      "id": "afterlife-0043",
+      "number": 43,
+      "status": "published",
+      "titles": {
+        "ar": "الحوض والكوثر يوم القيامة",
+        "es": "La fuente y el Kawzar en el Día de la Resurrección"
+      }
+    },
+    {
+      "id": "afterlife-0044",
+      "number": 44,
+      "status": "published",
+      "titles": {
+        "ar": "السراط على جهنم وعبور المؤمنين",
+        "es": "El Sirat sobre el infierno y el paso de los creyentes"
+      }
+    },
+    {
+      "id": "afterlife-0045",
+      "number": 45,
+      "status": "published",
+      "titles": {
+        "ar": "الذنوب المتقادمة وعدل الله فيها",
+        "es": "Los pecados antiguos y la justicia de Dios sobre ellos"
+      }
+    },
+    {
+      "id": "afterlife-0046",
+      "number": 46,
+      "status": "published",
+      "titles": {
+        "ar": "التوبة ومحو الذنوب ومكافأة المجاهدين",
+        "es": "El arrepentimiento, el borrado de pecados y la recompensa de quienes se esfuerzan"
+      }
+    },
+    {
+      "id": "afterlife-0047",
+      "number": 47,
+      "status": "published",
+      "titles": {
+        "ar": "المظالم والقصاص يوم القيامة",
+        "es": "Las injusticias y la retribución en el Día del Juicio"
       }
     },
     {
