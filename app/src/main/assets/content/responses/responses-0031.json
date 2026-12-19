@@ -1,0 +1,525 @@
+{
+  "schemaVersion": 1,
+  "id": "responses-0031",
+  "windowId": "responses",
+  "number": 31,
+  "status": "published",
+  "titles": {
+    "ar": "عيسى ابن مريم عبد الله ورسوله",
+    "es": "Jesús hijo de María, siervo y mensajero de Dios"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يقدّم القرآن عيسى ابن مريم بوصفه عبدًا لله ورسولًا منه، أيّده الله بالمعجزات وأرسله إلى بني إسرائيل. وهذا التوصيف يجمع بين تكريمه ورفع مكانته وبين تنزيهه عن الألوهية والبنوة، فيتوازن الإيمان به بين المحبة والاتباع وبين التوحيد الخالص لله رب العالمين. وهو موقف وسط بين الإفراط في التقديس والتفريط في حقه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán presenta a Jesús, hijo de María, como siervo y mensajero de Dios; lo fortaleció con milagros y lo envió a los hijos de Israel. Esta descripción aúna su dignidad con la negación de divinidad e filiación: la fe en él equilibra amor y seguimiento con monoteísmo puro. Es una postura media entre excederse en su veneración y desatender su derecho."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: كيف يصف القرآن عيسى ابن مريم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يصفه بأنه عبد الله ورسوله، وكلمته ألقاها إلى مريم وروح منه، أرسله الله إلى بني إسرائيل بالهدى والآيات مصدقًا لما بين يديه من التوراة."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "q",
+          "x": "قَالَ إِنِّى عَبْدُ ٱللَّهِ ءَاتَىٰنِىَ ٱلْكِتَٰبَ وَجَعَلَنِى نَبِيًّۭا",
+          "ref": "مريم: 30"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَالَ لَهُ يَسُوعُ: «أَنَا هُوَ ٱلطَّرِيقُ وَٱلْحَقُّ وَٱلْحَيَاةُ. لَيْسَ أَحَدٌ يَأْتِي إِلَى ٱلْآبِ إِلَّا بِي.» (يوحنا 14:6)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: هل دعا عيسى الناس إلى عبادته؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لا، بل قال لقومه إن الله ربي وربكم فاعبدوه، وأخبر الله أنه لم يقل للناس إلا ما أمره به من عبادة الله وحده."
+        },
+        {
+          "t": "q",
+          "x": "وَإِنَّ ٱللَّهَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+          "ref": "مريم: 36"
+        },
+        {
+          "t": "q",
+          "x": "مَا قُلْتُ لَهُمْ إِلَّا مَآ أَمَرْتَنِى بِهِۦٓ أَنِ ٱعْبُدُوا۟ ٱللَّهَ رَبِّى وَرَبَّكُمْ ۚ وَكُنتُ عَلَيْهِمْ شَهِيدًۭا مَّا دُمْتُ فِيهِمْ ۖ فَلَمَّا تَوَفَّيْتَنِى كُنتَ أَنتَ ٱلرَّقِيبَ عَلَيْهِمْ ۚ وَأَنتَ عَلَىٰ كُلِّ شَىْءٍۢ شَهِيدٌ",
+          "ref": "المائـدة: 117"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَالَ لَهُ يَسُوعُ: «أَنَا هُوَ ٱلطَّرِيقُ وَٱلْحَقُّ وَٱلْحَيَاةُ. لَيْسَ أَحَدٌ يَأْتِي إِلَى ٱلْآبِ إِلَّا بِي.» (يوحنا 14:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ ٱبْنَ ٱلْإِنْسَانِ أَيْضًا لَمْ يَأْتِ لِيُخْدَمَ بَلْ لِيَخْدِمَ وَلِيَبْذِلَ نَفْسَهُ فِدْيَةً عَنْ كَثِيرِينَ».» (مرقس 10:45)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما معنى وصف عيسى بأنه عبد الله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يعني أنه مخلوق لله مملوك له، لا يملك لنفسه نفعًا ولا ضرًا إلا بإذن ربه، وأنه بلّغ ما أمره الله به دون استكبار ولا ادعاء للألوهية."
+        },
+        {
+          "t": "q",
+          "x": "إِنْ هُوَ إِلَّا عَبْدٌ أَنْعَمْنَا عَلَيْهِ وَجَعَلْنَٰهُ مَثَلًۭا لِّبَنِىٓ إِسْرَٰٓءِيلَ",
+          "ref": "الزخرف: 59"
+        },
+        {
+          "t": "q",
+          "x": "لَّن يَسْتَنكِفَ ٱلْمَسِيحُ أَن يَكُونَ عَبْدًۭا لِّلَّهِ وَلَا ٱلْمَلَٰٓئِكَةُ ٱلْمُقَرَّبُونَ ۚ وَمَن يَسْتَنكِفْ عَنْ عِبَادَتِهِۦ وَيَسْتَكْبِرْ فَسَيَحْشُرُهُمْ إِلَيْهِ جَمِيعًۭا",
+          "ref": "النساء: 172"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ ٱبْنَ ٱلْإِنْسَانِ أَيْضًا لَمْ يَأْتِ لِيُخْدَمَ بَلْ لِيَخْدِمَ وَلِيَبْذِلَ نَفْسَهُ فِدْيَةً عَنْ كَثِيرِينَ».» (مرقس 10:45)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلَّذِي حَمَلَ هُوَ نَفْسُهُ خَطَايَانَا فِي جَسَدِهِ عَلَى ٱلْخَشَبَةِ، لِكَيْ نَمُوتَ عَنِ ٱلْخَطَايَا فَنَحْيَا لِلْبِرِّ. ٱلَّذِي بِجَلْدَتِهِ شُفِيتُمْ.» (1 بطرس 2:24)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما مضمون رسالة عيسى كما يبين القرآن؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: رسالته الدعوة إلى عبادة الله وحده، وتصديق التوراة، وتبيين بعض ما اختلف فيه، والإقبال على الله بالهدى والأخلاق، وقد جاء بآيات بينات من ربه."
+        },
+        {
+          "t": "q",
+          "x": "وَمُصَدِّقًۭا لِّمَا بَيْنَ يَدَىَّ مِنَ ٱلتَّوْرَىٰةِ وَلِأُحِلَّ لَكُم بَعْضَ ٱلَّذِى حُرِّمَ عَلَيْكُمْ ۚ وَجِئْتُكُم بِـَٔايَةٍۢ مِّن رَّبِّكُمْ فَٱتَّقُوا۟ ٱللَّهَ وَأَطِيعُونِ",
+          "ref": "ال عمران: 50"
+        },
+        {
+          "t": "q",
+          "x": "وَلَمَّا جَآءَ عِيسَىٰ بِٱلْبَيِّنَٰتِ قَالَ قَدْ جِئْتُكُم بِٱلْحِكْمَةِ وَلِأُبَيِّنَ لَكُم بَعْضَ ٱلَّذِى تَخْتَلِفُونَ فِيهِ ۖ فَٱتَّقُوا۟ ٱللَّهَ وَأَطِيعُونِ",
+          "ref": "الزخرف: 63"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلَّذِي حَمَلَ هُوَ نَفْسُهُ خَطَايَانَا فِي جَسَدِهِ عَلَى ٱلْخَشَبَةِ، لِكَيْ نَمُوتَ عَنِ ٱلْخَطَايَا فَنَحْيَا لِلْبِرِّ. ٱلَّذِي بِجَلْدَتِهِ شُفِيتُمْ.» (1 بطرس 2:24)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: هل يقرر القرآن بشرية عيسى؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نعم، فذكره باسم ابن مريم وأخبر أن أمه صديقة وأنهما كانا يأكلان الطعام، وأنه كان يكلم الناس في المهد وكهلًا، وهذه صفات البشر لا الإله."
+        },
+        {
+          "t": "q",
+          "x": "مَّا ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ إِلَّا رَسُولٌۭ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٌۭ ۖ كَانَا يَأْكُلَانِ ٱلطَّعَامَ ۗ ٱنظُرْ كَيْفَ نُبَيِّنُ لَهُمُ ٱلْءَايَٰتِ ثُمَّ ٱنظُرْ أَنَّىٰ يُؤْفَكُونَ",
+          "ref": "المائـدة: 75"
+        },
+        {
+          "t": "q",
+          "x": "وَيُكَلِّمُ ٱلنَّاسَ فِى ٱلْمَهْدِ وَكَهْلًۭا وَمِنَ ٱلصَّٰلِحِينَ",
+          "ref": "ال عمران: 46"
+        },
+        {
+          "t": "q",
+          "x": "قَالَ إِنِّى عَبْدُ ٱللَّهِ ءَاتَىٰنِىَ ٱلْكِتَٰبَ وَجَعَلَنِى نَبِيًّۭا",
+          "ref": "مريم: 30"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَالَ لَهُ يَسُوعُ: «أَنَا هُوَ ٱلطَّرِيقُ وَٱلْحَقُّ وَٱلْحَيَاةُ. لَيْسَ أَحَدٌ يَأْتِي إِلَى ٱلْآبِ إِلَّا بِي.» (يوحنا 14:6)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف يرد القرآن على من جعل عيسى ابن الله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ينفي القرآن أن يكون لله ولد، ويقرر أن عيسى عبد الله ورسوله، ويصف قولهم إن الله اتخذ ولدًا بأنه قول عظيم بلا علم ولا برهان."
+        },
+        {
+          "t": "q",
+          "x": "مَا كَانَ لِلَّهِ أَن يَتَّخِذَ مِن وَلَدٍۢ ۖ سُبْحَٰنَهُۥٓ ۚ إِذَا قَضَىٰٓ أَمْرًۭا فَإِنَّمَا يَقُولُ لَهُۥ كُن فَيَكُونُ",
+          "ref": "مريم: 35"
+        },
+        {
+          "t": "q",
+          "x": "أَن دَعَوْا۟ لِلرَّحْمَٰنِ وَلَدًۭا",
+          "ref": "مريم: 91"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَالَ لَهُ يَسُوعُ: «أَنَا هُوَ ٱلطَّرِيقُ وَٱلْحَقُّ وَٱلْحَيَاةُ. لَيْسَ أَحَدٌ يَأْتِي إِلَى ٱلْآبِ إِلَّا بِي.» (يوحنا 14:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ ٱبْنَ ٱلْإِنْسَانِ أَيْضًا لَمْ يَأْتِ لِيُخْدَمَ بَلْ لِيَخْدِمَ وَلِيَبْذِلَ نَفْسَهُ فِدْيَةً عَنْ كَثِيرِينَ».» (مرقس 10:45)."
+        },
+        {
+          "t": "h2",
+          "x": "س 7: لماذا ينسب القرآن عيسى إلى أمه مريم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لأنه وُلد من أمه دون أب، فالنسبة إليها تثبت ولادته البشرية وتنزهه عن دعوى البنوة لله، وتُذكّر بكرامة مريم وصدقها."
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ يُبَشِّرُكِ بِكَلِمَةٍۢ مِّنْهُ ٱسْمُهُ ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ وَجِيهًۭا فِى ٱلدُّنْيَا وَٱلْءَاخِرَةِ وَمِنَ ٱلْمُقَرَّبِينَ",
+          "ref": "ال عمران: 45"
+        },
+        {
+          "t": "q",
+          "x": "ذَٰلِكَ عِيسَى ٱبْنُ مَرْيَمَ ۚ قَوْلَ ٱلْحَقِّ ٱلَّذِى فِيهِ يَمْتَرُونَ",
+          "ref": "مريم: 34"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ ٱبْنَ ٱلْإِنْسَانِ أَيْضًا لَمْ يَأْتِ لِيُخْدَمَ بَلْ لِيَخْدِمَ وَلِيَبْذِلَ نَفْسَهُ فِدْيَةً عَنْ كَثِيرِينَ».» (مرقس 10:45)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلَّذِي حَمَلَ هُوَ نَفْسُهُ خَطَايَانَا فِي جَسَدِهِ عَلَى ٱلْخَشَبَةِ، لِكَيْ نَمُوتَ عَنِ ٱلْخَطَايَا فَنَحْيَا لِلْبِرِّ. ٱلَّذِي بِجَلْدَتِهِ شُفِيتُمْ.» (1 بطرس 2:24)."
+        },
+        {
+          "t": "h2",
+          "x": "س 8: هل تتفاوت منازل الأنبياء عند الله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نعم، يبين القرآن أن الله فضّل بعض الرسل على بعض، وأنه أيّد عيسى بالبراهين وروح القدس، وآتاه الإنجيل، مع إيماننا بجميع الأنبياء دون تفريق في أصل الرسالة."
+        },
+        {
+          "t": "q",
+          "x": "۞ تِلْكَ ٱلرُّسُلُ فَضَّلْنَا بَعْضَهُمْ عَلَىٰ بَعْضٍۢ ۘ مِّنْهُم مَّن كَلَّمَ ٱللَّهُ ۖ وَرَفَعَ بَعْضَهُمْ دَرَجَٰتٍۢ ۚ وَءَاتَيْنَا عِيسَى ٱبْنَ مَرْيَمَ ٱلْبَيِّنَٰتِ وَأَيَّدْنَٰهُ بِرُوحِ ٱلْقُدُسِ ۗ وَلَوْ شَآءَ ٱللَّهُ مَا ٱقْتَتَلَ ٱلَّذِينَ مِنۢ بَعْدِهِم مِّنۢ بَعْدِ مَا جَآءَتْهُمُ ٱلْبَيِّنَٰتُ وَلَٰكِنِ ٱخْتَلَفُوا۟ فَمِنْهُم مَّنْ ءَامَنَ وَمِنْهُم مَّن كَفَرَ ۚ وَلَوْ شَآءَ ٱللَّهُ مَا ٱقْتَتَلُوا۟ وَلَٰكِنَّ ٱللَّهَ يَفْعَلُ مَا يُرِيدُ",
+          "ref": "البقرة: 253"
+        },
+        {
+          "t": "q",
+          "x": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَٰبَ وَقَفَّيْنَا مِنۢ بَعْدِهِۦ بِٱلرُّسُلِ ۖ وَءَاتَيْنَا عِيسَى ٱبْنَ مَرْيَمَ ٱلْبَيِّنَٰتِ وَأَيَّدْنَٰهُ بِرُوحِ ٱلْقُدُسِ ۗ أَفَكُلَّمَا جَآءَكُمْ رَسُولٌۢ بِمَا لَا تَهْوَىٰٓ أَنفُسُكُمُ ٱسْتَكْبَرْتُمْ فَفَرِيقًۭا كَذَّبْتُمْ وَفَرِيقًۭا تَقْتُلُونَ",
+          "ref": "البقرة: 87"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلَّذِي حَمَلَ هُوَ نَفْسُهُ خَطَايَانَا فِي جَسَدِهِ عَلَى ٱلْخَشَبَةِ، لِكَيْ نَمُوتَ عَنِ ٱلْخَطَايَا فَنَحْيَا لِلْبِرِّ. ٱلَّذِي بِجَلْدَتِهِ شُفِيتُمْ.» (1 بطرس 2:24)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "س 9: ما واجب المؤمن تجاه عيسى ابن مريم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يجب الإيمان به رسولًا من الله، ومحبته واتباع ما جاء به من التوحيد والحق، وعدم الغلو فيه أو عبادته، فهو عبد الله ورسوله."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "q",
+          "x": "وَإِنَّ ٱللَّهَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+          "ref": "مريم: 36"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَالَ لَهُ يَسُوعُ: «أَنَا هُوَ ٱلطَّرِيقُ وَٱلْحَقُّ وَٱلْحَيَاةُ. لَيْسَ أَحَدٌ يَأْتِي إِلَى ٱلْآبِ إِلَّا بِي.» (يوحنا 14:6)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Cómo describe el Corán a Jesús hijo de María?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Lo describe como siervo de Dios y mensajero suyo, palabra suya que Él transmitió a María y espíritu procedente de Él; Dios lo envió a los hijos de Israel con la guía, los milagros y la confirmación de la Torá."
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "q",
+          "x": "[El niño] dijo: “En verdad, soy un siervo de Dios. Él me ha entregado la revelación y ha hecho de mí un profeta,",
+          "ref": "Corán 19:30"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Jesús le dice: Yo soy el camino, y la verdad, y la vida: nadie viene al Padre, sino por mí.» (Juan 14:6)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Llamó Jesús a la gente a adorarlo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: No: dijo a su pueblo que Dios es su Señor y el de ellos, así que adoradlo; y el propio Jesús declaró ante Dios que no les dijo sino lo que le ordenó: adorar a Dios, su Señor y el de ellos."
+        },
+        {
+          "t": "q",
+          "x": "Y [así fue que Jesús dijo siempre]: “En verdad, Dios es mi Sustentador y también vuestro Sustentador; adoradle [pues, sólo]a Él: [sólo] este es un camino recto.”",
+          "ref": "Corán 19:36"
+        },
+        {
+          "t": "q",
+          "x": "No les dije sino lo que Tú me ordenaste [que dijera]: ‘¡Adorad a Dios, [que es] mi Señor y también vuestro Señor!’ Y fui testigo de sus acciones mientras permanecí entre ellos; pero desde que Tú me hiciste fallecer, sólo Tú has sido su supervisor: pues Tú eres testigo de todas las cosas.",
+          "ref": "Corán 5:117"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Jesús le dice: Yo soy el camino, y la verdad, y la vida: nadie viene al Padre, sino por mí.» (Juan 14:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque el Hijo del hombre tampoco vino para ser servido, mas para servir, y dar su vida en rescate por muchos.» (Marcos 10:45)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Qué significa que Jesús sea siervo de Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Significa que es criatura de Dios y Le pertenece, que no dispone para sí de beneficio ni daño salvo con permiso de su Señor, y que transmitió lo que Dios le ordenó sin soberbia ni pretensión de divinidad."
+        },
+        {
+          "t": "q",
+          "x": "[En cuanto a Jesús,] él fue sólo [un ser humano --] un siervo [Nuestro] a quien agraciamos [con la Profecía], y a quien pusimos como ejemplo a los hijos de Israel.",
+          "ref": "Corán 43:59"
+        },
+        {
+          "t": "q",
+          "x": "El Ungido nunca tuvo a menos ser siervo de Dios, ni tampoco los ángeles que están próximos a Él. Y aquellos que desdeñan servirle y se muestran altivos [deberían saber que en el Día del Juicio] Él les reunirá ante Sí:",
+          "ref": "Corán 4:172"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque el Hijo del hombre tampoco vino para ser servido, mas para servir, y dar su vida en rescate por muchos.» (Marcos 10:45)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El cual mismo llevó nuestros pecados en su cuerpo sobre el madero, para que nosotros siendo muertos á los pecados, vivamos á la justicia: por la herida del cual habéis sido sanados.» (1 Pedro 2:24)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cuál es el contenido de la misión de Jesús según el Corán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Su misión es llamar a adorar solo a Dios, confirmar la Torá, aclarar parte de lo que discrepaban y guiar hacia Dios con signos claros de su Señor y con buen carácter."
+        },
+        {
+          "t": "q",
+          "x": "\"Y [he venido] a confirmar la verdad de lo que aún queda de la Tora y a haceros lícitas algunas de las cosas que [antes] os estaban prohibidas. Y he venido a traeros un mensaje de vuestro Sustentador; sed, pues, conscientes de Dios y obedecedme.",
+          "ref": "Corán 3:50"
+        },
+        {
+          "t": "q",
+          "x": "Y CUANDO Jesús vino [a su pueblo] con todas la pruebas de la verdad, dijo: “He venido a vosotros con la sabiduría, y para aclararos algo de aquello en lo que discrepáis: sed, pues, conscientes de Dios, y obedecedme.",
+          "ref": "Corán 43:63"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El cual mismo llevó nuestros pecados en su cuerpo sobre el madero, para que nosotros siendo muertos á los pecados, vivamos á la justicia: por la herida del cual habéis sido sanados.» (1 Pedro 2:24)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Afirma el Corán la humanidad de Jesús?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Sí: lo nombra hijo de María, dice que su madre fue veraz, que ambos comían alimento y que habló a la gente en la cuna y de adulto; son rasgos de seres humanos, no de divinidad."
+        },
+        {
+          "t": "q",
+          "x": "El Ungido, hijo de María, fue sólo un enviado; todos los [otros] enviados anteriores a él habían fallecido; su madre nunca se desvió de la verdad; y ambos tomaban alimentos [como los demás mortales]. ¡Ved cuan claros les hacemos estos mensajes: y ved luego la deformación de sus mentes!",
+          "ref": "Corán 5:75"
+        },
+        {
+          "t": "q",
+          "x": "Y hablará a la gente desde la cuna y de adulto, y será de los justos.\"",
+          "ref": "Corán 3:46"
+        },
+        {
+          "t": "q",
+          "x": "[El niño] dijo: “En verdad, soy un siervo de Dios. Él me ha entregado la revelación y ha hecho de mí un profeta,",
+          "ref": "Corán 19:30"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Jesús le dice: Yo soy el camino, y la verdad, y la vida: nadie viene al Padre, sino por mí.» (Juan 14:6)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo responde el Corán a quien hace de Jesús hijo de Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán niega que Dios tenga hijo, afirma que Jesús es siervo y mensajero suyo y califica la afirmación de que Dios tomó un hijo como algo enorme, sin conocimiento ni prueba."
+        },
+        {
+          "t": "q",
+          "x": "Es inconcebible que Dios tome para Sí un hijo: ¡infinito es Él en Su gloria! ¡Cuando dispone algo, le dice tan sólo: “Sé” --y es!",
+          "ref": "Corán 19:35"
+        },
+        {
+          "t": "q",
+          "x": "De que los hombres atribuyan un hijo al Más Misericordioso,",
+          "ref": "Corán 19:91"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Jesús le dice: Yo soy el camino, y la verdad, y la vida: nadie viene al Padre, sino por mí.» (Juan 14:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque el Hijo del hombre tampoco vino para ser servido, mas para servir, y dar su vida en rescate por muchos.» (Marcos 10:45)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 7: ¿Por qué el Corán llama a Jesús hijo de María?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Porque nació de su madre sin padre; la filiación materna afirma su nacimiento humano, lo aleja de la pretensión de ser hijo de Dios y recuerda la dignidad y veracidad de María."
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que los ángeles dijeron: \"¡Oh María! En verdad, Dios te anuncia la buena nueva, mediante una palabra procedente de Él, [de un hijo] que será conocido como el Ungido Jesús, hijo de María; de gran eminencia en este mundo y en la Otra Vida, y [será] de los allegados a Dios.",
+          "ref": "Corán 3:45"
+        },
+        {
+          "t": "q",
+          "x": "ASI FUE, en palabras veraces, Jesús, hijo de María, sobre cuya naturaleza discrepan tan profundamente.",
+          "ref": "Corán 19:34"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque el Hijo del hombre tampoco vino para ser servido, mas para servir, y dar su vida en rescate por muchos.» (Marcos 10:45)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El cual mismo llevó nuestros pecados en su cuerpo sobre el madero, para que nosotros siendo muertos á los pecados, vivamos á la justicia: por la herida del cual habéis sido sanados.» (1 Pedro 2:24)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 8: ¿Difieren las dignidades de los profetas ante Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Sí: el Corán declara que Dios favoreció a unos mensajeros sobre otros, fortaleció a Jesús con pruebas y con el Espíritu Santo y le dio el Evangelio, sin dejar de creer en todos los profetas ni separar su mensaje esencial."
+        },
+        {
+          "t": "q",
+          "x": "A algunos de esos enviados les hemos favorecido más que a otros: entre ellos hubo algunos a los que Dios habló, y otros a los que Él ha elevado en rango. Y dimos a Jesús, el hijo de María, todas las pruebas de la verdad y le fortalecimos con la sagrada inspiración. Y si Dios hubiera querido, los seguidores de esos [enviados] no se habrían enfrentado unos contra otros después de haberles llegado todas las pruebas de la verdad; pero [de hecho,] adoptaron posiciones divergentes, y algunos llegaron a creer mientras que otros negaron la verdad. No obstante, si Dios hubiera querido, no habrían combatido unos contra otros: pero Dios hace lo que quiere.",
+          "ref": "Corán 2:253"
+        },
+        {
+          "t": "q",
+          "x": "Dimos, ciertamente, a Moisés la escritura divina y enviamos a una sucesión de enviados después de él; y dimos a Jesús, hijo de María, las pruebas evidentes de la verdad y le fortalecimos con la sagrada inspiración. [Sin embargo,] ¿no es cierto que cada vez que llegaba a vosotros un enviado con algo que no era de vuestro agrado os mostrabais altivos, desmintiendo a algunos de ellos y a otros dándoles muerte?",
+          "ref": "Corán 2:87"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El cual mismo llevó nuestros pecados en su cuerpo sobre el madero, para que nosotros siendo muertos á los pecados, vivamos á la justicia: por la herida del cual habéis sido sanados.» (1 Pedro 2:24)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 9: ¿Cuál es el deber del creyente hacia Jesús hijo de María?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Creer en él como mensajero de Dios, amarlo, seguir la verdad y el monoteísmo que trajo y no excederse en su veneración ni adorarlo, pues es siervo y mensajero de Dios."
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "q",
+          "x": "Y [así fue que Jesús dijo siempre]: “En verdad, Dios es mi Sustentador y también vuestro Sustentador; adoradle [pues, sólo]a Él: [sólo] este es un camino recto.”",
+          "ref": "Corán 19:36"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Jesús le dice: Yo soy el camino, y la verdad, y la vida: nadie viene al Padre, sino por mí.» (Juan 14:6)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يعرّف القرآن عيسى بأنه عبد الله ورسوله، أرسله إلى بني إسرائيل وأيده بالآيات، ونفى عنه الألوهية والبنوة. فالإيمان به يقتضي محبته واتباع رسالته مع التوحيد الخالص، وتنزيه الله عن الشريك والولد. وهذا هو الفهم الوسط لدين الله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán define a Jesús como siervo y mensajero de Dios, enviado a los hijos de Israel y fortalecido con signos, y rechaza divinidad e filiación. Creer en él exige amarlo y seguir su mensaje manteniendo el monoteísmo puro y glorificando a Dios por encima de copartícipe e hijo."
+        }
+      ]
+    }
+  }
+}

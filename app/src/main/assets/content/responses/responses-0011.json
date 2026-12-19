@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "id": "responses-0011",
+  "windowId": "responses",
+  "number": 11,
+  "status": "published",
+  "titles": {
+    "ar": "ألوهية الله وربوبيته في آيات القرآن",
+    "es": "La divinidad y el señorío de Dios en los versículos del Corán"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يفرق القرآن بين ألوهية الله استحقاقا للعبادة وربوبيته ملكا وخلقا وتدبيرا ورزقا، فيثبت له الأمرين كاملين وحده. فهو الإله الذي لا إله غيره، والرب الذي خلق ورزق وهدى وأحيا وأمات ويدبر الأمر، وما سواه من المخلوقين لا يملك لنفسه شيئا فضلا عن أن يشاركه في الربوبية أو يستحق العبادة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán distingue la divinidad de Dios como merecedora de adoración y Su señorío como dominio, creación, gobierno y sustento, afirmando ambos completos solo para Él. Él es la Divinidad sin otra divinidad, y el Señor que creó, sustentó, guió, vivificó y dio muerte y gobierna el asunto; todo lo demás entre las criaturas no posee para sí nada, cuanto menos compartir Su señorío o merecer adoración."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما الفرق بين ألوهية الله وربوبيته؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ألوهيته استحقاقه وحده أن يعبد لأنه الحق المنعم، وربوبيته أنه الرب الخالق المالك المدبر الرازق، فمن أقر بربوبيته لزمه إفراده بالألوهية والعبادة."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلنَّاسُ ٱعْبُدُوا۟ رَبَّكُمُ ٱلَّذِى خَلَقَكُمْ وَٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 21"
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ تَعَالَوْا۟ أَتْلُ مَا حَرَّمَ رَبُّكُمْ عَلَيْكُمْ ۖ أَلَّا تُشْرِكُوا۟ بِهِۦ شَيْـًۭٔا ۖ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًۭا ۖ وَلَا تَقْتُلُوٓا۟ أَوْلَٰدَكُم مِّنْ إِمْلَٰقٍۢ ۖ نَّحْنُ نَرْزُقُكُمْ وَإِيَّاهُمْ ۖ وَلَا تَقْرَبُوا۟ ٱلْفَوَٰحِشَ مَا ظَهَرَ مِنْهَا وَمَا بَطَنَ ۖ وَلَا تَقْتُلُوا۟ ٱلنَّفْسَ ٱلَّتِى حَرَّمَ ٱللَّهُ إِلَّا بِٱلْحَقِّ ۚ ذَٰلِكُمْ وَصَّىٰكُم بِهِۦ لَعَلَّكُمْ تَعْقِلُونَ",
+          "ref": "الأنعام: 151"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَا يُخْدَمُ بِأَيَادِي ٱلنَّاسِ كَأَنَّهُ مُحْتَاجٌ إِلَى شَيْءٍ، إِذْ هُوَ يُعْطِي ٱلْجَمِيعَ حَيَاةً وَنَفْسًا وَكُلَّ شَيْءٍ.» (أعمال الرسل 17:25)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَهَذِهِ هِيَ ٱلْحَيَاةُ ٱلْأَبَدِيَّةُ: أَنْ يَعْرِفُوكَ أَنْتَ ٱلْإِلَهَ ٱلْحَقِيقِيَّ وَحْدَكَ وَيَسُوعَ ٱلْمَسِيحَ ٱلَّذِي أَرْسَلْتَهُ.» (يوحنا 17:3)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: بماذا يثبت القرآن ربوبية الله وحده؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يذكر أنه خلق السماوات والأرض وما بينهما، وأنه الرزاق الذي يرزق من يشاء، وأنه يحيي ويميت ويدبر الأمر من السماء إلى الأرض."
+        },
+        {
+          "t": "q",
+          "x": "ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ ۖ لَآ إِلَٰهَ إِلَّا هُوَ ۖ خَٰلِقُ كُلِّ شَىْءٍۢ فَٱعْبُدُوهُ ۚ وَهُوَ عَلَىٰ كُلِّ شَىْءٍۢ وَكِيلٌۭ",
+          "ref": "الأنعام: 102"
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِى لَهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَلَمْ يَتَّخِذْ وَلَدًۭا وَلَمْ يَكُن لَّهُۥ شَرِيكٌۭ فِى ٱلْمُلْكِ وَخَلَقَ كُلَّ شَىْءٍۢ فَقَدَّرَهُۥ تَقْدِيرًۭا",
+          "ref": "الفرقان: 2"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فِي ٱلْبَدْءِ خَلَقَ ٱللهُ ٱلسَّمَاوَاتِ وَٱلْأَرْضَ.» (تكوين 1:1)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلْإِلَهُ ٱلَّذِي خَلَقَ ٱلْعَالَمَ وَكُلَّ مَا فِيهِ، هَذَا، إِذْ هُوَ رَبُّ ٱلسَّمَاءِ وَٱلْأَرْضِ، لَا يَسْكُنُ فِي هَيَاكِلَ مَصْنُوعَةٍ بِٱلْأَيَادِي،» (أعمال الرسل 17:24)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: لماذا لا تستحق المخلوقات العبادة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لأنها فقيرة محتاجة عاجزة لا تملك لنفسها نفعا ولا ضرا، وإنما تستحق العبادة من خلق وملك ورزق وتصرف تام في الكون بلا عجز ولا حاجة."
+        },
+        {
+          "t": "q",
+          "x": "إِن كُلُّ مَن فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ إِلَّآ ءَاتِى ٱلرَّحْمَٰنِ عَبْدًۭا",
+          "ref": "مريم: 93"
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ تَعَالَوْا۟ أَتْلُ مَا حَرَّمَ رَبُّكُمْ عَلَيْكُمْ ۖ أَلَّا تُشْرِكُوا۟ بِهِۦ شَيْـًۭٔا ۖ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًۭا ۖ وَلَا تَقْتُلُوٓا۟ أَوْلَٰدَكُم مِّنْ إِمْلَٰقٍۢ ۖ نَّحْنُ نَرْزُقُكُمْ وَإِيَّاهُمْ ۖ وَلَا تَقْرَبُوا۟ ٱلْفَوَٰحِشَ مَا ظَهَرَ مِنْهَا وَمَا بَطَنَ ۖ وَلَا تَقْتُلُوا۟ ٱلنَّفْسَ ٱلَّتِى حَرَّمَ ٱللَّهُ إِلَّا بِٱلْحَقِّ ۚ ذَٰلِكُمْ وَصَّىٰكُم بِهِۦ لَعَلَّكُمْ تَعْقِلُونَ",
+          "ref": "الأنعام: 151"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَا يُخْدَمُ بِأَيَادِي ٱلنَّاسِ كَأَنَّهُ مُحْتَاجٌ إِلَى شَيْءٍ، إِذْ هُوَ يُعْطِي ٱلْجَمِيعَ حَيَاةً وَنَفْسًا وَكُلَّ شَيْءٍ.» (أعمال الرسل 17:25)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا أَنَا ٱلرَّبُّ، وَلَيْسَ غَيْرِي مُخَلِّصٌ.» (إشعياء 43:11)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: كيف تدل آيات الخلق على الألوهية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: تدل بأن الخالق وحده هو المستحق للشكر والعبادة، إذ لا نعمة إلا منه، ولا خلق لغيره، فمن عجز عن خلق الذباب لا يستحق أن يعبد."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلنَّاسُ ضُرِبَ مَثَلٌۭ فَٱسْتَمِعُوا۟ لَهُۥٓ ۚ إِنَّ ٱلَّذِينَ تَدْعُونَ مِن دُونِ ٱللَّهِ لَن يَخْلُقُوا۟ ذُبَابًۭا وَلَوِ ٱجْتَمَعُوا۟ لَهُۥ ۖ وَإِن يَسْلُبْهُمُ ٱلذُّبَابُ شَيْـًۭٔا لَّا يَسْتَنقِذُوهُ مِنْهُ ۚ ضَعُفَ ٱلطَّالِبُ وَٱلْمَطْلُوبُ",
+          "ref": "الحج: 73"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلنَّاسُ ٱعْبُدُوا۟ رَبَّكُمُ ٱلَّذِى خَلَقَكُمْ وَٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 21"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَصَنَعَ مِنْ دَمٍ وَاحِدٍ كُلَّ أُمَّةٍ مِنَ ٱلنَّاسِ يَسْكُنُونَ عَلَى كُلِّ وَجْهِ ٱلْأَرْضِ، وَحَتَمَ بِٱلْأَوْقَاتِ ٱلْمُعَيَّنَةِ وَبِحُدُودِ مَسْكَنِهِمْ،» (أعمال الرسل 17:26)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلسَّمَاوَاتُ تُحَدِّثُ بِمَجْدِ ٱللهِ، وَٱلْفَلَكُ يُخْبِرُ بِعَمَلِ يَدَيْهِ.» (المزامير 19:1)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما معنى أن الله رب العالمين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يعني أنه المالك المربي المدبر لجميع العوالم من إنس وجن وملائكة وحيوان ونبات، يمدهم بالرزق ويهديهم لما ينفعهم بحكمته ورحمته."
+        },
+        {
+          "t": "q",
+          "x": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "ref": "ٱلفاتحة: 2"
+        },
+        {
+          "t": "q",
+          "x": "وَمَا خَلَقْتُ ٱلْجِنَّ وَٱلْإِنسَ إِلَّا لِيَعْبُدُونِ",
+          "ref": "الذاريات: 56"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَارِكِي يَا نَفْسِي ٱلرَّبَّ. يَارَبُّ إِلَهِي، قَدْ عَظُمْتَ جِدًّا. مَجْدًا وَجَلَالًا لَبِسْتَ.» (المزامير 104:1)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَكَذَا يَقُولُ ٱللهُ ٱلرَّبُّ، خَالِقُ ٱلسَّمَاوَاتِ وَنَاشِرُهَا، بَاسِطُ ٱلْأَرْضِ وَنَتَائِجِهَا، مُعْطِي ٱلشَّعْبِ عَلَيْهَا نَسَمَةً، وَٱلسَّاكِنِينَ فِيهَا رُوحًا:» (إشعياء 42:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: هل يشرك القرآن أحدا مع الله في الربوبية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لا أبدا، فالقرآن ينفي أن يملك غير الله شيئا في السماوات والأرض، ويصف الملائكة والأنبياء بأنهم عباد مكرمون لا يملكون ضررا ولا نفعا."
+        },
+        {
+          "t": "q",
+          "x": "إِن كُلُّ مَن فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ إِلَّآ ءَاتِى ٱلرَّحْمَٰنِ عَبْدًۭا",
+          "ref": "مريم: 93"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَمَن يَقُلْ مِنْهُمْ إِنِّىٓ إِلَٰهٌۭ مِّن دُونِهِۦ فَذَٰلِكَ نَجْزِيهِ جَهَنَّمَ ۚ كَذَٰلِكَ نَجْزِى ٱلظَّٰلِمِينَ",
+          "ref": "الأنبياء: 29"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَلَيْسَ جَمِيعُهُمْ أَرْوَاحًا خَادِمَةً مُرْسَلَةً لِلْخِدْمَةِ لِأَجْلِ ٱلْعَتِيدِينَ أَنْ يَرِثُوا ٱلْخَلَاصَ!.» (عبرانيين 1:14)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا لَا أَقْدِرُ أَنْ أَفْعَلَ مِنْ نَفْسِي شَيْئًا. كَمَا أَسْمَعُ أَدِينُ، وَدَيْنُونَتِي عَادِلَةٌ، لِأَنِّي لَا أَطْلُبُ مَشِيئَتِي بَلْ مَشِيئَةَ ٱلْآبِ ٱلَّذِي أَرْسَلَنِي.» (يوحنا 5:30)."
+        },
+        {
+          "t": "h2",
+          "x": "س 7: كيف ترتبط الألوهية بالربوبية في الدعوة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الربوبية حجة عقلية على الألوهية، فمن أقر أن الله خلقه ورزقه وجب أن يعبده وحده، ولذلك يحتج القرآن بالخلق والرزق على وجوب التوحيد."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلنَّاسُ ٱعْبُدُوا۟ رَبَّكُمُ ٱلَّذِى خَلَقَكُمْ وَٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 21"
+        },
+        {
+          "t": "q",
+          "x": "وَٱللَّهُ أَنزَلَ مِنَ ٱلسَّمَآءِ مَآءًۭ فَأَحْيَا بِهِ ٱلْأَرْضَ بَعْدَ مَوْتِهَآ ۚ إِنَّ فِى ذَٰلِكَ لَءَايَةًۭ لِّقَوْمٍۢ يَسْمَعُونَ",
+          "ref": "النحل: 65"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَخَذَ ٱلرَّبُّ ٱلْإِلَهُ آدَمَ وَوَضَعَهُ فِي جَنَّةِ عَدْنٍ لِيَعْمَلَهَا وَيَحْفَظَهَا.» (تكوين 2:15)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ أُمُورَهُ غَيْرَ ٱلْمَنْظُورَةِ تُرىَ مُنْذُ خَلْقِ ٱلْعَالَمِ مُدْرَكَةً بِٱلْمَصْنُوعَاتِ، قُدْرَتَهُ ٱلسَّرْمَدِيَّةَ وَلَاهُوتَهُ، حَتَّى إِنَّهُمْ بِلَا عُذْرٍ.» (رومية 1:20)."
+        },
+        {
+          "t": "h2",
+          "x": "س 8: ما موقف القرآن ممن يعبد المسيح لأنه رسول؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يرفض عبادته لأن الرسالة لا تستحق الألوهية، فالرسول عبد مخلوق، وإنما المشرع والمحيي والمميت هو الله، فلا تنقل صفة الخالق إلى المخلوق أبدا."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَ ٱللَّهُ يَٰعِيسَى ٱبْنَ مَرْيَمَ ءَأَنتَ قُلْتَ لِلنَّاسِ ٱتَّخِذُونِى وَأُمِّىَ إِلَٰهَيْنِ مِن دُونِ ٱللَّهِ ۖ قَالَ سُبْحَٰنَكَ مَا يَكُونُ لِىٓ أَنْ أَقُولَ مَا لَيْسَ لِى بِحَقٍّ ۚ إِن كُنتُ قُلْتُهُۥ فَقَدْ عَلِمْتَهُۥ ۚ تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ ۚ إِنَّكَ أَنتَ عَلَّٰمُ ٱلْغُيُوبِ",
+          "ref": "المائـدة: 116"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «حِينَئِذٍ قَالَ لَهُ يَسُوعُ: «ٱذْهَبْ ياشَيْطَانُ! لِأَنَّهُ مَكْتُوبٌ: لِلرَّبِّ إِلَهِكَ تَسْجُدُ وَإِيَّاهُ وَحْدَهُ تَعْبُدُ».» (متى 4:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ يَسُوعُ وَقَالَ لَهُمُ: «ٱلْحَقَّ ٱلْحَقَّ أَقُولُ لَكُمْ: لَا يَقْدِرُ ٱلِٱبْنُ أَنْ يَعْمَلَ مِنْ نَفْسِهِ شَيْئًا إِلَّا مَا يَنْظُرُ ٱلْآبَ يَعْمَلُ. لِأَنْ مَهْمَا عَمِلَ ذَاكَ فَهَذَا يَعْمَلُهُ ٱلِٱبْنُ كَذَلِكَ.» (يوحنا 5:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 9: ما ثمرة إفراد الله بالألوهية والربوبية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يستقيم القلب على العبادة الخالصة، وتتحرر النفس من التذلل للمخلوقين، ويتوجه الدعاء كله إلى من بيده الملك والرزق والمغفرة وحده."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ إِنَّ صَلَاتِى وَنُسُكِى وَمَحْيَاىَ وَمَمَاتِى لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "ref": "الأنعام: 162"
+        },
+        {
+          "t": "q",
+          "x": "قُلِ ٱدْعُوا۟ ٱللَّهَ أَوِ ٱدْعُوا۟ ٱلرَّحْمَٰنَ ۖ أَيًّۭا مَّا تَدْعُوا۟ فَلَهُ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ ۚ وَلَا تَجْهَرْ بِصَلَاتِكَ وَلَا تُخَافِتْ بِهَا وَٱبْتَغِ بَيْنَ ذَٰلِكَ سَبِيلًۭا",
+          "ref": "الإسراء: 110"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««فَصَلُّوا أَنْتُمْ هَكَذَا: أَبَانَا ٱلَّذِي فِي ٱلسَّمَاوَاتِ، لِيَتَقَدَّسِ ٱسْمُكَ.» (متى 6:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلرَّبُّ قَرِيبٌ لِكُلِّ ٱلَّذِينَ يَدْعُونَهُ، ٱلَّذِينَ يَدْعُونَهُ بِٱلْحَقِّ.» (المزامير 145:18)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué diferencia hay entre divinidad y señorío de Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Su divinidad es merecer solo Él ser adorado por ser la Verdad Benefactora, y Su señorío es ser el Señor Creador, Dueño, Gobernador y Sustentador; quien reconoce Su señorío debe singularizarle en divinidad y adoración."
+        },
+        {
+          "t": "q",
+          "x": "¡OH GENTES! Adorad a vuestro Sustentador, que os ha creado a vosotros y a quienes vivieron antes que vosotros, para que os mantengáis conscientes de Él,",
+          "ref": "Corán 2:21"
+        },
+        {
+          "t": "q",
+          "x": "Di: “¡Venid, que os comunique lo que Dios os ha prohibido [realmente]:“No atribuyáis divinidad a nada junto con Él; y [no ofendáis contra ellos, sino] tratad bien a vuestros padres; y no matéis a vuestros hijos por miedo a la pobreza --[pues] Nosotros os proveeremos de sustento, a vosotros y a ellos; y no cometáis actos deshonestos, ya sea públicamente o en secreto; y no quitéis la vida --que Dios ha declarado sagrada-- a ningún ser humano, excepto en [cumplimiento de la] justicia: esto es lo que Él os ha ordenado para que uséis vuestra razón;",
+          "ref": "Corán 6:151"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Ni es honrado con manos de hombres, necesitado de algo; pues él da á todos vida, y respiración, y todas las cosas;» (Hechos 17:25)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Esta empero es la vida eterna: que te conozcan el solo Dios verdadero, y á Jesucristo, al cual has enviado.» (Juan 17:3)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Con qué afirma el Corán el señorío exclusivo de Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Menciona que creó cielos, tierra y lo que hay entre ambos, que es el Sustentador que sustenta a quien quiere, y que vivifica, da muerte y gobierna el asunto del cielo a la tierra."
+        },
+        {
+          "t": "q",
+          "x": "Ese es Dios, vuestro Sustentador: no hay deidad sino Él, el Creador de todo: adoradle, pues, sólo a Él --porque es Él quien tiene todo bajo su cuidado.",
+          "ref": "Corán 6:102"
+        },
+        {
+          "t": "q",
+          "x": "Aquel de quien es el dominio sobre los cielos y la tierra, y que no engendra descendencia, y que no tiene asociado en Su dominio: porque es Él quien crea cada cosa y determina su naturaleza conforme a [Su] designio.",
+          "ref": "Corán 25:2"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «EN el principio crió Dios los cielos y la tierra.» (Génesis 1:1)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El Dios que hizo el mundo y todas las cosas que en él hay, éste, como sea Señor del cielo y de la tierra, no habita en templos hechos de manos,» (Hechos 17:24)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Por qué no merecen las criaturas la adoración?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Porque son pobres, necesitadas e impotentes, incapaces de beneficio o daño para sí mismas; solo merece adoración quien crea, posee, sustenta y dispone por completo en el universo sin impotencia ni necesidad."
+        },
+        {
+          "t": "q",
+          "x": "No hay nadie en los cielos ni en la tierra que no comparezca ante el Más Misericordioso sino como siervo:",
+          "ref": "Corán 19:93"
+        },
+        {
+          "t": "q",
+          "x": "Di: “¡Venid, que os comunique lo que Dios os ha prohibido [realmente]:“No atribuyáis divinidad a nada junto con Él; y [no ofendáis contra ellos, sino] tratad bien a vuestros padres; y no matéis a vuestros hijos por miedo a la pobreza --[pues] Nosotros os proveeremos de sustento, a vosotros y a ellos; y no cometáis actos deshonestos, ya sea públicamente o en secreto; y no quitéis la vida --que Dios ha declarado sagrada-- a ningún ser humano, excepto en [cumplimiento de la] justicia: esto es lo que Él os ha ordenado para que uséis vuestra razón;",
+          "ref": "Corán 6:151"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Ni es honrado con manos de hombres, necesitado de algo; pues él da á todos vida, y respiración, y todas las cosas;» (Hechos 17:25)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Yo, yo Jehová; y fuera de mí no hay quien salve.» (Isaías 43:11)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cómo indican los versículos de la creación la divinidad?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Indican que solo el Creador merece gratitud y adoración, pues toda gracia viene de Él y nadie más crea; quien no puede crear una mosca no merece ser adorado."
+        },
+        {
+          "t": "q",
+          "x": "¡OH GENTES! Se [os] presenta [a continuación] una parábola; ¡prestad, pues, atención a ella! ¡Ciertamente, esos seres a los que invocáis en lugar de Dios no pueden crear [ni siquiera] una mosca, ni aunque aunaran para ello todas sus fuerzas! ¡Y si una mosca les quita algo, no pueden recuperarlo! ¡Qué débil es, en verdad, el que implora, y [qué débil] el implorado!",
+          "ref": "Corán 22:73"
+        },
+        {
+          "t": "q",
+          "x": "¡OH GENTES! Adorad a vuestro Sustentador, que os ha creado a vosotros y a quienes vivieron antes que vosotros, para que os mantengáis conscientes de Él,",
+          "ref": "Corán 2:21"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y de una sangre ha hecho todo el linaje de los hombres, para que habitasen sobre toda la faz de la tierra; y les ha prefijado el orden de los tiempos, y los términos de la habitación de ellos;» (Hechos 17:26)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «LOS cielos cuentan la gloria de Dios, y la expansión denuncia la obra de sus manos.» (Salmos 19:1)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Qué significa que Dios es Señor de los mundos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Significa que es el Dueño, Educador y Gobernador de todos los mundos: humanos, genios, ángeles, animales y plantas, a quienes extiende el sustento y guía a lo que les beneficia con Su sabiduría y misericordia."
+        },
+        {
+          "t": "q",
+          "x": "Toda alabanza pertenece sólo a Dios, el Sustentador de todos los mundos,",
+          "ref": "Corán 1:2"
+        },
+        {
+          "t": "q",
+          "x": "y [diles que] no he creado a los seres invisibles y a los hombres sino para que Me [conozcan y] adoren.",
+          "ref": "Corán 51:56"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «BENDICE, alma mía, á Jehová. Jehová, Dios mío, mucho te has engrandecido; haste vestido de gloria y de magnificencia.» (Salmos 104:1)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así dice el Dios Jehová, el Criador de los cielos, y el que los extiende; el que extiende la tierra y sus verduras; el que da respiración al pueblo que mora sobre ella, y espíritu á los que por ella andan:» (Isaías 42:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Asocia el Corán a alguien con Dios en el señorío?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Nunca: el Corán niega que otro que Dios posea algo en cielos y tierra, y describe a ángeles y profetas como siervos honrados que no poseen daño ni beneficio."
+        },
+        {
+          "t": "q",
+          "x": "No hay nadie en los cielos ni en la tierra que no comparezca ante el Más Misericordioso sino como siervo:",
+          "ref": "Corán 19:93"
+        },
+        {
+          "t": "q",
+          "x": "Y si alguno de ellos dijera: “En verdad, soy una deidad aparte de Él” –a ese le retribuiremos con el infierno: así retribuimos a los malhechores.",
+          "ref": "Corán 21:29"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿No son todos espíritus administradores, enviados para servicio á favor de los que serán herederos de salud?» (Hebreos 1:14)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No puedo yo de mí mismo hacer nada: como oigo, juzgo: y mi juicio es justo; porque no busco mi voluntad, mas la voluntad del que me envió, del Padre.» (Juan 5:30)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 7: ¿Cómo se unen divinidad y señorío en la llamada?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El señorío es prueba racional de la divinidad: quien reconoce que Dios le creó y sustentó debe adorarle solo; por ello el Corán argumenta con creación y sustento la obligación del monoteísmo."
+        },
+        {
+          "t": "q",
+          "x": "¡OH GENTES! Adorad a vuestro Sustentador, que os ha creado a vosotros y a quienes vivieron antes que vosotros, para que os mantengáis conscientes de Él,",
+          "ref": "Corán 2:21"
+        },
+        {
+          "t": "q",
+          "x": "Y DIOS hace caer agua del cielo, dando vida con ella a la tierra, antes muerta: ciertamente, en esto hay en verdad un mensaje para gente que [está dispuesta a] escuchar.",
+          "ref": "Corán 16:65"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Tomó, pues, Jehová Dios al hombre, y le puso en el huerto de Edén, para que lo labrara y lo guardase.» (Génesis 2:15)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque las cosas invisibles de él, su eterna potencia y divinidad, se echan de ver desde la creación del mundo, siendo entendidas por las cosas que son hechas; de modo que son inexcusables:» (Romanos 1:20)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 8: ¿Qué dice el Corán de adorar al Mesías por ser mensajero?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Rechaza adorarlo porque la misión no merece divinidad: el mensajero es siervo creado, y quien legisla, vivifica y da muerte es Dios; no se transfiere cualidad del Creador a la criatura jamás."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que Dios dijo: “¡Oh Jesús, hijo de María! ¿Dijiste acaso a la gente: ‘Adoradme a mí y a mi madre como divinidades junto con Dios’?”[Jesús] respondió: “¡Gloria a Ti! ¿Cómo habría de decir algo que no tengo derecho [a decir]? ¡Si lo hubiera dicho, ciertamente, Tú lo habrías sabido! Tú conoces todo lo que hay en mí, mientras que yo no conozco lo que hay en Ti. En verdad, sólo Tú conoces todo lo que está fuera del alcance de la percepción del ser humano.",
+          "ref": "Corán 5:116"
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vete, Satanás, que escrito está: Al Señor tu Dios adorarás y á él solo servirás.» (Mateo 4:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Respondió entonces Jesús, y díjoles: De cierto, de cierto os digo: No puede el Hijo hacer nada de sí mismo, sino lo que viere hacer al Padre: porque todo lo que él hace, esto también hace el Hijo juntamente.» (Juan 5:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 9: ¿Cuál es el fruto de singularizar a Dios en divinidad y señorío?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El corazón se endereza a la adoración pura, el alma se libera de humillarse ante criaturas y toda súplica se dirige a quien tiene el dominio, el sustento y el perdón en Su mano, solo Él."
+        },
+        {
+          "t": "q",
+          "x": "Di: “Ciertamente, mi oración, [todos] mis actos de adoración, mi vida y mi muerte son [sólo] para Dios, el Sustentador de todos los mundos,",
+          "ref": "Corán 6:162"
+        },
+        {
+          "t": "q",
+          "x": "Di: “Invocad a Dios, o invocad al Más Misericordioso: como quiera que Le invoquéis, [a Él os dirigís --pues] Suyos son todos los atributos de perfección.”Y no alces excesivamente la voz en tu oración ni la silencies del todo, sino busca un camino medio;",
+          "ref": "Corán 17:110"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Vosotros pues, oraréis así: Padre nuestro que estás en los cielos, santificado sea tu nombre.» (Mateo 6:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Cercano está Jehová á todos los que le invocan, á todos los que le invocan de veras.» (Salmos 145:18)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "ألوهية الله تعني استحقاقه وحده العبادة، وربوبيته تعني ملكه وخلقه ورزقه وتدبيره للكون كله وحده. والقرآن يقرر أن لا إله غير الله ولا شريك له في الخلق والملك، وأن كل ما سواه عبد مخلوق عاجز محتاح. فإقرار العبد بربوبية الله يلزمه إفراده بالألوهية والعبادة دون سواه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La divinidad de Dios significa merecer solo Él la adoración, y Su señorío significa Su dominio, creación, sustento y gobierno exclusivos del universo. El Corán establece que no hay divinidad sino Dios, sin copartícipe en la creación ni el dominio, y que todo lo demás es siervo creado, impotente y necesitado. Reconocer el señorío de Dios obliga a singularizarle en divinidad y adoración sin otro."
+        }
+      ]
+    }
+  }
+}

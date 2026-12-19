@@ -168,6 +168,9 @@ fun AppNav(
                     if (index != null) Routes.seccion(index) else Routes.INICIO
                 }
                 "whatsapp" -> Routes.seccion(12)
+                "responses", "refutations", "radd" -> Routes.seccion(15)
+                "money", "mal" -> Routes.seccion(19)
+                "afterlife", "barzaj", "vida_post_muerte" -> Routes.seccion(20)
                 "wudu", "ablucion" -> Routes.seccion(9)
                 "prayer", "oracion", "salah" -> Routes.seccion(4)
                 "ajustes", "settings" -> Routes.AJUSTES

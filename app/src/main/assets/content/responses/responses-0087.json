@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "id": "responses-0087",
+  "windowId": "responses",
+  "number": 87,
+  "status": "published",
+  "titles": {
+    "ar": "لقمان والحكمة",
+    "es": "Luqman y la sabiduría"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يذكر القرآن لقمان رجلًا آتاه الله الحكمة، لا نبيًّا، ويجعل وصاياه لابنه نموذجًا للتربية: التوحيد أولًا، ثم البر بالوالدين، ثم مراقبة الله في السر والعلن، ثم إقامة الصلاة والأمر بالمعروف والصبر، ثم التواضع والقصد في المشي والكلام والصوت. والحكمة في القرآن هي اجتماع العلم النافع والعمل الصالح والخلق الحسن، وهذا ما تجده أيضًا في سفر الأمثال من ربط الحكمة بمخافة الرب."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán menciona a Luqman, un hombre a quien Dios dio sabiduría, no un profeta, y hace de sus consejos a su hijo un modelo de educación: primero la unicidad, luego la bondad con los padres, luego la conciencia de Dios en secreto y en público, luego la oración, el mandar el bien y la paciencia, y luego la humildad y la moderación en el andar, el hablar y la voz. La sabiduría en el Corán reúne conocimiento útil, buena obra y noble carácter, lo mismo que el libro de los Proverbios une la sabiduría al temor del Señor."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: من هو لقمان في القرآن؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: رجل آتاه الله الحكمة، يشكره عليها، ويوصي ابنه، ولم يصفه القرآن بالنبوة صراحة، وقد صار مثلًا في الحكمة والتربية، وذكر أن من يشكر فإنما يشكر لنفسه، ومن كفر فإن الله غني حميد."
+        },
+        {
+          "t": "q",
+          "x": "وَلَقَدْ ءَاتَيْنَا لُقْمَٰنَ ٱلْحِكْمَةَ أَنِ ٱشْكُرْ لِلَّهِ ۚ وَمَن يَشْكُرْ فَإِنَّمَا يَشْكُرُ لِنَفْسِهِۦ ۖ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ حَمِيدٌۭ",
+          "ref": "لقمان: 12"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَدْءُ ٱلْحِكْمَةِ مَخَافَةُ ٱلرَّبِّ، وَمَعْرِفَةُ ٱلْقُدُّوسِ فَهْمٌ.» (الأمثال 9:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «رَأْسُ ٱلْحِكْمَةِ مَخَافَةُ ٱلرَّبِّ. فِطْنَةٌ جَيِّدَةٌ لِكُلِّ عَامِلِيهَا. تَسْبِيحُهُ قَائِمٌ إِلَى ٱلْأَبَدِ.» (المزامير 111:10)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما أعظم وصية أوصى بها لقمان ابنه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أعظمها التوحيد: يا بني لا تشرك بالله إن الشرك لظلم عظيم. فبدأ بتصحيح العلاقة بالخالق قبل الأخلاق والعبادات، لأن التوحيد أصل الحياة وصلاحها، وهو أول ما يدعو إليه كل نبي."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَ لُقْمَٰنُ لِٱبْنِهِۦ وَهُوَ يَعِظُهُۥ يَٰبُنَىَّ لَا تُشْرِكْ بِٱللَّهِ ۖ إِنَّ ٱلشِّرْكَ لَظُلْمٌ عَظِيمٌۭ",
+          "ref": "لقمان: 13"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا يَكُنْ لَكَ آلِهَةٌ أُخْرَى أَمَامِي.» (خروج 20:3)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: كيف وجه لقمان ابنه إلى البر بالوالدين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أخبره أن الله وصّى الإنسان بوالديه، وأن أمه حملته وهنًا على وهن وفصاله في عامين، فأمره بالشكر لله ثم للوالدين، وبمرافقة الوالدين المشركين في الدنيا معروفًا دون طاعتهما في الشرك، فالموالاة هنا لله لا للأب."
+        },
+        {
+          "t": "q",
+          "x": "وَوَصَّيْنَا ٱلْإِنسَٰنَ بِوَٰلِدَيْهِ حَمَلَتْهُ أُمُّهُۥ وَهْنًا عَلَىٰ وَهْنٍۢ وَفِصَٰلُهُۥ فِى عَامَيْنِ أَنِ ٱشْكُرْ لِى وَلِوَٰلِدَيْكَ إِلَىَّ ٱلْمَصِيرُ",
+          "ref": "لقمان: 14"
+        },
+        {
+          "t": "q",
+          "x": "وَإِن جَٰهَدَاكَ عَلَىٰٓ أَن تُشْرِكَ بِى مَا لَيْسَ لَكَ بِهِۦ عِلْمٌۭ فَلَا تُطِعْهُمَا ۖ وَصَاحِبْهُمَا فِى ٱلدُّنْيَا مَعْرُوفًۭا ۖ وَٱتَّبِعْ سَبِيلَ مَنْ أَنَابَ إِلَىَّ ۚ ثُمَّ إِلَىَّ مَرْجِعُكُمْ فَأُنَبِّئُكُم بِمَا كُنتُمْ تَعْمَلُونَ",
+          "ref": "لقمان: 15"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا يَكُنْ لَكَ آلِهَةٌ أُخْرَى أَمَامِي.» (خروج 20:3)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «تَوَكَّلْ عَلَى ٱلرَّبِّ بِكُلِّ قَلْبِكَ، وَعَلَى فَهْمِكَ لَا تَعْتَمِدْ.» (الأمثال 3:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ماذا علم لقمان ابنه عن مراقبة الله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: علمه أن الله لطيف خبير، فلو كانت مثقال حبة من خردل في صخرة أو في السماوات أو في الأرض لأتى الله بها، فلا يخفى عليه شيء، فيراقب العبد ربه في السر والعلن ولا يحتقر صغيرة."
+        },
+        {
+          "t": "q",
+          "x": "يَٰبُنَىَّ إِنَّهَآ إِن تَكُ مِثْقَالَ حَبَّةٍۢ مِّنْ خَرْدَلٍۢ فَتَكُن فِى صَخْرَةٍ أَوْ فِى ٱلسَّمَٰوَٰتِ أَوْ فِى ٱلْأَرْضِ يَأْتِ بِهَا ٱللَّهُ ۚ إِنَّ ٱللَّهَ لَطِيفٌ خَبِيرٌۭ",
+          "ref": "لقمان: 16"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَيْنَ أَذْهَبُ مِنْ رُوحِكَ؟ وَمِنْ وَجْهِكَ أَيْنَ أَهْرُبُ؟» (المزامير 139:7)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فِي كُلِّ مَكَانٍ عَيْنَا ٱلرَّبِّ مُرَاقِبَتَانِ ٱلطَّالِحِينَ وَٱلصَّالِحِينَ.» (الأمثال 15:3)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما أثر الصلاة والأمر بالمعروف في وصية لقمان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أمره بإقامة الصلاة التي تطهر القلب، وبالأمر بالمعروف والنهي عن المنكر الذي يصلح المجتمع، وبالصبر على ما يصيب من ذلك، ووصف هذه الأمور بأنها من عزم الأمور التي تنبغي عزيمتها."
+        },
+        {
+          "t": "q",
+          "x": "يَٰبُنَىَّ أَقِمِ ٱلصَّلَوٰةَ وَأْمُرْ بِٱلْمَعْرُوفِ وَٱنْهَ عَنِ ٱلْمُنكَرِ وَٱصْبِرْ عَلَىٰ مَآ أَصَابَكَ ۖ إِنَّ ذَٰلِكَ مِنْ عَزْمِ ٱلْأُمُورِ",
+          "ref": "لقمان: 17"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فِي كُلِّ طُرُقِكَ ٱعْرِفْهُ، وَهُوَ يُقَوِّمُ سُبُلَكَ.» (الأمثال 3:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذًا يَا إِخْوَتِي ٱلْأَحِبَّاءَ، لِيَكُنْ كُلُّ إِنْسَانٍ مُسْرِعًا فِي ٱلِٱسْتِمَاعِ، مُبْطِئًا فِي ٱلتَّكَلُّمِ، مُبْطِئًا فِي ٱلْغَضَبِ،» (يعقوب 1:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف علّم لقمان ابنه التواضع وحسن الخلق؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: قال: ولا تصعر خدك للناس، ولا تمش في الأرض مرحًا، فإن الله لا يحب كل مختال فخور، وأمره بالقصد في المشي وغضّ من الصوت، فإن أنكر الأصوات لصوت الحمير، فجمع الأدب مع الله ومع الناس."
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تُصَعِّرْ خَدَّكَ لِلنَّاسِ وَلَا تَمْشِ فِى ٱلْأَرْضِ مَرَحًا ۖ إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ مُخْتَالٍۢ فَخُورٍۢ",
+          "ref": "لقمان: 18"
+        },
+        {
+          "t": "q",
+          "x": "وَٱقْصِدْ فِى مَشْيِكَ وَٱغْضُضْ مِن صَوْتِكَ ۚ إِنَّ أَنكَرَ ٱلْأَصْوَٰتِ لَصَوْتُ ٱلْحَمِيرِ",
+          "ref": "لقمان: 19"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «تَأْتِي ٱلْكِبْرِيَاءُ فَيَأْتِي ٱلْهَوَانُ، وَمَعَ ٱلْمُتَوَاضِعِينَ حِكْمَةٌ.» (الأمثال 11:2)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «حِدْ عَنِ ٱلشَّرِّ، وَٱصْنَعِ ٱلْخَيْرَ. ٱطْلُبِ ٱلسَّلَامَةَ، وَٱسْعَ وَرَاءَهَا.» (المزامير 34:14)."
+        },
+        {
+          "t": "h2",
+          "x": "س 7: ما أهم دروس التربية من وصايا لقمان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: البدء بالعقيدة، والرفق مع الوالدين، وزرع مراقبة الله، وربط العبادة بالسلوك الاجتماعي، وتعليم الصبر، والتواضع في الهيئة والكلام، والاعتدال في كل شيء. فهي منهج متكامل يوازن بين القلب والعقل والمجتمع."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَ لُقْمَٰنُ لِٱبْنِهِۦ وَهُوَ يَعِظُهُۥ يَٰبُنَىَّ لَا تُشْرِكْ بِٱللَّهِ ۖ إِنَّ ٱلشِّرْكَ لَظُلْمٌ عَظِيمٌۭ",
+          "ref": "لقمان: 13"
+        },
+        {
+          "t": "q",
+          "x": "يَٰبُنَىَّ أَقِمِ ٱلصَّلَوٰةَ وَأْمُرْ بِٱلْمَعْرُوفِ وَٱنْهَ عَنِ ٱلْمُنكَرِ وَٱصْبِرْ عَلَىٰ مَآ أَصَابَكَ ۖ إِنَّ ذَٰلِكَ مِنْ عَزْمِ ٱلْأُمُورِ",
+          "ref": "لقمان: 17"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تُصَعِّرْ خَدَّكَ لِلنَّاسِ وَلَا تَمْشِ فِى ٱلْأَرْضِ مَرَحًا ۖ إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ مُخْتَالٍۢ فَخُورٍۢ",
+          "ref": "لقمان: 18"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «تَوَكَّلْ عَلَى ٱلرَّبِّ بِكُلِّ قَلْبِكَ، وَعَلَى فَهْمِكَ لَا تَعْتَمِدْ.» (الأمثال 3:5)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَدْءُ ٱلْحِكْمَةِ مَخَافَةُ ٱلرَّبِّ، وَمَعْرِفَةُ ٱلْقُدُّوسِ فَهْمٌ.» (الأمثال 9:10)."
+        },
+        {
+          "t": "h2",
+          "x": "س 8: كيف يوافق الكتاب المقدس معنى الحكمة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يجعل سفر الأمثال مخافة الرب بدء الحكمة، ويوصي بالتوكل على الرب وعدم الاتكال على الفهم البشري، ويصف العهد الجديد الحكمة التي من عند الله بأنها طاهرة ومصالحة ومترفقة، وهذا يجتمع مع دعوة لقمان إلى التقوى والتواضع."
+        },
+        {
+          "t": "q",
+          "x": "وَلَقَدْ ءَاتَيْنَا لُقْمَٰنَ ٱلْحِكْمَةَ أَنِ ٱشْكُرْ لِلَّهِ ۚ وَمَن يَشْكُرْ فَإِنَّمَا يَشْكُرُ لِنَفْسِهِۦ ۖ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ حَمِيدٌۭ",
+          "ref": "لقمان: 12"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَدْءُ ٱلْحِكْمَةِ مَخَافَةُ ٱلرَّبِّ، وَمَعْرِفَةُ ٱلْقُدُّوسِ فَهْمٌ.» (الأمثال 9:10)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Quién es Luqman en el Corán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Un hombre a quien Dios dio sabiduría, que le agradece y aconseja a su hijo; el Corán no lo llama explícitamente profeta, y se ha convertido en ejemplo de sabiduría y educación. Dice que quien agradece lo hace para sí mismo, y quien niega la verdad, Dios es rico y digno de alabanza."
+        },
+        {
+          "t": "q",
+          "x": "Y, EN VERDAD, dimos esta sabiduría a Luqmán: \"¡Sé agradecido con Dios --pues quien es agradecido [con Dios] lo es sólo por su propio bien; pero quien elige ser desagradecido [debe saber que], ciertamente, Dios es autosuficiente, digno de continua alabanza!\"",
+          "ref": "Corán 31:12"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El temor de Jehová es el principio de la sabiduría; y la ciencia de los santos es inteligencia.» (Proverbios 9:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El principio de la sabiduría es el temor de Jehová: buen entendimiento tienen cuantos ponen aquéllos por obra: su loor permanece para siempre.» (Salmos 111:10)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cuál es el mayor consejo de Luqman a su hijo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El mayor es la unicidad: «¡hijo mío!, no asocies nada a Dios, pues la asociación es una injusticia inmensa». Comenzó rectificando la relación con el Creador antes que la ética y los ritos, porque la unicidad es la raíz de la vida y de su rectitud, y es lo primero a que llamó todo profeta."
+        },
+        {
+          "t": "q",
+          "x": "Y, ¡he ahí! que Luqmán habló así a su hijo, amonestándole: \"¡Oh mi querido hijo! No atribuyas poderes divinos a nada junto con Dios: pues, ¡ciertamente, esa [falsa] atribución de divinidad es en verdad una ofensa enorme!",
+          "ref": "Corán 31:13"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No tendrás dioses ajenos delante de mí.» (Éxodo 20:3)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cómo orientó Luqman a su hijo a la bondad con los padres?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Le dijo que Dios mandó al ser humano ser bueno con sus padres, que su madre lo llevó con fatiga y su destete fue a los dos años, y le ordenó agradecer a Dios y a los padres; y que si los padres le fuerzan a asociar algo a Dios, no les obedezca en eso, pero los acompañe en este mundo con bondad: la lealtad primera es a Dios."
+        },
+        {
+          "t": "q",
+          "x": "\"Y [Dios dice:] 'Hemos ordenado al hombre el trato bondadoso a sus padres: su madre le llevó soportando fatiga tras fatiga, y dos años duró su completa dependencia de ella: [así pues, Oh hombre,] sé agradecido conmigo y con tus padres, [y recuerda que] hacia Mí es el retorno.",
+          "ref": "Corán 31:14"
+        },
+        {
+          "t": "q",
+          "x": "\"'[Venera a tus padres;] pero si se empeñan en hacer que atribuyas divinidad, junto conmigo, a algo que tu mente no puede aceptar [como divino], no les obedezcas; pero [aún así] acompáñales de forma honorable en esta vida, y sigue el camino de los que se vuelven a Mí. Al final, a Mí habréis de retornar todos; y entonces Yo os haré entender [realmente] todo lo que hacíais [en vida].'",
+          "ref": "Corán 31:15"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No tendrás dioses ajenos delante de mí.» (Éxodo 20:3)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Fíate de Jehová de todo tu corazón, y no estribes en tu prudencia.» (Proverbios 3:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Qué enseñó Luqman a su hijo sobre la vigilancia de Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Le enseñó que Dios es sutil y conocedor: si algo pesara lo que una semilla de mostaza dentro de una roca, en los cielos o en la tierra, Dios lo traería; nada se le oculta. Así el siervo vigila a su Señor en secreto y en público y no desprecia lo pequeño."
+        },
+        {
+          "t": "q",
+          "x": "\"¡Oh mi querido hijo,\" [prosiguió Luqmán,] \"en verdad, aunque se trate de algo del peso de un grano de mostaza, y estuviera [oculto] dentro de una roca, o en los cielos, o en la tierra, Dios lo sacará a la luz: pues, ciertamente, Dios es inescrutable [en Su sabiduría], consciente de todo!",
+          "ref": "Corán 31:16"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Adónde me iré de tu espíritu? ¿y adónde huiré de tu presencia?» (Salmos 139:7)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Los ojos de Jehová están en todo lugar, mirando á los malos y á los buenos.» (Proverbios 15:3)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Qué efecto tienen la oración y mandar el bien en el consejo de Luqman?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Le mandó establecer la oración, que purifica el corazón; mandar el bien y prohibir el mal, que reforman la sociedad; y ser paciente ante lo que ello acarree, describiendo estas cosas como asuntos de firme resolución que merecen empeño."
+        },
+        {
+          "t": "q",
+          "x": "\"¡Oh mi querido hijo! Sé constante en la oración, ordena la conducta recta y prohibe la conducta inmoral, y soporta con paciencia lo [malo] que te suceda: ¡esto es, ciertamente, algo que requiere de la mayor determinación!",
+          "ref": "Corán 31:17"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Reconócelo en todos tus caminos, y él enderezará tus veredas.» (Proverbios 3:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por esto, mis amados hermanos, todo hombre sea pronto para oir, tardío para hablar, tardío para airarse:» (Santiago 1:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo enseñó Luqman a su hijo humildad y buen carácter?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Le dijo: no tuerzas el rostro ante la gente ni camines por la tierra con arrogancia, pues Dios no ama al jactancioso fanfarrón; le mandó moderación al andar y bajar la voz, pues la más repugnante de las voces es la del asno. Unió la educación con Dios y con la gente."
+        },
+        {
+          "t": "q",
+          "x": "\"Y no apartes la mejilla de la gente por soberbia, ni camines por la tierra con arrogancia: pues, ciertamente, Dios no ama a quien, por presunción, actúa de forma jactanciosa.",
+          "ref": "Corán 31:18"
+        },
+        {
+          "t": "q",
+          "x": "\"Así pues, camina con modestia, y baja la voz: pues, ciertamente, la voz más desagradable es la voz [estridente] del asno....\"",
+          "ref": "Corán 31:19"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Cuando viene la soberbia, viene también la deshonra: mas con los humildes es la sabiduría.» (Proverbios 11:2)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Apártate del mal, y haz el bien; busca la paz, y síguela.» (Salmos 34:14)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 7: ¿Cuáles son las principales lecciones educativas de Luqman?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Comenzar por la creencia, el trato amable con los padres, sembrar la conciencia de Dios, unir la adoración a la conducta social, enseñar la paciencia, la humildad en apariencia y palabra, y la moderación en todo. Es un método integral que equilibra corazón, mente y sociedad."
+        },
+        {
+          "t": "q",
+          "x": "Y, ¡he ahí! que Luqmán habló así a su hijo, amonestándole: \"¡Oh mi querido hijo! No atribuyas poderes divinos a nada junto con Dios: pues, ¡ciertamente, esa [falsa] atribución de divinidad es en verdad una ofensa enorme!",
+          "ref": "Corán 31:13"
+        },
+        {
+          "t": "q",
+          "x": "\"¡Oh mi querido hijo! Sé constante en la oración, ordena la conducta recta y prohibe la conducta inmoral, y soporta con paciencia lo [malo] que te suceda: ¡esto es, ciertamente, algo que requiere de la mayor determinación!",
+          "ref": "Corán 31:17"
+        },
+        {
+          "t": "q",
+          "x": "\"Y no apartes la mejilla de la gente por soberbia, ni camines por la tierra con arrogancia: pues, ciertamente, Dios no ama a quien, por presunción, actúa de forma jactanciosa.",
+          "ref": "Corán 31:18"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Fíate de Jehová de todo tu corazón, y no estribes en tu prudencia.» (Proverbios 3:5)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El temor de Jehová es el principio de la sabiduría; y la ciencia de los santos es inteligencia.» (Proverbios 9:10)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 8: ¿Cómo coincide la Biblia con el sentido de la sabiduría?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El libro de los Proverbios hace del temor del Señor el principio de la sabiduría y recomienda confiar en Dios sin apoyarse en el entendimiento humano; el Nuevo Testamento describe la sabiduría de lo alto como pura, pacífica y benigna, lo que concuerda con la llamada de Luqman a la piedad y la humildad."
+        },
+        {
+          "t": "q",
+          "x": "Y, EN VERDAD, dimos esta sabiduría a Luqmán: \"¡Sé agradecido con Dios --pues quien es agradecido [con Dios] lo es sólo por su propio bien; pero quien elige ser desagradecido [debe saber que], ciertamente, Dios es autosuficiente, digno de continua alabanza!\"",
+          "ref": "Corán 31:12"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El temor de Jehová es el principio de la sabiduría; y la ciencia de los santos es inteligencia.» (Proverbios 9:10)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "لقمان رجل حكيم لا نبي، ووصاياه لابنه منهج تربوي متكامل: التوحيد أولًا، ثم البر بالوالدين، ثم مراقبة الله، فالصلاة والأمر بالمعروف والصبر، فالتواضع والاعتدال. والحكمة في القرآن علم نافع وعمل صالح وخلق حسن، وهو ما يوافقه سفر الأمثال بربط الحكمة بمخافة الرب والتوكل عليه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Luqman es un sabio, no un profeta, y sus consejos a su hijo son un método educativo integral: primero la unicidad, luego la bondad con los padres, luego la conciencia de Dios, la oración, mandar el bien y la paciencia, y por último la humildad y la moderación. La sabiduría en el Corán es conocimiento útil, buena obra y noble carácter, en línea con los Proverbios, que la unen al temor del Señor y a la confianza en Él."
+        }
+      ]
+    }
+  }
+}

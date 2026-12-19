@@ -1,0 +1,533 @@
+{
+  "schemaVersion": 1,
+  "id": "responses-0098",
+  "windowId": "responses",
+  "number": 98,
+  "status": "published",
+  "titles": {
+    "ar": "يوم الحساب والميزان",
+    "es": "El día del juicio y la balanza"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يوم الحساب هو يوم القيامة الذي تُنشر فيه الصحف وتوضع الموازين بالقسط، فلا تُظلم نفس شيئًا. وتتناول الدروس معنى الميزان وعدله، وأن الأعمال الصغيرة لا تُهمل، وأن السجل الذي يقرؤه الإنسان لا يغادر صغيرة ولا كبيرة، فيستعد المؤمن للمحاسبة بالعمل الصالح والاستقامة في السر والعلن."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El día del juicio es el de la resurrección, cuando se despliegan los registros y se colocan las balanzas con equidad, sin que nadie sufra injusticia. Las lecciones explican el sentido de la balanza y su justicia, que ni las obras pequeñas se pierden y que el registro que cada uno lee no omite nada, por lo que el creyente se prepara con obras y rectitud."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما معنى وضع الموازين يوم القيامة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الموازين يوم القيامة مقياس العدل الإلهي الذي توزن به الأعمال والصحف، فلا تُبخس حسنة ولا تُزاد سيئة، فمن رجحت حسناته أفلح ومن خفت خاب."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلْوَزْنُ يَوْمَئِذٍ ٱلْحَقُّ ۚ فَمَن ثَقُلَتْ مَوَٰزِينُهُۥ فَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+          "ref": "الأعراف: 8"
+        },
+        {
+          "t": "q",
+          "x": "وَمَنْ خَفَّتْ مَوَٰزِينُهُۥ فَأُو۟لَٰٓئِكَ ٱلَّذِينَ خَسِرُوٓا۟ أَنفُسَهُم بِمَا كَانُوا۟ بِـَٔايَٰتِنَا يَظْلِمُونَ",
+          "ref": "الأعراف: 9"
+        },
+        {
+          "t": "q",
+          "x": "وَنَضَعُ ٱلْمَوَٰزِينَ ٱلْقِسْطَ لِيَوْمِ ٱلْقِيَٰمَةِ فَلَا تُظْلَمُ نَفْسٌۭ شَيْـًۭٔا ۖ وَإِن كَانَ مِثْقَالَ حَبَّةٍۢ مِّنْ خَرْدَلٍ أَتَيْنَا بِهَا ۗ وَكَفَىٰ بِنَا حَٰسِبِينَ",
+          "ref": "الأنبياء: 47"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلَّذِي سَيُجَازِي كُلَّ وَاحِدٍ حَسَبَ أَعْمَالِهِ.» (رومية 2:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَإِنَّ ٱبْنَ ٱلْإِنْسَانِ سَوْفَ يَأْتِي فِي مَجْدِ أَبِيهِ مَعَ مَلَائِكَتِهِ، وَحِينَئِذٍ يُجَازِي كُلَّ وَاحِدٍ حَسَبَ عَمَلِهِ.» (متى 16:27)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: هل يضيع عمل صغير يوم الحساب؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يؤكد القرآن أن كل عمل، ولو كان وزن ذرة أو مثقال خردل، يظهر في الميزان ولو كان في صخرة أو في السماوات والأرض، فلا يُغفل من الخير ولا الشر شيء."
+        },
+        {
+          "t": "q",
+          "x": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًۭا يَرَهُۥ",
+          "ref": "الزلزلة: 7"
+        },
+        {
+          "t": "q",
+          "x": "وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍۢ شَرًّۭا يَرَهُۥ",
+          "ref": "الزلزلة: 8"
+        },
+        {
+          "t": "q",
+          "x": "وَنَضَعُ ٱلْمَوَٰزِينَ ٱلْقِسْطَ لِيَوْمِ ٱلْقِيَٰمَةِ فَلَا تُظْلَمُ نَفْسٌۭ شَيْـًۭٔا ۖ وَإِن كَانَ مِثْقَالَ حَبَّةٍۢ مِّنْ خَرْدَلٍ أَتَيْنَا بِهَا ۗ وَكَفَىٰ بِنَا حَٰسِبِينَ",
+          "ref": "الأنبياء: 47"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَإِنَّ ٱبْنَ ٱلْإِنْسَانِ سَوْفَ يَأْتِي فِي مَجْدِ أَبِيهِ مَعَ مَلَائِكَتِهِ، وَحِينَئِذٍ يُجَازِي كُلَّ وَاحِدٍ حَسَبَ عَمَلِهِ.» (متى 16:27)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««وَهَا أَنَا آتِي سَرِيعًا وَأُجْرَتِي مَعِي لِأُجَازِيَ كُلَّ وَاحِدٍ كَمَا يَكُونُ عَمَلُهُ.» (الرؤيا 22:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ماذا يجد الإنسان في سجل أعماله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يُعطى الإنسان كتابه ويُقال له اقرأ، فيجد فيه كل صغيرة وكبيرة مسجلة أُحصيت عليه، فيعترف بعمله ولا يجد عليه حجة إلا نفسه."
+        },
+        {
+          "t": "q",
+          "x": "وَوُضِعَ ٱلْكِتَٰبُ فَتَرَى ٱلْمُجْرِمِينَ مُشْفِقِينَ مِمَّا فِيهِ وَيَقُولُونَ يَٰوَيْلَتَنَا مَالِ هَٰذَا ٱلْكِتَٰبِ لَا يُغَادِرُ صَغِيرَةًۭ وَلَا كَبِيرَةً إِلَّآ أَحْصَىٰهَا ۚ وَوَجَدُوا۟ مَا عَمِلُوا۟ حَاضِرًۭا ۗ وَلَا يَظْلِمُ رَبُّكَ أَحَدًۭا",
+          "ref": "الكهف: 49"
+        },
+        {
+          "t": "q",
+          "x": "وَكُلَّ إِنسَٰنٍ أَلْزَمْنَٰهُ طَٰٓئِرَهُۥ فِى عُنُقِهِۦ ۖ وَنُخْرِجُ لَهُۥ يَوْمَ ٱلْقِيَٰمَةِ كِتَٰبًۭا يَلْقَىٰهُ مَنشُورًا",
+          "ref": "الإسراء: 13"
+        },
+        {
+          "t": "q",
+          "x": "ٱقْرَأْ كِتَٰبَكَ كَفَىٰ بِنَفْسِكَ ٱلْيَوْمَ عَلَيْكَ حَسِيبًۭا",
+          "ref": "الإسراء: 14"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««وَهَا أَنَا آتِي سَرِيعًا وَأُجْرَتِي مَعِي لِأُجَازِيَ كُلَّ وَاحِدٍ كَمَا يَكُونُ عَمَلُهُ.» (الرؤيا 22:12)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكَ يَارَبُّ ٱلرَّحْمَةُ، لِأَنَّكَ أَنْتَ تُجَازِي ٱلْإِنْسَانَ كَعَمَلِهِ.» (المزامير 62:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما حال من ثقلت موازينه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: من ثقلت موازينه بالخير فاز بالفلاح، وعاش حياة راضية مرضية، ودخل الجنة خالدًا فيها، وذلك فضل الله على عباده الصالحين."
+        },
+        {
+          "t": "q",
+          "x": "فَأَمَّا مَن ثَقُلَتْ مَوَٰزِينُهُۥ",
+          "ref": "القارعة: 6"
+        },
+        {
+          "t": "q",
+          "x": "فَهُوَ فِى عِيشَةٍۢ رَّاضِيَةٍۢ",
+          "ref": "القارعة: 7"
+        },
+        {
+          "t": "q",
+          "x": "فَمَن ثَقُلَتْ مَوَٰزِينُهُۥ فَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+          "ref": "المؤمنون: 102"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكَ يَارَبُّ ٱلرَّحْمَةُ، لِأَنَّكَ أَنْتَ تُجَازِي ٱلْإِنْسَانَ كَعَمَلِهِ.» (المزامير 62:12)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلَّذِي سَيُجَازِي كُلَّ وَاحِدٍ حَسَبَ أَعْمَالِهِ.» (رومية 2:6)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما حال من خفت موازينه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: من خفت حسناته وقصرت عن النجاة أُلقي في هاوية، وضل سعيه، وكان في الآخرة من الخاسرين الذين خسروا أنفسهم بما كسبوا."
+        },
+        {
+          "t": "q",
+          "x": "وَأَمَّا مَنْ خَفَّتْ مَوَٰزِينُهُۥ",
+          "ref": "القارعة: 8"
+        },
+        {
+          "t": "q",
+          "x": "فَأُمُّهُۥ هَاوِيَةٌۭ",
+          "ref": "القارعة: 9"
+        },
+        {
+          "t": "q",
+          "x": "وَمَنْ خَفَّتْ مَوَٰزِينُهُۥ فَأُو۟لَٰٓئِكَ ٱلَّذِينَ خَسِرُوٓا۟ أَنفُسَهُمْ فِى جَهَنَّمَ خَٰلِدُونَ",
+          "ref": "المؤمنون: 103"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلَّذِي سَيُجَازِي كُلَّ وَاحِدٍ حَسَبَ أَعْمَالِهِ.» (رومية 2:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَإِنَّ ٱبْنَ ٱلْإِنْسَانِ سَوْفَ يَأْتِي فِي مَجْدِ أَبِيهِ مَعَ مَلَائِكَتِهِ، وَحِينَئِذٍ يُجَازِي كُلَّ وَاحِدٍ حَسَبَ عَمَلِهِ.» (متى 16:27)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: لماذا سُمي يوم القيامة يوم الحساب؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لأنه اليوم الذي تُجمع فيه الخلائق للحساب على ما قدّموا، ويُسأل كل إنسان عن عمره وعمله، ثم يُجزى بالعدل فلا تُظلم نفس شيئًا."
+        },
+        {
+          "t": "q",
+          "x": "فَكَيْفَ إِذَا جَمَعْنَٰهُمْ لِيَوْمٍۢ لَّا رَيْبَ فِيهِ وَوُفِّيَتْ كُلُّ نَفْسٍۢ مَّا كَسَبَتْ وَهُمْ لَا يُظْلَمُونَ",
+          "ref": "ال عمران: 25"
+        },
+        {
+          "t": "q",
+          "x": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَئِذٍ عَنِ ٱلنَّعِيمِ",
+          "ref": "التكاثر: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَإِنَّ ٱبْنَ ٱلْإِنْسَانِ سَوْفَ يَأْتِي فِي مَجْدِ أَبِيهِ مَعَ مَلَائِكَتِهِ، وَحِينَئِذٍ يُجَازِي كُلَّ وَاحِدٍ حَسَبَ عَمَلِهِ.» (متى 16:27)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««وَهَا أَنَا آتِي سَرِيعًا وَأُجْرَتِي مَعِي لِأُجَازِيَ كُلَّ وَاحِدٍ كَمَا يَكُونُ عَمَلُهُ.» (الرؤيا 22:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 7: كيف يربط القرآن العدل بالميزان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: جعل القرآن الميزان رمز العدل في التشريع والتعامل، وأمر بالكيل والوزن بالقسط، وبين أن إقامة الوزن بالعدل صورة من ميزان الله في الآخرة."
+        },
+        {
+          "t": "q",
+          "x": "ٱللَّهُ ٱلَّذِىٓ أَنزَلَ ٱلْكِتَٰبَ بِٱلْحَقِّ وَٱلْمِيزَانَ ۗ وَمَا يُدْرِيكَ لَعَلَّ ٱلسَّاعَةَ قَرِيبٌۭ",
+          "ref": "الشورى: 17"
+        },
+        {
+          "t": "q",
+          "x": "لَقَدْ أَرْسَلْنَا رُسُلَنَا بِٱلْبَيِّنَٰتِ وَأَنزَلْنَا مَعَهُمُ ٱلْكِتَٰبَ وَٱلْمِيزَانَ لِيَقُومَ ٱلنَّاسُ بِٱلْقِسْطِ ۖ وَأَنزَلْنَا ٱلْحَدِيدَ فِيهِ بَأْسٌۭ شَدِيدٌۭ وَمَنَٰفِعُ لِلنَّاسِ وَلِيَعْلَمَ ٱللَّهُ مَن يَنصُرُهُۥ وَرُسُلَهُۥ بِٱلْغَيْبِ ۚ إِنَّ ٱللَّهَ قَوِىٌّ عَزِيزٌۭ",
+          "ref": "الحديد: 25"
+        },
+        {
+          "t": "q",
+          "x": "وَأَقِيمُوا۟ ٱلْوَزْنَ بِٱلْقِسْطِ وَلَا تُخْسِرُوا۟ ٱلْمِيزَانَ",
+          "ref": "الرحمن: 9"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««وَهَا أَنَا آتِي سَرِيعًا وَأُجْرَتِي مَعِي لِأُجَازِيَ كُلَّ وَاحِدٍ كَمَا يَكُونُ عَمَلُهُ.» (الرؤيا 22:12)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكَ يَارَبُّ ٱلرَّحْمَةُ، لِأَنَّكَ أَنْتَ تُجَازِي ٱلْإِنْسَانَ كَعَمَلِهِ.» (المزامير 62:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 8: ما فائدة التذكير بالحساب في القرآن؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: استشعار الإنسان أن الله لا يظلم مثقال ذرة، وأن صحيفته ستُنشر، يدفعه إلى محاسبة نفسه قبل أن يحاسب، والإصلاح قبل فوات الأوان."
+        },
+        {
+          "t": "q",
+          "x": "يَوْمَئِذٍۢ يَصْدُرُ ٱلنَّاسُ أَشْتَاتًۭا لِّيُرَوْا۟ أَعْمَٰلَهُمْ",
+          "ref": "الزلزلة: 6"
+        },
+        {
+          "t": "q",
+          "x": "ٱقْرَأْ كِتَٰبَكَ كَفَىٰ بِنَفْسِكَ ٱلْيَوْمَ عَلَيْكَ حَسِيبًۭا",
+          "ref": "الإسراء: 14"
+        },
+        {
+          "t": "q",
+          "x": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَئِذٍ عَنِ ٱلنَّعِيمِ",
+          "ref": "التكاثر: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكَ يَارَبُّ ٱلرَّحْمَةُ، لِأَنَّكَ أَنْتَ تُجَازِي ٱلْإِنْسَانَ كَعَمَلِهِ.» (المزامير 62:12)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلَّذِي سَيُجَازِي كُلَّ وَاحِدٍ حَسَبَ أَعْمَالِهِ.» (رومية 2:6)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué significa colocar las balanzas el día del juicio?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Las balanzas del día del juicio son la medida de la justicia divina: en ellas se pesan acciones y registros sin que se merme una buena obra ni se añada una mala; quien pesa más se salva y quien pesa menos fracasa."
+        },
+        {
+          "t": "q",
+          "x": "Y el peso de la balanza en ese Día será la verdad: y aquellos cuyo peso [de buenas acciones] sea grande en la balanza --esos, precisamente, son los que alcanzarán la felicidad;",
+          "ref": "Corán 7:8"
+        },
+        {
+          "t": "q",
+          "x": "mientras que aquellos cuyo peso sea leve en la balanza --esos son los que se habrán malogrado a sí mismos por su obstinado rechazo de Nuestros mensajes.",
+          "ref": "Corán 7:9"
+        },
+        {
+          "t": "q",
+          "x": "Pero dispondremos balanzas justas en el Día de la Resurrección, y ningún ser humano será tratado injustamente en lo más mínimo: pues aunque hubiera [en él sólo] el peso de un grano de mostaza [de bien o de mal], lo tendríamos en cuenta; y ¡nadie lleva las cuentas tan bien como Nosotros!",
+          "ref": "Corán 21:47"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El cual pagará á cada uno conforme á sus obras:» (Romanos 2:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque el Hijo del hombre vendrá en la gloria de su Padre con sus ángeles, y entonces pagará á cada uno conforme á sus obras.» (Mateo 16:27)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Se pierde una obra pequeña el día del juicio?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán asegura que toda acción, aunque pese como un átomo o un grano de mostaza y esté oculta en una roca o en los cielos, aparece en la balanza: ni el bien ni el mal se pierden."
+        },
+        {
+          "t": "q",
+          "x": "Y, entonces, quien haya hecho el peso de un átomo de bien, lo verá;",
+          "ref": "Corán 99:7"
+        },
+        {
+          "t": "q",
+          "x": "y quien haya hecho el peso de un átomo de mal, lo verá.",
+          "ref": "Corán 99:8"
+        },
+        {
+          "t": "q",
+          "x": "Pero dispondremos balanzas justas en el Día de la Resurrección, y ningún ser humano será tratado injustamente en lo más mínimo: pues aunque hubiera [en él sólo] el peso de un grano de mostaza [de bien o de mal], lo tendríamos en cuenta; y ¡nadie lleva las cuentas tan bien como Nosotros!",
+          "ref": "Corán 21:47"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque el Hijo del hombre vendrá en la gloria de su Padre con sus ángeles, y entonces pagará á cada uno conforme á sus obras.» (Mateo 16:27)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y he aquí, yo vengo presto, y mi galardón conmigo, para recompensar á cada uno según fuere su obra.» (Apocalipsis 22:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Qué encuentra la persona en el registro de sus obras?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Se entrega a cada persona su registro y se le dice que lea: halla escrito en él todo lo pequeño y lo grande, contabilizado, de modo que reconoce sus actos y no le queda otra acusación que la propia."
+        },
+        {
+          "t": "q",
+          "x": "Y será presentado el registro [de las acciones de cada uno]; y verás a los culpables atemorizados por lo que [ven] en él; y exclamarán: “¡Ay de nosotros! ¡Qué registro es este! No omite nada, ni pequeño ni grande, sino que lo detalla todo!Pues encontrarán [ahora] frente a ellos todo lo que hicieron, y [sabrán que] tu Sustentador no es injusto con nadie.",
+          "ref": "Corán 18:49"
+        },
+        {
+          "t": "q",
+          "x": "Y a cada ser humano le hemos atado al cuello su destino; y en el Día de la Resurrección le sacaremos un registro que encontrará abierto;",
+          "ref": "Corán 17:13"
+        },
+        {
+          "t": "q",
+          "x": "[y se le dirá:] “¡Lee este registro tuyo! ¡Hoy te bastas tú mismo para ajustarte cuentas!”",
+          "ref": "Corán 17:14"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y he aquí, yo vengo presto, y mi galardón conmigo, para recompensar á cada uno según fuere su obra.» (Apocalipsis 22:12)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y de ti, oh Señor, es la misericordia: porque tú pagas á cada uno conforme á su obra.» (Salmos 62:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cuál es la suerte de quien tiene pesadas sus balanzas?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Quien tiene pesadas sus balanzas de bien alcanza el éxito, vive una vida satisfactoria y entra en el paraíso para permanecer en él; esa es la gracia de Dios hacia sus siervos justos."
+        },
+        {
+          "t": "q",
+          "x": "Y entonces, aquel cuyo peso [de buenas acciones] sea grande en la balanza",
+          "ref": "Corán 101:6"
+        },
+        {
+          "t": "q",
+          "x": "gozará de una vida placentera;",
+          "ref": "Corán 101:7"
+        },
+        {
+          "t": "q",
+          "x": "Y aquellos cuyo peso [de buenas acciones] sea grande en la balanza --esos, precisamente, habrán alcanzado la felicidad;",
+          "ref": "Corán 23:102"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y de ti, oh Señor, es la misericordia: porque tú pagas á cada uno conforme á su obra.» (Salmos 62:12)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El cual pagará á cada uno conforme á sus obras:» (Romanos 2:6)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cuál es la suerte de quien tiene livianas sus balanzas?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Quien tiene livianas sus buenas obras y no alcanza la salvación cae en un abismo, su esfuerzo se pierde y figura entre los perdedores que malograron sus almas por lo que hicieron."
+        },
+        {
+          "t": "q",
+          "x": "pero aquel cuyo peso sea leve en la balanza",
+          "ref": "Corán 101:8"
+        },
+        {
+          "t": "q",
+          "x": "se verá cercado por un abismo.",
+          "ref": "Corán 101:9"
+        },
+        {
+          "t": "q",
+          "x": "mientras que aquellos cuyo peso sea leve en la balanza --esos son los que se habrán malogrado a sí mismos, [y los que] residirán en el infierno:",
+          "ref": "Corán 23:103"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El cual pagará á cada uno conforme á sus obras:» (Romanos 2:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque el Hijo del hombre vendrá en la gloria de su Padre con sus ángeles, y entonces pagará á cada uno conforme á sus obras.» (Mateo 16:27)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Por qué se llama al Día de la Resurrección día del juicio?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Porque en ese día se reúne la creación para rendir cuentas de lo que presentó, cada persona responde por su vida y sus actos, y luego recibe su pago con justicia sin que nadie sea perjudicado."
+        },
+        {
+          "t": "q",
+          "x": "¿Cómo [saldrán parados], entonces, cuando les reunamos a todos para presenciar el Día de [cuya venida] no hay duda, y cada ser humano reciba el pago merecido por lo que ha hecho y nadie sea tratado injustamente?",
+          "ref": "Corán 3:25"
+        },
+        {
+          "t": "q",
+          "x": "¡y ese Día, ciertamente, seréis llamados a dar cuenta [del uso que hicisteis] del don de la vida!",
+          "ref": "Corán 102:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque el Hijo del hombre vendrá en la gloria de su Padre con sus ángeles, y entonces pagará á cada uno conforme á sus obras.» (Mateo 16:27)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y he aquí, yo vengo presto, y mi galardón conmigo, para recompensar á cada uno según fuere su obra.» (Apocalipsis 22:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 7: ¿Cómo vincula el Corán la justicia con la balanza?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán hace de la balanza símbolo de justicia en la ley y en el trato, ordena medir y pesar con equidad y muestra que el peso justo en la tierra es imagen de la balanza divina en el más allá."
+        },
+        {
+          "t": "q",
+          "x": "[pues] es Dios [Mismo] quien ha hecho descender la revelación, que expone la verdad, y [ha dado con ello al hombre] una balanza [con la que sopesar el bien y el mal].¡Y, que tú sepas, la Última Hora podría estar próxima!",
+          "ref": "Corán 42:17"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, [ya antes] hicimos llegar a Nuestros enviados con todas las pruebas de la verdad [de esto]; y hicimos descender por medio de ellos la revelación y [os dimos así] una balanza [con la que sopesar el bien y el mal], para que los hombres se conduzcan con equidad; e hicimos descender [para vosotros la habilidad de utilizar] el hierro, que encierra un tremendo poder y también [es fuente de] beneficios para el hombre: y [os fue dado todo esto] para que Dios distinga a los que Le defienden a Él y a Su Enviado, aun estando Él fuera del alcance de la percepción humana.¡Realmente, Dios es fuerte, todopoderoso!",
+          "ref": "Corán 57:25"
+        },
+        {
+          "t": "q",
+          "x": "¡sopesad, pues, [vuestras acciones] con equidad, y no os quedéis cortos en la medida!",
+          "ref": "Corán 55:9"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y he aquí, yo vengo presto, y mi galardón conmigo, para recompensar á cada uno según fuere su obra.» (Apocalipsis 22:12)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y de ti, oh Señor, es la misericordia: porque tú pagas á cada uno conforme á su obra.» (Salmos 62:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 8: ¿Qué utilidad tiene el recuerdo del juicio en el Corán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La conciencia de que Dios no perjudica en el peso de un átomo y de que el registro será desplegado empuja a cada uno a examinarse antes de ser juzgado y a enmendarse antes de que sea tarde."
+        },
+        {
+          "t": "q",
+          "x": "Ese Día surgirán los hombres, separados unos de otros, para que se les muestren sus obras [pasadas].",
+          "ref": "Corán 99:6"
+        },
+        {
+          "t": "q",
+          "x": "[y se le dirá:] “¡Lee este registro tuyo! ¡Hoy te bastas tú mismo para ajustarte cuentas!”",
+          "ref": "Corán 17:14"
+        },
+        {
+          "t": "q",
+          "x": "¡y ese Día, ciertamente, seréis llamados a dar cuenta [del uso que hicisteis] del don de la vida!",
+          "ref": "Corán 102:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y de ti, oh Señor, es la misericordia: porque tú pagas á cada uno conforme á su obra.» (Salmos 62:12)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El cual pagará á cada uno conforme á sus obras:» (Romanos 2:6)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الميزان يوم القيامة مقياس العدل الإلهي، توزن به الأعمال والصحف بدقة لا ظلم فيها. ويشمل ذلك مثقال الذرة والخردل، فمن ثقلت حسناته أفلح وسكن الجنة، ومن خفت خاب ووقع في الهاوية. فليحاسب العبد نفسه قبل الحساب."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La balanza del día del juicio es la medida de la justicia divina: pesa obras y registros con precisión, sin injusticia, hasta el peso de un átomo o de un grano de mostaza. Quien tiene buen peso triunfa y habita el paraíso; quien lo pierde fracasa, por eso el creyente se examina antes de ser juzgado."
+        }
+      ]
+    }
+  }
+}

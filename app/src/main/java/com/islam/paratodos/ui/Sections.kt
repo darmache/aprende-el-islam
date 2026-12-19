@@ -3,6 +3,7 @@ package com.islam.paratodos.ui
 import androidx.annotation.StringRes
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.AutoStories
+import androidx.compose.material.icons.rounded.Bedtime
 import androidx.compose.material.icons.rounded.Book
 import androidx.compose.material.icons.rounded.Explore
 import androidx.compose.material.icons.rounded.Gavel
@@ -17,6 +18,7 @@ import androidx.compose.material.icons.rounded.Mosque
 import androidx.compose.material.icons.rounded.NightsStay
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.PersonAdd
+import androidx.compose.material.icons.rounded.QuestionAnswer
 import androidx.compose.material.icons.rounded.RecordVoiceOver
 import androidx.compose.material.icons.rounded.Savings
 import androidx.compose.material.icons.rounded.Translate
@@ -58,11 +60,12 @@ val homeSections: List<SectionDef> = listOf(
     SectionDef(R.string.section_whatsapp, Icons.Rounded.Message, CardTone.Pink),
     SectionDef(R.string.section_hadith, Icons.Rounded.AutoStories, CardTone.Blue),
     SectionDef(R.string.section_fiqh, Icons.Rounded.Gavel, CardTone.Pink),
-    SectionDef(R.string.section_learn_arabic, Icons.Rounded.Translate, CardTone.Blue),
+    SectionDef(R.string.section_responses, Icons.Rounded.QuestionAnswer, CardTone.Blue),
     SectionDef(R.string.section_morals, Icons.Rounded.VolunteerActivism, CardTone.Pink),
     SectionDef(R.string.section_family, Icons.Rounded.Groups, CardTone.Blue),
     SectionDef(R.string.section_history, Icons.Rounded.Explore, CardTone.Pink),
     SectionDef(R.string.section_money, Icons.Rounded.Savings, CardTone.Blue),
+    SectionDef(R.string.section_afterlife, Icons.Rounded.Bedtime, CardTone.Pink),
 )
 
 /**

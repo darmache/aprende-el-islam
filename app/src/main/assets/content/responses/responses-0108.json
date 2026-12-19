@@ -1,0 +1,493 @@
+{
+  "schemaVersion": 1,
+  "id": "responses-0108",
+  "windowId": "responses",
+  "number": 108,
+  "status": "published",
+  "titles": {
+    "ar": "القرآن والأحكام: الصلاة والصيام والحج",
+    "es": "El Corán y las normas: oración, ayuno y peregrinación"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يشرع القرآن الصلاة والصيام والحج أركانا للعبادة تنظم علاقة الإنسان بربه وتصلح قلبه ومجتمعه، فيأمر بإقامة الصلاة على أوقاتها وصيام رمضان وحج البيت لمن استطاع إليه سبيلا. وتتناول الأسئلة هذه العبادات وشروطها وفضائلها وحكمتها، وما يوافقها في الكتاب المقدس من الصلاة والصيام والحج إلى بيت الله في المواسم المشروعة عند أهل الكتاب."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán prescribe la oración, el ayuno y la peregrinación como pilares de adoración que ordenan la relación con Dios y reforman corazón y sociedad: orar en sus tiempos, ayunar Ramadán y peregrinar a la Casa quien pueda. Las preguntas tratan estas prácticas, sus condiciones, virtudes y sabiduría, y su acuerdo con oración, ayuno y peregrinación en la Biblia."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: كيف يأمر القرآن بالصلاة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يأمر القرآن بإقامة الصلاة والمحافظة عليها في أوقاتها، وينهى عن الصلاة بغير طهارة أو في حال سكر يمنع الفهم، فالصلاة عماد الدين وذكر لله يوميا، وتقام بخشوع وحضور قلب واتباع لهدي النبي صلى الله عليه وسلم في أدائها."
+        },
+        {
+          "t": "q",
+          "x": "فَإِذَا قَضَيْتُمُ ٱلصَّلَوٰةَ فَٱذْكُرُوا۟ ٱللَّهَ قِيَٰمًۭا وَقُعُودًۭا وَعَلَىٰ جُنُوبِكُمْ ۚ فَإِذَا ٱطْمَأْنَنتُمْ فَأَقِيمُوا۟ ٱلصَّلَوٰةَ ۚ إِنَّ ٱلصَّلَوٰةَ كَانَتْ عَلَى ٱلْمُؤْمِنِينَ كِتَٰبًۭا مَّوْقُوتًۭا",
+          "ref": "النساء: 103"
+        },
+        {
+          "t": "q",
+          "x": "ٱتْلُ مَآ أُوحِىَ إِلَيْكَ مِنَ ٱلْكِتَٰبِ وَأَقِمِ ٱلصَّلَوٰةَ ۖ إِنَّ ٱلصَّلَوٰةَ تَنْهَىٰ عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ ۗ وَلَذِكْرُ ٱللَّهِ أَكْبَرُ ۗ وَٱللَّهُ يَعْلَمُ مَا تَصْنَعُونَ",
+          "ref": "العنكبوت: 45"
+        },
+        {
+          "t": "q",
+          "x": "وَأَقِمِ ٱلصَّلَوٰةَ طَرَفَىِ ٱلنَّهَارِ وَزُلَفًۭا مِّنَ ٱلَّيْلِ ۚ إِنَّ ٱلْحَسَنَٰتِ يُذْهِبْنَ ٱلسَّيِّـَٔاتِ ۚ ذَٰلِكَ ذِكْرَىٰ لِلذَّٰكِرِينَ",
+          "ref": "هود: 114"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتَ فَمَتَى صَلَّيْتَ فَٱدْخُلْ إِلَى مِخْدَعِكَ وَأَغْلِقْ بَابَكَ، وَصَلِّ إِلَى أَبِيكَ ٱلَّذِي فِي ٱلْخَفَاءِ. فَأَبُوكَ ٱلَّذِي يَرَى فِي ٱلْخَفَاءِ يُجَازِيكَ عَلَانِيَةً.» (متى 6:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَقَالَ لَهُمْ أَيْضًا مَثَلًا فِي أَنَّهُ يَنْبَغِي أَنْ يُصَلَّى كُلَّ حِينٍ وَلَا يُمَلَّ،» (لوقا 18:1)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما حكم الوضوء قبل الصلاة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يأمر القرآن بغسل الوجوه والأيدي إلى المرافق ومسح الرؤوس وغسل الأرجل قبل الصلاة عند القيام إليها، ويبيح التيمم بالصعيد الطيب عند فقد الماء أو المرض، فالطهارة شرط لصحة الصلاة ومظهر لاستعداد العبد للوقوف بين يدي ربه."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا قُمْتُمْ إِلَى ٱلصَّلَوٰةِ فَٱغْسِلُوا۟ وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى ٱلْمَرَافِقِ وَٱمْسَحُوا۟ بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى ٱلْكَعْبَيْنِ ۚ وَإِن كُنتُمْ جُنُبًۭا فَٱطَّهَّرُوا۟ ۚ وَإِن كُنتُم مَّرْضَىٰٓ أَوْ عَلَىٰ سَفَرٍ أَوْ جَآءَ أَحَدٌۭ مِّنكُم مِّنَ ٱلْغَآئِطِ أَوْ لَٰمَسْتُمُ ٱلنِّسَآءَ فَلَمْ تَجِدُوا۟ مَآءًۭ فَتَيَمَّمُوا۟ صَعِيدًۭا طَيِّبًۭا فَٱمْسَحُوا۟ بِوُجُوهِكُمْ وَأَيْدِيكُم مِّنْهُ ۚ مَا يُرِيدُ ٱللَّهُ لِيَجْعَلَ عَلَيْكُم مِّنْ حَرَجٍۢ وَلَٰكِن يُرِيدُ لِيُطَهِّرَكُمْ وَلِيُتِمَّ نِعْمَتَهُۥ عَلَيْكُمْ لَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "المائـدة: 6"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَيَغْسِلُ هَارُونُ وَبَنُوهُ أَيْدِيَهُمْ وَأَرْجُلَهُمْ مِنْهَا.» (خروج 30:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱللهُ رُوحٌ. وَٱلَّذِينَ يَسْجُدُونَ لَهُ فَبِالرُّوحِ وَٱلْحَقِّ يَنْبَغِي أَنْ يَسْجُدُوا».» (يوحنا 4:24)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: كيف شرع القرآن صيام رمضان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: كتب الله الصيام على المؤمنين كما كتبه على الذين من قبلهم ليحقق التقوى، وجعل رمضان شهر نزول القرآن يصام نهاره ويُحيا ليله بالقيام، فالصيام ترك الطعام والشراب والشهوات من الفجر إلى الغروب بنية التقرب إلى الله وطاعته."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 183"
+        },
+        {
+          "t": "q",
+          "x": "أَيَّامًۭا مَّعْدُودَٰتٍۢ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌۭ طَعَامُ مِسْكِينٍۢ ۖ فَمَن تَطَوَّعَ خَيْرًۭا فَهُوَ خَيْرٌۭ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌۭ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 184"
+        },
+        {
+          "t": "q",
+          "x": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًۭى لِّلنَّاسِ وَبَيِّنَٰتٍۢ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "البقرة: 185"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««وَمَتَى صُمْتُمْ فَلَا تَكُونُوا عَابِسِينَ كَٱلْمُرَائِينَ، فَإِنَّهُمْ يُغَيِّرُونَ وُجُوهَهُمْ لِكَيْ يَظْهَرُوا لِلنَّاسِ صَائِمِينَ. اَلْحَقَّ أَقُولُ لَكُمْ: إِنَّهُمْ قَدِ ٱسْتَوْفَوْا أَجْرَهُمْ.» (متى 6:16)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتَ فَمَتَى صُمْتَ فَٱدْهُنْ رَأْسَكَ وَٱغْسِلْ وَجْهَكَ،» (متى 6:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: من يعذر في الصيام وما حكمه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يعذر في الصيام المريض والمسافر، فيفطر ويقضي ما فاته بعد رمضان، ويطعم العاجز الذي لا يستطيع الصيام مسكينا عن كل يوم، فالرخصة رحمة من الله، ولا يكلف الله نفسا فوق طاقتها في العبادات البدنية المشقة."
+        },
+        {
+          "t": "q",
+          "x": "أَيَّامًۭا مَّعْدُودَٰتٍۢ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌۭ طَعَامُ مِسْكِينٍۢ ۖ فَمَن تَطَوَّعَ خَيْرًۭا فَهُوَ خَيْرٌۭ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌۭ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 184"
+        },
+        {
+          "t": "q",
+          "x": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًۭى لِّلنَّاسِ وَبَيِّنَٰتٍۢ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "البقرة: 185"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ يَسُوعُ وَقَالَ لَهُمْ: «أَعْطُوا مَا لِقَيْصَرَ لِقَيْصَرَ وَمَا لِلهِ لِلهِ». فَتَعَجَّبُوا مِنْهُ.» (مرقس 12:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَقَالَ ٱللهُ: «إِنِّي قَدْ أَعْطَيْتُكُمْ كُلَّ بَقْلٍ يُبْزِرُ بِزْرًا عَلَى وَجْهِ كُلِّ ٱلْأَرْضِ، وَكُلَّ شَجَرٍ فِيهِ ثَمَرُ شَجَرٍ يُبْزِرُ بِزْرًا لَكُمْ يَكُونُ طَعَامًا.» (تكوين 1:29)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: كيف شرع القرآن الحج إلى البيت الحرام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: فرض الله الحج إلى البيت الحرام على من استطاع إليه سبيلا مرة في العمر، فيؤدى في أشهر معلومات بأعمال منها الإحرام والطواف والسعي والوقوف بعرفة ورمي الجمرات، وهو اجتماع عالمي للمسلمين يذكرهم بتوحيد الله ووحدة الأمة ومساواتهم عنده."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ أَوَّلَ بَيْتٍۢ وُضِعَ لِلنَّاسِ لَلَّذِى بِبَكَّةَ مُبَارَكًۭا وَهُدًۭى لِّلْعَٰلَمِينَ",
+          "ref": "ال عمران: 96"
+        },
+        {
+          "t": "q",
+          "x": "فِيهِ ءَايَٰتٌۢ بَيِّنَٰتٌۭ مَّقَامُ إِبْرَٰهِيمَ ۖ وَمَن دَخَلَهُۥ كَانَ ءَامِنًۭا ۗ وَلِلَّهِ عَلَى ٱلنَّاسِ حِجُّ ٱلْبَيْتِ مَنِ ٱسْتَطَاعَ إِلَيْهِ سَبِيلًۭا ۚ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ عَنِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 97"
+        },
+        {
+          "t": "q",
+          "x": "وَأَذِّن فِى ٱلنَّاسِ بِٱلْحَجِّ يَأْتُوكَ رِجَالًۭا وَعَلَىٰ كُلِّ ضَامِرٍۢ يَأْتِينَ مِن كُلِّ فَجٍّ عَمِيقٍۢ",
+          "ref": "الحج: 27"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««ثَلَاثَ مَرَّاتٍ فِي ٱلسَّنَةِ يَحْضُرُ جَمِيعُ ذُكُورِكَ أَمَامَ ٱلرَّبِّ إِلَهِكَ فِي ٱلْمَكَانِ ٱلَّذِي يَخْتَارُهُ، فِي عِيدِ ٱلْفَطِيرِ وَعِيدِ ٱلْأَسَابِيعِ وَعِيدِ ٱلْمَظَالِّ. وَلَا يَحْضُرُوا أَمَامَ ٱلرَّبِّ فَارِغِينَ.» (تثنية 16:16)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِأُنَاسٍ عِزُّهُمْ بِكَ. طُرُقُ بَيْتِكَ فِي قُلُوبِهِمْ.» (المزامير 84:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ما حكم صلاة الجمعة في القرآن؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أمر القرآن المؤمنين إذا نودي للصلاة من يوم الجمعة أن يسعوا إلى ذكر الله ويذروا البيع، فإذا قضيت الصلاة انتشروا في الأرض وابتغوا من فضل الله، فالجمعة اجتماع أسبوعي للعبادة والتذكير وتعليم الدين وتقوية روابط المؤمنين بعضهم ببعض."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا نُودِىَ لِلصَّلَوٰةِ مِن يَوْمِ ٱلْجُمُعَةِ فَٱسْعَوْا۟ إِلَىٰ ذِكْرِ ٱللَّهِ وَذَرُوا۟ ٱلْبَيْعَ ۚ ذَٰلِكُمْ خَيْرٌۭ لَّكُمْ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "الجمعة: 9"
+        },
+        {
+          "t": "q",
+          "x": "فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُوا۟ فِى ٱلْأَرْضِ وَٱبْتَغُوا۟ مِن فَضْلِ ٱللَّهِ وَٱذْكُرُوا۟ ٱللَّهَ كَثِيرًۭا لَّعَلَّكُمْ تُفْلِحُونَ",
+          "ref": "الجمعة: 10"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «غَيْرَ تَارِكِينَ ٱجْتِمَاعَنَا كَمَا لِقَوْمٍ عَادَةٌ، بَلْ وَاعِظِينَ بَعْضُنَا بَعْضًا، وَبِٱلْأَكْثَرِ عَلَى قَدْرِ مَا تَرَوْنَ ٱلْيَوْمَ يَقْرُبُ،» (عبرانيين 10:25)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَانُوا يُواظِبُونَ عَلَى تَعْلِيمِ ٱلرُّسُلِ، وَٱلشَّرِكَةِ، وَكَسْرِ ٱلْخُبْزِ، وَٱلصَّلَوَاتِ.» (أعمال الرسل 2:42)."
+        },
+        {
+          "t": "h2",
+          "x": "س 7: ما حكمة الصلاة والصيام والحج؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: حكمة الصلاة الذكر والنهي عن الفحشاء والمنكر، وحكمة الصيام تقوية التقوى وضبط الشهوات، وحكمة الحج تذكير المسلمين بتوحيد الله وتوحدهم في عبادته ومساواتهم عنده، فالعبادات تربية للنفس وتهذيب للمجتمع وتنظيم لحياة الإنسان الروحية والاجتماعية."
+        },
+        {
+          "t": "q",
+          "x": "ٱتْلُ مَآ أُوحِىَ إِلَيْكَ مِنَ ٱلْكِتَٰبِ وَأَقِمِ ٱلصَّلَوٰةَ ۖ إِنَّ ٱلصَّلَوٰةَ تَنْهَىٰ عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ ۗ وَلَذِكْرُ ٱللَّهِ أَكْبَرُ ۗ وَٱللَّهُ يَعْلَمُ مَا تَصْنَعُونَ",
+          "ref": "العنكبوت: 45"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 183"
+        },
+        {
+          "t": "q",
+          "x": "فِيهِ ءَايَٰتٌۢ بَيِّنَٰتٌۭ مَّقَامُ إِبْرَٰهِيمَ ۖ وَمَن دَخَلَهُۥ كَانَ ءَامِنًۭا ۗ وَلِلَّهِ عَلَى ٱلنَّاسِ حِجُّ ٱلْبَيْتِ مَنِ ٱسْتَطَاعَ إِلَيْهِ سَبِيلًۭا ۚ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ عَنِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 97"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَلَيْسَ هَذَا صَوْمًا أَخْتَارُهُ: حَلَّ قُيُودِ ٱلشَّرِّ. فَكَّ عُقَدِ ٱلنِّيرِ، وَإِطْلَاقَ ٱلْمَسْحُوقِينَ أَحْرَارًا، وَقَطْعَ كُلِّ نِيرٍ.» (إشعياء 58:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱللهُ رُوحٌ. وَٱلَّذِينَ يَسْجُدُونَ لَهُ فَبِالرُّوحِ وَٱلْحَقِّ يَنْبَغِي أَنْ يَسْجُدُوا».» (يوحنا 4:24)."
+        },
+        {
+          "t": "h2",
+          "x": "س 8: كيف يقارن الكتاب المقدس بهذه العبادات؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يدعو الكتاب المقدس إلى الصلاة في الخفاء والإكثار منها بغير ملل، ويذكر الصيام مع التوبة والتواضع، والحج إلى بيت الرب في المواسم، فالعبادات الثلاث مشتركة في أصلها بين الشرائع، وتختلف في تفاصيل الشرع وأوقاته وشعائره من أمة إلى أخرى."
+        },
+        {
+          "t": "q",
+          "x": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ وَٱرْكَعُوا۟ مَعَ ٱلرَّٰكِعِينَ",
+          "ref": "البقرة: 43"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 183"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَقَالَ لَهُمْ أَيْضًا مَثَلًا فِي أَنَّهُ يَنْبَغِي أَنْ يُصَلَّى كُلَّ حِينٍ وَلَا يُمَلَّ،» (لوقا 18:1)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَتَسِيرُ شُعُوبٌ كَثِيرَةٌ، وَيَقُولُونَ: «هَلُمَّ نَصْعَدْ إِلَى جَبَلِ ٱلرَّبِّ، إِلَى بَيْتِ إِلَهِ يَعْقُوبَ، فَيُعَلِّمَنَا مِنْ طُرُقِهِ وَنَسْلُكَ فِي سُبُلِهِ». لِأَنَّهُ مِنْ صِهْيَوْنَ تَخْرُجُ ٱلشَّرِيعَةُ، وَمِنْ أُورُشَلِيمَ كَلِمَةُ ٱلرَّبِّ.» (إشعياء 2:3)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Cómo ordena el Corán la oración?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán ordena establecer la oración y guardarla en sus tiempos, y prohíbe orar sin pureza o en estado de embriaguez que impide entender: es columna de la religión y recuerdo diario de Dios, con humildad, presencia del corazón y seguimiento del Profeta (la paz sea con él)."
+        },
+        {
+          "t": "q",
+          "x": "Y cuando hayáis acabado la oración, recordad a Dios --de pie, sentados y acostados; y cuando de nuevo os sintáis seguros, cumplid [plenamente] con vuestras oraciones. Ciertamente, para los creyentes la oración es en verdad un deber sagrado ligado a tiempos concretos [del día].",
+          "ref": "Corán 4:103"
+        },
+        {
+          "t": "q",
+          "x": "TRANSMITE [a los demás] lo que te ha sido revelado de esta escritura divina, y sé constante en la oración: pues, ciertamente, la oración refrena [al hombre] de la acciones deshonestas y de cuanto atenta contra la razón; y el recuerdo de Dios es en verdad el mayor [bien]. Y Dios sabe todo lo que hacéis.",
+          "ref": "Corán 29:45"
+        },
+        {
+          "t": "q",
+          "x": "Y sé constante en la oración al comienzo y al final del día, y también durante la primera parte de la noche: pues, en verdad, las buenas acciones borran las malas: esto es un recordatorio para todos los que recuerdan [a Dios].",
+          "ref": "Corán 11:114"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas tú, cuando oras, éntrate en tu cámara, y cerrada tu puerta, ora á tu Padre que está en secreto; y tu Padre que ve en secreto, te recompensará en público.» (Mateo 6:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y PROPÚSOLES también una parábola sobre que es necesario orar siempre, y no desmayar,» (Lucas 18:1)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Qué dice el Corán sobre la ablución antes de orar?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán ordena lavar rostro y manos hasta los codos, frotar la cabeza y lavar pies antes de orar, y permite la ablución seca con tierra pura si falta agua o hay enfermedad: la pureza es condición de la oración y signo de preparación ante Dios."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Cuando os dispongáis a rezar, lavaos la cara, las manos y los brazos hasta los codos, y pasaos las manos [mojadas] ligeramente por la cabeza, y [lavaos] los pies hasta los tobillos. Y si estáis en un estado que requiera la ablución mayor, purificaos. Pero si estáis enfermos o de viaje, o acabáis de hacer vuestras necesidades, o habéis cohabitado con una mujer y no encontráis agua, recurrid a tierra limpia y pasáosla ligeramente por el rostro y las manos. Dios no quiere imponeros la dificultad, sino que quiere purificaros y concederos la medida completa de Sus bendiciones, para que esto os mueva a ser agradecidos.",
+          "ref": "Corán 5:6"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y de ella se lavarán Aarón y sus hijos sus manos y sus pies:» (Éxodo 30:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Dios es Espíritu; y los que le adoran, en espíritu y en verdad es necesario que adoren.» (Juan 4:24)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cómo prescribió el Corán el ayuno de Ramadán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Dios prescribió el ayuno a los creyentes como a quienes les precedieron para lograr la piedad, y Ramadán es mes de la revelación del Corán: se ayuna de día y se vela de noche en oración, absteniéndose de comida, bebida y deseos desde el alba hasta el ocaso."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito el ayuno como se les prescribió a los que os precedieron, para que os mantengáis conscientes de Dios:",
+          "ref": "Corán 2:183"
+        },
+        {
+          "t": "q",
+          "x": "[habréis de ayunar] durante un número determinado de días. Pero, si alguno de vosotros está enfermo o de viaje, [ayunará igual] número de otros días; y [en tales casos] aquellos que se lo puedan permitir, que alimenten a un pobre como rescate. Y quien hace un bien mayor del que debe a sí mismo se lo hace; porque ayunar es bueno para vosotros --si supierais.",
+          "ref": "Corán 2:184"
+        },
+        {
+          "t": "q",
+          "x": "El mes de Ramadán, en el que se hizo descender [por vez primera] el Qur’an como guía para la humanidad y una prueba evidente de esa guía, y el criterio por el que discernir lo verdadero de lo falso. Así pues, quien de vosotros presencie la llegada de este mes, deberá ayunarlo todo; pero el que esté enfermo o de viaje, [ayunará igual] número de otros días. Dios quiere para vosotros la facilidad y no quiere la dificultad; pero [quiere] que completéis el número [requerido de días] y que ensalcéis a Dios por haberos guiado rectamente, y que [Le] deis gracias.",
+          "ref": "Corán 2:185"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y cuando ayunáis, no seáis como los hipócritas, austeros; porque ellos demudan sus rostros para parecer á los hombres que ayunan: de cierto os digo, que ya tienen su pago.» (Mateo 6:16)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas tú, cuando ayunas, unge tu cabeza y lava tu rostro;» (Mateo 6:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Quién está excusado del ayuno y cuál es su norma?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Están excusados del ayuno el enfermo y el viajero, que interrumpen y reponen después de Ramadán, y el incapaz alimenta a un pobre por cada día: la dispensa es misericordia de Dios, que no impone a nadie lo superior a su capacidad en los ritos corporales."
+        },
+        {
+          "t": "q",
+          "x": "[habréis de ayunar] durante un número determinado de días. Pero, si alguno de vosotros está enfermo o de viaje, [ayunará igual] número de otros días; y [en tales casos] aquellos que se lo puedan permitir, que alimenten a un pobre como rescate. Y quien hace un bien mayor del que debe a sí mismo se lo hace; porque ayunar es bueno para vosotros --si supierais.",
+          "ref": "Corán 2:184"
+        },
+        {
+          "t": "q",
+          "x": "El mes de Ramadán, en el que se hizo descender [por vez primera] el Qur’an como guía para la humanidad y una prueba evidente de esa guía, y el criterio por el que discernir lo verdadero de lo falso. Así pues, quien de vosotros presencie la llegada de este mes, deberá ayunarlo todo; pero el que esté enfermo o de viaje, [ayunará igual] número de otros días. Dios quiere para vosotros la facilidad y no quiere la dificultad; pero [quiere] que completéis el número [requerido de días] y que ensalcéis a Dios por haberos guiado rectamente, y que [Le] deis gracias.",
+          "ref": "Corán 2:185"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo Jesús, les dijo: Dad lo que es de César á César; y lo que es de Dios, á Dios. Y se maravillaron de ello.» (Marcos 12:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y dijo Dios: He aquí que os he dado toda hierba que da simiente, que está sobre la haz de toda la tierra; y todo árbol en que hay fruto de árbol que da simiente, seros ha para comer.» (Génesis 1:29)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cómo prescribió el Corán peregrinar a la Casa Sagrada?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Dios impuso la peregrinación a la Casa Sagrada, una vez en la vida, a quien pueda llegar a ella: se cumple en meses conocidos con ihram, circunvalación, recorrido entre colinas, estación en Arafat y lanzamientos de piedras, congregación mundial que recuerda la unicidad divina."
+        },
+        {
+          "t": "q",
+          "x": "He aquí que el primer Templo erigido para los hombres fue ciertamente el de Bakkah: lugar bendecido y [fuente de] guía para todos los mundos,",
+          "ref": "Corán 3:96"
+        },
+        {
+          "t": "q",
+          "x": "en donde hay mensajes claros. [Es] el lugar en el que Abraham se situaba; quien entra en él encuentra paz interior. Así, la peregrinación al Templo es un deber impuesto por Dios a todos aquellos que puedan realizarla. Y en cuanto a aquellos que niegan la verdad --ciertamente, Dios puede prescindir de todos los mundos.",
+          "ref": "Corán 3:97"
+        },
+        {
+          "t": "q",
+          "x": "Así pues, [Oh Muhámmad,] anuncia a todas las gentes [el deber de] la peregrinación: vendrán a ti a pie y en toda [clase de] montura veloz, procedentes de todos los puntos remotos [de la tierra],",
+          "ref": "Corán 22:27"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Tres veces cada un año parecerá todo varón tuyo delante de Jehová tu Dios en el lugar que él escogiere: en la solemnidad de los ázimos, y en la solemnidad de las semanas, y en la solemnidad de las cabañas. Y no parecerá vacío delante de Jehová:» (Deuteronomio 16:16)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurado el hombre que tiene su fortaleza en ti; en cuyo corazón están tus caminos.» (Salmos 84:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Qué dice el Corán sobre la oración del viernes?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán ordena a los creyentes, al llamarse a la oración del viernes, acudir al recuerdo de Dios y dejar el comercio; terminada la oración, se dispersan por la tierra buscando el favor de Dios: es reunión semanal de adoración, exhortación y enseñanza."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Cuando se llame a la oración en el día de la congregación, apresuraos al recuerdo de Dios, y dejad todo comercio mundano: esto es por vuestro propio bien, si lo supierais.",
+          "ref": "Corán 62:9"
+        },
+        {
+          "t": "q",
+          "x": "Y cuando acabe la oración, dispersaos por la tierra y buscad [algo de] el favor de Dios; pero recordad a Dios con frecuencia, para que así alcancéis la felicidad.",
+          "ref": "Corán 62:10"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No dejando nuestra congregación, como algunos tienen por costumbre, mas exhortándonos; y tanto más, cuanto veis que aquel día se acerca.» (Hebreos 10:25)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y perseveraban en la doctrina de los apóstoles, y en la comunión, y en el partimiento del pan, y en las oraciones.» (Hechos 2:42)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 7: ¿Cuál es la sabiduría de oración, ayuno y peregrinación?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La sabiduría de la oración es el recuerdo y apartar de la obscenidad y lo reprobable; la del ayuno, fortalecer la piedad y disciplinar los deseos; la de la peregrinación, recordar la unicidad divina y la unidad e igualdad de los creyentes ante Él."
+        },
+        {
+          "t": "q",
+          "x": "TRANSMITE [a los demás] lo que te ha sido revelado de esta escritura divina, y sé constante en la oración: pues, ciertamente, la oración refrena [al hombre] de la acciones deshonestas y de cuanto atenta contra la razón; y el recuerdo de Dios es en verdad el mayor [bien]. Y Dios sabe todo lo que hacéis.",
+          "ref": "Corán 29:45"
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito el ayuno como se les prescribió a los que os precedieron, para que os mantengáis conscientes de Dios:",
+          "ref": "Corán 2:183"
+        },
+        {
+          "t": "q",
+          "x": "en donde hay mensajes claros. [Es] el lugar en el que Abraham se situaba; quien entra en él encuentra paz interior. Así, la peregrinación al Templo es un deber impuesto por Dios a todos aquellos que puedan realizarla. Y en cuanto a aquellos que niegan la verdad --ciertamente, Dios puede prescindir de todos los mundos.",
+          "ref": "Corán 3:97"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿No es antes el ayuno que yo escogí, desatar las ligaduras de impiedad, deshacer los haces de opresión, y dejar ir libres á los quebrantados, y que rompáis todo yugo?» (Isaías 58:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Dios es Espíritu; y los que le adoran, en espíritu y en verdad es necesario que adoren.» (Juan 4:24)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 8: ¿Cómo compara la Biblia estas prácticas?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La Biblia llama a orar en privado y a perseverar en la oración sin desmayar, menciona el ayuno con arrepentimiento y humildad, y la peregrinación a la casa del Señor en las fiestas: las tres prácticas son comunes a las legislaciones y difieren en detalles, tiempos y ritos."
+        },
+        {
+          "t": "q",
+          "x": "y sed constantes en la oración, y gastad en limosnas, e inclinaos en oración con los que se inclinan.",
+          "ref": "Corán 2:43"
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito el ayuno como se les prescribió a los que os precedieron, para que os mantengáis conscientes de Dios:",
+          "ref": "Corán 2:183"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y PROPÚSOLES también una parábola sobre que es necesario orar siempre, y no desmayar,» (Lucas 18:1)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y vendrán muchos pueblos, y dirán: Venid, y subamos al monte de Jehová, á la casa del Dios de Jacob; y nos enseñará en sus caminos, y caminaremos por sus sendas. Porque de Sión saldrá la ley, y de Jerusalem la palabra de Jehová.» (Isaías 2:3)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الصلاة والصيام والحج أركان شرعها القرآن لعبادة الله وتربية النفس والمجتمع: إقامة الصلاة بخشوع، وصيام رمضان بتقوى ورخصة للمريض والمسافر، وحج البيت لمن استطاع سبيلا. وتوافق هذه العبادات ما في الكتاب المقدس من دعوة إلى الصلاة والصيام والحج، مع اختلاف الشرائع في التفاصيل والأوقات والشعائر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La oración, el ayuno y la peregrinación son pilares coránicos para adorar a Dios y educar alma y sociedad, con dispensa para enfermo y viajero. Coinciden con las prácticas bíblicas, difiriendo en detalles, tiempos y ritos."
+        }
+      ]
+    }
+  }
+}

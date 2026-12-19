@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "limits": {
-    "maxWindows": 20,
+    "maxWindows": 21,
     "maxLessonsPerWindow": 120,
-    "maxLessons": 2400
+    "maxLessons": 2520
   },
   "windows": [
     {
@@ -142,12 +142,12 @@
       }
     },
     {
-      "id": "learn_arabic",
+      "id": "responses",
       "order": 16,
       "sectionIndex": 15,
       "titles": {
-        "ar": "تعلم اللغة العربية",
-        "es": "Aprende el idioma árabe"
+        "ar": "الرد على المسيحيين والإنجيليين واليهود والنصارى من القرآن والكتاب المقدس الحقيقي",
+        "es": "Respuestas a cristianos, evangélicos, judíos y nazarenos desde el Corán y la Biblia auténtica"
       }
     },
     {
@@ -182,8 +182,17 @@
       "order": 20,
       "sectionIndex": 19,
       "titles": {
-        "ar": "المال والاقتصاد الإسلامي",
-        "es": "El dinero y la economía islámica"
+        "ar": "المال والمعاملات في الإسلام",
+        "es": "El dinero y las transacciones en el Islam"
+      }
+    },
+    {
+      "id": "afterlife",
+      "order": 21,
+      "sectionIndex": 20,
+      "titles": {
+        "ar": "الموت والحياة البرزخية والجنة والنار",
+        "es": "La muerte, la vida intermedia y el paraíso y el infierno"
       }
     }
   ]

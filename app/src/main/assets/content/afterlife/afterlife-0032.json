@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "afterlife-0032",
+  "windowId": "afterlife",
+  "number": 32,
+  "status": "published",
+  "titles": {
+    "ar": "نعيم القبر وعذابه في القرآن والسنة",
+    "es": "El deleite y el castigo de la tumba en Corán y Sunna"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "حياة البرزخ بين الموت والبعث فيها نعيم وعذاب بحسب العمل، وقد دل عليها القرآن في آيات منها عرض آل فرعون على النار غدوًا وعشيًّا، والإشارة إلى العذاب الأدنى دون الأكبر، وبشارة الشهداء بأنهم أحياء عند ربهم يرزقون. والسنة الصحيحة فصلت في سؤال القبر وضغطه وفتنته. والمؤمن يؤمن بها دون تمثيل لكيفيتها، ويعمل صالحًا ويستعيذ بالله من عذاب القبر، ويدعو لأمواته ويرحمهم، ولا يقسم على مصير معين لشخص بعينه إلا بنص."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La vida del Barzaj entre la muerte y el levantamiento incluye deleite o castigo según la obra. El Corán lo indica en aleyas como la presentación de la gente de Faraón al fuego mañana y tarde, la alusión al castigo menor antes del mayor, y la buena nueva de los mártires, vivos junto a su Señor. La Sunna auténtica detalló la pregunta, la presión y la prueba de la tumba. El creyente cree en ello sin representar cómo sucede, obra el bien, se refugia en Dios del castigo de la tumba, reza por sus difuntos y es misericordioso con ellos, y no decide el destino de una persona concreta sin texto."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "عرض النار في البرزخ"
+        },
+        {
+          "t": "p",
+          "x": "يخبر القرآن عن آل فرعون أنهم يعرضون على النار غدوًا وعشيًّا قبل القيامة، ويوم تقوم الساعة يقال: أدخلوا آل فرعون أشد العذاب. فدل على أن بين الموت والبعث جزاءً، وأن العذاب الروحي حقيقي."
+        },
+        {
+          "t": "q",
+          "x": "ٱلنَّارُ يُعْرَضُونَ عَلَيْهَا غُدُوًّۭا وَعَشِيًّۭا ۖ وَيَوْمَ تَقُومُ ٱلسَّاعَةُ أَدْخِلُوٓا۟ ءَالَ فِرْعَوْنَ أَشَدَّ ٱلْعَذَابِ",
+          "ref": "غافر: 46"
+        },
+        {
+          "t": "p",
+          "x": "وهذا خاص بمن مات على العناد والظلم، أما المؤمن فتسعده البشارة والرحمة، والله أعلم بسرائر عباده، والجزاء الأخروي مراتب يعدل فيها الله ولا يظلم مثقال ذرة."
+        },
+        {
+          "t": "h2",
+          "x": "العذاب الأدنى دون الأكبر"
+        },
+        {
+          "t": "p",
+          "x": "يقول القرآن: ولنذيقنهم من العذاب الأدنى دون العذاب الأكبر لعلهم يرجعون. ويرى بعض المفسرين أن الأدنى يشمل عذاب الدنيا والبرزخ وأمراضه، وأن الغرض منه لعلهم يرجعون، أي التوبة."
+        },
+        {
+          "t": "q",
+          "x": "وَلَنُذِيقَنَّهُم مِّنَ ٱلْعَذَابِ ٱلْأَدْنَىٰ دُونَ ٱلْعَذَابِ ٱلْأَكْبَرِ لَعَلَّهُمْ يَرْجِعُونَ",
+          "ref": "السجدة: 21"
+        },
+        {
+          "t": "p",
+          "x": "فالمؤمن يرى في المصائب تنبيهًا لا انتقامًا، ويتوب ويرجع، ويطلب العافية والعافية في الدين قبل الدنيا، ويعلم أن عذاب الله عدل لا ظلم."
+        },
+        {
+          "t": "h2",
+          "x": "بشارة الشهداء"
+        },
+        {
+          "t": "p",
+          "x": "أخبر الله أن الشهداء أحياء عند ربهم يرزقون فرحين بما آتاهم الله، ومستبشرين بالذين لم يلحقوا بهم ألا خوف عليهم ولا هم يحزنون. فنعيم البرزخ في حقه أعلاه، وهذا يكرمهم دون أن يجعلهم آلهة."
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَحْسَبَنَّ ٱلَّذِينَ قُتِلُوا۟ فِى سَبِيلِ ٱللَّهِ أَمْوَٰتًۢا ۚ بَلْ أَحْيَآءٌ عِندَ رَبِّهِمْ يُرْزَقُونَ",
+          "ref": "ال عمران: 169"
+        },
+        {
+          "t": "q",
+          "x": "فَرِحِينَ بِمَآ ءَاتَىٰهُمُ ٱللَّهُ مِن فَضْلِهِۦ وَيَسْتَبْشِرُونَ بِٱلَّذِينَ لَمْ يَلْحَقُوا۟ بِهِم مِّنْ خَلْفِهِمْ أَلَّا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+          "ref": "ال عمران: 170"
+        },
+        {
+          "t": "p",
+          "x": "والمؤمن يستعذب الشهادة في سبيل الحق ولا يتمنى الموت، ويستعيذ بالله من عذاب القبر ومن فتنة المحيا والممات، ويدعو لأمواته بالمغفرة والرحمة."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "La presentación al fuego en el Barzaj"
+        },
+        {
+          "t": "p",
+          "x": "El Corán informa que la gente de Faraón es presentada al fuego mañana y tarde antes de la Hora, y el día que llegue se dirá: ¡haced entrar a la gente de Faraón en el castigo más severo! Prueba que entre la muerte y el levantamiento hay retribución, y que el castigo espiritual es real."
+        },
+        {
+          "t": "q",
+          "x": "el fuego [del más allá –ese fuego] que se les había hecho contemplar [en vano], mañana y tarde: pues el Día en que llegue la Última Hora [Dios dirá]: “¡Haced que la gente de Faraón reciba el más severo de los castigos!”",
+          "ref": "Corán 40:46"
+        },
+        {
+          "t": "p",
+          "x": "Esto atañe a quien murió obstinado e injusto; al creyente lo alegran la buena nueva y la misericordia. Dios conoce los secretos de sus siervos, y los grados del más allá son justos: Dios no agravia ni el peso de una semilla."
+        },
+        {
+          "t": "h2",
+          "x": "El castigo menor antes del mayor"
+        },
+        {
+          "t": "p",
+          "x": "Dice el Corán: les haremos probar el castigo menor antes del mayor, quizá vuelvan. Algunos exégetas ven en el menor los castigos de este mundo y del Barzaj, con el fin de que se arrepientan."
+        },
+        {
+          "t": "q",
+          "x": "Pero antes de [condenarles a] ese castigo supremo, les haremos probar sin duda un castigo más inmediato, para que puedan [arrepentirse y] enmendarse.",
+          "ref": "Corán 32:21"
+        },
+        {
+          "t": "p",
+          "x": "El creyente ve en las calamidades un aviso y no una venganza, se arrepiente y vuelve, pide salud en la religión antes que en el mundo, y sabe que el castigo de Dios es justicia, no injusticia."
+        },
+        {
+          "t": "h2",
+          "x": "La buena nueva de los mártires"
+        },
+        {
+          "t": "p",
+          "x": "Dios informa que los mártires viven junto a su Señor, sustentados, alegres por lo que les dio, y regocijándose por los que aún no se les han unido, que no temerán ni se afligirán. Su deleite en el Barzaj es el más alto, y esto los honra sin hacerlos dioses."
+        },
+        {
+          "t": "q",
+          "x": "Pero no penséis que quienes han caído por la causa de Dios están muertos. ¡Que va! ¡Están vivos! Tienen su provisión junto a su Sustentador,",
+          "ref": "Corán 3:169"
+        },
+        {
+          "t": "q",
+          "x": "jubilosos por ese [martirio] que Dios les ha concedido de Su favor. Y se alegran por la buena nueva dada a aquellos [de sus hermanos] que han quedado atrás y aún no les han seguido, de que nada tienen que temer y no se lamentarán:",
+          "ref": "Corán 3:170"
+        },
+        {
+          "t": "p",
+          "x": "El creyente anhela el martirio por la verdad sin desear la muerte, se refugia en Dios del castigo de la tumba y de las pruebas de la vida y la muerte, y reza por sus difuntos pidiendo perdón y misericordia."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "البرزخ فيه نعيم وعذاب بحسب العمل، ودل القرآن بما ذكر من عرض آل فرعون على النار والعذاب الأدنى، وبشارة الشهداء الأحياء عند ربهم، وفصلت السنة في سؤال القبر. والمؤمن يؤمن بذلك دون تمثيل الكيفية، ويستعيذ بالله من عذاب القبر، ويعمل الصالحات، ويدعو لأمواته، ولا يبتّ في خصوص شخص بغير نص، فالله أعلم بالسرائر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Barzaj incluye deleite o castigo según la obra: el Corán lo indica con la presentación de la gente de Faraón al fuego y el castigo menor, y la buena nueva de los mártires vivos junto a su Señor, y la Sunna detalló la pregunta de la tumba. El creyente cree sin representar el cómo, se refugia en Dios del castigo de la tumba, obra el bien, reza por sus difuntos, y no decide sobre personas concretas sin texto, pues Dios conoce los secretos."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,513 @@
+{
+  "schemaVersion": 1,
+  "id": "responses-0115",
+  "windowId": "responses",
+  "number": 115,
+  "status": "published",
+  "titles": {
+    "ar": "شبهات حول الحدود والأحكام",
+    "es": "Dudas sobre los castigos y las normas"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تتناول الدروس شبهات تثار حول الحدود والأحكام الشرعية في القرآن، وترد عليها ببيان مقاصدها في حماية الأنفس والأموال والأعراض والنظام العام، وببيان قيودها الدقيقة من إثبات الجريمة وعقاب المماثلة وباب التوبة والعفو. وتقارن بما في الكتاب المقدس من أحكام القصاص والعدل والرحمة، من غير تبرير للعنف ولا إفراط في التشديد ولا تفريط في الحقوق."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las lecciones tratan dudas sobre los castigos legales y normas en el Corán, y responden mostrando sus fines de proteger vidas, bienes, honor y orden público, y sus límites precisos de prueba del delito, proporcionalidad, puerta del arrepentimiento y perdón. Se comparan con las normas bíblicas de retribución, justicia y misericordia, sin justificar violencia ni exceso de severidad ni descuido de derechos."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما مقصد الحدود في القرآن؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: مقصد الحدود في القرآن حماية الضرورات الخمس من الدين والنفس والعقل والمال والعرض بردع الجريمة المتعمدة عن إفساد المجتمع، فهي أحكام زاجرة نادرة التطبيق بشروط إثبات صارمة، وتُدرس بمقاصد الشريعة في حفظ الحقوق وتحقيق العدل العام والخاص."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلسَّارِقُ وَٱلسَّارِقَةُ فَٱقْطَعُوٓا۟ أَيْدِيَهُمَا جَزَآءًۢ بِمَا كَسَبَا نَكَٰلًۭا مِّنَ ٱللَّهِ ۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌۭ",
+          "ref": "المائـدة: 38"
+        },
+        {
+          "t": "q",
+          "x": "ٱلزَّانِيَةُ وَٱلزَّانِى فَٱجْلِدُوا۟ كُلَّ وَٰحِدٍۢ مِّنْهُمَا مِا۟ئَةَ جَلْدَةٍۢ ۖ وَلَا تَأْخُذْكُم بِهِمَا رَأْفَةٌۭ فِى دِينِ ٱللَّهِ إِن كُنتُمْ تُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ ۖ وَلْيَشْهَدْ عَذَابَهُمَا طَآئِفَةٌۭ مِّنَ ٱلْمُؤْمِنِينَ",
+          "ref": "النور: 2"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَعَيْنًا بِعَيْنٍ، وَسِنًّا بِسِنٍّ، وَيَدًا بِيَدٍ، وَرِجْلًا بِرِجْلٍ،» (خروج 21:24)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««سَمِعْتُمْ أَنَّهُ قِيلَ: عَيْنٌ بِعَيْنٍ وَسِنٌّ بِسِنٍّ.» (متى 5:38)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: كيف تحقق النسبة في القصاص؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: حقق القرآن النسبة في القصاص بالمماثلة العادلة في النفس والأعضاء، فقال النفس بالنفس والعين بالعين والأنف بالأنف والأذن بالأذن والسن بالسن والجروح قصاص، مع خيار العفو والتنازل من ولي الدم وأهل الحق، فالقصاص عدل ممكن لا انتقام أعمى."
+        },
+        {
+          "t": "q",
+          "x": "وَكَتَبْنَا عَلَيْهِمْ فِيهَآ أَنَّ ٱلنَّفْسَ بِٱلنَّفْسِ وَٱلْعَيْنَ بِٱلْعَيْنِ وَٱلْأَنفَ بِٱلْأَنفِ وَٱلْأُذُنَ بِٱلْأُذُنِ وَٱلسِّنَّ بِٱلسِّنِّ وَٱلْجُرُوحَ قِصَاصٌۭ ۚ فَمَن تَصَدَّقَ بِهِۦ فَهُوَ كَفَّارَةٌۭ لَّهُۥ ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ",
+          "ref": "المائـدة: 45"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلْقِصَاصُ فِى ٱلْقَتْلَى ۖ ٱلْحُرُّ بِٱلْحُرِّ وَٱلْعَبْدُ بِٱلْعَبْدِ وَٱلْأُنثَىٰ بِٱلْأُنثَىٰ ۚ فَمَنْ عُفِىَ لَهُۥ مِنْ أَخِيهِ شَىْءٌۭ فَٱتِّبَاعٌۢ بِٱلْمَعْرُوفِ وَأَدَآءٌ إِلَيْهِ بِإِحْسَٰنٍۢ ۗ ذَٰلِكَ تَخْفِيفٌۭ مِّن رَّبِّكُمْ وَرَحْمَةٌۭ ۗ فَمَنِ ٱعْتَدَىٰ بَعْدَ ذَٰلِكَ فَلَهُۥ عَذَابٌ أَلِيمٌۭ",
+          "ref": "البقرة: 178"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَعَيْنًا بِعَيْنٍ، وَسِنًّا بِسِنٍّ، وَيَدًا بِيَدٍ، وَرِجْلًا بِرِجْلٍ،» (خروج 21:24)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَيًّا بِكَيٍّ، وَجُرْحًا بِجُرْحٍ، وَرَضًّا بِرَضٍّ.» (خروج 21:25)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما حدود قتل القاتل في القرآن؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: حدد القرآن القصاص من القاتل العمد بضوابط قضائية صارمة، وأثبت لولي الدم خياري القصاص أو الدية أو العفو لوجه الله، ونهى عن قتل غير القاتل بجريرته، فدم القاتل لا يبيح قتل أهله الأبرياء ولا تجاوز الحكم القضائي العادل المشروع."
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَقْتُلُوا۟ ٱلنَّفْسَ ٱلَّتِى حَرَّمَ ٱللَّهُ إِلَّا بِٱلْحَقِّ ۗ وَمَن قُتِلَ مَظْلُومًۭا فَقَدْ جَعَلْنَا لِوَلِيِّهِۦ سُلْطَٰنًۭا فَلَا يُسْرِف فِّى ٱلْقَتْلِ ۖ إِنَّهُۥ كَانَ مَنصُورًۭا",
+          "ref": "الإسراء: 33"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلْقِصَاصُ فِى ٱلْقَتْلَى ۖ ٱلْحُرُّ بِٱلْحُرِّ وَٱلْعَبْدُ بِٱلْعَبْدِ وَٱلْأُنثَىٰ بِٱلْأُنثَىٰ ۚ فَمَنْ عُفِىَ لَهُۥ مِنْ أَخِيهِ شَىْءٌۭ فَٱتِّبَاعٌۢ بِٱلْمَعْرُوفِ وَأَدَآءٌ إِلَيْهِ بِإِحْسَٰنٍۢ ۗ ذَٰلِكَ تَخْفِيفٌۭ مِّن رَّبِّكُمْ وَرَحْمَةٌۭ ۗ فَمَنِ ٱعْتَدَىٰ بَعْدَ ذَٰلِكَ فَلَهُۥ عَذَابٌ أَلِيمٌۭ",
+          "ref": "البقرة: 178"
+        },
+        {
+          "t": "q",
+          "x": "وَلَكُمْ فِى ٱلْقِصَاصِ حَيَوٰةٌۭ يَٰٓأُو۟لِى ٱلْأَلْبَٰبِ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 179"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «سَافِكُ دَمِ ٱلْإِنْسَانِ بِٱلْإِنْسَانِ يُسْفَكُ دَمُهُ. لِأَنَّ ٱللهَ عَلَى صُورَتِهِ عَمِلَ ٱلْإِنْسَانَ.» (تكوين 9:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَإِنْ حَصَلَتْ أَذِيَّةٌ تُعْطِي نَفْسًا بِنَفْسٍ،» (خروج 21:23)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: كيف يحمي القرآن المتهم من الظلم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: حمى القرآن المتهم بوجوب البينة الصارمة، فاشترط أربعة شهداء لإثبات الزنا وعدّل حد القذف في حق من اتهم بغير بينة، وأمر بالتثبت من الأخبار ونهى عن الظن والتجسس، فالأصل براءة الذمة حتى يثبت الحق بدليل قاطع لا يقبل الشك المعقول."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ يَرْمُونَ ٱلْمُحْصَنَٰتِ ثُمَّ لَمْ يَأْتُوا۟ بِأَرْبَعَةِ شُهَدَآءَ فَٱجْلِدُوهُمْ ثَمَٰنِينَ جَلْدَةًۭ وَلَا تَقْبَلُوا۟ لَهُمْ شَهَٰدَةً أَبَدًۭا ۚ وَأُو۟لَٰٓئِكَ هُمُ ٱلْفَٰسِقُونَ",
+          "ref": "النور: 4"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِن جَآءَكُمْ فَاسِقٌۢ بِنَبَإٍۢ فَتَبَيَّنُوٓا۟ أَن تُصِيبُوا۟ قَوْمًۢا بِجَهَٰلَةٍۢ فَتُصْبِحُوا۟ عَلَىٰ مَا فَعَلْتُمْ نَٰدِمِينَ",
+          "ref": "الحجرات: 6"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱجْتَنِبُوا۟ كَثِيرًۭا مِّنَ ٱلظَّنِّ إِنَّ بَعْضَ ٱلظَّنِّ إِثْمٌۭ ۖ وَلَا تَجَسَّسُوا۟ وَلَا يَغْتَب بَّعْضُكُم بَعْضًا ۚ أَيُحِبُّ أَحَدُكُمْ أَن يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًۭا فَكَرِهْتُمُوهُ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ تَوَّابٌۭ رَّحِيمٌۭ",
+          "ref": "الحجرات: 12"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَكْرَهْ أَدُومِيًّا لِأَنَّهُ أَخُوكَ. لَا تَكْرَهْ مِصْرِيًّا لِأَنَّكَ كُنْتَ نَزِيلًا فِي أَرْضِهِ.» (تثنية 23:7)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِجْرَاءُ ٱلْحَقِّ فَرَحٌ لِلصِّدِّيقِ، وَٱلْهَلَاكُ لِفَاعِلِي ٱلْإِثْمِ.» (الأمثال 21:15)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما علاقة التوبة بالحدود عند التائب؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: فتح القرآن باب التوبة بعد السرقة والزنا فقال فمن تاب من بعد ظلمه وأصلح فإن الله يتوب عليه، وبشر مهما عظم الذنب برحمة الله، فالتوبة الصادقة والإصلاح ورد الحقوق طريق لمغفرة الله حتى في الجرائم الحدية مع بقاء حق العباد ورد مظالمهم كاملة."
+        },
+        {
+          "t": "q",
+          "x": "فَمَن تَابَ مِنۢ بَعْدِ ظُلْمِهِۦ وَأَصْلَحَ فَإِنَّ ٱللَّهَ يَتُوبُ عَلَيْهِ ۗ إِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌ",
+          "ref": "المائـدة: 39"
+        },
+        {
+          "t": "q",
+          "x": "وَٱلسَّارِقُ وَٱلسَّارِقَةُ فَٱقْطَعُوٓا۟ أَيْدِيَهُمَا جَزَآءًۢ بِمَا كَسَبَا نَكَٰلًۭا مِّنَ ٱللَّهِ ۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌۭ",
+          "ref": "المائـدة: 38"
+        },
+        {
+          "t": "q",
+          "x": "إِلَّا ٱلَّذِينَ تَابُوا۟ مِنۢ بَعْدِ ذَٰلِكَ وَأَصْلَحُوا۟ فَإِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌۭ",
+          "ref": "النور: 5"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنِّي لَا أُسَرُّ بِمَوْتِ مَنْ يَمُوتُ، يَقُولُ ٱلسَّيِّدُ ٱلرَّبُّ، فَٱرْجِعُوا وَٱحْيَوْا.» (حزقيال 18:32)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: هل يمنع الشفقة تنفيذ العدل؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نهى القرآن في آية الزنا أن تأخذ المؤمنين رأفة بهم في دين الله عند إقامة الحد بعد ثبوته قضائيا، لكنه في الوقت نفسه فتح باب التوبة والعفو والصلح، فالعدل والرحمة شريكان لا متضادان، والرأفة المشروعة تكون في العفو وترك القصاص ممن له الحق لا في تعطيل حكم الله."
+        },
+        {
+          "t": "q",
+          "x": "ٱلزَّانِيَةُ وَٱلزَّانِى فَٱجْلِدُوا۟ كُلَّ وَٰحِدٍۢ مِّنْهُمَا مِا۟ئَةَ جَلْدَةٍۢ ۖ وَلَا تَأْخُذْكُم بِهِمَا رَأْفَةٌۭ فِى دِينِ ٱللَّهِ إِن كُنتُمْ تُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ ۖ وَلْيَشْهَدْ عَذَابَهُمَا طَآئِفَةٌۭ مِّنَ ٱلْمُؤْمِنِينَ",
+          "ref": "النور: 2"
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ يَجْتَنِبُونَ كَبَٰٓئِرَ ٱلْإِثْمِ وَٱلْفَوَٰحِشَ وَإِذَا مَا غَضِبُوا۟ هُمْ يَغْفِرُونَ",
+          "ref": "الشورى: 37"
+        },
+        {
+          "t": "q",
+          "x": "وَجَزَٰٓؤُا۟ سَيِّئَةٍۢ سَيِّئَةٌۭ مِّثْلُهَا ۖ فَمَنْ عَفَا وَأَصْلَحَ فَأَجْرُهُۥ عَلَى ٱللَّهِ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلظَّٰلِمِينَ",
+          "ref": "الشورى: 40"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِلرُّحَمَاءِ، لِأَنَّهُمْ يُرْحَمُونَ.» (متى 5:7)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَدْ أَخْبَرَكَ أَيُّهَا ٱلْإِنْسَانُ مَا هُوَ صَالِحٌ، وَمَاذَا يَطْلُبُهُ مِنْكَ ٱلرَّبُّ، إِلَّا أَنْ تَصْنَعَ ٱلْحَقَّ وَتُحِبَّ ٱلرَّحْمَةَ، وَتَسْلُكَ مُتَوَاضِعًا مَعَ إِلَهِكَ.» (ميخا 6:8)."
+        },
+        {
+          "t": "h2",
+          "x": "س 7: كيف يقارن الكتاب المقدس بهذه الأحكام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يقرر الكتاب المقدس في التوراة القصاص بالمماثلة عينا بعين ونفسا بنفس، وفي الإنجيل يمتنع المسيح عن إدانة المرأة قائلا من كان منكم بلا خطيئة فليرمها أولا بحجر واذهبي ولا تخطئي، فتتقاطع النصوص في العدل وتختلف في تطبيق الرحمة والعقاب."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلْقِصَاصُ فِى ٱلْقَتْلَى ۖ ٱلْحُرُّ بِٱلْحُرِّ وَٱلْعَبْدُ بِٱلْعَبْدِ وَٱلْأُنثَىٰ بِٱلْأُنثَىٰ ۚ فَمَنْ عُفِىَ لَهُۥ مِنْ أَخِيهِ شَىْءٌۭ فَٱتِّبَاعٌۢ بِٱلْمَعْرُوفِ وَأَدَآءٌ إِلَيْهِ بِإِحْسَٰنٍۢ ۗ ذَٰلِكَ تَخْفِيفٌۭ مِّن رَّبِّكُمْ وَرَحْمَةٌۭ ۗ فَمَنِ ٱعْتَدَىٰ بَعْدَ ذَٰلِكَ فَلَهُۥ عَذَابٌ أَلِيمٌۭ",
+          "ref": "البقرة: 178"
+        },
+        {
+          "t": "q",
+          "x": "وَكَتَبْنَا عَلَيْهِمْ فِيهَآ أَنَّ ٱلنَّفْسَ بِٱلنَّفْسِ وَٱلْعَيْنَ بِٱلْعَيْنِ وَٱلْأَنفَ بِٱلْأَنفِ وَٱلْأُذُنَ بِٱلْأُذُنِ وَٱلسِّنَّ بِٱلسِّنِّ وَٱلْجُرُوحَ قِصَاصٌۭ ۚ فَمَن تَصَدَّقَ بِهِۦ فَهُوَ كَفَّارَةٌۭ لَّهُۥ ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ",
+          "ref": "المائـدة: 45"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَعَيْنًا بِعَيْنٍ، وَسِنًّا بِسِنٍّ، وَيَدًا بِيَدٍ، وَرِجْلًا بِرِجْلٍ،» (خروج 21:24)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَتْ «لَا أَحَدَ، يَا سَيِّدُ!». فَقَالَ لَهَا يَسُوعُ: «وَلَا أَنَا أَدِينُكِ. ٱذْهَبِي وَلَا تُخْطِئِي أَيْضًا».» (يوحنا 8:11)."
+        },
+        {
+          "t": "h2",
+          "x": "س 8: ما حكم الصلح والعفو في الجرائم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: جعل القرآن الصلح خيرا في الخصومات، وأثنى على العافين عن الناس وعلى من عفا وأصلح فأجره على الله، فالعفو عن الحقوق الخاصة مندوب ومحمود ما لم يتضمن إفسادا عاما، وولي الدم مخير بين القصاص والدية والعفو الكريم وسائر الحقوق الخاصة محفوظة لصاحبها."
+        },
+        {
+          "t": "q",
+          "x": "وَإِنِ ٱمْرَأَةٌ خَافَتْ مِنۢ بَعْلِهَا نُشُوزًا أَوْ إِعْرَاضًۭا فَلَا جُنَاحَ عَلَيْهِمَآ أَن يُصْلِحَا بَيْنَهُمَا صُلْحًۭا ۚ وَٱلصُّلْحُ خَيْرٌۭ ۗ وَأُحْضِرَتِ ٱلْأَنفُسُ ٱلشُّحَّ ۚ وَإِن تُحْسِنُوا۟ وَتَتَّقُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًۭا",
+          "ref": "النساء: 128"
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ يُنفِقُونَ فِى ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلْكَٰظِمِينَ ٱلْغَيْظَ وَٱلْعَافِينَ عَنِ ٱلنَّاسِ ۗ وَٱللَّهُ يُحِبُّ ٱلْمُحْسِنِينَ",
+          "ref": "ال عمران: 134"
+        },
+        {
+          "t": "q",
+          "x": "وَجَزَٰٓؤُا۟ سَيِّئَةٍۢ سَيِّئَةٌۭ مِّثْلُهَا ۖ فَمَنْ عَفَا وَأَصْلَحَ فَأَجْرُهُۥ عَلَى ٱللَّهِ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلظَّٰلِمِينَ",
+          "ref": "الشورى: 40"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَنْتَقِمْ وَلَا تَحْقِدْ عَلَى أَبْنَاءِ شَعْبِكَ، بَلْ تُحِبُّ قَرِيبَكَ كَنَفْسِكَ. أَنَا ٱلرَّبُّ.» (لاويين 19:18)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلْمَحَبَّةُ لَا تَصْنَعُ شَرًّا لِلْقَرِيبِ، فَٱلْمَحَبَّةُ هِيَ تَكْمِيلُ ٱلنَّامُوسِ.» (رومية 13:10)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Cuál es el fin de los castigos legales en el Corán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El fin de los castigos legales en el Corán es proteger los cinco esenciales —religión, vida, razón, bienes y honor— disuadiendo el delito premeditado que corrompe la sociedad: son normas disuasorias de rara aplicación por estrictas condiciones de prueba, estudiadas según los fines de la ley."
+        },
+        {
+          "t": "q",
+          "x": "EN CUANTO al ladrón y a la ladrona, cortadles la mano a ambos en retribución por lo que han hecho, como castigo disuasivo ordenado por Dios: pues Dios es poderoso, sabio.",
+          "ref": "Corán 5:38"
+        },
+        {
+          "t": "q",
+          "x": "A LA adúltera y al adúltero, dadle a cada uno cien azotes, y que la compasión hacia ellos no os aparte de [cumplir] esta ley de Dios, si [realmente] creéis en Dios y en el Último Día; y que un grupo de los creyentes presencie su castigo.",
+          "ref": "Corán 24:2"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Ojo por ojo, diente por diente, mano por mano, pie por pie,» (Éxodo 21:24)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oísteis que fué dicho á los antiguos: Ojo por ojo, y diente por diente.» (Mateo 5:38)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cómo se logra la proporcionalidad en la retribución?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán logró proporcionalidad en la retribución con igualdad justa en vida y miembros: vida por vida, ojo por ojo, nariz por nariz, oreja por oreja, diente por diente y heridas con retribución, con opción de perdón y renuncia del legitimado; es justicia posible, no venganza ciega."
+        },
+        {
+          "t": "q",
+          "x": "Y les prescribimos en esa [Tora]: Vida por vida, ojo por ojo, nariz por nariz, oreja por oreja, diente por diente y una [retribución] similar por las heridas; pero quien por caridad renuncie a ello, le servirá como expiación de parte de sus ofensas pasadas. Y quienes no juzgan de acuerdo con lo que Dios ha revelado --¡esos, precisamente, son los malhechores!",
+          "ref": "Corán 5:45"
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito la justa retribución para los [culpables en] casos de homicidio: el libre como libre, el esclavo como esclavo y la mujer como mujer. Y si le es perdonada al culpable una parte [de su culpa] por su hermano, esta [remisión] deberá cumplirse en forma honorable y la restitución a su prójimo se hará de buenas maneras. Esto es un alivio de vuestro Sustentador y una misericordia. Y a aquel que, a pesar de ello, exceda intencionalmente los límites de los correcto, le aguarda un castigo doloroso:",
+          "ref": "Corán 2:178"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Ojo por ojo, diente por diente, mano por mano, pie por pie,» (Éxodo 21:24)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Quemadura por quemadura, herida por herida, golpe por golpe.» (Éxodo 21:25)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cuáles son los límites de dar muerte al homicida en el Corán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán limitó la retribución del homicida premeditado con normas judiciales estrictas y dio al legitimado opciones de retribución, indemnización o perdón por Dios, prohibiendo matar a otro por su crimen: la sangre del culpable no legitima matar a sus familiares inocentes."
+        },
+        {
+          "t": "q",
+          "x": "Y no quitéis la vida --que Dios ha declarado sagrada-- a ningún ser humano, excepto en [cumplimiento de la] justicia. Por eso, si alguien ha sido matado injustamente, hemos dado potestad al defensor de sus derechos [para exigir la justa retribución]; pero aun así, que no exceda los límites de la equidad al matar [en retribución]. [Y quien haya sido matado injustamente --] ¡ciertamente, cuenta en verdad con ayuda [de Dios]!",
+          "ref": "Corán 17:33"
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito la justa retribución para los [culpables en] casos de homicidio: el libre como libre, el esclavo como esclavo y la mujer como mujer. Y si le es perdonada al culpable una parte [de su culpa] por su hermano, esta [remisión] deberá cumplirse en forma honorable y la restitución a su prójimo se hará de buenas maneras. Esto es un alivio de vuestro Sustentador y una misericordia. Y a aquel que, a pesar de ello, exceda intencionalmente los límites de los correcto, le aguarda un castigo doloroso:",
+          "ref": "Corán 2:178"
+        },
+        {
+          "t": "q",
+          "x": "porque en [la ley de] la justa retribución tenéis vida, ¡Oh vosotros dotados de perspicacia!, para que así os mantengáis conscientes de Dios.",
+          "ref": "Corán 2:179"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El que derramare sangre del hombre, por el hombre su sangre será derramada; porque á imagen de Dios es hecho el hombre.» (Génesis 9:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas si hubiere muerte, entonces pagarás vida por vida,» (Éxodo 21:23)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cómo protege el Corán al acusado de la injusticia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán protegió al acusado exigiendo prueba estricta: cuatro testigos para probar el adulterio y castigo por difamación a quien acusa sin prueba, y ordenó verificar noticias prohibiendo sospecha y espionaje: la presunción es inocencia hasta prueba concluyente."
+        },
+        {
+          "t": "q",
+          "x": "Y aquellos que acusan [de adulterio] a mujeres castas, sin poder presentar luego cuatro testigos [en apoyo de su acusación], dadles ochenta azotes; y en adelante no aceptéis jamás su testimonio --¡pues esos, precisamente, son los verdaderamente depravados!--",
+          "ref": "Corán 24:4"
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Si una persona malvada viene a vosotros con una información [deshonrosa], usad vuestro discernimiento, no sea que causéis daño a una gente por ignorancia y luego tengáis remordimientos por lo que habéis hecho.",
+          "ref": "Corán 49:6"
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Evitad la mayoría de las conjeturas [sobre otra gente] –pues, ciertamente, una parte de [esas] conjeturas es [en sí] pecado; y no os espiéis unos a otros, ni murmuréis unos de otros. ¿Le gustaría a alguno de vosotros comer la carne de su hermano muerto? ¡Os resultaría repugnante!Y sed conscientes de Dios. ¡Realmente, Dios acepta el arrepentimiento y es dispensador de gracia!",
+          "ref": "Corán 49:12"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No abominarás al Idumeo, que tu hermano es: no abominarás al Egipcio, que extranjero fuiste en su tierra.» (Deuteronomio 23:7)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Alegría es al justo hacer juicio; mas quebrantamiento á los que hacen iniquidad.» (Proverbios 21:15)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Qué relación hay entre arrepentimiento y castigos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán abrió la puerta del arrepentimiento tras el robo y el adulterio: «Quien se arrepienta tras su injusticia y se enmiende, Dios le perdonará», y anuncia la misericordia divina por grave que sea el pecado; el arrepentimiento sincero con restitución abre el perdón de Dios preservando derechos ajenos."
+        },
+        {
+          "t": "q",
+          "x": "Pero de aquel que se arrepienta después de haber obrado injustamente, y rectifique, ciertamente, Dios aceptará su arrepentimiento: en verdad, Dios es indulgente, dispensador de gracia.",
+          "ref": "Corán 5:39"
+        },
+        {
+          "t": "q",
+          "x": "EN CUANTO al ladrón y a la ladrona, cortadles la mano a ambos en retribución por lo que han hecho, como castigo disuasivo ordenado por Dios: pues Dios es poderoso, sabio.",
+          "ref": "Corán 5:38"
+        },
+        {
+          "t": "q",
+          "x": "quedando exceptuados [de este interdicto] sólo aquellos que luego se arrepientan y se enmienden: pues, ciertamente, Dios es indulgente, dispensador de gracia.",
+          "ref": "Corán 24:5"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Que no quiero la muerte del que muere, dice el Señor Jehová; convertíos pues, y viviréis.» (Ezequiel 18:32)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Impide la compasión ejecutar la justicia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán prohibió en la aleya del adulterio que os tome compasión respecto de ellos en la religión de Dios al aplicar el castigo tras probarlo judicialmente, abriendo a la vez arrepentimiento, perdón y reconciliación: justicia y misericordia no se oponen, y la compasión legítima está en perdonar quien tiene derecho."
+        },
+        {
+          "t": "q",
+          "x": "A LA adúltera y al adúltero, dadle a cada uno cien azotes, y que la compasión hacia ellos no os aparte de [cumplir] esta ley de Dios, si [realmente] creéis en Dios y en el Último Día; y que un grupo de los creyentes presencie su castigo.",
+          "ref": "Corán 24:2"
+        },
+        {
+          "t": "q",
+          "x": "y que evitan los pecados más graves y las abominaciones; y que cuando se enfadan, perdonan inmediatamente;",
+          "ref": "Corán 42:37"
+        },
+        {
+          "t": "q",
+          "x": "Pero [recordad que un intento de] resarcirse de un mal puede convertirse, a su vez, en un mal: así pues, quien perdone [a su enemigo] y haga las paces, su recompensa es asunto de Dios –pues, ciertamente, Él no ama a los malhechores.",
+          "ref": "Corán 42:40"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los misericordiosos: porque ellos alcanzarán misericordia.» (Mateo 5:7)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oh hombre, él te ha declarado qué sea lo bueno, y qué pida de ti Jehová: solamente hacer juicio, y amar misericordia, y humillarte para andar con tu Dios.» (Miqueas 6:8)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 7: ¿Cómo compara la Biblia estas normas?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La Biblia establece en la Torá la retribución por igualdad: ojo por ojo y vida por vida; en el Evangelio, Cristo se abstiene de condenar a la mujer diciendo quien esté sin pecado lance primero la piedra, y vete y no peques más: coinciden en justicia y difieren en aplicación."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito la justa retribución para los [culpables en] casos de homicidio: el libre como libre, el esclavo como esclavo y la mujer como mujer. Y si le es perdonada al culpable una parte [de su culpa] por su hermano, esta [remisión] deberá cumplirse en forma honorable y la restitución a su prójimo se hará de buenas maneras. Esto es un alivio de vuestro Sustentador y una misericordia. Y a aquel que, a pesar de ello, exceda intencionalmente los límites de los correcto, le aguarda un castigo doloroso:",
+          "ref": "Corán 2:178"
+        },
+        {
+          "t": "q",
+          "x": "Y les prescribimos en esa [Tora]: Vida por vida, ojo por ojo, nariz por nariz, oreja por oreja, diente por diente y una [retribución] similar por las heridas; pero quien por caridad renuncie a ello, le servirá como expiación de parte de sus ofensas pasadas. Y quienes no juzgan de acuerdo con lo que Dios ha revelado --¡esos, precisamente, son los malhechores!",
+          "ref": "Corán 5:45"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Ojo por ojo, diente por diente, mano por mano, pie por pie,» (Éxodo 21:24)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y ella dijo: Señor, ninguno. Entonces Jesús le dijo: Ni yo te condeno: vete, y no peques más.» (Juan 8:11)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 8: ¿Qué norma rige la reconciliación y el perdón en delitos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán hizo de la reconciliación un bien en las disputas y elogió a quienes perdonan a las personas y a quien perdona y reconcilia, pues su recompensa toca a Dios: perdonar derechos privados es encomiable salvo corrupción pública, y el legitimado elige retribución, indemnización o perdón."
+        },
+        {
+          "t": "q",
+          "x": "Y si una mujer teme ser maltratada o abandonada por su marido, no incurrirán en falta si ambos se avienen a reconciliarse pacíficamente: pues lo mejor es la reconciliación y el ánimo es siempre propenso al egoísmo. Pero si hacéis el bien y sois conscientes de Él --ciertamente, Dios está en verdad bien informado de todo lo que hacéis.",
+          "ref": "Corán 4:128"
+        },
+        {
+          "t": "q",
+          "x": "aquellos que gastan [en Su causa] en tiempos de prosperidad y en tiempos de estrechez y refrenan su ira, y perdonan al prójimo porque Dios ama a quienes hacen el bien;",
+          "ref": "Corán 3:134"
+        },
+        {
+          "t": "q",
+          "x": "Pero [recordad que un intento de] resarcirse de un mal puede convertirse, a su vez, en un mal: así pues, quien perdone [a su enemigo] y haga las paces, su recompensa es asunto de Dios –pues, ciertamente, Él no ama a los malhechores.",
+          "ref": "Corán 42:40"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No te vengarás, ni guardarás rencor á los hijos de tu pueblo: mas amarás á tu prójimo como á ti mismo: Yo Jehová.» (Levítico 19:18)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «La caridad no hace mal al prójimo: así que, el cumplimento de la ley es la caridad.» (Romanos 13:10)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الحدود في القرآن أحكام زاجرة لحماية الضرورات وتحقيق العدل، مقيدة ببينة صارمة ونسبة مماثلة وباب مفتوح للتوبة والعفو والصلح، لا انتقام أعمى ولا تعطيل للحقوق. وتتقاطع مع الكتاب المقدس في التوراة والإنجيل حول القصاص والعدل والرحمة، فيعرض الموضوع بمقاصد الشريعة وهدوء وإنصاف كامل."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los castigos legales en el Corán son normas disuasorias para proteger los esenciales y realizar la justicia, limitados por prueba estricta, igualdad proporcional y puerta abierta al arrepentimiento, perdón y reconciliación: no venganza ciega ni abandono de derechos. Coinciden con la Biblia en Torá y Evangelio sobre retribución, justicia y misericordia, tema expuesto según los fines de la ley con serenidad y plena equidad."
+        }
+      ]
+    }
+  }
+}

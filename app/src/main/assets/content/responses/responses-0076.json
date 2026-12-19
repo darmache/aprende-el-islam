@@ -1,0 +1,447 @@
+{
+  "schemaVersion": 1,
+  "id": "responses-0076",
+  "windowId": "responses",
+  "number": 76,
+  "status": "published",
+  "titles": {
+    "ar": "لا إكراه في الدين ومعنى الجهاد في القرآن",
+    "es": "No hay compulsión en la religión y el sentido del esfuerzo en el Corán"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يشرح هذا الدرس قاعدة قرآنية عظيمة: لا إكراه في الدين، فالإيمان لا يفرض بالإجبار لأن الله لو شاء لآمن من في الأرض جميعاً. ويبين أن الجهاد في القرآن أوسع من القتال، فهو بذل الجهد في الحق والصبر والدعوة والعمل الصالح، وأن القتال إن وقع فدفاع محدود ضد الاعتداء عند تعذر السلام، بلا عدوان ولا غلو ولا مساس بغير المقاتلين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección explica una gran regla coránica: no hay compulsión en la religión, porque la fe no se impone por la fuerza; si Dios quisiera, creería quien está en la tierra. Muestra que el esfuerzo es más amplio que el combate: empeño en la verdad, la paciencia, la llamada y la buena obra, y que el combate es defensa limitada contra la agresión."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما معنى لا إكراه في الدين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: معناه أن الهداية لا تفرض بالقوة، فقد تبين الرشد من الغي وبقي للناس اختيارهم، فالله هو الهادي والرسول مبلغ، وليس لأحد أن يجبر قلبا على الإيمان أو ينتزع منه الاعتقاد."
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "q",
+          "x": "وَلَوْ شَآءَ رَبُّكَ لَءَامَنَ مَن فِى ٱلْأَرْضِ كُلُّهُمْ جَمِيعًا ۚ أَفَأَنتَ تُكْرِهُ ٱلنَّاسَ حَتَّىٰ يَكُونُوا۟ مُؤْمِنِينَ",
+          "ref": "يونس: 99"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَجَابَ يَسُوعُ: «مَمْلَكَتِي لَيْسَتْ مِنْ هَذَا ٱلْعَالَمِ. لَوْ كَانَتْ مَمْلَكَتِي مِنْ هَذَا ٱلْعَالَمِ، لَكَانَ خُدَّامِي يُجَاهِدُونَ لِكَيْ لَا أُسَلَّمَ إِلَى ٱلْيَهُودِ. وَلَكِنِ ٱلْآنَ لَيْسَتْ مَمْلَكَتِي مِنْ هُنَا».» (يوحنا 18:36)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: لماذا ترك الله للناس حرية الاعتقاد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لأن الله قادر أن يجعل الناس كلهم مؤمنين لو شاء، لكنه جعل الاختيار بالحكمة، لتبقى المسؤولية والعمل اختيارا حرا، فيجازي المحسن بإحسانه والمعرض بعمله."
+        },
+        {
+          "t": "q",
+          "x": "وَلَوْ شَآءَ رَبُّكَ لَءَامَنَ مَن فِى ٱلْأَرْضِ كُلُّهُمْ جَمِيعًا ۚ أَفَأَنتَ تُكْرِهُ ٱلنَّاسَ حَتَّىٰ يَكُونُوا۟ مُؤْمِنِينَ",
+          "ref": "يونس: 99"
+        },
+        {
+          "t": "q",
+          "x": "وَقُلِ ٱلْحَقُّ مِن رَّبِّكُمْ ۖ فَمَن شَآءَ فَلْيُؤْمِن وَمَن شَآءَ فَلْيَكْفُرْ ۚ إِنَّآ أَعْتَدْنَا لِلظَّٰلِمِينَ نَارًا أَحَاطَ بِهِمْ سُرَادِقُهَا ۚ وَإِن يَسْتَغِيثُوا۟ يُغَاثُوا۟ بِمَآءٍۢ كَٱلْمُهْلِ يَشْوِى ٱلْوُجُوهَ ۚ بِئْسَ ٱلشَّرَابُ وَسَآءَتْ مُرْتَفَقًا",
+          "ref": "الكهف: 29"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَجَابَ يَسُوعُ: «مَمْلَكَتِي لَيْسَتْ مِنْ هَذَا ٱلْعَالَمِ. لَوْ كَانَتْ مَمْلَكَتِي مِنْ هَذَا ٱلْعَالَمِ، لَكَانَ خُدَّامِي يُجَاهِدُونَ لِكَيْ لَا أُسَلَّمَ إِلَى ٱلْيَهُودِ. وَلَكِنِ ٱلْآنَ لَيْسَتْ مَمْلَكَتِي مِنْ هُنَا».» (يوحنا 18:36)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَنْتَقِمُوا لِأَنْفُسِكُمْ أَيُّهَا ٱلْأَحِبَّاءُ، بَلْ أَعْطُوا مَكَانًا لِلْغَضَبِ، لِأَنَّهُ مَكْتُوبٌ: «لِيَ ٱلنَّقْمَةُ أَنَا أُجَازِي، يَقُولُ ٱلرَّبُّ».» (رومية 12:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: متى شرع القتال في القرآن وبأي حد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: شرعه دفاعا عمن يقاتلون المؤمنين ويظلمونهم، وأمر ألا يعتدوا، فالمقصود دفع البغي حتى يتوقف، لا الإكراه على الدين ولا الانتقام ولا تجاوز حد الله."
+        },
+        {
+          "t": "q",
+          "x": "وَقَٰتِلُوا۟ فِى سَبِيلِ ٱللَّهِ ٱلَّذِينَ يُقَٰتِلُونَكُمْ وَلَا تَعْتَدُوٓا۟ ۚ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْمُعْتَدِينَ",
+          "ref": "البقرة: 190"
+        },
+        {
+          "t": "q",
+          "x": "أُذِنَ لِلَّذِينَ يُقَٰتَلُونَ بِأَنَّهُمْ ظُلِمُوا۟ ۚ وَإِنَّ ٱللَّهَ عَلَىٰ نَصْرِهِمْ لَقَدِيرٌ",
+          "ref": "الحج: 39"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «رُدَّ سَيْفَكَ إِلَى مَكَانِهِ. لِأَنَّ كُلَّ ٱلَّذِينَ يَأْخُذُونَ ٱلسَّيْفَ بِٱلسَّيْفِ يَهْلِكُونَ!» (متى 26:52)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: لَا تُقَاوِمُوا ٱلشَّرَّ، بَلْ مَنْ لَطَمَكَ عَلَى خَدِّكَ ٱلْأَيْمَنِ فَحَوِّلْ لَهُ ٱلْآخَرَ أَيْضًا.» (متى 5:39)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما موقف القرآن إذا مال العدو للسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يأمر القرآن إن جنحوا للسلم أن يجنح المؤمنون لها ويتوكلوا على الله، وأن يترك من اعتزل القتال وألقى السلام، فالسلام مقدم ما لم يكن خدعة للعدوان."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَإِن جَنَحُوا۟ لِلسَّلْمِ فَٱجْنَحْ لَهَا وَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+          "ref": "الأنفال: 61"
+        },
+        {
+          "t": "q",
+          "x": "إِلَّا ٱلَّذِينَ يَصِلُونَ إِلَىٰ قَوْمٍۭ بَيْنَكُمْ وَبَيْنَهُم مِّيثَٰقٌ أَوْ جَآءُوكُمْ حَصِرَتْ صُدُورُهُمْ أَن يُقَٰتِلُوكُمْ أَوْ يُقَٰتِلُوا۟ قَوْمَهُمْ ۚ وَلَوْ شَآءَ ٱللَّهُ لَسَلَّطَهُمْ عَلَيْكُمْ فَلَقَٰتَلُوكُمْ ۚ فَإِنِ ٱعْتَزَلُوكُمْ فَلَمْ يُقَٰتِلُوكُمْ وَأَلْقَوْا۟ إِلَيْكُمُ ٱلسَّلَمَ فَمَا جَعَلَ ٱللَّهُ لَكُمْ عَلَيْهِمْ سَبِيلًۭا",
+          "ref": "النساء: 90"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: كيف يوسع القرآن معنى الجهاد في الله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يوسعه بذل الجهد في طاعة الله واتباع رضوانه والسير في هدايته، فيشمل الصبر على الحق والثبات عند الشدائد والدعوة بالقرآن، ولا ينحصر في حمل السلاح."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ جَٰهَدُوا۟ فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا ۚ وَإِنَّ ٱللَّهَ لَمَعَ ٱلْمُحْسِنِينَ",
+          "ref": "العنكبوت: 69"
+        },
+        {
+          "t": "q",
+          "x": "فَلَا تُطِعِ ٱلْكَٰفِرِينَ وَجَٰهِدْهُم بِهِۦ جِهَادًۭا كَبِيرًۭا",
+          "ref": "الفرقان: 52"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «جَاهِدْ جِهَادَ ٱلْإِيمَانِ ٱلْحَسَنَ، وَأَمْسِكْ بِٱلْحَيَاةِ ٱلْأَبَدِيَّةِ ٱلَّتِي إِلَيْهَا دُعِيتَ أَيْضًا، وَٱعْتَرَفْتَ ٱلِٱعْتِرَافَ ٱلْحَسَنَ أَمَامَ شُهُودٍ كَثِيرِينَ.» (1 تيموثاوس 6:12)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلْأَمْرُ ٱلَّذِي لِأَجْلِهِ أَتْعَبُ أَيْضًا مُجَاهِدًا، بِحَسَبِ عَمَلِهِ ٱلَّذِي يَعْمَلُ فِيَّ بِقُوَّةٍ.» (كولوسي 1:29)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ما ضوابط القتال الأخلاقية في القرآن؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: من ضوابطه ألا يعتدى، وأن يتوقف إذا اعتزل الخصم وألقى السلم، وألا يقصد غير المقاتلين، فالعدل والرحمة يقيّدان أي مواجهة ويمنعان الغلو والتشفي."
+        },
+        {
+          "t": "q",
+          "x": "وَقَٰتِلُوا۟ فِى سَبِيلِ ٱللَّهِ ٱلَّذِينَ يُقَٰتِلُونَكُمْ وَلَا تَعْتَدُوٓا۟ ۚ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْمُعْتَدِينَ",
+          "ref": "البقرة: 190"
+        },
+        {
+          "t": "q",
+          "x": "إِلَّا ٱلَّذِينَ يَصِلُونَ إِلَىٰ قَوْمٍۭ بَيْنَكُمْ وَبَيْنَهُم مِّيثَٰقٌ أَوْ جَآءُوكُمْ حَصِرَتْ صُدُورُهُمْ أَن يُقَٰتِلُوكُمْ أَوْ يُقَٰتِلُوا۟ قَوْمَهُمْ ۚ وَلَوْ شَآءَ ٱللَّهُ لَسَلَّطَهُمْ عَلَيْكُمْ فَلَقَٰتَلُوكُمْ ۚ فَإِنِ ٱعْتَزَلُوكُمْ فَلَمْ يُقَٰتِلُوكُمْ وَأَلْقَوْا۟ إِلَيْكُمُ ٱلسَّلَمَ فَمَا جَعَلَ ٱللَّهُ لَكُمْ عَلَيْهِمْ سَبِيلًۭا",
+          "ref": "النساء: 90"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: لَا تُقَاوِمُوا ٱلشَّرَّ، بَلْ مَنْ لَطَمَكَ عَلَى خَدِّكَ ٱلْأَيْمَنِ فَحَوِّلْ لَهُ ٱلْآخَرَ أَيْضًا.» (متى 5:39)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تُجَازُوا أَحَدًا عَنْ شَرٍّ بِشَرٍّ. مُعْتَنِينَ بِأُمُورٍ حَسَنَةٍ قُدَّامَ جَمِيعِ ٱلنَّاسِ.» (رومية 12:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 7: ما مكانة العفو والصفح عند القدرة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يمدح القرآن من يعفو عن الناس ويصلح، فيجعل أجره على الله، لأن العفو عند القدرة أكرم من الانتقام، وبه تنطفئ الفتن وتصفو القلوب ويعود الناس إلى العدل."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ يُنفِقُونَ فِى ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلْكَٰظِمِينَ ٱلْغَيْظَ وَٱلْعَافِينَ عَنِ ٱلنَّاسِ ۗ وَٱللَّهُ يُحِبُّ ٱلْمُحْسِنِينَ",
+          "ref": "ال عمران: 134"
+        },
+        {
+          "t": "q",
+          "x": "وَجَزَٰٓؤُا۟ سَيِّئَةٍۢ سَيِّئَةٌۭ مِّثْلُهَا ۖ فَمَنْ عَفَا وَأَصْلَحَ فَأَجْرُهُۥ عَلَى ٱللَّهِ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلظَّٰلِمِينَ",
+          "ref": "الشورى: 40"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««وَلَا تَدِينُوا فَلَا تُدَانُوا. لَا تَقْضُوا عَلَى أَحَدٍ فَلَا يُقْضَى عَلَيْكُمْ. اِغْفِرُوا يُغْفَرْ لَكُمْ.» (لوقا 6:37)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
+        },
+        {
+          "t": "h2",
+          "x": "س 8: كيف يمارس المؤمن جهده اليوم بسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يمارسه بالدعوة بالحكمة والموعظة الحسنة، وبالصبر وخدمة الناس وإصلاح الأرض، وبرد الإساءة بالتي هي أحسن حتى يصير العدو الخصيم صديقا قريبا."
+        },
+        {
+          "t": "q",
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَسْتَوِى ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُ ۚ ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ فَإِذَا ٱلَّذِى بَيْنَكَ وَبَيْنَهُۥ عَدَٰوَةٌۭ كَأَنَّهُۥ وَلِىٌّ حَمِيمٌۭ",
+          "ref": "فصلت: 34"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَعَبْدُ ٱلرَّبِّ لَا يَجِبُ أَنْ يُخَاصِمَ، بَلْ يَكُونُ مُتَرَفِّقًا بِٱلْجَمِيعِ، صَالِحًا لِلتَّعْلِيمِ، صَبُورًا عَلَى ٱلْمَشَقَّاتِ،» (2 تيموثاوس 2:24)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué significa que no hay compulsión en la religión?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Significa que la guía no se impone por la fuerza, pues el camino recto quedó distinguido del extravío y los humanos conservan su elección: Dios guía y el Mensajero transmite, y nadie puede forzar un corazón a creer ni arrancarle la creencia."
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "q",
+          "x": "Y [así es:] si tu Sustentador hubiera querido, ciertamente todos los habitantes de la tierra, absolutamente todos, habrían creído: ¿piensas, acaso, que podrías tú obligar a la gente a creer,",
+          "ref": "Corán 10:99"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Respondió Jesús: Mi reino no es de este mundo: si de este mundo fuera mi reino, mis servidores pelearían para que yo no fuera entregado á los Judíos: ahora, pues, mi reino no es de aquí.» (Juan 18:36)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Por qué Dios dejó a la gente libertad de creencia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Porque Dios podría hacer que todos creyeran si quisiera, pero dejó la elección por sabiduría para que la responsabilidad y la obra sean libres; así recompensa al que obra bien y trata al que se aparta según su obra."
+        },
+        {
+          "t": "q",
+          "x": "Y [así es:] si tu Sustentador hubiera querido, ciertamente todos los habitantes de la tierra, absolutamente todos, habrían creído: ¿piensas, acaso, que podrías tú obligar a la gente a creer,",
+          "ref": "Corán 10:99"
+        },
+        {
+          "t": "q",
+          "x": "Y di: “La verdad [ha venido ahora] de vuestro Sustentador: así pues, quien quiera, que crea, y quien quiera, que la rechace.”Ciertamente, para todos los que pecan contra sí mismos [al rechazar Nuestra verdad] hemos preparado un fuego cuyo humeante dosel les cercará por todos lados; y si imploran agua, les será dada un agua [caliente] como plomo fundido, que escaldará sus rostros: ¡qué horrible bebida, y qué horrible lugar de reposo!",
+          "ref": "Corán 18:29"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Respondió Jesús: Mi reino no es de este mundo: si de este mundo fuera mi reino, mis servidores pelearían para que yo no fuera entregado á los Judíos: ahora, pues, mi reino no es de aquí.» (Juan 18:36)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No os venguéis vosotros mismos, amados míos; antes dad lugar á la ira; porque escrito está: Mía es la venganza: yo pagaré, dice el Señor.» (Romanos 12:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cuándo permitió el Corán combatir y con qué límite?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Lo permitió en defensa contra quienes combaten a los creyentes y los oprimen, y ordenó no transgredir: el fin es detener la injusticia hasta que cese, no forzar la religión ni vengarse ni traspasar el límite de Dios."
+        },
+        {
+          "t": "q",
+          "x": "Y COMBATID por la causa de Dios a aquellos que os combatan, pero no cometáis agresión --pues, ciertamente, Dios no ama a los agresores.",
+          "ref": "Corán 2:190"
+        },
+        {
+          "t": "q",
+          "x": "LES ESTÁ PERMITIDO [combatir] a aquellos que son víctimas de una agresión injusta --y, ciertamente, Dios tiene en verdad poder para auxiliarles-- :",
+          "ref": "Corán 22:39"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vuelve tu espada á su lugar; porque todos los que tomaren espada, á espada perecerán.» (Mateo 26:52)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: No resistáis al mal; antes á cualquiera que te hiriere en tu mejilla diestra, vuélvele también la otra;» (Mateo 5:39)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Qué postura toma el Corán si el enemigo se inclina a la paz?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán ordena: si se inclinan a la paz, inclinaos a ella y confiad en Dios, y deja a quien se aparta del combate y ofrece la paz; la paz tiene prioridad mientras no sea un engaño para agredir."
+        },
+        {
+          "t": "q",
+          "x": "Pero si se inclinan a la paz, inclínate tú también, y confía en Dios: ¡en verdad, sólo Él todo lo oye, todo lo sabe!",
+          "ref": "Corán 8:61"
+        },
+        {
+          "t": "q",
+          "x": "salvo a quienes [de ellos] sean aliados de gentes a las que os una un pacto, o que vengan a vosotros porque sus corazones rechazan [la idea de] combatir contra vosotros o contra su propia gente --aunque si Dios hubiera querido hacerles más fuertes que vosotros, ciertamente os habrían combatido. Así pues, si os dejan tranquilos y no os combaten, y os ofrecen la paz, Dios no os permite que les hagáis daño.",
+          "ref": "Corán 4:90"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cómo amplía el Corán el sentido del esfuerzo por Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Lo amplía como empeño en obedecer a Dios, buscar Su complacencia y seguir Su guía; abarca la paciencia en la verdad, la firmeza en la adversidad y la llamada con el Corán, sin reducirse a las armas."
+        },
+        {
+          "t": "q",
+          "x": "Pero a los que luchan esforzadamente por Nuestra causa --sin duda les guiaremos por caminos que conducen a Nosotros: pues, ciertamente, Dios está en verdad con quienes hacen el bien.",
+          "ref": "Corán 29:69"
+        },
+        {
+          "t": "q",
+          "x": "así pues, no cedas ante [los caprichos de] aquellos que niegan la verdad, sino combáteles duramente, por medio de esta [escritura divina], con un gran esfuerzo.",
+          "ref": "Corán 25:52"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Pelea la buena batalla de la fe, echa mano de la vida eterna, á la cual asimismo eres llamado, habiendo hecho buena profesión delante de muchos testigos.» (1 Timoteo 6:12)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «En lo cual aun trabajo, combatiendo según la operación de él, la cual obra en mí poderosamente.» (Colosenses 1:29)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cuáles son los límites morales del combate en el Corán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Sus límites incluyen no transgredir, detenerse si el adversario se aparta y ofrece la paz, y no dirigirse contra los no combatientes; la justicia y la misericordia restringen todo enfrentamiento e impiden el exceso y el resentimiento."
+        },
+        {
+          "t": "q",
+          "x": "Y COMBATID por la causa de Dios a aquellos que os combatan, pero no cometáis agresión --pues, ciertamente, Dios no ama a los agresores.",
+          "ref": "Corán 2:190"
+        },
+        {
+          "t": "q",
+          "x": "salvo a quienes [de ellos] sean aliados de gentes a las que os una un pacto, o que vengan a vosotros porque sus corazones rechazan [la idea de] combatir contra vosotros o contra su propia gente --aunque si Dios hubiera querido hacerles más fuertes que vosotros, ciertamente os habrían combatido. Así pues, si os dejan tranquilos y no os combaten, y os ofrecen la paz, Dios no os permite que les hagáis daño.",
+          "ref": "Corán 4:90"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: No resistáis al mal; antes á cualquiera que te hiriere en tu mejilla diestra, vuélvele también la otra;» (Mateo 5:39)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No paguéis á nadie mal por mal; procurad lo bueno delante de todos los hombres.» (Romanos 12:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 7: ¿Cuál es el lugar del perdón cuando se puede?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán elogia a quien perdona a la gente y hace las paces, poniendo su recompensa en manos de Dios, porque perdonar pudiendo es más noble que vengarse; con ello se apagan las discordias y los corazones vuelven a la justicia."
+        },
+        {
+          "t": "q",
+          "x": "aquellos que gastan [en Su causa] en tiempos de prosperidad y en tiempos de estrechez y refrenan su ira, y perdonan al prójimo porque Dios ama a quienes hacen el bien;",
+          "ref": "Corán 3:134"
+        },
+        {
+          "t": "q",
+          "x": "Pero [recordad que un intento de] resarcirse de un mal puede convertirse, a su vez, en un mal: así pues, quien perdone [a su enemigo] y haga las paces, su recompensa es asunto de Dios –pues, ciertamente, Él no ama a los malhechores.",
+          "ref": "Corán 42:40"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No juzguéis, y no seréis juzgados: no condenéis, y no seréis condenados: perdonad, y seréis perdonados.» (Lucas 6:37)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 8: ¿Cómo practica hoy el creyente su esfuerzo en paz?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Lo practica llamando con sabiduría y buena exhortación, con paciencia, servicio a la gente y reforma de la tierra, y repeliendo la ofensa con lo mejor hasta que el adversario se vuelva un amigo cercano."
+        },
+        {
+          "t": "q",
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
+        },
+        {
+          "t": "q",
+          "x": "Pero [como] el bien y el mal no pueden equipararse, repele [el mal] con algo que sea mejor --¡y, he ahí, que aquel entre el cual y tú existía enemistad [se volverá entonces] como si [siempre] hubiera estado cercano [a ti], un verdadero amigo!",
+          "ref": "Corán 41:34"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Que el siervo del Señor no debe ser litigioso, sino manso para con todos, apto para enseñar, sufrido;» (2 Timoteo 2:24)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "لا إكراه في الدين قاعدة تحفظ حرية الاعتقاد ومسؤولية الاختيار، والجهاد أوسع من القتال فهو بذل الجهد في الحق والصبر والدعوة والعمل الصالح. والقتال المشروع دفاع محدود بلا عدوان، يتوقف عند السلام، ويحترم غير المقاتلين، فيبقى الإسلام دين هداية ورحمة لا إكراه فيه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "No hay compulsión en la religión protege la libertad de creencia y la responsabilidad de elegir, y el esfuerzo es más amplio que el combate: empeño en verdad, paciencia, llamada y buena obra. El combate lícito es defensa limitada sin transgresión, se detiene ante la paz y respeta a no combatientes: el islam sigue siendo guía y misericordia, sin coacción."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "id": "responses-0009",
+  "windowId": "responses",
+  "number": 9,
+  "status": "published",
+  "titles": {
+    "ar": "نفي التجسد وما يلزم منه من نقص",
+    "es": "La negación de la encarnación y sus implicaciones"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "ينفي القرآن عقيدة التجسد التي تجعل الله جسدا محدودا ينزل ويصعد ويأكل وينام ويتألم ويموت، لأن ذلك يلزم منه النقص والعجز والاحتياج، والله منزه عن كل نقص. فالخالق الغني لا يتحول إلى مخلوق فقير، ولا يحل في مكان، ولا يوصف بصفات الأجسام الناقصة، بل له الكمال المطلق في ذاته وصفاته وأفعاله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán niega la doctrina de la encarnación que hace de Dios un cuerpo limitado que baja y sube, come, duerme, sufre y muere, porque ello implica carencia, impotencia y necesidad, y Dios está exento de toda carencia. El Creador Autosuficiente no se convierte en criatura pobre, ni habita en un lugar, ni se describe con atributos de cuerpos deficientes, sino que tiene perfección absoluta en esencia, atributos y actos."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: لماذا ينفي القرآن التجسد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لأنه يلزم منه أن يصير الخالق الغني جسدا محدودا محتاجا إلى الطعام والنوم والمكان، وذلك نقص وعجز لا يليق بالله الكامل الغني المنزه عن كل عيب."
+        },
+        {
+          "t": "q",
+          "x": "فَاطِرُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ جَعَلَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًۭا وَمِنَ ٱلْأَنْعَٰمِ أَزْوَٰجًۭا ۖ يَذْرَؤُكُمْ فِيهِ ۚ لَيْسَ كَمِثْلِهِۦ شَىْءٌۭ ۖ وَهُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ",
+          "ref": "الشورى: 11"
+        },
+        {
+          "t": "q",
+          "x": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+          "ref": "الإخلاص: 4"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا لَا أَقْدِرُ أَنْ أَفْعَلَ مِنْ نَفْسِي شَيْئًا. كَمَا أَسْمَعُ أَدِينُ، وَدَيْنُونَتِي عَادِلَةٌ، لِأَنِّي لَا أَطْلُبُ مَشِيئَتِي بَلْ مَشِيئَةَ ٱلْآبِ ٱلَّذِي أَرْسَلَنِي.» (يوحنا 5:30)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ يَسُوعُ وَقَالَ لَهُمُ: «ٱلْحَقَّ ٱلْحَقَّ أَقُولُ لَكُمْ: لَا يَقْدِرُ ٱلِٱبْنُ أَنْ يَعْمَلَ مِنْ نَفْسِهِ شَيْئًا إِلَّا مَا يَنْظُرُ ٱلْآبَ يَعْمَلُ. لِأَنْ مَهْمَا عَمِلَ ذَاكَ فَهَذَا يَعْمَلُهُ ٱلِٱبْنُ كَذَلِكَ.» (يوحنا 5:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما التناقض في وصف الله بالجسدية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أن الجسد محدود مركب يحتاج إلى غيره ويتغير ويضعف ويموت، والله واحد بسيط غني قادر لا يتغير ولا يضعف ولا يحتاج، فالجمع بين الوصفين محال."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "q",
+          "x": "هُوَ ٱللَّهُ ٱلْخَٰلِقُ ٱلْبَارِئُ ٱلْمُصَوِّرُ ۖ لَهُ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ ۚ يُسَبِّحُ لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+          "ref": "الحشر: 24"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««فَبِمَنْ تُشَبِّهُونَنِي فَأُسَاوِيَهُ؟» يَقُولُ ٱلْقُدُّوسُ.» (إشعياء 40:25)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَا يُخْدَمُ بِأَيَادِي ٱلنَّاسِ كَأَنَّهُ مُحْتَاجٌ إِلَى شَيْءٍ، إِذْ هُوَ يُعْطِي ٱلْجَمِيعَ حَيَاةً وَنَفْسًا وَكُلَّ شَيْءٍ.» (أعمال الرسل 17:25)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: كيف تدل حاجة عيسى على نفي التجسد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: كان عيسى يأكل الطعام وينام ويتعب ويدركه النقص البشري، ومن كان كذلك فهو مخلوق محتاج لا إله غني، فلا يصح أن يكون الله قد تجسد فيه."
+        },
+        {
+          "t": "q",
+          "x": "مَّا ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ إِلَّا رَسُولٌۭ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٌۭ ۖ كَانَا يَأْكُلَانِ ٱلطَّعَامَ ۗ ٱنظُرْ كَيْفَ نُبَيِّنُ لَهُمُ ٱلْءَايَٰتِ ثُمَّ ٱنظُرْ أَنَّىٰ يُؤْفَكُونَ",
+          "ref": "المائـدة: 75"
+        },
+        {
+          "t": "q",
+          "x": "قَالَتْ رَبِّ أَنَّىٰ يَكُونُ لِى وَلَدٌۭ وَلَمْ يَمْسَسْنِى بَشَرٌۭ ۖ قَالَ كَذَٰلِكِ ٱللَّهُ يَخْلُقُ مَا يَشَآءُ ۚ إِذَا قَضَىٰٓ أَمْرًۭا فَإِنَّمَا يَقُولُ لَهُۥ كُن فَيَكُونُ",
+          "ref": "ال عمران: 47"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ يَسُوعُ وَقَالَ لَهُمُ: «ٱلْحَقَّ ٱلْحَقَّ أَقُولُ لَكُمْ: لَا يَقْدِرُ ٱلِٱبْنُ أَنْ يَعْمَلَ مِنْ نَفْسِهِ شَيْئًا إِلَّا مَا يَنْظُرُ ٱلْآبَ يَعْمَلُ. لِأَنْ مَهْمَا عَمِلَ ذَاكَ فَهَذَا يَعْمَلُهُ ٱلِٱبْنُ كَذَلِكَ.» (يوحنا 5:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اِحْمِلُوا نِيرِي عَلَيْكُمْ وَتَعَلَّمُوا مِنِّي، لِأَنِّي وَدِيعٌ وَمُتَوَاضِعُ ٱلْقَلْبِ، فَتَجِدُوا رَاحَةً لِنُفُوسِكُمْ.» (متى 11:29)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: هل يعجز الله عن تجسيد نفسه لو شاء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: القدرة لا تتعلق بالمحال العقلي، فلا يقال إن الله يكون جسدا ناقصا محتاجا، كما لا يقال إنه يكون عاجزا أو جاهلا، لأن الكمال ذاتي لا ينقص."
+        },
+        {
+          "t": "q",
+          "x": "فَاطِرُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ جَعَلَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًۭا وَمِنَ ٱلْأَنْعَٰمِ أَزْوَٰجًۭا ۖ يَذْرَؤُكُمْ فِيهِ ۚ لَيْسَ كَمِثْلِهِۦ شَىْءٌۭ ۖ وَهُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ",
+          "ref": "الشورى: 11"
+        },
+        {
+          "t": "q",
+          "x": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌۭ وَلَا نَوْمٌۭ ۚ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍۢ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ",
+          "ref": "البقرة: 255"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «عَظِيمٌ هُوَ رَبُّنَا، وَعَظِيمُ ٱلْقُوَّةِ. لِفَهْمِهِ لَا إِحْصَاءَ.» (المزامير 147:5)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««لِأَنَّ أَفْكَارِي لَيْسَتْ أَفْكَارَكُمْ، وَلَا طُرُقُكُمْ طُرُقِي، يَقُولُ ٱلرَّبُّ.» (إشعياء 55:8)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: بماذا يرد القرآن على حلول الله في البشر؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يرد بتنزيه الله عن المماثلة والمكان والحلول، ويصف الأنبياء بأنهم عباد مخلوقون، فلا تحل ذات الله في أحد ولا يتحد بأحد من خلقه."
+        },
+        {
+          "t": "q",
+          "x": "فَاطِرُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ جَعَلَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًۭا وَمِنَ ٱلْأَنْعَٰمِ أَزْوَٰجًۭا ۖ يَذْرَؤُكُمْ فِيهِ ۚ لَيْسَ كَمِثْلِهِۦ شَىْءٌۭ ۖ وَهُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ",
+          "ref": "الشورى: 11"
+        },
+        {
+          "t": "q",
+          "x": "وَقَالُوا۟ ٱتَّخَذَ ٱلرَّحْمَٰنُ وَلَدًۭا ۗ سُبْحَٰنَهُۥ ۚ بَلْ عِبَادٌۭ مُّكْرَمُونَ",
+          "ref": "الأنبياء: 26"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««فَبِمَنْ تُشَبِّهُونَنِي فَأُسَاوِيَهُ؟» يَقُولُ ٱلْقُدُّوسُ.» (إشعياء 40:25)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَلَيْسَ جَمِيعُهُمْ أَرْوَاحًا خَادِمَةً مُرْسَلَةً لِلْخِدْمَةِ لِأَجْلِ ٱلْعَتِيدِينَ أَنْ يَرِثُوا ٱلْخَلَاصَ!.» (عبرانيين 1:14)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ما علاقة نفي التجسد بنفي الولد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: كلاهما ينفي التغير والنقص عن الله، فالتجسد يجعله جسدا، والولد يجعله أبا من جنس البشر، والقرآن ينفي الصاحبة والولد وكل مماثلة للمخلوقين."
+        },
+        {
+          "t": "q",
+          "x": "بَدِيعُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ أَنَّىٰ يَكُونُ لَهُۥ وَلَدٌۭ وَلَمْ تَكُن لَّهُۥ صَٰحِبَةٌۭ ۖ وَخَلَقَ كُلَّ شَىْءٍۢ ۖ وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌۭ",
+          "ref": "الأنعام: 101"
+        },
+        {
+          "t": "q",
+          "x": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "ref": "الإخلاص: 3"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَالَ لَهَا يَسُوعُ: «لَا تَلْمِسِينِي لِأَنِّي لَمْ أَصْعَدْ بَعْدُ إِلَى أَبِي. وَلَكِنِ ٱذْهَبِي إِلَى إِخْوَتِي وَقُولِي لَهُمْ: إِنِّي أَصْعَدُ إِلَى أَبِي وَأَبِيكُمْ وَإِلَهِي وَإِلَهِكُمْ».» (يوحنا 20:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «لِمَاذَا تَدْعُونِي صَالِحًا؟ لَيْسَ أَحَدٌ صَالِحًا إِلَّا وَاحِدٌ وَهُوَ ٱللهُ.» (مرقس 10:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 7: كيف يظهر كمال الله في نفي التجسد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: بأنه غني عن كل شيء لا يحتاج إلى محل ولا جسد، قادر على كل شيء بلا كيفية تشبه المخلوقات، حي قيوم لا تأخذه سنة ولا نوم."
+        },
+        {
+          "t": "q",
+          "x": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌۭ وَلَا نَوْمٌۭ ۚ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍۢ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ",
+          "ref": "البقرة: 255"
+        },
+        {
+          "t": "q",
+          "x": "ٱللَّهُ ٱلصَّمَدُ",
+          "ref": "الإخلاص: 2"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مِنْ قَبْلِ أَنْ تُولَدَ ٱلْجِبَالُ، أَوْ أَبْدَأْتَ ٱلْأَرْضَ وَٱلْمَسْكُونَةَ، مُنْذُ ٱلْأَزَلِ إِلَى ٱلْأَبَدِ أَنْتَ ٱللهُ.» (المزامير 90:2)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ هَكَذَا قَالَ ٱلرَّبُّ: «خَالِقُ ٱلسَّمَاوَاتِ هُوَ ٱللهُ. مُصَوِّرُ ٱلْأَرْضِ وَصَانِعُهَا. هُوَ قَرَّرَهَا. لَمْ يَخْلُقْهَا بَاطِلًا. لِلسَّكَنِ صَوَّرَهَا. أَنَا ٱلرَّبُّ وَلَيْسَ آخَرُ.» (إشعياء 45:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 8: هل ينكر القرآن كرامة المسيح بنفي التجسد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لا، بل يثبت له العبودية المكرمة والرسالة والآيات البينة، فكرامته أنه عبد الله ورسوله، لا أنه جسد حلت فيه الألوهية بزعم الغلاة."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "q",
+          "x": "إِنْ هُوَ إِلَّا عَبْدٌ أَنْعَمْنَا عَلَيْهِ وَجَعَلْنَٰهُ مَثَلًۭا لِّبَنِىٓ إِسْرَٰٓءِيلَ",
+          "ref": "الزخرف: 59"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««أَيُّهَا ٱلرِّجَالُ ٱلْإِسْرَائِيلِيُّونَ ٱسْمَعُوا هَذِهِ ٱلْأَقْوَالَ: يَسُوعُ ٱلنَّاصِرِيُّ رَجُلٌ قَدْ تَبَرْهَنَ لَكُمْ مِنْ قِبَلِ ٱللهِ بِقُوَّاتٍ وَعَجَائِبَ وَآيَاتٍ صَنَعَهَا ٱللهُ بِيَدِهِ فِي وَسْطِكُمْ، كَمَا أَنْتُمْ أَيْضًا تَعْلَمُونَ.» (أعمال الرسل 2:22)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَتْ مَرْيَمُ: «هُوَذَا أَنَا أَمَةُ ٱلرَّبِّ. لِيَكُنْ لِي كَقَوْلِكَ». فَمَضَى مِنْ عِنْدِهَا ٱلْمَلَاكُ.» (لوقا 1:38)."
+        },
+        {
+          "t": "h2",
+          "x": "س 9: ما ثمرة تنزيه الله عن التجسد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: تحفظ وحدانية الله وكماله، وتمنع التشبيه والغلو، وتعطي الأنبياء حقهم من التكريم بلا تأليه، فتستقيم العبادة للخالق وحده بلا شريك."
+        },
+        {
+          "t": "q",
+          "x": "فَاطِرُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ جَعَلَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًۭا وَمِنَ ٱلْأَنْعَٰمِ أَزْوَٰجًۭا ۖ يَذْرَؤُكُمْ فِيهِ ۚ لَيْسَ كَمِثْلِهِۦ شَىْءٌۭ ۖ وَهُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ",
+          "ref": "الشورى: 11"
+        },
+        {
+          "t": "q",
+          "x": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+          "ref": "الإخلاص: 4"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَهَذِهِ هِيَ ٱلْحَيَاةُ ٱلْأَبَدِيَّةُ: أَنْ يَعْرِفُوكَ أَنْتَ ٱلْإِلَهَ ٱلْحَقِيقِيَّ وَحْدَكَ وَيَسُوعَ ٱلْمَسِيحَ ٱلَّذِي أَرْسَلْتَهُ.» (يوحنا 17:3)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Por qué niega el Corán la encarnación?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Porque implica que el Creador Autosuficiente se vuelve cuerpo limitado necesitado de alimento, sueño y lugar; eso es carencia e impotencia impropias de Dios Perfecto y Autosuficiente, exento de todo defecto."
+        },
+        {
+          "t": "q",
+          "x": "El Originador de los cielos y la tierra. Os ha dado cónyuges de entre vosotros mismos --igual que [ha dispuesto que] en el ganado [haya] parejas—para así multiplicaros: [pero] nada hay que se asemeje a Él, y sólo Él todo lo oye, todo lo ve.",
+          "ref": "Corán 42:11"
+        },
+        {
+          "t": "q",
+          "x": "“y nada hay que pueda ser comparado con Él.”",
+          "ref": "Corán 112:4"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No puedo yo de mí mismo hacer nada: como oigo, juzgo: y mi juicio es justo; porque no busco mi voluntad, mas la voluntad del que me envió, del Padre.» (Juan 5:30)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Respondió entonces Jesús, y díjoles: De cierto, de cierto os digo: No puede el Hijo hacer nada de sí mismo, sino lo que viere hacer al Padre: porque todo lo que él hace, esto también hace el Hijo juntamente.» (Juan 5:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Qué contradicción hay en describir a Dios corpóreamente?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Que el cuerpo es limitado, compuesto, necesita a otro, cambia, se debilita y muere, mientras Dios es Uno, simple, Autosuficiente y Poderoso, que no cambia ni se debilita ni necesita; unir ambos es imposible."
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "q",
+          "x": "¡Él es Dios, el Creador, el Hacedor que modela todas las formas y apariencias! ¡Suyos [en exclusiva] son los atributos de perfección. Todo cuanto hay en los cielos y en la tierra proclama Su infinita gloria: pues sólo Él es todopoderoso, realmente sabio!",
+          "ref": "Corán 59:24"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿A qué pues me haréis semejante, ó seré asimilado? dice el Santo.» (Isaías 40:25)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Ni es honrado con manos de hombres, necesitado de algo; pues él da á todos vida, y respiración, y todas las cosas;» (Hechos 17:25)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cómo prueba la necesidad de Jesús negar la encarnación?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Jesús comía, dormía, se cansaba y le alcanzaba la carencia humana; quien es así es criatura necesitada, no Dios autosuficiente, y no cabe que Dios se haya encarnado en él."
+        },
+        {
+          "t": "q",
+          "x": "El Ungido, hijo de María, fue sólo un enviado; todos los [otros] enviados anteriores a él habían fallecido; su madre nunca se desvió de la verdad; y ambos tomaban alimentos [como los demás mortales]. ¡Ved cuan claros les hacemos estos mensajes: y ved luego la deformación de sus mentes!",
+          "ref": "Corán 5:75"
+        },
+        {
+          "t": "q",
+          "x": "Dijo: \"¡Oh Sustentador mío! ¿Cómo podré tener un hijo, si ningún hombre me ha tocado?\"Respondió [el ángel]: \"Así ha de ser: Dios crea lo que Él quiere: cuando dispone un asunto, le dice tan sólo: “Sé” --y es.",
+          "ref": "Corán 3:47"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Respondió entonces Jesús, y díjoles: De cierto, de cierto os digo: No puede el Hijo hacer nada de sí mismo, sino lo que viere hacer al Padre: porque todo lo que él hace, esto también hace el Hijo juntamente.» (Juan 5:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Llevad mi yugo sobre vosotros, y aprended de mí, que soy manso y humilde de corazón; y hallaréis descanso para vuestras almas.» (Mateo 11:29)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿No puede Dios encarnarse si quisiera?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La capacidad no se relaciona con lo imposible racional: no se dice que Dios sea cuerpo deficiente y necesitado, como no se dice impotente o ignorante, porque la perfección es esencial e inseparable."
+        },
+        {
+          "t": "q",
+          "x": "El Originador de los cielos y la tierra. Os ha dado cónyuges de entre vosotros mismos --igual que [ha dispuesto que] en el ganado [haya] parejas—para así multiplicaros: [pero] nada hay que se asemeje a Él, y sólo Él todo lo oye, todo lo ve.",
+          "ref": "Corán 42:11"
+        },
+        {
+          "t": "q",
+          "x": "DIOS --no hay deidad sino Él, el Viviente, la Fuente Autosubsistente de Todo Ser.Ni la somnolencia ni el sueño se apoderan de Él. Suyo es cuanto hay en los cielos y cuanto hay en la tierra. ¿Quien puede interceder ante Él, si no es con Su venia?Conoce lo está manifiesto ante los hombres y lo que les está oculto, mientras que ellos no abarcan de Su conocimiento sino aquello que Él quiere [que abarquen].Su poder eterno se extiende sobre los cielos y sobre la tierra, y el mantenimiento de estos no le fatiga. Y Él es el altísimo, el grandioso.",
+          "ref": "Corán 2:255"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Grande es el Señor nuestro, y de mucha potencia; y de su entendimiento no hay número.» (Salmos 147:5)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque mis pensamientos no son vuestros pensamientos, ni vuestros caminos mis caminos, dijo Jehová.» (Isaías 55:8)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Qué responde el Corán a la inhabitación de Dios en humanos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Responde eximiendo a Dios de semejanza, lugar e inhabitación, y describe a los profetas como siervos creados; la esencia de Dios no habita en nadie ni se une a criatura alguna."
+        },
+        {
+          "t": "q",
+          "x": "El Originador de los cielos y la tierra. Os ha dado cónyuges de entre vosotros mismos --igual que [ha dispuesto que] en el ganado [haya] parejas—para así multiplicaros: [pero] nada hay que se asemeje a Él, y sólo Él todo lo oye, todo lo ve.",
+          "ref": "Corán 42:11"
+        },
+        {
+          "t": "q",
+          "x": "¡Y [no obstante,] dicen algunos: “El Más Misericordioso ha tomado para Sí un hijo”!¡Infinita es Su gloria! ¡Qué va! [Esos a quienes consideran “progenie” de Dios no son sino Sus] siervos honorables:",
+          "ref": "Corán 21:26"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿A qué pues me haréis semejante, ó seré asimilado? dice el Santo.» (Isaías 40:25)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿No son todos espíritus administradores, enviados para servicio á favor de los que serán herederos de salud?» (Hebreos 1:14)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Qué relación hay entre negar encarnación y negar hijo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Ambos niegan cambio y carencia de Dios: la encarnación le hace cuerpo, el hijo le hace padre de especie humana; el Corán niega consorte, hijo y toda semejanza con las criaturas."
+        },
+        {
+          "t": "q",
+          "x": "el Creador de los cielos y de la tierra! ¿Cómo sería posible que tuviera un hijo sin que jamás haya existido para Él consorte --pues es Él quien ha creado todo y sólo Él tiene conocimiento de todo?",
+          "ref": "Corán 6:101"
+        },
+        {
+          "t": "q",
+          "x": "“No engendra, ni ha sido engendrado;",
+          "ref": "Corán 112:3"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Dícele Jesús: No me toques: porque aun no he subido á mi Padre: mas ve á mis hermanos, y diles: Subo á mi Padre y á vuestro Padre, á mi Dios y á vuestro Dios.» (Juan 20:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús le dijo: ¿Por qué me dices bueno? Ninguno hay bueno, sino sólo uno, Dios.» (Marcos 10:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 7: ¿Cómo muestra la negación de encarnación la perfección de Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Mostrando que es Autosuficiente de todo, no necesita lugar ni cuerpo, Poderoso sobre todo sin modo semejante a criaturas, Viviente y Sustentador a quien no le alcanza sueño ni sopor."
+        },
+        {
+          "t": "q",
+          "x": "DIOS --no hay deidad sino Él, el Viviente, la Fuente Autosubsistente de Todo Ser.Ni la somnolencia ni el sueño se apoderan de Él. Suyo es cuanto hay en los cielos y cuanto hay en la tierra. ¿Quien puede interceder ante Él, si no es con Su venia?Conoce lo está manifiesto ante los hombres y lo que les está oculto, mientras que ellos no abarcan de Su conocimiento sino aquello que Él quiere [que abarquen].Su poder eterno se extiende sobre los cielos y sobre la tierra, y el mantenimiento de estos no le fatiga. Y Él es el altísimo, el grandioso.",
+          "ref": "Corán 2:255"
+        },
+        {
+          "t": "q",
+          "x": "“Dios, el Eterno, la Causa Primera de Todo Cuanto Existe.”",
+          "ref": "Corán 112:2"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Antes que naciesen los montes, y formases la tierra y el mundo, y desde el siglo y hasta el siglo, tú eres Dios.» (Salmos 90:2)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque así dijo Jehová, que crió los cielos; él es Dios, el que formó la tierra, el que la hizo y la compuso; no la crió en vano, para que fuese habitada la crió: Yo Jehová, y ninguno más que yo.» (Isaías 45:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 8: ¿Niega el Corán la dignidad del Mesías al negar encarnación?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: No: afirma su servidumbre honrada, la misión y los signos claros; su dignidad es ser siervo y mensajero de Dios, no que la divinidad habitara en un cuerpo según los exagerados."
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "q",
+          "x": "[En cuanto a Jesús,] él fue sólo [un ser humano --] un siervo [Nuestro] a quien agraciamos [con la Profecía], y a quien pusimos como ejemplo a los hijos de Israel.",
+          "ref": "Corán 43:59"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Varones Israelitas, oid estas palabras: Jesús Nazareno, varón aprobado de Dios entre vosotros en maravillas y prodigios y señales, que Dios hizo por él en medio de vosotros, como también vosotros sabéis;» (Hechos 2:22)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces María dijo: He aquí la sierva del Señor; hágase á mí conforme á tu palabra. Y el ángel partió de ella.» (Lucas 1:38)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 9: ¿Cuál es el fruto de eximir a Dios de encarnación?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Preserva la unicidad y perfección de Dios, evita semejanza y exceso, y da a los profetas su derecho de honra sin divinizarlos; así la adoración se dirige solo al Creador sin copartícipe."
+        },
+        {
+          "t": "q",
+          "x": "El Originador de los cielos y la tierra. Os ha dado cónyuges de entre vosotros mismos --igual que [ha dispuesto que] en el ganado [haya] parejas—para así multiplicaros: [pero] nada hay que se asemeje a Él, y sólo Él todo lo oye, todo lo ve.",
+          "ref": "Corán 42:11"
+        },
+        {
+          "t": "q",
+          "x": "“y nada hay que pueda ser comparado con Él.”",
+          "ref": "Corán 112:4"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Esta empero es la vida eterna: que te conozcan el solo Dios verdadero, y á Jesucristo, al cual has enviado.» (Juan 17:3)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "نفي التجسد تنزيه لله عن الجسمية والاحتياج والنقص الذي يلزم من تحوله إلى جسد يأكل وينام ويتألم ويموت. فالله غني كامل لا يحل في مخلوق ولا يتحد به، وعيسى عبد مخلوق بالغ في الكرامة والرسالة. فالإيمان الصحيح يثبت كمال الخالق وكرامة رسله من غير غلو فيهم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Negar la encarnación es eximir a Dios de corporalidad, necesidad y carencia que implicaría convertirse en cuerpo que come, duerme, sufre y muere. Dios es Autosuficiente y Perfecto, no habita en criatura ni se une a ella, y Jesús es siervo creado colmado de honra y misión. La fe correcta afirma la perfección del Creador y la dignidad de Sus mensajeros sin exceso hacia ellos."
+        }
+      ]
+    }
+  }
+}

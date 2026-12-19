@@ -1,0 +1,513 @@
+{
+  "schemaVersion": 1,
+  "id": "responses-0114",
+  "windowId": "responses",
+  "number": 114,
+  "status": "published",
+  "titles": {
+    "ar": "شبهات حول الجهاد في القرآن",
+    "es": "Dudas sobre el esfuerzo armado en el Corán"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تعرض الدروس شبهة القول بأن الجهاد في القرآن عدوان أو إكراه على الدين، وترد عليها بنصوص القرآن نفسه التي تقيّد القتال بالعدوان والدفاع عن النفس والمستضعفين وحماية دور العبادة، وتنهى عن الإكراه في الدين وعن تجاوز الحدود. وتقارن بما في الكتاب المقدس من تنظيم الحرب والدعوة إلى السلام ومحبة الأعداء، بهدوء وعلم وإنصاف للجميع."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las lecciones examinan la duda de que el esfuerzo armado en el Corán sea agresión o imposición religiosa, y responden con los textos coránicos que limitan el combate a la agresión, la defensa propia y de los débiles y la protección de los lugares de culto, prohibiendo la coacción y el exceso. Se compara con la regulación bíblica de la guerra y la llamada a la paz y al amor a los enemigos, con serenidad y equidad."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما معنى الجهاد في القرآن؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الجهاد في لغة القرآن بذل الجهد في سبيل الله بالمال والنفس والكلمة والعمل، وأحيانا القتال المشروع دفاعا عن النفس والوطن والمستضعفين، فهو مفهوم واسع يشمل الدعوة والتعليم والصبر والأخلاق، ولا يقتصر عند علماء المسلمين على القتال وحده في كل مواضع النصوص."
+        },
+        {
+          "t": "q",
+          "x": "أُذِنَ لِلَّذِينَ يُقَٰتَلُونَ بِأَنَّهُمْ ظُلِمُوا۟ ۚ وَإِنَّ ٱللَّهَ عَلَىٰ نَصْرِهِمْ لَقَدِيرٌ",
+          "ref": "الحج: 39"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ ءَامَنُوا۟ بِٱللَّهِ وَرَسُولِهِۦ ثُمَّ لَمْ يَرْتَابُوا۟ وَجَٰهَدُوا۟ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ فِى سَبِيلِ ٱللَّهِ ۚ أُو۟لَٰٓئِكَ هُمُ ٱلصَّٰدِقُونَ",
+          "ref": "الحجرات: 15"
+        },
+        {
+          "t": "q",
+          "x": "وَمَن جَٰهَدَ فَإِنَّمَا يُجَٰهِدُ لِنَفْسِهِۦٓ ۚ إِنَّ ٱللَّهَ لَغَنِىٌّ عَنِ ٱلْعَٰلَمِينَ",
+          "ref": "العنكبوت: 6"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكِنْ لَا تَنْسُوا فِعْلَ ٱلْخَيْرِ وَٱلتَّوْزِيعَ، لِأَنَّهُ بِذَبَائِحَ مِثْلِ هَذِهِ يُسَرُّ ٱللهُ.» (عبرانيين 13:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: متى أذن القرآن بالقتال؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أذن القرآن بالقتال دفاعا لمن قاتل المسلمين وأخرجهم من ديارهم وفتنهم عن دينهم، فقال وأذن للذين يقاتلون بأنهم ظلموا وإن الله على نصرهم لقدير، فالإذن مقيد بالعدوان والظلم، ولا يتعدى إلى قتال من لم يقاتل ولم يعتد على أحد من الناس."
+        },
+        {
+          "t": "q",
+          "x": "أُذِنَ لِلَّذِينَ يُقَٰتَلُونَ بِأَنَّهُمْ ظُلِمُوا۟ ۚ وَإِنَّ ٱللَّهَ عَلَىٰ نَصْرِهِمْ لَقَدِيرٌ",
+          "ref": "الحج: 39"
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ أُخْرِجُوا۟ مِن دِيَٰرِهِم بِغَيْرِ حَقٍّ إِلَّآ أَن يَقُولُوا۟ رَبُّنَا ٱللَّهُ ۗ وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍۢ لَّهُدِّمَتْ صَوَٰمِعُ وَبِيَعٌۭ وَصَلَوَٰتٌۭ وَمَسَٰجِدُ يُذْكَرُ فِيهَا ٱسْمُ ٱللَّهِ كَثِيرًۭا ۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓ ۗ إِنَّ ٱللَّهَ لَقَوِىٌّ عَزِيزٌ",
+          "ref": "الحج: 40"
+        },
+        {
+          "t": "q",
+          "x": "وَقَٰتِلُوا۟ فِى سَبِيلِ ٱللَّهِ ٱلَّذِينَ يُقَٰتِلُونَكُمْ وَلَا تَعْتَدُوٓا۟ ۚ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْمُعْتَدِينَ",
+          "ref": "البقرة: 190"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««حِينَ تَقْرُبُ مِنْ مَدِينَةٍ لِكَيْ تُحَارِبَهَا ٱسْتَدْعِهَا إِلَى ٱلصُّلْحِ،» (تثنية 20:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِتَخْضَعْ كُلُّ نَفْسٍ لِلسَّلَاطِينِ ٱلْفَائِقَةِ، لِأَنَّهُ لَيْسَ سُلْطَانٌ إِلَّا مِنَ ٱللهِ، وَٱلسَّلَاطِينُ ٱلْكَائِنَةُ هِيَ مُرَتَّبَةٌ مِنَ ٱللهِ،» (رومية 13:1)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما حدود القتال المشروع؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: حدد القرآن القتال المشروع بألا يعتدوا، وبأن يقاتلوا من يقاتلهم ولا يعتدوا على المدنيين والنساء والأطفال والشيوخ ومن اعتزلهم، فإذا انتهوا فلا عدوان إلا على الظالمين، وذلك مبدأ التناسب ووقف العدوان عند انتهاء سببه المشروع قانونا وشرعا."
+        },
+        {
+          "t": "q",
+          "x": "وَقَٰتِلُوا۟ فِى سَبِيلِ ٱللَّهِ ٱلَّذِينَ يُقَٰتِلُونَكُمْ وَلَا تَعْتَدُوٓا۟ ۚ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْمُعْتَدِينَ",
+          "ref": "البقرة: 190"
+        },
+        {
+          "t": "q",
+          "x": "فَإِنِ ٱنتَهَوْا۟ فَإِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌۭ",
+          "ref": "البقرة: 192"
+        },
+        {
+          "t": "q",
+          "x": "وَقَٰتِلُوهُمْ حَتَّىٰ لَا تَكُونَ فِتْنَةٌۭ وَيَكُونَ ٱلدِّينُ لِلَّهِ ۖ فَإِنِ ٱنتَهَوْا۟ فَلَا عُدْوَٰنَ إِلَّا عَلَى ٱلظَّٰلِمِينَ",
+          "ref": "البقرة: 193"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««إِذَا حَاصَرْتَ مَدِينَةً أَيَّامًا كَثِيرَةً مُحَارِبًا إِيَّاهَا لِكَيْ تَأْخُذَهَا، فَلَا تُتْلِفْ شَجَرَهَا بِوَضْعِ فَأْسٍ عَلَيْهِ. إِنَّكَ مِنْهُ تَأْكُلُ. فَلَا تَقْطَعْهُ. لِأَنَّهُ هَلْ شَجَرَةُ ٱلْحَقْلِ إِنْسَانٌ حَتَّى يَذْهَبَ قُدَّامَكَ فِي ٱلْحِصَارِ؟» (تثنية 20:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««لَكِنِّي أَقُولُ لَكُمْ أَيُّهَا ٱلسَّامِعُونَ: أَحِبُّوا أَعْدَاءَكُمْ، أَحْسِنُوا إِلَى مُبْغِضِيكُمْ،» (لوقا 6:27)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: هل يأمر القرآن بإكراه الناس على الدين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ينفي القرآن الإكراه في الدين صراحة بقوله لا إكراه في الدين قد تبين الرشد من الغي، ويقول للكافرين لكم دينكم ولي دين، فالإكراه ينفي حقيقة الإيمان الاختياري، والدعوة تكون بالحكمة والموعظة الحسنة والجدال بالتي هي أحسن من غير قهر لأحد."
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "q",
+          "x": "لَكُمْ دِينُكُمْ وَلِىَ دِينِ",
+          "ref": "الكافرون: 6"
+        },
+        {
+          "t": "q",
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: كيف تعامل القرآن مع طلب السلم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أمر القرآن بالجنوح إلى السلم إذا مال العدو إليه والتوكل على الله، ونهى عن موالاة قوم يأتون قوما نقضوا أمانهم وهموا بإخراج المؤمنين، فالسلم خيار مأمور به عند جنوح العدو إليه، والقتال مقيد بعدائه ونقضه العهود واعتدائه على المسلمين الآمنين."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَإِن جَنَحُوا۟ لِلسَّلْمِ فَٱجْنَحْ لَهَا وَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+          "ref": "الأنفال: 61"
+        },
+        {
+          "t": "q",
+          "x": "إِلَّا ٱلَّذِينَ يَصِلُونَ إِلَىٰ قَوْمٍۭ بَيْنَكُمْ وَبَيْنَهُم مِّيثَٰقٌ أَوْ جَآءُوكُمْ حَصِرَتْ صُدُورُهُمْ أَن يُقَٰتِلُوكُمْ أَوْ يُقَٰتِلُوا۟ قَوْمَهُمْ ۚ وَلَوْ شَآءَ ٱللَّهُ لَسَلَّطَهُمْ عَلَيْكُمْ فَلَقَٰتَلُوكُمْ ۚ فَإِنِ ٱعْتَزَلُوكُمْ فَلَمْ يُقَٰتِلُوكُمْ وَأَلْقَوْا۟ إِلَيْكُمُ ٱلسَّلَمَ فَمَا جَعَلَ ٱللَّهُ لَكُمْ عَلَيْهِمْ سَبِيلًۭا",
+          "ref": "النساء: 90"
+        },
+        {
+          "t": "q",
+          "x": "سَتَجِدُونَ ءَاخَرِينَ يُرِيدُونَ أَن يَأْمَنُوكُمْ وَيَأْمَنُوا۟ قَوْمَهُمْ كُلَّ مَا رُدُّوٓا۟ إِلَى ٱلْفِتْنَةِ أُرْكِسُوا۟ فِيهَا ۚ فَإِن لَّمْ يَعْتَزِلُوكُمْ وَيُلْقُوٓا۟ إِلَيْكُمُ ٱلسَّلَمَ وَيَكُفُّوٓا۟ أَيْدِيَهُمْ فَخُذُوهُمْ وَٱقْتُلُوهُمْ حَيْثُ ثَقِفْتُمُوهُمْ ۚ وَأُو۟لَٰٓئِكُمْ جَعَلْنَا لَكُمْ عَلَيْهِمْ سُلْطَٰنًۭا مُّبِينًۭا",
+          "ref": "النساء: 91"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««حِينَ تَقْرُبُ مِنْ مَدِينَةٍ لِكَيْ تُحَارِبَهَا ٱسْتَدْعِهَا إِلَى ٱلصُّلْحِ،» (تثنية 20:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: من يحمي القرآن من المستضعفين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يحمي القرآن المستضعفين من الرجال والنساء والولدان الذين لا يستطيعون حيلة ولا يهتدون سبيلا، ويأمر بالقتال دفاعا عنهم وعن من ظلموا في بلادهم، فيجعل الدفاع عن المظلوم مقصدا شرعيا للقتال المشروع عند تحقق العدوان والظلم الواقع عليهم."
+        },
+        {
+          "t": "q",
+          "x": "وَمَا لَكُمْ لَا تُقَٰتِلُونَ فِى سَبِيلِ ٱللَّهِ وَٱلْمُسْتَضْعَفِينَ مِنَ ٱلرِّجَالِ وَٱلنِّسَآءِ وَٱلْوِلْدَٰنِ ٱلَّذِينَ يَقُولُونَ رَبَّنَآ أَخْرِجْنَا مِنْ هَٰذِهِ ٱلْقَرْيَةِ ٱلظَّالِمِ أَهْلُهَا وَٱجْعَل لَّنَا مِن لَّدُنكَ وَلِيًّۭا وَٱجْعَل لَّنَا مِن لَّدُنكَ نَصِيرًا",
+          "ref": "النساء: 75"
+        },
+        {
+          "t": "q",
+          "x": "إِلَّا ٱلْمُسْتَضْعَفِينَ مِنَ ٱلرِّجَالِ وَٱلنِّسَآءِ وَٱلْوِلْدَٰنِ لَا يَسْتَطِيعُونَ حِيلَةًۭ وَلَا يَهْتَدُونَ سَبِيلًۭا",
+          "ref": "النساء: 98"
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ ءَامَنُوا۟ وَهَاجَرُوا۟ وَجَٰهَدُوا۟ فِى سَبِيلِ ٱللَّهِ وَٱلَّذِينَ ءَاوَوا۟ وَّنَصَرُوٓا۟ أُو۟لَٰٓئِكَ هُمُ ٱلْمُؤْمِنُونَ حَقًّۭا ۚ لَّهُم مَّغْفِرَةٌۭ وَرِزْقٌۭ كَرِيمٌۭ",
+          "ref": "الأنفال: 74"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلرَّبُّ مُجْرِي ٱلْعَدْلِ وَٱلْقَضَاءِ لِجَمِيعِ ٱلْمَظْلُومِينَ.» (المزامير 103:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِلْجِيَاعِ وَٱلْعِطَاشِ إِلَى ٱلْبِرِّ، لِأَنَّهُمْ يُشْبَعُونَ.» (متى 5:6)."
+        },
+        {
+          "t": "h2",
+          "x": "س 7: ما موقف القرآن من دور عبادة الآخرين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ذكر القرآن صوامع وبيع وصلوات ومساجد يقام فيها اسم الله كثيرا، وبيّن أن لولا دفع الله الناس بعضهم ببعض لهدمت، فحماية دور العبادة وحرية العابدين جزء من ترتيب القرآن لحرية التدين، ولا يجوز تدمير كنائس او معابد او تعطيل شعائر أهلها المشروعة شرعا."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ أُخْرِجُوا۟ مِن دِيَٰرِهِم بِغَيْرِ حَقٍّ إِلَّآ أَن يَقُولُوا۟ رَبُّنَا ٱللَّهُ ۗ وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍۢ لَّهُدِّمَتْ صَوَٰمِعُ وَبِيَعٌۭ وَصَلَوَٰتٌۭ وَمَسَٰجِدُ يُذْكَرُ فِيهَا ٱسْمُ ٱللَّهِ كَثِيرًۭا ۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓ ۗ إِنَّ ٱللَّهَ لَقَوِىٌّ عَزِيزٌ",
+          "ref": "الحج: 40"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَيْلٌ لَكُمْ أَيُّهَا ٱلْكَتَبَةُ وَٱلْفَرِّيسِيُّونَ ٱلْمُرَاؤُونَ! لِأَنَّكُمْ تُعَشِّرُونَ ٱلنَّعْنَعَ وَٱلشِّبِثَّ وَٱلْكَمُّونَ، وَتَرَكْتُمْ أَثْقَلَ ٱلنَّامُوسِ: ٱلْحَقَّ وَٱلرَّحْمَةَ وَٱلْإِيمَانَ. كَانَ يَنْبَغِي أَنْ تَعْمَلُوا هَذِهِ وَلَا تَتْرُكُوا تِلْكَ.» (متى 23:23)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَوَقَفَ بُولُسُ فِي وَسْطِ أَرِيُوسَ بَاغُوسَ وَقَالَ: «أَيُّهَا ٱلرِّجَالُ ٱلْأَثِينِوِيُّونَ! أَرَاكُمْ مِنْ كُلِّ وَجْهٍ كَأَنَّكُمْ مُتَدَيِّنُونَ كَثِيرًا،» (أعمال الرسل 17:22)."
+        },
+        {
+          "t": "h2",
+          "x": "س 8: كيف يقارن الكتاب المقدس بقتال القرآن؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ينظم الكتاب المقدس في التوراة أحكام الحرب ودعوة المدن إلى السلام وحماية الأشجار عند الحصار، وفي الإنجيل يدعو المسيح إلى محبة الأعداء وترك مقاومة الشر بالشر، فتتقاطع النصوص في تقييد العنف، وتختلف في المواقف التاريخية والواقع التطبيقي عبر القرون."
+        },
+        {
+          "t": "q",
+          "x": "وَقَٰتِلُوا۟ فِى سَبِيلِ ٱللَّهِ ٱلَّذِينَ يُقَٰتِلُونَكُمْ وَلَا تَعْتَدُوٓا۟ ۚ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْمُعْتَدِينَ",
+          "ref": "البقرة: 190"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَإِن جَنَحُوا۟ لِلسَّلْمِ فَٱجْنَحْ لَهَا وَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+          "ref": "الأنفال: 61"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««حِينَ تَقْرُبُ مِنْ مَدِينَةٍ لِكَيْ تُحَارِبَهَا ٱسْتَدْعِهَا إِلَى ٱلصُّلْحِ،» (تثنية 20:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué significa el esfuerzo en el Corán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El esfuerzo en la lengua coránica es emplear el medio por la causa de Dios con bienes, persona, palabra y obra, a veces combate legítimo en defensa propia, de la patria y de los débiles: concepto amplio que abarca llamada, enseñanza, paciencia y ética, no solo lucha armada."
+        },
+        {
+          "t": "q",
+          "x": "LES ESTÁ PERMITIDO [combatir] a aquellos que son víctimas de una agresión injusta --y, ciertamente, Dios tiene en verdad poder para auxiliarles-- :",
+          "ref": "Corán 22:39"
+        },
+        {
+          "t": "q",
+          "x": "[Sabed que los verdaderos] creyentes son sólo aquellos que han llegado a creer en Dios y en Su Enviado y han dejado atrás toda duda, y que se esfuerzan por la causa de Dios con sus bienes y sus personas: ¡ésos, precisamente, son los veraces!",
+          "ref": "Corán 49:15"
+        },
+        {
+          "t": "q",
+          "x": "Así pues, quien lucha esforzadamente [por la causa de Dios] lo hace sólo por su propio bien: pues, en verdad, Dios puede prescindir de todos los mundos.",
+          "ref": "Corán 29:6"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y de hacer bien y de la comunicación no os olvidéis: porque de tales sacrificios se agrada Dios.» (Hebreos 13:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cuándo permitió el Corán combatir?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán permitió combatir en defensa contra quien combatió a los musulmanes, los expulsó de sus hogares y los tentó en su religión: «Se permitió a quienes son combatidos porque fueron oprimidos; Dios es capaz de auxiliarlos». El permiso está limitado a la agresión y la opresión."
+        },
+        {
+          "t": "q",
+          "x": "LES ESTÁ PERMITIDO [combatir] a aquellos que son víctimas de una agresión injusta --y, ciertamente, Dios tiene en verdad poder para auxiliarles-- :",
+          "ref": "Corán 22:39"
+        },
+        {
+          "t": "q",
+          "x": "aquellos que han sido expulsados de sus hogares, contra todo derecho, sólo por haber dicho: \"¡Nuestro Sustentador es Dios!\"Pues, si Dios no hubiera permitido que la gente se defendiera a sí misma unos contra otros, [todos] los monasterios, iglesias, sinagogas y mezquitas --en [todos] los cuales se menciona el nombre de Dios en abundancia-- habrían sido [ya] destruidos.Y Dios, sin duda, ha de auxiliar a quien auxilia a Su causa: pues, ciertamente, Dios es en verdad fuerte, todopoderoso,",
+          "ref": "Corán 22:40"
+        },
+        {
+          "t": "q",
+          "x": "Y COMBATID por la causa de Dios a aquellos que os combatan, pero no cometáis agresión --pues, ciertamente, Dios no ama a los agresores.",
+          "ref": "Corán 2:190"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Cuando te acercares á una ciudad para combatirla, le intimarás la paz.» (Deuteronomio 20:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «TODA alma se someta á las potestades superiores; porque no hay potestad sino de Dios; y las que son, de Dios son ordenadas.» (Romanos 13:1)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cuáles son los límites del combate legítimo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán limitó el combate legítimo prohibiendo la transgresión: combatir a quien combate, sin agredir a civiles, mujeres, niños, ancianos ni a quien se aparta; si cesan, cesa toda hostilidad salvo contra los injustos. Es principio de proporcionalidad y cese al terminar su causa legítima."
+        },
+        {
+          "t": "q",
+          "x": "Y COMBATID por la causa de Dios a aquellos que os combatan, pero no cometáis agresión --pues, ciertamente, Dios no ama a los agresores.",
+          "ref": "Corán 2:190"
+        },
+        {
+          "t": "q",
+          "x": "Pero si cesan --ciertamente, Dios es indulgente, dispensador de gracia.",
+          "ref": "Corán 2:192"
+        },
+        {
+          "t": "q",
+          "x": "Por tanto, combatidles hasta que cese la opresión y la adoración esté consagrada por entero a Dios; pero si cesan, deben acabar todas las hostilidades, salvo contra aquellos que [deliberadamente] hacen el mal.",
+          "ref": "Corán 2:193"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Cuando pusieres cerco á alguna ciudad, peleando contra ella muchos días para tomarla, no destruyas su arboleda metiendo en ella hacha, porque de ella comerás; y no la talarás, que no es hombre el árbol del campo para venir contra ti en el cerco.» (Deuteronomio 20:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas á vosotros los que oís, digo: Amad á vuestros enemigos, haced bien á los que os aborrecen;» (Lucas 6:27)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Ordena el Corán forzar a la gente en religión?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán niega expresamente la coacción en religión: «No hay coacción en la religión; ya se ha distinguido la guía recta del extravío», y dice a los incrédulos: «Para vosotros vuestra religión y para mí la mía». La llamada es con sabiduría y buena exhortación."
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "q",
+          "x": "“¡Para vosotros vuestra ley moral, y para mí la mía!”",
+          "ref": "Corán 109:6"
+        },
+        {
+          "t": "q",
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cómo trató el Corán la petición de paz?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán ordenó inclinarse a la paz si el enemigo se inclina a ella, confiando en Dios, y prohibió aliarse con quienes rompieron su compromiso y planearon expulsar a los creyentes: la paz es opción ordenada al inclinarse el enemigo a ella, y el combate se limita a su agresión."
+        },
+        {
+          "t": "q",
+          "x": "Pero si se inclinan a la paz, inclínate tú también, y confía en Dios: ¡en verdad, sólo Él todo lo oye, todo lo sabe!",
+          "ref": "Corán 8:61"
+        },
+        {
+          "t": "q",
+          "x": "salvo a quienes [de ellos] sean aliados de gentes a las que os una un pacto, o que vengan a vosotros porque sus corazones rechazan [la idea de] combatir contra vosotros o contra su propia gente --aunque si Dios hubiera querido hacerles más fuertes que vosotros, ciertamente os habrían combatido. Así pues, si os dejan tranquilos y no os combaten, y os ofrecen la paz, Dios no os permite que les hagáis daño.",
+          "ref": "Corán 4:90"
+        },
+        {
+          "t": "q",
+          "x": "Hallaréis a otros que desean vivir en paz con vosotros y con su propia gente, [pero que,] cada vez que son tentados de nuevo a la discordia, caen precipitadamente en ella. Así pues, si no os dejan tranquilos y no os ofrecen la paz, y no refrenan sus manos, cogedles y matadles allí donde deis con ellos: porque contra estos sí os hemos dado plena autorización [para combatir].",
+          "ref": "Corán 4:91"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Cuando te acercares á una ciudad para combatirla, le intimarás la paz.» (Deuteronomio 20:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿A quiénes protege el Corán entre los débiles?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán protege a los débiles entre hombres, mujeres y niños que no pueden valerse ni hallan salida, y ordena combatir en su defensa y en defensa de quienes fueron oprimidos en sus tierras: la defensa del oprimido es fin legítimo del combate ante agresión real."
+        },
+        {
+          "t": "q",
+          "x": "¿Y cómo podéis negaros a combatir por la causa de Dios y la de aquellos hombres, mujeres y niños oprimidos que imploran: “¡Sustentador nuestro! ¡Sácanos de esta tierra de gente opresora! ¡Danos, de Tu gracia, un protector! ¡Danos, de Tu gracia, un auxiliador!”",
+          "ref": "Corán 4:75"
+        },
+        {
+          "t": "q",
+          "x": "A excepción de aquellos realmente incapacitados --hombres, mujeres o niños-- que carezcan de fuerzas y a quienes no se ha mostrado el camino recto:",
+          "ref": "Corán 4:98"
+        },
+        {
+          "t": "q",
+          "x": "Y aquellos que han llegado a creer y que han abandonado el ámbito del mal, y que se esfuerzan por la causa de Dios, así como aquellos que [les] dan asilo y ayuda --¡ellos son, precisamente, quienes son creyentes de verdad! Tendrán perdón y una excelente provisión.",
+          "ref": "Corán 8:74"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Jehová el que hace justicia y derecho á todos los que padecen violencia.» (Salmos 103:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los que tienen hambre y sed de justicia: porque ellos serán hartos.» (Mateo 5:6)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 7: ¿Qué postura tiene el Corán sobre lugares de culto ajenos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán menciona monasterios, iglesias, sinagogas y mezquitas donde se recuerda mucho el nombre de Dios, y afirma que, de no repeler Dios a una parte con otra, serían demolidas: proteger lugares de culto y libertad de los adorantes forma parte de su orden."
+        },
+        {
+          "t": "q",
+          "x": "aquellos que han sido expulsados de sus hogares, contra todo derecho, sólo por haber dicho: \"¡Nuestro Sustentador es Dios!\"Pues, si Dios no hubiera permitido que la gente se defendiera a sí misma unos contra otros, [todos] los monasterios, iglesias, sinagogas y mezquitas --en [todos] los cuales se menciona el nombre de Dios en abundancia-- habrían sido [ya] destruidos.Y Dios, sin duda, ha de auxiliar a quien auxilia a Su causa: pues, ciertamente, Dios es en verdad fuerte, todopoderoso,",
+          "ref": "Corán 22:40"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¡Ay de vosotros, escribas y Fariseos, hipócritas! porque diezmáis la menta y el eneldo y el comino, y dejasteis lo que es lo más grave de la ley, es á saber, el juicio y la misericordia y la fe: esto era menester hacer, y no dejar lo otro.» (Mateo 23:23)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Estando pues Pablo en medio del Areópago, dijo: Varones Atenienses, en todo os veo como más supersticiosos;» (Hechos 17:22)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 8: ¿Cómo compara la Biblia el combate con el Corán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La Biblia regula en la Torá las normas de la guerra, la intimación de paz a las ciudades y la protección de árboles en sitio, y en el Evangelio Cristo llama a amar a los enemigos y no resistir al mal con el mal: los textos coinciden en limitar la violencia."
+        },
+        {
+          "t": "q",
+          "x": "Y COMBATID por la causa de Dios a aquellos que os combatan, pero no cometáis agresión --pues, ciertamente, Dios no ama a los agresores.",
+          "ref": "Corán 2:190"
+        },
+        {
+          "t": "q",
+          "x": "Pero si se inclinan a la paz, inclínate tú también, y confía en Dios: ¡en verdad, sólo Él todo lo oye, todo lo sabe!",
+          "ref": "Corán 8:61"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Cuando te acercares á una ciudad para combatirla, le intimarás la paz.» (Deuteronomio 20:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الجهاد في القرآن بذل الجهد في سبيل الله، والقتال المشروع مقيد بالعدوان والدفاع عن النفس والمستضعفين وحماية دور العبادة، ومنهى عن الإكراه في الدين وعن الاعتداء وتجاوز الحدود، ومأمور بالجنوح للسلم عند ميل العدو إليه. وتتقاطع هذه القيود مع تنظيم الحرب في الكتاب المقدس ودعوته إلى السلام بهدوء وعلم وإنصاف."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El esfuerzo en el Corán es emplear el medio por Dios, y el combate legítimo está limitado a la agresión, la defensa propia y de los débiles y la protección de lugares de culto, prohibiendo coacción, agresión y exceso, y ordenando inclinarse a la paz cuando el enemigo se inclina. Estos límites coinciden con la regulación bíblica de la guerra y su llamada a la paz, con serenidad, saber y equidad."
+        }
+      ]
+    }
+  }
+}

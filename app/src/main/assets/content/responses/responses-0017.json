@@ -1,0 +1,505 @@
+{
+  "schemaVersion": 1,
+  "id": "responses-0017",
+  "windowId": "responses",
+  "number": 17,
+  "status": "published",
+  "titles": {
+    "ar": "موقف القرآن من ألوهية المسيح",
+    "es": "La postura del Corán ante la divinidad de Cristo"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "موقف القرآن من ألوهية المسيح نفي قاطع، فهو رسول مخلوق عبد لله، لم يقل إنه إله، ولا أمر بعبادته، ولا يملك لنفسه ولا لأمه نفعا ولا ضرا. ويصف دعوى ألوهيته بأنها قول كفر بالتوحيد يخالف شهادته لنفسه، ويدعو قائليها إلى التوبة من الغلو والرجوع إلى عبادة الله وحده. وتظل كرامة المسيح محفوظة في كونه عبدا ورسولا مؤيدا بالآيات والبينات من ربه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La postura del Corán ante la divinidad del Mesías es negación categórica: él es mensajero creado, siervo de Dios, no dijo ser Dios, no ordenó adorarlo ni posee para sí ni para su madre beneficio ni daño. Describe la pretensión de su divinidad como dicho que niega el monoteísmo y contradice el testimonio de Dios sobre Sí mismo, y llama a quienes lo dicen al arrepentimiento del exceso y al retorno a adorar solo a Dios. La dignidad del Mesías permanece en ser siervo y mensajero fortalecido por Dios con signos y pruebas."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما موقف القرآن من ألوهية المسيح؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ينفيها نفيا قاطعا، فيقرر أن المسيح ابن مريم رسول مخلوق، وأن الله واحد لا ثاني له، وأن عبادته وعبادة أمه شرك مردود."
+        },
+        {
+          "t": "q",
+          "x": "لَقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ هُوَ ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ ۖ وَقَالَ ٱلْمَسِيحُ يَٰبَنِىٓ إِسْرَٰٓءِيلَ ٱعْبُدُوا۟ ٱللَّهَ رَبِّى وَرَبَّكُمْ ۖ إِنَّهُۥ مَن يُشْرِكْ بِٱللَّهِ فَقَدْ حَرَّمَ ٱللَّهُ عَلَيْهِ ٱلْجَنَّةَ وَمَأْوَىٰهُ ٱلنَّارُ ۖ وَمَا لِلظَّٰلِمِينَ مِنْ أَنصَارٍۢ",
+          "ref": "المائـدة: 72"
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَهَذِهِ هِيَ ٱلْحَيَاةُ ٱلْأَبَدِيَّةُ: أَنْ يَعْرِفُوكَ أَنْتَ ٱلْإِلَهَ ٱلْحَقِيقِيَّ وَحْدَكَ وَيَسُوعَ ٱلْمَسِيحَ ٱلَّذِي أَرْسَلْتَهُ.» (يوحنا 17:3)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: بماذا يرد القرآن على من قال المسيح هو الله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يعلن أن من قال إن الله هو المسيح ابن مريم قد كفر بالتوحيد، وأن المسيح نفسه دعا بني إسرائيل إلى عبادة الله ربه وربهم وحده."
+        },
+        {
+          "t": "q",
+          "x": "لَقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ هُوَ ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ ۖ وَقَالَ ٱلْمَسِيحُ يَٰبَنِىٓ إِسْرَٰٓءِيلَ ٱعْبُدُوا۟ ٱللَّهَ رَبِّى وَرَبَّكُمْ ۖ إِنَّهُۥ مَن يُشْرِكْ بِٱللَّهِ فَقَدْ حَرَّمَ ٱللَّهُ عَلَيْهِ ٱلْجَنَّةَ وَمَأْوَىٰهُ ٱلنَّارُ ۖ وَمَا لِلظَّٰلِمِينَ مِنْ أَنصَارٍۢ",
+          "ref": "المائـدة: 72"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَ ٱللَّهُ يَٰعِيسَى ٱبْنَ مَرْيَمَ ءَأَنتَ قُلْتَ لِلنَّاسِ ٱتَّخِذُونِى وَأُمِّىَ إِلَٰهَيْنِ مِن دُونِ ٱللَّهِ ۖ قَالَ سُبْحَٰنَكَ مَا يَكُونُ لِىٓ أَنْ أَقُولَ مَا لَيْسَ لِى بِحَقٍّ ۚ إِن كُنتُ قُلْتُهُۥ فَقَدْ عَلِمْتَهُۥ ۚ تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ ۚ إِنَّكَ أَنتَ عَلَّٰمُ ٱلْغُيُوبِ",
+          "ref": "المائـدة: 116"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَهُ يَسُوعُ: «إِنَّ أَوَّلَ كُلِّ ٱلْوَصَايَا هِيَ: ٱسْمَعْ يَا إِسْرَائِيلُ. ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (مرقس 12:29)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَالَ لَهَا يَسُوعُ: «لَا تَلْمِسِينِي لِأَنِّي لَمْ أَصْعَدْ بَعْدُ إِلَى أَبِي. وَلَكِنِ ٱذْهَبِي إِلَى إِخْوَتِي وَقُولِي لَهُمْ: إِنِّي أَصْعَدُ إِلَى أَبِي وَأَبِيكُمْ وَإِلَهِي وَإِلَهِكُمْ».» (يوحنا 20:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: هل قال المسيح إنه إله يعبد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لا، فهو عبد الله ورسوله، قال إنه عبد آتاه الله الكتاب وجعله نبيا، ودعا إلى عبادة الله وحده، وسيتبرأ يوم القيامة ممن عبدوه من دون الله."
+        },
+        {
+          "t": "q",
+          "x": "قَالَ إِنِّى عَبْدُ ٱللَّهِ ءَاتَىٰنِىَ ٱلْكِتَٰبَ وَجَعَلَنِى نَبِيًّۭا",
+          "ref": "مريم: 30"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَ ٱللَّهُ يَٰعِيسَى ٱبْنَ مَرْيَمَ ءَأَنتَ قُلْتَ لِلنَّاسِ ٱتَّخِذُونِى وَأُمِّىَ إِلَٰهَيْنِ مِن دُونِ ٱللَّهِ ۖ قَالَ سُبْحَٰنَكَ مَا يَكُونُ لِىٓ أَنْ أَقُولَ مَا لَيْسَ لِى بِحَقٍّ ۚ إِن كُنتُ قُلْتُهُۥ فَقَدْ عَلِمْتَهُۥ ۚ تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ ۚ إِنَّكَ أَنتَ عَلَّٰمُ ٱلْغُيُوبِ",
+          "ref": "المائـدة: 116"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا لَا أَقْدِرُ أَنْ أَفْعَلَ مِنْ نَفْسِي شَيْئًا. كَمَا أَسْمَعُ أَدِينُ، وَدَيْنُونَتِي عَادِلَةٌ، لِأَنِّي لَا أَطْلُبُ مَشِيئَتِي بَلْ مَشِيئَةَ ٱلْآبِ ٱلَّذِي أَرْسَلَنِي.» (يوحنا 5:30)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««أَيُّهَا ٱلرِّجَالُ ٱلْإِسْرَائِيلِيُّونَ ٱسْمَعُوا هَذِهِ ٱلْأَقْوَالَ: يَسُوعُ ٱلنَّاصِرِيُّ رَجُلٌ قَدْ تَبَرْهَنَ لَكُمْ مِنْ قِبَلِ ٱللهِ بِقُوَّاتٍ وَعَجَائِبَ وَآيَاتٍ صَنَعَهَا ٱللهُ بِيَدِهِ فِي وَسْطِكُمْ، كَمَا أَنْتُمْ أَيْضًا تَعْلَمُونَ.» (أعمال الرسل 2:22)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: كيف تدل حاجة المسيح على نفي ألوهيته؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: كان هو وأمه يأكلان الطعام ويحتاجان إلى الرزق والنصر، ولو كان إلها لملك لنفسه ولأمه ضرا ولا نفعا، فحاجتهما برهان عبوديتهما وفقرهما."
+        },
+        {
+          "t": "q",
+          "x": "مَّا ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ إِلَّا رَسُولٌۭ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٌۭ ۖ كَانَا يَأْكُلَانِ ٱلطَّعَامَ ۗ ٱنظُرْ كَيْفَ نُبَيِّنُ لَهُمُ ٱلْءَايَٰتِ ثُمَّ ٱنظُرْ أَنَّىٰ يُؤْفَكُونَ",
+          "ref": "المائـدة: 75"
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ هُوَ ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ ۚ قُلْ فَمَن يَمْلِكُ مِنَ ٱللَّهِ شَيْـًٔا إِنْ أَرَادَ أَن يُهْلِكَ ٱلْمَسِيحَ ٱبْنَ مَرْيَمَ وَأُمَّهُۥ وَمَن فِى ٱلْأَرْضِ جَمِيعًۭا ۗ وَلِلَّهِ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَمَا بَيْنَهُمَا ۚ يَخْلُقُ مَا يَشَآءُ ۚ وَٱللَّهُ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌۭ",
+          "ref": "المائـدة: 17"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ يَسُوعُ وَقَالَ لَهُمُ: «ٱلْحَقَّ ٱلْحَقَّ أَقُولُ لَكُمْ: لَا يَقْدِرُ ٱلِٱبْنُ أَنْ يَعْمَلَ مِنْ نَفْسِهِ شَيْئًا إِلَّا مَا يَنْظُرُ ٱلْآبَ يَعْمَلُ. لِأَنْ مَهْمَا عَمِلَ ذَاكَ فَهَذَا يَعْمَلُهُ ٱلِٱبْنُ كَذَلِكَ.» (يوحنا 5:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كَمَا أَنَّ ٱبْنَ ٱلْإِنْسَانِ لَمْ يَأْتِ لِيُخْدَمَ بَلْ لِيَخْدِمَ، وَلِيَبْذِلَ نَفْسَهُ فِدْيَةً عَنْ كَثِيرِينَ».» (متى 20:28)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما حكم من قال إن الله ثالث ثلاثة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الحكم أنه كفر بالتوحيد، لأن الله واحد لا ثاني معه، ولا يصح أن يكون طرفا في عدد، فإن لم ينته قائله عما يقول مسه عذاب أليم."
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا أَنَا ٱلرَّبُّ، وَلَيْسَ غَيْرِي مُخَلِّصٌ.» (إشعياء 43:11)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف يكرم القرآن المسيح دون تأليهه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يكرمه بأنه عبد أنعم الله عليه، واصطفاه رسولا، وأيده بالآيات، وخلقه بكلمة منه، فكرامته في العبودية المخلصة والرسالة الصادقة لا في الألوهية المزعومة."
+        },
+        {
+          "t": "q",
+          "x": "إِنْ هُوَ إِلَّا عَبْدٌ أَنْعَمْنَا عَلَيْهِ وَجَعَلْنَٰهُ مَثَلًۭا لِّبَنِىٓ إِسْرَٰٓءِيلَ",
+          "ref": "الزخرف: 59"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««أَيُّهَا ٱلرِّجَالُ ٱلْإِسْرَائِيلِيُّونَ ٱسْمَعُوا هَذِهِ ٱلْأَقْوَالَ: يَسُوعُ ٱلنَّاصِرِيُّ رَجُلٌ قَدْ تَبَرْهَنَ لَكُمْ مِنْ قِبَلِ ٱللهِ بِقُوَّاتٍ وَعَجَائِبَ وَآيَاتٍ صَنَعَهَا ٱللهُ بِيَدِهِ فِي وَسْطِكُمْ، كَمَا أَنْتُمْ أَيْضًا تَعْلَمُونَ.» (أعمال الرسل 2:22)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ لَيْسَ شَيْءٌ غَيْرَ مُمْكِنٍ لَدَى ٱللهِ».» (لوقا 1:37)."
+        },
+        {
+          "t": "h2",
+          "x": "س 7: بماذا يستدل على عبودية المسيح؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: بقوله إنه عبد الله آتاه الكتاب وجعله نبيا، وبقوله إن الله ربي وربكم فاعبدوه، وبأكله الطعام وحاجته، وكلها براهين أنه مخلوق محتاج."
+        },
+        {
+          "t": "q",
+          "x": "قَالَ إِنِّى عَبْدُ ٱللَّهِ ءَاتَىٰنِىَ ٱلْكِتَٰبَ وَجَعَلَنِى نَبِيًّۭا",
+          "ref": "مريم: 30"
+        },
+        {
+          "t": "q",
+          "x": "مَّا ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ إِلَّا رَسُولٌۭ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٌۭ ۖ كَانَا يَأْكُلَانِ ٱلطَّعَامَ ۗ ٱنظُرْ كَيْفَ نُبَيِّنُ لَهُمُ ٱلْءَايَٰتِ ثُمَّ ٱنظُرْ أَنَّىٰ يُؤْفَكُونَ",
+          "ref": "المائـدة: 75"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَالَ لَهَا يَسُوعُ: «لَا تَلْمِسِينِي لِأَنِّي لَمْ أَصْعَدْ بَعْدُ إِلَى أَبِي. وَلَكِنِ ٱذْهَبِي إِلَى إِخْوَتِي وَقُولِي لَهُمْ: إِنِّي أَصْعَدُ إِلَى أَبِي وَأَبِيكُمْ وَإِلَهِي وَإِلَهِكُمْ».» (يوحنا 20:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا لَا أَقْدِرُ أَنْ أَفْعَلَ مِنْ نَفْسِي شَيْئًا. كَمَا أَسْمَعُ أَدِينُ، وَدَيْنُونَتِي عَادِلَةٌ، لِأَنِّي لَا أَطْلُبُ مَشِيئَتِي بَلْ مَشِيئَةَ ٱلْآبِ ٱلَّذِي أَرْسَلَنِي.» (يوحنا 5:30)."
+        },
+        {
+          "t": "h2",
+          "x": "س 8: هل ألوهية المسيح تقبلها الفطرة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لا تقبلها الفطرة السليمة التي تشهد أن الخالق واحد وأن المخلوق فقير محتاج، فلا يستوي غني مطلق بفقير يأكل وينام ويحتاج إلى النصر والرزق."
+        },
+        {
+          "t": "q",
+          "x": "فَاطِرُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ جَعَلَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًۭا وَمِنَ ٱلْأَنْعَٰمِ أَزْوَٰجًۭا ۖ يَذْرَؤُكُمْ فِيهِ ۚ لَيْسَ كَمِثْلِهِۦ شَىْءٌۭ ۖ وَهُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ",
+          "ref": "الشورى: 11"
+        },
+        {
+          "t": "q",
+          "x": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+          "ref": "الإخلاص: 4"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««فَبِمَنْ تُشَبِّهُونَنِي فَأُسَاوِيَهُ؟» يَقُولُ ٱلْقُدُّوسُ.» (إشعياء 40:25)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَا يُخْدَمُ بِأَيَادِي ٱلنَّاسِ كَأَنَّهُ مُحْتَاجٌ إِلَى شَيْءٍ، إِذْ هُوَ يُعْطِي ٱلْجَمِيعَ حَيَاةً وَنَفْسًا وَكُلَّ شَيْءٍ.» (أعمال الرسل 17:25)."
+        },
+        {
+          "t": "h2",
+          "x": "س 9: ما خلاصة الموقف القرآني من المسيح؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: خلاصته أنه عبد الله ورسوله المكرم، مخلوق بكلمة منه، مؤيد بالآيات، لا إله ولا ابن لله ولا ثالث ثلاثة، وتجب عبادة الله وحده الذي أرسله."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "q",
+          "x": "مَّا ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ إِلَّا رَسُولٌۭ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٌۭ ۖ كَانَا يَأْكُلَانِ ٱلطَّعَامَ ۗ ٱنظُرْ كَيْفَ نُبَيِّنُ لَهُمُ ٱلْءَايَٰتِ ثُمَّ ٱنظُرْ أَنَّىٰ يُؤْفَكُونَ",
+          "ref": "المائـدة: 75"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا لَا أَقْدِرُ أَنْ أَفْعَلَ مِنْ نَفْسِي شَيْئًا. كَمَا أَسْمَعُ أَدِينُ، وَدَيْنُونَتِي عَادِلَةٌ، لِأَنِّي لَا أَطْلُبُ مَشِيئَتِي بَلْ مَشِيئَةَ ٱلْآبِ ٱلَّذِي أَرْسَلَنِي.» (يوحنا 5:30)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Cuál es la postura del Corán ante la divinidad del Mesías?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La niega categóricamente, afirmando que el Mesías hijo de María es mensajero creado, que Dios es Uno sin segundo, y que adorarlo a él o a su madre es asociación rechazada."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Ciertamente, Dios es el Ungido, hijo de María!”, niegan la verdad --cuando [el propio] Jesús dijo: “¡Oh hijos de Israel! ¡Adorad [sólo] a Dios, [que es] mi Sustentador y también vuestro Sustentador!” Ciertamente, a quien atribuye divinidad a otro ser junto con Dios, a ese Dios le vedará al paraíso y tendrá por morada el fuego; ¡y tales malhechores no tendrán quien les auxilie!(]",
+          "ref": "Corán 5:72"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Esta empero es la vida eterna: que te conozcan el solo Dios verdadero, y á Jesucristo, al cual has enviado.» (Juan 17:3)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Con qué responde el Corán a quien dijo el Mesías es Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Declara que quien dijo que Dios es el Mesías hijo de María negó el monoteísmo, y que el propio Mesías llamó a los hijos de Israel a adorar a Dios, su Señor y su Señor de ellos, solo."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Ciertamente, Dios es el Ungido, hijo de María!”, niegan la verdad --cuando [el propio] Jesús dijo: “¡Oh hijos de Israel! ¡Adorad [sólo] a Dios, [que es] mi Sustentador y también vuestro Sustentador!” Ciertamente, a quien atribuye divinidad a otro ser junto con Dios, a ese Dios le vedará al paraíso y tendrá por morada el fuego; ¡y tales malhechores no tendrán quien les auxilie!(]",
+          "ref": "Corán 5:72"
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que Dios dijo: “¡Oh Jesús, hijo de María! ¿Dijiste acaso a la gente: ‘Adoradme a mí y a mi madre como divinidades junto con Dios’?”[Jesús] respondió: “¡Gloria a Ti! ¿Cómo habría de decir algo que no tengo derecho [a decir]? ¡Si lo hubiera dicho, ciertamente, Tú lo habrías sabido! Tú conoces todo lo que hay en mí, mientras que yo no conozco lo que hay en Ti. En verdad, sólo Tú conoces todo lo que está fuera del alcance de la percepción del ser humano.",
+          "ref": "Corán 5:116"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús le respondió: El primer mandamiento de todos es: Oye, Israel, el Señor nuestro Dios, el Señor uno es.» (Marcos 12:29)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Dícele Jesús: No me toques: porque aun no he subido á mi Padre: mas ve á mis hermanos, y diles: Subo á mi Padre y á vuestro Padre, á mi Dios y á vuestro Dios.» (Juan 20:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Dijo el Mesías que era Dios adorado?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: No: es siervo y mensajero de Dios, dijo ser siervo a quien Dios dio la Escritura e hizo profeta, llamó a adorar solo a Dios y se desmarcará en el Juicio de quienes lo adoraron fuera de Dios."
+        },
+        {
+          "t": "q",
+          "x": "[El niño] dijo: “En verdad, soy un siervo de Dios. Él me ha entregado la revelación y ha hecho de mí un profeta,",
+          "ref": "Corán 19:30"
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que Dios dijo: “¡Oh Jesús, hijo de María! ¿Dijiste acaso a la gente: ‘Adoradme a mí y a mi madre como divinidades junto con Dios’?”[Jesús] respondió: “¡Gloria a Ti! ¿Cómo habría de decir algo que no tengo derecho [a decir]? ¡Si lo hubiera dicho, ciertamente, Tú lo habrías sabido! Tú conoces todo lo que hay en mí, mientras que yo no conozco lo que hay en Ti. En verdad, sólo Tú conoces todo lo que está fuera del alcance de la percepción del ser humano.",
+          "ref": "Corán 5:116"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No puedo yo de mí mismo hacer nada: como oigo, juzgo: y mi juicio es justo; porque no busco mi voluntad, mas la voluntad del que me envió, del Padre.» (Juan 5:30)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Varones Israelitas, oid estas palabras: Jesús Nazareno, varón aprobado de Dios entre vosotros en maravillas y prodigios y señales, que Dios hizo por él en medio de vosotros, como también vosotros sabéis;» (Hechos 2:22)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cómo prueba la necesidad del Mesías negar su divinidad?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Él y su madre comían y necesitaban sustento y auxilio; si fuera Dios dispondría para sí y su madre daño o beneficio, de modo que su necesidad es prueba de su servidumbre y pobreza."
+        },
+        {
+          "t": "q",
+          "x": "El Ungido, hijo de María, fue sólo un enviado; todos los [otros] enviados anteriores a él habían fallecido; su madre nunca se desvió de la verdad; y ambos tomaban alimentos [como los demás mortales]. ¡Ved cuan claros les hacemos estos mensajes: y ved luego la deformación de sus mentes!",
+          "ref": "Corán 5:75"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “Ciertamente, Dios es el Ungido, hijo de María,” niegan la verdad. Di: “¿Y quien podría haber impedido a Dios que, de haberlo querido, hubiera destruido al Ungido, hijo de María, a su madre, y a todos cuantos hay en la tierra? Pues, de Dios es el dominio sobre los cielos y la tierra y lo que hay entre ambos; crea lo que Él quiere: ¡y Dios tiene el poder para disponer cualquier cosa”",
+          "ref": "Corán 5:17"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Respondió entonces Jesús, y díjoles: De cierto, de cierto os digo: No puede el Hijo hacer nada de sí mismo, sino lo que viere hacer al Padre: porque todo lo que él hace, esto también hace el Hijo juntamente.» (Juan 5:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Como el Hijo del hombre no vino para ser servido, sino para servir, y para dar su vida en rescate por muchos.» (Mateo 20:28)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Qué juicio merece decir Dios es tercero de tres?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El juicio es negación del monoteísmo, porque Dios es Uno sin segundo con Él y no cabe ser parte de un número; si quien lo dice no deja su dicho, le alcanzará castigo doloroso."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Yo, yo Jehová; y fuera de mí no hay quien salve.» (Isaías 43:11)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo honra el Corán al Mesías sin divinizarle?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Le honra como siervo favorecido por Dios, elegido mensajero, fortalecido con signos y creado por una palabra suya; su dignidad está en la servidumbre sincera y la misión veraz, no en una supuesta divinidad."
+        },
+        {
+          "t": "q",
+          "x": "[En cuanto a Jesús,] él fue sólo [un ser humano --] un siervo [Nuestro] a quien agraciamos [con la Profecía], y a quien pusimos como ejemplo a los hijos de Israel.",
+          "ref": "Corán 43:59"
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Varones Israelitas, oid estas palabras: Jesús Nazareno, varón aprobado de Dios entre vosotros en maravillas y prodigios y señales, que Dios hizo por él en medio de vosotros, como también vosotros sabéis;» (Hechos 2:22)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque ninguna cosa es imposible para Dios.» (Lucas 1:37)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 7: ¿Con qué se arguye la servidumbre del Mesías?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Con su dicho de que es siervo de Dios que le dio la Escritura y le hizo profeta, con su dicho de que Dios es mi Señor y vuestro Señor, adoradle, y con su comer alimento y necesitar, todo prueba de criatura necesitada."
+        },
+        {
+          "t": "q",
+          "x": "[El niño] dijo: “En verdad, soy un siervo de Dios. Él me ha entregado la revelación y ha hecho de mí un profeta,",
+          "ref": "Corán 19:30"
+        },
+        {
+          "t": "q",
+          "x": "El Ungido, hijo de María, fue sólo un enviado; todos los [otros] enviados anteriores a él habían fallecido; su madre nunca se desvió de la verdad; y ambos tomaban alimentos [como los demás mortales]. ¡Ved cuan claros les hacemos estos mensajes: y ved luego la deformación de sus mentes!",
+          "ref": "Corán 5:75"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Dícele Jesús: No me toques: porque aun no he subido á mi Padre: mas ve á mis hermanos, y diles: Subo á mi Padre y á vuestro Padre, á mi Dios y á vuestro Dios.» (Juan 20:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No puedo yo de mí mismo hacer nada: como oigo, juzgo: y mi juicio es justo; porque no busco mi voluntad, mas la voluntad del que me envió, del Padre.» (Juan 5:30)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 8: ¿Acepta la naturaleza innata la divinidad del Mesías?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: No la acepta la naturaleza innata sana, que atestigua que el Creador es Uno y la criatura pobre y necesitada; no se iguala el Autosuficiente absoluto con un pobre que come, duerme y necesita auxilio y sustento."
+        },
+        {
+          "t": "q",
+          "x": "El Originador de los cielos y la tierra. Os ha dado cónyuges de entre vosotros mismos --igual que [ha dispuesto que] en el ganado [haya] parejas—para así multiplicaros: [pero] nada hay que se asemeje a Él, y sólo Él todo lo oye, todo lo ve.",
+          "ref": "Corán 42:11"
+        },
+        {
+          "t": "q",
+          "x": "“y nada hay que pueda ser comparado con Él.”",
+          "ref": "Corán 112:4"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿A qué pues me haréis semejante, ó seré asimilado? dice el Santo.» (Isaías 40:25)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Ni es honrado con manos de hombres, necesitado de algo; pues él da á todos vida, y respiración, y todas las cosas;» (Hechos 17:25)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 9: ¿Cuál es la conclusión coránica sobre el Mesías?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Su conclusión es que él es siervo y mensajero honrado de Dios, creado por una palabra suya y fortalecido con signos, no Dios, ni hijo de Dios, ni tercero de tres; debe adorarse solo a Dios que lo envió."
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "q",
+          "x": "El Ungido, hijo de María, fue sólo un enviado; todos los [otros] enviados anteriores a él habían fallecido; su madre nunca se desvió de la verdad; y ambos tomaban alimentos [como los demás mortales]. ¡Ved cuan claros les hacemos estos mensajes: y ved luego la deformación de sus mentes!",
+          "ref": "Corán 5:75"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No puedo yo de mí mismo hacer nada: como oigo, juzgo: y mi juicio es justo; porque no busco mi voluntad, mas la voluntad del que me envió, del Padre.» (Juan 5:30)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "موقف القرآن من ألوهية المسيح نفي كامل، فالمسيح ابن مريم عبد مخلوق ورسول مكرم لم يقل إنه إله ولم يأمر بعبادته. وكل ما فيه من آية هو خلق بكلمة من الله بإذنه. فمن قال إنه هو الله أو ثالث ثلاثة فقد خالف شهادة الله لنفسه ودعوة المسيح نفسه إلى عبادة الله ربه ورب العالمين وحده."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La postura del Corán ante la divinidad del Mesías es negación completa: el Mesías hijo de María es siervo creado y mensajero honrado que no dijo ser Dios ni ordenó adorarlo. Todo signo en él es creación por una palabra de Dios con Su permiso. Quien dice que él es Dios o tercero de tres ha contradicho el testimonio de Dios sobre Sí mismo y la llamada del propio Mesías a adorar a Dios, su Señor y Señor de los mundos, solo."
+        }
+      ]
+    }
+  }
+}

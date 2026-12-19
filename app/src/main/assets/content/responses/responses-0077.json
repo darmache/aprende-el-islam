@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 1,
+  "id": "responses-0077",
+  "windowId": "responses",
+  "number": 77,
+  "status": "published",
+  "titles": {
+    "ar": "بر غير المقاتلين من أهل الكتاب",
+    "es": "El buen trato a quienes no combaten de la gente del Libro"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يؤكد هذا الدرس أن القرآن يفرق بين المقاتل المعتدي والمسالم غير المقاتل، فيأمر ببر الثاني والإقساط إليه وحسن جواره، وينهى عن ظلمه. ويشمل غير المقاتلين الضعفاء والعجزة ومن ألقى السلم واعتزل الحرب، فالخلاف العقدي لا يبيح الاعتداء، بل يقترن بالعدل الكامل والكرامة الإنسانية والوفاء بالحقوق في المال والعهد والجوار."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección subraya que el Corán distingue entre combatiente agresor y pacífico no combatiente, y ordena al segundo benevolencia, equidad y buena vecindad, prohibiendo oprimirlo. Están entre ellos débiles, incapaces, quien ofrece la paz y quien abandona la guerra: la diferencia religiosa no permite agresión, sino plena justicia, dignidad y derechos en bienes, pactos y vecindad."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: من الذي يحبه الله في بر غير المقاتلين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يحب أن يبر المؤمنون ويُقسطوا إلى من لم يقاتلهم في الدين ولم يخرجهم من ديارهم، فالله لا ينهى عن هذا البر، وإنما ينهى عمن حارب وصدّ وأخرج الناس ظلماً."
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ قَٰتَلُوكُمْ فِى ٱلدِّينِ وَأَخْرَجُوكُم مِّن دِيَٰرِكُمْ وَظَٰهَرُوا۟ عَلَىٰٓ إِخْرَاجِكُمْ أَن تَوَلَّوْهُمْ ۚ وَمَن يَتَوَلَّهُمْ فَأُو۟لَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ",
+          "ref": "الممتحنة: 9"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذَا صَادَفْتَ ثَوْرَ عَدُوِّكَ أَوْ حِمَارَهُ شَارِدًا، تَرُدُّهُ إِلَيْهِ.» (خروج 23:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: كيف يعامل المستضعف الذي لا يستطيع حيلة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يُعفى المستضعف من الرجال والنساء والولدان الذي لا يستطيع حيلة ولا يهتدي سبيلاً، فلا يكلف إلا وسعه، ويعامل بالرحمة والعذر، مما يدل على مراعاة العجز وعدم تكليف الناس فوق طاقتهم."
+        },
+        {
+          "t": "q",
+          "x": "إِلَّا ٱلْمُسْتَضْعَفِينَ مِنَ ٱلرِّجَالِ وَٱلنِّسَآءِ وَٱلْوِلْدَٰنِ لَا يَسْتَطِيعُونَ حِيلَةًۭ وَلَا يَهْتَدُونَ سَبِيلًۭا",
+          "ref": "النساء: 98"
+        },
+        {
+          "t": "q",
+          "x": "فَأُو۟لَٰٓئِكَ عَسَى ٱللَّهُ أَن يَعْفُوَ عَنْهُمْ ۚ وَكَانَ ٱللَّهُ عَفُوًّا غَفُورًۭا",
+          "ref": "النساء: 99"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ أَحِبُّوا أَعْدَاءَكُمْ، وَأَحْسِنُوا وَأَقْرِضُوا وَأَنْتُمْ لَا تَرْجُونَ شَيْئًا، فَيَكُونَ أَجْرُكُمْ عَظِيمًا وَتَكُونُوا بَنِي ٱلْعَلِيِّ، فَإِنَّهُ مُنْعِمٌ عَلَى غَيْرِ ٱلشَّاكِرِينَ وَٱلْأَشْرَارِ.» (لوقا 6:35)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما حق من ألقى السلم واعتزل القتال؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: حقه أن يترك ولا يقاتل، فقد أمر القرآن أن يعتزل المؤمنون من لم يقاتلهم وألقى إليهم السلم، فلا حجة لغزو من سكن وطلب الأمان وترك الاعتداء."
+        },
+        {
+          "t": "q",
+          "x": "إِلَّا ٱلَّذِينَ يَصِلُونَ إِلَىٰ قَوْمٍۭ بَيْنَكُمْ وَبَيْنَهُم مِّيثَٰقٌ أَوْ جَآءُوكُمْ حَصِرَتْ صُدُورُهُمْ أَن يُقَٰتِلُوكُمْ أَوْ يُقَٰتِلُوا۟ قَوْمَهُمْ ۚ وَلَوْ شَآءَ ٱللَّهُ لَسَلَّطَهُمْ عَلَيْكُمْ فَلَقَٰتَلُوكُمْ ۚ فَإِنِ ٱعْتَزَلُوكُمْ فَلَمْ يُقَٰتِلُوكُمْ وَأَلْقَوْا۟ إِلَيْكُمُ ٱلسَّلَمَ فَمَا جَعَلَ ٱللَّهُ لَكُمْ عَلَيْهِمْ سَبِيلًۭا",
+          "ref": "النساء: 90"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَإِن جَنَحُوا۟ لِلسَّلْمِ فَٱجْنَحْ لَهَا وَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+          "ref": "الأنفال: 61"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««حِينَ تَقْرُبُ مِنْ مَدِينَةٍ لِكَيْ تُحَارِبَهَا ٱسْتَدْعِهَا إِلَى ٱلصُّلْحِ،» (تثنية 20:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما حق الجار من أهل الكتاب؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: له حق الجوار الكامل من الإحسان وترك الأذى ومساعدته عند الحاجة، فقد أوصى الله بالإحسان إلى الجار ذي القربى والجار الجنب، والجار المخالف له نصيب وافر من هذا الحق."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَٱعْبُدُوا۟ ٱللَّهَ وَلَا تُشْرِكُوا۟ بِهِۦ شَيْـًۭٔا ۖ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًۭا وَبِذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَٱلْجَارِ ذِى ٱلْقُرْبَىٰ وَٱلْجَارِ ٱلْجُنُبِ وَٱلصَّاحِبِ بِٱلْجَنۢبِ وَٱبْنِ ٱلسَّبِيلِ وَمَا مَلَكَتْ أَيْمَٰنُكُمْ ۗ إِنَّ ٱللَّهَ لَا يُحِبُّ مَن كَانَ مُخْتَالًۭا فَخُورًا",
+          "ref": "النساء: 36"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ أَخَذْنَا مِيثَٰقَ بَنِىٓ إِسْرَٰٓءِيلَ لَا تَعْبُدُونَ إِلَّا ٱللَّهَ وَبِٱلْوَٰلِدَيْنِ إِحْسَانًۭا وَذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَقُولُوا۟ لِلنَّاسِ حُسْنًۭا وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ ثُمَّ تَوَلَّيْتُمْ إِلَّا قَلِيلًۭا مِّنكُمْ وَأَنتُم مُّعْرِضُونَ",
+          "ref": "البقرة: 83"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَنْتَقِمْ وَلَا تَحْقِدْ عَلَى أَبْنَاءِ شَعْبِكَ، بَلْ تُحِبُّ قَرِيبَكَ كَنَفْسِكَ. أَنَا ٱلرَّبُّ.» (لاويين 19:18)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَكُلُّ مَا تُرِيدُونَ أَنْ يَفْعَلَ ٱلنَّاسُ بِكُمُ ٱفْعَلُوا هَكَذَا أَنْتُمْ أَيْضًا بِهِمْ، لِأَنَّ هَذَا هُوَ ٱلنَّامُوسُ وَٱلْأَنْبِيَاءُ.» (متى 7:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: كيف يبر المسلم أهل الكتاب المسالمين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يبرهم بالعدل وحفظ العهد وحسن المخالطة في الطعام والمعاملة، ولا يظلمهم في مال ولا يمتنع عن خيرهم، اقتداء بأمر الله في بر من لم يقاتل وعدم التودد إلى من تولى العدوان ضد المؤمنين."
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "q",
+          "x": "ٱلْيَوْمَ أُحِلَّ لَكُمُ ٱلطَّيِّبَٰتُ ۖ وَطَعَامُ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ حِلٌّۭ لَّكُمْ وَطَعَامُكُمْ حِلٌّۭ لَّهُمْ ۖ وَٱلْمُحْصَنَٰتُ مِنَ ٱلْمُؤْمِنَٰتِ وَٱلْمُحْصَنَٰتُ مِنَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ مِن قَبْلِكُمْ إِذَآ ءَاتَيْتُمُوهُنَّ أُجُورَهُنَّ مُحْصِنِينَ غَيْرَ مُسَٰفِحِينَ وَلَا مُتَّخِذِىٓ أَخْدَانٍۢ ۗ وَمَن يَكْفُرْ بِٱلْإِيمَٰنِ فَقَدْ حَبِطَ عَمَلُهُۥ وَهُوَ فِى ٱلْءَاخِرَةِ مِنَ ٱلْخَٰسِرِينَ",
+          "ref": "المائـدة: 5"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ جَاعَ عَدُوُّكَ فَأَطْعِمْهُ خُبْزًا، وَإِنْ عَطِشَ فَٱسْقِهِ مَاءً،» (الأمثال 25:21)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذَا رَأَيْتَ حِمَارَ مُبْغِضِكَ وَاقِعًا تَحْتَ حِمْلِهِ وَعَدَلْتَ عَنْ حَلِّهِ، فَلَا بُدَّ أَنْ تَحُلَّ مَعَهُ.» (خروج 23:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف تحرم الشريعة الاعتداء على الأبرياء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: تحرمه بمنع العدوان وبحرمة النفس، فمن قتل نفسا بغير حق فكأنما قتل الناس جميعا، والقتال مقيد بعدم الاعتداء، فلا يجوز تحويل الحرب إلى انتقام من الأبرياء والضعفاء."
+        },
+        {
+          "t": "q",
+          "x": "وَقَٰتِلُوا۟ فِى سَبِيلِ ٱللَّهِ ٱلَّذِينَ يُقَٰتِلُونَكُمْ وَلَا تَعْتَدُوٓا۟ ۚ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْمُعْتَدِينَ",
+          "ref": "البقرة: 190"
+        },
+        {
+          "t": "q",
+          "x": "مِنْ أَجْلِ ذَٰلِكَ كَتَبْنَا عَلَىٰ بَنِىٓ إِسْرَٰٓءِيلَ أَنَّهُۥ مَن قَتَلَ نَفْسًۢا بِغَيْرِ نَفْسٍ أَوْ فَسَادٍۢ فِى ٱلْأَرْضِ فَكَأَنَّمَا قَتَلَ ٱلنَّاسَ جَمِيعًۭا وَمَنْ أَحْيَاهَا فَكَأَنَّمَآ أَحْيَا ٱلنَّاسَ جَمِيعًۭا ۚ وَلَقَدْ جَآءَتْهُمْ رُسُلُنَا بِٱلْبَيِّنَٰتِ ثُمَّ إِنَّ كَثِيرًۭا مِّنْهُم بَعْدَ ذَٰلِكَ فِى ٱلْأَرْضِ لَمُسْرِفُونَ",
+          "ref": "المائـدة: 32"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «رُدَّ سَيْفَكَ إِلَى مَكَانِهِ. لِأَنَّ كُلَّ ٱلَّذِينَ يَأْخُذُونَ ٱلسَّيْفَ بِٱلسَّيْفِ يَهْلِكُونَ!» (متى 26:52)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَجَابَ يَسُوعُ: «مَمْلَكَتِي لَيْسَتْ مِنْ هَذَا ٱلْعَالَمِ. لَوْ كَانَتْ مَمْلَكَتِي مِنْ هَذَا ٱلْعَالَمِ، لَكَانَ خُدَّامِي يُجَاهِدُونَ لِكَيْ لَا أُسَلَّمَ إِلَى ٱلْيَهُودِ. وَلَكِنِ ٱلْآنَ لَيْسَتْ مَمْلَكَتِي مِنْ هُنَا».» (يوحنا 18:36)."
+        },
+        {
+          "t": "h2",
+          "x": "س 7: ما حدود الإحسان بعد وقوع الخلاف؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: حدودها العدل وعدم الاعتداء، فيعفو المؤمن ويدفع بالتي هي أحسن، فإن عوقب فبقدر ما اعتدي عليه بلا زيادة، والصبر الجميل أفضل عند الله وأبقى أثراً."
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَسْتَوِى ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُ ۚ ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ فَإِذَا ٱلَّذِى بَيْنَكَ وَبَيْنَهُۥ عَدَٰوَةٌۭ كَأَنَّهُۥ وَلِىٌّ حَمِيمٌۭ",
+          "ref": "فصلت: 34"
+        },
+        {
+          "t": "q",
+          "x": "وَإِنْ عَاقَبْتُمْ فَعَاقِبُوا۟ بِمِثْلِ مَا عُوقِبْتُم بِهِۦ ۖ وَلَئِن صَبَرْتُمْ لَهُوَ خَيْرٌۭ لِّلصَّٰبِرِينَ",
+          "ref": "النحل: 126"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: لَا تُقَاوِمُوا ٱلشَّرَّ، بَلْ مَنْ لَطَمَكَ عَلَى خَدِّكَ ٱلْأَيْمَنِ فَحَوِّلْ لَهُ ٱلْآخَرَ أَيْضًا.» (متى 5:39)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««وَلَا تَدِينُوا فَلَا تُدَانُوا. لَا تَقْضُوا عَلَى أَحَدٍ فَلَا يُقْضَى عَلَيْكُمْ. اِغْفِرُوا يُغْفَرْ لَكُمْ.» (لوقا 6:37)."
+        },
+        {
+          "t": "h2",
+          "x": "س 8: ما أثر البر في قلوب المخالفين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: البر قد يحول العداوة إلى مودة، فقد جعل الله للذين لم يقاتلوا عسى أن يجعل بيننا وبينهم مودة، فيذوب الجفاء وتتفتح النفوس للحوار والإنصاف والسلام."
+        },
+        {
+          "t": "q",
+          "x": "۞ عَسَى ٱللَّهُ أَن يَجْعَلَ بَيْنَكُمْ وَبَيْنَ ٱلَّذِينَ عَادَيْتُم مِّنْهُم مَّوَدَّةًۭ ۚ وَٱللَّهُ قَدِيرٌۭ ۚ وَٱللَّهُ غَفُورٌۭ رَّحِيمٌۭ",
+          "ref": "الممتحنة: 7"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَسْتَوِى ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُ ۚ ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ فَإِذَا ٱلَّذِى بَيْنَكَ وَبَيْنَهُۥ عَدَٰوَةٌۭ كَأَنَّهُۥ وَلِىٌّ حَمِيمٌۭ",
+          "ref": "فصلت: 34"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ أَحِبُّوا أَعْدَاءَكُمْ، وَأَحْسِنُوا وَأَقْرِضُوا وَأَنْتُمْ لَا تَرْجُونَ شَيْئًا، فَيَكُونَ أَجْرُكُمْ عَظِيمًا وَتَكُونُوا بَنِي ٱلْعَلِيِّ، فَإِنَّهُ مُنْعِمٌ عَلَى غَيْرِ ٱلشَّاكِرِينَ وَٱلْأَشْرَارِ.» (لوقا 6:35)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا ثَمَرُ ٱلرُّوحِ فَهُوَ: مَحَبَّةٌ، فَرَحٌ، سَلَامٌ، طُولُ أَنَاةٍ، لُطْفٌ، صَلَاحٌ، إِيمَانٌ،» (غلاطية 5:22)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Hacia quién ordena Dios la benevolencia con los no combatientes?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Dios quiere que los creyentes sean benevolentes y equitativos con quien no los combatió por la religión ni los expulsó de sus hogares; no prohíbe ese trato, sino a quien combatió, impidió y expulsó injustamente."
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "q",
+          "x": "Dios sólo os prohibe que toméis por amigos a aquellos que os combaten por causa de [vuestra] religión, y que os expulsan de vuestros hogares, o que ayudan [a otros] a expulsaros: ¡y quienes [de vosotros] los tomen por amigos –esos, precisamente, son los verdaderos malhechores!",
+          "ref": "Corán 60:9"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si encontrares el buey de tu enemigo ó su asno extraviado, vuelve á llevárselo.» (Éxodo 23:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cómo se trata al débil que no puede hacer nada?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Se excusa al débil entre hombres, mujeres y niños que no puede hacer nada ni encontrar salida, y no se le exige más de su capacidad; se le trata con misericordia y disculpa, lo que muestra respeto por la incapacidad de las personas."
+        },
+        {
+          "t": "q",
+          "x": "A excepción de aquellos realmente incapacitados --hombres, mujeres o niños-- que carezcan de fuerzas y a quienes no se ha mostrado el camino recto:",
+          "ref": "Corán 4:98"
+        },
+        {
+          "t": "q",
+          "x": "a estos, Dios puede que les perdone --pues, ciertamente, Dios es perdonador, indulgente.",
+          "ref": "Corán 4:99"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Amad, pues, á vuestros enemigos, y haced bien, y prestad, no esperando de ello nada; y será vuestro galardón grande, y seréis hijos del Altísimo: porque él es benigno para con los ingratos y malos.» (Lucas 6:35)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cuál es el derecho de quien ofrece la paz y abandona el combate?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Su derecho es ser dejado en paz y no combatido, pues el Corán ordenó apartarse de quien no combate y ofrece la paz; no hay pretexto para atacar a quien vive tranquilo, busca seguridad y abandona la agresión."
+        },
+        {
+          "t": "q",
+          "x": "salvo a quienes [de ellos] sean aliados de gentes a las que os una un pacto, o que vengan a vosotros porque sus corazones rechazan [la idea de] combatir contra vosotros o contra su propia gente --aunque si Dios hubiera querido hacerles más fuertes que vosotros, ciertamente os habrían combatido. Así pues, si os dejan tranquilos y no os combaten, y os ofrecen la paz, Dios no os permite que les hagáis daño.",
+          "ref": "Corán 4:90"
+        },
+        {
+          "t": "q",
+          "x": "Pero si se inclinan a la paz, inclínate tú también, y confía en Dios: ¡en verdad, sólo Él todo lo oye, todo lo sabe!",
+          "ref": "Corán 8:61"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Cuando te acercares á una ciudad para combatirla, le intimarás la paz.» (Deuteronomio 20:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cuál es el derecho del vecino de la gente del Libro?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Tiene pleno derecho de vecindad: benevolencia, no causarle daño y ayudarle en la necesidad, porque Dios recomendó hacer el bien al vecino pariente y al vecino extraño; el vecino que discrepa tiene parte abundante en ese derecho."
+        },
+        {
+          "t": "q",
+          "x": "Y ADORAD [sólo] a Dios y no atribuyáis divinidad, en modo alguno, a nada junto con Él.Y haced el bien a vuestros padres, a los parientes, a los huérfanos, a los pobres, al vecino que es de vuestra gente y al vecino que es un extraño, al compañero que tenéis al lado, al viajero y a aquellos que vuestras diestras poseen.En verdad, Dios no ama a quienes, llenos de engreimiento, actúan de forma jactanciosa;",
+          "ref": "Corán 4:36"
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que aceptamos este solemne compromiso de [vosotros,] los hijos de Israel: “No adoraréis sino a Dios; haréis el bien a vuestros padres y parientes, a los huérfanos y a los pobres; hablaréis a la gente de buena manera; seréis constantes en la oración; y gastaréis en limosnas.” Y sin embargo, a excepción de unos pocos, os apartasteis: pues sois gente obstinada.",
+          "ref": "Corán 2:83"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No te vengarás, ni guardarás rencor á los hijos de tu pueblo: mas amarás á tu prójimo como á ti mismo: Yo Jehová.» (Levítico 19:18)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.» (Mateo 7:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cómo trata el musulmán a la gente del Libro pacífica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Los trata con justicia, guardando el pacto y la buena convivencia en la comida y el trato, sin oprimirlos en sus bienes ni negarles el bien, siguiendo la orden de benevolencia hacia quien no combatió y de no aliarse con el agresor."
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "q",
+          "x": "Hoy os han sido hecho lícitas todas las cosas buenas de la vida. Y os es lícita la comida de quienes recibieron la revelación con anterioridad y vuestra comida es lícita para ellos. Y [os están permitidas] las mujeres creyentes [en esta escritura divina], y las mujeres de entre quienes recibieron la revelación antes que vosotros --si les dais sus dotes, tomándolas en matrimonio, no en fornicación ni como amantes secretas.Pero aquel que rechace la creencia [en Dios] --todas sus obras serán en vano: pues en la Otra Vida será de los perdedores.",
+          "ref": "Corán 5:5"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si el que te aborrece tuviere hambre, dale de comer pan; y si tuviere sed, dale de beber agua:» (Proverbios 25:21)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si vieres el asno del que te aborrece caído debajo de su carga, ¿le dejarás entonces desamparado? Sin falta ayudarás con él á levantarlo.» (Éxodo 23:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo prohíbe la ley divina agredir a los inocentes?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Lo prohíbe impidiendo la transgresión y declarando sagrada la vida, pues quien mata a una persona sin derecho es como si matara a toda la gente; el combate está limitado sin transgredir y no puede convertirse en venganza contra inocentes y débiles."
+        },
+        {
+          "t": "q",
+          "x": "Y COMBATID por la causa de Dios a aquellos que os combatan, pero no cometáis agresión --pues, ciertamente, Dios no ama a los agresores.",
+          "ref": "Corán 2:190"
+        },
+        {
+          "t": "q",
+          "x": "Por esta razón, decretamos para los hijos de Israel que quien matara a un ser humano-- no siendo [como castigo] por asesinato o por sembrar la corrupción en la tierra-- sería como si hubiera matado a toda la humanidad; y, quien salvara una vida, sería como si hubiera salvado las vidas de toda la humanidad.Y, ciertamente, vinieron a ellos Nuestros enviados con todas las pruebas de la verdad: pero, a pesar de esto, muchos de ellos siguen cometiendo todo tipo de excesos en la tierra.",
+          "ref": "Corán 5:32"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vuelve tu espada á su lugar; porque todos los que tomaren espada, á espada perecerán.» (Mateo 26:52)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Respondió Jesús: Mi reino no es de este mundo: si de este mundo fuera mi reino, mis servidores pelearían para que yo no fuera entregado á los Judíos: ahora, pues, mi reino no es de aquí.» (Juan 18:36)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 7: ¿Cuáles son los límites de la benevolencia tras la discrepancia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Sus límites son la justicia y no transgredir: el creyente perdona y repele con lo mejor, y si es castigado, en medida igual a la ofensa sin exceso; la hermosa paciencia es mejor ante Dios y de efecto más duradero."
+        },
+        {
+          "t": "q",
+          "x": "Pero [como] el bien y el mal no pueden equipararse, repele [el mal] con algo que sea mejor --¡y, he ahí, que aquel entre el cual y tú existía enemistad [se volverá entonces] como si [siempre] hubiera estado cercano [a ti], un verdadero amigo!",
+          "ref": "Corán 41:34"
+        },
+        {
+          "t": "q",
+          "x": "Por tanto, si tenéis que responder a un ataque [en el curso de una discusión], responded sólo en la medida del ataque lanzado contra vosotros; pero si lo sobrelleváis con paciencia es en verdad mejor para [vosotros, pues Dios está con]",
+          "ref": "Corán 16:126"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: No resistáis al mal; antes á cualquiera que te hiriere en tu mejilla diestra, vuélvele también la otra;» (Mateo 5:39)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No juzguéis, y no seréis juzgados: no condenéis, y no seréis condenados: perdonad, y seréis perdonados.» (Lucas 6:37)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 8: ¿Qué efecto tiene la benevolencia en los corazones adversos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La benevolencia puede convertir la enemistad en afecto, pues Dios deja esperar que ponga entre nosotros y quienes no combatieron afecto; así se disuelve la hostilidad y las almas se abren al diálogo, la equidad y la paz."
+        },
+        {
+          "t": "q",
+          "x": "[Pero] puede ser que Dios haga surgir afecto [mutuo] entre vosotros [Oh creyentes] y algunos de los que [ahora] tenéis por enemigos: pues Dios es infinito en Su poder –y Dios es indulgente, dispensador de gracia.",
+          "ref": "Corán 60:7"
+        },
+        {
+          "t": "q",
+          "x": "Pero [como] el bien y el mal no pueden equipararse, repele [el mal] con algo que sea mejor --¡y, he ahí, que aquel entre el cual y tú existía enemistad [se volverá entonces] como si [siempre] hubiera estado cercano [a ti], un verdadero amigo!",
+          "ref": "Corán 41:34"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Amad, pues, á vuestros enemigos, y haced bien, y prestad, no esperando de ello nada; y será vuestro galardón grande, y seréis hijos del Altísimo: porque él es benigno para con los ingratos y malos.» (Lucas 6:35)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas el fruto del Espíritu es: caridad, gozo, paz, tolerancia, benignidad, bondad, fe,» (Gálatas 5:22)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يأمر القرآن ببر غير المقاتلين من أهل الكتاب والإقساط إليهم وحسن جوارهم، ويعفو عن المستضعف الذي لا يستطيع حيلة، ويترك من ألقى السلم. فالخلاف لا يبيح الاعتداء على الأبرياء، بل يوجب العدل والرحمة وحرمة النفس، وقد يثمر البر مودة بعد العداوة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán ordena benevolencia a no combatientes de la gente del Libro, equidad y buena vecindad, y excusa al débil incapaz y deja a quien ofrece la paz. La discrepancia no permite agredir inocentes, sino justicia, misericordia e inviolabilidad de la vida, y la benevolencia puede dar afecto tras la enemistad."
+        }
+      ]
+    }
+  }
+}

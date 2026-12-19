@@ -1,0 +1,513 @@
+{
+  "schemaVersion": 1,
+  "id": "responses-0086",
+  "windowId": "responses",
+  "number": 86,
+  "status": "published",
+  "titles": {
+    "ar": "زكريا ويحيى في القرآن",
+    "es": "Zacarías y Juan en el Corán"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يذكر القرآن زكريا وابنه يحيى في سياق الرحمة الإلهية والعطاء بعد اليأس: دعا زكريا ربه سرًّا أن يهبه ذرية طيبة، رغم كبر سنه وعقر زوجته، فبشّره الله بيحيى، وأعطاه آية الصمت ثلاث ليال، وأمره بالذكر والتسبيح. ويصف القرآن يحيى بالصدق والبر والتقوى والحياء، وأنه كان سيدًا وحصورًا ونبيًّا من الصالحين، يجمع بين العبادة والخلق الصالح وخدمة الناس."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán menciona a Zacarías y a su hijo Juan en el marco de la misericordia divina y del don tras la desesperanza: Zacarías rogó en secreto a su Señor por una descendencia buena, pese a su vejez y a la esterilidad de su esposa; Dios le anunció a Juan, le dio como signo el silencio de tres noches y le mandó recordar y glorificar. El Corán describe a Juan como veraz, piadoso, temeroso de Dios y casto, guía, continente y profeta de los justos, que une adoración, buen carácter y servicio a la gente."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: كيف ذكر القرآن زكريا ويحيى؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ذكر زكريا نبيًّا دعا ربه، وذكر يحيى ابنه بأنه نبيّ من الصالحين، وأمره الكتاب بقوة، وآتاه الحكم صبيًّا، وحنانًا من لدنه وزكاة، وكان تقيًّا وبارًّا بوالديه، وجعله القرآن آية في العطاء بعد العقر والكبر."
+        },
+        {
+          "t": "q",
+          "x": "فَنَادَتْهُ ٱلْمَلَٰٓئِكَةُ وَهُوَ قَآئِمٌۭ يُصَلِّى فِى ٱلْمِحْرَابِ أَنَّ ٱللَّهَ يُبَشِّرُكَ بِيَحْيَىٰ مُصَدِّقًۢا بِكَلِمَةٍۢ مِّنَ ٱللَّهِ وَسَيِّدًۭا وَحَصُورًۭا وَنَبِيًّۭا مِّنَ ٱلصَّٰلِحِينَ",
+          "ref": "ال عمران: 39"
+        },
+        {
+          "t": "q",
+          "x": "يَٰيَحْيَىٰ خُذِ ٱلْكِتَٰبَ بِقُوَّةٍۢ ۖ وَءَاتَيْنَٰهُ ٱلْحُكْمَ صَبِيًّۭا",
+          "ref": "مريم: 12"
+        },
+        {
+          "t": "q",
+          "x": "وَحَنَانًۭا مِّن لَّدُنَّا وَزَكَوٰةًۭ ۖ وَكَانَ تَقِيًّۭا",
+          "ref": "مريم: 13"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ لَيْسَ شَيْءٌ غَيْرَ مُمْكِنٍ لَدَى ٱللهِ».» (لوقا 1:37)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَدَيْتَ شَعْبَكَ كَٱلْغَنَمِ بِيَدِ مُوسَى وَهارُونَ.» (المزامير 77:20)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: كيف دعا زكريا ربه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نادى ربه نداءً خفيًّا: رب إني وهن العظم مني واشتعل الرأس شيبًا، ولم أكن بدعائك رب شقيًّا، وخاف الموالي من بعده فطلب وليًّا يرث نبوة أهله وصلاحهم، ولم يطلب ملكًا ولا مالًا."
+        },
+        {
+          "t": "q",
+          "x": "إِذْ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيًّۭا",
+          "ref": "مريم: 3"
+        },
+        {
+          "t": "q",
+          "x": "قَالَ رَبِّ إِنِّى وَهَنَ ٱلْعَظْمُ مِنِّى وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًۭا وَلَمْ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيًّۭا",
+          "ref": "مريم: 4"
+        },
+        {
+          "t": "q",
+          "x": "وَإِنِّى خِفْتُ ٱلْمَوَٰلِىَ مِن وَرَآءِى وَكَانَتِ ٱمْرَأَتِى عَاقِرًۭا فَهَبْ لِى مِن لَّدُنكَ وَلِيًّۭا",
+          "ref": "مريم: 5"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ لَيْسَ شَيْءٌ غَيْرَ مُمْكِنٍ لَدَى ٱللهِ».» (لوقا 1:37)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كَثِيرَةٌ هِيَ بَلَايَا ٱلصِّدِّيقِ، وَمِنْ جَمِيعِهَا يُنَجِّيهِ ٱلرَّبُّ.» (المزامير 34:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: بماذا بشّر الله زكريا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: بشّره الملائكة وهو قائم يصلي في المحراب بغلام اسمه يحيى، لم نجعل له من قبل سميًّا، فأعطاه ولدًا طاهرًا صالحًا يكون مصدقًا بكلمة من الله وسيدًا وحصورًا ونبيًّا من الصالحين."
+        },
+        {
+          "t": "q",
+          "x": "فَنَادَتْهُ ٱلْمَلَٰٓئِكَةُ وَهُوَ قَآئِمٌۭ يُصَلِّى فِى ٱلْمِحْرَابِ أَنَّ ٱللَّهَ يُبَشِّرُكَ بِيَحْيَىٰ مُصَدِّقًۢا بِكَلِمَةٍۢ مِّنَ ٱللَّهِ وَسَيِّدًۭا وَحَصُورًۭا وَنَبِيًّۭا مِّنَ ٱلصَّٰلِحِينَ",
+          "ref": "ال عمران: 39"
+        },
+        {
+          "t": "q",
+          "x": "يَٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+          "ref": "مريم: 7"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ لَيْسَ شَيْءٌ غَيْرَ مُمْكِنٍ لَدَى ٱللهِ».» (لوقا 1:37)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَدَيْتَ شَعْبَكَ كَٱلْغَنَمِ بِيَدِ مُوسَى وَهارُونَ.» (المزامير 77:20)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما الآية التي جعلها الله لزكريا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: آية ألا يكلم الناس ثلاث ليال سويًّا، أي صامتًا عن الكلام مع سلامة لسانه، ففهم أنها علامة على صدق البشارة، وخرج على قومه فأوحى إليهم أن سبّحوا بكرة وعشيًّا، فكان الصمت ذكرًا وامتثالًا."
+        },
+        {
+          "t": "q",
+          "x": "قَالَ رَبِّ ٱجْعَل لِّىٓ ءَايَةًۭ ۚ قَالَ ءَايَتُكَ أَلَّا تُكَلِّمَ ٱلنَّاسَ ثَلَٰثَ لَيَالٍۢ سَوِيًّۭا",
+          "ref": "مريم: 10"
+        },
+        {
+          "t": "q",
+          "x": "قَالَ رَبِّ ٱجْعَل لِّىٓ ءَايَةًۭ ۖ قَالَ ءَايَتُكَ أَلَّا تُكَلِّمَ ٱلنَّاسَ ثَلَٰثَةَ أَيَّامٍ إِلَّا رَمْزًۭا ۗ وَٱذْكُر رَّبَّكَ كَثِيرًۭا وَسَبِّحْ بِٱلْعَشِىِّ وَٱلْإِبْكَٰرِ",
+          "ref": "ال عمران: 41"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ لَيْسَ شَيْءٌ غَيْرَ مُمْكِنٍ لَدَى ٱللهِ».» (لوقا 1:37)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَدَيْتَ شَعْبَكَ كَٱلْغَنَمِ بِيَدِ مُوسَى وَهارُونَ.» (المزامير 77:20)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: كيف وصف القرآن يحيى؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: وصفه بأن الله أمره بالكتاب بقوة، وآتاه الحكم صبيًّا وحنانًا من لدنه وزكاة، وكان تقيًّا وبارًّا بوالديه ولم يكن جبارًا عصيًّا، وسيدًا وحصورًا ونبيًّا من الصالحين، صدّق بكلمة من الله."
+        },
+        {
+          "t": "q",
+          "x": "وَحَنَانًۭا مِّن لَّدُنَّا وَزَكَوٰةًۭ ۖ وَكَانَ تَقِيًّۭا",
+          "ref": "مريم: 13"
+        },
+        {
+          "t": "q",
+          "x": "وَبَرًّۢا بِوَٰلِدَيْهِ وَلَمْ يَكُن جَبَّارًا عَصِيًّۭا",
+          "ref": "مريم: 14"
+        },
+        {
+          "t": "q",
+          "x": "فَنَادَتْهُ ٱلْمَلَٰٓئِكَةُ وَهُوَ قَآئِمٌۭ يُصَلِّى فِى ٱلْمِحْرَابِ أَنَّ ٱللَّهَ يُبَشِّرُكَ بِيَحْيَىٰ مُصَدِّقًۢا بِكَلِمَةٍۢ مِّنَ ٱللَّهِ وَسَيِّدًۭا وَحَصُورًۭا وَنَبِيًّۭا مِّنَ ٱلصَّٰلِحِينَ",
+          "ref": "ال عمران: 39"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ لَيْسَ شَيْءٌ غَيْرَ مُمْكِنٍ لَدَى ٱللهِ».» (لوقا 1:37)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ماذا نستفيد من استجابة الله لدعاء زكريا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أن الله لا يتقيد بأسباب البشر: قد يهب الولد لكبير عاقر إذا شاء، وأن الدعاء الخفيّ الصادق لا يضيع، وأن اليأس من العطاء لا يليق بالمؤمن الذي يعلم أن الله على كل شيء قدير، كما في الكتاب المقدس: ليس شيء غير ممكن لدى الله."
+        },
+        {
+          "t": "q",
+          "x": "قَالَ رَبِّ أَنَّىٰ يَكُونُ لِى غُلَٰمٌۭ وَكَانَتِ ٱمْرَأَتِى عَاقِرًۭا وَقَدْ بَلَغْتُ مِنَ ٱلْكِبَرِ عِتِيًّۭا",
+          "ref": "مريم: 8"
+        },
+        {
+          "t": "q",
+          "x": "قَالَ كَذَٰلِكَ قَالَ رَبُّكَ هُوَ عَلَىَّ هَيِّنٌۭ وَقَدْ خَلَقْتُكَ مِن قَبْلُ وَلَمْ تَكُ شَيْـًۭٔا",
+          "ref": "مريم: 9"
+        },
+        {
+          "t": "q",
+          "x": "قَالَ رَبِّ أَنَّىٰ يَكُونُ لِى غُلَٰمٌۭ وَقَدْ بَلَغَنِىَ ٱلْكِبَرُ وَٱمْرَأَتِى عَاقِرٌۭ ۖ قَالَ كَذَٰلِكَ ٱللَّهُ يَفْعَلُ مَا يَشَآءُ",
+          "ref": "ال عمران: 40"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ لَيْسَ شَيْءٌ غَيْرَ مُمْكِنٍ لَدَى ٱللهِ».» (لوقا 1:37)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَلْ يَسْتَحِيلُ عَلَى ٱلرَّبِّ شَيْءٌ؟ فِي ٱلْمِيعَادِ أَرْجِعُ إِلَيْكَ نَحْوَ زَمَانِ ٱلْحَيَاةِ وَيَكُونُ لِسَارَةَ ٱبْنٌ».» (تكوين 18:14)."
+        },
+        {
+          "t": "h2",
+          "x": "س 7: كيف يجمع يحيى بين العلم والخلق؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: جمع بين الكتاب بقوة والحكم صبيًّا، وبين التقي والبر بوالديه والحياء والصدق، فكان عالمًا عاملًا متواضعًا يخدم أهله والناس، وهذا هو الميزان الذي يطلبه القرآن من كل مؤمن: علم نافع وخلق كريم."
+        },
+        {
+          "t": "q",
+          "x": "يَٰيَحْيَىٰ خُذِ ٱلْكِتَٰبَ بِقُوَّةٍۢ ۖ وَءَاتَيْنَٰهُ ٱلْحُكْمَ صَبِيًّۭا",
+          "ref": "مريم: 12"
+        },
+        {
+          "t": "q",
+          "x": "وَبَرًّۢا بِوَٰلِدَيْهِ وَلَمْ يَكُن جَبَّارًا عَصِيًّۭا",
+          "ref": "مريم: 14"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَدَيْتَ شَعْبَكَ كَٱلْغَنَمِ بِيَدِ مُوسَى وَهارُونَ.» (المزامير 77:20)."
+        },
+        {
+          "t": "h2",
+          "x": "س 8: ما موقف القرآن من عيسى ويحيى معًا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يذكرهما معًا نبيين صالحين من ذرية آدم ونوح وإبراهيم وإسرائيل، عبدين لله لا إلهين، وأن ما جرى من كرامات لزكريا وعيسى ويحيى كله عطاء الله وهدايته، لا يدل على ألوهية أحد منهم."
+        },
+        {
+          "t": "q",
+          "x": "وَزَكَرِيَّا وَيَحْيَىٰ وَعِيسَىٰ وَإِلْيَاسَ ۖ كُلٌّۭ مِّنَ ٱلصَّٰلِحِينَ",
+          "ref": "الأنعام: 85"
+        },
+        {
+          "t": "q",
+          "x": "وَسَلَٰمٌ عَلَيْهِ يَوْمَ وُلِدَ وَيَوْمَ يَمُوتُ وَيَوْمَ يُبْعَثُ حَيًّۭا",
+          "ref": "مريم: 15"
+        },
+        {
+          "t": "q",
+          "x": "فَٱسْتَجَبْنَا لَهُۥ وَوَهَبْنَا لَهُۥ يَحْيَىٰ وَأَصْلَحْنَا لَهُۥ زَوْجَهُۥٓ ۚ إِنَّهُمْ كَانُوا۟ يُسَٰرِعُونَ فِى ٱلْخَيْرَٰتِ وَيَدْعُونَنَا رَغَبًۭا وَرَهَبًۭا ۖ وَكَانُوا۟ لَنَا خَٰشِعِينَ",
+          "ref": "الأنبياء: 90"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَهَذِهِ هِيَ ٱلْحَيَاةُ ٱلْأَبَدِيَّةُ: أَنْ يَعْرِفُوكَ أَنْتَ ٱلْإِلَهَ ٱلْحَقِيقِيَّ وَحْدَكَ وَيَسُوعَ ٱلْمَسِيحَ ٱلَّذِي أَرْسَلْتَهُ.» (يوحنا 17:3)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Cómo menciona el Corán a Zacarías y Juan?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Menciona a Zacarías como profeta suplicante y a Juan como su hijo, profeta de los justos; le mandó el Libro con firmeza y le dio el juicio en su niñez, ternura de su parte, pureza, piedad filial y temor de Dios, y lo presenta como signo del don tras la esterilidad y la vejez."
+        },
+        {
+          "t": "q",
+          "x": "En eso, cuando rezaba de pie en el santuario, le llamaron los ángeles: \"Dios te anuncia la buena nueva [del nacimiento] de Juan, que confirmará la verdad de una palabra procedente de Dios, y [será] excepcional entre los hombres, abstinente y un profeta de entre los justos.\"",
+          "ref": "Corán 3:39"
+        },
+        {
+          "t": "q",
+          "x": "[Y cuando el hijo hubo nacido y creció, le fue dicho:] “¡Oh Juan! Aférrate a la escritura divina con [toda tu] fuerza!” --pues le dimos sabiduría siendo un muchacho,",
+          "ref": "Corán 19:12"
+        },
+        {
+          "t": "q",
+          "x": "y también, por Nuestra gracia, [el don de la] compasión y pureza; y fue [siempre] consciente de Nosotros",
+          "ref": "Corán 19:13"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque ninguna cosa es imposible para Dios.» (Lucas 1:37)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Condujiste á tu pueblo como ovejas, por mano de Moisés y de Aarón.» (Salmos 77:20)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cómo invocó Zacarías a su Señor?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Clamó a su Señor en secreto: «¡Señor mío!, el hueso se debilitó en mí, la cabeza se encendió de canas, y nunca fui desdichado en rogarte»; temió a los sucesores tras él y pidió un heredero que heredara la profecía y la rectitud de su familia, no un reino ni riqueza."
+        },
+        {
+          "t": "q",
+          "x": "Cuando invocó a su Sustentador en la intimidad de su corazón,",
+          "ref": "Corán 19:3"
+        },
+        {
+          "t": "q",
+          "x": "diciendo: “¡Oh Sustentador mío! Mis huesos se han debilitado y mi cabello ha encanecido. Pero mis oraciones a Ti, Oh Sustentador mío, nunca han quedado sin respuesta.",
+          "ref": "Corán 19:4"
+        },
+        {
+          "t": "q",
+          "x": "“Temo, en verdad, por [lo que será de] mis parientes cuando yo no esté, pues mi mujer siempre ha sido estéril. ¡Concédeme, pues, de Tu gracia, el regalo de un sucesor",
+          "ref": "Corán 19:5"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque ninguna cosa es imposible para Dios.» (Lucas 1:37)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Muchos son los males del justo; mas de todos ellos lo librará Jehová.» (Salmos 34:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Con qué anunció Dios a Zacarías?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Los ángeles le anunciaron, mientras oraba en el santuario, un niño llamado Juan, sin homónimo anterior: un hijo puro y justo que confirmaría la palabra de Dios, sería guía, continente y profeta de los justos."
+        },
+        {
+          "t": "q",
+          "x": "En eso, cuando rezaba de pie en el santuario, le llamaron los ángeles: \"Dios te anuncia la buena nueva [del nacimiento] de Juan, que confirmará la verdad de una palabra procedente de Dios, y [será] excepcional entre los hombres, abstinente y un profeta de entre los justos.\"",
+          "ref": "Corán 3:39"
+        },
+        {
+          "t": "q",
+          "x": "[Entonces le llamaron los ángeles:] “¡Oh Zacarías! Te traemos la buena nueva [del nacimiento de un hijo cuyo nombre será Juan. [Y Dios dice,] ‘No hemos dado este nombre a nadie antes que a él.’”",
+          "ref": "Corán 19:7"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque ninguna cosa es imposible para Dios.» (Lucas 1:37)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Condujiste á tu pueblo como ovejas, por mano de Moisés y de Aarón.» (Salmos 77:20)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Qué signo dio Dios a Zacarías?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El signo de no hablar a la gente durante tres noches seguidas, es decir, silencio con lengua sana; comprendió que era señal de la veracidad del anuncio, salió a su pueblo y les indicó que glorificaran mañana y tarde; el silencio fue recuerdo y obediencia."
+        },
+        {
+          "t": "q",
+          "x": "[Zacarías] oró: “¡Oh Sustentador mío! ¡Dame un signo!”[El ángel] dijo: “Tu signo será que no hablarás a la gente durante tres [días y] noches completos.”",
+          "ref": "Corán 19:10"
+        },
+        {
+          "t": "q",
+          "x": "[Zacarías] suplicó: \"¡Oh Sustentador mío! ¡Dame un signo!\"Dijo [el ángel]: \"Tu signo será que no hablarás a la gente durante tres días sino por señas. Y recuerda mucho a tu Sustentador y ensalza Su infinita gloria de noche y de día.\"",
+          "ref": "Corán 3:41"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque ninguna cosa es imposible para Dios.» (Lucas 1:37)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Condujiste á tu pueblo como ovejas, por mano de Moisés y de Aarón.» (Salmos 77:20)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cómo describe el Corán a Juan?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Dios le mandó el Libro con firmeza, le dio el juicio en su niñez, ternura de su parte y pureza; fue temeroso de Dios, piadoso con sus padres, no violento ni rebelde, guía, continente y profeta de los justos, y confirmó la palabra de Dios."
+        },
+        {
+          "t": "q",
+          "x": "y también, por Nuestra gracia, [el don de la] compasión y pureza; y fue [siempre] consciente de Nosotros",
+          "ref": "Corán 19:13"
+        },
+        {
+          "t": "q",
+          "x": "y bondadoso con sus padres; y nunca fue arrogante ni rebelde.",
+          "ref": "Corán 19:14"
+        },
+        {
+          "t": "q",
+          "x": "En eso, cuando rezaba de pie en el santuario, le llamaron los ángeles: \"Dios te anuncia la buena nueva [del nacimiento] de Juan, que confirmará la verdad de una palabra procedente de Dios, y [será] excepcional entre los hombres, abstinente y un profeta de entre los justos.\"",
+          "ref": "Corán 3:39"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque ninguna cosa es imposible para Dios.» (Lucas 1:37)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Qué aprendemos de la respuesta de Dios a Zacarías?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Que Dios no está limitado por causas humanas: puede dar hijo al anciano de esposa estéril si quiere; que la súplica secreta y sincera no se pierde; y que desesperar del don no conviene al creyente que sabe que Dios es poderoso sobre todo, como dice la Biblia: nada es imposible para Dios."
+        },
+        {
+          "t": "q",
+          "x": "[Zacarías] exclamó: “¡Oh Sustentador mío! ¿Cómo podré tener un hijo si mi mujer siempre ha sido estéril y yo he llegado ya a la vejez extrema?”",
+          "ref": "Corán 19:8"
+        },
+        {
+          "t": "q",
+          "x": "[El ángel] respondió: “Así ha de ser; [pues] tu Sustentador dice; ‘Eso es fácil para Mí --tal como antes te creé de la nada.’”",
+          "ref": "Corán 19:9"
+        },
+        {
+          "t": "q",
+          "x": "[Zacarías] exclamó: \"¡Oh Sustentador mío! ¿Cómo podré tener un hijo siendo ya anciano y mi mujer estéril?\"Respondió [el ángel]: \"Así ha de ser: Dios hace lo que quiere.\"",
+          "ref": "Corán 3:40"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque ninguna cosa es imposible para Dios.» (Lucas 1:37)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Hay para Dios alguna cosa difícil? Al tiempo señalado volveré á ti, según el tiempo de la vida, y Sara tendrá un hijo.» (Génesis 18:14)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 7: ¿Cómo une Juan conocimiento y carácter?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Unió el Libro con firmeza y el juicio en la niñez con la piedad, la bondad filial, la castidad y la veracidad: fue sabio practicante, humilde, servicial con su familia y la gente. Es la balanza que el Corán pide a todo creyente: conocimiento útil y noble carácter."
+        },
+        {
+          "t": "q",
+          "x": "[Y cuando el hijo hubo nacido y creció, le fue dicho:] “¡Oh Juan! Aférrate a la escritura divina con [toda tu] fuerza!” --pues le dimos sabiduría siendo un muchacho,",
+          "ref": "Corán 19:12"
+        },
+        {
+          "t": "q",
+          "x": "y bondadoso con sus padres; y nunca fue arrogante ni rebelde.",
+          "ref": "Corán 19:14"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Condujiste á tu pueblo como ovejas, por mano de Moisés y de Aarón.» (Salmos 77:20)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 8: ¿Cuál es la postura del Corán ante Jesús y Juan juntos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Los menciona juntos como profetas justos de la descendencia de Adán, Noé, Abraham e Israel, siervos de Dios y no dioses, y aclara que las gracias de Zacarías, Jesús y Juan son don y guía de Dios y no prueban la divinidad de ninguno."
+        },
+        {
+          "t": "q",
+          "x": "y a Zacarías, a Juan, a Jesús y a Elías: todos eran de los justos;",
+          "ref": "Corán 6:85"
+        },
+        {
+          "t": "q",
+          "x": "Y la paz [de Dios] fue con él el día en que nació, y el día de su muerte, y [será con él] el día en que sea devuelto [de nuevo] a la vida.",
+          "ref": "Corán 19:15"
+        },
+        {
+          "t": "q",
+          "x": "Y le respondimos, concediéndole como regalo a Juan, después de haber hecho a su mujer capaz de concebir: [y,] en verdad, estos [tres] competían entre sí en hacer buenas obras, y nos invocaban con anhelo y temor; y eran siempre humildes ante Nosotros.",
+          "ref": "Corán 21:90"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Esta empero es la vida eterna: que te conozcan el solo Dios verdadero, y á Jesucristo, al cual has enviado.» (Juan 17:3)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "زكريا ويحيى في القرآن نموذج للعطاء بعد الكبر والعقر: دعا زكريا سرًّا فبشره الله بيحيى، وجعل له آية الصمت ثلاث ليال، وأمره بالذكر. ويحيى وصف بالحكم صبيًّا والصدق والبر والتقوى والحياء، وكان سيدًا ونبيًّا من الصالحين. وفي قصتهما أن الله على كل شيء قدير، وأن الدعاء لا يضيع، وأن العلم الصالح يقترن بالخلق الكريم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Zacarías y Juan son en el Corán modelo del don tras la vejez y la esterilidad: Zacarías rogó en secreto y Dios le anunció a Juan, le dio el signo del silencio tres noches y le mandó recordar. Juan fue descrito con el juicio en la niñez, veracidad, piedad filial, temor de Dios y castidad, guía y profeta de los justos. Su historia enseña que Dios es poderoso sobre todo, que la súplica no se pierde y que el saber recto se une al carácter noble."
+        }
+      ]
+    }
+  }
+}

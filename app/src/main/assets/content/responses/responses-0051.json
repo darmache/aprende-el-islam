@@ -1,0 +1,523 @@
+{
+  "schemaVersion": 1,
+  "id": "responses-0051",
+  "windowId": "responses",
+  "number": 51,
+  "status": "published",
+  "titles": {
+    "ar": "أهل الكتاب في القرآن: أصناف ومسارات",
+    "es": "La gente del Libro en el Corán: categorías y caminos"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يفرّق القرآن بين أهل الكتاب ولا يعاملهم كتلة واحدة، فيذكر من آمن وصدّق الحق، ومن ثبت على العدل والإحسان، ومن كتم الحق أو عاند بعد البيان. والتمييز ليس بالاسم أو النسب، بل بالإيمان والعمل واتباع الحق بعد قيام الحجة. ويخاطب كل فئة بما يناسبها، فيثني على الصادقين، ويصحح الغلو، ويدعو الجميع إلى كلمة سواء وعبادة الله وحده."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán distingue entre la gente del Libro y no la trata como un bloque único: menciona a quien creyó, a quien permaneció en la justicia y a quien ocultó la verdad o se obstinó. El criterio no es el nombre, sino la fe y las obras. Se dirige a cada grupo según su caso y llama a todos a una palabra común."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: هل يعامل القرآن أهل الكتاب كجماعة واحدة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لا، فهو يفرّق بين من آمن ومن لم يؤمن، وبين المستقيم والمعاند، فيمدح الصادقين ويصحح أقوال المخالفين، لأن الحكم عنده بالاعتقاد والعمل لا بالنسب وحده."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَٱلَّذِينَ هَادُوا۟ وَٱلنَّصَٰرَىٰ وَٱلصَّٰبِـِٔينَ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَعَمِلَ صَٰلِحًۭا فَلَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+          "ref": "البقرة: 62"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَمِنْ أَهْلِ ٱلْكِتَٰبِ مَنْ إِن تَأْمَنْهُ بِقِنطَارٍۢ يُؤَدِّهِۦٓ إِلَيْكَ وَمِنْهُم مَّنْ إِن تَأْمَنْهُ بِدِينَارٍۢ لَّا يُؤَدِّهِۦٓ إِلَيْكَ إِلَّا مَا دُمْتَ عَلَيْهِ قَآئِمًۭا ۗ ذَٰلِكَ بِأَنَّهُمْ قَالُوا۟ لَيْسَ عَلَيْنَا فِى ٱلْأُمِّيِّۦنَ سَبِيلٌۭ وَيَقُولُونَ عَلَى ٱللَّهِ ٱلْكَذِبَ وَهُمْ يَعْلَمُونَ",
+          "ref": "ال عمران: 75"
+        },
+        {
+          "t": "q",
+          "x": "۞ لَيْسُوا۟ سَوَآءًۭ ۗ مِّنْ أَهْلِ ٱلْكِتَٰبِ أُمَّةٌۭ قَآئِمَةٌۭ يَتْلُونَ ءَايَٰتِ ٱللَّهِ ءَانَآءَ ٱلَّيْلِ وَهُمْ يَسْجُدُونَ",
+          "ref": "ال عمران: 113"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَفَتَحَ بُطْرُسُ فَاهُ وَقَالَ: «بِٱلْحَقِّ أَنَا أَجِدُ أَنَّ ٱللهَ لَا يَقْبَلُ ٱلْوُجُوهَ.» (أعمال الرسل 10:34)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنْ لَيْسَ ٱلَّذِينَ يَسْمَعُونَ ٱلنَّامُوسَ هُمْ أَبْرَارٌ عِنْدَ ٱللهِ، بَلِ ٱلَّذِينَ يَعْمَلُونَ بِٱلنَّامُوسِ هُمْ يُبَرَّرُونَ.» (رومية 2:13)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما أصناف أهل الكتاب التي يذكرها القرآن؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يذكر مؤمنًا صادقًا مستقيمًا، ومعاندًا كاتمًا للحق، ومفرّطًا في الغلو، فيدعو كل صنف بحسب حاله إلى التوحيد والعدل واتباع الحق."
+        },
+        {
+          "t": "q",
+          "x": "۞ لَيْسُوا۟ سَوَآءًۭ ۗ مِّنْ أَهْلِ ٱلْكِتَٰبِ أُمَّةٌۭ قَآئِمَةٌۭ يَتْلُونَ ءَايَٰتِ ٱللَّهِ ءَانَآءَ ٱلَّيْلِ وَهُمْ يَسْجُدُونَ",
+          "ref": "ال عمران: 113"
+        },
+        {
+          "t": "q",
+          "x": "وَإِنَّ مِنْ أَهْلِ ٱلْكِتَٰبِ لَمَن يُؤْمِنُ بِٱللَّهِ وَمَآ أُنزِلَ إِلَيْكُمْ وَمَآ أُنزِلَ إِلَيْهِمْ خَٰشِعِينَ لِلَّهِ لَا يَشْتَرُونَ بِـَٔايَٰتِ ٱللَّهِ ثَمَنًۭا قَلِيلًا ۗ أُو۟لَٰٓئِكَ لَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ ۗ إِنَّ ٱللَّهَ سَرِيعُ ٱلْحِسَابِ",
+          "ref": "ال عمران: 199"
+        },
+        {
+          "t": "q",
+          "x": "وَلَوْ أَنَّهُمْ أَقَامُوا۟ ٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ وَمَآ أُنزِلَ إِلَيْهِم مِّن رَّبِّهِمْ لَأَكَلُوا۟ مِن فَوْقِهِمْ وَمِن تَحْتِ أَرْجُلِهِم ۚ مِّنْهُمْ أُمَّةٌۭ مُّقْتَصِدَةٌۭ ۖ وَكَثِيرٌۭ مِّنْهُمْ سَآءَ مَا يَعْمَلُونَ",
+          "ref": "المائـدة: 66"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««لَيْسَ كُلُّ مَنْ يَقُولُ لِي: يَارَبُّ، يَارَبُّ! يَدْخُلُ مَلَكُوتَ ٱلسَّمَاوَاتِ. بَلِ ٱلَّذِي يَفْعَلُ إِرَادَةَ أَبِي ٱلَّذِي فِي ٱلسَّمَاوَاتِ.» (متى 7:21)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكِنْ كُونُوا عَامِلِينَ بِٱلْكَلِمَةِ، لَا سَامِعِينَ فَقَطْ خَادِعِينَ نُفُوسَكُمْ.» (يعقوب 1:22)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: هل في أهل الكتاب من آمن بالقرآن عند سماعه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نعم، فمنهم من آمن وصدّق وقال إنه الحق من ربه، وذُكر أن قلوب بعضهم خشعت ودمعت أعينهم، فهم من أهل الصدق الذين يتبعون الحق متى تبين لهم."
+        },
+        {
+          "t": "q",
+          "x": "وَإِنَّ مِنْ أَهْلِ ٱلْكِتَٰبِ لَمَن يُؤْمِنُ بِٱللَّهِ وَمَآ أُنزِلَ إِلَيْكُمْ وَمَآ أُنزِلَ إِلَيْهِمْ خَٰشِعِينَ لِلَّهِ لَا يَشْتَرُونَ بِـَٔايَٰتِ ٱللَّهِ ثَمَنًۭا قَلِيلًا ۗ أُو۟لَٰٓئِكَ لَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ ۗ إِنَّ ٱللَّهَ سَرِيعُ ٱلْحِسَابِ",
+          "ref": "ال عمران: 199"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَمِعُوا۟ مَآ أُنزِلَ إِلَى ٱلرَّسُولِ تَرَىٰٓ أَعْيُنَهُمْ تَفِيضُ مِنَ ٱلدَّمْعِ مِمَّا عَرَفُوا۟ مِنَ ٱلْحَقِّ ۖ يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱكْتُبْنَا مَعَ ٱلشَّٰهِدِينَ",
+          "ref": "المائـدة: 83"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا يُتْلَىٰ عَلَيْهِمْ قَالُوٓا۟ ءَامَنَّا بِهِۦٓ إِنَّهُ ٱلْحَقُّ مِن رَّبِّنَآ إِنَّا كُنَّا مِن قَبْلِهِۦ مُسْلِمِينَ",
+          "ref": "القصص: 53"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنْ لَيْسَ ٱلَّذِينَ يَسْمَعُونَ ٱلنَّامُوسَ هُمْ أَبْرَارٌ عِنْدَ ٱللهِ، بَلِ ٱلَّذِينَ يَعْمَلُونَ بِٱلنَّامُوسِ هُمْ يُبَرَّرُونَ.» (رومية 2:13)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَفَتَحَ بُطْرُسُ فَاهُ وَقَالَ: «بِٱلْحَقِّ أَنَا أَجِدُ أَنَّ ٱللهَ لَا يَقْبَلُ ٱلْوُجُوهَ.» (أعمال الرسل 10:34)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: من هم الذين ينتقدهم القرآن من أهل الكتاب؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ينتقد من كتم الحق بعد علمه، أو غلا في الدين، أو عصى أمر الله وهو يعلم، لا لانتمائه وحده، بل لفعلٍ اختاره كالكتم والعناد والفسق."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلَّذِينَ يَكْتُمُونَ مَآ أَنزَلَ ٱللَّهُ مِنَ ٱلْكِتَٰبِ وَيَشْتَرُونَ بِهِۦ ثَمَنًۭا قَلِيلًا ۙ أُو۟لَٰٓئِكَ مَا يَأْكُلُونَ فِى بُطُونِهِمْ إِلَّا ٱلنَّارَ وَلَا يُكَلِّمُهُمُ ٱللَّهُ يَوْمَ ٱلْقِيَٰمَةِ وَلَا يُزَكِّيهِمْ وَلَهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "البقرة: 174"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لِمَ تَلْبِسُونَ ٱلْحَقَّ بِٱلْبَٰطِلِ وَتَكْتُمُونَ ٱلْحَقَّ وَأَنتُمْ تَعْلَمُونَ",
+          "ref": "ال عمران: 71"
+        },
+        {
+          "t": "q",
+          "x": "لَوْلَا يَنْهَىٰهُمُ ٱلرَّبَّٰنِيُّونَ وَٱلْأَحْبَارُ عَن قَوْلِهِمُ ٱلْإِثْمَ وَأَكْلِهِمُ ٱلسُّحْتَ ۚ لَبِئْسَ مَا كَانُوا۟ يَصْنَعُونَ",
+          "ref": "المائـدة: 63"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلَّذِي مِنَ ٱللهِ يَسْمَعُ كَلَامَ ٱللهِ. لِذَلِكَ أَنْتُمْ لَسْتُمْ تَسْمَعُونَ، لِأَنَّكُمْ لَسْتُمْ مِنَ ٱللهِ».» (يوحنا 8:47)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««لَكِنْ وَيْلٌ لَكُمْ أَيُّهَا ٱلْكَتَبَةُ وَٱلْفَرِّيسِيُّونَ ٱلْمُرَاؤُونَ! لِأَنَّكُمْ تُغْلِقُونَ مَلَكُوتَ ٱلسَّمَاوَاتِ قُدَّامَ ٱلنَّاسِ، فَلَا تَدْخُلُونَ أَنْتُمْ وَلَا تَدَعُونَ ٱلدَّاخِلِينَ يَدْخُلُونَ.» (متى 23:13)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما المعيار الذي يميز به القرآن بين الناس؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: المعيار هو الإيمان بالله والعمل الصالح واتباع الحق، لا مجرد الدعوى باللسان؛ فمن آمن وعمل صالحًا كان من أهل النجاة عند الله."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَٱلَّذِينَ هَادُوا۟ وَٱلنَّصَٰرَىٰ وَٱلصَّٰبِـِٔينَ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَعَمِلَ صَٰلِحًۭا فَلَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+          "ref": "البقرة: 62"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَٱلَّذِينَ هَادُوا۟ وَٱلصَّٰبِـُٔونَ وَٱلنَّصَٰرَىٰ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَعَمِلَ صَٰلِحًۭا فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+          "ref": "المائـدة: 69"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْ أَهْلِ ٱلْكِتَٰبِ وَٱلْمُشْرِكِينَ فِى نَارِ جَهَنَّمَ خَٰلِدِينَ فِيهَآ ۚ أُو۟لَٰٓئِكَ هُمْ شَرُّ ٱلْبَرِيَّةِ",
+          "ref": "البينة: 6"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنْ لَيْسَ ٱلَّذِينَ يَسْمَعُونَ ٱلنَّامُوسَ هُمْ أَبْرَارٌ عِنْدَ ٱللهِ، بَلِ ٱلَّذِينَ يَعْمَلُونَ بِٱلنَّامُوسِ هُمْ يُبَرَّرُونَ.» (رومية 2:13)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««لَيْسَ كُلُّ مَنْ يَقُولُ لِي: يَارَبُّ، يَارَبُّ! يَدْخُلُ مَلَكُوتَ ٱلسَّمَاوَاتِ. بَلِ ٱلَّذِي يَفْعَلُ إِرَادَةَ أَبِي ٱلَّذِي فِي ٱلسَّمَاوَاتِ.» (متى 7:21)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: لماذا يمدح القرآن بعض أهل الكتاب دون بعض؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لأن المدح معلق بالإيمان والصدق والاستقامة، والنقد معلق بالكتم والغلو والعصيان، فلا يعمم الحكم على الجميع من غير نظر إلى الأعمال والأقوال."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَمِنْ أَهْلِ ٱلْكِتَٰبِ مَنْ إِن تَأْمَنْهُ بِقِنطَارٍۢ يُؤَدِّهِۦٓ إِلَيْكَ وَمِنْهُم مَّنْ إِن تَأْمَنْهُ بِدِينَارٍۢ لَّا يُؤَدِّهِۦٓ إِلَيْكَ إِلَّا مَا دُمْتَ عَلَيْهِ قَآئِمًۭا ۗ ذَٰلِكَ بِأَنَّهُمْ قَالُوا۟ لَيْسَ عَلَيْنَا فِى ٱلْأُمِّيِّۦنَ سَبِيلٌۭ وَيَقُولُونَ عَلَى ٱللَّهِ ٱلْكَذِبَ وَهُمْ يَعْلَمُونَ",
+          "ref": "ال عمران: 75"
+        },
+        {
+          "t": "q",
+          "x": "۞ لَيْسُوا۟ سَوَآءًۭ ۗ مِّنْ أَهْلِ ٱلْكِتَٰبِ أُمَّةٌۭ قَآئِمَةٌۭ يَتْلُونَ ءَايَٰتِ ٱللَّهِ ءَانَآءَ ٱلَّيْلِ وَهُمْ يَسْجُدُونَ",
+          "ref": "ال عمران: 113"
+        },
+        {
+          "t": "q",
+          "x": "وَلَوْ أَنَّهُمْ أَقَامُوا۟ ٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ وَمَآ أُنزِلَ إِلَيْهِم مِّن رَّبِّهِمْ لَأَكَلُوا۟ مِن فَوْقِهِمْ وَمِن تَحْتِ أَرْجُلِهِم ۚ مِّنْهُمْ أُمَّةٌۭ مُّقْتَصِدَةٌۭ ۖ وَكَثِيرٌۭ مِّنْهُمْ سَآءَ مَا يَعْمَلُونَ",
+          "ref": "المائـدة: 66"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَفَتَحَ بُطْرُسُ فَاهُ وَقَالَ: «بِٱلْحَقِّ أَنَا أَجِدُ أَنَّ ٱللهَ لَا يَقْبَلُ ٱلْوُجُوهَ.» (أعمال الرسل 10:34)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكِنْ كُونُوا عَامِلِينَ بِٱلْكَلِمَةِ، لَا سَامِعِينَ فَقَطْ خَادِعِينَ نُفُوسَكُمْ.» (يعقوب 1:22)."
+        },
+        {
+          "t": "h2",
+          "x": "س 7: ما معنى دعوة أهل الكتاب إلى كلمة سواء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: تعني الاتفاق على عبادة الله وحده لا نشرك به شيئًا، وترك الغلو في الدين، والرجوع إلى أصل التوحيد الذي اجتمع عليه الأنبياء في كل زمان."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ يَٰٓأَهْلَ ٱلْكِتَٰبِ تَعَالَوْا۟ إِلَىٰ كَلِمَةٍۢ سَوَآءٍۭ بَيْنَنَا وَبَيْنَكُمْ أَلَّا نَعْبُدَ إِلَّا ٱللَّهَ وَلَا نُشْرِكَ بِهِۦ شَيْـًۭٔا وَلَا يَتَّخِذَ بَعْضُنَا بَعْضًا أَرْبَابًۭا مِّن دُونِ ٱللَّهِ ۚ فَإِن تَوَلَّوْا۟ فَقُولُوا۟ ٱشْهَدُوا۟ بِأَنَّا مُسْلِمُونَ",
+          "ref": "ال عمران: 64"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَلَا تُجَٰدِلُوٓا۟ أَهْلَ ٱلْكِتَٰبِ إِلَّا بِٱلَّتِى هِىَ أَحْسَنُ إِلَّا ٱلَّذِينَ ظَلَمُوا۟ مِنْهُمْ ۖ وَقُولُوٓا۟ ءَامَنَّا بِٱلَّذِىٓ أُنزِلَ إِلَيْنَا وَأُنزِلَ إِلَيْكُمْ وَإِلَٰهُنَا وَإِلَٰهُكُمْ وَٰحِدٌۭ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
+          "ref": "العنكبوت: 46"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «تُحِبُّ ٱلرَّبَّ إِلَهَكَ مِنْ كُلِّ قَلْبِكَ، وَمِنْ كُلِّ نَفْسِكَ، وَمِنْ كُلِّ فِكْرِكَ.» (متى 22:37)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَكُونُوا رُحَمَاءَ كَمَا أَنَّ أَبَاكُمْ أَيْضًا رَحِيمٌ.» (لوقا 6:36)."
+        },
+        {
+          "t": "h2",
+          "x": "س 8: كيف يُعامل أهل الكتاب غير المقاتلين في القرآن؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يأمر الله بعدم منع البر والقسط عن الذين لم يقاتلوا في الدين ولم يخرجوا من الديار، وإنما ينهى عن موالاة من حارب الله ورسوله وظلم الناس."
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَلَا تُجَٰدِلُوٓا۟ أَهْلَ ٱلْكِتَٰبِ إِلَّا بِٱلَّتِى هِىَ أَحْسَنُ إِلَّا ٱلَّذِينَ ظَلَمُوا۟ مِنْهُمْ ۖ وَقُولُوٓا۟ ءَامَنَّا بِٱلَّذِىٓ أُنزِلَ إِلَيْنَا وَأُنزِلَ إِلَيْكُمْ وَإِلَٰهُنَا وَإِلَٰهُكُمْ وَٰحِدٌۭ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
+          "ref": "العنكبوت: 46"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««لَكِنِّي أَقُولُ لَكُمْ أَيُّهَا ٱلسَّامِعُونَ: أَحِبُّوا أَعْدَاءَكُمْ، أَحْسِنُوا إِلَى مُبْغِضِيكُمْ،» (لوقا 6:27)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا يَغْلِبَنَّكَ ٱلشَّرُّ بَلِ ٱغْلِبِ ٱلشَّرَّ بِٱلْخَيْرِ.» (رومية 12:21)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Trata el Corán a la gente del Libro como un solo grupo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: No, pues distingue entre quien creyó y quien no creyó, y entre el recto y el obstinado; elogia a los sinceros y corrige los dichos contrarios, porque para él el juicio se da por la creencia y las obras, no solo por el linaje."
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, los que creen [en esta escritura divina], los que profesan el judaísmo, los cristianos y los sabeos --todos los que creen en Dios y en el Último Día y obran con rectitud-- tendrán su recompensa junto a su Sustentador; y nada tienen que temer ni se lamentarán.",
+          "ref": "Corán 2:62"
+        },
+        {
+          "t": "q",
+          "x": "Y ENTRE los seguidores de revelaciones anteriores hay algunos que, si les confías un tesoro, te lo devuelven [fielmente] y otros que si les confías una pequeña moneda de oro, no te la devuelven si no es atosigándoles --y esto porque aseveran: \"No se nos reprochará [nada de lo que hagamos] con relación a esta gente iletrada\"; dicen [así] una mentira acerca de Dios a sabiendas.",
+          "ref": "Corán 3:75"
+        },
+        {
+          "t": "q",
+          "x": "[Pero] no son todos iguales: entre los seguidores de revelaciones anteriores hay gentes rectas, que durante la noche recitan los mensajes de Dios y se postran [ante Él].",
+          "ref": "Corán 3:113"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Pedro, abriendo su boca, dijo: Por verdad hallo que Dios no hace acepción de personas;» (Hechos 10:34)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque no los oidores de la ley son justos para con Dios, mas los hacedores de la ley serán justificados.» (Romanos 2:13)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Qué categorías de la gente del Libro menciona el Corán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Menciona al creyente sincero y recto, al obstinado que oculta la verdad y al que cae en el exceso; llama a cada categoría según su situación al monoteísmo, la justicia y el seguimiento de la verdad."
+        },
+        {
+          "t": "q",
+          "x": "[Pero] no son todos iguales: entre los seguidores de revelaciones anteriores hay gentes rectas, que durante la noche recitan los mensajes de Dios y se postran [ante Él].",
+          "ref": "Corán 3:113"
+        },
+        {
+          "t": "q",
+          "x": "Y, ciertamente, entre los seguidores de la revelación anterior hay quienes creen [verdaderamente] en Dios y en lo que se ha hecho descender para vosotros y en lo que se hizo descender para ellos. Reverentes ante Dios, no malvenden los mensajes de Dios por un provecho insignificante. Esos tendrán su recompensa junto a su Sustentador --¡pues, ciertamente, Dios es rápido en ajustar cuentas!",
+          "ref": "Corán 3:199"
+        },
+        {
+          "t": "q",
+          "x": "y si observaran realmente la Tora y el Evangelio y toda [la revelación] que su Sustentador ha hecho descender para ellos, se nutrirían en verdad de todas las bendiciones del cielo y de la tierra. Algunos de ellos siguen un curso recto; pero su mayoría --¡qué perverso es lo que hacen!",
+          "ref": "Corán 5:66"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No todo el que me dice: Señor, Señor, entrará en el reino de los cielos: mas el que hiciere la voluntad de mi Padre que está en los cielos.» (Mateo 7:21)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas sed hacedores de la palabra, y no tan solamente oidores, engañándoos á vosotros mismos.» (Santiago 1:22)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Hubo entre la gente del Libro quien creyó en el Corán al oírlo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Sí, pues entre ellos hubo quienes creyeron, lo aceptaron como verdad de su Señor y se humillaron ante él con lágrimas; son personas sinceras que siguen la verdad cuando se les hace manifiesta."
+        },
+        {
+          "t": "q",
+          "x": "Y, ciertamente, entre los seguidores de la revelación anterior hay quienes creen [verdaderamente] en Dios y en lo que se ha hecho descender para vosotros y en lo que se hizo descender para ellos. Reverentes ante Dios, no malvenden los mensajes de Dios por un provecho insignificante. Esos tendrán su recompensa junto a su Sustentador --¡pues, ciertamente, Dios es rápido en ajustar cuentas!",
+          "ref": "Corán 3:199"
+        },
+        {
+          "t": "q",
+          "x": "Pues, cuando llegan a entender lo que se ha hecho descender sobre este Enviado, puedes ver como sus ojos se llenan de lágrimas porque reconocen algo de su verdad; [y] dicen: “¡Oh Sustentador nuestro! Creemos; inscríbenos, pues, entre los que dan testimonio de la verdad.",
+          "ref": "Corán 5:83"
+        },
+        {
+          "t": "q",
+          "x": "y cuando les es transmitida [con claridad, no pueden menos que] declarar: \"¡Creemos en ella, pues, ciertamente, es la verdad venida de nuestro Sustentador --y, en verdad, ya antes de esto estábamos sometidos a Él!\"",
+          "ref": "Corán 28:53"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque no los oidores de la ley son justos para con Dios, mas los hacedores de la ley serán justificados.» (Romanos 2:13)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Pedro, abriendo su boca, dijo: Por verdad hallo que Dios no hace acepción de personas;» (Hechos 10:34)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿A quiénes critica el Corán entre la gente del Libro?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Critica a quien ocultó la verdad sabiéndola, exageró en la religión o desobedeció con conocimiento, no por su sola pertenencia, sino por actos elegidos como ocultar, obstinarse o pervertirse."
+        },
+        {
+          "t": "q",
+          "x": "EN VERDAD, quienes suprimen en lo más mínimo la revelación que Dios ha hecho descender y lo malvenden por un provecho insignificante --sólo se están llenando el vientre de fuego. Dios no les hablará en el Día de la Resurrección, ni les purificará [de sus faltas]; y les aguarda un doloroso castigo.",
+          "ref": "Corán 2:174"
+        },
+        {
+          "t": "q",
+          "x": "\"¡Oh seguidores de una revelación anterior! ¿Por qué encubrís la verdad con falsedad y ocultáis la verdad que [tan bien] conocéis?",
+          "ref": "Corán 3:71"
+        },
+        {
+          "t": "q",
+          "x": "¿Por qué sus maestros espirituales y sus rabinos no les prohíben hacer aseveraciones pecaminosas y tragar todo lo ilícito? ¡Qué perversos son en verdad sus manejos!",
+          "ref": "Corán 5:63"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El que es de Dios, las palabras de Dios oye: por esto no las oís vosotros, porque no sois de Dios.» (Juan 8:47)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas ¡ay de vosotros, escribas y Fariseos, hipócritas! porque cerráis el reino de los cielos delante de los hombres; que ni vosotros entráis, ni á los que están entrando dejáis entrar.» (Mateo 23:13)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cuál es el criterio con el que el Corán distingue a las personas?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El criterio es creer en Dios, obrar el bien y seguir la verdad, no solo afirmar con la lengua; quien cree y obra rectamente pertenece a la salvación ante Dios."
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, los que creen [en esta escritura divina], los que profesan el judaísmo, los cristianos y los sabeos --todos los que creen en Dios y en el Último Día y obran con rectitud-- tendrán su recompensa junto a su Sustentador; y nada tienen que temer ni se lamentarán.",
+          "ref": "Corán 2:62"
+        },
+        {
+          "t": "q",
+          "x": "pues, ciertamente, quienes han llegado a creer [en esta escritura divina], y quienes siguen el judaísmo, y los sabeos, y los cristianos -- todos los que creen en Dios y en el Último Día y obran rectamente-- nada tienen que temer y no se lamentarán.",
+          "ref": "Corán 5:69"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, los que [contra toda evidencia] se empeñan en negar la verdad --[ya sean] de los seguidores de una revelación anterior o de los que atribuyen divinidad a algo junto con Dios—estarán en el fuego del infierno, en donde morarán: ésos son lo peor de todas las criaturas.",
+          "ref": "Corán 98:6"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque no los oidores de la ley son justos para con Dios, mas los hacedores de la ley serán justificados.» (Romanos 2:13)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No todo el que me dice: Señor, Señor, entrará en el reino de los cielos: mas el que hiciere la voluntad de mi Padre que está en los cielos.» (Mateo 7:21)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Por qué el Corán elogia a unos de la gente del Libro y no a otros?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Porque el elogio depende de la fe, la sinceridad y la rectitud, y la crítica del ocultamiento, el exceso y la desobediencia; el juicio no se generaliza sin atender a obras y palabras."
+        },
+        {
+          "t": "q",
+          "x": "Y ENTRE los seguidores de revelaciones anteriores hay algunos que, si les confías un tesoro, te lo devuelven [fielmente] y otros que si les confías una pequeña moneda de oro, no te la devuelven si no es atosigándoles --y esto porque aseveran: \"No se nos reprochará [nada de lo que hagamos] con relación a esta gente iletrada\"; dicen [así] una mentira acerca de Dios a sabiendas.",
+          "ref": "Corán 3:75"
+        },
+        {
+          "t": "q",
+          "x": "[Pero] no son todos iguales: entre los seguidores de revelaciones anteriores hay gentes rectas, que durante la noche recitan los mensajes de Dios y se postran [ante Él].",
+          "ref": "Corán 3:113"
+        },
+        {
+          "t": "q",
+          "x": "y si observaran realmente la Tora y el Evangelio y toda [la revelación] que su Sustentador ha hecho descender para ellos, se nutrirían en verdad de todas las bendiciones del cielo y de la tierra. Algunos de ellos siguen un curso recto; pero su mayoría --¡qué perverso es lo que hacen!",
+          "ref": "Corán 5:66"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Pedro, abriendo su boca, dijo: Por verdad hallo que Dios no hace acepción de personas;» (Hechos 10:34)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas sed hacedores de la palabra, y no tan solamente oidores, engañándoos á vosotros mismos.» (Santiago 1:22)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 7: ¿Qué significa invitar a la gente del Libro a una palabra común?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Significa acordar adorar solo a Dios sin asociarle nada, abandonar el exceso en la religión y volver al fundamento del monoteísmo en el que coincidieron los profetas en toda época."
+        },
+        {
+          "t": "q",
+          "x": "Di: \"¡Oh seguidores de una revelación anterior! Convenid con nosotros un principio aceptable a ambas partes: que no adoraremos sino a Dios y no atribuiremos divinidad a nada junto con Dios y no tomaremos por señores a seres humanos en vez de Dios.\"Y si se apartan, entonces decid: \"Sed testigos de que, ciertamente, nosotros nos sometemos a Él.\"",
+          "ref": "Corán 3:64"
+        },
+        {
+          "t": "q",
+          "x": "Y no discutáis con los seguidores de revelaciones anteriores sino de la forma más amable --a no ser que sean de los que están empeñados en hacer el mal --y decid: \"Creemos en lo que se ha hecho descender para nosotros, y también en lo que se ha hecho descender para vosotros: pues nuestro Dios y vuestro Dios es Uno sólo, y a Él nos sometemos.\"",
+          "ref": "Corán 29:46"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.» (Mateo 22:37)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sed pues misericordiosos, como también vuestro Padre es misericordioso.» (Lucas 6:36)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 8: ¿Cómo se trata en el Corán a la gente del Libro no combatiente?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Dios ordena no negar bondad y equidad a quienes no combatieron por la religión ni expulsaron a nadie de sus hogares, y solo prohíbe aliarse con quien luchó contra Dios, Su Mensajero y la justicia."
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "q",
+          "x": "Y no discutáis con los seguidores de revelaciones anteriores sino de la forma más amable --a no ser que sean de los que están empeñados en hacer el mal --y decid: \"Creemos en lo que se ha hecho descender para nosotros, y también en lo que se ha hecho descender para vosotros: pues nuestro Dios y vuestro Dios es Uno sólo, y a Él nos sometemos.\"",
+          "ref": "Corán 29:46"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas á vosotros los que oís, digo: Amad á vuestros enemigos, haced bien á los que os aborrecen;» (Lucas 6:27)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No seas vencido de lo malo; mas vence con el bien el mal.» (Romanos 12:21)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "القرآن ينظر إلى أهل الكتاب بتفصيل، فيميز المؤمن الصادق من الكاتم المعاند، ويجعل الإيمان والعمل الصالح ميزان القبول عند الله. وهو يمدح من استقام، ويصحح من غلا وكتم، ويدعو الجميع إلى كلمة سواء. وبهذا يقرأ القرآن الناس بأفعالهم لا بألقابهم، ويدعو إلى العدل والبر وحسن الجدال دائمًا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán mira a la gente del Libro: distingue al creyente sincero del que oculta y se obstina, y pone la fe y las buenas obras como medida ante Dios. Elogia a quien se mantuvo recto, corrige el exceso y llama a todos a una palabra común. Así juzga a las personas por sus actos, no por sus títulos."
+        }
+      ]
+    }
+  }
+}

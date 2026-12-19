@@ -1,0 +1,503 @@
+{
+  "schemaVersion": 1,
+  "id": "responses-0100",
+  "windowId": "responses",
+  "number": 100,
+  "status": "published",
+  "titles": {
+    "ar": "المسؤولية الفردية ومسؤولية الإنسان",
+    "es": "La responsabilidad individual del ser humano"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يقرر القرآن أن مسؤولية الإنسان فردية، فلا تحمل نفس إثم غيرها، ولا يُحاسب أحد بذنب أبيه ولا قريبه. وتدعو الآيات كل إنسان إلى تحمل تبعات اختياره، وإلى أداء أمانته في جماعته، فالمجتمع شريك في الخير والصلاح، والمصير الأخير لله وحده."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán establece que la responsabilidad es individual: nadie carga el pecado de otro ni responde por el crimen de su padre o pariente. Las aleyas llaman a cada persona a asumir las consecuencias de su elección y a cumplir su encargo en la comunidad, que comparte la búsqueda del bien, mientras el destino final pertenece a Dios."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: هل يحمل أحد ذنب غيره؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يقرر القرآن أن لا تزر وازرة وزر أخرى، فكل نفس مسؤولة عن عملها، ولا يُحاسب إنسان بذنب غيره ولو كان قريبًا منه، وهذا من كمال العدل الإلهي."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ أَغَيْرَ ٱللَّهِ أَبْغِى رَبًّۭا وَهُوَ رَبُّ كُلِّ شَىْءٍۢ ۚ وَلَا تَكْسِبُ كُلُّ نَفْسٍ إِلَّا عَلَيْهَا ۚ وَلَا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ ۚ ثُمَّ إِلَىٰ رَبِّكُم مَّرْجِعُكُمْ فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "الأنعام: 164"
+        },
+        {
+          "t": "q",
+          "x": "مَّنِ ٱهْتَدَىٰ فَإِنَّمَا يَهْتَدِى لِنَفْسِهِۦ ۖ وَمَن ضَلَّ فَإِنَّمَا يَضِلُّ عَلَيْهَا ۚ وَلَا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ ۗ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًۭا",
+          "ref": "الإسراء: 15"
+        },
+        {
+          "t": "q",
+          "x": "أَلَّا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ",
+          "ref": "النجم: 38"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَإِذًا كُلُّ وَاحِدٍ مِنَّا سَيُعْطِي عَنْ نَفْسِهِ حِسَابًا لِلهِ» (رومية 14:12)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ كُلَّ وَاحِدٍ سَيَحْمِلُ حِمْلَ نَفْسِهِ.» (غلاطية 6:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: كيف يحاسب الله الإنسان على عمله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يحاسب الله الإنسان بما اكتسب من خير أو شر، فلا تُضاعف الحسنة فوق فضلها ولا يُظلم صاحب السيئة، والقاعدة أن الله لا يكلف نفسًا إلا وسعها."
+        },
+        {
+          "t": "q",
+          "x": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًۭا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
+          "ref": "البقرة: 286"
+        },
+        {
+          "t": "q",
+          "x": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًۭا يَرَهُۥ",
+          "ref": "الزلزلة: 7"
+        },
+        {
+          "t": "q",
+          "x": "وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍۢ شَرًّۭا يَرَهُۥ",
+          "ref": "الزلزلة: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ كُلَّ وَاحِدٍ سَيَحْمِلُ حِمْلَ نَفْسِهِ.» (غلاطية 6:5)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ بِهَذَا لِيَفْتَخِرَنَّ ٱلْمُفْتَخِرُ: بِأَنَّهُ يَفْهَمُ وَيَعْرِفُنِي أَنِّي أَنَا ٱلرَّبُّ ٱلصَّانِعُ رَحْمَةً وَقَضَاءً وَعَدْلًا فِي ٱلْأَرْضِ، لِأَنِّي بِهَذِهِ أُسَرُّ، يَقُولُ ٱلرَّبُّ.» (إرميا 9:24)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: هل الإنسان مسيّر في أعماله أم مخيّر؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: بيّن القرآن أن الله ألهم النفس فجورها وتقواها، وأظهر لها الطريقين، فمن زكاها أفلح ومن دساها خاب، فالإنسان مختار ومسؤول عن اختياره."
+        },
+        {
+          "t": "q",
+          "x": "فَأَلْهَمَهَا فُجُورَهَا وَتَقْوَىٰهَا",
+          "ref": "الشمس: 8"
+        },
+        {
+          "t": "q",
+          "x": "قَدْ أَفْلَحَ مَن زَكَّىٰهَا",
+          "ref": "الشمس: 9"
+        },
+        {
+          "t": "q",
+          "x": "وَقَدْ خَابَ مَن دَسَّىٰهَا",
+          "ref": "الشمس: 10"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ بِهَذَا لِيَفْتَخِرَنَّ ٱلْمُفْتَخِرُ: بِأَنَّهُ يَفْهَمُ وَيَعْرِفُنِي أَنِّي أَنَا ٱلرَّبُّ ٱلصَّانِعُ رَحْمَةً وَقَضَاءً وَعَدْلًا فِي ٱلْأَرْضِ، لِأَنِّي بِهَذِهِ أُسَرُّ، يَقُولُ ٱلرَّبُّ.» (إرميا 9:24)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلنَّفْسُ ٱلَّتِي تُخْطِئُ هِيَ تَمُوتُ. اَلِٱبْنُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلْأَبِ، وَٱلْأَبُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلِٱبْنِ. بِرُّ ٱلْبَارِّ عَلَيْهِ يَكُونُ، وَشَرُّ ٱلشِّرِّيرِ عَلَيْهِ يَكُونُ.» (حزقيال 18:20)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: هل تتحمل الجماعة ذنب الفرد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: المسؤولية الأصلية فردية، إلا أن الجماعة مسؤولة عن أمرها وأمانتها، فإذا أقرّت الظلم وسكتت عنه شاركت في الإثم، أما خطأ الفرد الخاص فلا يحمله غيره."
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ ۚ وَإِن تَدْعُ مُثْقَلَةٌ إِلَىٰ حِمْلِهَا لَا يُحْمَلْ مِنْهُ شَىْءٌۭ وَلَوْ كَانَ ذَا قُرْبَىٰٓ ۗ إِنَّمَا تُنذِرُ ٱلَّذِينَ يَخْشَوْنَ رَبَّهُم بِٱلْغَيْبِ وَأَقَامُوا۟ ٱلصَّلَوٰةَ ۚ وَمَن تَزَكَّىٰ فَإِنَّمَا يَتَزَكَّىٰ لِنَفْسِهِۦ ۚ وَإِلَى ٱللَّهِ ٱلْمَصِيرُ",
+          "ref": "فاطر: 18"
+        },
+        {
+          "t": "q",
+          "x": "مَّنِ ٱهْتَدَىٰ فَإِنَّمَا يَهْتَدِى لِنَفْسِهِۦ ۖ وَمَن ضَلَّ فَإِنَّمَا يَضِلُّ عَلَيْهَا ۚ وَلَا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ ۗ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًۭا",
+          "ref": "الإسراء: 15"
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّ ٱللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا۟ ٱلْأَمَٰنَٰتِ إِلَىٰٓ أَهْلِهَا وَإِذَا حَكَمْتُم بَيْنَ ٱلنَّاسِ أَن تَحْكُمُوا۟ بِٱلْعَدْلِ ۚ إِنَّ ٱللَّهَ نِعِمَّا يَعِظُكُم بِهِۦٓ ۗ إِنَّ ٱللَّهَ كَانَ سَمِيعًۢا بَصِيرًۭا",
+          "ref": "النساء: 58"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلنَّفْسُ ٱلَّتِي تُخْطِئُ هِيَ تَمُوتُ. اَلِٱبْنُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلْأَبِ، وَٱلْأَبُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلِٱبْنِ. بِرُّ ٱلْبَارِّ عَلَيْهِ يَكُونُ، وَشَرُّ ٱلشِّرِّيرِ عَلَيْهِ يَكُونُ.» (حزقيال 18:20)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَإِذًا كُلُّ وَاحِدٍ مِنَّا سَيُعْطِي عَنْ نَفْسِهِ حِسَابًا لِلهِ» (رومية 14:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما مسؤولية الإنسان في أمانته وموقعه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أمر القرآن بأداء الأمانة إلى أهلها والحكم بالعدل، فكل صاحب موقع مسؤول عن عمله ورعيته، ومن أدى الأمانة فقد برئت ذمته ورضي عنه ربه."
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّ ٱللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا۟ ٱلْأَمَٰنَٰتِ إِلَىٰٓ أَهْلِهَا وَإِذَا حَكَمْتُم بَيْنَ ٱلنَّاسِ أَن تَحْكُمُوا۟ بِٱلْعَدْلِ ۚ إِنَّ ٱللَّهَ نِعِمَّا يَعِظُكُم بِهِۦٓ ۗ إِنَّ ٱللَّهَ كَانَ سَمِيعًۢا بَصِيرًۭا",
+          "ref": "النساء: 58"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَإِذًا كُلُّ وَاحِدٍ مِنَّا سَيُعْطِي عَنْ نَفْسِهِ حِسَابًا لِلهِ» (رومية 14:12)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ كُلَّ وَاحِدٍ سَيَحْمِلُ حِمْلَ نَفْسِهِ.» (غلاطية 6:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: هل يضر المؤمن ضلال غيره؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يبين القرآن أن من اهتدى فإنما يهتدي لنفسه ومن ضل فإنما يضل عليها، فلا يضر المؤمن ضلال ضال إذا قام بما عليه من البيان والنصيحة، ثم حساب كل امرئ على الله."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ عَلَيْكُمْ أَنفُسَكُمْ ۖ لَا يَضُرُّكُم مَّن ضَلَّ إِذَا ٱهْتَدَيْتُمْ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ تَعْمَلُونَ",
+          "ref": "المائـدة: 105"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ يَٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلْحَقُّ مِن رَّبِّكُمْ ۖ فَمَنِ ٱهْتَدَىٰ فَإِنَّمَا يَهْتَدِى لِنَفْسِهِۦ ۖ وَمَن ضَلَّ فَإِنَّمَا يَضِلُّ عَلَيْهَا ۖ وَمَآ أَنَا۠ عَلَيْكُم بِوَكِيلٍۢ",
+          "ref": "يونس: 108"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ كُلَّ وَاحِدٍ سَيَحْمِلُ حِمْلَ نَفْسِهِ.» (غلاطية 6:5)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ بِهَذَا لِيَفْتَخِرَنَّ ٱلْمُفْتَخِرُ: بِأَنَّهُ يَفْهَمُ وَيَعْرِفُنِي أَنِّي أَنَا ٱلرَّبُّ ٱلصَّانِعُ رَحْمَةً وَقَضَاءً وَعَدْلًا فِي ٱلْأَرْضِ، لِأَنِّي بِهَذِهِ أُسَرُّ، يَقُولُ ٱلرَّبُّ.» (إرميا 9:24)."
+        },
+        {
+          "t": "h2",
+          "x": "س 7: كيف وزع القرآن المسؤولية بين المبلّغ والسامع؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: حمّل القرآن الرسول بلاغًا مبينًا، وحمّل الناس السمع والطاعة، فليس على الرسول إلا البلاغ، وعلى الأمة الاستجابة والعمل، وكل مسؤول عن موقعه."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ أَطِيعُوا۟ ٱللَّهَ وَأَطِيعُوا۟ ٱلرَّسُولَ ۖ فَإِن تَوَلَّوْا۟ فَإِنَّمَا عَلَيْهِ مَا حُمِّلَ وَعَلَيْكُم مَّا حُمِّلْتُمْ ۖ وَإِن تُطِيعُوهُ تَهْتَدُوا۟ ۚ وَمَا عَلَى ٱلرَّسُولِ إِلَّا ٱلْبَلَٰغُ ٱلْمُبِينُ",
+          "ref": "النور: 54"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ يَٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلْحَقُّ مِن رَّبِّكُمْ ۖ فَمَنِ ٱهْتَدَىٰ فَإِنَّمَا يَهْتَدِى لِنَفْسِهِۦ ۖ وَمَن ضَلَّ فَإِنَّمَا يَضِلُّ عَلَيْهَا ۖ وَمَآ أَنَا۠ عَلَيْكُم بِوَكِيلٍۢ",
+          "ref": "يونس: 108"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ بِهَذَا لِيَفْتَخِرَنَّ ٱلْمُفْتَخِرُ: بِأَنَّهُ يَفْهَمُ وَيَعْرِفُنِي أَنِّي أَنَا ٱلرَّبُّ ٱلصَّانِعُ رَحْمَةً وَقَضَاءً وَعَدْلًا فِي ٱلْأَرْضِ، لِأَنِّي بِهَذِهِ أُسَرُّ، يَقُولُ ٱلرَّبُّ.» (إرميا 9:24)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلنَّفْسُ ٱلَّتِي تُخْطِئُ هِيَ تَمُوتُ. اَلِٱبْنُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلْأَبِ، وَٱلْأَبُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلِٱبْنِ. بِرُّ ٱلْبَارِّ عَلَيْهِ يَكُونُ، وَشَرُّ ٱلشِّرِّيرِ عَلَيْهِ يَكُونُ.» (حزقيال 18:20)."
+        },
+        {
+          "t": "h2",
+          "x": "س 8: ما أثر الإيمان بالمسؤولية الفردية في السلوك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: إذا أيقن الإنسان أن الله سائله عن كل صغيرة وكبيرة، حاسب نفسه قبل أن يحاسب، واستقام في السر والعلن، واجتهد في الإصلاح من غير أن ينتظر رقابة الناس."
+        },
+        {
+          "t": "q",
+          "x": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًۭا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
+          "ref": "البقرة: 286"
+        },
+        {
+          "t": "q",
+          "x": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًۭا يَرَهُۥ",
+          "ref": "الزلزلة: 7"
+        },
+        {
+          "t": "q",
+          "x": "وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍۢ شَرًّۭا يَرَهُۥ",
+          "ref": "الزلزلة: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلنَّفْسُ ٱلَّتِي تُخْطِئُ هِيَ تَمُوتُ. اَلِٱبْنُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلْأَبِ، وَٱلْأَبُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلِٱبْنِ. بِرُّ ٱلْبَارِّ عَلَيْهِ يَكُونُ، وَشَرُّ ٱلشِّرِّيرِ عَلَيْهِ يَكُونُ.» (حزقيال 18:20)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَإِذًا كُلُّ وَاحِدٍ مِنَّا سَيُعْطِي عَنْ نَفْسِهِ حِسَابًا لِلهِ» (رومية 14:12)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Carga alguien el pecado de otro?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán afirma que ninguna alma cargada lleva la carga de otra: cada persona responde por sus actos y nadie es juzgado por la culpa ajena aunque sea pariente cercano; eso pertenece a la perfecta justicia divina."
+        },
+        {
+          "t": "q",
+          "x": "Di: “¿Voy, acaso, a buscar un sustentador distinto de Dios, cuando Él es el Sustentador de todos las cosas?”Y todo [el mal] que un ser humano haga recaerá sólo en él; y nadie habrá de soportar la carga de otro. Y, en su momento, habréis de retornar todos a vuestro Sustentador: y entonces Él os hará entender [realmente] todo aquello en lo que solíais diferir.",
+          "ref": "Corán 6:164"
+        },
+        {
+          "t": "q",
+          "x": "Quien elija seguir el camino recto, lo sigue sólo en beneficio propio; y quien elija extraviarse, se extravía sólo en detrimento propio; y nadie habrá de soportar la carga de otro.Además, no castigamos [a una comunidad por el mal que hayan hecho] hasta haberles hecho llegar a un enviado.",
+          "ref": "Corán 17:15"
+        },
+        {
+          "t": "q",
+          "x": "que nadie habrá de cargar con la carga de otro;",
+          "ref": "Corán 53:38"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «De manera que, cada uno de nosotros dará á Dios razón de sí.» (Romanos 14:12)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque cada cual llevará su carga.» (Gálatas 6:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cómo juzga Dios al ser humano por sus obras?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Dios juzga a cada uno según el bien o el mal que adquirió: multiplica la recompensa buena y no oprime al autor del mal, pues no impone a nadie más de lo que puede soportar."
+        },
+        {
+          "t": "q",
+          "x": "\"Dios no impone a nadie sino en la medida de su capacidad: a su favor tendrá el bien que haga, y en su contra el mal que haga.\"¡Oh Sustentador nuestro! ¡No nos culpes si olvidamos o erramos, sin querer!\"¡Oh Sustentador nuestro! ¡No nos impongas una carga como la que impusiste sobre los que nos precedieron! ¡Oh Sustentador nuestro! ¡No nos hagas llevar una carga que no podamos soportar!\"¡Y borra nuestras faltas, perdónanos y concédenos Tu misericordia! ¡Tú eres nuestro Supremo Señor: auxílianos, pues, contra las gentes que rechazan la verdad!\"",
+          "ref": "Corán 2:286"
+        },
+        {
+          "t": "q",
+          "x": "Y, entonces, quien haya hecho el peso de un átomo de bien, lo verá;",
+          "ref": "Corán 99:7"
+        },
+        {
+          "t": "q",
+          "x": "y quien haya hecho el peso de un átomo de mal, lo verá.",
+          "ref": "Corán 99:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque cada cual llevará su carga.» (Gálatas 6:5)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas alábese en esto el que se hubiere de alabar: en entenderme y conocerme, que yo soy Jehová, que hago misericordia, juicio, y justicia en la tierra: porque estas cosas quiero, dice Jehová.» (Jeremías 9:24)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Está el ser humano determinado o es libre en sus actos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán muestra que Dios inspiró al alma su desvío y su piedad y le mostró los dos caminos: quien la purifica triunfa y quien la degrada fracasa; el ser humano elige y responde por su elección."
+        },
+        {
+          "t": "q",
+          "x": "y cómo está imbuido de flaquezas morales y también de conciencia de Dios!",
+          "ref": "Corán 91:8"
+        },
+        {
+          "t": "q",
+          "x": "Dichoso será, en verdad, quien purifique este [ser],",
+          "ref": "Corán 91:9"
+        },
+        {
+          "t": "q",
+          "x": "y realmente perdido estará quien lo cubra [de oscuridad].",
+          "ref": "Corán 91:10"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas alábese en esto el que se hubiere de alabar: en entenderme y conocerme, que yo soy Jehová, que hago misericordia, juicio, y justicia en la tierra: porque estas cosas quiero, dice Jehová.» (Jeremías 9:24)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El alma que pecare, esa morirá: el hijo no llevará por el pecado del padre, ni el padre llevará por el pecado del hijo: la justicia del justo será sobre él, y la impiedad del impío será sobre él.» (Ezequiel 18:20)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Carga la comunidad la culpa del individuo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La responsabilidad de base es individual, pero la comunidad responde por su encargo y su orden: si tolera la injusticia y calla, participa en la culpa; en cambio, el error privado de una persona no lo carga otra."
+        },
+        {
+          "t": "q",
+          "x": "Y NADIE habrá de soportar la carga de otro; y si alguien, agobiado por el peso de su carga, llama [a otro] para que le ayude a llevarla, no podrá [ese otro] cargar con nada de ella, aunque sea un pariente cercano.Así pues, tú sólo puedes advertir [realmente] a los que temen a su Sustentador aun estando Él fuera del alcance de su percepción, y son constantes en la oración, y [saben que] quien crece en pureza se purifica sólo por su propio bien, y [que] hacia Dios es el retorno.",
+          "ref": "Corán 35:18"
+        },
+        {
+          "t": "q",
+          "x": "Quien elija seguir el camino recto, lo sigue sólo en beneficio propio; y quien elija extraviarse, se extravía sólo en detrimento propio; y nadie habrá de soportar la carga de otro.Además, no castigamos [a una comunidad por el mal que hayan hecho] hasta haberles hecho llegar a un enviado.",
+          "ref": "Corán 17:15"
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, Dios os ordena restituir a sus dueños todo lo que os fue encomendado y que cuando juzguéis entre la gente lo hagáis con equidad. En verdad, Dios os exhorta a algo excelente: ciertamente, Dios en verdad todo lo oye, todo lo ve.",
+          "ref": "Corán 4:58"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El alma que pecare, esa morirá: el hijo no llevará por el pecado del padre, ni el padre llevará por el pecado del hijo: la justicia del justo será sobre él, y la impiedad del impío será sobre él.» (Ezequiel 18:20)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «De manera que, cada uno de nosotros dará á Dios razón de sí.» (Romanos 14:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cuál es la responsabilidad humana en su encargo y su lugar?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán ordena devolver el depósito a su dueño y juzgar con equidad: cada responsable responde por su labor y por aquellos a su cargo, y quien cumple su encargo queda libre de culpa y agrada a su Señor."
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, Dios os ordena restituir a sus dueños todo lo que os fue encomendado y que cuando juzguéis entre la gente lo hagáis con equidad. En verdad, Dios os exhorta a algo excelente: ciertamente, Dios en verdad todo lo oye, todo lo ve.",
+          "ref": "Corán 4:58"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «De manera que, cada uno de nosotros dará á Dios razón de sí.» (Romanos 14:12)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque cada cual llevará su carga.» (Gálatas 6:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Daña al creyente el extravío de los demás?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán dice que quien se guía lo hace en beneficio propio y quien se extravía se daña a sí mismo; el creyente no responde por el extravío ajeno si cumple con aclarar y aconsejar, y el juicio de cada uno toca a Dios."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! No sois responsables sino de vosotros mismos: los que andan extraviados no pueden haceros daño si vosotros estáis en el camino recto. A Dios habréis de volver todos: y entonces Él os hará ver [realmente] lo que hacíais [estando vivos].",
+          "ref": "Corán 5:105"
+        },
+        {
+          "t": "q",
+          "x": "DI [Oh Profeta]: “¡Oh gentes! Os ha llegado ahora la verdad venida de vuestro Sustentador. Por tanto, quien elija seguir el camino recto, lo sigue sólo en beneficio propio; y quien elija extraviarse, se extravía sólo en detrimento propio. Y yo no soy responsable de vuestra conducta.”",
+          "ref": "Corán 10:108"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque cada cual llevará su carga.» (Gálatas 6:5)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas alábese en esto el que se hubiere de alabar: en entenderme y conocerme, que yo soy Jehová, que hago misericordia, juicio, y justicia en la tierra: porque estas cosas quiero, dice Jehová.» (Jeremías 9:24)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 7: ¿Cómo reparte el Corán la responsabilidad entre el que transmite y el que escucha?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán encarga al Mensajero la transmisión clara y a la gente oír y obedecer: el Profeta solo debe comunicar, mientras la comunidad responde con su acción, y cada parte rinde cuentas de su papel."
+        },
+        {
+          "t": "q",
+          "x": "Di: \"Obedeced a Dios, y obedeced al Enviado.\"Y si dais la espalda [al Enviado, sabed que] él no tendrá que responder sino de lo que se le ha encargado, y vosotros, de lo que se os ha encargado; pero si le obedecéis, estaréis en el camino recto. Pero el Enviado no está obligado mas que a transmitir con claridad el mensaje [que le ha sido encomendado].",
+          "ref": "Corán 24:54"
+        },
+        {
+          "t": "q",
+          "x": "DI [Oh Profeta]: “¡Oh gentes! Os ha llegado ahora la verdad venida de vuestro Sustentador. Por tanto, quien elija seguir el camino recto, lo sigue sólo en beneficio propio; y quien elija extraviarse, se extravía sólo en detrimento propio. Y yo no soy responsable de vuestra conducta.”",
+          "ref": "Corán 10:108"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas alábese en esto el que se hubiere de alabar: en entenderme y conocerme, que yo soy Jehová, que hago misericordia, juicio, y justicia en la tierra: porque estas cosas quiero, dice Jehová.» (Jeremías 9:24)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El alma que pecare, esa morirá: el hijo no llevará por el pecado del padre, ni el padre llevará por el pecado del hijo: la justicia del justo será sobre él, y la impiedad del impío será sobre él.» (Ezequiel 18:20)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 8: ¿Qué efecto tiene la fe en la responsabilidad individual sobre la conducta?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Cuando la persona se convence de que Dios le preguntará por lo grande y lo pequeño, se examina antes de ser juzgada, se endereza en público y en secreto y trabaja por mejorar sin esperar la mirada ajena."
+        },
+        {
+          "t": "q",
+          "x": "\"Dios no impone a nadie sino en la medida de su capacidad: a su favor tendrá el bien que haga, y en su contra el mal que haga.\"¡Oh Sustentador nuestro! ¡No nos culpes si olvidamos o erramos, sin querer!\"¡Oh Sustentador nuestro! ¡No nos impongas una carga como la que impusiste sobre los que nos precedieron! ¡Oh Sustentador nuestro! ¡No nos hagas llevar una carga que no podamos soportar!\"¡Y borra nuestras faltas, perdónanos y concédenos Tu misericordia! ¡Tú eres nuestro Supremo Señor: auxílianos, pues, contra las gentes que rechazan la verdad!\"",
+          "ref": "Corán 2:286"
+        },
+        {
+          "t": "q",
+          "x": "Y, entonces, quien haya hecho el peso de un átomo de bien, lo verá;",
+          "ref": "Corán 99:7"
+        },
+        {
+          "t": "q",
+          "x": "y quien haya hecho el peso de un átomo de mal, lo verá.",
+          "ref": "Corán 99:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El alma que pecare, esa morirá: el hijo no llevará por el pecado del padre, ni el padre llevará por el pecado del hijo: la justicia del justo será sobre él, y la impiedad del impío será sobre él.» (Ezequiel 18:20)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «De manera que, cada uno de nosotros dará á Dios razón de sí.» (Romanos 14:12)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "المسؤولية في القرآن فردية في أصلها، فلا تزر وازرة وزر أخرى، وكل إنسان مسؤول عن علمه واختياره وعمله. ومع ذلك لا يعيش الإنسان معزولًا، بل يؤدي أمانته في أسرته ومجتمعه، ويأمر بالخير، ثم يكون حسابه على قدر جهده."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En el Corán la responsabilidad es ante todo individual: ninguna alma carga con la de otra y cada persona responde por su conocimiento, su elección y su obra. Aun así, el ser humano no vive aislado: cumple su encargo en la familia y la comunidad, llama al bien y responde según su esfuerzo."
+        }
+      ]
+    }
+  }
+}

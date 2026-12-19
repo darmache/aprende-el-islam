@@ -1,0 +1,475 @@
+{
+  "schemaVersion": 1,
+  "id": "responses-0058",
+  "windowId": "responses",
+  "number": 58,
+  "status": "published",
+  "titles": {
+    "ar": "قصص القرآن وتاريخها عند أهل الكتاب",
+    "es": "Los relatos del Corán y su historia en la gente del Libro"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تحوي التوراة والإنجيل قصصًا عن الأنبياء، ويحكيها القرآن بأسلوب خاص: يركز على الموعظة والتوحيد، ويجمل أو يحذف تفاصيل لا تخدم الهداية، ويصحح ما دخل من خرافة أو تجسيم أو تحريف. فالتشابه بين الروايات لا يعني النقل الحرفي، بل وحدة المصدر الإلهي مع اختلاف الترتيب والغاية. وقد ذكر القرآن أن هذه القصص من أنباء الغيب التي أوحيت، وأن أهل الكتاب يقرأون كتبهم ولا يجدون فيها ما يجزم بتفاصيل كل ذلك. والمسلم يعتقد أن القرآن مهيمن: يصدق الأصل ويصحح ما لحقه من تحريف."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La Torá y el Evangelio contienen historias de profetas, y el Corán las narra con un estilo propio: se centra en la exhortación y la unicidad, resume u omite detalles que no sirven a la guía, y corrige lo que entró de mito, corporalidad o alteración. El parecido entre relatos no implica copia literal, sino unidad del origen divino con distinto orden y finalidad. El Corán dice que estas historias son noticias del oculto reveladas, y que la gente del Libro lee sus libros sin tener certidumbre de todos esos detalles. El musulmán cree que el Corán es custodio: confirma el original y corrige la alteración posterior."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: كيف يحكي القرآن قصص الأنبياء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يحكيها لغاية الهداية: يذكر المواقف الكبرى والعبر، ويحذف التفاصيل التي لا تنفع، ويكررها في مواضع لبيان أغراض مختلفة، وينسب كل نبي إلى الله عبادةً ورسالة، ويبين عاقبة المكذبين والمؤمنين. فالقصة عنده وسيلة تربية لا تسلية."
+        },
+        {
+          "t": "q",
+          "x": "نَحْنُ نَقُصُّ عَلَيْكَ أَحْسَنَ ٱلْقَصَصِ بِمَآ أَوْحَيْنَآ إِلَيْكَ هَٰذَا ٱلْقُرْءَانَ وَإِن كُنتَ مِن قَبْلِهِۦ لَمِنَ ٱلْغَٰفِلِينَ",
+          "ref": "يوسف: 3"
+        },
+        {
+          "t": "q",
+          "x": "وَكُلًّۭا نَّقُصُّ عَلَيْكَ مِنْ أَنۢبَآءِ ٱلرُّسُلِ مَا نُثَبِّتُ بِهِۦ فُؤَادَكَ ۚ وَجَآءَكَ فِى هَٰذِهِ ٱلْحَقُّ وَمَوْعِظَةٌۭ وَذِكْرَىٰ لِلْمُؤْمِنِينَ",
+          "ref": "هود: 120"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَدْءُ ٱلْحِكْمَةِ مَخَافَةُ ٱلرَّبِّ، وَمَعْرِفَةُ ٱلْقُدُّوسِ فَهْمٌ.» (الأمثال 9:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِلَى ٱلْأَبَدِ يَارَبُّ كَلِمَتُكَ مُثَبَّتَةٌ فِي ٱلسَّمَاوَاتِ.» (المزامير 119:89)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: لماذا تختلف تفاصيل القصة عند أهل الكتاب عنها في القرآن؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لأن لكل كتاب منهجًا وسياقًا: التوراة تاريخ مفصّل بلغة بشرية، والإنجيل أناجيل متعددة بأخبار مختلفة، والقرآن يجمع ويصحح ويختصر بقصد الهداية. والقرآن يرى أنه المهيمن على ما قبله، فيقبل ما يوافق ويصحح ما يخالف العقل والوحي."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "لَقَدْ كَانَ فِى قَصَصِهِمْ عِبْرَةٌۭ لِّأُو۟لِى ٱلْأَلْبَٰبِ ۗ مَا كَانَ حَدِيثًۭا يُفْتَرَىٰ وَلَٰكِن تَصْدِيقَ ٱلَّذِى بَيْنَ يَدَيْهِ وَتَفْصِيلَ كُلِّ شَىْءٍۢ وَهُدًۭى وَرَحْمَةًۭ لِّقَوْمٍۢ يُؤْمِنُونَ",
+          "ref": "يوسف: 111"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَزِيدُوا عَلَى ٱلْكَلَامِ ٱلَّذِي أَنَا أُوصِيكُمْ بِهِ وَلَا تُنَقِّصُوا مِنْهُ، لِكَيْ تَحْفَظُوا وَصَايَا ٱلرَّبِّ إِلَهِكُمُ ٱلَّتِي أَنَا أُوصِيكُمْ بِهَا.» (تثنية 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَزِدْ عَلَى كَلِمَاتِهِ لِئَلَّا يُوَبِّخَكَ فَتُكَذَّبَ.» (الأمثال 30:6)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: هل يعني التشابه أن النبي نقل من أهل الكتاب؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يفند القرآن ذلك: كان النبي ﷺ أميًّا لم يقرأ كتبهم، وقد قال المكفرون إنما يعلمه بشر، فرد الله بأنهم لا يقرأون الكتب، وأن هذا القرآن أحسن الحديث ومصدق ما قبله. والوحي تفسير للتوحيد لا نقل بشري."
+        },
+        {
+          "t": "q",
+          "x": "وَلَقَدْ نَعْلَمُ أَنَّهُمْ يَقُولُونَ إِنَّمَا يُعَلِّمُهُۥ بَشَرٌۭ ۗ لِّسَانُ ٱلَّذِى يُلْحِدُونَ إِلَيْهِ أَعْجَمِىٌّۭ وَهَٰذَا لِسَانٌ عَرَبِىٌّۭ مُّبِينٌ",
+          "ref": "النحل: 103"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّا جَعَلْنَٰهُ قُرْءَٰنًا عَرَبِيًّۭا لَّعَلَّكُمْ تَعْقِلُونَ",
+          "ref": "الزخرف: 3"
+        },
+        {
+          "t": "q",
+          "x": "نَحْنُ نَقُصُّ عَلَيْكَ أَحْسَنَ ٱلْقَصَصِ بِمَآ أَوْحَيْنَآ إِلَيْكَ هَٰذَا ٱلْقُرْءَانَ وَإِن كُنتَ مِن قَبْلِهِۦ لَمِنَ ٱلْغَٰفِلِينَ",
+          "ref": "يوسف: 3"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَهُ يَسُوعُ: «إِنَّ أَوَّلَ كُلِّ ٱلْوَصَايَا هِيَ: ٱسْمَعْ يَا إِسْرَائِيلُ. ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (مرقس 12:29)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما موقف القرآن من قصص الأولين في الكتب السابقة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يقر بأن الله أنزل التوراة والإنجيل هدى ونورًا، ويشهد أن فيها ذكرًا للأنبياء، لكنه يبين أن أهل الكتاب اختلفوا وحرفوا بعض الكلم عن مواضعه، ولذلك جاء القرآن مهيمنًا ومصدقًا ومصححًا، يدعو إلى ما لم يتبدل من وحي الله."
+        },
+        {
+          "t": "q",
+          "x": "وَقَفَّيْنَا عَلَىٰٓ ءَاثَٰرِهِم بِعِيسَى ٱبْنِ مَرْيَمَ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ ۖ وَءَاتَيْنَٰهُ ٱلْإِنجِيلَ فِيهِ هُدًۭى وَنُورٌۭ وَمُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ وَهُدًۭى وَمَوْعِظَةًۭ لِّلْمُتَّقِينَ",
+          "ref": "المائـدة: 46"
+        },
+        {
+          "t": "q",
+          "x": "وَلْيَحْكُمْ أَهْلُ ٱلْإِنجِيلِ بِمَآ أَنزَلَ ٱللَّهُ فِيهِ ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَٰٓئِكَ هُمُ ٱلْفَٰسِقُونَ",
+          "ref": "المائـدة: 47"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَزِيدُوا عَلَى ٱلْكَلَامِ ٱلَّذِي أَنَا أُوصِيكُمْ بِهِ وَلَا تُنَقِّصُوا مِنْهُ، لِكَيْ تَحْفَظُوا وَصَايَا ٱلرَّبِّ إِلَهِكُمُ ٱلَّتِي أَنَا أُوصِيكُمْ بِهَا.» (تثنية 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَزِدْ عَلَى كَلِمَاتِهِ لِئَلَّا يُوَبِّخَكَ فَتُكَذَّبَ.» (الأمثال 30:6)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: كيف نفسر ذكر أسماء وأماكن لم ترد في القرآن؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: القرآن لا يذكر كل اسم أو مكان، ويجمع في بعض المواضع بين مجمل ومفصل، والتفسير المعتمد يحتاج نصًّا صحيحًا أو لغة، فما ثبت بسند صحيح قبل، وما جاء من الإسرائيليات فمنه ما يوافق فيقبل ومنه ما يخالف فيرد، ومنه ما يسكت عنه فلا يصدق ولا يكذب."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "بَدِيعُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ أَنَّىٰ يَكُونُ لَهُۥ وَلَدٌۭ وَلَمْ تَكُن لَّهُۥ صَٰحِبَةٌۭ ۖ وَخَلَقَ كُلَّ شَىْءٍۢ ۖ وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌۭ",
+          "ref": "الأنعام: 101"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَدْءُ ٱلْحِكْمَةِ مَخَافَةُ ٱلرَّبِّ، وَمَعْرِفَةُ ٱلْقُدُّوسِ فَهْمٌ.» (الأمثال 9:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مَنْ يُجِيبُ عَنْ أَمْرٍ قَبْلَ أَنْ يَسْمَعَهُ، فَلَهُ حَمَاقَةٌ وَعَارٌ.» (الأمثال 18:13)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ماذا يقول القرآن عن قصص الكتاب المقدس التي تصف أنبياء بأخطاء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ينزه القرآن الأنبياء في أصل رسالتهم وصدقهم، ويبين أنهم بشر قد يقع منهم ما يحتاج إلى استغفار كما في قصة داود، لكنه لا يقبل نسب الفواحش أو الشرور الكبرى إليهم، وقد دافع عن يوسف وموسى ومريم مما يرمون به، لأن عصمة الرسالة تقتضي حفظهم من ذلك."
+        },
+        {
+          "t": "q",
+          "x": "قَالَ مَا خَطْبُكُنَّ إِذْ رَٰوَدتُّنَّ يُوسُفَ عَن نَّفْسِهِۦ ۚ قُلْنَ حَٰشَ لِلَّهِ مَا عَلِمْنَا عَلَيْهِ مِن سُوٓءٍۢ ۚ قَالَتِ ٱمْرَأَتُ ٱلْعَزِيزِ ٱلْـَٰٔنَ حَصْحَصَ ٱلْحَقُّ أَنَا۠ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ وَإِنَّهُۥ لَمِنَ ٱلصَّٰدِقِينَ",
+          "ref": "يوسف: 51"
+        },
+        {
+          "t": "q",
+          "x": "وَدَخَلَ ٱلْمَدِينَةَ عَلَىٰ حِينِ غَفْلَةٍۢ مِّنْ أَهْلِهَا فَوَجَدَ فِيهَا رَجُلَيْنِ يَقْتَتِلَانِ هَٰذَا مِن شِيعَتِهِۦ وَهَٰذَا مِنْ عَدُوِّهِۦ ۖ فَٱسْتَغَٰثَهُ ٱلَّذِى مِن شِيعَتِهِۦ عَلَى ٱلَّذِى مِنْ عَدُوِّهِۦ فَوَكَزَهُۥ مُوسَىٰ فَقَضَىٰ عَلَيْهِ ۖ قَالَ هَٰذَا مِنْ عَمَلِ ٱلشَّيْطَٰنِ ۖ إِنَّهُۥ عَدُوٌّۭ مُّضِلٌّۭ مُّبِينٌۭ",
+          "ref": "القصص: 15"
+        },
+        {
+          "t": "q",
+          "x": "وَبِكُفْرِهِمْ وَقَوْلِهِمْ عَلَىٰ مَرْيَمَ بُهْتَٰنًا عَظِيمًۭا",
+          "ref": "النساء: 156"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَهَذِهِ هِيَ ٱلْحَيَاةُ ٱلْأَبَدِيَّةُ: أَنْ يَعْرِفُوكَ أَنْتَ ٱلْإِلَهَ ٱلْحَقِيقِيَّ وَحْدَكَ وَيَسُوعَ ٱلْمَسِيحَ ٱلَّذِي أَرْسَلْتَهُ.» (يوحنا 17:3)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "س 7: كيف يستفيد القارئ من مقارنة الروايات؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يميز ما اتفقت عليه الكتب من أصول التوحيد والوحي والبعث، فيزداد يقينًا، ويرى ما اختُلف فيه فيرجعه إلى أصول القرآن والسند الصحيح، ويترك التفاصيل غير الثابتة، ويحترم الكتب دون أن يجعلها كلها على مرتبة واحدة من الحفظ."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيْهِ مِن رَّبِّهِۦ وَٱلْمُؤْمِنُونَ ۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيْنَ أَحَدٍۢ مِّن رُّسُلِهِۦ ۚ وَقَالُوا۟ سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ ٱلْمَصِيرُ",
+          "ref": "البقرة: 285"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَزِدْ عَلَى كَلِمَاتِهِ لِئَلَّا يُوَبِّخَكَ فَتُكَذَّبَ.» (الأمثال 30:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِلَى ٱلْأَبَدِ يَارَبُّ كَلِمَتُكَ مُثَبَّتَةٌ فِي ٱلسَّمَاوَاتِ.» (المزامير 119:89)."
+        },
+        {
+          "t": "h2",
+          "x": "س 8: كيف يتعامل المسلم مع تفاصيل القصص غير الثابتة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لا يبني عقيدة على رواية إسرائيلية، فإن وافقت القرآن والسنة الصحيحة قُبلت، وإن خالفت ردت، وإن سُكت عنها لم تصدق ولم تكذب. ويشتغل بما ينفعه: التوحيد والعمل، ويحترم النص القرآني وحده حجة."
+        },
+        {
+          "t": "q",
+          "x": "لَقَدْ كَانَ فِى قَصَصِهِمْ عِبْرَةٌۭ لِّأُو۟لِى ٱلْأَلْبَٰبِ ۗ مَا كَانَ حَدِيثًۭا يُفْتَرَىٰ وَلَٰكِن تَصْدِيقَ ٱلَّذِى بَيْنَ يَدَيْهِ وَتَفْصِيلَ كُلِّ شَىْءٍۢ وَهُدًۭى وَرَحْمَةًۭ لِّقَوْمٍۢ يُؤْمِنُونَ",
+          "ref": "يوسف: 111"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَدْءُ ٱلْحِكْمَةِ مَخَافَةُ ٱلرَّبِّ، وَمَعْرِفَةُ ٱلْقُدُّوسِ فَهْمٌ.» (الأمثال 9:10)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Cómo narra el Corán las historias de los profetas?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Las narra con fin de guía: menciona las grandes situaciones y las lecciones, omite detalles inútiles, las repite en lugares con propósitos distintos, presenta a cada profeta como siervo y mensajero de Dios, y muestra el fin de quienes desmienten y de quienes creen. La historia es para él medio de educación, no de entretenimiento."
+        },
+        {
+          "t": "q",
+          "x": "En la medida en que te revelamos, [Oh Profeta,] este Qur’an, te lo explicamos de la mejor forma posible, ya que antes eras, ciertamente, de los que desconocen [qué es la revelación].",
+          "ref": "Corán 12:3"
+        },
+        {
+          "t": "q",
+          "x": "Y [recuerda:] de todas las historias de los profetas [antiguos] te transmitimos [sólo] aquello con lo que [queremos] dar firmeza a tu corazón: pues por medio de estas [reseñas] te llega la verdad, y también una advertencia y un recordatorio para todos los creyentes.",
+          "ref": "Corán 11:120"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El temor de Jehová es el principio de la sabiduría; y la ciencia de los santos es inteligencia.» (Proverbios 9:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «LAMED. Para siempre, oh Jehová, permanece tu palabra en los cielos.» (Salmos 119:89)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Por qué difieren los detalles de las historias entre la gente del Libro y el Corán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Porque cada libro tiene su método y contexto: la Torá es historia detallada en lenguaje humano, el Evangelio son evangelios múltiples con noticias distintas, y el Corán reúne, corrige y resume con intención de guía. El Corán se ve como custodio de lo anterior: acepta lo que coincide y corrige lo que contradice razón y revelación."
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "Sin duda, en las historias de estos hombres hay una lección para los dotados de perspicacia.[En cuanto a esta revelación,] no podría ser un discurso inventado [por el hombre]: bien al contrario, [es una escritura divina que] confirma la verdad de lo que aún queda [de revelaciones anteriores], exponiendo con claridad todas las cosas, y [ofreciendo] guía y misericordia para una gente dispuesta a creer.",
+          "ref": "Corán 12:111"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No añadiréis á la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordeno.» (Deuteronomio 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No añadas á sus palabras, porque no te reprenda, y seas hallado mentiroso.» (Proverbios 30:6)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿El parecido significa que el Profeta copió de la gente del Libro?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán lo refuta: el Profeta (la paz sea con él) era iletrado y no leía sus libros, y cuando los detractores dijeron que un humano le enseñaba, Dios respondió que esos no leen las Escrituras, y que este Corán es el mejor relato y confirma lo anterior. La revelación es explicación de la unicidad, no copia humana."
+        },
+        {
+          "t": "q",
+          "x": "Y bien sabemos que dicen: “¡Es sólo un hombre quien le imparte [todo] ésto!” --[a pesar de que] la lengua de ese a quien señalan es del todo extraña, mientras que este es un lenguaje árabe, claro [en sí mismo] y que muestra claramente la verdad [de su fuente].",
+          "ref": "Corán 16:103"
+        },
+        {
+          "t": "q",
+          "x": "ciertamente, la hemos hecho un discurso en lengua árabe, para que podáis abarcarla con vuestra razón.",
+          "ref": "Corán 43:3"
+        },
+        {
+          "t": "q",
+          "x": "En la medida en que te revelamos, [Oh Profeta,] este Qur’an, te lo explicamos de la mejor forma posible, ya que antes eras, ciertamente, de los que desconocen [qué es la revelación].",
+          "ref": "Corán 12:3"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús le respondió: El primer mandamiento de todos es: Oye, Israel, el Señor nuestro Dios, el Señor uno es.» (Marcos 12:29)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cuál es la postura del Corán ante las historias antiguas en los Libros anteriores?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Reconoce que Dios reveló la Torá y el Evangelio como guía y luz, y atestigua que mencionan a los profetas, pero aclara que la gente del Libro discrepó y alteró algunas palabras de su lugar. Por eso vino el Corán como custodio, confirmador y corrector, llamando a lo no cambiado de la revelación de Dios."
+        },
+        {
+          "t": "q",
+          "x": "E hicimos que Jesús, el hijo de María, siguiera los pasos de esos [profetas anteriores] en confirmación de la verdad de lo que aún quedaba de la Tora; y le dimos el Evangelio, en el que había guía y luz, como confirmación de la verdad de lo que aún quedaba de la Tora, y como guía y amonestación para los conscientes de Dios.",
+          "ref": "Corán 5:46"
+        },
+        {
+          "t": "q",
+          "x": "Que los seguidores del Evangelio juzguen de acuerdo con lo que Dios ha revelado en él: pues quienes no juzgan en base a lo que Dios ha hecho descender - ¡esos, precisamente, son los perversos!",
+          "ref": "Corán 5:47"
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No añadiréis á la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordeno.» (Deuteronomio 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No añadas á sus palabras, porque no te reprenda, y seas hallado mentiroso.» (Proverbios 30:6)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cómo explicar nombres y lugares que no aparecen en el Corán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán no menciona todo nombre o lugar, y a veces reúne resumen y detalle; la exégesis fiable necesita texto auténtico o lengua. Lo probado por cadena auténtica se acepta, lo que viene de tradiciones israelitas: lo que coincide se recibe, lo que contradice se rechaza, y lo no mencionado no se confirma ni se desmiente."
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "el Creador de los cielos y de la tierra! ¿Cómo sería posible que tuviera un hijo sin que jamás haya existido para Él consorte --pues es Él quien ha creado todo y sólo Él tiene conocimiento de todo?",
+          "ref": "Corán 6:101"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El temor de Jehová es el principio de la sabiduría; y la ciencia de los santos es inteligencia.» (Proverbios 9:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El que responde palabra antes de oir, le es fatuidad y oprobio.» (Proverbios 18:13)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Qué dice el Corán de las historias bíblicas que atribuyen faltas a profetas?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán glorifica a los profetas en su misión y veracidad, y muestra que son humanos y pueden incurrir en algo que requiera pedir perdón, como en el caso de David; pero no acepta atribuirles infamias o grandes males, y defendió a José, Moisés y María de lo que se les imputa, pues la integridad del mensaje exige preservarlos de ello."
+        },
+        {
+          "t": "q",
+          "x": "[Entonces, el rey mandó llamar a esas mujeres; y cuando acudieron,] preguntó: “¿Qué esperabais conseguir cuando quisisteis hacer que José accediera a vuestros deseos?”Las mujeres respondieron: “¡Santo Dios! ¡No percibimos ningún mal [propósito] de su parte!”[Y] la mujer del antiguo amo de José exclamó: “¡Ahora ha salido a la luz la verdad! ¡Fui yo quien quiso hacer que accediera a mis deseos --mientras que él, ciertamente, decía la verdad!”",
+          "ref": "Corán 12:51"
+        },
+        {
+          "t": "q",
+          "x": "Y [un día] entró en la ciudad mientras [la mayoría de] sus habitantes estaban [descansando en sus casas] ajenos a lo que pasaba [en las calles]; y encontró allí a dos hombres peleándose --uno era de su gente, y el otro de sus enemigos. Y el que era de su gente le pidió ayuda contra el que era de sus enemigos --y entonces Moisés le dio un puñetazo, causándole [con ello] la muerte.[Pero luego] dijo [para sí]: \"¡Esto es obra de Satán! Ciertamente, es un enemigo declarado, que extravía [al hombre]!\"",
+          "ref": "Corán 28:15"
+        },
+        {
+          "t": "q",
+          "x": "y por negarse a aceptar la verdad y por la enorme calumnia que profieren contra María,",
+          "ref": "Corán 4:156"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Esta empero es la vida eterna: que te conozcan el solo Dios verdadero, y á Jesucristo, al cual has enviado.» (Juan 17:3)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 7: ¿Qué provecho saca el lector de comparar relatos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Distingue lo que coincide en las Escrituras sobre las raíces de unicidad, revelación y resurrección, con lo que crece en certeza; lo que difiere lo remite a los fundamentos del Corán y a la cadena auténtica; deja los detalles no probados; y respeta los libros sin ponerlos todos en el mismo grado de conservación."
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "El ENVIADO cree en lo que se ha hecho descender sobre él procedente de su Sustentador, y [también] los creyentes: todos creen en Dios, en Sus ángeles, en Sus revelaciones y en Sus enviados, sin hacer distinción entre ninguno de Sus enviados; y dicen:\"Oímos y obedecemos. ¡Concédenos Tu perdón, Oh Sustentador nuestro, pues a Ti es el retorno!",
+          "ref": "Corán 2:285"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No añadas á sus palabras, porque no te reprenda, y seas hallado mentiroso.» (Proverbios 30:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «LAMED. Para siempre, oh Jehová, permanece tu palabra en los cielos.» (Salmos 119:89)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 8: ¿Cómo trata el musulmán los detalles no probados de los relatos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: No edifica doctrina sobre una tradición israelita: si coincide con el Corán y la Sunna auténtica se acepta, si contradice se rechaza, y si se calla sobre ella ni se confirma ni se desmiente. Se ocupa de lo útil: la unicidad y la obra, y solo el texto coránico es prueba."
+        },
+        {
+          "t": "q",
+          "x": "Sin duda, en las historias de estos hombres hay una lección para los dotados de perspicacia.[En cuanto a esta revelación,] no podría ser un discurso inventado [por el hombre]: bien al contrario, [es una escritura divina que] confirma la verdad de lo que aún queda [de revelaciones anteriores], exponiendo con claridad todas las cosas, y [ofreciendo] guía y misericordia para una gente dispuesta a creer.",
+          "ref": "Corán 12:111"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El temor de Jehová es el principio de la sabiduría; y la ciencia de los santos es inteligencia.» (Proverbios 9:10)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "قصص القرآن تهدف إلى الهداية والعبر، وهي تصدق أصل الوحي وتصحح ما دخل على الكتب السابقة من تحريف وخرافة، ولا يعني تشابهها معها نقلًا بشريًّا، فقد نزلت على النبي الأمي. والمسلم يعتقد أن القرآن مهيمن، ويقارن الروايات ليميز الثابت من الإسرائيليات، ويثبت التوحيد والبعث، ويحترم الكتب السابقة دون أن يساوي بينها في الحفظ."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los relatos del Corán buscan la guía y la lección: confirman el origen de la revelación y corrigen lo que entró en las Escrituras anteriores de alteración y mito. Su parecido no implica copia humana, pues descendieron sobre un profeta iletrado. El musulmán cree que el Corán es custodio, compara los relatos para distinguir lo probado de las tradiciones israelitas, afirma la unicidad y la resurrección, y respeta los Libros anteriores sin igualarlos en conservación."
+        }
+      ]
+    }
+  }
+}

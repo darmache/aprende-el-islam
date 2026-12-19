@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "afterlife-0001",
+  "windowId": "afterlife",
+  "number": 1,
+  "status": "published",
+  "titles": {
+    "ar": "الموت: الحقيقة الكبرى في القرآن",
+    "es": "La muerte: la gran realidad en el Corán"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يقدّم القرآن الموت بوصفه حقيقة كبرى لا يستثني أحدًا ولا يفلت منها قوي ولا ضعيف، ثم يربط هذه الحقيقة بالرجوع إلى الله وبالجزاء على ما قدم الإنسان من عمل. لذلك لا يذكره القرآن لمجرد الخوف، بل ليوقظ القلب ويصحح نظرته إلى الدنيا القصيرة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán presenta la muerte como una gran realidad que no exceptúa a nadie, ni al fuerte ni al débil, y la vincula con el retorno a Dios y con la recompensa por las obras realizadas. Por eso no la recuerda solo para infundir temor, sino para despertar el corazón y corregir su mirada sobre la breve vida de este mundo."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "الموت حقيقة عامة في حياة الناس"
+        },
+        {
+          "t": "p",
+          "x": "يقرر القرآن أن الموت يدرك كل نفس، مهما طال عمرها أو عظم شأنها أو اتسعت سلطتها، فلا يفرق بين غني وفقير ولا بين حاكم ومحكوم. وبهذا يضع الإنسان أمام حدٍّ لا حيلة له فيه، مهما جمع من أسباب القوة والمال والجاه، ثم يذكره بأن ما بعد هذا الحد لقاء مع الله وحساب على عمله."
+        },
+        {
+          "t": "q",
+          "x": "كُلُّ نَفْسٍۢ ذَآئِقَةُ ٱلْمَوْتِ ۗ وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ ٱلْقِيَٰمَةِ ۖ فَمَن زُحْزِحَ عَنِ ٱلنَّارِ وَأُدْخِلَ ٱلْجَنَّةَ فَقَدْ فَازَ ۗ وَمَا ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا مَتَٰعُ ٱلْغُرُورِ",
+          "ref": "ال عمران: 185"
+        },
+        {
+          "t": "p",
+          "x": "ولا تعني هذه الحقيقة أن الحياة عبث لا قيمة له، فالقرآن يربط الدنيا بالامتحان والجزاء، ويجعل العمر القصير فرصة للعمل الصالح. أما من ظن أن الموت نهاية كل شيء فقد نظر بعين قاصرة، لأنه رأى انقضاء الأجل ولم ير ما يترتب على الأعمال من ثواب أو عقاب."
+        },
+        {
+          "t": "h2",
+          "x": "لماذا يكرر القرآن حديث الموت؟"
+        },
+        {
+          "t": "p",
+          "x": "يكرر القرآن التذكير بالموت لأنه يكسر الغرور ويعيد ترتيب الأولويات في قلب الإنسان، فينصرف عن التفاخر والتنافس على متاع زائل إلى الاستعداد لرحلة أطول لا تنقضي. وحين يستقر اليقين بأن كل نفس ذائقة الموت، تصبح المحاسبة اليومية أمرًا طبيعيًا قبل أن يأتي الحساب الأكبر بين يدي الله."
+        },
+        {
+          "t": "q",
+          "x": "كُلُّ نَفْسٍۢ ذَآئِقَةُ ٱلْمَوْتِ ۗ وَنَبْلُوكُم بِٱلشَّرِّ وَٱلْخَيْرِ فِتْنَةًۭ ۖ وَإِلَيْنَا تُرْجَعُونَ",
+          "ref": "الأنبياء: 35"
+        },
+        {
+          "t": "p",
+          "x": "فالموت في هذا التصور ليس حادثًا مفاجئًا لا معنى له، بل هو باب ينتقل به الإنسان من دار العمل إلى دار الجزاء. ومن هنا كان التذكير به تربية للنفس، ودفعًا إلى التوبة، وحثًا على الصدق والأمانة وصلة الرحم والإحسان، قبل أن يُغلق بابُ العمل ويبدأ ميزان الآخرة."
+        },
+        {
+          "t": "list",
+          "items": [
+            "الموت يدرك كل نفس دون استثناء",
+            "الحياة الدنيا دار عمل والآخرة دار جزاء",
+            "التذكير بالموت يهذب القلب ويبعث على العمل الصالح"
+          ]
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "La muerte, una realidad universal en la vida humana"
+        },
+        {
+          "t": "p",
+          "x": "El Corán afirma que la muerte alcanza a toda alma, por larga que sea su vida, grande su posición o amplio su poder; no distingue entre rico y pobre ni entre gobernante y gobernado. Coloca al ser humano ante un límite que no puede vencer con dinero, fuerza o prestigio, y a continuación le recuerda el encuentro con Dios y la cuenta de sus obras."
+        },
+        {
+          "t": "q",
+          "x": "Todo ser humano probará la muerte: pero no recibiréis vuestra recompensa íntegra [por lo que habéis hecho] sino hasta el Día de la Resurrección --entonces, quien sea apartado del fuego y conducido al paraíso, ciertamente habrá logrado un triunfo: pues la vida de este mundo no es sino un disfrute engañoso.",
+          "ref": "Corán 3:185"
+        },
+        {
+          "t": "p",
+          "x": "Esta realidad no significa que la vida carezca de valor, porque el Corán une este mundo con la prueba y la retribución, y hace del tiempo breve una ocasión para obrar el bien. Quien cree que la muerte es el fin de todo mira con una vista corta: ve el fin del plazo, pero no ve lo que sigue a las obras, sea recompensa o castigo."
+        },
+        {
+          "t": "h2",
+          "x": "¿Por qué el Corán repite tanto la muerte?"
+        },
+        {
+          "t": "p",
+          "x": "El Corán repite el recuerdo de la muerte porque rompe la soberbia y reordena las prioridades del corazón: lo aparta de la vanagloria y de la rivalidad por bienes pasajeros y lo orienta a prepararse para un viaje más largo y sin fin. Cuando se asienta la certeza de que toda alma probará la muerte, examinarse cada día se vuelve natural antes de la gran Cuenta ante Dios."
+        },
+        {
+          "t": "q",
+          "x": "Todo ser humano ha de saborear la muerte; y os ponemos a prueba tentándoos [a todos] por medio de lo malo y lo bueno [de esta vida]: y todos habréis de retornar a Nosotros.",
+          "ref": "Corán 21:35"
+        },
+        {
+          "t": "p",
+          "x": "En esta visión, la muerte no es un accidente sin sentido, sino la puerta por la que el ser humano pasa de la morada de las obras a la morada de la retribución. Recordarla educa el alma, empuja al arrepentimiento y exhorta a la sinceridad, a la fidelidad, a mantener los vínculos familiares y a hacer el bien, antes de que se cierre la puerta de la acción y comience la balanza de la otra vida."
+        },
+        {
+          "t": "list",
+          "items": [
+            "La muerte alcanza a toda alma sin excepción",
+            "Este mundo es morada de obras y la otra vida, de retribución",
+            "Recordar la muerte purifica el corazón y mueve a obrar el bien"
+          ]
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الموت في القرآن حقيقة كبرى عامة تدرك كل نفس بلا استثناء، وهو انتقال من دار العمل إلى حساب الله وجزائه. ولذلك يذكّر القرآن به مرارًا، ليكسر الغرور ويوقظ القلب ويحث الإنسان على التوبة والعمل الصالح قبل أن ينقضي الأجل ويُغلق باب الاستعداد."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La muerte en el Corán es una gran realidad universal que alcanza a toda alma sin excepción; es el paso de la morada de las obras a la Cuenta y la retribución de Dios. Por eso el Corán la recuerda una y otra vez, para romper la soberbia, despertar el corazón y exhortar al arrepentimiento y a las buenas obras antes de que venza el plazo."
+        }
+      ]
+    }
+  }
+}

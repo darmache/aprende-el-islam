@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "afterlife-0007",
+  "windowId": "afterlife",
+  "number": 7,
+  "status": "published",
+  "titles": {
+    "ar": "حياة الشهداء عند ربهم في القرآن",
+    "es": "La vida de los mártires junto a su Señor en el Corán"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يؤكد القرآن أن الذين قُتلوا في سبيل الله أحياء عند ربهم يُرزقون، وأن حياتهم من نوع لا يدركه الناس بحواسهم الظاهرة. وهذا التقرير يمنح الشهيد مكانة عظيمة، ويعزّي أهله، ويبين أن الموت في سبيل الله ليس فناءً بل انتقال إلى حياة أكرم عند الله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán afirma que quienes fueron muertos por la causa de Dios están vivos junto a su Señor y reciben provisión, y que su vida es de una clase que la gente no percibe con sus sentidos aparentes. Esta afirmación otorga al mártir una posición elevada, consuela a su familia y muestra que morir por la causa de Dios no es aniquilamiento, sino paso a una vida más noble junto a Él."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "الشهداء أحياء عند ربهم"
+        },
+        {
+          "t": "p",
+          "x": "ينهى القرآن عن وصف الذين قُتلوا في سبيل الله بأنهم أموات، ويقرر أنهم أحياء ولكن الناس لا يشعرون بحقيقة حياتهم. فشهادتهم لم تنه وجودهم، بل نقلتهم إلى حياة غيبية عند الله لا تُقاس بمعايير الدنيا، ويرزقهم ربهم فيها رزقًا يليق بمن بذل نفسه في سبيله."
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَقُولُوا۟ لِمَن يُقْتَلُ فِى سَبِيلِ ٱللَّهِ أَمْوَٰتٌۢ ۚ بَلْ أَحْيَآءٌۭ وَلَٰكِن لَّا تَشْعُرُونَ",
+          "ref": "البقرة: 154"
+        },
+        {
+          "t": "p",
+          "x": "وهذا النهي يحمي مشاعر المؤمنين من النظر القاصر الذي يقف عند ظاهر القبر، ثم يحزن كأن الشهيد قد انعدم. فالقرآن يربّي القلب على أن يُقدّر ما عند الله، وأن يرى في التضحية بالنفس امتدادًا للحياة لا انقطاعًا لها، وأن الجسد المدفون ليس كل حقيقة الإنسان."
+        },
+        {
+          "t": "h2",
+          "x": "رزق الشهداء وكرامتهم عند الله"
+        },
+        {
+          "t": "p",
+          "x": "يصف القرآن الشهداء بأنهم أحياء عند ربهم يُرزقون، فهم في نعيم وكرامة لا يعلم كنهها إلا الله. وهذا الرزق الخاص دليل على أن الله قابل منهم بذل أنفسهم، وجعل ذلك سبيلًا إلى رضوانه، فصارت شهادتهم عملًا خالد الذكر لا يضيع عند من لا يضيع عنده شيء."
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَحْسَبَنَّ ٱلَّذِينَ قُتِلُوا۟ فِى سَبِيلِ ٱللَّهِ أَمْوَٰتًۢا ۚ بَلْ أَحْيَآءٌ عِندَ رَبِّهِمْ يُرْزَقُونَ",
+          "ref": "ال عمران: 169"
+        },
+        {
+          "t": "p",
+          "x": "ولا يعني هذا الوصف أن الشهيد يُستثنى من البعث والحساب العام، بل إنه يُكرَّم في البرزخ بحياة خاصة، ثم يُبعث مع الناس يوم القيامة كما يُبعث سائر الخلق. فالخصوصية هنا في العناية الإلهية به منذ لحظة استشهاده، وهي عناية تُطمئن قلوب المؤمنين وتدفعهم إلى الثبات على الحق."
+        },
+        {
+          "t": "list",
+          "items": [
+            "الشهداء أحياء عند ربهم لا يشعر الناس بحياتهم",
+            "يُرزق الشهداء عند الله رزقًا كريمًا",
+            "الشهادة انتقال إلى حياة أكرم لا فناء وانقطاع"
+          ]
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Los mártires están vivos junto a su Señor"
+        },
+        {
+          "t": "p",
+          "x": "El Corán prohíbe describir a quienes fueron muertos por la causa de Dios como muertos, y afirma que están vivos, aunque la gente no percibe la realidad de su vida. Su martirio no puso fin a su existencia, sino que los trasladó a una vida oculta junto a Dios que no se mide con los criterios de este mundo, y su Señor les provee en ella una provisión digna de quien entregó su vida por Él."
+        },
+        {
+          "t": "q",
+          "x": "Y no digáis de los que han caído luchando por la causa de Dios: \"Están muertos\". Al contrario, están vivos, pero no os dais cuenta.",
+          "ref": "Corán 2:154"
+        },
+        {
+          "t": "p",
+          "x": "Esta prohibición protege los sentimientos de los creyentes de la mirada corta que se detiene en la apariencia de la tumba y se aflige como si el mártir hubiera desaparecido. El Corán educa el corazón para que estime lo que hay junto a Dios y vea en el sacrificio de la vida una extensión de la existencia, no su interrupción, y para que comprenda que el cuerpo enterrado no es toda la realidad del ser humano."
+        },
+        {
+          "t": "h2",
+          "x": "La provisión y la nobleza de los mártires junto a Dios"
+        },
+        {
+          "t": "p",
+          "x": "El Corán describe a los mártires como vivos junto a su Señor que reciben provisión, en una delicia y una nobleza cuya esencia solo conoce Dios. Esta provisión especial es prueba de que Dios aceptó de ellos la entrega de sus vidas e hizo de ello un camino hacia Su complacencia, de modo que su martirio se convirtió en una obra de recuerdo imperecedero que no se pierde ante quien nada se pierde."
+        },
+        {
+          "t": "q",
+          "x": "Pero no penséis que quienes han caído por la causa de Dios están muertos. ¡Que va! ¡Están vivos! Tienen su provisión junto a su Sustentador,",
+          "ref": "Corán 3:169"
+        },
+        {
+          "t": "p",
+          "x": "Esta descripción no significa que el mártir quede exceptuado de la resurrección y la Cuenta general, sino que es honrado en el Barzaj con una vida especial y luego resucita con la gente el Día de la Resurrección como el resto de las criaturas. La particularidad está aquí en el cuidado divino hacia él desde el instante de su martirio, un cuidado que tranquiliza los corazones de los creyentes y los mueve a mantenerse firmes en la verdad."
+        },
+        {
+          "t": "list",
+          "items": [
+            "Los mártires están vivos junto a su Señor; la gente no percibe su vida",
+            "Los mártires reciben provisión noble junto a Dios",
+            "El martirio es paso a una vida más noble, no aniquilamiento ni interrupción"
+          ]
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يقرر القرآن أن الشهداء أحياء عند ربهم يُرزقون، وأن حياتهم لا يدركها الناس بحواسهم الظاهرة. فهم مكرمون عند الله منذ استشهادهم، ويُبعثون يوم القيامة مع سائر الخلق. وهذا التقرير يعزّي قلوب المؤمنين ويبين أن بذل النفس في سبيل الله انتقال إلى حياة أكرم لا إلى فناء."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán afirma que los mártires están vivos junto a su Señor y reciben provisión, y que su vida no es percibida por la gente con sus sentidos aparentes. Son honrados junto a Dios desde su martirio y resucitarán el Día de la Resurrección con el resto de las criaturas. Esta afirmación consuela los corazones de los creyentes y muestra que entregar la vida por la causa de Dios es paso a una vida más noble, no aniquilamiento."
+        }
+      ]
+    }
+  }
+}

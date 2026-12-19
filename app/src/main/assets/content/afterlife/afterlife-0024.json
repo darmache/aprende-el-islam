@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "afterlife-0024",
+  "windowId": "afterlife",
+  "number": 24,
+  "status": "published",
+  "titles": {
+    "ar": "ما بعد الموت: تصور قرآني شامل",
+    "es": "Lo que sigue a la muerte: visión coránica integral"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يقدم القرآن تصورًا شاملًا لما بعد الموت: يقبض الموت، ثم حياة البرزخ إلى يوم القيامة، ثم البعث والنشور، والحساب والميزان، ثم الجنة أو النار. ويؤكد أن الموت ليس نهاية، بل انتقال من دار العمل إلى دار الجزاء، وأن الإنسان مخلوق من تراب ثم نطفة ثم مضغة، وأن الله قادر على إعادته كما بدأه. وهذا التصور يهب الحياة معنى: كل لحظة عمل، وكل اختيار مسؤولية، وكل نفس لها مصير."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán ofrece una visión integral de lo que sigue a la muerte: llega la muerte, luego la vida intermedia hasta el Día de la Resurrección, luego el levantamiento y la resurrección, la cuenta y la balanza, y finalmente el Paraíso o el Infierno. Afirma que la muerte no es un final, sino un tránsito de la morada de la obra a la de la retribución, y que el ser humano fue creado de tierra, luego de una gota y de un coágulo, y que Dios puede devolverlo como lo comenzó. Esta visión da sentido a la vida: cada instante es obra, cada elección responsabilidad y cada alma tiene destino."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "مراحل ما بعد الموت في القرآن"
+        },
+        {
+          "t": "p",
+          "x": "يذكر القرآن أن الله خلق الإنسان من تراب ثم نطفة ثم مضغة، ثم ينشئه خلقًا آخر، ثم إنكم بعد ذلك لميتون، ثم إنكم يوم القيامة تحشرون. فالحياة والموت والبعث مراحل في قدرة واحدة."
+        },
+        {
+          "t": "q",
+          "x": "ثُمَّ إِنَّكُم بَعْدَ ذَٰلِكَ لَمَيِّتُونَ",
+          "ref": "المؤمنون: 15"
+        },
+        {
+          "t": "q",
+          "x": "ثُمَّ إِنَّكُمْ يَوْمَ ٱلْقِيَٰمَةِ تُبْعَثُونَ",
+          "ref": "المؤمنون: 16"
+        },
+        {
+          "t": "p",
+          "x": "فالموت مرحلة لا نهاية، والبرزخ بين الدنيا والقيامة، والبعث إحياء للأجساد والنفوس للحساب، ثم الجزاء بالجنة أو النار، وهذا تصور متكامل يعطي الوجود هدفًا."
+        },
+        {
+          "t": "h2",
+          "x": "لماذا يذكر القرآن البعث بعد الخلق؟"
+        },
+        {
+          "t": "p",
+          "x": "لأن من قدر على الخلق الأول أهون عليه النشأة الآخرة، وليرد على من استبعد الإحياء بقوله: من يحيي العظام وهي رميم؟ فيجيب: يحييها الذي أنشأها أول مرة وهو بكل خلق عليم."
+        },
+        {
+          "t": "q",
+          "x": "وَضَرَبَ لَنَا مَثَلًۭا وَنَسِىَ خَلْقَهُۥ ۖ قَالَ مَن يُحْىِ ٱلْعِظَٰمَ وَهِىَ رَمِيمٌۭ",
+          "ref": "يس: 78"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ يُحْيِيهَا ٱلَّذِىٓ أَنشَأَهَآ أَوَّلَ مَرَّةٍۢ ۖ وَهُوَ بِكُلِّ خَلْقٍ عَلِيمٌ",
+          "ref": "يس: 79"
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Etapas tras la muerte en el Corán"
+        },
+        {
+          "t": "p",
+          "x": "El Corán dice que Dios creó al ser humano de tierra, luego de una gota y un coágulo, luego lo produce como nueva creación; después de eso moriréis y luego seréis reunidos en el Día de la Resurrección. Vida, muerte y resurrección son etapas de un mismo poder."
+        },
+        {
+          "t": "q",
+          "x": "Y luego, ¡ciertamente!, después de esto habréis de morir;",
+          "ref": "Corán 23:15"
+        },
+        {
+          "t": "q",
+          "x": "y luego, ¡ciertamente!, seréis resucitados el Día de la Resurrección.",
+          "ref": "Corán 23:16"
+        },
+        {
+          "t": "p",
+          "x": "La muerte es una etapa y no un final, el Barzaj media entre este mundo y la Hora, la resurrección revive cuerpos y almas para la cuenta, y luego viene la retribución con el Paraíso o el Infierno: una visión integral que da a la existencia un propósito."
+        },
+        {
+          "t": "h2",
+          "x": "¿Por qué el Corán recuerda la resurrección tras la creación?"
+        },
+        {
+          "t": "p",
+          "x": "Porque quien pudo con la primera creación tiene más fácil la segunda, y para responder a quien rechaza la resurrección preguntando quién vivificará los huesos podridos; la respuesta: quien los originó la primera vez, y Él es conocedor de toda creación."
+        },
+        {
+          "t": "q",
+          "x": "¡Y [ahora argumenta acerca de Nosotros, y] piensa de Nosotros en términos de comparación, olvidándose de cómo él mismo fue creado! [Y así] dice: “¿Quién dará vida a unos huesos convertidos en polvo?”",
+          "ref": "Corán 36:78"
+        },
+        {
+          "t": "q",
+          "x": "Di: “Aquel que los creó por vez primera les dará vida [de nuevo], ya que Él conoce bien cada [aspecto de la] creación:",
+          "ref": "Corán 36:79"
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "ما بعد الموت في القرآن سلسلة متصلة: قبض، فبرزخ، فبعث وحشر، فحساب وميزان، فجنة أو نار، والموت انتقال لا نهاية. والله الذي خلق الإنسان أولًا قادر على إعادته، وهذا التصور يجعل الحياة عملًا واختيارًا ومسؤولية، ويجعل العبد مطيعًا محسنًا مستعدًا ليوم يقابل فيه ربه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Lo que sigue a la muerte en el Corán es una cadena: la toma del alma, el Barzaj, el levantamiento y la resurrección, la cuenta y la balanza, y el Paraíso o el Infierno; la muerte es tránsito, no final. El Dios que creó al ser humano primero puede devolverlo, y esta visión hace de la vida obra, elección y responsabilidad, y del siervo alguien obediente, bondadoso y preparado para el día en que encontrará a su Señor."
+        }
+      ]
+    }
+  }
+}

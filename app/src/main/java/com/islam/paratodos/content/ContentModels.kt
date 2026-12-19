@@ -163,7 +163,7 @@ data class SearchHit(
 
 /** Límites por defecto si windows.json no los declara. */
 object ContentDefaults {
-    const val MAX_WINDOWS = 20
+    const val MAX_WINDOWS = 21
     const val MAX_LESSONS_PER_WINDOW = 120
-    const val MAX_LESSONS = 2400
+    const val MAX_LESSONS = 2520
 }

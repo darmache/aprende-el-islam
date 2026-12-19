@@ -1,0 +1,503 @@
+{
+  "schemaVersion": 1,
+  "id": "responses-0102",
+  "windowId": "responses",
+  "number": 102,
+  "status": "published",
+  "titles": {
+    "ar": "التوبة والاستغفار",
+    "es": "El arrepentimiento y la petición de perdón"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التوبة في القرآن رجوع صادق عن الذنب وعزم على الإصلاح، والاستغفار طلب المغفرة مع الحياء والندم ورد الحقوق. وتتناول الآيات قبول الله للتائبين مهما عظم ذنبهم، وشرطها قبل الغرغرة وحضور الموت، وأثرها في حياة الإنسان وطمأنينته، وتوافقها مع دعوة الكتاب المقدس إلى الاعتراف والتوبة والرجوع إلى الله بقلب منكسر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El arrepentimiento en el Corán es retorno sincero del pecado y propósito de enmienda; pedir perdón une súplica, pesar y restitución de derechos. Las aleyas tratan la acogida de los arrepentidos, su plazo antes de la agonía y su fruto en la vida, en acuerdo con la llamada bíblica a confesar y volver a Dios con corazón contrito."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما معنى التوبة النصوح في القرآن؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: التوبة النصوح رجوع خالص يترك فيه الإنسان الذنب ويندم عليه ويعزم ألا يعود إليه، مع رد الحقوق إلى أصحابها، وهي توبة يغفر الله بها ويبدل السيئات حسنات بالتوبة والعمل الصالح."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ تُوبُوٓا۟ إِلَى ٱللَّهِ تَوْبَةًۭ نَّصُوحًا عَسَىٰ رَبُّكُمْ أَن يُكَفِّرَ عَنكُمْ سَيِّـَٔاتِكُمْ وَيُدْخِلَكُمْ جَنَّٰتٍۢ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ يَوْمَ لَا يُخْزِى ٱللَّهُ ٱلنَّبِىَّ وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ ۖ نُورُهُمْ يَسْعَىٰ بَيْنَ أَيْدِيهِمْ وَبِأَيْمَٰنِهِمْ يَقُولُونَ رَبَّنَآ أَتْمِمْ لَنَا نُورَنَا وَٱغْفِرْ لَنَآ ۖ إِنَّكَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌۭ",
+          "ref": "التحريم: 8"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا قِيلَ لَهُمُ ٱسْجُدُوا۟ لِلرَّحْمَٰنِ قَالُوا۟ وَمَا ٱلرَّحْمَٰنُ أَنَسْجُدُ لِمَا تَأْمُرُنَا وَزَادَهُمْ نُفُورًۭا ۩",
+          "ref": "الفرقان: 60"
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَقُولُ لَكُمْ: إِنَّهُ هَكَذَا يَكُونُ فَرَحٌ فِي ٱلسَّمَاءِ بِخَاطِئٍ وَاحِدٍ يَتُوبُ أَكْثَرَ مِنْ تِسْعَةٍ وَتِسْعِينَ بَارًّا لَا يَحْتَاجُونَ إِلَى تَوْبَةٍ.» (لوقا 15:7)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَعْتَرِفُ لَكَ بِخَطِيَّتِي وَلَا أَكْتُمُ إِثْمِي. قُلْتُ: «أَعْتَرِفُ لِلرَّبِّ بِذَنْبِي» وَأَنْتَ رَفَعْتَ أَثَامَ خَطِيَّتِي. سِلَاهْ.» (المزامير 32:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما شروط قبول التوبة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: تشمل شروط التوبة ترك الذنب والندم الصادق والعزم على عدم العودة ورد الحقوق لأهلها، ثم الإكثار من الأعمال الصالحة، فالتوبة عمل قلبي ولساني وفعلي يقوم به التائب قبل فوات الأوان."
+        },
+        {
+          "t": "q",
+          "x": "وَمَن يَعْمَلْ سُوٓءًا أَوْ يَظْلِمْ نَفْسَهُۥ ثُمَّ يَسْتَغْفِرِ ٱللَّهَ يَجِدِ ٱللَّهَ غَفُورًۭا رَّحِيمًۭا",
+          "ref": "النساء: 110"
+        },
+        {
+          "t": "q",
+          "x": "وَأَقِمِ ٱلصَّلَوٰةَ طَرَفَىِ ٱلنَّهَارِ وَزُلَفًۭا مِّنَ ٱلَّيْلِ ۚ إِنَّ ٱلْحَسَنَٰتِ يُذْهِبْنَ ٱلسَّيِّـَٔاتِ ۚ ذَٰلِكَ ذِكْرَىٰ لِلذَّٰكِرِينَ",
+          "ref": "هود: 114"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اِعْتَرِفُوا بَعْضُكُمْ لِبَعْضٍ بِٱلزَلَّاتِ، وَصَلُّوا بَعْضُكُمْ لِأَجْلِ بَعْضٍ، لِكَيْ تُشْفَوْا. طَلِبَةُ ٱلْبَارِّ تَقْتَدِرُ كَثِيرًا فِي فِعْلِهَا.» (يعقوب 5:16)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَلْبًا نَقِيًّا ٱخْلُقْ فِيَّ يَا ٱللهُ، وَرُوحًا مُسْتَقِيمًا جَدِّدْ فِي دَاخِلِي.» (المزامير 51:10)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: هل يغفر الله الذنوب جميعا للتائبين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يدعو القرآن من أسرفوا على أنفسهم ألا يقنطوا من رحمة الله، ويبشرهم بأن الله يغفر الذنوب جميعا لمن تاب وآمن وعمل صالحا، فلا ذنب يغلق باب الرحمة في وجه التائب الصادق."
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَلُمَّ نَتَحَاجَجْ، يَقُولُ ٱلرَّبُّ. إِنْ كَانَتْ خَطَايَاكُمْ كَٱلْقِرْمِزِ تَبْيَضُّ كَٱلثَّلْجِ. إِنْ كَانَتْ حَمْرَاءَ كَٱلدُّودِيِّ تَصِيرُ كَٱلصُّوفِ.» (إشعياء 1:18)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «آثَامٌ قَدْ قَوِيَتْ عَلَيَّ. مَعَاصِينَا أَنْتَ تُكَفِّرُ عَنْهَا.» (المزامير 65:3)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: متى تنتهي فرصة التوبة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ينبه القرآن إلى أن التوبة لا تقبل حين يحضر الموت ويغرغر العبد، ولا توبة عند طلوع الشمس من مغربها، فباب التوبة مفتوح في زمن التكليف والاختيار، ويُحرص المؤمن على المبادرة قبل انقضاء الأجل."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلتَّوْبَةُ عَلَى ٱللَّهِ لِلَّذِينَ يَعْمَلُونَ ٱلسُّوٓءَ بِجَهَٰلَةٍۢ ثُمَّ يَتُوبُونَ مِن قَرِيبٍۢ فَأُو۟لَٰٓئِكَ يَتُوبُ ٱللَّهُ عَلَيْهِمْ ۗ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+          "ref": "النساء: 17"
+        },
+        {
+          "t": "q",
+          "x": "وَلَيْسَتِ ٱلتَّوْبَةُ لِلَّذِينَ يَعْمَلُونَ ٱلسَّيِّـَٔاتِ حَتَّىٰٓ إِذَا حَضَرَ أَحَدَهُمُ ٱلْمَوْتُ قَالَ إِنِّى تُبْتُ ٱلْـَٰٔنَ وَلَا ٱلَّذِينَ يَمُوتُونَ وَهُمْ كُفَّارٌ ۚ أُو۟لَٰٓئِكَ أَعْتَدْنَا لَهُمْ عَذَابًا أَلِيمًۭا",
+          "ref": "النساء: 18"
+        },
+        {
+          "t": "q",
+          "x": "هَلْ يَنظُرُونَ إِلَّآ أَن تَأْتِيَهُمُ ٱلْمَلَٰٓئِكَةُ أَوْ يَأْتِىَ رَبُّكَ أَوْ يَأْتِىَ بَعْضُ ءَايَٰتِ رَبِّكَ ۗ يَوْمَ يَأْتِى بَعْضُ ءَايَٰتِ رَبِّكَ لَا يَنفَعُ نَفْسًا إِيمَٰنُهَا لَمْ تَكُنْ ءَامَنَتْ مِن قَبْلُ أَوْ كَسَبَتْ فِىٓ إِيمَٰنِهَا خَيْرًۭا ۗ قُلِ ٱنتَظِرُوٓا۟ إِنَّا مُنتَظِرُونَ",
+          "ref": "الأنعام: 158"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَمَا وُضِعَ لِلنَّاسِ أَنْ يَمُوتُوا مَرَّةً ثُمَّ بَعْدَ ذَلِكَ ٱلدَّيْنُونَةُ،» (عبرانيين 9:27)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: كيف يعالج الاستغفار اليأس من رحمة الله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يمنع القرآن القنوط ويأمر بسؤال الله المغفرة والرحمة، ويحذر من القنوط الذي يصد العبد عن الرجوع، فيحيا التائب بالأمل والعمل، ويستغفر وهو يعلم أن ربه غفور رحيم يحب التوابين."
+        },
+        {
+          "t": "q",
+          "x": "يَٰبَنِىَّ ٱذْهَبُوا۟ فَتَحَسَّسُوا۟ مِن يُوسُفَ وَأَخِيهِ وَلَا تَا۟يْـَٔسُوا۟ مِن رَّوْحِ ٱللَّهِ ۖ إِنَّهُۥ لَا يَا۟يْـَٔسُ مِن رَّوْحِ ٱللَّهِ إِلَّا ٱلْقَوْمُ ٱلْكَٰفِرُونَ",
+          "ref": "يوسف: 87"
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "q",
+          "x": "وَٱسْتَغْفِرُوا۟ رَبَّكُمْ ثُمَّ تُوبُوٓا۟ إِلَيْهِ ۚ إِنَّ رَبِّى رَحِيمٌۭ وَدُودٌۭ",
+          "ref": "هود: 90"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَرِيبٌ هُوَ ٱلرَّبُّ مِنَ ٱلْمُنْكَسِرِي ٱلْقُلُوبِ، وَيُخَلِّصُ ٱلْمُنْسَحِقِي ٱلرُّوحِ.» (المزامير 34:18)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَرِحِينَ فِي ٱلرَّجَاءِ، صَابِرِينَ فِي ٱلضِّيْقِ، مُواظِبِينَ عَلَى ٱلصَّلَاةِ،» (رومية 12:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: من هو أول تائب علمنا القرآن؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يعرض القرآن آدم مثالا أول للتوبة، إذ تلقى من ربه كلمات فتاب عليه، ثم أظهر للناس طريق الرجوع والاعتراف بالذنب والسؤال عن الهداية، فلم ييأس من رحمة ربه ولم يصر على زلته."
+        },
+        {
+          "t": "q",
+          "x": "فَتَلَقَّىٰٓ ءَادَمُ مِن رَّبِّهِۦ كَلِمَٰتٍۢ فَتَابَ عَلَيْهِ ۚ إِنَّهُۥ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+          "ref": "البقرة: 37"
+        },
+        {
+          "t": "q",
+          "x": "ثُمَّ ٱجْتَبَٰهُ رَبُّهُۥ فَتَابَ عَلَيْهِ وَهَدَىٰ",
+          "ref": "طه: 122"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ذَبَائِحُ ٱللهِ هِيَ رُوحٌ مُنْكَسِرَةٌ. ٱلْقَلْبُ ٱلْمُنْكَسِرُ وَٱلْمُنْسَحِقُ يَا ٱللهُ لَا تَحْتَقِرُهُ.» (المزامير 51:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَقُومُ وَأَذْهَبُ إِلَى أَبِي وَأَقُولُ لَهُ: يَا أَبِي، أَخْطَأْتُ إِلَى ٱلسَّمَاءِ وَقُدَّامَكَ،» (لوقا 15:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 7: كيف ترتبط التوبة برحمة الله الواسعة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: كتب الله على نفسه الرحمة، وجعل التوبة الصادقة سبب قبول العمل وغفران الذنب، فهو يحب التوابين ويتوب على من تاب، ورحمته وسعت كل شيء، فيتوجه التائب إلى ربه لا إلى يأسه وقنوطه."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَٱكْتُبْ لَنَا فِى هَٰذِهِ ٱلدُّنْيَا حَسَنَةًۭ وَفِى ٱلْءَاخِرَةِ إِنَّا هُدْنَآ إِلَيْكَ ۚ قَالَ عَذَابِىٓ أُصِيبُ بِهِۦ مَنْ أَشَآءُ ۖ وَرَحْمَتِى وَسِعَتْ كُلَّ شَىْءٍۢ ۚ فَسَأَكْتُبُهَا لِلَّذِينَ يَتَّقُونَ وَيُؤْتُونَ ٱلزَّكَوٰةَ وَٱلَّذِينَ هُم بِـَٔايَٰتِنَا يُؤْمِنُونَ",
+          "ref": "الأعراف: 156"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا جَآءَكَ ٱلَّذِينَ يُؤْمِنُونَ بِـَٔايَٰتِنَا فَقُلْ سَلَٰمٌ عَلَيْكُمْ ۖ كَتَبَ رَبُّكُمْ عَلَىٰ نَفْسِهِ ٱلرَّحْمَةَ ۖ أَنَّهُۥ مَنْ عَمِلَ مِنكُمْ سُوٓءًۢا بِجَهَٰلَةٍۢ ثُمَّ تَابَ مِنۢ بَعْدِهِۦ وَأَصْلَحَ فَأَنَّهُۥ غَفُورٌۭ رَّحِيمٌۭ",
+          "ref": "الأنعام: 54"
+        },
+        {
+          "t": "q",
+          "x": "وَيَسْـَٔلُونَكَ عَنِ ٱلْمَحِيضِ ۖ قُلْ هُوَ أَذًۭى فَٱعْتَزِلُوا۟ ٱلنِّسَآءَ فِى ٱلْمَحِيضِ ۖ وَلَا تَقْرَبُوهُنَّ حَتَّىٰ يَطْهُرْنَ ۖ فَإِذَا تَطَهَّرْنَ فَأْتُوهُنَّ مِنْ حَيْثُ أَمَرَكُمُ ٱللَّهُ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلتَّوَّٰبِينَ وَيُحِبُّ ٱلْمُتَطَهِّرِينَ",
+          "ref": "البقرة: 222"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَكُونُوا رُحَمَاءَ كَمَا أَنَّ أَبَاكُمْ أَيْضًا رَحِيمٌ.» (لوقا 6:36)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِلرُّحَمَاءِ، لِأَنَّهُمْ يُرْحَمُونَ.» (متى 5:7)."
+        },
+        {
+          "t": "h2",
+          "x": "س 8: ما أثر التوبة في حياة الإنسان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ثمرة التوبة طمأنينة القلب وزوال الخوف من العاقبة، مع الإقبال على العمل الصالح ورد المظالم، فالحسنات يذهبن السيئات، ويحيا الإنسان مستقبله بغير ثقل الذنب ولا إصرار على الباطل."
+        },
+        {
+          "t": "q",
+          "x": "وَأَقِمِ ٱلصَّلَوٰةَ طَرَفَىِ ٱلنَّهَارِ وَزُلَفًۭا مِّنَ ٱلَّيْلِ ۚ إِنَّ ٱلْحَسَنَٰتِ يُذْهِبْنَ ٱلسَّيِّـَٔاتِ ۚ ذَٰلِكَ ذِكْرَىٰ لِلذَّٰكِرِينَ",
+          "ref": "هود: 114"
+        },
+        {
+          "t": "q",
+          "x": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًۭا يَرَهُۥ",
+          "ref": "الزلزلة: 7"
+        },
+        {
+          "t": "q",
+          "x": "وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍۢ شَرًّۭا يَرَهُۥ",
+          "ref": "الزلزلة: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكِنْ قَبْلَ كُلِّ شَيْءٍ، لِتَكُنْ مَحَبَّتُكُمْ بَعْضِكُمْ لِبَعْضٍ شَدِيدَةً، لِأَنَّ ٱلْمَحَبَّةَ تَسْتُرُ كَثْرَةً مِنَ ٱلْخَطَايَا.» (1 بطرس 4:8)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَلْيَعْلَمْ أَنَّ مَنْ رَدَّ خَاطِئًا عَنْ ضَلَالِ طَرِيقِهِ، يُخَلِّصُ نَفْسًا مِنَ ٱلْمَوْتِ، وَيَسْتُرُ كَثْرَةً مِنَ ٱلْخَطَايَا.» (يعقوب 5:20)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué significa el arrepentimiento sincero en el Corán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El arrepentimiento sincero es retorno puro: se deja el pecado, se lamenta y se decide no volver a él, restituyendo los derechos a sus dueños; con él Dios perdona y trueca las malas acciones en buenas cuando se unen a la enmienda y a las buenas obras."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Volveos a Dios con arrepentimiento sincero: puede que vuestro Sustentador borre vuestras malas acciones, y os haga entrar en jardines por los que corren arroyos, el Día en el que Dios no avergonzará al Profeta ni a los que comparten su fe: su luz se extenderá delante de ellos, y a su derecha; [y] suplicarán: “¡Oh Sustentador nuestro! ¡Completa nuestra luz, y perdona nuestros pecados: ciertamente, Tú tienes poder para disponer cualquier cosa!”",
+          "ref": "Corán 66:8"
+        },
+        {
+          "t": "q",
+          "x": "Sin embargo, cuando se les dice [a los que se empeñan en negar la verdad]: \"Postraos ante el Más Misericordioso,\" suelen decir: \"¿Y qué es el Más Misericordioso? ¿Vamos a postrarnos ante lo que tú nos ordenes [adorar]?\" --y esta [llamada tuya] sólo aumenta su aversión.",
+          "ref": "Corán 25:60"
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Os digo, que así habrá más gozo en el cielo de un pecador que se arrepiente, que de noventa y nueve justos, que no necesitan arrepentimiento.» (Lucas 15:7)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mi pecado te declaré, y no encubrí mi iniquidad. Confesaré, dije, contra mí mis rebeliones á Jehová; y tú perdonaste la maldad de mi pecado. (Selah.)» (Salmos 32:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cuáles son las condiciones para aceptar el arrepentimiento?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Las condiciones del arrepentimiento incluyen dejar el pecado, el pesar sincero, la decisión de no reincidir y restituir los derechos a sus titulares, multiplicando además las buenas obras: es acto del corazón, de la palabra y de los hechos realizado antes de que sea tarde."
+        },
+        {
+          "t": "q",
+          "x": "Sin embargo, quien obre mal o sea injusto consigo mismo y luego pida perdón a Dios, hallará que Dios es indulgente, dispensador de gracia:",
+          "ref": "Corán 4:110"
+        },
+        {
+          "t": "q",
+          "x": "Y sé constante en la oración al comienzo y al final del día, y también durante la primera parte de la noche: pues, en verdad, las buenas acciones borran las malas: esto es un recordatorio para todos los que recuerdan [a Dios].",
+          "ref": "Corán 11:114"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Confesaos vuestras faltas unos á otros, y rogad los unos por los otros, para que seáis sanos; la oración del justo, obrando eficazmente, puede mucho.» (Santiago 5:16)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Crea en mí, oh Dios, un corazón limpio; y renueva un espíritu recto dentro de mí.» (Salmos 51:10)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Perdona Dios todos los pecados a quien se arrepiente?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán exhorta a no desesperar de la misericordia divina y anuncia que Dios perdona todos los pecados a quien se arrepiente, cree y obra el bien."
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Venid luego, dirá Jehová, y estemos á cuenta: si vuestros pecados fueren como la grana, como la nieve serán emblanquecidos: si fueren rojos como el carmesí, vendrán á ser como blanca lana.» (Isaías 1:18)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Palabras de iniquidades me sobrepujaron: mas nuestras rebeliones tú las perdonarás.» (Salmos 65:3)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cuándo termina la oportunidad del arrepentimiento?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán advierte que el arrepentimiento no se acepta cuando llega la muerte y el alma agoniza, ni al salir el sol por el ocaso; la puerta permanece abierta durante el tiempo de responsabilidad y elección, por lo que el creyente se apresura antes de que venza su plazo."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, Dios sólo acepta el arrepentimiento de aquellos que habiendo hecho el mal por ignorancia, se arrepienten antes de que se les pase su plazo: a estos se vuelve Dios en Su misericordia --pues Dios es omnisciente, sabio;",
+          "ref": "Corán 4:17"
+        },
+        {
+          "t": "q",
+          "x": "pero no será aceptado el arrepentimiento de aquellos que hacen el mal hasta que, viendo próxima su muerte, dicen: “En verdad, ahora me arrepiento”; ni el de aquellos que mueren mientras [siguen aún] negando la verdad: para esos hemos preparado un castigo doloroso.",
+          "ref": "Corán 4:18"
+        },
+        {
+          "t": "q",
+          "x": "¿Esperan, acaso, que se les aparezcan los ángeles, o que se les aparezca tu Sustentador, o que aparezcan algunos de los portentos [finales] de tu Sustentador? [Pero] cuando aparezcan los portentos de tu Sustentador, de nada le servirá creer a ningún ser humano que no haya creído antes o que, habiendo creído, no hubiera hecho buenas obras.Di: “¡Esperad, [pues, Oh incrédulos, el Último Día:] ciertamente, nosotros [los creyentes] estamos también esperando!”",
+          "ref": "Corán 6:158"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y de la manera que está establecido á los hombres que mueran una vez, y después el juicio;» (Hebreos 9:27)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cómo cura la petición de perdón la desesperación?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán prohíbe la desesperación, ordena pedir perdón y misericordia y advierte contra el abatimiento que aparta del retorno; quien pide perdón vive con esperanza y acción, sabiendo que su Señor es Indulgente y Misericordioso y ama a los que vuelven a Él."
+        },
+        {
+          "t": "q",
+          "x": "[Así que,] Oh hijos míos, id y averiguad lo que podáis acerca de José y de su hermano; y no desesperéis de la vivificante misericordia de Dios: en verdad, sólo las gentes que niegan la verdad pueden desesperar de la vivificante misericordia de Dios.”",
+          "ref": "Corán 12:87"
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "q",
+          "x": "Pedid, pues, perdón a vuestro Sustentador por vuestros pecados, y luego volvéos a Él arrepentidos --pues, ciertamente, mi Sustentador es dispensador de gracia, una fuente de amor!”",
+          "ref": "Corán 11:90"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Cercano está Jehová á los quebrantados de corazón; y salvará á los contritos de espíritu.» (Salmos 34:18)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Gozosos en la esperanza; sufridos en la tribulación; constantes en la oración;» (Romanos 12:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Quién fue el primer arrepentido que enseña el Corán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán presenta a Adán como primer ejemplo de arrepentimiento: recibió palabras de su Señor, quien se volvió hacia él, y mostró a los hombres el camino del retorno, la confesión de la falta y la súplica de guía, sin desesperar de la misericordia ni insistir en su error."
+        },
+        {
+          "t": "q",
+          "x": "Luego Adán recibió palabras [de guía] de su Sustentador, que aceptó su arrepentimiento: pues, en verdad, sólo Él es el Aceptador de Arrepentimiento, el Dispensador de Gracia.",
+          "ref": "Corán 2:37"
+        },
+        {
+          "t": "q",
+          "x": "Luego, [no obstante,] su Sustentador lo eligió [para Su gracia], aceptó su arrepentimiento, y le concedió Su guía,",
+          "ref": "Corán 20:122"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Los sacrificios de Dios son el espíritu quebrantado: al corazón contrito y humillado no despreciarás tú, oh Dios.» (Salmos 51:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Me levantaré, é iré á mi padre, y le diré: Padre, he pecado contra el cielo, y contra ti;» (Lucas 15:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 7: ¿Cómo se relaciona el arrepentimiento con la misericordia divina?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Dios se prescribió a Sí mismo la misericordia e hizo del arrepentimiento sincero causa de aceptación de las obras y perdón de las faltas: ama a quienes vuelven y perdona a quien se arrepiente, y Su misericordia abarca todo, por lo que el arrepentido se dirige a su Señor y no a su desesperanza."
+        },
+        {
+          "t": "q",
+          "x": "Y dispón para nosotros lo bueno en esta vida y también en la Otra Vida: ¡ciertamente, nos hemos vuelto a Ti arrepentidos!”[Dios] respondió: “Inflijo Mi castigo a quien quiero --pero Mi misericordia abarca todas las cosas: y la decretaré para aquellos que sean conscientes de Mí, que gasten en limosnas y que crean en Nuestros mensajes --",
+          "ref": "Corán 7:156"
+        },
+        {
+          "t": "q",
+          "x": "Y cuando vengan a ti quienes creen en Nuestros mensajes, di: “La paz sea con vosotros. Vuestro Sustentador se ha prescrito a Sí mismo la ley de la misericordia --de forma que si uno de vosotros comete una mala acción por ignorancia y luego se arrepiente y vive rectamente, Él será [con él] perdonador, dispensador de gracia.”",
+          "ref": "Corán 6:54"
+        },
+        {
+          "t": "q",
+          "x": "Y TE preguntarán acerca de la menstruación. Di: \"Es un estado de impureza. Así pues, manteneos apartados de las mujeres durante la menstruación, y no os acerquéis a ellas hasta que queden limpias; y cuando queden limpias, id a ellas como Dios os ha ordenado.\"Ciertamente, Dios ama a los que se vuelven a Él arrepentidos, y ama a los que se purifican.",
+          "ref": "Corán 2:222"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sed pues misericordiosos, como también vuestro Padre es misericordioso.» (Lucas 6:36)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los misericordiosos: porque ellos alcanzarán misericordia.» (Mateo 5:7)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 8: ¿Qué efecto tiene el arrepentimiento en la vida humana?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El fruto del arrepentimiento es la serenidad del corazón y la desaparición del temor al desenlace, junto con la vuelta a las buenas obras y la reparación de agravios: las buenas acciones alejan las malas, y la persona vive su futuro sin el peso de la culpa ni la obstinación en el mal."
+        },
+        {
+          "t": "q",
+          "x": "Y sé constante en la oración al comienzo y al final del día, y también durante la primera parte de la noche: pues, en verdad, las buenas acciones borran las malas: esto es un recordatorio para todos los que recuerdan [a Dios].",
+          "ref": "Corán 11:114"
+        },
+        {
+          "t": "q",
+          "x": "Y, entonces, quien haya hecho el peso de un átomo de bien, lo verá;",
+          "ref": "Corán 99:7"
+        },
+        {
+          "t": "q",
+          "x": "y quien haya hecho el peso de un átomo de mal, lo verá.",
+          "ref": "Corán 99:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y sobre todo, tened entre vosotros ferviente caridad; porque la caridad cubrirá multitud de pecados.» (1 Pedro 4:8)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sepa que el que hubiere hecho convertir al pecador del error de su camino, salvará un alma de muerte, y cubrirá multitud de pecados.» (Santiago 5:20)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التوبة النصوح ترك للذنب وندم عليه وعزم على عدم العودة ورد للحقوق، والاستغفار طلب المغفرة مع الأمل في رحمة الله. ويقبل الله هذه التوبة ما دامت في زمن التكليف قبل الغرغرة، ويحب التوابين ويجعل حسناتهم ماحية لسيئاتهم، كما يدعو الكتاب المقدس إلى الاعتراف والرجوع بقلب منكسر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El arrepentimiento sincero es abandono del pecado, pesar, decisión de no volver y restitución de derechos. Dios lo acepta antes de la agonía, ama a los arrepentidos y hace que las buenas obras borren las malas, como la Biblia llama a confesar y volver con corazón contrito."
+        }
+      ]
+    }
+  }
+}

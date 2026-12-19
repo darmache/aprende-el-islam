@@ -1,0 +1,505 @@
+{
+  "schemaVersion": 1,
+  "id": "responses-0016",
+  "windowId": "responses",
+  "number": 16,
+  "status": "published",
+  "titles": {
+    "ar": "خطاب القرآن للنصارى في سورة المائدة",
+    "es": "El discurso del Corán a los cristianos en la sura de la Mesa"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "توجه سورة المائدة خطابا خاصا إلى النصارى، فتثني على قسيسين ورهبان لا يستكبرون وسمعوا ما أنزل فبكت أعينهم، وتنكر على من قال إن الله ثالث ثلاثة أو إن المسيح هو الله، وتدعوهم إلى الحكم بما أنزل الله في الإنجيل. فالخطاب مزيج من التكريم للمؤمنين المتواضعين والإنكار على الغالين، وبيان ميزان العدل في الحكم عليهم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La sura de la Mesa dirige un discurso especial a los cristianos: elogia a sacerdotes y monjes que no se ensoberbecen y, al oír lo revelado, sus ojos se llenan de lágrimas; critica a quienes dijeron que Dios es tercero de tres o que el Mesías es Dios, y les llama a juzgar según lo revelado en el Evangelio. El discurso mezcla honra a los creyentes humildes y reproche a los exagerados, y muestra el criterio de justicia al juzgarlos."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: كيف يخاطب القرآن النصارى في المائدة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يخاطبهم بالتذكير بنعمة الله عليهم في الإنجيل، وينكر عليهم الغلو في المسيح وأمه، ويدعوهم إلى الحكم بما أنزل الله وترك القول بلا علم."
+        },
+        {
+          "t": "q",
+          "x": "وَقَفَّيْنَا عَلَىٰٓ ءَاثَٰرِهِم بِعِيسَى ٱبْنِ مَرْيَمَ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ ۖ وَءَاتَيْنَٰهُ ٱلْإِنجِيلَ فِيهِ هُدًۭى وَنُورٌۭ وَمُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ وَهُدًۭى وَمَوْعِظَةًۭ لِّلْمُتَّقِينَ",
+          "ref": "المائـدة: 46"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ غَيْرَ ٱلْحَقِّ وَلَا تَتَّبِعُوٓا۟ أَهْوَآءَ قَوْمٍۢ قَدْ ضَلُّوا۟ مِن قَبْلُ وَأَضَلُّوا۟ كَثِيرًۭا وَضَلُّوا۟ عَن سَوَآءِ ٱلسَّبِيلِ",
+          "ref": "المائـدة: 77"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلْكَلِمَةُ ٱلَّتِي أَرْسَلَهَا إِلَى بَنِي إِسْرَائِيلَ يُبَشِّرُ بِٱلسَّلَامِ بِيَسُوعَ ٱلْمَسِيحِ. هَذَا هُوَ رَبُّ ٱلْكُلِّ.» (أعمال الرسل 10:36)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««أَيُّهَا ٱلرِّجَالُ ٱلْإِسْرَائِيلِيُّونَ ٱسْمَعُوا هَذِهِ ٱلْأَقْوَالَ: يَسُوعُ ٱلنَّاصِرِيُّ رَجُلٌ قَدْ تَبَرْهَنَ لَكُمْ مِنْ قِبَلِ ٱللهِ بِقُوَّاتٍ وَعَجَائِبَ وَآيَاتٍ صَنَعَهَا ٱللهُ بِيَدِهِ فِي وَسْطِكُمْ، كَمَا أَنْتُمْ أَيْضًا تَعْلَمُونَ.» (أعمال الرسل 2:22)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: بماذا يثني القرآن على بعض النصارى؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يثني على قسيسين ورهبان بأنهم لا يستكبرون، وأنهم إذا سمعوا ما أنزل إلى الرسول رأيت أعينهم تفيض من الدمع مما عرفوا من الحق."
+        },
+        {
+          "t": "q",
+          "x": "۞ لَتَجِدَنَّ أَشَدَّ ٱلنَّاسِ عَدَٰوَةًۭ لِّلَّذِينَ ءَامَنُوا۟ ٱلْيَهُودَ وَٱلَّذِينَ أَشْرَكُوا۟ ۖ وَلَتَجِدَنَّ أَقْرَبَهُم مَّوَدَّةًۭ لِّلَّذِينَ ءَامَنُوا۟ ٱلَّذِينَ قَالُوٓا۟ إِنَّا نَصَٰرَىٰ ۚ ذَٰلِكَ بِأَنَّ مِنْهُمْ قِسِّيسِينَ وَرُهْبَانًۭا وَأَنَّهُمْ لَا يَسْتَكْبِرُونَ",
+          "ref": "المائـدة: 82"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَمِعُوا۟ مَآ أُنزِلَ إِلَى ٱلرَّسُولِ تَرَىٰٓ أَعْيُنَهُمْ تَفِيضُ مِنَ ٱلدَّمْعِ مِمَّا عَرَفُوا۟ مِنَ ٱلْحَقِّ ۖ يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱكْتُبْنَا مَعَ ٱلشَّٰهِدِينَ",
+          "ref": "المائـدة: 83"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اِحْمِلُوا نِيرِي عَلَيْكُمْ وَتَعَلَّمُوا مِنِّي، لِأَنِّي وَدِيعٌ وَمُتَوَاضِعُ ٱلْقَلْبِ، فَتَجِدُوا رَاحَةً لِنُفُوسِكُمْ.» (متى 11:29)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا ٱلْحِكْمَةُ ٱلَّتِي مِنْ فَوْقُ فَهِيَ أَوَّلًا طَاهِرَةٌ، ثُمَّ مُسَالِمَةٌ، مُتَرَفِّقَةٌ، مُذْعِنَةٌ، مَمْلُوَّةٌ رَحْمَةً وَأَثْمَارًا صَالِحَةً، عَدِيمَةُ ٱلرَّيْبِ وَٱلرِّيَاءِ.» (يعقوب 3:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما إنكار القرآن على غالبي النصارى؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ينكر قولهم إن الله ثالث ثلاثة وإن المسيح هو الله، ويبين أن المسيح ابن مريم ما هو إلا رسول، وأن الله لا ترضيه دعوى الألوهية للمخلوقين."
+        },
+        {
+          "t": "q",
+          "x": "لَقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ هُوَ ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ ۖ وَقَالَ ٱلْمَسِيحُ يَٰبَنِىٓ إِسْرَٰٓءِيلَ ٱعْبُدُوا۟ ٱللَّهَ رَبِّى وَرَبَّكُمْ ۖ إِنَّهُۥ مَن يُشْرِكْ بِٱللَّهِ فَقَدْ حَرَّمَ ٱللَّهُ عَلَيْهِ ٱلْجَنَّةَ وَمَأْوَىٰهُ ٱلنَّارُ ۖ وَمَا لِلظَّٰلِمِينَ مِنْ أَنصَارٍۢ",
+          "ref": "المائـدة: 72"
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَهَذِهِ هِيَ ٱلْحَيَاةُ ٱلْأَبَدِيَّةُ: أَنْ يَعْرِفُوكَ أَنْتَ ٱلْإِلَهَ ٱلْحَقِيقِيَّ وَحْدَكَ وَيَسُوعَ ٱلْمَسِيحَ ٱلَّذِي أَرْسَلْتَهُ.» (يوحنا 17:3)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ماذا يبين عن طعام المسيح وأمه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يبين أنهما كانا يأكلان الطعام كسائر البشر، فالحاجة إلى الطعام دليل العبودية والفقر، ومن كان كذلك لا يكون إلها ولا ثالث ثلاثة."
+        },
+        {
+          "t": "q",
+          "x": "مَّا ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ إِلَّا رَسُولٌۭ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٌۭ ۖ كَانَا يَأْكُلَانِ ٱلطَّعَامَ ۗ ٱنظُرْ كَيْفَ نُبَيِّنُ لَهُمُ ٱلْءَايَٰتِ ثُمَّ ٱنظُرْ أَنَّىٰ يُؤْفَكُونَ",
+          "ref": "المائـدة: 75"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ يَسُوعُ وَقَالَ لَهُمُ: «ٱلْحَقَّ ٱلْحَقَّ أَقُولُ لَكُمْ: لَا يَقْدِرُ ٱلِٱبْنُ أَنْ يَعْمَلَ مِنْ نَفْسِهِ شَيْئًا إِلَّا مَا يَنْظُرُ ٱلْآبَ يَعْمَلُ. لِأَنْ مَهْمَا عَمِلَ ذَاكَ فَهَذَا يَعْمَلُهُ ٱلِٱبْنُ كَذَلِكَ.» (يوحنا 5:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اِحْمِلُوا نِيرِي عَلَيْكُمْ وَتَعَلَّمُوا مِنِّي، لِأَنِّي وَدِيعٌ وَمُتَوَاضِعُ ٱلْقَلْبِ، فَتَجِدُوا رَاحَةً لِنُفُوسِكُمْ.» (متى 11:29)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: كيف يدعو المائدة النصارى إلى الإنجيل؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يدعو أهل الإنجيل أن يحكموا بما أنزل الله فيه، أي بالتوحيد والهدى الباقي منه، لا بما أضيف إليه من غلو وشرك في العصور اللاحقة."
+        },
+        {
+          "t": "q",
+          "x": "وَلْيَحْكُمْ أَهْلُ ٱلْإِنجِيلِ بِمَآ أَنزَلَ ٱللَّهُ فِيهِ ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَٰٓئِكَ هُمُ ٱلْفَٰسِقُونَ",
+          "ref": "المائـدة: 47"
+        },
+        {
+          "t": "q",
+          "x": "وَقَفَّيْنَا عَلَىٰٓ ءَاثَٰرِهِم بِعِيسَى ٱبْنِ مَرْيَمَ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ ۖ وَءَاتَيْنَٰهُ ٱلْإِنجِيلَ فِيهِ هُدًۭى وَنُورٌۭ وَمُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ وَهُدًۭى وَمَوْعِظَةًۭ لِّلْمُتَّقِينَ",
+          "ref": "المائـدة: 46"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلْكَلِمَةُ ٱلَّتِي أَرْسَلَهَا إِلَى بَنِي إِسْرَائِيلَ يُبَشِّرُ بِٱلسَّلَامِ بِيَسُوعَ ٱلْمَسِيحِ. هَذَا هُوَ رَبُّ ٱلْكُلِّ.» (أعمال الرسل 10:36)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَهُ يَسُوعُ: «إِنَّ أَوَّلَ كُلِّ ٱلْوَصَايَا هِيَ: ٱسْمَعْ يَا إِسْرَائِيلُ. ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (مرقس 12:29)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ما موقف السورة من أمهات المسيح؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: تبرئ مريم وتكرمها صديقة، وتنفي أن تكون إلها مع ابنها، وتسأل عيسى يوم القيامة فتبرأ من أمره الناس باتخاذه وأمه آلهة من دون الله."
+        },
+        {
+          "t": "q",
+          "x": "مَّا ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ إِلَّا رَسُولٌۭ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٌۭ ۖ كَانَا يَأْكُلَانِ ٱلطَّعَامَ ۗ ٱنظُرْ كَيْفَ نُبَيِّنُ لَهُمُ ٱلْءَايَٰتِ ثُمَّ ٱنظُرْ أَنَّىٰ يُؤْفَكُونَ",
+          "ref": "المائـدة: 75"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَ ٱللَّهُ يَٰعِيسَى ٱبْنَ مَرْيَمَ ءَأَنتَ قُلْتَ لِلنَّاسِ ٱتَّخِذُونِى وَأُمِّىَ إِلَٰهَيْنِ مِن دُونِ ٱللَّهِ ۖ قَالَ سُبْحَٰنَكَ مَا يَكُونُ لِىٓ أَنْ أَقُولَ مَا لَيْسَ لِى بِحَقٍّ ۚ إِن كُنتُ قُلْتُهُۥ فَقَدْ عَلِمْتَهُۥ ۚ تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ ۚ إِنَّكَ أَنتَ عَلَّٰمُ ٱلْغُيُوبِ",
+          "ref": "المائـدة: 116"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَتْ مَرْيَمُ: «هُوَذَا أَنَا أَمَةُ ٱلرَّبِّ. لِيَكُنْ لِي كَقَوْلِكَ». فَمَضَى مِنْ عِنْدِهَا ٱلْمَلَاكُ.» (لوقا 1:38)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَدَخَلَ إِلَيْهَا ٱلْمَلَاكُ وَقَالَ: «سَلَامٌ لَكِ أَيَّتُهَا ٱلْمُنْعَمُ عَلَيْهَا! اَلرَّبُّ مَعَكِ. مُبَارَكَةٌ أَنْتِ فِي ٱلنِّسَاءِ».» (لوقا 1:28)."
+        },
+        {
+          "t": "h2",
+          "x": "س 7: كيف توازن السورة بين النقد والتكريم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: توازن بأن تنكر الغلو في العقيدة وتثني على المتواضعين المؤمنين، فالحكم على الأفراد بعملهم لا بانتمائهم وحده، وهذا عدل يمنع الظلم في حق أي فريق."
+        },
+        {
+          "t": "q",
+          "x": "۞ لَتَجِدَنَّ أَشَدَّ ٱلنَّاسِ عَدَٰوَةًۭ لِّلَّذِينَ ءَامَنُوا۟ ٱلْيَهُودَ وَٱلَّذِينَ أَشْرَكُوا۟ ۖ وَلَتَجِدَنَّ أَقْرَبَهُم مَّوَدَّةًۭ لِّلَّذِينَ ءَامَنُوا۟ ٱلَّذِينَ قَالُوٓا۟ إِنَّا نَصَٰرَىٰ ۚ ذَٰلِكَ بِأَنَّ مِنْهُمْ قِسِّيسِينَ وَرُهْبَانًۭا وَأَنَّهُمْ لَا يَسْتَكْبِرُونَ",
+          "ref": "المائـدة: 82"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَمِعُوا۟ مَآ أُنزِلَ إِلَى ٱلرَّسُولِ تَرَىٰٓ أَعْيُنَهُمْ تَفِيضُ مِنَ ٱلدَّمْعِ مِمَّا عَرَفُوا۟ مِنَ ٱلْحَقِّ ۖ يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱكْتُبْنَا مَعَ ٱلشَّٰهِدِينَ",
+          "ref": "المائـدة: 83"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنْ لَيْسَ عِنْدَ ٱللهِ مُحَابَاةٌ.» (رومية 2:11)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَكُلُّ مَا تُرِيدُونَ أَنْ يَفْعَلَ ٱلنَّاسُ بِكُمُ ٱفْعَلُوا هَكَذَا أَنْتُمْ أَيْضًا بِهِمْ، لِأَنَّ هَذَا هُوَ ٱلنَّامُوسُ وَٱلْأَنْبِيَاءُ.» (متى 7:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 8: ما درس المائدة في الحوار مع النصارى اليوم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أن يبدأ بالعرفان بالحق المشترك والثناء على المتواضعين، ثم يناقش الغلو بالحجة الهادئة، وأن يقدم شهادة العقل والتوحيد بلا سب ولا إكراه في الدين."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَمِعُوا۟ مَآ أُنزِلَ إِلَى ٱلرَّسُولِ تَرَىٰٓ أَعْيُنَهُمْ تَفِيضُ مِنَ ٱلدَّمْعِ مِمَّا عَرَفُوا۟ مِنَ ٱلْحَقِّ ۖ يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱكْتُبْنَا مَعَ ٱلشَّٰهِدِينَ",
+          "ref": "المائـدة: 83"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَلَا تُجَٰدِلُوٓا۟ أَهْلَ ٱلْكِتَٰبِ إِلَّا بِٱلَّتِى هِىَ أَحْسَنُ إِلَّا ٱلَّذِينَ ظَلَمُوا۟ مِنْهُمْ ۖ وَقُولُوٓا۟ ءَامَنَّا بِٱلَّذِىٓ أُنزِلَ إِلَيْنَا وَأُنزِلَ إِلَيْكُمْ وَإِلَٰهُنَا وَإِلَٰهُكُمْ وَٰحِدٌۭ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
+          "ref": "العنكبوت: 46"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلْجَوَابُ ٱللَّيِّنُ يَصْرِفُ ٱلْغَضَبَ، وَٱلْكَلَامُ ٱلْمُوجِعُ يُهَيِّجُ ٱلسَّخَطَ.» (الأمثال 15:1)."
+        },
+        {
+          "t": "h2",
+          "x": "س 9: ما خلاصة خطاب المائدة للنصارى؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: خلاصته تكريم من آمن وتواضع، وإنكار الغلو القائل بثالث ثلاثة، ودعوة إلى الحكم بما أنزل الله في الإنجيل، مع حفظ كرامة المخالف وعدل الخطاب."
+        },
+        {
+          "t": "q",
+          "x": "لَقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ هُوَ ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ ۖ وَقَالَ ٱلْمَسِيحُ يَٰبَنِىٓ إِسْرَٰٓءِيلَ ٱعْبُدُوا۟ ٱللَّهَ رَبِّى وَرَبَّكُمْ ۖ إِنَّهُۥ مَن يُشْرِكْ بِٱللَّهِ فَقَدْ حَرَّمَ ٱللَّهُ عَلَيْهِ ٱلْجَنَّةَ وَمَأْوَىٰهُ ٱلنَّارُ ۖ وَمَا لِلظَّٰلِمِينَ مِنْ أَنصَارٍۢ",
+          "ref": "المائـدة: 72"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَمِعُوا۟ مَآ أُنزِلَ إِلَى ٱلرَّسُولِ تَرَىٰٓ أَعْيُنَهُمْ تَفِيضُ مِنَ ٱلدَّمْعِ مِمَّا عَرَفُوا۟ مِنَ ٱلْحَقِّ ۖ يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱكْتُبْنَا مَعَ ٱلشَّٰهِدِينَ",
+          "ref": "المائـدة: 83"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««أَيُّهَا ٱلرِّجَالُ ٱلْإِسْرَائِيلِيُّونَ ٱسْمَعُوا هَذِهِ ٱلْأَقْوَالَ: يَسُوعُ ٱلنَّاصِرِيُّ رَجُلٌ قَدْ تَبَرْهَنَ لَكُمْ مِنْ قِبَلِ ٱللهِ بِقُوَّاتٍ وَعَجَائِبَ وَآيَاتٍ صَنَعَهَا ٱللهُ بِيَدِهِ فِي وَسْطِكُمْ، كَمَا أَنْتُمْ أَيْضًا تَعْلَمُونَ.» (أعمال الرسل 2:22)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Cómo se dirige el Corán a los cristianos en la Mesa?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Se dirige recordándoles la gracia de Dios sobre ellos en el Evangelio, criticando su exceso acerca del Mesías y su madre, y llamándoles a juzgar según lo revelado y dejar el dicho sin conocimiento."
+        },
+        {
+          "t": "q",
+          "x": "E hicimos que Jesús, el hijo de María, siguiera los pasos de esos [profetas anteriores] en confirmación de la verdad de lo que aún quedaba de la Tora; y le dimos el Evangelio, en el que había guía y luz, como confirmación de la verdad de lo que aún quedaba de la Tora, y como guía y amonestación para los conscientes de Dios.",
+          "ref": "Corán 5:46"
+        },
+        {
+          "t": "q",
+          "x": "Di: “¡Oh seguidores del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas; y no sigáis las opiniones erróneas de gentes que se extraviaron antes y que han extraviado a muchos [otros], y están aún extraviados del camino recto.”",
+          "ref": "Corán 5:77"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Envió palabra Dios á los hijos de Israel, anunciando la paz por Jesucristo; éste es el Señor de todos.» (Hechos 10:36)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Varones Israelitas, oid estas palabras: Jesús Nazareno, varón aprobado de Dios entre vosotros en maravillas y prodigios y señales, que Dios hizo por él en medio de vosotros, como también vosotros sabéis;» (Hechos 2:22)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Con qué elogia el Corán a algunos cristianos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Elogia a sacerdotes y monjes porque no se ensoberbecen y, cuando oyen lo revelado al Mensajero, ves sus ojos inundados de lágrimas por lo que reconocieron de la verdad."
+        },
+        {
+          "t": "q",
+          "x": "Hallarás sin duda que los mayores adversarios de los que creen [en esta escritura divina] son los judíos y los que se obstinan en atribuir divinidad a algo junto con Dios; y hallarás sin duda que las gentes más próximas en afecto a los que creen [en esta escritura divina] son los que dicen: “En verdad, somos cristianos”: porque entre ellos hay sacerdotes y monjes, y porque no son arrogantes.",
+          "ref": "Corán 5:82"
+        },
+        {
+          "t": "q",
+          "x": "Pues, cuando llegan a entender lo que se ha hecho descender sobre este Enviado, puedes ver como sus ojos se llenan de lágrimas porque reconocen algo de su verdad; [y] dicen: “¡Oh Sustentador nuestro! Creemos; inscríbenos, pues, entre los que dan testimonio de la verdad.",
+          "ref": "Corán 5:83"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Llevad mi yugo sobre vosotros, y aprended de mí, que soy manso y humilde de corazón; y hallaréis descanso para vuestras almas.» (Mateo 11:29)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas la sabiduría que es de lo alto, primeramente es pura, después pacífica, modesta, benigna, llena de misericordia y de buenos frutos, no juzgadora, no fingida.» (Santiago 3:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Qué critica el Corán del exceso cristiano?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Critica su dicho de que Dios es tercero de tres y de que el Mesías es Dios, y aclara que el Mesías hijo de María no es sino mensajero, y que a Dios no le complace la pretensión de divinidad para criaturas."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Ciertamente, Dios es el Ungido, hijo de María!”, niegan la verdad --cuando [el propio] Jesús dijo: “¡Oh hijos de Israel! ¡Adorad [sólo] a Dios, [que es] mi Sustentador y también vuestro Sustentador!” Ciertamente, a quien atribuye divinidad a otro ser junto con Dios, a ese Dios le vedará al paraíso y tendrá por morada el fuego; ¡y tales malhechores no tendrán quien les auxilie!(]",
+          "ref": "Corán 5:72"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Esta empero es la vida eterna: que te conozcan el solo Dios verdadero, y á Jesucristo, al cual has enviado.» (Juan 17:3)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Qué muestra sobre el alimento del Mesías y su madre?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Muestra que ambos comían alimento como el resto de humanos; la necesidad de comer es prueba de servidumbre y pobreza, y quien es así no es Dios ni tercero de tres."
+        },
+        {
+          "t": "q",
+          "x": "El Ungido, hijo de María, fue sólo un enviado; todos los [otros] enviados anteriores a él habían fallecido; su madre nunca se desvió de la verdad; y ambos tomaban alimentos [como los demás mortales]. ¡Ved cuan claros les hacemos estos mensajes: y ved luego la deformación de sus mentes!",
+          "ref": "Corán 5:75"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Respondió entonces Jesús, y díjoles: De cierto, de cierto os digo: No puede el Hijo hacer nada de sí mismo, sino lo que viere hacer al Padre: porque todo lo que él hace, esto también hace el Hijo juntamente.» (Juan 5:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Llevad mi yugo sobre vosotros, y aprended de mí, que soy manso y humilde de corazón; y hallaréis descanso para vuestras almas.» (Mateo 11:29)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cómo llama la Mesa a los cristianos al Evangelio?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Llama a la gente del Evangelio a juzgar según lo revelado en él, es decir, el monoteísmo y la guía que permanece, no lo añadido de exceso y asociación en épocas posteriores."
+        },
+        {
+          "t": "q",
+          "x": "Que los seguidores del Evangelio juzguen de acuerdo con lo que Dios ha revelado en él: pues quienes no juzgan en base a lo que Dios ha hecho descender - ¡esos, precisamente, son los perversos!",
+          "ref": "Corán 5:47"
+        },
+        {
+          "t": "q",
+          "x": "E hicimos que Jesús, el hijo de María, siguiera los pasos de esos [profetas anteriores] en confirmación de la verdad de lo que aún quedaba de la Tora; y le dimos el Evangelio, en el que había guía y luz, como confirmación de la verdad de lo que aún quedaba de la Tora, y como guía y amonestación para los conscientes de Dios.",
+          "ref": "Corán 5:46"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Envió palabra Dios á los hijos de Israel, anunciando la paz por Jesucristo; éste es el Señor de todos.» (Hechos 10:36)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús le respondió: El primer mandamiento de todos es: Oye, Israel, el Señor nuestro Dios, el Señor uno es.» (Marcos 12:29)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cuál es la postura de la sura ante la madre del Mesías?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Defiende a María y la honra como veraz, niega que sea divinidad con su hijo, y pregunta a Jesús en el Juicio y él se desmarca de haber ordenado tomarle a él y a su madre como dioses fuera de Dios."
+        },
+        {
+          "t": "q",
+          "x": "El Ungido, hijo de María, fue sólo un enviado; todos los [otros] enviados anteriores a él habían fallecido; su madre nunca se desvió de la verdad; y ambos tomaban alimentos [como los demás mortales]. ¡Ved cuan claros les hacemos estos mensajes: y ved luego la deformación de sus mentes!",
+          "ref": "Corán 5:75"
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que Dios dijo: “¡Oh Jesús, hijo de María! ¿Dijiste acaso a la gente: ‘Adoradme a mí y a mi madre como divinidades junto con Dios’?”[Jesús] respondió: “¡Gloria a Ti! ¿Cómo habría de decir algo que no tengo derecho [a decir]? ¡Si lo hubiera dicho, ciertamente, Tú lo habrías sabido! Tú conoces todo lo que hay en mí, mientras que yo no conozco lo que hay en Ti. En verdad, sólo Tú conoces todo lo que está fuera del alcance de la percepción del ser humano.",
+          "ref": "Corán 5:116"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces María dijo: He aquí la sierva del Señor; hágase á mí conforme á tu palabra. Y el ángel partió de ella.» (Lucas 1:38)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y entrando el ángel á donde estaba, dijo, ¡Salve, muy favorecida! el Señor es contigo: bendita tú entre las mujeres.» (Lucas 1:28)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 7: ¿Cómo equilibra la sura crítica y honra?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Equilibra criticando el exceso doctrinal y elogiando a los humildes creyentes; el juicio sobre las personas es por su obra, no solo por su pertenencia, justicia que evita atropello a cualquier grupo."
+        },
+        {
+          "t": "q",
+          "x": "Hallarás sin duda que los mayores adversarios de los que creen [en esta escritura divina] son los judíos y los que se obstinan en atribuir divinidad a algo junto con Dios; y hallarás sin duda que las gentes más próximas en afecto a los que creen [en esta escritura divina] son los que dicen: “En verdad, somos cristianos”: porque entre ellos hay sacerdotes y monjes, y porque no son arrogantes.",
+          "ref": "Corán 5:82"
+        },
+        {
+          "t": "q",
+          "x": "Pues, cuando llegan a entender lo que se ha hecho descender sobre este Enviado, puedes ver como sus ojos se llenan de lágrimas porque reconocen algo de su verdad; [y] dicen: “¡Oh Sustentador nuestro! Creemos; inscríbenos, pues, entre los que dan testimonio de la verdad.",
+          "ref": "Corán 5:83"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque no hay acepción de personas para con Dios.» (Romanos 2:11)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.» (Mateo 7:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 8: ¿Qué enseña la Mesa para dialogar hoy con cristianos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Que se empiece reconociendo la verdad común y elogiando a los humildes, luego se discuta el exceso con argumento sosegado, y se presente el testimonio de razón y monoteísmo sin insulto ni coacción."
+        },
+        {
+          "t": "q",
+          "x": "Pues, cuando llegan a entender lo que se ha hecho descender sobre este Enviado, puedes ver como sus ojos se llenan de lágrimas porque reconocen algo de su verdad; [y] dicen: “¡Oh Sustentador nuestro! Creemos; inscríbenos, pues, entre los que dan testimonio de la verdad.",
+          "ref": "Corán 5:83"
+        },
+        {
+          "t": "q",
+          "x": "Y no discutáis con los seguidores de revelaciones anteriores sino de la forma más amable --a no ser que sean de los que están empeñados en hacer el mal --y decid: \"Creemos en lo que se ha hecho descender para nosotros, y también en lo que se ha hecho descender para vosotros: pues nuestro Dios y vuestro Dios es Uno sólo, y a Él nos sometemos.\"",
+          "ref": "Corán 29:46"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «LA blanda respuesta quita la ira: mas la palabra áspera hace subir el furor.» (Proverbios 15:1)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 9: ¿Cuál es la conclusión del discurso a los cristianos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Su conclusión es honrar a quien creyó y se humilló, reprobar el exceso de tercero de tres y llamar a juzgar según lo revelado en el Evangelio, preservando la dignidad del interlocutor y la justicia del discurso."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Ciertamente, Dios es el Ungido, hijo de María!”, niegan la verdad --cuando [el propio] Jesús dijo: “¡Oh hijos de Israel! ¡Adorad [sólo] a Dios, [que es] mi Sustentador y también vuestro Sustentador!” Ciertamente, a quien atribuye divinidad a otro ser junto con Dios, a ese Dios le vedará al paraíso y tendrá por morada el fuego; ¡y tales malhechores no tendrán quien les auxilie!(]",
+          "ref": "Corán 5:72"
+        },
+        {
+          "t": "q",
+          "x": "Pues, cuando llegan a entender lo que se ha hecho descender sobre este Enviado, puedes ver como sus ojos se llenan de lágrimas porque reconocen algo de su verdad; [y] dicen: “¡Oh Sustentador nuestro! Creemos; inscríbenos, pues, entre los que dan testimonio de la verdad.",
+          "ref": "Corán 5:83"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Varones Israelitas, oid estas palabras: Jesús Nazareno, varón aprobado de Dios entre vosotros en maravillas y prodigios y señales, que Dios hizo por él en medio de vosotros, como también vosotros sabéis;» (Hechos 2:22)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "خطاب سورة المائدة للنصارى يجمع بين التكريم والإنكار، فيثني على قسيسين ورهبان متواضعين بكت أعينهم لما عرفوا من الحق، وينكر على الغالين قولهم بثالث ثلاثة وألوهية المسيح. ويدعوهم إلى الحكم بما أنزل الله في الإنجيل من توحيد وهدى، مع حفظ العدل وكرامة الإنسان في كل حوار."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El discurso de la sura de la Mesa a los cristianos une honra y reproche: elogia a sacerdotes y monjes humildes cuyos ojos se llenaron de lágrimas por la verdad que reconocieron, y critica a los exagerados que dijeron tercero de tres y divinidad del Mesías. Les llama a juzgar según lo revelado en el Evangelio de monoteísmo y guía, preservando justicia y dignidad humana en todo diálogo."
+        }
+      ]
+    }
+  }
+}
