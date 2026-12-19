@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "afterlife-0102",
+  "windowId": "afterlife",
+  "number": 102,
+  "status": "published",
+  "titles": {
+    "ar": "أصحاب النار وأصنافهم",
+    "es": "El pueblo del infierno y sus clases"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يبين القرآن أن أصحاب النار هم الذين كفروا وكذبوا بآيات الله، والذين كذبوا واستكبروا عنها، وأنهم خالدون فيها، وأنهم دركات بحسب الكفر والاستكبار. ويبين أن من أسباب دخول سقر ترك الصلاة ومنع إطعام المسكين والخوض في الباطل والتكذيب بيوم الدين. ويذكر المنافقين في الدرك الأسفل، وأن الله لا يظلم أحدًا. فالمؤمن يحذر الكفر والنفاق والاستكبار، ويحافظ على الصلاة والزكاة وبر الفقير، ويصدق بيوم الدين، ويسأل الله الجنة، ويرجو رحمته ويخاف عدله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán aclara que el pueblo del infierno son quienes no creen y niegan las señales de Dios, y quienes las niegan y se ensoberbecen ante ellas; que son eternos en él y que sus niveles difieren según la incredulidad y la soberbia. Aclara que entre las causas de entrar en Saqar están abandonar la oración, no dar de comer al pobre, hablar vanamente y negar el Día del Juicio. Menciona a los hipócritas en el nivel más bajo, y que Dios no agravia a nadie. El creyente se guarda de la incredulidad, la hipocresía y la soberbia, mantiene la oración, la limosna y el bien al pobre, cree en el Día del Juicio, pide a Dios el Paraíso, espera su misericordia y teme su justicia."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "من هم أصحاب النار؟"
+        },
+        {
+          "t": "p",
+          "x": "يبين القرآن أن الذين كفروا وكذبوا بآيات الله أصحاب النار خالدين فيها، وأن الذين كذبوا واستكبروا عنها أصحاب النار، وأنهم دركات متفاوتة بحسب الكفر والاستكبار، والله عادل في جزائهم."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ كَفَرُوا۟ وَكَذَّبُوا۟ بِـَٔايَٰتِنَآ أُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلنَّارِ ۖ هُمْ فِيهَا خَٰلِدُونَ",
+          "ref": "البقرة: 39"
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَٰتِنَا وَٱسْتَكْبَرُوا۟ عَنْهَآ أُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلنَّارِ ۖ هُمْ فِيهَا خَٰلِدُونَ",
+          "ref": "الأعراف: 36"
+        },
+        {
+          "t": "p",
+          "x": "ويبين أن من أسباب دخول سقر ترك الصلاة ومنع الطعام عن المسكين والخوض في الباطل والتكذيب بيوم الدين، وأن المنافقين في الدرك الأسفل، وأن الله لا يظلم أحدًا."
+        },
+        {
+          "t": "q",
+          "x": "قَالُوا۟ لَمْ نَكُ مِنَ ٱلْمُصَلِّينَ",
+          "ref": "المدثر: 43"
+        },
+        {
+          "t": "h2",
+          "x": "العبرة"
+        },
+        {
+          "t": "p",
+          "x": "فالمؤمن يحذر الكفر والنفاق والاستكبار، ويحافظ على الصلاة والزكاة وبر الفقير، ويصدق بيوم الدين، ويسأل الله الجنة، ويرجو رحمته ويخاف عدله."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "¿Quiénes son el pueblo del infierno?"
+        },
+        {
+          "t": "p",
+          "x": "El Corán aclara que quienes no creen y niegan las señales de Dios son el pueblo del infierno, eternos en él, y que quienes las niegan y se ensoberbecen ante ellas son el pueblo del infierno; sus niveles difieren según la incredulidad y la soberbia, y Dios es justo en su retribución."
+        },
+        {
+          "t": "q",
+          "x": "pero los que se obstinen en negar la verdad y desmientan Nuestros mensajes --esos están destinados al fuego y en él permanecerán.",
+          "ref": "Corán 2:39"
+        },
+        {
+          "t": "q",
+          "x": "pero quienes desmientan Nuestros mensajes y se burlen arrogantemente de ellos --esos están destinados al fuego y en él permanecerán.",
+          "ref": "Corán 7:36"
+        },
+        {
+          "t": "p",
+          "x": "Aclara que entre las causas de entrar en Saqar están abandonar la oración, no dar de comer al pobre, hablar vanamente y negar el Día del Juicio; que los hipócritas están en el nivel más bajo, y que Dios no agravia a nadie."
+        },
+        {
+          "t": "q",
+          "x": "Responderán: “No éramos de los que rezaban,",
+          "ref": "Corán 74:43"
+        },
+        {
+          "t": "h2",
+          "x": "Lección"
+        },
+        {
+          "t": "p",
+          "x": "El creyente se guarda de la incredulidad, la hipocresía y la soberbia, mantiene la oración, la limosna y el bien al pobre, cree en el Día del Juicio, pide a Dios el Paraíso, espera su misericordia y teme su justicia."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "أصحاب النار هم الكافرون والمكذبون والمستكبرون عن آيات الله، ودركاتهم متفاوتة، ومن أسباب سقر ترك الصلاة ومنع الطعام والخوض في الباطل والتكذيب بيوم الدين، والمنافقون في الدرك الأسفل، والله لا يظلم أحدًا. فالمؤمن يحذر الكفر والنفاق والاستكبار، ويحافظ على الصلاة والزكاة وبر الفقير، ويصدق بيوم الدين، ويسأل الله الجنة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El pueblo del infierno son los incrédulos, los que niegan las señales de Dios y los soberbios ante ellas; sus niveles difieren, y entre las causas de Saqar están abandonar la oración, no dar de comer, hablar vanamente y negar el Día del Juicio; los hipócritas están en el nivel más bajo, y Dios no agravia a nadie. El creyente se guarda de la incredulidad, la hipocresía y la soberbia, mantiene la oración, la limosna y el bien al pobre, cree en el Día del Juicio, y pide a Dios el Paraíso."
+        }
+      ]
+    }
+  }
+}

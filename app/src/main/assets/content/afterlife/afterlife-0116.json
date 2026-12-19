@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "afterlife-0116",
+  "windowId": "afterlife",
+  "number": 116,
+  "status": "published",
+  "titles": {
+    "ar": "طريق الجنة وطريق النار للإنسان",
+    "es": "El camino del Paraíso y el camino del infierno para el ser humano"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يبين القرآن أن طريق الجنة الإيمان والعمل الصالح والمسارعة إلى الخيرات وطاعة الله ورسوله، وأن الله أعد الجنة للمتقين، وبشر المؤمنين الذين عملوا الصالحات بالجنات. ويبين أن طريق النار الكفر والشرك والمعاصي والإصرار والاستكبار، وأن الله حذر من النار التي أعدت للكافرين. وكل إنسان يسلك بما قاده إليه قلبه وعمله، والله لا يظلم أحدًا. فالمؤمن يعرف الطريقين، ويسلك طريق الجنة طاعة ومحبة، ويحذر طريق النار، ويتوب، ويسأل الله الثبات وحسن الخاتمة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán aclara que el camino del Paraíso es la fe, la buena obra, apresurarse a los bienes y obedecer a Dios y a su Mensajero; que Dios preparó el Paraíso a los piadosos y dio buena nueva a los creyentes que obran bien con jardines. Aclara que el camino del infierno es la incredulidad, la asociación, las desobediencias, la persistencia y la soberbia, y que Dios advirtió del fuego preparado para los incrédulos. Cada ser humano sigue lo que le llevan su corazón y su obra, y Dios no agravia a nadie. El creyente conoce los dos caminos, sigue el del Paraíso con obediencia y amor, se guarda del camino del infierno, se arrepiente, y pide a Dios firmeza y buen final."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "طريق الجنة"
+        },
+        {
+          "t": "p",
+          "x": "يبين القرآن أن طريق الجنة طاعة الله ورسوله والمسارعة إلى المغفرة والجنة التي عرضها السماوات والأرض أعدت للمتقين، وأن الذين آمنوا وعملوا الصالحات لهم جنات."
+        },
+        {
+          "t": "q",
+          "x": "وَأَطِيعُوا۟ ٱللَّهَ وَٱلرَّسُولَ لَعَلَّكُمْ تُرْحَمُونَ",
+          "ref": "ال عمران: 132"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَسَارِعُوٓا۟ إِلَىٰ مَغْفِرَةٍۢ مِّن رَّبِّكُمْ وَجَنَّةٍ عَرْضُهَا ٱلسَّمَٰوَٰتُ وَٱلْأَرْضُ أُعِدَّتْ لِلْمُتَّقِينَ",
+          "ref": "ال عمران: 133"
+        },
+        {
+          "t": "h2",
+          "x": "طريق النار"
+        },
+        {
+          "t": "p",
+          "x": "ويبين أن طريق النار الكفر والشرك والمعاصي والإصرار والاستكبار، وأن الله حذر من النار التي أعدت للكافرين، وأن كل إنسان يسلك بما قاده إليه قلبه وعمله، والله لا يظلم أحدًا."
+        },
+        {
+          "t": "q",
+          "x": "وَٱتَّقُوا۟ ٱلنَّارَ ٱلَّتِىٓ أُعِدَّتْ لِلْكَٰفِرِينَ",
+          "ref": "ال عمران: 131"
+        },
+        {
+          "t": "h2",
+          "x": "السلوك العملي"
+        },
+        {
+          "t": "p",
+          "x": "فالمؤمن يعرف الطريقين، ويسلك طريق الجنة طاعة ومحبة، ويحذر طريق النار، ويتوب، ويسأل الله الثبات وحسن الخاتمة."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Camino del Paraíso"
+        },
+        {
+          "t": "p",
+          "x": "El Corán aclara que el camino del Paraíso es obedecer a Dios y a su Mensajero y apresurarse al perdón y al Paraíso, cuya anchura es la de los cielos y la tierra, preparado para los piadosos, y que quienes creen y obran bien tendrán jardines."
+        },
+        {
+          "t": "q",
+          "x": "Y obedeced a Dios y al Enviado, para que seáis agraciados con la misericordia.",
+          "ref": "Corán 3:132"
+        },
+        {
+          "t": "q",
+          "x": "Y competid entre vosotros por conseguir el perdón de vuestro Sustentador y un jardín tan vasto como los cielos y la tierra, que ha sido preparado para los conscientes de Dios;",
+          "ref": "Corán 3:133"
+        },
+        {
+          "t": "h2",
+          "x": "Camino del infierno"
+        },
+        {
+          "t": "p",
+          "x": "Aclara que el camino del infierno es la incredulidad, la asociación, las desobediencias, la persistencia y la soberbia, y que Dios advirtió del fuego preparado para los incrédulos; cada ser humano sigue lo que le llevan su corazón y su obra, y Dios no agravia a nadie."
+        },
+        {
+          "t": "q",
+          "x": "¡y guardaos del fuego que ha sido preparado para los que niegan la verdad!",
+          "ref": "Corán 3:131"
+        },
+        {
+          "t": "h2",
+          "x": "Conducta práctica"
+        },
+        {
+          "t": "p",
+          "x": "El creyente conoce los dos caminos, sigue el del Paraíso con obediencia y amor, se guarda del camino del infierno, se arrepiente, y pide a Dios firmeza y buen final."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "طريق الجنة الإيمان والعمل الصالح وطاعة الله ورسوله والمسارعة إلى المغفرة والجنة التي أعدت للمتقين، وطريق النار الكفر والشرك والمعاصي والإصرار والاستكبار، وقد حذر الله من النار التي أعدت للكافرين. فالمؤمن يعرف الطريقين، ويسلك طريق الجنة طاعة ومحبة، ويحذر طريق النار، ويتوب، ويسأل الله الثبات وحسن الخاتمة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El camino del Paraíso es la fe, la buena obra, obedecer a Dios y a su Mensajero y apresurarse al perdón y al Paraíso preparado para los piadosos; el camino del infierno es la incredulidad, la asociación, las desobediencias, la persistencia y la soberbia, y Dios advirtió del fuego preparado para los incrédulos. El creyente conoce los dos caminos, sigue el del Paraíso con obediencia y amor, se guarda del camino del infierno, se arrepiente, y pide a Dios firmeza y buen final."
+        }
+      ]
+    }
+  }
+}

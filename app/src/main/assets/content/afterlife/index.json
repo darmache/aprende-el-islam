@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "afterlife",
-  "count": 90,
+  "count": 120,
   "lessons": [
     {
       "id": "afterlife-0001",
@@ -811,6 +811,276 @@
       "titles": {
         "ar": "مراجعة: الجنة ودرجاتها",
         "es": "Repaso: el Paraíso y sus grados"
+      }
+    },
+    {
+      "id": "afterlife-0091",
+      "number": 91,
+      "status": "published",
+      "titles": {
+        "ar": "جهنم: دركاتها وعذابها في القرآن",
+        "es": "El infierno: sus niveles y su castigo en el Corán"
+      }
+    },
+    {
+      "id": "afterlife-0092",
+      "number": 92,
+      "status": "published",
+      "titles": {
+        "ar": "أبواب جهنم السبعة",
+        "es": "Las siete puertas del infierno"
+      }
+    },
+    {
+      "id": "afterlife-0093",
+      "number": 93,
+      "status": "published",
+      "titles": {
+        "ar": "وقود جهنم: الحجارة والناس",
+        "es": "El combustible del infierno: piedras y gente"
+      }
+    },
+    {
+      "id": "afterlife-0094",
+      "number": 94,
+      "status": "published",
+      "titles": {
+        "ar": "طعام أهل النار وشرابهم",
+        "es": "La comida y bebida del pueblo del infierno"
+      }
+    },
+    {
+      "id": "afterlife-0095",
+      "number": 95,
+      "status": "published",
+      "titles": {
+        "ar": "لباس أهل النار من قطران",
+        "es": "Las vestiduras de alquitrán del pueblo del infierno"
+      }
+    },
+    {
+      "id": "afterlife-0096",
+      "number": 96,
+      "status": "published",
+      "titles": {
+        "ar": "سلاسل وأغلال أهل النار",
+        "es": "Cadenas y grilletes del pueblo del infierno"
+      }
+    },
+    {
+      "id": "afterlife-0097",
+      "number": 97,
+      "status": "published",
+      "titles": {
+        "ar": "الزقوم والصديد في جهنم",
+        "es": "El zaqqum y el pus en el infierno"
+      }
+    },
+    {
+      "id": "afterlife-0098",
+      "number": 98,
+      "status": "published",
+      "titles": {
+        "ar": "حر جهنم وشدّة بردها",
+        "es": "El calor del infierno y la intensidad de su frío"
+      }
+    },
+    {
+      "id": "afterlife-0099",
+      "number": 99,
+      "status": "published",
+      "titles": {
+        "ar": "سقر وويلاتها المختلفة",
+        "es": "Saqar y sus diversas aflicciones"
+      }
+    },
+    {
+      "id": "afterlife-0100",
+      "number": 100,
+      "status": "published",
+      "titles": {
+        "ar": "الجحيم وسعيرها",
+        "es": "El infierno abrasador y su llama"
+      }
+    },
+    {
+      "id": "afterlife-0101",
+      "number": 101,
+      "status": "published",
+      "titles": {
+        "ar": "الحطمة وعذابها الشديد",
+        "es": "Al-Hutamah y su severo castigo"
+      }
+    },
+    {
+      "id": "afterlife-0102",
+      "number": 102,
+      "status": "published",
+      "titles": {
+        "ar": "أصحاب النار وأصنافهم",
+        "es": "El pueblo del infierno y sus clases"
+      }
+    },
+    {
+      "id": "afterlife-0103",
+      "number": 103,
+      "status": "published",
+      "titles": {
+        "ar": "الكافرون والخلود في النار",
+        "es": "Los incrédulos y la eternidad en el fuego"
+      }
+    },
+    {
+      "id": "afterlife-0104",
+      "number": 104,
+      "status": "published",
+      "titles": {
+        "ar": "المنافقون في الدرك الأسفل من النار",
+        "es": "Los hipócritas en el nivel más bajo del infierno"
+      }
+    },
+    {
+      "id": "afterlife-0105",
+      "number": 105,
+      "status": "published",
+      "titles": {
+        "ar": "المكذبون بيوم الدين وعقابهم",
+        "es": "Los que desmienten el Día del Juicio y su castigo"
+      }
+    },
+    {
+      "id": "afterlife-0106",
+      "number": 106,
+      "status": "published",
+      "titles": {
+        "ar": "الذين لا تنفعهم شفاعة",
+        "es": "Aquellos a quienes no beneficiará la intercesión"
+      }
+    },
+    {
+      "id": "afterlife-0107",
+      "number": 107,
+      "status": "published",
+      "titles": {
+        "ar": "عذاب القبر وعلاقته بعذاب النار",
+        "es": "El castigo de la tumba y su relación con el castigo del infierno"
+      }
+    },
+    {
+      "id": "afterlife-0108",
+      "number": 108,
+      "status": "published",
+      "titles": {
+        "ar": "التوبة قبل الموت ونجاة الإنسان",
+        "es": "El arrepentimiento antes de la muerte y la salvación del ser humano"
+      }
+    },
+    {
+      "id": "afterlife-0109",
+      "number": 109,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء المؤمن لربه بالنجاة من النار",
+        "es": "La súplica del creyente a su Señor pidiendo salvación del fuego"
+      }
+    },
+    {
+      "id": "afterlife-0110",
+      "number": 110,
+      "status": "published",
+      "titles": {
+        "ar": "الخوف من الله والخشية من عذابه",
+        "es": "El temor de Dios y el temor reverente de Su castigo"
+      }
+    },
+    {
+      "id": "afterlife-0111",
+      "number": 111,
+      "status": "published",
+      "titles": {
+        "ar": "الرجاء في رحمة الله وعدم القنوط",
+        "es": "La esperanza en la misericordia de Dios y no desesperar"
+      }
+    },
+    {
+      "id": "afterlife-0112",
+      "number": 112,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان بالجنة والنار وأثره في السلوك",
+        "es": "Creer en el Paraíso y el infierno y su efecto en la conducta"
+      }
+    },
+    {
+      "id": "afterlife-0113",
+      "number": 113,
+      "status": "published",
+      "titles": {
+        "ar": "العمل الصالح درع من النار",
+        "es": "Las buenas obras, escudo contra el fuego"
+      }
+    },
+    {
+      "id": "afterlife-0114",
+      "number": 114,
+      "status": "published",
+      "titles": {
+        "ar": "الصدقة واطفاء غضب الرب",
+        "es": "La caridad y apagar la ira del Señor"
+      }
+    },
+    {
+      "id": "afterlife-0115",
+      "number": 115,
+      "status": "published",
+      "titles": {
+        "ar": "التقوى والورع وعبادة الله في السر والعلن",
+        "es": "La piedad, la cautela y adorar a Dios en secreto y en público"
+      }
+    },
+    {
+      "id": "afterlife-0116",
+      "number": 116,
+      "status": "published",
+      "titles": {
+        "ar": "طريق الجنة وطريق النار للإنسان",
+        "es": "El camino del Paraíso y el camino del infierno para el ser humano"
+      }
+    },
+    {
+      "id": "afterlife-0117",
+      "number": 117,
+      "status": "published",
+      "titles": {
+        "ar": "اختيار الإنسان الحر لمصيره",
+        "es": "La libre elección del ser humano de su destino"
+      }
+    },
+    {
+      "id": "afterlife-0118",
+      "number": 118,
+      "status": "published",
+      "titles": {
+        "ar": "الخاتمة: التوازن بين الخوف والرجاء",
+        "es": "Conclusión: equilibrio entre temor y esperanza"
+      }
+    },
+    {
+      "id": "afterlife-0119",
+      "number": 119,
+      "status": "published",
+      "titles": {
+        "ar": "التذكير الدائم بالآخرة في حياة المسلم",
+        "es": "El recuerdo permanente de la otra vida en la vida del musulmán"
+      }
+    },
+    {
+      "id": "afterlife-0120",
+      "number": 120,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة عامة: الموت والبرزخ والجنة والنار",
+        "es": "Repaso general: la muerte, el Barzaj, el Paraíso y el infierno"
       }
     }
   ]

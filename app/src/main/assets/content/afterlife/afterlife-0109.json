@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "afterlife-0109",
+  "windowId": "afterlife",
+  "number": 109,
+  "status": "published",
+  "titles": {
+    "ar": "دعاء المؤمن لربه بالنجاة من النار",
+    "es": "La súplica del creyente a su Señor pidiendo salvación del fuego"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يعلم القرآن المؤمن أن يسأل ربه النجاة من النار، كما دعا المؤمنون فقالوا: ربنا اصرف عنا عذاب جهنم إن عذابها كان غرامًا، أي لازمًا دائمًا، إنها ساءت مستقرًا ومقامًا، وقالوا: ربنا آتنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار. والدعاء عبادة، والله قريب يجيب دعوة الداع إذا دعا، وقد أمر عباده أن يسألوه ووعدهم بالإجابة. فالمؤمن يكثر من سؤال الجنة والنجاة من النار، ويرفع يديه بصدق، ويوقن بالإجابة، ولا يستعجل، ويعمل مع الدعاء، ويجمع بين الرجاء والخوف."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán enseña al creyente a pedir a su Señor la salvación del fuego, como pidieron los creyentes: Señor nuestro, aparta de nosotros el castigo del infierno, pues su castigo es una obsesión, es decir, constante y permanente; ¡qué mal lugar de descanso y estancia! Y dijeron: Señor nuestro, danos bien en este mundo y bien en la otra vida y guárdanos del castigo del fuego. La súplica es adoración, y Dios está cerca y responde la llamada del que le invoca; ordenó a sus siervos pedirle y les prometió respuesta. El creyente pide mucho el Paraíso y la salvación del fuego, levanta sus manos con sinceridad, está seguro de la respuesta, no se apresura, obra junto a la súplica, y une esperanza y temor."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "دعاء عباد الرحمن"
+        },
+        {
+          "t": "p",
+          "x": "يذكر القرآن دعاء المؤمنين: ربنا اصرف عنا عذاب جهنم إن عذابها كان غرامًا، أي لازمًا دائمًا، إنها ساءت مستقرًا ومقامًا، ويسألون ربهم الحسنة في الدنيا والآخرة وأن يقيهم عذاب النار."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا ٱصْرِفْ عَنَّا عَذَابَ جَهَنَّمَ ۖ إِنَّ عَذَابَهَا كَانَ غَرَامًا",
+          "ref": "الفرقان: 65"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّهَا سَآءَتْ مُسْتَقَرًّۭا وَمُقَامًۭا",
+          "ref": "الفرقان: 66"
+        },
+        {
+          "t": "q",
+          "x": "وَمِنْهُم مَّن يَقُولُ رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةًۭ وَفِى ٱلْءَاخِرَةِ حَسَنَةًۭ وَقِنَا عَذَابَ ٱلنَّارِ",
+          "ref": "البقرة: 201"
+        },
+        {
+          "t": "p",
+          "x": "وكان النبي ﷺ يكثر من هذا الدعاء، والدعاء عبادة، والله قريب يجيب دعوة الداع إذا دعا، وقد أمر عباده أن يسألوه ووعدهم بالإجابة."
+        },
+        {
+          "t": "h2",
+          "x": "آداب الدعاء"
+        },
+        {
+          "t": "p",
+          "x": "فالمؤمن يكثر من سؤال الجنة والنجاة من النار، ويرفع يديه بصدق، ويوقن بالإجابة، ولا يستعجل، ويعمل مع الدعاء، ويجمع بين الرجاء والخوف، ويسأل الله العافية."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Súplica de los siervos del Misericordioso"
+        },
+        {
+          "t": "p",
+          "x": "El Corán menciona la súplica de los creyentes: Señor nuestro, aparta de nosotros el castigo del infierno, pues su castigo es una obsesión, es decir, constante y permanente; ¡qué mal lugar de descanso y estancia! Y piden a su Señor el bien en este mundo y en la otra vida y que los guarde del castigo del fuego."
+        },
+        {
+          "t": "q",
+          "x": "y los que rezan: \"¡Oh Sustentador nuestro, aparta de nosotros el castigo del infierno! --pues, ciertamente, su castigo tiene que ser un tormento horroroso:",
+          "ref": "Corán 25:65"
+        },
+        {
+          "t": "q",
+          "x": "ciertamente, ¡qué horrible como morada y como posición!\" --;",
+          "ref": "Corán 25:66"
+        },
+        {
+          "t": "q",
+          "x": "Pero entre ellos hay quienes ruegan: \"¡Oh Sustentador nuestro! ¡Danos lo bueno en esta vida y lo bueno en la Otra Vida, y líbranos del castigo del fuego!\":",
+          "ref": "Corán 2:201"
+        },
+        {
+          "t": "p",
+          "x": "El Profeta (la paz sea con él) repetía mucho esta súplica; la súplica es adoración, Dios está cerca y responde la llamada del que le invoca, ordenó a sus siervos pedirle y les prometió respuesta."
+        },
+        {
+          "t": "h2",
+          "x": "Modales de la súplica"
+        },
+        {
+          "t": "p",
+          "x": "El creyente pide mucho el Paraíso y la salvación del fuego, levanta sus manos con sinceridad, está seguro de la respuesta, no se apresura, obra junto a la súplica, une esperanza y temor, y pide a Dios salud y bienestar."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "المؤمن يدعو ربه بالنجاة من النار كما دعا المؤمنون: ربنا اصرف عنا عذاب جهنم إن عذابها كان غرامًا، ويسأل الله الحسنة في الدنيا والآخرة والوقاية من النار، وكان النبي ﷺ يكثر من هذا الدعاء. والدعاء عبادة، والله قريب مجيب. فالمؤمن يكثر من سؤال الجنة والنجاة من النار، ويرفع يديه بصدق، ويوقن بالإجابة، ولا يستعجل، ويعمل مع الدعاء، ويجمع الرجاء والخوف."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El creyente pide a su Señor la salvación del fuego, como pidieron los creyentes: Señor nuestro, aparta de nosotros el castigo del infierno, pues su castigo es una obsesión; pide el bien en este mundo y en la otra vida y la protección del fuego, y el Profeta (la paz sea con él) repetía mucho esta súplica. La súplica es adoración, y Dios está cerca y responde. El creyente pide mucho el Paraíso y la salvación del fuego, levanta sus manos con sinceridad, está seguro de la respuesta, no se apresura, obra junto a la súplica, y une esperanza y temor."
+        }
+      ]
+    }
+  }
+}

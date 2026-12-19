@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "afterlife-0117",
+  "windowId": "afterlife",
+  "number": 117,
+  "status": "published",
+  "titles": {
+    "ar": "اختيار الإنسان الحر لمصيره",
+    "es": "La libre elección del ser humano de su destino"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يبين القرآن أن الله هدى الإنسان السبيل إما شاكرًا وإما كفورًا، وأنه أرسل الرسل وأنزل الكتب ليقوم الناس بالقسط، وأنه لا يكلف نفسًا إلا وسعها. ويقول الحق من ربكم فمن شاء فليؤمن ومن شاء فليكفر، وهذه المشيئة للعبد مع قدرة الله وعلمه، فمن عمل صالحًا فلنفسه ومن أساء فعليها، وما ربك بظلام للعبيد. فالمؤمن يعلم أن اختياره مسؤولية، فيحسن الاختيار، ويستعين بالله، ويطيع، ويتوب، ولا يحتج بالقدر على المعصية، ويسأل الله الثبات وحسن الخاتمة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Corán aclara que Dios mostró al ser humano el camino, agradecido o desagradecido; que envió mensajeros y reveló libros para que la gente se mantenga en justicia, y que no impone a nadie sino lo que puede. Dice: la verdad viene de vuestro Señor; quien quiera que crea y quien quiera que no crea; esa voluntad del siervo va con el poder y la ciencia de Dios: quien obra bien es para sí mismo y quien obra mal es contra sí mismo, y tu Señor no agravia a los siervos. El creyente sabe que su elección es responsabilidad, elige bien, busca ayuda en Dios, obedece, se arrepiente, no usa el destino como excusa para desobedecer, y pide a Dios firmeza y buen final."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "الهداية والاختيار"
+        },
+        {
+          "t": "p",
+          "x": "يبين القرآن أن الله هدى الإنسان السبيل إما شاكرًا وإما كفورًا، وأنه أرسل الرسل وأنزل الكتب ليقوم الناس بالقسط، وأنه لا يكلف نفسًا إلا وسعها."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّا هَدَيْنَٰهُ ٱلسَّبِيلَ إِمَّا شَاكِرًۭا وَإِمَّا كَفُورًا",
+          "ref": "الإنسان: 3"
+        },
+        {
+          "t": "h2",
+          "x": "مسؤولية الاختيار"
+        },
+        {
+          "t": "p",
+          "x": "ويقول الحق من ربكم فمن شاء فليؤمن ومن شاء فليكفر، وهذه المشيئة للعبد مع قدرة الله وعلمه، فمن عمل صالحًا فلنفسه ومن أساء فعليها، وما ربك بظلام للعبيد."
+        },
+        {
+          "t": "q",
+          "x": "وَقُلِ ٱلْحَقُّ مِن رَّبِّكُمْ ۖ فَمَن شَآءَ فَلْيُؤْمِن وَمَن شَآءَ فَلْيَكْفُرْ ۚ إِنَّآ أَعْتَدْنَا لِلظَّٰلِمِينَ نَارًا أَحَاطَ بِهِمْ سُرَادِقُهَا ۚ وَإِن يَسْتَغِيثُوا۟ يُغَاثُوا۟ بِمَآءٍۢ كَٱلْمُهْلِ يَشْوِى ٱلْوُجُوهَ ۚ بِئْسَ ٱلشَّرَابُ وَسَآءَتْ مُرْتَفَقًا",
+          "ref": "الكهف: 29"
+        },
+        {
+          "t": "q",
+          "x": "مَّنْ عَمِلَ صَٰلِحًۭا فَلِنَفْسِهِۦ ۖ وَمَنْ أَسَآءَ فَعَلَيْهَا ۗ وَمَا رَبُّكَ بِظَلَّٰمٍۢ لِّلْعَبِيدِ",
+          "ref": "فصلت: 46"
+        },
+        {
+          "t": "h2",
+          "x": "الاختيار الصالح"
+        },
+        {
+          "t": "p",
+          "x": "فالمؤمن يعلم أن اختياره مسؤولية، فيحسن الاختيار، ويستعين بالله، ويطيع، ويتوب، ولا يحتج بالقدر على المعصية، ويسأل الله الثبات وحسن الخاتمة."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Guía y elección"
+        },
+        {
+          "t": "p",
+          "x": "El Corán aclara que Dios mostró al ser humano el camino, agradecido o desagradecido; que envió mensajeros y reveló libros para que la gente se mantenga en justicia, y que no impone a nadie sino lo que puede."
+        },
+        {
+          "t": "q",
+          "x": "Ciertamente, le hemos mostrado el camino: [y de él depende mostrarse] agradecido o ingrato.",
+          "ref": "Corán 76:3"
+        },
+        {
+          "t": "h2",
+          "x": "Responsabilidad de la elección"
+        },
+        {
+          "t": "p",
+          "x": "Dice: la verdad viene de vuestro Señor; quien quiera que crea y quien quiera que no crea; esa voluntad del siervo va con el poder y la ciencia de Dios: quien obra bien es para sí mismo y quien obra mal es contra sí mismo, y tu Señor no agravia a los siervos."
+        },
+        {
+          "t": "q",
+          "x": "Y di: “La verdad [ha venido ahora] de vuestro Sustentador: así pues, quien quiera, que crea, y quien quiera, que la rechace.”Ciertamente, para todos los que pecan contra sí mismos [al rechazar Nuestra verdad] hemos preparado un fuego cuyo humeante dosel les cercará por todos lados; y si imploran agua, les será dada un agua [caliente] como plomo fundido, que escaldará sus rostros: ¡qué horrible bebida, y qué horrible lugar de reposo!",
+          "ref": "Corán 18:29"
+        },
+        {
+          "t": "q",
+          "x": "QUIEN obra con rectitud, lo hace en beneficio propio; y quien obra mal, lo hace en contra de sí mismo: y Dios no es injusto en absoluto con Sus criaturas.",
+          "ref": "Corán 41:46"
+        },
+        {
+          "t": "h2",
+          "x": "La buena elección"
+        },
+        {
+          "t": "p",
+          "x": "El creyente sabe que su elección es responsabilidad, elige bien, busca ayuda en Dios, obedece, se arrepiente, no usa el destino como excusa para desobedecer, y pide a Dios firmeza y buen final."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الله هدى الإنسان السبيل إما شاكرًا وإما كفورًا، وأرسل الرسل وأنزل الكتب ليقوم الناس بالقسط، ولا يكلف نفسًا إلا وسعها، وقال فمن شاء فليؤمن ومن شاء فليكفر، فمن عمل صالحًا فلنفسه ومن أساء فعليها، وما ربك بظلام للعبيد. فالمؤمن يعلم أن اختياره مسؤولية، فيحسن الاختيار، ويستعين بالله، ويطيع، ويتوب، ولا يحتج بالقدر، ويسأل الله الثبات وحسن الخاتمة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Dios mostró al ser humano el camino, agradecido o desagradecido; envió mensajeros y reveló libros para que la gente se mantenga en justicia, y no impone a nadie sino lo que puede; dijo: quien quiera que crea y quien quiera que no crea; quien obra bien es para sí mismo y quien obra mal es contra sí mismo, y tu Señor no agravia a los siervos. El creyente sabe que su elección es responsabilidad, elige bien, busca ayuda en Dios, obedece, se arrepiente, no usa el destino como excusa, y pide a Dios firmeza y buen final."
+        }
+      ]
+    }
+  }
+}
