@@ -102,14 +102,22 @@ fun HomeScreen(
             item(span = { GridItemSpan(maxLineSpan) }) {
                 KaabaHeader()
             }
-            itemsIndexed(homeSections) { index, section ->
-                if (!section.hidden) {
-                    SectionCard(
-                        section = section,
-                        darkMode = darkMode,
-                        onClick = { onSectionSelected(index) },
-                    )
-                }
+            val visible = homeSections.withIndex().filter { !it.value.hidden }
+            itemsIndexed(
+                visible,
+                span = { pos, _ ->
+                    if (visible.size % 2 == 1 && pos == visible.lastIndex) {
+                        GridItemSpan(maxLineSpan)
+                    } else {
+                        GridItemSpan(1)
+                    }
+                },
+            ) { _, (index, section) ->
+                SectionCard(
+                    section = section,
+                    darkMode = darkMode,
+                    onClick = { onSectionSelected(index) },
+                )
             }
         }
     }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "windowId": "afterlife",
-  "count": 65,
+  "count": 68,
   "lessons": [
     {
       "id": "afterlife-0001",
@@ -586,6 +586,33 @@
       "titles": {
         "ar": "أزواج الجنة والحور العين",
         "es": "Las esposas del Paraíso y las huríes"
+      }
+    },
+    {
+      "id": "afterlife-0066",
+      "number": 66,
+      "status": "published",
+      "titles": {
+        "ar": "غرف الجنة وبيوتها وقصورها",
+        "es": "Las cámaras, casas y palacios del Paraíso"
+      }
+    },
+    {
+      "id": "afterlife-0067",
+      "number": 67,
+      "status": "published",
+      "titles": {
+        "ar": "ظلال الجنة وثمارها الدائمة",
+        "es": "Las sombras del Paraíso y sus frutos permanentes"
+      }
+    },
+    {
+      "id": "afterlife-0068",
+      "number": 68,
+      "status": "published",
+      "titles": {
+        "ar": "رضوان الله أكبر نعيم الجنة",
+        "es": "La complacencia de Dios, mayor delicia del Paraíso"
       }
     }
   ]

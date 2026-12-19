@@ -99,7 +99,16 @@ fun SubWindowsScreen(
             horizontalArrangement = Arrangement.spacedBy(14.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
-            itemsIndexed(entries) { i, entry ->
+            itemsIndexed(
+                entries,
+                span = { pos, _ ->
+                    if (entries.size % 2 == 1 && pos == entries.lastIndex) {
+                        GridItemSpan(maxLineSpan)
+                    } else {
+                        GridItemSpan(1)
+                    }
+                },
+            ) { i, entry ->
                 val tone = if (i % 2 == 0) CardTone.Pink else CardTone.Blue
                 val container = when (tone) {
                     CardTone.Pink -> currentIconPrimary().copy(alpha = 0.12f)
