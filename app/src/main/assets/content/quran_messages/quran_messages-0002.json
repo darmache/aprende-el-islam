@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "quran_messages-0002",
+  "windowId": "quran_messages",
+  "number": 2,
+  "status": "published",
+  "titles": {
+    "ar": "التوحيد أساس الرسالات",
+    "es": "El monoteísmo, base de los mensajes"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "رسالة التوحيد هي جوهر دعوة الأنبياء جميعًا: أن لا إله إلا الله، وأن يعبد الناس ربًا واحدًا لا شريك له. فمن وحّد الله نجا، ومن أشرك به ضل، وقد أرسل الله رسله بهذا الأصل الجامع."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El monoteísmo es la esencia de la llamada de todos los profetas: que no hay más dios que Dios y que la gente adore a un solo Señor sin asociado. Quien reconoce la unicidad de Dios se salva, y quien le asocia se extravía; Dios envió a sus mensajeros con este principio fundamental."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "معاني الآيات"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: فاعلم أنه لا إله إلا الله واستغفر لذنبك، فالعلم بالتوحيد أول واجب على العبد."
+        },
+        {
+          "t": "q",
+          "x": "فَٱعْلَمْ أَنَّهُۥ لَآ إِلَٰهَ إِلَّا ٱللَّهُ وَٱسْتَغْفِرْ لِذَنۢبِكَ وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ ۗ وَٱللَّهُ يَعْلَمُ مُتَقَلَّبَكُمْ وَمَثْوَىٰكُمْ",
+          "ref": "محمد: 19"
+        },
+        {
+          "t": "p",
+          "x": "وقال تعالى: وما أرسلنا من قبلك من رسول إلا نوحي إليه أنه لا إله إلا أنا فاعبدون، فالتوحيد رسالة كل نبي."
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ أَرْسَلْنَا مِن قَبْلِكَ مِن رَّسُولٍ إِلَّا نُوحِىٓ إِلَيْهِ أَنَّهُۥ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعْبُدُونِ",
+          "ref": "الأنبياء: 25"
+        },
+        {
+          "t": "p",
+          "x": "وقال تعالى: وقال الله لا تتخذوا إلهين اثنين إنما هو إله واحد فإياي فارهبون، فلا تجوز عبادة غير الله."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَقَالَ ٱللَّهُ لَا تَتَّخِذُوٓا۟ إِلَٰهَيْنِ ٱثْنَيْنِ ۖ إِنَّمَا هُوَ إِلَٰهٌۭ وَٰحِدٌۭ ۖ فَإِيَّٰىَ فَٱرْهَبُونِ",
+          "ref": "النحل: 51"
+        },
+        {
+          "t": "h2",
+          "x": "أثر الرسالة في الحياة"
+        },
+        {
+          "t": "p",
+          "x": "المؤمن يعلم أن التوحيد أصل الدين، فيعبد الله وحده، ويدعو الناس إليه بالحكمة، ويحذر الشرك والرياء، ويجعل توحيده حيًا في أقواله وأفعاله."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Sentido de las aleyas"
+        },
+        {
+          "t": "p",
+          "x": "Dios dijo: sabe que no hay dios sino Dios y pide perdón por tu falta; el conocimiento de la unicidad divina es el primer deber del siervo."
+        },
+        {
+          "t": "q",
+          "x": "Sabe, pues, [Oh hombre,] que no hay más deidad que Dios, y [mientras aún hay tiempo,] pide perdón por tus pecados y por [los de] los creyentes y las creyentes: pues Dios conoce vuestras idas y venidas, y también vuestras morada [de descanso].",
+          "ref": "Corán 47:19"
+        },
+        {
+          "t": "p",
+          "x": "Dijo: no enviamos antes de ti a ningún mensajero sin revelarle que no hay dios sino Yo, así que adoradme; la unicidad es el mensaje de todo profeta."
+        },
+        {
+          "t": "q",
+          "x": "y [esto a pesar de que ya] antes de ti no mandamos a ningún enviado sin haberle revelado que no hay más deidad que Yo, [y que,] por lo tanto, habréis de adorarme [sólo] a Mí.",
+          "ref": "Corán 21:25"
+        },
+        {
+          "t": "p",
+          "x": "Dijo: Dios dijo: no toméis dos dioses, pues Él es un solo Dios, así que temedme solo a Mí; no es lícito adorar a otro que Dios."
+        },
+        {
+          "t": "q",
+          "x": "Y Dios ha dicho: “¡No toméis a dos [o más] deidades. Sólo Él es el Dios Único: temedme, pues, a Mí, sólo a Mí!”",
+          "ref": "Corán 16:51"
+        },
+        {
+          "t": "h2",
+          "x": "Efecto del mensaje en la vida"
+        },
+        {
+          "t": "p",
+          "x": "El creyente sabe que la unicidad es la base de la religión, adora solo a Dios, llama a la gente a ella con sabiduría, se guarda de la asociación y de la ostentación y hace de su fe algo vivo en dichos y obras."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تدل الآيات على أن التوحيد أصل الدين ورسالة جميع الأنبياء، فقد أرسل الله رسله يدعون إلى عبادة الله وحده لا شريك له، وأمر نبيه أن يعلم ذلك ويستغفر لذنبه. فالمؤمن يخلص العبادة لله، ويحذر الشرك، ويدعو إلى التوحيد بالحكمة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las aleyas confirman que la unicidad es la base de la religión y el mensaje de todos los profetas: Dios los envió a llamar a la adoración de un único Dios sin asociado y ordenó a su Profeta aprender esto y pedir perdón. El creyente adora solo a Dios, se guarda de la asociación y llama a la unicidad con sabiduría."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "quran_messages-0030",
+  "windowId": "quran_messages",
+  "number": 30,
+  "status": "published",
+  "titles": {
+    "ar": "الدعوة إلى الله",
+    "es": "La llamada a Dios"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الدعوة إلى الله شرف عظيم ووظيفة الأنبياء، وأحسن الناس قولًا من دعا إلى الله وعمل صالحًا، وقد أمر الله نبيه بالدعوة بالحكمة والموعظة الحسنة، وأمره أن يجدد نيته ويعلن بصيرته."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La llamada a Dios es un honor inmenso y tarea de los profetas: la mejor palabra es la de quien llama a Dios, obra rectamente y se cuenta entre los musulmanes. Dios ordenó a su Profeta llamar con sabiduría y buena exhortación, renovar su intención y proclamar su claridad."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "معاني الآيات"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: ادع إلى سبيل ربك بالحكمة والموعظة الحسنة وجادلهم بالتي هي أحسن إن ربك هو أعلم بمن ضل عن سبيله، فالدعوة تحتاج حكمة وموعظة."
+        },
+        {
+          "t": "q",
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
+        },
+        {
+          "t": "p",
+          "x": "وقال تعالى: ومن أحسن قولًا ممن دعا إلى الله وعمل صالحًا وقال إنني من المسلمين، فالداعي إلى الله أحسن الناس قولًا."
+        },
+        {
+          "t": "q",
+          "x": "وَمَنْ أَحْسَنُ قَوْلًۭا مِّمَّن دَعَآ إِلَى ٱللَّهِ وَعَمِلَ صَٰلِحًۭا وَقَالَ إِنَّنِى مِنَ ٱلْمُسْلِمِينَ",
+          "ref": "فصلت: 33"
+        },
+        {
+          "t": "p",
+          "x": "وقال تعالى: قل هذه سبيلي أدعو إلى الله على بصيرة أنا ومن اتبعني، فالدعوة على بصيرة واقتداء."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هَٰذِهِۦ سَبِيلِىٓ أَدْعُوٓا۟ إِلَى ٱللَّهِ ۚ عَلَىٰ بَصِيرَةٍ أَنَا۠ وَمَنِ ٱتَّبَعَنِى ۖ وَسُبْحَٰنَ ٱللَّهِ وَمَآ أَنَا۠ مِنَ ٱلْمُشْرِكِينَ",
+          "ref": "يوسف: 108"
+        },
+        {
+          "t": "h2",
+          "x": "أثر الرسالة في الحياة"
+        },
+        {
+          "t": "p",
+          "x": "المؤمن يدعو إلى الله بالحكمة والموعظة الحسنة، ويبدأ بعمله الصالح، ولا ينفر الناس، ويدعو أقاربه وجيرانه وأصحابه، ويستعين بالله في ذلك."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Sentido de las aleyas"
+        },
+        {
+          "t": "p",
+          "x": "Dios dijo: llama al camino de tu Señor con sabiduría y buena exhortación, y discute con ellos del mejor modo; tu Señor conoce mejor a quien se extravía de su camino; la llamada necesita sabiduría y buena exhortación."
+        },
+        {
+          "t": "q",
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
+        },
+        {
+          "t": "p",
+          "x": "Dijo: ¿y quién habla mejor que quien llama a Dios, obra rectamente y dice: en verdad soy de los musulmanes?; quien llama a Dios es el mejor de los hombres en palabra."
+        },
+        {
+          "t": "q",
+          "x": "¿Y qué mejor palabra que la de aquel que llama [a los hombres] a Dios, obra con rectitud, y dice: “En verdad, soy de los que se han sometido a Dios”?",
+          "ref": "Corán 41:33"
+        },
+        {
+          "t": "p",
+          "x": "Dijo: di: este es mi camino: llamo a Dios con claridad, yo y quienes me siguen; la llamada se hace con claridad y buen ejemplo."
+        },
+        {
+          "t": "q",
+          "x": "Di [Oh Profeta]: “Este es mi camino: basándome en una intuición consciente accesible a la razón, [os] llamo a Dios --yo y los que me siguen.”Y [di:] “¡Infinito es Dios en Su gloria; y no soy de los que atribuyen divinidad a otros junto con Él!”",
+          "ref": "Corán 12:108"
+        },
+        {
+          "t": "h2",
+          "x": "Efecto del mensaje en la vida"
+        },
+        {
+          "t": "p",
+          "x": "El creyente llama a Dios con sabiduría y buena exhortación, empieza por su propia obra recta, no aleja a la gente, llama a sus parientes, vecinos y compañeros y busca ayuda en Dios para ello."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تدل الآيات على شرف الدعوة إلى الله، وأن الداعي إلى الله أحسن الناس قولًا إذا عمل صالحًا، وأن الدعوة تكون بالحكمة والموعظة الحسنة والجدال بالأحسن. فالمؤمن يدعو إلى الله على بصيرة، ويبدأ بنفسه، ويرفق بمن يدعوه، ويستعين بالله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las aleyas muestran el honor de llamar a Dios, que quien llama a Dios es el mejor de los hombres en palabra si obra rectamente y que la llamada se hace con sabiduría, buena exhortación y la mejor discusión. El creyente llama a Dios con claridad, empieza por sí mismo, es amable con quien invita y busca ayuda en Dios."
+        }
+      ]
+    }
+  }
+}

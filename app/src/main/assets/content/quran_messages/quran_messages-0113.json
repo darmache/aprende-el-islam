@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "quran_messages-0113",
+  "windowId": "quran_messages",
+  "number": 113,
+  "status": "published",
+  "titles": {
+    "ar": "دعاء الوالدين والذرية",
+    "es": "Súplica por los padres y la descendencia"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الدعاء للوالدين من البر ومنهاج الأنبياء، فأمر الله بخفض جناح الرحمة لهما والدعاء لهما، ودعا إبراهيم ربه أن يغفر له ولوالديه وللمؤمنين يوم يقوم الحساب، ووصف المؤمنين بأنهم يسألون الله أن يهب لهم من أزواجهم وذرياتهم قرة أعين. فالمؤمن يبر والديه ويدعو لهما، ويدعو لذريته بالصلاح."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Orar por los padres es parte de la bondad filial y del camino de los profetas: Dios ordenó bajar el ala de la misericordia hacia ellos y suplicar por ellos; Abraham pidió a su Señor perdón para sí, sus padres y los creyentes el día de la cuenta, y describió a los creyentes pidiendo a Dios que les conceda en sus cónyuges y descendencia consuelo de ojos. El creyente honra a sus padres y ruega por ellos, y pide a Dios la rectitud de su descendencia."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "معاني الآيات"
+        },
+        {
+          "t": "p",
+          "x": "تأمر الآية بخفض جناح الذل والرحمة للوالدين، وبأن يقول العبد رب ارحمهما كما ربياني صغيرًا، جزاءً لهما على تربيته."
+        },
+        {
+          "t": "q",
+          "x": "وَٱخْفِضْ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحْمَةِ وَقُل رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًۭا",
+          "ref": "الإسراء: 24"
+        },
+        {
+          "t": "p",
+          "x": "يدعو إبراهيم ربه أن يغفر له ولوالديه وللمؤمنين يوم يقوم الحساب، فجمع في دعائه نفسه ووالديه والمؤمنين."
+        },
+        {
+          "t": "q",
+          "x": "رَبَّنَا ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ ٱلْحِسَابُ",
+          "ref": "إبراهيم: 41"
+        },
+        {
+          "t": "p",
+          "x": "تصف الآية عباد الرحمن بأنهم يدعون ربهم أن يهب لهم من أزواجهم وذرياتهم قرة أعين، وأن يجعلهم للمتقين إمامًا."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا هَبْ لَنَا مِنْ أَزْوَٰجِنَا وَذُرِّيَّٰتِنَا قُرَّةَ أَعْيُنٍۢ وَٱجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+          "ref": "الفرقان: 74"
+        },
+        {
+          "t": "h2",
+          "x": "أثر الرسالة في الحياة"
+        },
+        {
+          "t": "p",
+          "x": "المؤمن يبر والديه ويدعو لهما في صلاته، ويدعو لولده وزوجه بالهداية والصلاح، ويتفقد أسرته، ويحرص على أن يكون بيته قرة عين له، ويجعل نفسه وأهله قدوة في الخير."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Sentido de las aleyas"
+        },
+        {
+          "t": "p",
+          "x": "La aleya ordena bajar el ala de la humildad y la misericordia ante los padres y que el siervo diga: Señor, ten misericordia de ellos como me criaron de pequeño, en recompensa por su crianza."
+        },
+        {
+          "t": "q",
+          "x": "y extiende sobre ellos con humildad las alas de tu benevolencia, y di: ¡Oh Sustentador mío! ¡Apiádate de ellos, como ellos cuidaron de mí y me educaron siendo niño!”",
+          "ref": "Corán 17:24"
+        },
+        {
+          "t": "p",
+          "x": "Abraham pide a su Señor perdón para sí, para sus padres y para los creyentes el día en que se levante la cuenta; unió en su súplica su persona, sus padres y los creyentes."
+        },
+        {
+          "t": "q",
+          "x": "¡Concédenos Tu perdón, a mí, a mis padres y a todos los creyentes, en el Día en que tenga lugar el ajuste de cuentas!”",
+          "ref": "Corán 14:41"
+        },
+        {
+          "t": "p",
+          "x": "La aleya describe a los siervos del Clemente: piden a su Señor que les conceda en sus cónyuges y descendencia consuelo de ojos y que los haga ejemplo para los piadosos."
+        },
+        {
+          "t": "q",
+          "x": "y los que rezan: \"¡Oh Sustentador nuestro! ¡Haz que nuestras esposas y descendencia sean motivo de alegría para nosotros, y haznos adelantados entre los que son conscientes de Ti!\"",
+          "ref": "Corán 25:74"
+        },
+        {
+          "t": "h2",
+          "x": "Efecto del mensaje en la vida"
+        },
+        {
+          "t": "p",
+          "x": "El creyente honra a sus padres y ruega por ellos en su oración, pide a Dios guía y rectitud para su hijo y su cónyuge, atiende a su familia, procura que su hogar sea consuelo de sus ojos y hace de sí y de los suyos ejemplo en el bien."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تدل الآيات على فضل الدعاء للوالدين والذرية، فقد أمر الله بخفض جناح الرحمة لهما والدعاء لهما، ودعا إبراهيم ربه أن يغفر له ولوالديه وللمؤمنين، ووصف المؤمنين بأنهم يسألون الله قرة أعين في الأزواج والذرية. فالمؤمن يبر والديه ويدعو لهما، ويدعو لأهله وولده بالصلاح، ويكون قدوة في الخير."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las aleyas muestran el mérito de orar por los padres y la descendencia: Dios ordenó la humildad y la misericordia con ellos y suplicar por ellos, Abraham pidió perdón para sí, sus padres y los creyentes, y describió a los creyentes pidiendo a Dios consuelo de ojos en cónyuges y descendencia. El creyente honra a sus padres y ruega por ellos, pide rectitud para su familia e hijos y es ejemplo en el bien."
+        }
+      ]
+    }
+  }
+}

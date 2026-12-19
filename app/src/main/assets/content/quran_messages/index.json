@@ -1,6 +1,1087 @@
 {
   "schemaVersion": 1,
   "windowId": "quran_messages",
-  "count": 0,
-  "lessons": []
+  "count": 120,
+  "lessons": [
+    {
+      "id": "quran_messages-0001",
+      "number": 1,
+      "status": "published",
+      "titles": {
+        "ar": "وحدانية الله",
+        "es": "La unicidad de Dios"
+      }
+    },
+    {
+      "id": "quran_messages-0002",
+      "number": 2,
+      "status": "published",
+      "titles": {
+        "ar": "التوحيد أساس الرسالات",
+        "es": "El monoteísmo, base de los mensajes"
+      }
+    },
+    {
+      "id": "quran_messages-0003",
+      "number": 3,
+      "status": "published",
+      "titles": {
+        "ar": "تنزيه الله عن الشريك والولد",
+        "es": "Dios está libre de consorte e hijo"
+      }
+    },
+    {
+      "id": "quran_messages-0004",
+      "number": 4,
+      "status": "published",
+      "titles": {
+        "ar": "عبادة الله بإخلاص",
+        "es": "Adorar a Dios con sinceridad"
+      }
+    },
+    {
+      "id": "quran_messages-0005",
+      "number": 5,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان بالغيب",
+        "es": "La fe en lo invisible"
+      }
+    },
+    {
+      "id": "quran_messages-0006",
+      "number": 6,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان بالقدر",
+        "es": "La fe en el decreto divino"
+      }
+    },
+    {
+      "id": "quran_messages-0007",
+      "number": 7,
+      "status": "published",
+      "titles": {
+        "ar": "التوكل على الله",
+        "es": "La confianza en Dios"
+      }
+    },
+    {
+      "id": "quran_messages-0008",
+      "number": 8,
+      "status": "published",
+      "titles": {
+        "ar": "خشية الله",
+        "es": "El temor reverente a Dios"
+      }
+    },
+    {
+      "id": "quran_messages-0009",
+      "number": 9,
+      "status": "published",
+      "titles": {
+        "ar": "محبة الله",
+        "es": "El amor a Dios"
+      }
+    },
+    {
+      "id": "quran_messages-0010",
+      "number": 10,
+      "status": "published",
+      "titles": {
+        "ar": "مراقبة الله",
+        "es": "Sentirse observado por Dios"
+      }
+    },
+    {
+      "id": "quran_messages-0011",
+      "number": 11,
+      "status": "published",
+      "titles": {
+        "ar": "القرآن هدى للعالمين",
+        "es": "El Corán, guía para la humanidad"
+      }
+    },
+    {
+      "id": "quran_messages-0012",
+      "number": 12,
+      "status": "published",
+      "titles": {
+        "ar": "تدبر القرآن",
+        "es": "La meditación del Corán"
+      }
+    },
+    {
+      "id": "quran_messages-0013",
+      "number": 13,
+      "status": "published",
+      "titles": {
+        "ar": "تلاوة القرآن",
+        "es": "La recitación del Corán"
+      }
+    },
+    {
+      "id": "quran_messages-0014",
+      "number": 14,
+      "status": "published",
+      "titles": {
+        "ar": "العمل بالقرآن",
+        "es": "Vivir según el Corán"
+      }
+    },
+    {
+      "id": "quran_messages-0015",
+      "number": 15,
+      "status": "published",
+      "titles": {
+        "ar": "القرآن شفاء ورحمة",
+        "es": "El Corán, curación y misericordia"
+      }
+    },
+    {
+      "id": "quran_messages-0016",
+      "number": 16,
+      "status": "published",
+      "titles": {
+        "ar": "حفظ القرآن من التحريف",
+        "es": "El Corán preservado de la alteración"
+      }
+    },
+    {
+      "id": "quran_messages-0017",
+      "number": 17,
+      "status": "published",
+      "titles": {
+        "ar": "القرآن حجة وبيان",
+        "es": "El Corán, prueba y claridad"
+      }
+    },
+    {
+      "id": "quran_messages-0018",
+      "number": 18,
+      "status": "published",
+      "titles": {
+        "ar": "فضل العلم",
+        "es": "La excelencia del conocimiento"
+      }
+    },
+    {
+      "id": "quran_messages-0019",
+      "number": 19,
+      "status": "published",
+      "titles": {
+        "ar": "التفكر في الخلق",
+        "es": "Meditar en la creación"
+      }
+    },
+    {
+      "id": "quran_messages-0020",
+      "number": 20,
+      "status": "published",
+      "titles": {
+        "ar": "الحكمة",
+        "es": "La sabiduría"
+      }
+    },
+    {
+      "id": "quran_messages-0021",
+      "number": 21,
+      "status": "published",
+      "titles": {
+        "ar": "إقامة الصلاة",
+        "es": "Establecer la oración"
+      }
+    },
+    {
+      "id": "quran_messages-0022",
+      "number": 22,
+      "status": "published",
+      "titles": {
+        "ar": "الخشوع في الصلاة",
+        "es": "La humildad en la oración"
+      }
+    },
+    {
+      "id": "quran_messages-0023",
+      "number": 23,
+      "status": "published",
+      "titles": {
+        "ar": "ذكر الله",
+        "es": "El recuerdo de Dios"
+      }
+    },
+    {
+      "id": "quran_messages-0024",
+      "number": 24,
+      "status": "published",
+      "titles": {
+        "ar": "الدعاء",
+        "es": "La súplica a Dios"
+      }
+    },
+    {
+      "id": "quran_messages-0025",
+      "number": 25,
+      "status": "published",
+      "titles": {
+        "ar": "التوبة والاستغفار",
+        "es": "El arrepentimiento y el perdón"
+      }
+    },
+    {
+      "id": "quran_messages-0026",
+      "number": 26,
+      "status": "published",
+      "titles": {
+        "ar": "الزكاة والصدقة",
+        "es": "La limosna y la caridad"
+      }
+    },
+    {
+      "id": "quran_messages-0027",
+      "number": 27,
+      "status": "published",
+      "titles": {
+        "ar": "الصيام",
+        "es": "El ayuno"
+      }
+    },
+    {
+      "id": "quran_messages-0028",
+      "number": 28,
+      "status": "published",
+      "titles": {
+        "ar": "الحج إلى بيت الله",
+        "es": "La peregrinación a la Casa de Dios"
+      }
+    },
+    {
+      "id": "quran_messages-0029",
+      "number": 29,
+      "status": "published",
+      "titles": {
+        "ar": "الأمر بالمعروف والنهي عن المنكر",
+        "es": "Ordenar el bien y prohibir el mal"
+      }
+    },
+    {
+      "id": "quran_messages-0030",
+      "number": 30,
+      "status": "published",
+      "titles": {
+        "ar": "الدعوة إلى الله",
+        "es": "La llamada a Dios"
+      }
+    },
+    {
+      "id": "quran_messages-0031",
+      "number": 31,
+      "status": "published",
+      "titles": {
+        "ar": "حسن الخلق",
+        "es": "La buena conducta"
+      }
+    },
+    {
+      "id": "quran_messages-0032",
+      "number": 32,
+      "status": "published",
+      "titles": {
+        "ar": "الصدق",
+        "es": "La veracidad"
+      }
+    },
+    {
+      "id": "quran_messages-0033",
+      "number": 33,
+      "status": "published",
+      "titles": {
+        "ar": "الأمانة",
+        "es": "La fidelidad al depósito"
+      }
+    },
+    {
+      "id": "quran_messages-0034",
+      "number": 34,
+      "status": "published",
+      "titles": {
+        "ar": "العدل",
+        "es": "La justicia"
+      }
+    },
+    {
+      "id": "quran_messages-0035",
+      "number": 35,
+      "status": "published",
+      "titles": {
+        "ar": "الرحمة",
+        "es": "La misericordia"
+      }
+    },
+    {
+      "id": "quran_messages-0036",
+      "number": 36,
+      "status": "published",
+      "titles": {
+        "ar": "العفو والصفح",
+        "es": "El perdón y la indulgencia"
+      }
+    },
+    {
+      "id": "quran_messages-0037",
+      "number": 37,
+      "status": "published",
+      "titles": {
+        "ar": "كظم الغيظ",
+        "es": "Dominar la ira"
+      }
+    },
+    {
+      "id": "quran_messages-0038",
+      "number": 38,
+      "status": "published",
+      "titles": {
+        "ar": "التواضع",
+        "es": "La humildad"
+      }
+    },
+    {
+      "id": "quran_messages-0039",
+      "number": 39,
+      "status": "published",
+      "titles": {
+        "ar": "اجتناب الغيبة والنميمة",
+        "es": "Evitar la maledicencia"
+      }
+    },
+    {
+      "id": "quran_messages-0040",
+      "number": 40,
+      "status": "published",
+      "titles": {
+        "ar": "حفظ اللسان",
+        "es": "Cuidar la palabra"
+      }
+    },
+    {
+      "id": "quran_messages-0041",
+      "number": 41,
+      "status": "published",
+      "titles": {
+        "ar": "الصبر",
+        "es": "La paciencia"
+      }
+    },
+    {
+      "id": "quran_messages-0042",
+      "number": 42,
+      "status": "published",
+      "titles": {
+        "ar": "الشكر",
+        "es": "La gratitud"
+      }
+    },
+    {
+      "id": "quran_messages-0043",
+      "number": 43,
+      "status": "published",
+      "titles": {
+        "ar": "الإحسان",
+        "es": "La excelencia en el obrar"
+      }
+    },
+    {
+      "id": "quran_messages-0044",
+      "number": 44,
+      "status": "published",
+      "titles": {
+        "ar": "التعاون على البر",
+        "es": "La cooperación en el bien"
+      }
+    },
+    {
+      "id": "quran_messages-0045",
+      "number": 45,
+      "status": "published",
+      "titles": {
+        "ar": "الوفاء بالعهد",
+        "es": "Cumplir la promesa"
+      }
+    },
+    {
+      "id": "quran_messages-0046",
+      "number": 46,
+      "status": "published",
+      "titles": {
+        "ar": "بر الوالدين",
+        "es": "La bondad con los padres"
+      }
+    },
+    {
+      "id": "quran_messages-0047",
+      "number": 47,
+      "status": "published",
+      "titles": {
+        "ar": "الإحسان إلى الجار",
+        "es": "La bondad con el vecino"
+      }
+    },
+    {
+      "id": "quran_messages-0048",
+      "number": 48,
+      "status": "published",
+      "titles": {
+        "ar": "الإحسان إلى اليتيم",
+        "es": "El cuidado del huérfano"
+      }
+    },
+    {
+      "id": "quran_messages-0049",
+      "number": 49,
+      "status": "published",
+      "titles": {
+        "ar": "الإنفاق سرًا وعلانية",
+        "es": "Dar en secreto y en público"
+      }
+    },
+    {
+      "id": "quran_messages-0050",
+      "number": 50,
+      "status": "published",
+      "titles": {
+        "ar": "التكافل بين المؤمنين",
+        "es": "La solidaridad entre creyentes"
+      }
+    },
+    {
+      "id": "quran_messages-0051",
+      "number": 51,
+      "status": "published",
+      "titles": {
+        "ar": "إنصاف المرأة",
+        "es": "La justicia hacia la mujer"
+      }
+    },
+    {
+      "id": "quran_messages-0052",
+      "number": 52,
+      "status": "published",
+      "titles": {
+        "ar": "الزواج والمودة",
+        "es": "El matrimonio y el afecto"
+      }
+    },
+    {
+      "id": "quran_messages-0053",
+      "number": 53,
+      "status": "published",
+      "titles": {
+        "ar": "تربية الأهل والأبناء",
+        "es": "La educación de la familia"
+      }
+    },
+    {
+      "id": "quran_messages-0054",
+      "number": 54,
+      "status": "published",
+      "titles": {
+        "ar": "صلة الأرحام",
+        "es": "Mantener los lazos familiares"
+      }
+    },
+    {
+      "id": "quran_messages-0055",
+      "number": 55,
+      "status": "published",
+      "titles": {
+        "ar": "الإصلاح بين الناس",
+        "es": "La reconciliación entre la gente"
+      }
+    },
+    {
+      "id": "quran_messages-0056",
+      "number": 56,
+      "status": "published",
+      "titles": {
+        "ar": "آداب الاستئذان",
+        "es": "Las normas de pedir permiso"
+      }
+    },
+    {
+      "id": "quran_messages-0057",
+      "number": 57,
+      "status": "published",
+      "titles": {
+        "ar": "السلام والتعارف",
+        "es": "La paz y el conocimiento mutuo"
+      }
+    },
+    {
+      "id": "quran_messages-0058",
+      "number": 58,
+      "status": "published",
+      "titles": {
+        "ar": "الرزق بيد الله",
+        "es": "El sustento viene de Dios"
+      }
+    },
+    {
+      "id": "quran_messages-0059",
+      "number": 59,
+      "status": "published",
+      "titles": {
+        "ar": "السعي في طلب الرزق",
+        "es": "Esforzarse por el sustento lícito"
+      }
+    },
+    {
+      "id": "quran_messages-0060",
+      "number": 60,
+      "status": "published",
+      "titles": {
+        "ar": "النهي عن الربا",
+        "es": "La prohibición de la usura"
+      }
+    },
+    {
+      "id": "quran_messages-0061",
+      "number": 61,
+      "status": "published",
+      "titles": {
+        "ar": "العدل في الكيل والميزان",
+        "es": "La justicia en pesos y medidas"
+      }
+    },
+    {
+      "id": "quran_messages-0062",
+      "number": 62,
+      "status": "published",
+      "titles": {
+        "ar": "الاعتدال في الإنفاق",
+        "es": "La moderación en el gasto"
+      }
+    },
+    {
+      "id": "quran_messages-0063",
+      "number": 63,
+      "status": "published",
+      "titles": {
+        "ar": "المسارعة إلى الخيرات",
+        "es": "Competir en el bien"
+      }
+    },
+    {
+      "id": "quran_messages-0064",
+      "number": 64,
+      "status": "published",
+      "titles": {
+        "ar": "الإنفاق لوجه الله",
+        "es": "Dar buscando el rostro de Dios"
+      }
+    },
+    {
+      "id": "quran_messages-0065",
+      "number": 65,
+      "status": "published",
+      "titles": {
+        "ar": "المال وسيلة لا غاية",
+        "es": "La riqueza como medio, no como fin"
+      }
+    },
+    {
+      "id": "quran_messages-0066",
+      "number": 66,
+      "status": "published",
+      "titles": {
+        "ar": "ذم البخل",
+        "es": "La avaricia reprobable"
+      }
+    },
+    {
+      "id": "quran_messages-0067",
+      "number": 67,
+      "status": "published",
+      "titles": {
+        "ar": "القرض الحسن",
+        "es": "El préstamo generoso a Dios"
+      }
+    },
+    {
+      "id": "quran_messages-0068",
+      "number": 68,
+      "status": "published",
+      "titles": {
+        "ar": "الدعوة باللين والحكمة",
+        "es": "Llamar con dulzura y sabiduría"
+      }
+    },
+    {
+      "id": "quran_messages-0069",
+      "number": 69,
+      "status": "published",
+      "titles": {
+        "ar": "الصبر على الأذى",
+        "es": "Paciencia ante la ofensa"
+      }
+    },
+    {
+      "id": "quran_messages-0070",
+      "number": 70,
+      "status": "published",
+      "titles": {
+        "ar": "دفع السيئة بالحسنة",
+        "es": "Responder al mal con el bien"
+      }
+    },
+    {
+      "id": "quran_messages-0071",
+      "number": 71,
+      "status": "published",
+      "titles": {
+        "ar": "الأخوة في الدين",
+        "es": "La hermandad en la fe"
+      }
+    },
+    {
+      "id": "quran_messages-0072",
+      "number": 72,
+      "status": "published",
+      "titles": {
+        "ar": "التعارف واحترام الاختلاف",
+        "es": "Conocerse y respetar la diferencia"
+      }
+    },
+    {
+      "id": "quran_messages-0073",
+      "number": 73,
+      "status": "published",
+      "titles": {
+        "ar": "العدل مع المخالف",
+        "es": "Justicia con quien disiente"
+      }
+    },
+    {
+      "id": "quran_messages-0074",
+      "number": 74,
+      "status": "published",
+      "titles": {
+        "ar": "الإعراض عن اللغو",
+        "es": "Apartarse de la frivolidad"
+      }
+    },
+    {
+      "id": "quran_messages-0075",
+      "number": 75,
+      "status": "published",
+      "titles": {
+        "ar": "ذم السخرية واللمز",
+        "es": "La burla y la mofa"
+      }
+    },
+    {
+      "id": "quran_messages-0076",
+      "number": 76,
+      "status": "published",
+      "titles": {
+        "ar": "غض البصر وحفظ الفرج",
+        "es": "Moderar la mirada y guardar la pureza"
+      }
+    },
+    {
+      "id": "quran_messages-0077",
+      "number": 77,
+      "status": "published",
+      "titles": {
+        "ar": "الاعتدال في الطعام والشراب",
+        "es": "Moderación en comida y bebida"
+      }
+    },
+    {
+      "id": "quran_messages-0078",
+      "number": 78,
+      "status": "published",
+      "titles": {
+        "ar": "الابتلاء سبيل التمحيص",
+        "es": "La prueba como purificación"
+      }
+    },
+    {
+      "id": "quran_messages-0079",
+      "number": 79,
+      "status": "published",
+      "titles": {
+        "ar": "الصبر الجميل",
+        "es": "La paciencia hermosa"
+      }
+    },
+    {
+      "id": "quran_messages-0080",
+      "number": 80,
+      "status": "published",
+      "titles": {
+        "ar": "معية الله للصابرين",
+        "es": "Dios está con los pacientes"
+      }
+    },
+    {
+      "id": "quran_messages-0081",
+      "number": 81,
+      "status": "published",
+      "titles": {
+        "ar": "اليسر بعد العسر",
+        "es": "La facilidad tras la dificultad"
+      }
+    },
+    {
+      "id": "quran_messages-0082",
+      "number": 82,
+      "status": "published",
+      "titles": {
+        "ar": "الرجاء في رحمة الله",
+        "es": "La esperanza en la misericordia de Dios"
+      }
+    },
+    {
+      "id": "quran_messages-0083",
+      "number": 83,
+      "status": "published",
+      "titles": {
+        "ar": "اللجوء إلى الله عند الضر",
+        "es": "Refugiarse en Dios en la adversidad"
+      }
+    },
+    {
+      "id": "quran_messages-0084",
+      "number": 84,
+      "status": "published",
+      "titles": {
+        "ar": "الشكر عند الرخاء",
+        "es": "Agradecer en la abundancia"
+      }
+    },
+    {
+      "id": "quran_messages-0085",
+      "number": 85,
+      "status": "published",
+      "titles": {
+        "ar": "الأخذ بالأسباب مع التوكل",
+        "es": "Actuar con medios y confiar en Dios"
+      }
+    },
+    {
+      "id": "quran_messages-0086",
+      "number": 86,
+      "status": "published",
+      "titles": {
+        "ar": "حسن الظن بالله",
+        "es": "La buena confianza en Dios"
+      }
+    },
+    {
+      "id": "quran_messages-0087",
+      "number": 87,
+      "status": "published",
+      "titles": {
+        "ar": "الرضا بقضاء الله",
+        "es": "Aceptar el decreto de Dios"
+      }
+    },
+    {
+      "id": "quran_messages-0088",
+      "number": 88,
+      "status": "published",
+      "titles": {
+        "ar": "التوبة النصوح",
+        "es": "El arrepentimiento sincero"
+      }
+    },
+    {
+      "id": "quran_messages-0089",
+      "number": 89,
+      "status": "published",
+      "titles": {
+        "ar": "الاستغفار",
+        "es": "Pedir perdón a Dios"
+      }
+    },
+    {
+      "id": "quran_messages-0090",
+      "number": 90,
+      "status": "published",
+      "titles": {
+        "ar": "الإيمان باليوم الآخر",
+        "es": "La fe en el Día del Juicio"
+      }
+    },
+    {
+      "id": "quran_messages-0091",
+      "number": 91,
+      "status": "published",
+      "titles": {
+        "ar": "الحساب والجزاء",
+        "es": "La cuenta y la recompensa"
+      }
+    },
+    {
+      "id": "quran_messages-0092",
+      "number": 92,
+      "status": "published",
+      "titles": {
+        "ar": "الجنة ونعيمها",
+        "es": "El Paraíso y sus delicias"
+      }
+    },
+    {
+      "id": "quran_messages-0093",
+      "number": 93,
+      "status": "published",
+      "titles": {
+        "ar": "التحذير من النار",
+        "es": "La advertencia del Infierno"
+      }
+    },
+    {
+      "id": "quran_messages-0094",
+      "number": 94,
+      "status": "published",
+      "titles": {
+        "ar": "الاعتراف بالذنب والاستغفار",
+        "es": "Reconocer el pecado y pedir perdón"
+      }
+    },
+    {
+      "id": "quran_messages-0095",
+      "number": 95,
+      "status": "published",
+      "titles": {
+        "ar": "الشهادة بالحق",
+        "es": "Dar testimonio con verdad"
+      }
+    },
+    {
+      "id": "quran_messages-0096",
+      "number": 96,
+      "status": "published",
+      "titles": {
+        "ar": "الحكم بالعدل",
+        "es": "Juzgar con justicia"
+      }
+    },
+    {
+      "id": "quran_messages-0097",
+      "number": 97,
+      "status": "published",
+      "titles": {
+        "ar": "البر وحقوق المحتاجين",
+        "es": "La rectitud y los derechos de los necesitados"
+      }
+    },
+    {
+      "id": "quran_messages-0098",
+      "number": 98,
+      "status": "published",
+      "titles": {
+        "ar": "الاستعداد ليوم الحساب",
+        "es": "Prepararse para el día de la cuenta"
+      }
+    },
+    {
+      "id": "quran_messages-0099",
+      "number": 99,
+      "status": "published",
+      "titles": {
+        "ar": "الدنيا متاع والآخرة خير وأبقى",
+        "es": "El mundo pasa y la otra vida es mejor"
+      }
+    },
+    {
+      "id": "quran_messages-0100",
+      "number": 100,
+      "status": "published",
+      "titles": {
+        "ar": "الإصلاح في الأرض",
+        "es": "La reforma en la tierra"
+      }
+    },
+    {
+      "id": "quran_messages-0101",
+      "number": 101,
+      "status": "published",
+      "titles": {
+        "ar": "وحدة الأمة",
+        "es": "La unidad de la comunidad"
+      }
+    },
+    {
+      "id": "quran_messages-0102",
+      "number": 102,
+      "status": "published",
+      "titles": {
+        "ar": "القدوة الحسنة",
+        "es": "El buen ejemplo"
+      }
+    },
+    {
+      "id": "quran_messages-0103",
+      "number": 103,
+      "status": "published",
+      "titles": {
+        "ar": "الوسطية والاعتدال",
+        "es": "El equilibrio y la moderación"
+      }
+    },
+    {
+      "id": "quran_messages-0104",
+      "number": 104,
+      "status": "published",
+      "titles": {
+        "ar": "الكلمة الطيبة",
+        "es": "La buena palabra"
+      }
+    },
+    {
+      "id": "quran_messages-0105",
+      "number": 105,
+      "status": "published",
+      "titles": {
+        "ar": "الشورى",
+        "es": "La consulta mutua"
+      }
+    },
+    {
+      "id": "quran_messages-0106",
+      "number": 106,
+      "status": "published",
+      "titles": {
+        "ar": "التثبت من الأخبار",
+        "es": "Verificar las noticias"
+      }
+    },
+    {
+      "id": "quran_messages-0107",
+      "number": 107,
+      "status": "published",
+      "titles": {
+        "ar": "تكريم الإنسان",
+        "es": "La dignidad del ser humano"
+      }
+    },
+    {
+      "id": "quran_messages-0108",
+      "number": 108,
+      "status": "published",
+      "titles": {
+        "ar": "إتقان العمل",
+        "es": "La excelencia en el trabajo"
+      }
+    },
+    {
+      "id": "quran_messages-0109",
+      "number": 109,
+      "status": "published",
+      "titles": {
+        "ar": "الاستقامة",
+        "es": "La rectitud constante"
+      }
+    },
+    {
+      "id": "quran_messages-0110",
+      "number": 110,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء الثبات على الهدى",
+        "es": "Súplica por la firmeza en la guía"
+      }
+    },
+    {
+      "id": "quran_messages-0111",
+      "number": 111,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء طلب العلم",
+        "es": "Súplica por el conocimiento"
+      }
+    },
+    {
+      "id": "quran_messages-0112",
+      "number": 112,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء المغفرة والوقاية",
+        "es": "Súplica de perdón y protección"
+      }
+    },
+    {
+      "id": "quran_messages-0113",
+      "number": 113,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء الوالدين والذرية",
+        "es": "Súplica por los padres y la descendencia"
+      }
+    },
+    {
+      "id": "quran_messages-0114",
+      "number": 114,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء الصبر والنصر",
+        "es": "Súplica de paciencia y victoria"
+      }
+    },
+    {
+      "id": "quran_messages-0115",
+      "number": 115,
+      "status": "published",
+      "titles": {
+        "ar": "دعاء حسن الختام",
+        "es": "Súplica por un buen final"
+      }
+    },
+    {
+      "id": "quran_messages-0116",
+      "number": 116,
+      "status": "published",
+      "titles": {
+        "ar": "حقيقة الموت",
+        "es": "La realidad de la muerte"
+      }
+    },
+    {
+      "id": "quran_messages-0117",
+      "number": 117,
+      "status": "published",
+      "titles": {
+        "ar": "البعث بعد الموت",
+        "es": "La resurrección después de la muerte"
+      }
+    },
+    {
+      "id": "quran_messages-0118",
+      "number": 118,
+      "status": "published",
+      "titles": {
+        "ar": "صفات المؤمنين المفلحين",
+        "es": "Cualidades de los creyentes exitosos"
+      }
+    },
+    {
+      "id": "quran_messages-0119",
+      "number": 119,
+      "status": "published",
+      "titles": {
+        "ar": "رسالة الإسلام إلى الناس جميعًا",
+        "es": "El mensaje del Islam a toda la humanidad"
+      }
+    },
+    {
+      "id": "quran_messages-0120",
+      "number": 120,
+      "status": "published",
+      "titles": {
+        "ar": "التقوى خير الزاد",
+        "es": "La piedad, la mejor provisión"
+      }
+    }
+  ]
 }

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "quran_messages-0014",
+  "windowId": "quran_messages",
+  "number": 14,
+  "status": "published",
+  "titles": {
+    "ar": "العمل بالقرآن",
+    "es": "Vivir según el Corán"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "لا يكفي قراءة القرآن دون العمل به، فالله يذم من يقول ما لا يفعل، ومن يأمر الناس بالبر وينسى نفسه، ويشبه من ترك العمل بالقرآن بحمار يحمل أسفارًا، فالمؤمن يعمل بما يعلم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "No basta recitar el Corán sin obrar según él: Dios censura a quien dice lo que no hace y a quien ordena el bien a la gente y se olvida de sí mismo, y compara a quien abandona la práctica del Corán con un asno que carga libros. El creyente obra según lo que sabe."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "معاني الآيات"
+        },
+        {
+          "t": "p",
+          "x": "قال تعالى: كبر مقتًا عند الله أن تقولوا ما لا تفعلون، فصدق القول لا يتم إلا بالعمل."
+        },
+        {
+          "t": "q",
+          "x": "كَبُرَ مَقْتًا عِندَ ٱللَّهِ أَن تَقُولُوا۟ مَا لَا تَفْعَلُونَ",
+          "ref": "الصف: 3"
+        },
+        {
+          "t": "p",
+          "x": "وقال تعالى: أتأمرون الناس بالبر وتنسون أنفسكم وأنتم تتلون الكتاب أفلا تعقلون، فالتناقض بين القول والعمل مذموم."
+        },
+        {
+          "t": "q",
+          "x": "۞ أَتَأْمُرُونَ ٱلنَّاسَ بِٱلْبِرِّ وَتَنسَوْنَ أَنفُسَكُمْ وَأَنتُمْ تَتْلُونَ ٱلْكِتَٰبَ ۚ أَفَلَا تَعْقِلُونَ",
+          "ref": "البقرة: 44"
+        },
+        {
+          "t": "p",
+          "x": "وقال تعالى: مثل الذين حملوا التوراة ثم لم يحملوها كمثل الحمار يحمل أسفارًا، فذم الله من حمل الكتاب ولم يعمل به."
+        },
+        {
+          "t": "q",
+          "x": "مَثَلُ ٱلَّذِينَ حُمِّلُوا۟ ٱلتَّوْرَىٰةَ ثُمَّ لَمْ يَحْمِلُوهَا كَمَثَلِ ٱلْحِمَارِ يَحْمِلُ أَسْفَارًۢا ۚ بِئْسَ مَثَلُ ٱلْقَوْمِ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَٰتِ ٱللَّهِ ۚ وَٱللَّهُ لَا يَهْدِى ٱلْقَوْمَ ٱلظَّٰلِمِينَ",
+          "ref": "الجمعة: 5"
+        },
+        {
+          "t": "h2",
+          "x": "أثر الرسالة في الحياة"
+        },
+        {
+          "t": "p",
+          "x": "المؤمن يبدأ بنفسه في تطبيق أوامر الله، ويصحح تقصيره بالتوبة، ويجعل القرآن دستور حياته، ويتعلم ما يجهل، ويدعو إلى الخير بلسان حاله قبل مقاله."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Sentido de las aleyas"
+        },
+        {
+          "t": "p",
+          "x": "Dios dijo: es grave aborrecimiento ante Dios que digáis lo que no hacéis; la verdad de la palabra no se completa sino con la obra."
+        },
+        {
+          "t": "q",
+          "x": "¡Sumamente detestable es ante Dios que digáis lo que no hacéis!",
+          "ref": "Corán 61:3"
+        },
+        {
+          "t": "p",
+          "x": "Dijo: ¿ordenáis a la gente la bondad y os olvidáis de vosotros mismos mientras recitáis el Libro? ¿Es que no razonáis?; la contradicción entre decir y hacer es reprobable."
+        },
+        {
+          "t": "q",
+          "x": "¿Ordenáis a otra gente que sean piadosos, olvidándoos de serlo vosotros mismos, que leéis la escritura divina? ¿Es que no vais a usar vuestra razón?",
+          "ref": "Corán 2:44"
+        },
+        {
+          "t": "p",
+          "x": "Dijo: quienes recibieron la Torá y no la cumplieron se parecen a un asno que carga libros; Dios censuró a quien carga el Libro sin obrar según él."
+        },
+        {
+          "t": "q",
+          "x": "LA PARÁBOLA de esos que fueron agraciados con la carga de la Tora y luego no supieron llevar esa carga, es la de un asno que lleva una carga de libros [pero no puede beneficiarse de ellos]. Funesta parábola la de una gente que se empeña en desmentir los mensajes de Dios --¡pues Dios no guía a semejantes malhechores!",
+          "ref": "Corán 62:5"
+        },
+        {
+          "t": "h2",
+          "x": "Efecto del mensaje en la vida"
+        },
+        {
+          "t": "p",
+          "x": "El creyente empieza por sí mismo al cumplir las órdenes de Dios, corrige su falta con el arrepentimiento, hace del Corán la norma de su vida, aprende lo que ignora y llama al bien con el ejemplo antes que con la palabra."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تذم الآيات من يقول ما لا يفعل، ومن يأمر الناس بالبر وينسى نفسه، ومن يحمل كتاب الله ولا يعمل به، وتشبهه بحمار يحمل أسفارًا. فالمؤمن يطبق القرآن على نفسه أولًا، ويصحح تقصيره، ويتعلم ما يجهل، ويكون قدوة صالحة في القول والعمل."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las aleyas censuran a quien dice lo que no hace, a quien ordena el bien a la gente y se olvida de sí mismo y a quien carga el Libro de Dios sin obrar según él, comparándolo con un asno que carga libros. El creyente aplica el Corán primero a sí mismo, corrige su falta, aprende lo que ignora y es buen ejemplo de palabra y obra."
+        }
+      ]
+    }
+  }
+}
