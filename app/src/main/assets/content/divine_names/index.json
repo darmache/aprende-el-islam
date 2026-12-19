@@ -1,6 +1,898 @@
 {
   "schemaVersion": 1,
   "windowId": "divine_names",
-  "count": 0,
-  "lessons": []
+  "count": 99,
+  "lessons": [
+    {
+      "id": "divine_names-0001",
+      "number": 1,
+      "status": "published",
+      "titles": {
+        "ar": "الرحمن",
+        "es": "Ar-Rahman, el Más Misericordioso"
+      }
+    },
+    {
+      "id": "divine_names-0002",
+      "number": 2,
+      "status": "published",
+      "titles": {
+        "ar": "الرحيم",
+        "es": "Ar-Rahim, el Misericordioso"
+      }
+    },
+    {
+      "id": "divine_names-0003",
+      "number": 3,
+      "status": "published",
+      "titles": {
+        "ar": "الملك",
+        "es": "Al-Malik, el Rey"
+      }
+    },
+    {
+      "id": "divine_names-0004",
+      "number": 4,
+      "status": "published",
+      "titles": {
+        "ar": "القدوس",
+        "es": "Al-Quddus, el Santísimo"
+      }
+    },
+    {
+      "id": "divine_names-0005",
+      "number": 5,
+      "status": "published",
+      "titles": {
+        "ar": "السلام",
+        "es": "As-Salam, la Paz"
+      }
+    },
+    {
+      "id": "divine_names-0006",
+      "number": 6,
+      "status": "published",
+      "titles": {
+        "ar": "المؤمن",
+        "es": "Al-Mu'min, el Dador de seguridad"
+      }
+    },
+    {
+      "id": "divine_names-0007",
+      "number": 7,
+      "status": "published",
+      "titles": {
+        "ar": "المهيمن",
+        "es": "Al-Muhaymin, el Guardián y Vigilante"
+      }
+    },
+    {
+      "id": "divine_names-0008",
+      "number": 8,
+      "status": "published",
+      "titles": {
+        "ar": "العزيز",
+        "es": "Al-Aziz, el Poderoso"
+      }
+    },
+    {
+      "id": "divine_names-0009",
+      "number": 9,
+      "status": "published",
+      "titles": {
+        "ar": "الجبار",
+        "es": "Al-Jabbar, el Dominador"
+      }
+    },
+    {
+      "id": "divine_names-0010",
+      "number": 10,
+      "status": "published",
+      "titles": {
+        "ar": "المتكبر",
+        "es": "Al-Mutakabbir, el Supremo"
+      }
+    },
+    {
+      "id": "divine_names-0011",
+      "number": 11,
+      "status": "published",
+      "titles": {
+        "ar": "الخالق",
+        "es": "Al-Khaliq, el Creador"
+      }
+    },
+    {
+      "id": "divine_names-0012",
+      "number": 12,
+      "status": "published",
+      "titles": {
+        "ar": "البارئ",
+        "es": "Al-Bari', el Originador"
+      }
+    },
+    {
+      "id": "divine_names-0013",
+      "number": 13,
+      "status": "published",
+      "titles": {
+        "ar": "المصور",
+        "es": "Al-Musawwir, el Formador"
+      }
+    },
+    {
+      "id": "divine_names-0014",
+      "number": 14,
+      "status": "published",
+      "titles": {
+        "ar": "الغفار",
+        "es": "Al-Ghaffar, el Gran Perdonador"
+      }
+    },
+    {
+      "id": "divine_names-0015",
+      "number": 15,
+      "status": "published",
+      "titles": {
+        "ar": "القهار",
+        "es": "Al-Qahhar, el Dominador Absoluto"
+      }
+    },
+    {
+      "id": "divine_names-0016",
+      "number": 16,
+      "status": "published",
+      "titles": {
+        "ar": "الوهاب",
+        "es": "Al-Wahhab, el Dador Generoso"
+      }
+    },
+    {
+      "id": "divine_names-0017",
+      "number": 17,
+      "status": "published",
+      "titles": {
+        "ar": "الرزاق",
+        "es": "Ar-Razzaq, el Sustentador"
+      }
+    },
+    {
+      "id": "divine_names-0018",
+      "number": 18,
+      "status": "published",
+      "titles": {
+        "ar": "الفتاح",
+        "es": "Al-Fattah, el Juez y Abridor"
+      }
+    },
+    {
+      "id": "divine_names-0019",
+      "number": 19,
+      "status": "published",
+      "titles": {
+        "ar": "العليم",
+        "es": "Al-Alim, el Omnisciente"
+      }
+    },
+    {
+      "id": "divine_names-0020",
+      "number": 20,
+      "status": "published",
+      "titles": {
+        "ar": "القابض",
+        "es": "Al-Qabid, el Que estrecha"
+      }
+    },
+    {
+      "id": "divine_names-0021",
+      "number": 21,
+      "status": "published",
+      "titles": {
+        "ar": "الباسط",
+        "es": "Al-Basit, el Que expande"
+      }
+    },
+    {
+      "id": "divine_names-0022",
+      "number": 22,
+      "status": "published",
+      "titles": {
+        "ar": "الخافض",
+        "es": "Al-Khafid, el Que humilla"
+      }
+    },
+    {
+      "id": "divine_names-0023",
+      "number": 23,
+      "status": "published",
+      "titles": {
+        "ar": "الرافع",
+        "es": "Ar-Rafi', el Que eleva"
+      }
+    },
+    {
+      "id": "divine_names-0024",
+      "number": 24,
+      "status": "published",
+      "titles": {
+        "ar": "المعز",
+        "es": "Al-Mu'izz, el Que da honor"
+      }
+    },
+    {
+      "id": "divine_names-0025",
+      "number": 25,
+      "status": "published",
+      "titles": {
+        "ar": "المذل",
+        "es": "Al-Mudhill, el Que abaja"
+      }
+    },
+    {
+      "id": "divine_names-0026",
+      "number": 26,
+      "status": "published",
+      "titles": {
+        "ar": "السميع",
+        "es": "As-Sami', el Que todo lo oye"
+      }
+    },
+    {
+      "id": "divine_names-0027",
+      "number": 27,
+      "status": "published",
+      "titles": {
+        "ar": "البصير",
+        "es": "Al-Basir, el Que todo lo ve"
+      }
+    },
+    {
+      "id": "divine_names-0028",
+      "number": 28,
+      "status": "published",
+      "titles": {
+        "ar": "الحكم",
+        "es": "Al-Hakam, el Juez"
+      }
+    },
+    {
+      "id": "divine_names-0029",
+      "number": 29,
+      "status": "published",
+      "titles": {
+        "ar": "العدل",
+        "es": "Al-Adl, la Justicia"
+      }
+    },
+    {
+      "id": "divine_names-0030",
+      "number": 30,
+      "status": "published",
+      "titles": {
+        "ar": "اللطيف",
+        "es": "Al-Latif, el Sutil y Bondadoso"
+      }
+    },
+    {
+      "id": "divine_names-0031",
+      "number": 31,
+      "status": "published",
+      "titles": {
+        "ar": "الخبير",
+        "es": "Al-Khabir, el Bien Informado"
+      }
+    },
+    {
+      "id": "divine_names-0032",
+      "number": 32,
+      "status": "published",
+      "titles": {
+        "ar": "الحليم",
+        "es": "Al-Halim, el Indulgente"
+      }
+    },
+    {
+      "id": "divine_names-0033",
+      "number": 33,
+      "status": "published",
+      "titles": {
+        "ar": "العظيم",
+        "es": "Al-Azim, el Inmenso"
+      }
+    },
+    {
+      "id": "divine_names-0034",
+      "number": 34,
+      "status": "published",
+      "titles": {
+        "ar": "الغفور",
+        "es": "Al-Ghafur, el Perdonador"
+      }
+    },
+    {
+      "id": "divine_names-0035",
+      "number": 35,
+      "status": "published",
+      "titles": {
+        "ar": "الشكور",
+        "es": "Ash-Shakur, el Agradecido y Retribuidor"
+      }
+    },
+    {
+      "id": "divine_names-0036",
+      "number": 36,
+      "status": "published",
+      "titles": {
+        "ar": "العلي",
+        "es": "Al-Ali, el Altísimo"
+      }
+    },
+    {
+      "id": "divine_names-0037",
+      "number": 37,
+      "status": "published",
+      "titles": {
+        "ar": "الكبير",
+        "es": "Al-Kabir, el Grande"
+      }
+    },
+    {
+      "id": "divine_names-0038",
+      "number": 38,
+      "status": "published",
+      "titles": {
+        "ar": "الحفيظ",
+        "es": "Al-Hafiz, el Custodio"
+      }
+    },
+    {
+      "id": "divine_names-0039",
+      "number": 39,
+      "status": "published",
+      "titles": {
+        "ar": "المقيت",
+        "es": "Al-Muqit, el Sustentador y Protector"
+      }
+    },
+    {
+      "id": "divine_names-0040",
+      "number": 40,
+      "status": "published",
+      "titles": {
+        "ar": "الحسيب",
+        "es": "Al-Hasib, el Suficiente y Calculador"
+      }
+    },
+    {
+      "id": "divine_names-0041",
+      "number": 41,
+      "status": "published",
+      "titles": {
+        "ar": "الجليل",
+        "es": "Al-Jalil, el Majestuoso"
+      }
+    },
+    {
+      "id": "divine_names-0042",
+      "number": 42,
+      "status": "published",
+      "titles": {
+        "ar": "الكريم",
+        "es": "Al-Karim, el Generoso"
+      }
+    },
+    {
+      "id": "divine_names-0043",
+      "number": 43,
+      "status": "published",
+      "titles": {
+        "ar": "الرقيب",
+        "es": "Ar-Raqib, el Observador"
+      }
+    },
+    {
+      "id": "divine_names-0044",
+      "number": 44,
+      "status": "published",
+      "titles": {
+        "ar": "المجيب",
+        "es": "Al-Mujib, el Que responde"
+      }
+    },
+    {
+      "id": "divine_names-0045",
+      "number": 45,
+      "status": "published",
+      "titles": {
+        "ar": "الواسع",
+        "es": "Al-Wasi', el Amplio"
+      }
+    },
+    {
+      "id": "divine_names-0046",
+      "number": 46,
+      "status": "published",
+      "titles": {
+        "ar": "الحكيم",
+        "es": "Al-Hakim, el Sabio"
+      }
+    },
+    {
+      "id": "divine_names-0047",
+      "number": 47,
+      "status": "published",
+      "titles": {
+        "ar": "الودود",
+        "es": "Al-Wadud, el Amoroso"
+      }
+    },
+    {
+      "id": "divine_names-0048",
+      "number": 48,
+      "status": "published",
+      "titles": {
+        "ar": "المجيد",
+        "es": "Al-Majid, el Glorioso"
+      }
+    },
+    {
+      "id": "divine_names-0049",
+      "number": 49,
+      "status": "published",
+      "titles": {
+        "ar": "الباعث",
+        "es": "Al-Ba'ith, el Que resucita"
+      }
+    },
+    {
+      "id": "divine_names-0050",
+      "number": 50,
+      "status": "published",
+      "titles": {
+        "ar": "الشهيد",
+        "es": "Ash-Shahid, el Testigo"
+      }
+    },
+    {
+      "id": "divine_names-0051",
+      "number": 51,
+      "status": "published",
+      "titles": {
+        "ar": "الحق",
+        "es": "Al-Haqq, la Verdad"
+      }
+    },
+    {
+      "id": "divine_names-0052",
+      "number": 52,
+      "status": "published",
+      "titles": {
+        "ar": "الوكيل",
+        "es": "Al-Wakil, el Garante y Disponente"
+      }
+    },
+    {
+      "id": "divine_names-0053",
+      "number": 53,
+      "status": "published",
+      "titles": {
+        "ar": "القوي",
+        "es": "Al-Qawiyy, el Fuerte"
+      }
+    },
+    {
+      "id": "divine_names-0054",
+      "number": 54,
+      "status": "published",
+      "titles": {
+        "ar": "المتين",
+        "es": "Al-Matin, el Sólido"
+      }
+    },
+    {
+      "id": "divine_names-0055",
+      "number": 55,
+      "status": "published",
+      "titles": {
+        "ar": "الولي",
+        "es": "Al-Waliyy, el Aliado y Protector"
+      }
+    },
+    {
+      "id": "divine_names-0056",
+      "number": 56,
+      "status": "published",
+      "titles": {
+        "ar": "الحميد",
+        "es": "Al-Hamid, el Digno de Alabanza"
+      }
+    },
+    {
+      "id": "divine_names-0057",
+      "number": 57,
+      "status": "published",
+      "titles": {
+        "ar": "المحصي",
+        "es": "Al-Muhsi, el Que todo lo cuenta"
+      }
+    },
+    {
+      "id": "divine_names-0058",
+      "number": 58,
+      "status": "published",
+      "titles": {
+        "ar": "المبدئ",
+        "es": "Al-Mubdi', el Que inicia"
+      }
+    },
+    {
+      "id": "divine_names-0059",
+      "number": 59,
+      "status": "published",
+      "titles": {
+        "ar": "المعيد",
+        "es": "Al-Mu'id, el Que restaura"
+      }
+    },
+    {
+      "id": "divine_names-0060",
+      "number": 60,
+      "status": "published",
+      "titles": {
+        "ar": "المحيي",
+        "es": "Al-Muhyi, el Que da vida"
+      }
+    },
+    {
+      "id": "divine_names-0061",
+      "number": 61,
+      "status": "published",
+      "titles": {
+        "ar": "المميت",
+        "es": "Al-Mumit, el Que da muerte"
+      }
+    },
+    {
+      "id": "divine_names-0062",
+      "number": 62,
+      "status": "published",
+      "titles": {
+        "ar": "الحي",
+        "es": "Al-Hayy, el Viviente"
+      }
+    },
+    {
+      "id": "divine_names-0063",
+      "number": 63,
+      "status": "published",
+      "titles": {
+        "ar": "القيوم",
+        "es": "Al-Qayyum, el Subsistente"
+      }
+    },
+    {
+      "id": "divine_names-0064",
+      "number": 64,
+      "status": "published",
+      "titles": {
+        "ar": "الواجد",
+        "es": "Al-Wajid, el Que todo lo halla y no carece"
+      }
+    },
+    {
+      "id": "divine_names-0065",
+      "number": 65,
+      "status": "published",
+      "titles": {
+        "ar": "الماجد",
+        "es": "Al-Majid, el Noble y Generoso"
+      }
+    },
+    {
+      "id": "divine_names-0066",
+      "number": 66,
+      "status": "published",
+      "titles": {
+        "ar": "الواحد",
+        "es": "Al-Wahid, el Uno"
+      }
+    },
+    {
+      "id": "divine_names-0067",
+      "number": 67,
+      "status": "published",
+      "titles": {
+        "ar": "الأحد",
+        "es": "Al-Ahad, el Único"
+      }
+    },
+    {
+      "id": "divine_names-0068",
+      "number": 68,
+      "status": "published",
+      "titles": {
+        "ar": "الصمد",
+        "es": "As-Samad, el Eterno e Imprescindible"
+      }
+    },
+    {
+      "id": "divine_names-0069",
+      "number": 69,
+      "status": "published",
+      "titles": {
+        "ar": "القادر",
+        "es": "Al-Qadir, el Capaz"
+      }
+    },
+    {
+      "id": "divine_names-0070",
+      "number": 70,
+      "status": "published",
+      "titles": {
+        "ar": "المقتدر",
+        "es": "Al-Muqtadir, el Omnipotente"
+      }
+    },
+    {
+      "id": "divine_names-0071",
+      "number": 71,
+      "status": "published",
+      "titles": {
+        "ar": "المقدم",
+        "es": "Al-Muqaddim, el Que adelanta"
+      }
+    },
+    {
+      "id": "divine_names-0072",
+      "number": 72,
+      "status": "published",
+      "titles": {
+        "ar": "المؤخر",
+        "es": "Al-Mu'akhkhir, el Que posterga"
+      }
+    },
+    {
+      "id": "divine_names-0073",
+      "number": 73,
+      "status": "published",
+      "titles": {
+        "ar": "الأول",
+        "es": "Al-Awwal, el Primero"
+      }
+    },
+    {
+      "id": "divine_names-0074",
+      "number": 74,
+      "status": "published",
+      "titles": {
+        "ar": "الآخر",
+        "es": "Al-Akhir, el Último"
+      }
+    },
+    {
+      "id": "divine_names-0075",
+      "number": 75,
+      "status": "published",
+      "titles": {
+        "ar": "الظاهر",
+        "es": "Az-Zahir, el Manifiesto"
+      }
+    },
+    {
+      "id": "divine_names-0076",
+      "number": 76,
+      "status": "published",
+      "titles": {
+        "ar": "الباطن",
+        "es": "Al-Batin, el Oculto y Conocedor"
+      }
+    },
+    {
+      "id": "divine_names-0077",
+      "number": 77,
+      "status": "published",
+      "titles": {
+        "ar": "الوالي",
+        "es": "Al-Wali, el Gobernante y Administrador"
+      }
+    },
+    {
+      "id": "divine_names-0078",
+      "number": 78,
+      "status": "published",
+      "titles": {
+        "ar": "المتعالي",
+        "es": "Al-Muta'ali, el Exaltado"
+      }
+    },
+    {
+      "id": "divine_names-0079",
+      "number": 79,
+      "status": "published",
+      "titles": {
+        "ar": "البر",
+        "es": "Al-Barr, el Benévolo"
+      }
+    },
+    {
+      "id": "divine_names-0080",
+      "number": 80,
+      "status": "published",
+      "titles": {
+        "ar": "التواب",
+        "es": "At-Tawwab, el Que acepta el arrepentimiento"
+      }
+    },
+    {
+      "id": "divine_names-0081",
+      "number": 81,
+      "status": "published",
+      "titles": {
+        "ar": "المنتقم",
+        "es": "Al-Muntaqim, el Vengador"
+      }
+    },
+    {
+      "id": "divine_names-0082",
+      "number": 82,
+      "status": "published",
+      "titles": {
+        "ar": "العفو",
+        "es": "Al-Afuww, el Indulgente que borra"
+      }
+    },
+    {
+      "id": "divine_names-0083",
+      "number": 83,
+      "status": "published",
+      "titles": {
+        "ar": "الرءوف",
+        "es": "Ar-Ra'uf, el Compasivo"
+      }
+    },
+    {
+      "id": "divine_names-0084",
+      "number": 84,
+      "status": "published",
+      "titles": {
+        "ar": "مالك الملك",
+        "es": "Malik-ul-Mulk, Dueño del Reino"
+      }
+    },
+    {
+      "id": "divine_names-0085",
+      "number": 85,
+      "status": "published",
+      "titles": {
+        "ar": "ذو الجلال والإكرام",
+        "es": "Dhul-Jalali wal-Ikram, el Poseedor de Majestad y Honor"
+      }
+    },
+    {
+      "id": "divine_names-0086",
+      "number": 86,
+      "status": "published",
+      "titles": {
+        "ar": "المقسط",
+        "es": "Al-Muqsit, el Equitativo"
+      }
+    },
+    {
+      "id": "divine_names-0087",
+      "number": 87,
+      "status": "published",
+      "titles": {
+        "ar": "الجامع",
+        "es": "Al-Jami', el Que reúne"
+      }
+    },
+    {
+      "id": "divine_names-0088",
+      "number": 88,
+      "status": "published",
+      "titles": {
+        "ar": "الغني",
+        "es": "Al-Ghani, el Rico y Autosuficiente"
+      }
+    },
+    {
+      "id": "divine_names-0089",
+      "number": 89,
+      "status": "published",
+      "titles": {
+        "ar": "المغني",
+        "es": "Al-Mughni, el Que enriquece"
+      }
+    },
+    {
+      "id": "divine_names-0090",
+      "number": 90,
+      "status": "published",
+      "titles": {
+        "ar": "المانع",
+        "es": "Al-Mani', el Que impide"
+      }
+    },
+    {
+      "id": "divine_names-0091",
+      "number": 91,
+      "status": "published",
+      "titles": {
+        "ar": "الضار",
+        "es": "Ad-Darr, el Que puede dañar"
+      }
+    },
+    {
+      "id": "divine_names-0092",
+      "number": 92,
+      "status": "published",
+      "titles": {
+        "ar": "النافع",
+        "es": "An-Nafi', el Que beneficia"
+      }
+    },
+    {
+      "id": "divine_names-0093",
+      "number": 93,
+      "status": "published",
+      "titles": {
+        "ar": "النور",
+        "es": "An-Nur, la Luz"
+      }
+    },
+    {
+      "id": "divine_names-0094",
+      "number": 94,
+      "status": "published",
+      "titles": {
+        "ar": "الهادي",
+        "es": "Al-Hadi, el Guía"
+      }
+    },
+    {
+      "id": "divine_names-0095",
+      "number": 95,
+      "status": "published",
+      "titles": {
+        "ar": "البديع",
+        "es": "Al-Badi', el Originador Admirable"
+      }
+    },
+    {
+      "id": "divine_names-0096",
+      "number": 96,
+      "status": "published",
+      "titles": {
+        "ar": "الباقي",
+        "es": "Al-Baqi, el Eterno"
+      }
+    },
+    {
+      "id": "divine_names-0097",
+      "number": 97,
+      "status": "published",
+      "titles": {
+        "ar": "الوارث",
+        "es": "Al-Warith, el Heredero"
+      }
+    },
+    {
+      "id": "divine_names-0098",
+      "number": 98,
+      "status": "published",
+      "titles": {
+        "ar": "الرشيد",
+        "es": "Ar-Rashid, el Guía Recto"
+      }
+    },
+    {
+      "id": "divine_names-0099",
+      "number": 99,
+      "status": "published",
+      "titles": {
+        "ar": "الصبور",
+        "es": "As-Sabur, el Paciente"
+      }
+    }
+  ]
 }
