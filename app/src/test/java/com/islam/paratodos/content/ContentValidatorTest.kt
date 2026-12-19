@@ -33,7 +33,7 @@ class ContentValidatorTest {
     )
 
     private val catalog = ContentWindowCatalog(
-        limits = ContentLimits(21, 120, 2520),
+        limits = ContentLimits(36, 120, 4320),
         windows = listOf(
             ContentWindow(
                 id = "islam",

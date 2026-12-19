@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "limits": {
-    "maxWindows": 21,
+    "maxWindows": 36,
     "maxLessonsPerWindow": 120,
-    "maxLessons": 2520
+    "maxLessons": 4320
   },
   "windows": [
     {
@@ -146,8 +146,8 @@
       "order": 16,
       "sectionIndex": 15,
       "titles": {
-        "ar": "الرد على المسيحيين والإنجيليين واليهود والنصارى من القرآن والكتاب المقدس الحقيقي",
-        "es": "Respuestas a cristianos, evangélicos, judíos y nazarenos desde el Corán y la Biblia auténtica"
+        "ar": "الرد على غير المسلمين",
+        "es": "Respuestas a los no musulmanes"
       }
     },
     {
@@ -193,6 +193,141 @@
       "titles": {
         "ar": "الموت والحياة البرزخية والجنة والنار",
         "es": "La muerte, la vida intermedia y el paraíso y el infierno"
+      }
+    },
+    {
+      "id": "catholics",
+      "order": 22,
+      "sectionIndex": 21,
+      "titles": {
+        "ar": "الرد على الكاثوليك",
+        "es": "Respuestas a los católicos"
+      }
+    },
+    {
+      "id": "orthodox",
+      "order": 23,
+      "sectionIndex": 22,
+      "titles": {
+        "ar": "الرد على الأرثوذكس",
+        "es": "Respuestas a los ortodoxos"
+      }
+    },
+    {
+      "id": "protestants",
+      "order": 24,
+      "sectionIndex": 23,
+      "titles": {
+        "ar": "الرد على البروتستانت",
+        "es": "Respuestas a los protestantes"
+      }
+    },
+    {
+      "id": "jehovah_witnesses",
+      "order": 25,
+      "sectionIndex": 24,
+      "titles": {
+        "ar": "الرد على شهود يهوه",
+        "es": "Respuestas a los testigos de Jehová"
+      }
+    },
+    {
+      "id": "mormons",
+      "order": 26,
+      "sectionIndex": 25,
+      "titles": {
+        "ar": "الرد على المورمون",
+        "es": "Respuestas a los mormones"
+      }
+    },
+    {
+      "id": "adventists",
+      "order": 27,
+      "sectionIndex": 26,
+      "titles": {
+        "ar": "الرد على الأدفنتست",
+        "es": "Respuestas a los adventistas"
+      }
+    },
+    {
+      "id": "evangelicals",
+      "order": 28,
+      "sectionIndex": 27,
+      "titles": {
+        "ar": "الرد على الإنجيليين",
+        "es": "Respuestas a los evangélicos"
+      }
+    },
+    {
+      "id": "jews_orthodox",
+      "order": 29,
+      "sectionIndex": 28,
+      "titles": {
+        "ar": "الرد على اليهود الأرثوذكس",
+        "es": "Respuestas a los judíos ortodoxos"
+      }
+    },
+    {
+      "id": "jews_conservative",
+      "order": 30,
+      "sectionIndex": 29,
+      "titles": {
+        "ar": "الرد على اليهود المحافظين",
+        "es": "Respuestas a los judíos conservadores"
+      }
+    },
+    {
+      "id": "jews_reform",
+      "order": 31,
+      "sectionIndex": 30,
+      "titles": {
+        "ar": "الرد على اليهود الإصلاحيين",
+        "es": "Respuestas a los judíos reformistas"
+      }
+    },
+    {
+      "id": "jews_karaite",
+      "order": 32,
+      "sectionIndex": 31,
+      "titles": {
+        "ar": "الرد على اليهود القرائين",
+        "es": "Respuestas a los judíos caraítas"
+      }
+    },
+    {
+      "id": "atheists",
+      "order": 33,
+      "sectionIndex": 32,
+      "titles": {
+        "ar": "الرد على الملحدين",
+        "es": "Respuestas a los ateos"
+      }
+    },
+    {
+      "id": "agnostics",
+      "order": 34,
+      "sectionIndex": 33,
+      "titles": {
+        "ar": "الرد على اللاأدريين",
+        "es": "Respuestas a los agnósticos"
+      }
+    },
+    {
+      "id": "quran_messages",
+      "order": 35,
+      "sectionIndex": 34,
+      "titles": {
+        "ar": "رسائل من القرآن",
+        "es": "Mensajes del Corán"
+      }
+    },
+    {
+      "id": "divine_names",
+      "order": 36,
+      "sectionIndex": 35,
+      "titles": {
+        "ar": "أسماء الله الحسنى",
+        "es": "Los nombres más bellos de Dios"
       }
     }
   ]

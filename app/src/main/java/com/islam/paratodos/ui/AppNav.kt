@@ -62,6 +62,7 @@ import com.islam.paratodos.ui.screens.AboutScreen
 import com.islam.paratodos.ui.screens.HomeScreen
 import com.islam.paratodos.ui.screens.PlaceholderScreen
 import com.islam.paratodos.ui.screens.FavoritesScreen
+import com.islam.paratodos.ui.screens.LessonsListScreen
 import com.islam.paratodos.ui.screens.LessonsScreen
 import com.islam.paratodos.ui.screens.SearchScreen
 import com.islam.paratodos.ui.screens.QuranReaderScreen
@@ -366,6 +367,18 @@ fun AppNav(
                         WuduScreen(
                             initialLang = uiLanguage,
                             onBack = { navController.popBackStack() },
+                        )
+                    } else if (index == 15) {
+                    // Ventana madre «الرد على غير المسلمين»: lista de subventanas.
+                        val childIndices = homeSections.indices.filter { homeSections[it].hidden }
+                        LessonsListScreen(
+                            sectionIndex = index,
+                            title = stringResource(homeSections[index].titleRes),
+                            headerImage = R.drawable.islamic_header,
+                            lessonTitles = childIndices.map { stringResource(homeSections[it].titleRes) },
+                            icons = childIndices.map { homeSections[it].icon },
+                            onBack = { navController.popBackStack() },
+                            onOpenLesson = { child -> navController.navigate(Routes.seccion(childIndices[child])) },
                         )
                     } else if (index == 12) {
                     // La ventana 13 (índice 12) es el contacto directo por WhatsApp.

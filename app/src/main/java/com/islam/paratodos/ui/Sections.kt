@@ -2,9 +2,19 @@ package com.islam.paratodos.ui
 
 import androidx.annotation.StringRes
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.AccessTime
+import androidx.compose.material.icons.rounded.Architecture
+import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.AutoStories
+import androidx.compose.material.icons.rounded.Balance
 import androidx.compose.material.icons.rounded.Bedtime
 import androidx.compose.material.icons.rounded.Book
+import androidx.compose.material.icons.rounded.Campaign
+import androidx.compose.material.icons.rounded.FormatListNumbered
+import androidx.compose.material.icons.rounded.GppBad
+import androidx.compose.material.icons.rounded.LibraryBooks
+import androidx.compose.material.icons.rounded.LightMode
+import androidx.compose.material.icons.rounded.Lightbulb
 import androidx.compose.material.icons.rounded.Explore
 import androidx.compose.material.icons.rounded.Gavel
 import androidx.compose.material.icons.rounded.Groups
@@ -37,6 +47,7 @@ data class SectionDef(
     @StringRes val titleRes: Int,
     val icon: ImageVector,
     val tone: CardTone,
+    val hidden: Boolean = false,
 )
 
 /**
@@ -66,6 +77,21 @@ val homeSections: List<SectionDef> = listOf(
     SectionDef(R.string.section_history, Icons.Rounded.Explore, CardTone.Pink),
     SectionDef(R.string.section_money, Icons.Rounded.Savings, CardTone.Blue),
     SectionDef(R.string.section_afterlife, Icons.Rounded.Bedtime, CardTone.Pink),
+    SectionDef(R.string.section_catholics, Icons.Rounded.Balance, CardTone.Blue, hidden = true),
+    SectionDef(R.string.section_orthodox, Icons.Rounded.Architecture, CardTone.Pink, hidden = true),
+    SectionDef(R.string.section_protestants, Icons.Rounded.FormatListNumbered, CardTone.Blue, hidden = true),
+    SectionDef(R.string.section_jehovah_witnesses, Icons.Rounded.Campaign, CardTone.Pink, hidden = true),
+    SectionDef(R.string.section_mormons, Icons.Rounded.AutoAwesome, CardTone.Blue, hidden = true),
+    SectionDef(R.string.section_adventists, Icons.Rounded.AccessTime, CardTone.Pink, hidden = true),
+    SectionDef(R.string.section_evangelicals, Icons.Rounded.RecordVoiceOver, CardTone.Blue, hidden = true),
+    SectionDef(R.string.section_jews_orthodox, Icons.Rounded.LibraryBooks, CardTone.Pink, hidden = true),
+    SectionDef(R.string.section_jews_conservative, Icons.Rounded.LocalLibrary, CardTone.Blue, hidden = true),
+    SectionDef(R.string.section_jews_reform, Icons.Rounded.AutoStories, CardTone.Pink, hidden = true),
+    SectionDef(R.string.section_jews_karaite, Icons.Rounded.Book, CardTone.Blue, hidden = true),
+    SectionDef(R.string.section_atheists, Icons.Rounded.GppBad, CardTone.Pink, hidden = true),
+    SectionDef(R.string.section_agnostics, Icons.Rounded.Lightbulb, CardTone.Blue, hidden = true),
+    SectionDef(R.string.section_quran_messages, Icons.Rounded.MenuBook, CardTone.Pink),
+    SectionDef(R.string.section_divine_names, Icons.Rounded.LightMode, CardTone.Blue),
 )
 
 /**

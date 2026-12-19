@@ -72,7 +72,8 @@ fun LessonsScreen(onOpenSection: (Int) -> Unit) {
     }
 
     val windows = remember {
-        homeSections.mapIndexed { index, section ->
+        homeSections.mapIndexedNotNull { index, section ->
+            if (section.hidden) return@mapIndexedNotNull null
             val ids = LessonCatalog.ids(context, index)
             WindowRow(
                 index = index,

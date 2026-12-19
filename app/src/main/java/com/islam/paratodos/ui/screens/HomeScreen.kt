@@ -103,11 +103,13 @@ fun HomeScreen(
                 KaabaHeader()
             }
             itemsIndexed(homeSections) { index, section ->
-                SectionCard(
-                    section = section,
-                    darkMode = darkMode,
-                    onClick = { onSectionSelected(index) },
-                )
+                if (!section.hidden) {
+                    SectionCard(
+                        section = section,
+                        darkMode = darkMode,
+                        onClick = { onSectionSelected(index) },
+                    )
+                }
             }
         }
     }

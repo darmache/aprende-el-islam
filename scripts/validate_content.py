@@ -23,9 +23,9 @@ import sys
 from pathlib import Path
 
 SCHEMA_VERSION = 1
-MAX_WINDOWS = 21
+MAX_WINDOWS = 36
 MAX_PER_WINDOW = 120
-MAX_TOTAL = 2520
+MAX_TOTAL = 4320
 LANGS = ("ar", "es")
 PART_NAMES = ("lesson", "explanation", "summary")
 BLOCK_TYPES = ("p", "h2", "list", "q", "h", "img")
