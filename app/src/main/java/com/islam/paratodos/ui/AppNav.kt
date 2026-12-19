@@ -62,13 +62,14 @@ import com.islam.paratodos.ui.screens.AboutScreen
 import com.islam.paratodos.ui.screens.HomeScreen
 import com.islam.paratodos.ui.screens.PlaceholderScreen
 import com.islam.paratodos.ui.screens.FavoritesScreen
-import com.islam.paratodos.ui.screens.LessonsListScreen
 import com.islam.paratodos.ui.screens.LessonsScreen
 import com.islam.paratodos.ui.screens.SearchScreen
 import com.islam.paratodos.ui.screens.QuranReaderScreen
 import com.islam.paratodos.ui.screens.RichLessonDetailScreen
 import com.islam.paratodos.ui.screens.RichSectionScreen
 import com.islam.paratodos.ui.screens.SettingsScreen
+import com.islam.paratodos.ui.screens.SubWindowEntry
+import com.islam.paratodos.ui.screens.SubWindowsScreen
 import com.islam.paratodos.ui.screens.WelcomeScreen
 import com.islam.paratodos.ui.screens.WhatsAppContactScreen
 import com.islam.paratodos.ui.screens.PrayerScreen
@@ -371,14 +372,17 @@ fun AppNav(
                     } else if (index == 15) {
                     // Ventana madre «الرد على غير المسلمين»: lista de subventanas.
                         val childIndices = homeSections.indices.filter { homeSections[it].hidden }
-                        LessonsListScreen(
-                            sectionIndex = index,
+                        SubWindowsScreen(
                             title = stringResource(homeSections[index].titleRes),
-                            headerImage = R.drawable.islamic_header,
-                            lessonTitles = childIndices.map { stringResource(homeSections[it].titleRes) },
-                            icons = childIndices.map { homeSections[it].icon },
+                            entries = childIndices.map { child ->
+                                SubWindowEntry(
+                                    sectionIndex = child,
+                                    title = stringResource(homeSections[child].titleRes),
+                                    icon = homeSections[child].icon,
+                                )
+                            },
                             onBack = { navController.popBackStack() },
-                            onOpenLesson = { child -> navController.navigate(Routes.seccion(childIndices[child])) },
+                            onOpen = { section -> navController.navigate(Routes.seccion(section)) },
                         )
                     } else if (index == 12) {
                     // La ventana 13 (índice 12) es el contacto directo por WhatsApp.
