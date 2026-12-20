@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "protestants-0120",
+  "windowId": "protestants",
+  "number": 120,
+  "status": "published",
+  "titles": {
+    "ar": "مراجعة عامة: أسئلة وأجواب عن البروتستانتية",
+    "es": "Repaso general: preguntas y respuestas sobre el protestantismo"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المراجعة العامة نجمع أسئلة البروتستانتية الكبرى عند البروتستانتي: نشأتها وعقائدها وطقوسها، ونرد بأنها إصلاح بابوية جزئي أبقى الثالوث والصلب بلا توحيد، والقرآن يقرر التوحيد ونفي الصلب ومسؤولية كل نفس ومهيمنته على الكتاب."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este repaso general reunimos grandes preguntas del protestantismo entre protestantes: su origen, creencias y ritos, y respondemos que es reforma papado parcial que mantuvo Trinidad y crucifixión sin monoteísmo, y el Corán afirma monoteísmo, niega crucifixión, responsabilidad cada alma y su dominio sobre Libro."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول البروتستانتي: ما أصل البروتستانتية تاريخيًا باختصار؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأنها نشأت في القرن السادس عشر احتجاج لوثر وكالفن على صكوك البابا وبيع الغفران، لكنها أبقت ثالوث نيقية وصلبًا وفداءً وخطيئة أصلية، والقرآن يقرر أن التصحيح الحقيقي بترك هذه العقائد المضافة والعودة للتوحيد، فالنشأة إصلاح داخلي لا وحي جديد."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّكُمْ تَرَكْتُمْ وَصِيَّةَ ٱللهِ وَتَتَمَسَّكُونَ بِتَقْلِيدِ ٱلنَّاسِ: غَسْلَ ٱلْأَبَارِيقِ وَٱلْكُؤُوسِ، وَأُمُورًا أُخَرَ كَثِيرَةً مِثْلَ هَذِهِ تَفْعَلُونَ».» (مرقس 7:8)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول البروتستانتي: ما أهم عقائد البروتستانتية عندكم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن أهمها عندنا: الكتاب وحده والإيمان وحده وثالوث وصلب وفداء وخطيئة أصلية وقيامة فردية، وهي كلها بلا تصحيح توحيدي، والقرآن نفى الثالوث والصلب والخطيئة الموروثة وقرّن الإيمان بالعمل، فالقائمة عقائد مجمعية لا نصوص من المسيح ذاته."
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَكَذَا ٱلْإِيمَانُ أَيْضًا، إِنْ لَمْ يَكُنْ لَهُ أَعْمَالٌ، مَيِّتٌ فِي ذَاتِهِ.» (يعقوب 2:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَٱذْهَبُوا وَتَلْمِذُوا جَمِيعَ ٱلْأُمَمِ وَعَمِّدُوهُمْ بِٱسْمِ ٱلْآبِ وَٱلِٱبْنِ وَٱلرُّوحِ ٱلْقُدُسِ.» (متى 28:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول البروتستانتي: ما موقفنا من مريم والقديسين اليوم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن البروتستانتية رفضت والدة الإله والحبل بلا معصية وطلب شفاعة القديسين لفظيًا، لكنها أبقت تكريم مريم بمزامير وترانيم وتقديس صور أحيانًا، والقرآن اصطفاها وطهرها ونهى عن دعاء غير الله، فالموقف اليوم متذبذب بين رفض كاثوليكي وإبقاء طقس تكريم."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 42"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنَّ ٱلْمَسَٰجِدَ لِلَّهِ فَلَا تَدْعُوا۟ مَعَ ٱللَّهِ أَحَدًۭا",
+          "ref": "الجن: 18"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَطُوبَى لِلَّتِي آمَنَتْ أَنْ يَتِمَّ مَا قِيلَ لَهَا مِنْ قِبَلِ ٱلرَّبِّ».» (لوقا 1:45)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «حِينَئِذٍ قَالَ لَهُ يَسُوعُ: «ٱذْهَبْ ياشَيْطَانُ! لِأَنَّهُ مَكْتُوبٌ: لِلرَّبِّ إِلَهِكَ تَسْجُدُ وَإِيَّاهُ وَحْدَهُ تَعْبُدُ».» (متى 4:10)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول البروتستانتي: كيف نتعايش رغم كل هذا الاختلاف؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن التعايش في القرآن بالبر والقسط وحفظ الحقوق وعدم الإكراه، مع بقاء الخلاف العقدي واضحًا بالدليل، والكتاب يأمر بفعل الخير للجميع والسلام ما استطعتم، فالعيش المشترك عدل وكرامة لا ذوبان عقدي باسم الأخوة الإنسانية العامة."
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول البروتستانتي: ما خلاصة الرد الإسلامي العامة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الخلاصة أن القرآن أثبت توحيد الله ونفي الشريك والولد والصاحبة، ونفى صلب المسيح وخطيئة آدم الموروثة، وقرّر مسؤولية كل نفس وتوبتها وعملها، ومهيمنته على الكتاب مصححًا تحريفه الجزئي، فالرد تصحيح عقدي شامل لا نقد مؤسسة واحدة."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلنَّفْسُ ٱلَّتِي تُخْطِئُ هِيَ تَمُوتُ. اَلِٱبْنُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلْأَبِ، وَٱلْأَبُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلِٱبْنِ. بِرُّ ٱلْبَارِّ عَلَيْهِ يَكُونُ، وَشَرُّ ٱلشِّرِّيرِ عَلَيْهِ يَكُونُ.» (حزقيال 18:20)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول البروتستانتي: ماذا بعد هذه المراجعة العامة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن بعد المراجعة يعود الباحث إلى كلمة سواء هي توحيد الله وحده، وإلى العمل الصالح والبر بالناس جميعًا، والإيمان بالأنبياء كلهم بلا تفريق، والقرآن ختم بأنه رحمة للعالمين، والكتاب يختم بأن الله نور ومحبة، فالطريق بعد العلم عمل بالتوحيد لا جدل بلا ثمرة."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ يَٰٓأَهْلَ ٱلْكِتَٰبِ تَعَالَوْا۟ إِلَىٰ كَلِمَةٍۢ سَوَآءٍۭ بَيْنَنَا وَبَيْنَكُمْ أَلَّا نَعْبُدَ إِلَّا ٱللَّهَ وَلَا نُشْرِكَ بِهِۦ شَيْـًۭٔا وَلَا يَتَّخِذَ بَعْضُنَا بَعْضًا أَرْبَابًۭا مِّن دُونِ ٱللَّهِ ۚ فَإِن تَوَلَّوْا۟ فَقُولُوا۟ ٱشْهَدُوا۟ بِأَنَّا مُسْلِمُونَ",
+          "ref": "ال عمران: 64"
+        },
+        {
+          "t": "q",
+          "x": "قُولُوٓا۟ ءَامَنَّا بِٱللَّهِ وَمَآ أُنزِلَ إِلَيْنَا وَمَآ أُنزِلَ إِلَىٰٓ إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَمَآ أُوتِىَ مُوسَىٰ وَعِيسَىٰ وَمَآ أُوتِىَ ٱلنَّبِيُّونَ مِن رَّبِّهِمْ لَا نُفَرِّقُ بَيْنَ أَحَدٍۢ مِّنْهُمْ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
+          "ref": "البقرة: 136"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَمَنْ لَا يُحِبُّ لَمْ يَعْرِفِ ٱللهَ، لِأَنَّ ٱللهَ مَحَبَّةٌ.» (1 يوحنا 4:8)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا كُلُّ ٱلَّذِينَ قَبِلُوهُ فَأَعْطَاهُمْ سُلْطَانًا أَنْ يَصِيرُوا أَوْلَادَ ٱللهِ، أَيِ ٱلْمُؤْمِنُونَ بِٱسْمِهِ.» (يوحنا 1:12)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el protestante: ¿cuál origen protestantismo históricamente en resumen?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que surgió siglo dieciséis protesta Lutero y Calvino contra indulgencias papales y venta perdón, pero mantuvo Trinidad Nicea, crucifixión, redención y pecado original, y el Corán afirma corrección verdadera es dejar creencias añadidas y volver al monoteísmo, así origen es reforma interna y no revelación nueva."
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque dejando el mandamiento de Dios, tenéis la tradición de los hombres; las lavaduras de los jarros y de los vasos de beber: y hacéis otras muchas cosas semejantes.» (Marcos 7:8)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el protestante: ¿cuáles creencias principales protestantismo entre vosotros?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que principales entre nosotros: solo Libro, solo fe, Trinidad, crucifixión, redención, pecado original y resurrección individual, y todas sin corrección monoteísta, y el Corán negó Trinidad, crucifixión y pecado heredado y unió fe a obra, así lista es creencias conciliares y no textos del propio Cristo."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así también la fe, si no tuviere obras, es muerta en sí misma.» (Santiago 2:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:» (Mateo 28:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el protestante: ¿cuál nuestra postura María y santos hoy?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que protestantismo rechazó Madre de Dios, concepción inmaculada y pedir intercesión santos verbalmente, pero mantuvo honrar María con salmos e himnos y santificar imágenes a veces, y el Corán la escogió, purificó y prohibió invocar otro que Dios, así postura hoy vacila entre rechazo católico y mantener rito honra."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
+          "ref": "Corán 3:42"
+        },
+        {
+          "t": "q",
+          "x": "Y [sabed] que toda adoración es debida [sólo] a Dios: ¡no invoquéis, pues, a nadie junto con Dios!",
+          "ref": "Corán 72:18"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y bienaventurada la que creyó, porque se cumplirán las cosas que le fueron dichas de parte del Señor.» (Lucas 1:45)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vete, Satanás, que escrito está: Al Señor tu Dios adorarás y á él solo servirás.» (Mateo 4:10)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el protestante: ¿cómo convivimos pese toda esta diferencia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que convivencia en el Corán es bondad, justicia, guardar derechos y no coacción, permaneciendo diferencia doctrinal clara con prueba, y la Biblia manda hacer bien a todos y paz cuanto podáis, así vivir juntos es justicia y dignidad y no disolución doctrinal en nombre hermandad humana general."
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el protestante: ¿cuál resumen respuesta islámica general?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que resumen es que el Corán afirmó unicidad Dios y negó socio, hijo y consorte, negó crucifixión Cristo y pecado heredado Adán, afirmó responsabilidad cada alma, su arrepentimiento y obra, y su dominio sobre Libro corrigiendo su alteración parcial, así respuesta es corrección doctrinal integral y no crítica institución sola."
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El alma que pecare, esa morirá: el hijo no llevará por el pecado del padre, ni el padre llevará por el pecado del hijo: la justicia del justo será sobre él, y la impiedad del impío será sobre él.» (Ezequiel 18:20)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el protestante: ¿qué hay después este repaso general?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que tras repaso investigador vuelve a palabra común: unificar solo a Dios, a obra buena y bondad con toda gente, creer en todos profetas sin distinción, y el Corán concluyó que es misericordia para mundos, y la Biblia concluye que Dios es luz y amor, así camino tras conocimiento es obrar con monoteísmo y no debatir sin fruto."
+        },
+        {
+          "t": "q",
+          "x": "Di: \"¡Oh seguidores de una revelación anterior! Convenid con nosotros un principio aceptable a ambas partes: que no adoraremos sino a Dios y no atribuiremos divinidad a nada junto con Dios y no tomaremos por señores a seres humanos en vez de Dios.\"Y si se apartan, entonces decid: \"Sed testigos de que, ciertamente, nosotros nos sometemos a Él.\"",
+          "ref": "Corán 3:64"
+        },
+        {
+          "t": "q",
+          "x": "Decid: \"Creemos en Dios y en lo que se ha hecho descender sobre nosotros y en lo que descendió sobre Abraham, Ismail, Isaac, Jacob y sus descendientes, y lo que fue entregado a Moisés y a Jesús, y en lo que fue entregado a todos los [demás] profetas por su Sustentador: no hacemos distinciones entre ninguno de ellos. Y es a Él a quien nos sometemos.\"",
+          "ref": "Corán 2:136"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El que no ama, no conoce á Dios; porque Dios es amor.» (1 Juan 4:8)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas á todos los que le recibieron, dióles potestad de ser hechos hijos de Dios, á los que creen en su nombre:» (Juan 1:12)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تجمع أن البروتستانتية إصلاح بابوية جزئي أبقى عقائد مجمعية منفية قرآنيًا، وأن موقفها من مريم والقديسين متذبذب، وأن التعايش بالعدل والبر ممكن بلا ذوبان عقدي، وأن خلاصة الرد الإسلامي توحيد شامل وتصحيح كتابي ومسؤولية فردية بالتوبة والعمل."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas reúnen que protestantismo es reforma papado parcial que mantuvo creencias conciliares negadas coránicamente, que postura sobre María y santos vacila, que convivencia con justicia y bondad es posible sin disolución doctrinal, y resumen respuesta islámica es monoteísmo integral, corrección bíblica y responsabilidad individual por arrepentimiento y obra."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "protestants-0045",
+  "windowId": "protestants",
+  "number": 45,
+  "status": "published",
+  "titles": {
+    "ar": "الصوم الكبير عند البروتستانت",
+    "es": "La Cuaresma protestante"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هنا نواجه اعتراض الصوم الكبير المشهور عند البروتستانتي: أنه أربعون يومًا اقتداء بالمسيح يمنح الغفران، وأن ترك اللحوم والحلويات صوم حقيقي، ونرد بأن الصوم الكبير تقليد كنسي، والصوم الشرعي إمساك كامل عن المفطرات بنية وضوابط الوحي."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aquí enfrentamos la objeción conocida de la Cuaresma entre los protestantes: que son cuarenta días imitando a Cristo que conceden perdón y que dejar carne y dulces es ayuno verdadero, y respondemos que la Cuaresma es tradición eclesiástica, y que el ayuno legal es abstención completa de lo que lo rompe con intención y normas de la revelación."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول البروتستانتي: الصوم الكبير أربعون يومًا اقتداء بصوم المسيح؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن صوم المسيح أربعين يومًا في البرية كان قبل رسالته تجربة روحية خاصة لا فريضة دورية لأتباعه، والقرآن يقرر صوم رمضان شهرًا كاملًا بلا طعام من الفجر للغروب، والكتاب لا يذكر فرضًا سنويًا بأربعين يومًا على المسيحيين."
+        },
+        {
+          "t": "q",
+          "x": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًۭى لِّلنَّاسِ وَبَيِّنَٰتٍۢ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "البقرة: 185"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 183"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَرْبَعِينَ يَوْمًا يُجَرَّبُ مِنْ إِبْلِيسَ. وَلَمْ يَأْكُلْ شَيْئًا فِي تِلْكَ ٱلْأَيَّامِ. وَلَمَّا تَمَّتْ جَاعَ أَخِيرًا.» (لوقا 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَبَعْدَ مَا صَامَ أَرْبَعِينَ نَهَارًا وَأَرْبَعِينَ لَيْلَةً، جَاعَ أَخِيرًا.» (متى 4:2)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول البروتستانتي: ترك اللحوم والحلويات في الصوم الكبير هو الصوم الحقيقي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الصوم في القرآن إمساك عن الطعام والشراب والجماع من الفجر للغروب، لا ترك صنف واحد من الطعام، والكتاب يقول إن الصوم المقبول إطعام الجائع وإيواء المسكين وعتق المظلومين، فترك اللحم وحده رياضة غذائية لا عبادة شرعية كاملة."
+        },
+        {
+          "t": "q",
+          "x": "أُحِلَّ لَكُمْ لَيْلَةَ ٱلصِّيَامِ ٱلرَّفَثُ إِلَىٰ نِسَآئِكُمْ ۚ هُنَّ لِبَاسٌۭ لَّكُمْ وَأَنتُمْ لِبَاسٌۭ لَّهُنَّ ۗ عَلِمَ ٱللَّهُ أَنَّكُمْ كُنتُمْ تَخْتَانُونَ أَنفُسَكُمْ فَتَابَ عَلَيْكُمْ وَعَفَا عَنكُمْ ۖ فَٱلْـَٰٔنَ بَٰشِرُوهُنَّ وَٱبْتَغُوا۟ مَا كَتَبَ ٱللَّهُ لَكُمْ ۚ وَكُلُوا۟ وَٱشْرَبُوا۟ حَتَّىٰ يَتَبَيَّنَ لَكُمُ ٱلْخَيْطُ ٱلْأَبْيَضُ مِنَ ٱلْخَيْطِ ٱلْأَسْوَدِ مِنَ ٱلْفَجْرِ ۖ ثُمَّ أَتِمُّوا۟ ٱلصِّيَامَ إِلَى ٱلَّيْلِ ۚ وَلَا تُبَٰشِرُوهُنَّ وَأَنتُمْ عَٰكِفُونَ فِى ٱلْمَسَٰجِدِ ۗ تِلْكَ حُدُودُ ٱللَّهِ فَلَا تَقْرَبُوهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ ءَايَٰتِهِۦ لِلنَّاسِ لَعَلَّهُمْ يَتَّقُونَ",
+          "ref": "البقرة: 187"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 183"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَلَيْسَ هَذَا صَوْمًا أَخْتَارُهُ: حَلَّ قُيُودِ ٱلشَّرِّ. فَكَّ عُقَدِ ٱلنِّيرِ، وَإِطْلَاقَ ٱلْمَسْحُوقِينَ أَحْرَارًا، وَقَطْعَ كُلِّ نِيرٍ.» (إشعياء 58:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَلَيْسَ أَنْ تَكْسِرَ لِلْجَائِعِ خُبْزَكَ، وَأَنْ تُدْخِلَ ٱلْمَسَاكِينَ ٱلتَّائِهِينَ إِلَى بَيْتِكَ؟ إِذَا رَأَيْتَ عُرْيَانًا أَنْ تَكْسُوهُ، وَأَنْ لَا تَتَغَاضَى عَنْ لَحْمِكَ.» (إشعياء 58:7)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول البروتستانتي: الصوم الكبير يمحو الخطايا ويجهزنا للفصح؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يقرر أن التوبة تمحو السيئات وأن الحسنات يذهبن السيئات، ولا يمحو ذنبًا تركُ حلويات أربعين يومًا، والكتاب يقول إن الله غفور رحيم يقبل التائب ويعفو، فالمحو بالتوبة لله وحده لا بطقس موسمي."
+        },
+        {
+          "t": "q",
+          "x": "وَأَقِمِ ٱلصَّلَوٰةَ طَرَفَىِ ٱلنَّهَارِ وَزُلَفًۭا مِّنَ ٱلَّيْلِ ۚ إِنَّ ٱلْحَسَنَٰتِ يُذْهِبْنَ ٱلسَّيِّـَٔاتِ ۚ ذَٰلِكَ ذِكْرَىٰ لِلذَّٰكِرِينَ",
+          "ref": "هود: 114"
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مُتَبَرِّرِينَ مَجَّانًا بِنِعْمَتِهِ بِٱلْفِدَاءِ ٱلَّذِي بِيَسُوعَ ٱلْمَسِيحِ،» (رومية 3:24)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول البروتستانتي: أربعاء الرماد يذكرنا بالموت والتراب فنحتفل به؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يذكر أن الإنسان خلق من تراب وإليه يرجع للاعتبار، لكن الرماد على الجبين طقس كنسي لا أصل له في دعوة المسيح، والكتاب يقول إن التوبة بتمزيق القلب لا بالرماد على الجبين، فالاعتبار بالقلب لا بالطقس."
+        },
+        {
+          "t": "q",
+          "x": "۞ مِنْهَا خَلَقْنَٰكُمْ وَفِيهَا نُعِيدُكُمْ وَمِنْهَا نُخْرِجُكُمْ تَارَةً أُخْرَىٰ",
+          "ref": "طه: 55"
+        },
+        {
+          "t": "q",
+          "x": "وَلِلَّهِ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۗ وَٱللَّهُ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌ",
+          "ref": "ال عمران: 189"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَمَزِّقُوا قُلُوبَكُمْ لَا ثِيَابَكُمْ». وَٱرْجِعُوا إِلَى ٱلرَّبِّ إِلَهِكُمْ لِأَنَّهُ رَؤُوفٌ رَحِيمٌ، بَطِيءُ ٱلْغَضَبِ وَكَثِيرُ ٱلرَّأْفَةِ وَيَنْدَمُ عَلَى ٱلشَّرِّ.» (يوئيل 2:13)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَهَا أَنْتِ سَتَحْبَلِينَ وَتَلِدِينَ ٱبْنًا وَتُسَمِّينَهُ يَسُوعَ.» (لوقا 1:31)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول البروتستانتي: صومنا الأربعين أطول زمنيًا من صومكم فهو أشد تقوى؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن التقوى في القرآن بفعل الفرض والإخلاص وحفظ الحدود لا بطول الأيام الجزئية، وصوم رمضان شهر كامل من الفجر للغروب أشد انضباطًا من ترك أطعمة مختارة، والكتاب يذم صوم المرائين ويأمر بإخفائه لله، فالميزان بالإخلاص لا بالمدة."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 183"
+        },
+        {
+          "t": "q",
+          "x": "ٱلْحَجُّ أَشْهُرٌۭ مَّعْلُومَٰتٌۭ ۚ فَمَن فَرَضَ فِيهِنَّ ٱلْحَجَّ فَلَا رَفَثَ وَلَا فُسُوقَ وَلَا جِدَالَ فِى ٱلْحَجِّ ۗ وَمَا تَفْعَلُوا۟ مِنْ خَيْرٍۢ يَعْلَمْهُ ٱللَّهُ ۗ وَتَزَوَّدُوا۟ فَإِنَّ خَيْرَ ٱلزَّادِ ٱلتَّقْوَىٰ ۚ وَٱتَّقُونِ يَٰٓأُو۟لِى ٱلْأَلْبَٰبِ",
+          "ref": "البقرة: 197"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««وَمَتَى صُمْتُمْ فَلَا تَكُونُوا عَابِسِينَ كَٱلْمُرَائِينَ، فَإِنَّهُمْ يُغَيِّرُونَ وُجُوهَهُمْ لِكَيْ يَظْهَرُوا لِلنَّاسِ صَائِمِينَ. اَلْحَقَّ أَقُولُ لَكُمْ: إِنَّهُمْ قَدِ ٱسْتَوْفَوْا أَجْرَهُمْ.» (متى 6:16)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتَ فَمَتَى صُمْتَ فَٱدْهُنْ رَأْسَكَ وَٱغْسِلْ وَجْهَكَ،» (متى 6:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول البروتستانتي: لماذا لا تصومون أربعين يومًا مثلنا باسم المسيح؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسلم لا يشرع صومًا باسم بشر بل بأمر الله في رمضان والتطوع، والقرآن ينهى عن الابتداع في الدين، والكتاب يقول إن المسيح صام وحده في البرية ولم يفرض تقليدًا موسميًا، فالصوم عبادة لله وحده بنصه لا بتقليد مؤسسة."
+        },
+        {
+          "t": "q",
+          "x": "أَمْ لَهُمْ شُرَكَٰٓؤُا۟ شَرَعُوا۟ لَهُم مِّنَ ٱلدِّينِ مَا لَمْ يَأْذَنۢ بِهِ ٱللَّهُ ۚ وَلَوْلَا كَلِمَةُ ٱلْفَصْلِ لَقُضِىَ بَيْنَهُمْ ۗ وَإِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌۭ",
+          "ref": "الشورى: 21"
+        },
+        {
+          "t": "q",
+          "x": "حُرِّمَتْ عَلَيْكُمُ ٱلْمَيْتَةُ وَٱلدَّمُ وَلَحْمُ ٱلْخِنزِيرِ وَمَآ أُهِلَّ لِغَيْرِ ٱللَّهِ بِهِۦ وَٱلْمُنْخَنِقَةُ وَٱلْمَوْقُوذَةُ وَٱلْمُتَرَدِّيَةُ وَٱلنَّطِيحَةُ وَمَآ أَكَلَ ٱلسَّبُعُ إِلَّا مَا ذَكَّيْتُمْ وَمَا ذُبِحَ عَلَى ٱلنُّصُبِ وَأَن تَسْتَقْسِمُوا۟ بِٱلْأَزْلَٰمِ ۚ ذَٰلِكُمْ فِسْقٌ ۗ ٱلْيَوْمَ يَئِسَ ٱلَّذِينَ كَفَرُوا۟ مِن دِينِكُمْ فَلَا تَخْشَوْهُمْ وَٱخْشَوْنِ ۚ ٱلْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِى وَرَضِيتُ لَكُمُ ٱلْإِسْلَٰمَ دِينًۭا ۚ فَمَنِ ٱضْطُرَّ فِى مَخْمَصَةٍ غَيْرَ مُتَجَانِفٍۢ لِّإِثْمٍۢ ۙ فَإِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌۭ",
+          "ref": "المائـدة: 3"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَرْبَعِينَ يَوْمًا يُجَرَّبُ مِنْ إِبْلِيسَ. وَلَمْ يَأْكُلْ شَيْئًا فِي تِلْكَ ٱلْأَيَّامِ. وَلَمَّا تَمَّتْ جَاعَ أَخِيرًا.» (لوقا 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَبَعْدَ مَا صَامَ أَرْبَعِينَ نَهَارًا وَأَرْبَعِينَ لَيْلَةً، جَاعَ أَخِيرًا.» (متى 4:2)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el protestante: ¿la Cuaresma de cuarenta días imita el ayuno de Cristo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el ayuno de Cristo cuarenta días en el desierto fue antes de su misión prueba espiritual especial y no deber periódico para sus seguidores; el Corán afirma el ayuno de ramadán un mes completo sin comida del alba al ocaso, y la Biblia no menciona deber anual de cuarenta días para los cristianos."
+        },
+        {
+          "t": "q",
+          "x": "El mes de Ramadán, en el que se hizo descender [por vez primera] el Qur’an como guía para la humanidad y una prueba evidente de esa guía, y el criterio por el que discernir lo verdadero de lo falso. Así pues, quien de vosotros presencie la llegada de este mes, deberá ayunarlo todo; pero el que esté enfermo o de viaje, [ayunará igual] número de otros días. Dios quiere para vosotros la facilidad y no quiere la dificultad; pero [quiere] que completéis el número [requerido de días] y que ensalcéis a Dios por haberos guiado rectamente, y que [Le] deis gracias.",
+          "ref": "Corán 2:185"
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito el ayuno como se les prescribió a los que os precedieron, para que os mantengáis conscientes de Dios:",
+          "ref": "Corán 2:183"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por cuarenta días, y era tentado del diablo. Y no comió cosa en aquellos días: los cuales pasados, tuvo hambre.» (Lucas 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y habiendo ayunado cuarenta días y cuarenta noches, después tuvo hambre.» (Mateo 4:2)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el protestante: ¿dejar carne y dulces en Cuaresma es el verdadero ayuno?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el ayuno en el Corán es abstención de comida, bebida y relaciones del alba al ocaso, no dejar una sola clase de comida; la Biblia dice que el ayuno acepto es alimentar al hambriento, albergar al necesitado y liberar a los oprimidos, así que dejar solo la carne es dieta y no adoración legal completa."
+        },
+        {
+          "t": "q",
+          "x": "OS ESTÁ permitido uniros con vuestras mujeres la noche del [día del] ayuno: ellas son una vestimenta para vosotros y vosotros sois una vestimenta para ellas. Dios sabe que os habríais privado de este derecho y se ha vuelto a vosotros en Su misericordia y os ha suprimido esa dificultad. Así pues, yaced con ellas y aprovechad lo que Dios os ha prescrito, y comed y bebed hasta que distingáis la raya del alba contra la oscuridad de la noche, y entonces seguid ayunando hasta la caída de la noche; pero absteneos de yacer con ellas si estáis de retiro en casas de adoración.Estos son los límites fijados por Dios: no os acerquéis a ellos --[pues] así aclara Dios Sus mensajes a la humanidad, para que se mantengan conscientes de Él.",
+          "ref": "Corán 2:187"
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito el ayuno como se les prescribió a los que os precedieron, para que os mantengáis conscientes de Dios:",
+          "ref": "Corán 2:183"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿No es antes el ayuno que yo escogí, desatar las ligaduras de impiedad, deshacer los haces de opresión, y dejar ir libres á los quebrantados, y que rompáis todo yugo?» (Isaías 58:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿No es que partas tu pan con el hambriento, y á los pobres errantes metas en casa; que cuando vieres al desnudo, lo cubras, y no te escondas de tu carne?» (Isaías 58:7)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el protestante: ¿la Cuaresma borra los pecados y nos prepara para la Pascua?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán afirma que el arrepentimiento borra las faltas y que las buenas obras eliminan las malas, y dejar dulces cuarenta días no borra un pecado; la Biblia dice que Dios es perdonador y misericordioso y acepta al arrepentido y perdona, así que el borrado es por arrepentimiento solo para Dios y no por rito estacional."
+        },
+        {
+          "t": "q",
+          "x": "Y sé constante en la oración al comienzo y al final del día, y también durante la primera parte de la noche: pues, en verdad, las buenas acciones borran las malas: esto es un recordatorio para todos los que recuerdan [a Dios].",
+          "ref": "Corán 11:114"
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Siendo justificados gratuitamente por su gracia, por la redención que es en Cristo Jesús;» (Romanos 3:24)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el protestante: ¿el miércoles de ceniza nos recuerda la muerte y el polvo y lo celebramos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán menciona que el ser humano fue creado de tierra y a ella volverá para reflexionar, pero poner ceniza en la frente es rito eclesiástico sin origen en la llamada de Cristo; la Biblia dice que la penitencia es rasgando el corazón y no con ceniza en la frente, así que la reflexión es por el corazón y no por el rito."
+        },
+        {
+          "t": "q",
+          "x": "de esta [tierra] os hemos creado, a ella os devolveremos, y de ella os haremos surgir de nuevo.",
+          "ref": "Corán 20:55"
+        },
+        {
+          "t": "q",
+          "x": "Y DE DIOS es el dominio de los cielos y de la tierra, y Dios tiene el poder para disponer cualquier cosa.",
+          "ref": "Corán 3:189"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y lacerad vuestro corazón, y no vuestros vestidos; y convertíos á Jehová vuestro Dios; porque misericordioso es y clemente, tardo para la ira, y grande en misericordia, y que se arrepiente del castigo.» (Joel 2:13)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y he aquí, concebirás en tu seno, y parirás un hijo, y llamarás su nombre JESUS.» (Lucas 1:31)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el protestante: ¿nuestro ayuno de cuarenta días es más largo que el vuestro y más piadoso?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la piedad en el Corán es cumplir el deber con sinceridad y guardar los límites, no por duración de días parciales, y ayunar ramadán un mes completo del alba al ocaso es más disciplinado que dejar alimentos elegidos; la Biblia censura el ayuno de los hipócritas y manda ocultarlo para Dios, así que la balanza es por sinceridad y no por duración."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito el ayuno como se les prescribió a los que os precedieron, para que os mantengáis conscientes de Dios:",
+          "ref": "Corán 2:183"
+        },
+        {
+          "t": "q",
+          "x": "La peregrinación deberá realizarse en los meses señalados. Quien emprenda la peregrinación en esos [meses] deberá abstenerse, mientras dure la peregrinación, del lenguaje obsceno, de toda conducta reprobable y de disputar; y todo el bien que hagáis, Dios lo conoce.Y llevad provisiones --aunque, ciertamente, la mejor de las provisiones es la consciencia de Dios: ¡manteneos, pues, conscientes de Mí, Oh vosotros dotados de perspicacia!",
+          "ref": "Corán 2:197"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y cuando ayunáis, no seáis como los hipócritas, austeros; porque ellos demudan sus rostros para parecer á los hombres que ayunan: de cierto os digo, que ya tienen su pago.» (Mateo 6:16)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas tú, cuando ayunas, unge tu cabeza y lava tu rostro;» (Mateo 6:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el protestante: ¿por qué no ayunáis cuarenta días como nosotros en nombre de Cristo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el musulmán no legisla un ayuno en nombre de un ser humano, sino por orden de Dios en ramadán y voluntario; el Corán prohíbe innovar en la religión, y la Biblia dice que Cristo ayunó solo en el desierto y no impuso tradición estacional, así que el ayuno es adoración solo para Dios por su texto y no por tradición de institución."
+        },
+        {
+          "t": "q",
+          "x": "¿Es que [esos que desean sólo esta vida] creen en fuerzas que supuestamente tienen parte en la divinidad de Dios, las cuales les imponen como ley moral algo que Dios no ha sancionado?Pero de no ser por el decreto [divino] del juicio final, todo habría sido en verdad decidido entre ellos [en esta vida]: realmente, un castigo doloroso aguarda a los malhechores [en la Otra Vida].",
+          "ref": "Corán 42:21"
+        },
+        {
+          "t": "q",
+          "x": "OS ESTÁ prohibido todo animal hallado muerto, la sangre, la carne de cerdo y aquello sobre lo que se ha invocado un nombre distinto del de Dios, y el animal muerto por asfixia, o apaleado, o de una caída, o de una cornada o devorado por una fiera, salvo si estando aún vivo lo sacrificáis [vosotros]; y [os está prohibido] todo aquello que haya sido sacrificado en altares idólatras.Y [os está prohibido] que intentéis saber por medio de la adivinación lo que el futuro os depara: esto es una abominación.Hoy quienes se empeñan en negar la verdad han perdido toda esperanza de [que abandonéis] vuestra religión: ¡no les temáis, pues, a ellos, sino temedme a Mí!Hoy he perfeccionado para vosotros vuestra ley religiosa y os he otorgado la medida completa de Mis bendiciones, y he dispuesto que el autosometimiento a Mí sea vuestra religión.Pero quien se vea empujado [a usar lo prohibido] por necesidad extrema y no con ánimo de transgredir --ciertamente, Dios es indulgente, dispensador de gracia.",
+          "ref": "Corán 5:3"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por cuarenta días, y era tentado del diablo. Y no comió cosa en aquellos días: los cuales pasados, tuvo hambre.» (Lucas 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y habiendo ayunado cuarenta días y cuarenta noches, después tuvo hambre.» (Mateo 4:2)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن صوم المسيح أربعين يومًا تجربة خاصة لا فريضة سنوية، وأن الصوم الشرعي إمساك كامل عن المفطرات لا ترك لحم وحلويات، وأن محو الذنوب بالتوبة لله وحده، وأن أربعاء الرماد طقس كنسي لا أصل له في الوحي."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que el ayuno de Cristo cuarenta días fue prueba especial y no deber anual, que el ayuno legal es abstención completa de lo que lo rompe y no dejar carne y dulces, que borrar pecados es por arrepentimiento solo para Dios, y que el miércoles de ceniza es rito eclesiástico sin origen en la revelación."
+        }
+      ]
+    }
+  }
+}

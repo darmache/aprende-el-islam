@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "protestants-0011",
+  "windowId": "protestants",
+  "number": 11,
+  "status": "published",
+  "titles": {
+    "ar": "الأيقونات والتماثيل في الكنائس",
+    "es": "Las imágenes y estatuas en las iglesias"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هنا نواجه اعتراض الأيقونات المشهور عند البروتستانتي: أن الصور تعليم وذكرى لا عبادة، وأن الكتاب أمر بصنع زخارف، ونرد بأن القرآن والكتاب ينهيان عن صنع التماثيل والسجود لها وإن قيل إنها للتعليم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aquí enfrentamos la objeción conocida de los iconos entre los protestantes: que las imágenes son enseñanza y recuerdo y no adoración, y que la Biblia mandó hacer adornos, y respondemos que Corán y Biblia prohíben hacer estatuas y postrarse ante ellas aunque se diga que son enseñanza."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول البروتستانتي: الصور في الكنائس تعليم للأميين لا عبادة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن التعليم في القرآن بالقراءة والبيان والوعظ لا بالصور، وقد تحولت صور الكنائس إلى تقبيل وسجود بدل التعليم، والكتاب ينهى لا تصنع تمثالًا منحوتًا ولا تسجد له، فالتعليم المشروع بالكلمة لا بالصورة المنحوتة."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ",
+          "ref": "العلق: 4"
+        },
+        {
+          "t": "q",
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَصْنَعْ لَكَ تِمْثَالًا مَنْحُوتًا، وَلَا صُورَةً مَا مِمَّا فِي ٱلسَّمَاءِ مِنْ فَوْقُ، وَمَا فِي ٱلْأَرْضِ مِنْ تَحْتُ، وَمَا فِي ٱلْمَاءِ مِنْ تَحْتِ ٱلْأَرْضِ.» (خروج 20:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَزِيدُوا عَلَى ٱلْكَلَامِ ٱلَّذِي أَنَا أُوصِيكُمْ بِهِ وَلَا تُنَقِّصُوا مِنْهُ، لِكَيْ تَحْفَظُوا وَصَايَا ٱلرَّبِّ إِلَهِكُمُ ٱلَّتِي أَنَا أُوصِيكُمْ بِهَا.» (تثنية 4:2)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول البروتستانتي: الكتاب أمر بصنع كروبين على تابوت العهد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن كروبي التابوت كانا داخل قدس الأقداس لا يعرضان للسجود ولا للتقبيل، والقرآن يحرم عكوف الناس على التماثيل، والكتاب نفسه ينهى عن السجود للتماثيل المنحوتة قطعًا، فالقياس على التابوت مردود بالنهي الصريح."
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَ لِأَبِيهِ وَقَوْمِهِۦ مَا هَٰذِهِ ٱلتَّمَاثِيلُ ٱلَّتِىٓ أَنتُمْ لَهَا عَٰكِفُونَ",
+          "ref": "الأنبياء: 52"
+        },
+        {
+          "t": "q",
+          "x": "قَالَ أَتَعْبُدُونَ مَا تَنْحِتُونَ",
+          "ref": "الصافات: 95"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَصْنَعْ لَكَ تِمْثَالًا مَنْحُوتًا، وَلَا صُورَةً مَا مِمَّا فِي ٱلسَّمَاءِ مِنْ فَوْقُ، وَمَا فِي ٱلْأَرْضِ مِنْ تَحْتُ، وَمَا فِي ٱلْمَاءِ مِنْ تَحْتِ ٱلْأَرْضِ.» (خروج 20:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَسْجُدْ لَهُنَّ وَلَا تَعْبُدْهُنَّ، لِأَنِّي أَنَا ٱلرَّبَّ إِلَهَكَ إِلَهٌ غَيُورٌ، أَفْتَقِدُ ذُنُوبَ ٱلْآبَاءِ فِي ٱلْأَبْنَاءِ فِي ٱلْجِيلِ ٱلثَّالِثِ وَٱلرَّابِعِ مِنْ مُبْغِضِيَّ،» (خروج 20:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول البروتستانتي: نحن لا نسجد للصور بل نحترمها فقط؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن كثيرًا من الكنائس تسجد للصور وتقبلها تعبديًا، والقرآن حرم السجود لغير الله مطلقًا ولو نسبت الصورة لصالح، والكتاب ينهى عن السجود للمنحوتات صراحة، فالاحترام المشروع بالاقتداء لا بالسجود للصور."
+        },
+        {
+          "t": "q",
+          "x": "أَلَمْ تَرَ أَنَّ ٱللَّهَ يَسْجُدُ لَهُۥ مَن فِى ٱلسَّمَٰوَٰتِ وَمَن فِى ٱلْأَرْضِ وَٱلشَّمْسُ وَٱلْقَمَرُ وَٱلنُّجُومُ وَٱلْجِبَالُ وَٱلشَّجَرُ وَٱلدَّوَآبُّ وَكَثِيرٌۭ مِّنَ ٱلنَّاسِ ۖ وَكَثِيرٌ حَقَّ عَلَيْهِ ٱلْعَذَابُ ۗ وَمَن يُهِنِ ٱللَّهُ فَمَا لَهُۥ مِن مُّكْرِمٍ ۚ إِنَّ ٱللَّهَ يَفْعَلُ مَا يَشَآءُ ۩",
+          "ref": "الحج: 18"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَ ٱللَّهُ يَٰعِيسَى ٱبْنَ مَرْيَمَ ءَأَنتَ قُلْتَ لِلنَّاسِ ٱتَّخِذُونِى وَأُمِّىَ إِلَٰهَيْنِ مِن دُونِ ٱللَّهِ ۖ قَالَ سُبْحَٰنَكَ مَا يَكُونُ لِىٓ أَنْ أَقُولَ مَا لَيْسَ لِى بِحَقٍّ ۚ إِن كُنتُ قُلْتُهُۥ فَقَدْ عَلِمْتَهُۥ ۚ تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ ۚ إِنَّكَ أَنتَ عَلَّٰمُ ٱلْغُيُوبِ",
+          "ref": "المائـدة: 116"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَسْجُدْ لَهُنَّ وَلَا تَعْبُدْهُنَّ، لِأَنِّي أَنَا ٱلرَّبَّ إِلَهَكَ إِلَهٌ غَيُورٌ، أَفْتَقِدُ ذُنُوبَ ٱلْآبَاءِ فِي ٱلْأَبْنَاءِ فِي ٱلْجِيلِ ٱلثَّالِثِ وَٱلرَّابِعِ مِنْ مُبْغِضِيَّ،» (خروج 20:5)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِذَلِكَ بِهَذَا يُكَفَّرُ إِثْمُ يَعْقُوبَ. وَهَذَا كُلُّ ٱلثَّمَرِ نَزْعُ خَطِيَّتِهِ: فِي جَعْلِهِ كُلَّ حِجَارَةِ ٱلْمَذْبَحِ كَحِجَارَةِ كِلْسٍ مُكَسَّرَةٍ. لَا تَقُومُ ٱلسَّوَارِي وَلَا ٱلشَّمْسَاتُ.» (إشعياء 27:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول البروتستانتي: مجمع نيقية الثاني أقر الأيقونات فهي حق؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن مجمعًا بشريًا سنة 787م لا يلزم وحيًا ولا يحل تناقض السجود للصور مع التوحيد، والقرآن حرم اتخاذ التماثيل والسجود لها، والكتاب ينهى عن الصور المنحوتة قطعًا، فقرار مجمع لا يبيح ما حرّم الوحي."
+        },
+        {
+          "t": "q",
+          "x": "أَلَمْ تَرَ أَنَّ ٱللَّهَ يَسْجُدُ لَهُۥ مَن فِى ٱلسَّمَٰوَٰتِ وَمَن فِى ٱلْأَرْضِ وَٱلشَّمْسُ وَٱلْقَمَرُ وَٱلنُّجُومُ وَٱلْجِبَالُ وَٱلشَّجَرُ وَٱلدَّوَآبُّ وَكَثِيرٌۭ مِّنَ ٱلنَّاسِ ۖ وَكَثِيرٌ حَقَّ عَلَيْهِ ٱلْعَذَابُ ۗ وَمَن يُهِنِ ٱللَّهُ فَمَا لَهُۥ مِن مُّكْرِمٍ ۚ إِنَّ ٱللَّهَ يَفْعَلُ مَا يَشَآءُ ۩",
+          "ref": "الحج: 18"
+        },
+        {
+          "t": "q",
+          "x": "يَعْمَلُونَ لَهُۥ مَا يَشَآءُ مِن مَّحَٰرِيبَ وَتَمَٰثِيلَ وَجِفَانٍۢ كَٱلْجَوَابِ وَقُدُورٍۢ رَّاسِيَٰتٍ ۚ ٱعْمَلُوٓا۟ ءَالَ دَاوُۥدَ شُكْرًۭا ۚ وَقَلِيلٌۭ مِّنْ عِبَادِىَ ٱلشَّكُورُ",
+          "ref": "سبإ: 13"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَصْنَعْ لَكَ تِمْثَالًا مَنْحُوتًا، وَلَا صُورَةً مَا مِمَّا فِي ٱلسَّمَاءِ مِنْ فَوْقُ، وَمَا فِي ٱلْأَرْضِ مِنْ تَحْتُ، وَمَا فِي ٱلْمَاءِ مِنْ تَحْتِ ٱلْأَرْضِ.» (خروج 20:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَزِيدُوا عَلَى ٱلْكَلَامِ ٱلَّذِي أَنَا أُوصِيكُمْ بِهِ وَلَا تُنَقِّصُوا مِنْهُ، لِكَيْ تَحْفَظُوا وَصَايَا ٱلرَّبِّ إِلَهِكُمُ ٱلَّتِي أَنَا أُوصِيكُمْ بِهَا.» (تثنية 4:2)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول البروتستانتي: لماذا تحرمون الفن ونحن نراه عبادة جميلة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الإسلام يحرم فقط صنع الصور والتماثيل للعبادة والسجود لها، ويبيح الزخرفة والخط والعمارة بلا عبادة أصنام، والقرآن يقرر أن السجود لله وحده، والكتاب ينهى عن جعل المنحوتات وسيلة عبادة، فالمحرم هو الشرك لا الجمال."
+        },
+        {
+          "t": "q",
+          "x": "أَلَمْ تَرَ أَنَّ ٱللَّهَ يَسْجُدُ لَهُۥ مَن فِى ٱلسَّمَٰوَٰتِ وَمَن فِى ٱلْأَرْضِ وَٱلشَّمْسُ وَٱلْقَمَرُ وَٱلنُّجُومُ وَٱلْجِبَالُ وَٱلشَّجَرُ وَٱلدَّوَآبُّ وَكَثِيرٌۭ مِّنَ ٱلنَّاسِ ۖ وَكَثِيرٌ حَقَّ عَلَيْهِ ٱلْعَذَابُ ۗ وَمَن يُهِنِ ٱللَّهُ فَمَا لَهُۥ مِن مُّكْرِمٍ ۚ إِنَّ ٱللَّهَ يَفْعَلُ مَا يَشَآءُ ۩",
+          "ref": "الحج: 18"
+        },
+        {
+          "t": "q",
+          "x": "وَمِنْ ءَايَٰتِهِ ٱلَّيْلُ وَٱلنَّهَارُ وَٱلشَّمْسُ وَٱلْقَمَرُ ۚ لَا تَسْجُدُوا۟ لِلشَّمْسِ وَلَا لِلْقَمَرِ وَٱسْجُدُوا۟ لِلَّهِ ٱلَّذِى خَلَقَهُنَّ إِن كُنتُمْ إِيَّاهُ تَعْبُدُونَ",
+          "ref": "فصلت: 37"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَصْنَعْ لَكَ تِمْثَالًا مَنْحُوتًا، وَلَا صُورَةً مَا مِمَّا فِي ٱلسَّمَاءِ مِنْ فَوْقُ، وَمَا فِي ٱلْأَرْضِ مِنْ تَحْتُ، وَمَا فِي ٱلْمَاءِ مِنْ تَحْتِ ٱلْأَرْضِ.» (خروج 20:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «حِينَئِذٍ قَالَ لَهُ يَسُوعُ: «ٱذْهَبْ ياشَيْطَانُ! لِأَنَّهُ مَكْتُوبٌ: لِلرَّبِّ إِلَهِكَ تَسْجُدُ وَإِيَّاهُ وَحْدَهُ تَعْبُدُ».» (متى 4:10)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول البروتستانتي: أيقونة المسيح الجميلة تلهم قلوبنا للتقوى أكثر؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن إلهام التقوى في القرآن بذكر الله وقراءة القرآن لا بأيقونة منحوتة، وقد تحولت أيقونات المسيح إلى معبودات تقبل ويسجد لها، والكتاب يقول إن المسيح عبد الله ورسوله لا إله، فالجمال المنحوت لا يصنع تقوى بل يجر إلى الشرك."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ ۗ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ",
+          "ref": "الرعد: 28"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَتْ مَرْيَمُ: «هُوَذَا أَنَا أَمَةُ ٱلرَّبِّ. لِيَكُنْ لِي كَقَوْلِكَ». فَمَضَى مِنْ عِنْدِهَا ٱلْمَلَاكُ.» (لوقا 1:38)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَسْجُدْ لَهُنَّ وَلَا تَعْبُدْهُنَّ، لِأَنِّي أَنَا ٱلرَّبَّ إِلَهَكَ إِلَهٌ غَيُورٌ، أَفْتَقِدُ ذُنُوبَ ٱلْآبَاءِ فِي ٱلْأَبْنَاءِ فِي ٱلْجِيلِ ٱلثَّالِثِ وَٱلرَّابِعِ مِنْ مُبْغِضِيَّ،» (خروج 20:5)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el protestante: ¿las imágenes en las iglesias enseñan a analfabetos y no son adoración?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que enseñar en el Corán es con lectura, claridad y exhortación, no con imágenes, y las imágenes de iglesias se convirtieron en besos y postraciones en vez de enseñanza; la Biblia dice no harás estatua tallada ni te postrarás ante ella, así que enseñar lícito es con la palabra y no con la imagen tallada."
+        },
+        {
+          "t": "q",
+          "x": "Ha enseñado [al hombre] el uso de la pluma --",
+          "ref": "Corán 96:4"
+        },
+        {
+          "t": "q",
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No te harás imagen, ni ninguna semejanza de cosa que esté arriba en el cielo, ni abajo en la tierra, ni en las aguas debajo de la tierra:» (Éxodo 20:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No añadiréis á la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordeno.» (Deuteronomio 4:2)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el protestante: ¿la Biblia mandó hacer querubines sobre el arca del pacto?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que los querubines del arca estaban dentro del lugar santísimo, no expuestos para postrarse ni besarlos; el Corán prohíbe que la gente se postre ante estatuas, y la Biblia misma prohíbe terminantemente postrarse ante estatuas talladas, así que la analogía con el arca queda refutada por la prohibición explícita."
+        },
+        {
+          "t": "q",
+          "x": "cuando les dijo a su padre y a su gente: “¿Qué son esas imágenes de las que sois tan intensamente devotos?”",
+          "ref": "Corán 21:52"
+        },
+        {
+          "t": "q",
+          "x": "Respondió: “¿Es que adoráis algo que vosotros [mismos] habéis esculpido,",
+          "ref": "Corán 37:95"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No te harás imagen, ni ninguna semejanza de cosa que esté arriba en el cielo, ni abajo en la tierra, ni en las aguas debajo de la tierra:» (Éxodo 20:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No te inclinarás á ellas, ni las honrarás; porque yo soy Jehová tu Dios, fuerte, celoso, que visito la maldad de los padres sobre los hijos, sobre los terceros y sobre los cuartos, á los que me aborrecen,» (Éxodo 20:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el protestante: no nos postramos ante imágenes, ¿solo las respetamos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que muchas iglesias se postran ante imágenes y las besan devocionalmente, y el Corán prohibió en absoluto postrarse ante otro que Dios aunque la imagen se atribuya a un virtuoso, y la Biblia prohíbe expresamente postrarse ante tallas, así que respetar lícitamente es siguiendo el ejemplo y no postrándose ante imágenes."
+        },
+        {
+          "t": "q",
+          "x": "¿NO VES que ante Dios se postran cuantos [seres y cosas] hay en los cielos y cuantos hay en la tierra --el sol, la luna, las estrellas, las montañas, los árboles y los animales?Y muchos seres humanos [se someten a Dios conscientemente], mientras que muchos [otros, que Le desobedecen,] habrán de sufrir inevitablemente [en la Otra Vida]; y aquel a quien Dios desdeñe [en el Día de la Resurrección] no hallará quien le conceda honor: pues, en verdad, Dios hace lo que quiere.",
+          "ref": "Corán 22:18"
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que Dios dijo: “¡Oh Jesús, hijo de María! ¿Dijiste acaso a la gente: ‘Adoradme a mí y a mi madre como divinidades junto con Dios’?”[Jesús] respondió: “¡Gloria a Ti! ¿Cómo habría de decir algo que no tengo derecho [a decir]? ¡Si lo hubiera dicho, ciertamente, Tú lo habrías sabido! Tú conoces todo lo que hay en mí, mientras que yo no conozco lo que hay en Ti. En verdad, sólo Tú conoces todo lo que está fuera del alcance de la percepción del ser humano.",
+          "ref": "Corán 5:116"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No te inclinarás á ellas, ni las honrarás; porque yo soy Jehová tu Dios, fuerte, celoso, que visito la maldad de los padres sobre los hijos, sobre los terceros y sobre los cuartos, á los que me aborrecen,» (Éxodo 20:5)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «De esta manera pues será purgada la iniquidad de Jacob; y éste será todo el fruto, la remoción de su pecado, cuando tornare todas las piedras del altar como piedras de cal desmenuzadas, y no se levantarán los bosques, ni las imágenes del sol.» (Isaías 27:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el protestante: ¿Nicea segundo aprobó los iconos y es verdad?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que un concilio humano en el año 787 no obliga como revelación ni resuelve la contradicción de postrarse ante imágenes con el monoteísmo; el Corán prohibió tomar estatuas y postrarse ante ellas, y la Biblia prohíbe terminantemente las imágenes talladas, así que una decisión conciliar no permite lo que la revelación prohibió."
+        },
+        {
+          "t": "q",
+          "x": "¿NO VES que ante Dios se postran cuantos [seres y cosas] hay en los cielos y cuantos hay en la tierra --el sol, la luna, las estrellas, las montañas, los árboles y los animales?Y muchos seres humanos [se someten a Dios conscientemente], mientras que muchos [otros, que Le desobedecen,] habrán de sufrir inevitablemente [en la Otra Vida]; y aquel a quien Dios desdeñe [en el Día de la Resurrección] no hallará quien le conceda honor: pues, en verdad, Dios hace lo que quiere.",
+          "ref": "Corán 22:18"
+        },
+        {
+          "t": "q",
+          "x": "Y [SOMETIMOS] el viento a Salomón: su recorrido matinal [cubría la distancia de] un mes de camino, y su recorrido vespertino, un mes de camino.E hicimos que manara para él una fuente de cobre fundido; y [así mismo] entre los seres invisibles algunos habían [sido forzados a] trabajar para él con la venia de su Sustentador --y aquel de ellos que se apartara de Nuestra orden, a ese le haríamos saborear el castigo de un fuego abrasador --:",
+          "ref": "Corán 34:13"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No te harás imagen, ni ninguna semejanza de cosa que esté arriba en el cielo, ni abajo en la tierra, ni en las aguas debajo de la tierra:» (Éxodo 20:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No añadiréis á la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordeno.» (Deuteronomio 4:2)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el protestante: ¿por qué prohibís el arte si lo vemos adoración hermosa?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Islam solo prohíbe hacer imágenes y estatuas para adorar y postrarse ante ellas, y permite adorno, caligrafía y arquitectura sin adorar ídolos; el Corán afirma que la postración es solo para Dios, y la Biblia prohíbe hacer de las tallas medio de culto, así que lo prohibido es la asociación y no la belleza."
+        },
+        {
+          "t": "q",
+          "x": "¿NO VES que ante Dios se postran cuantos [seres y cosas] hay en los cielos y cuantos hay en la tierra --el sol, la luna, las estrellas, las montañas, los árboles y los animales?Y muchos seres humanos [se someten a Dios conscientemente], mientras que muchos [otros, que Le desobedecen,] habrán de sufrir inevitablemente [en la Otra Vida]; y aquel a quien Dios desdeñe [en el Día de la Resurrección] no hallará quien le conceda honor: pues, en verdad, Dios hace lo que quiere.",
+          "ref": "Corán 22:18"
+        },
+        {
+          "t": "q",
+          "x": "Y entre Sus signos están la noche y el día, y también el sol y la luna: [así pues,] no os postréis ante el sol o la luna, sino postraos ante Dios, que los ha creado –si es a Él [realmente] a quien adoráis.",
+          "ref": "Corán 41:37"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No te harás imagen, ni ninguna semejanza de cosa que esté arriba en el cielo, ni abajo en la tierra, ni en las aguas debajo de la tierra:» (Éxodo 20:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vete, Satanás, que escrito está: Al Señor tu Dios adorarás y á él solo servirás.» (Mateo 4:10)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el protestante: ¿un icono hermoso de Cristo inspira nuestros corazones a la piedad más?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que inspirar piedad en el Corán es recordando a Dios y leyendo el Corán, no con icono tallado; los iconos de Cristo se convirtieron en adorados que se besan y ante los que se postran, y la Biblia dice que Cristo es siervo y enviado de Dios y no Dios, así que la belleza tallada no crea piedad, sino que arrastra a la asociación."
+        },
+        {
+          "t": "q",
+          "x": "aquellos que creen, y cuyos corazones encuentran sosiego en el recuerdo de Dios-- pues, en verdad, en el recuerdo de Dios encuentran los corazones [de los hombres] su sosiego --:",
+          "ref": "Corán 13:28"
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces María dijo: He aquí la sierva del Señor; hágase á mí conforme á tu palabra. Y el ángel partió de ella.» (Lucas 1:38)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No te inclinarás á ellas, ni las honrarás; porque yo soy Jehová tu Dios, fuerte, celoso, que visito la maldad de los padres sobre los hijos, sobre los terceros y sobre los cuartos, á los que me aborrecen,» (Éxodo 20:5)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت تحريم صنع الصور والتماثيل والسجود لها في القرآن والكتاب، وأن نية التعليم والذكرى لا تبيح الشرك، وأن قياس التابوت وقرار نيقية الثاني مردودان بالنهي الصريح، وأن المحرم هو عبادة المنحوت لا الجمال المباح."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban la prohibición de hacer imágenes y estatuas y postrarse ante ellas en Corán y Biblia, que la intención de enseñanza y recuerdo no permite la asociación, que la analogía del arca y la decisión de Nicea segundo quedan refutadas por la prohibición explícita, y que lo prohibido es adorar lo tallado y no la belleza permitida."
+        }
+      ]
+    }
+  }
+}

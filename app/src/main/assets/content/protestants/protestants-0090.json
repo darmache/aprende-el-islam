@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "protestants-0090",
+  "windowId": "protestants",
+  "number": 90,
+  "status": "published",
+  "titles": {
+    "ar": "مراجعة: الكتاب والعقيدة والرد",
+    "es": "Repaso: Escritura, fe y respuesta"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المراجعة نلخص مناظرة الكتاب والعقيدة عند البروتستانتي: يزعم سلامة النص وكفاية الإيمان وحده، ونرد بأن القرآن مهيمن مصحح، وأن الخلاص بالتوبة والإيمان والعمل وفضل الله، وأن الرد بالدليل من الوحيين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este repaso resumimos el debate del Libro y la fe entre los protestantes: pretende integridad del texto y suficiencia de solo la fe, y respondemos que el Corán es dominante corrector, que la salvación es por arrepentimiento, fe, obra y favor de Dios, y que responder es con prueba de ambas revelaciones."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول البروتستانتي: كتابنا محفوظ كاملًا فلا حاجة لتصحيحكم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن اختلاف المخطوطات وزيادات كنهاية مرقس تنفي السلامة المطلقة، والقرآن قرر أنه مصدق ومهيمن على الكتاب وكاشف تحريف جزئي وقع، والكتاب نفسه يذكر تبديل الكتبة، فالتصحيح بالميزان القرآني ضروري لتمييز الحق من الباطل."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "فَوَيْلٌۭ لِّلَّذِينَ يَكْتُبُونَ ٱلْكِتَٰبَ بِأَيْدِيهِمْ ثُمَّ يَقُولُونَ هَٰذَا مِنْ عِندِ ٱللَّهِ لِيَشْتَرُوا۟ بِهِۦ ثَمَنًۭا قَلِيلًۭا ۖ فَوَيْلٌۭ لَّهُم مِّمَّا كَتَبَتْ أَيْدِيهِمْ وَوَيْلٌۭ لَّهُم مِّمَّا يَكْسِبُونَ",
+          "ref": "البقرة: 79"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كُلُّ ٱلْكِتَابِ هُوَ مُوحًى بِهِ مِنَ ٱللهِ، وَنَافِعٌ لِلتَّعْلِيمِ وَٱلتَّوْبِيخِ، لِلتَّقْوِيمِ وَٱلتَّأْدِيبِ ٱلَّذِي فِي ٱلْبِرِّ،» (2 تيموثاوس 3:16)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كَيْفَ تَقُولُونَ: نَحْنُ حُكَمَاءُ وَشَرِيعَةُ ٱلرَّبِّ مَعَنَا؟ حَقًّا إِنَّهُ إِلَى ٱلْكَذِبِ حَوَّلَهَا قَلَمُ ٱلْكَتَبَةِ ٱلْكَاذِبُ.» (إرميا 8:8)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول البروتستانتي: الإيمان وحده كافٍ والعمل مجرد ثمرة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن قرن الإيمان بالعمل الصالح دائمًا وجعل الجزاء على الكسب، والكتاب نفسه يقول إن الإيمان بلا أعمال ميت وإن العبد يحصد ما زرع، فشعار وحده دعوى لاهوتية تخالف نصي الوحيين لا وصف للإيمان النافع."
+        },
+        {
+          "t": "q",
+          "x": "۞ قَالَتِ ٱلْأَعْرَابُ ءَامَنَّا ۖ قُل لَّمْ تُؤْمِنُوا۟ وَلَٰكِن قُولُوٓا۟ أَسْلَمْنَا وَلَمَّا يَدْخُلِ ٱلْإِيمَٰنُ فِى قُلُوبِكُمْ ۖ وَإِن تُطِيعُوا۟ ٱللَّهَ وَرَسُولَهُۥ لَا يَلِتْكُم مِّنْ أَعْمَٰلِكُمْ شَيْـًٔا ۚ إِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌ",
+          "ref": "الحجرات: 14"
+        },
+        {
+          "t": "q",
+          "x": "وَبَشِّرِ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ أَنَّ لَهُمْ جَنَّٰتٍۢ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ ۖ كُلَّمَا رُزِقُوا۟ مِنْهَا مِن ثَمَرَةٍۢ رِّزْقًۭا ۙ قَالُوا۟ هَٰذَا ٱلَّذِى رُزِقْنَا مِن قَبْلُ ۖ وَأُتُوا۟ بِهِۦ مُتَشَٰبِهًۭا ۖ وَلَهُمْ فِيهَآ أَزْوَٰجٌۭ مُّطَهَّرَةٌۭ ۖ وَهُمْ فِيهَا خَٰلِدُونَ",
+          "ref": "البقرة: 25"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَكَذَا ٱلْإِيمَانُ أَيْضًا، إِنْ لَمْ يَكُنْ لَهُ أَعْمَالٌ، مَيِّتٌ فِي ذَاتِهِ.» (يعقوب 2:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَضِلُّوا! ٱللهُ لَا يُشْمَخُ عَلَيْهِ. فَإِنَّ ٱلَّذِي يَزْرَعُهُ ٱلْإِنْسَانُ إِيَّاهُ يَحْصُدُ أَيْضًا.» (غلاطية 6:7)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول البروتستانتي: الثالوث والفداء أساس عقيدتنا الكتابية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الكتاب يعلن وحدانية الرب ونفي الشريك والولد، والقرآن سمى القول بثالث ثلاثة كفرًا ونفى صلب المسيح صراحة، فلا ثالوث في نص ولا فداء بحدث لم يقع، والعقيدتان صياغتان مجمعيتان متأخرتان لا وحي إنجيلي."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «سَمِعْتُمْ أَنِّي قُلْتُ لَكُمْ: أَنَا أَذْهَبُ ثُمَّ آتِي إِلَيْكُمْ. لَوْ كُنْتُمْ تُحِبُّونَنِي لَكُنْتُمْ تَفْرَحُونَ لِأَنِّي قُلْتُ أَمْضِي إِلَى ٱلْآبِ، لِأَنَّ أَبِي أَعْظَمُ مِنِّي.» (يوحنا 14:28)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول البروتستانتي: مريم والقديسون جزء أصيل من عبادتنا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن اصطفى مريم وطهرها وكرّمها ولم يجعلها إلهًا ولا والدة إله، ونهى عن دعاء غير الله وعدّه عبادة، والكتاب ينهى عن السجود لغير الله، فدعاؤهم وتقديس صورهم إضافة طقسية متأخرة لا أصل إنجيلي."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 42"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنَّ ٱلْمَسَٰجِدَ لِلَّهِ فَلَا تَدْعُوا۟ مَعَ ٱللَّهِ أَحَدًۭا",
+          "ref": "الجن: 18"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «حِينَئِذٍ قَالَ لَهُ يَسُوعُ: «ٱذْهَبْ ياشَيْطَانُ! لِأَنَّهُ مَكْتُوبٌ: لِلرَّبِّ إِلَهِكَ تَسْجُدُ وَإِيَّاهُ وَحْدَهُ تَعْبُدُ».» (متى 4:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَسْجُدْ لَهُنَّ وَلَا تَعْبُدْهُنَّ، لِأَنِّي أَنَا ٱلرَّبَّ إِلَهَكَ إِلَهٌ غَيُورٌ، أَفْتَقِدُ ذُنُوبَ ٱلْآبَاءِ فِي ٱلْأَبْنَاءِ فِي ٱلْجِيلِ ٱلثَّالِثِ وَٱلرَّابِعِ مِنْ مُبْغِضِيَّ،» (خروج 20:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول البروتستانتي: الرد القرآني على عقائدنا تكرار بلا دليل؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن كل رد قررناه بدليلين: آية قرآنية ونص كتابي من كتابكم نفسه يخالف تفسير الكنيسة، والقرآن جعل كتابه حكمًا، والكتاب يقول اختبروا كل شيء وتمسكوا بالحسن، فالمناظرة حجة نصية متبادلة لا ادعاءات متكررة."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِۦ عِلْمٌ ۚ إِنَّ ٱلسَّمْعَ وَٱلْبَصَرَ وَٱلْفُؤَادَ كُلُّ أُو۟لَٰٓئِكَ كَانَ عَنْهُ مَسْـُٔولًۭا",
+          "ref": "الإسراء: 36"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱمْتَحِنُوا كُلَّ شَيْءٍ، تَمَسَّكُوا بِٱلْحَسَنِ.» (1 تسالونيكي 5:21)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَزِيدُوا عَلَى ٱلْكَلَامِ ٱلَّذِي أَنَا أُوصِيكُمْ بِهِ وَلَا تُنَقِّصُوا مِنْهُ، لِكَيْ تَحْفَظُوا وَصَايَا ٱلرَّبِّ إِلَهِكُمُ ٱلَّتِي أَنَا أُوصِيكُمْ بِهَا.» (تثنية 4:2)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول البروتستانتي: ما خلاصة اختلافنا في جملة واحدة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الخلاصة أنكم جعلتم للمسيح ألوهية وصلبيًا وفداءً وخطيئة موروثة وثلوثًا مختلقًا، ونحن أثبتنا توحيد الله ونفي الصلب ومسؤولية كل نفس والتوبة وفعل الله، والوحيان في أصولهما شاهدان على وحدانيته وعدله وحده."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلنَّفْسُ ٱلَّتِي تُخْطِئُ هِيَ تَمُوتُ. اَلِٱبْنُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلْأَبِ، وَٱلْأَبُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلِٱبْنِ. بِرُّ ٱلْبَارِّ عَلَيْهِ يَكُونُ، وَشَرُّ ٱلشِّرِّيرِ عَلَيْهِ يَكُونُ.» (حزقيال 18:20)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el protestante: ¿nuestro Libro está guardado completo y no necesitáis corregirnos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la diferencia de manuscritos y añadiduras como el final de Marcos niegan integridad absoluta, y el Corán afirmó ser confirmador y dominante sobre el Libro y descubrir alteración parcial ocurrida; la Biblia misma menciona el cambio de escribas, así que corregir con la balanza coránica es necesario para distinguir verdad de error."
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "¡Ay de aquellos que escriben con sus manos [algo que alegan ser] la escritura divina, y luego dicen: “Esto viene de Dios, ”para obtener con ello un provecho insignificante!; ¡Ay de ellos por lo que han escrito sus manos! ¡Ay de ellos por lo que se han ganado!",
+          "ref": "Corán 2:79"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,» (2 Timoteo 3:16)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Cómo decís: Nosotros somos sabios, y la ley de Jehová es con nosotros? Ciertamente, he aquí que en vano se cortó la pluma, por demás fueron los escribas.» (Jeremías 8:8)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el protestante: ¿solo la fe basta y la obra es solo fruto?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán unió siempre la fe a la obra buena e hizo recompensa según ganancia, y la Biblia misma dice que la fe sin obras está muerta y que el siervo cosecha lo que siembra, así que la consigna solo es pretensión teológica contraria a textos de ambas revelaciones y no descripción de la fe provechosa."
+        },
+        {
+          "t": "q",
+          "x": "LOS BEDUINOS dicen: “Hemos llegado a creer.”Di[-les, Oh Muhámmad]: “No habéis llegado [aún] a creer; decid, más bien: ‘Nos hemos sometido [externamente]’ –pues la [verdadera] fe no ha entrado aún en vuestros corazones. Pero si obedecéis [realmente] a Dios y a Su Enviado, Él no dejará que se pierda nada de vuestras obras: pues, ciertamente, Dios es indulgente, dispensador de gracia.”",
+          "ref": "Corán 49:14"
+        },
+        {
+          "t": "q",
+          "x": "Pero a aquellos que han llegado a creer y hacen buenas obras dales buenas nuevas de que tendrán jardines por los que corren arroyos. Siempre que se les den, como sustento, frutos de ellos, dirán: “¡Esto es lo que antes recibíamos como sustento!” --porque se les dará algo que les evocara aquel [pasado]. Tendrán esposas puras y allí permanecerán.",
+          "ref": "Corán 2:25"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así también la fe, si no tuviere obras, es muerta en sí misma.» (Santiago 2:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No os engañéis: Dios no puede ser burlado: que todo lo que el hombre sembrare, eso también segará.» (Gálatas 6:7)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el protestante: ¿Trinidad y redención son fundamento de nuestra fe bíblica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la Biblia proclama unicidad del Señor y niega socio e hijo, y el Corán llamó incredulidad decir el tercero de tres y negó expresamente crucifixión de Cristo, así que no hay Trinidad en texto ni redención por hecho no ocurrido, y ambas creencias son formulaciones conciliares tardías y no revelación evangélica."
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Habéis oído cómo yo os he dicho: Voy, y vengo á vosotros. Si me amaseis, ciertamente os gozaríais, porque he dicho que voy al Padre: porque el Padre mayor es que yo.» (Juan 14:28)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el protestante: ¿María y los santos son parte originaria de nuestra adoración?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán escogió a María, la purificó y honró, y no la hizo diosa ni Madre de Dios, y prohibió invocar a otro que Dios contándolo adoración; la Biblia prohíbe postrarse ante otro que Dios, así que invocarlos y santificar sus imágenes es añadido ritual tardío y no origen evangélico."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
+          "ref": "Corán 3:42"
+        },
+        {
+          "t": "q",
+          "x": "Y [sabed] que toda adoración es debida [sólo] a Dios: ¡no invoquéis, pues, a nadie junto con Dios!",
+          "ref": "Corán 72:18"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vete, Satanás, que escrito está: Al Señor tu Dios adorarás y á él solo servirás.» (Mateo 4:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No te inclinarás á ellas, ni las honrarás; porque yo soy Jehová tu Dios, fuerte, celoso, que visito la maldad de los padres sobre los hijos, sobre los terceros y sobre los cuartos, á los que me aborrecen,» (Éxodo 20:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el protestante: ¿responder coránicamente a nuestras creencias es repetir sin prueba?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que cada respuesta la probamos con dos pruebas: una aleya coránica y un texto bíblico de vuestro propio Libro contrario a la interpretación de la Iglesia, y el Corán hizo de su libro árbitro; la Biblia dice examinadlo todo y retened lo bueno, así que debatir es prueba textual mutua y no pretensiones repetidas."
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "Y no te ocupes de aquello de lo que no tienes conocimiento: ¡en verdad, el oído, la vista y el corazón --todos ellos-- habrán de responder por ello [en el Día del Juicio]!",
+          "ref": "Corán 17:36"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Examinadlo todo; retened lo bueno.» (1 Tesalonicenses 5:21)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No añadiréis á la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordeno.» (Deuteronomio 4:2)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el protestante: ¿cuál es resumen de nuestra diferencia en una frase?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que en resumen vosotros hicisteis a Cristo divinidad, crucifixión, redención, pecado heredado y Trinidad inventada, y nosotros afirmamos unicidad de Dios, negación de crucifixión, responsabilidad de cada alma, arrepentimiento y acto de Dios; ambas revelaciones en sus fundamentos atestiguan su unicidad y justicia sola."
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El alma que pecare, esa morirá: el hijo no llevará por el pecado del padre, ni el padre llevará por el pecado del hijo: la justicia del justo será sobre él, y la impiedad del impío será sobre él.» (Ezequiel 18:20)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تلخص أن نص الكتاب فيه تحريف جزئي موثق، وأن القرآن مهيمن مصحح، وأن الإيمان وحده والثالوث والفداء والخطيئة الموروثة ودعاء القديسين عقائد بلا نص، وأن الرد بالدليلين هو منهج المناظرة كلها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas resumen que el texto del Libro tiene alteración parcial documentada, que el Corán es dominante corrector, que solo la fe, Trinidad, redención, pecado heredado e invocar santos son creencias sin texto, y que responder con dos pruebas es método de todo debate."
+        }
+      ]
+    }
+  }
+}

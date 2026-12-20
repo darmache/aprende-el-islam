@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "protestants-0077",
+  "windowId": "protestants",
+  "number": 77,
+  "status": "published",
+  "titles": {
+    "ar": "الرد على القول إن الله ثالث ثلاثة",
+    "es": "Respuesta a la idea de que Dios es tres"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هنا نواجه أشهر حجة ثالوثية عند البروتستانتي: أن الله واحد في ثلاثة أقانيم، وأن القرآن لا ينفيها صراحة، ونرد بنص القرآن الحاسم ونصوص الوحدانية في الكتاب ذاته على كل صيغة للقول بثلاثة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aquí enfrentamos el argumento trinitario más conocido entre los protestantes: que Dios es uno en tres hipóstasis y que el Corán no lo niega expresamente, y respondemos con el texto concluyente del Corán y los textos de unicidad en la propia Biblia a toda formulación del dicho de tres."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول البروتستانتي: الله واحد في ثلاثة أقانيم فلا تناقض؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن نص صراحة لقد كفر الذين قالوا إن الله ثالث ثلاثة، فالقول بثلاثة كفر بنص الوحي، والكتاب نفسه يعلن الرب إلهنا رب واحد، فلا يجتمع التوحيد النصي مع تركيب ثلاثة أقانيم متساوين في ذات واحدة."
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَٱذْهَبُوا وَتَلْمِذُوا جَمِيعَ ٱلْأُمَمِ وَعَمِّدُوهُمْ بِٱسْمِ ٱلْآبِ وَٱلِٱبْنِ وَٱلرُّوحِ ٱلْقُدُسِ.» (متى 28:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول البروتستانتي: القرآن ينفي ثلاثة آلهة لا ثالوث الأقانيم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الكنائس نفسها تقول إن الآب إله والابن إله والروح إله، فالفرق اللفظي بين آلهة وأقانيم لا يغير حقيقة ثلاثة مستحقين للعبادة في كل صفات الألوهية، والقرآن يقرر أن الله أحد، والكتاب ينفي الشريك والولد."
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "q",
+          "x": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+          "ref": "الإخلاص: 4"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا ٱلرَّبُّ وَلَيْسَ آخَرُ. لَا إِلَهَ سِوَايَ. نَطَّقْتُكَ وَأَنْتَ لَمْ تَعْرِفْنِي.» (إشعياء 45:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول البروتستانتي: المسيح دعا باسم الآب والابن والروح فهي أقانيم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن النص يذكر ثلاثة أسماء في صيغة تبشير لا ثلاثة أقانيم في ذات، ولم يقل المسيح إنهم جوهر واحد، والقرآن يقرر التوحيد، والكتاب يعلن وحدانية الرب، فاستنباط الأقانيم من العدد إضافة مجمعية لاحقة."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَٱذْهَبُوا وَتَلْمِذُوا جَمِيعَ ٱلْأُمَمِ وَعَمِّدُوهُمْ بِٱسْمِ ٱلْآبِ وَٱلِٱبْنِ وَٱلرُّوحِ ٱلْقُدُسِ.» (متى 28:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول البروتستانتي: الوحدة في الذات ترفع التناقض عن الثلاثة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن اللفظ لا يرفع التناقض، فثلاثة متميزون في كل صفات الألوهية ثم واحد في الذات ادعاء بلا نص، والقرآن يدعو إلى التفكر ويقرر أحدية الله، والكتاب يقول ليس كمثله شيء، فالتعريف الكنسي فلسفة لا وحي."
+        },
+        {
+          "t": "q",
+          "x": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+          "ref": "الإخلاص: 4"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ فِى خَلْقِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَٰفِ ٱلَّيْلِ وَٱلنَّهَارِ لَءَايَٰتٍۢ لِّأُو۟لِى ٱلْأَلْبَٰبِ",
+          "ref": "ال عمران: 190"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا ٱلرَّبُّ وَلَيْسَ آخَرُ. لَا إِلَهَ سِوَايَ. نَطَّقْتُكَ وَأَنْتَ لَمْ تَعْرِفْنِي.» (إشعياء 45:5)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول البروتستانتي: مجامع الإصلاح أكدت ثالث ثلاثة فلا جدال؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن قرار مجامع بشرية لا يلزم وحي الله، والقرآن يقرر التوحيد ونفي الثالث من ثلاثة، والكتاب نفسه يعلن وحدانية الرب ضد قرار المجمع، فالحسم الكنسي لا يلغي النص الصريح."
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَهُ يَسُوعُ: «إِنَّ أَوَّلَ كُلِّ ٱلْوَصَايَا هِيَ: ٱسْمَعْ يَا إِسْرَائِيلُ. ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (مرقس 12:29)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول البروتستانتي: لماذا تسمون معتقدنا كفرًا ونحن موحدون؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن سمى القول إن الله ثالث ثلاثة كفرًا صراحة، والتوحيد الحقيقي نفي الشريك والولد والتركيب عن الله الواحد، والكتاب يعلن الرب إلهنا رب واحد، فالوصف القرآني حكم بالنص لا اتهام شخصي."
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا ٱلرَّبُّ وَلَيْسَ آخَرُ. لَا إِلَهَ سِوَايَ. نَطَّقْتُكَ وَأَنْتَ لَمْ تَعْرِفْنِي.» (إشعياء 45:5)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el protestante: ¿Dios es uno en tres hipóstasis y no hay contradicción?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán declaró expresamente ciertamente han incurrido en incredulidad quienes dijeron que Dios es el tercero de tres, así que decir tres es incredulidad por texto de la revelación; la Biblia misma proclama el Señor nuestro Dios es uno, así que no coexisten el monoteísmo textual y la composición de tres hipóstasis iguales en una esencia."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:» (Mateo 28:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el protestante: ¿el Corán niega tres dioses y no la Trinidad de hipóstasis?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que las propias Iglesias dicen que el Padre es Dios, el Hijo es Dios y el Espíritu es Dios, así que la diferencia verbal entre dioses e hipóstasis no cambia la realidad de tres merecedores de adoración en todos los atributos divinos, y el Corán afirma que Dios es uno, y la Biblia niega socio e hijo."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "q",
+          "x": "“y nada hay que pueda ser comparado con Él.”",
+          "ref": "Corán 112:4"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Yo Jehová, y ninguno más hay: no hay Dios fuera de mí. Yo te ceñiré, aunque tú no me conociste;» (Isaías 45:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el protestante: ¿Cristo mandó en el nombre del Padre, del Hijo y del Espíritu y son hipóstasis?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el texto menciona tres nombres en fórmula de evangelización y no tres hipóstasis en una esencia, y Cristo no dijo que son una esencia; el Corán afirma el monoteísmo, y la Biblia proclama la unicidad del Señor, así que deducir las hipóstasis del número es añadidura conciliar posterior."
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:» (Mateo 28:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el protestante: ¿la unidad en esencia levanta la contradicción de los tres?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la palabra no levanta la contradicción, pues tres distintos en todos los atributos divinos y luego uno en esencia es pretensión sin texto; el Corán llama a reflexionar y afirma la unicidad de Dios, y la Biblia dice que nada se le parece, así que la definición eclesiástica es filosofía y no revelación."
+        },
+        {
+          "t": "q",
+          "x": "“y nada hay que pueda ser comparado con Él.”",
+          "ref": "Corán 112:4"
+        },
+        {
+          "t": "q",
+          "x": "Verdaderamente, en la creación de los cielos y de la tierra, y en la sucesión de la noche y el día hay, ciertamente, mensajes para todos los dotados de perspicacia,",
+          "ref": "Corán 3:190"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Yo Jehová, y ninguno más hay: no hay Dios fuera de mí. Yo te ceñiré, aunque tú no me conociste;» (Isaías 45:5)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el protestante: ¿los concilios de la Reforma confirmaron al tercero de tres y no hay disputa?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la decisión de concilios humanos no obliga la revelación de Dios, y el Corán afirma el monoteísmo y niega al tercero de tres; la Biblia misma proclama la unicidad del Señor contra la decisión conciliar, así que la resolución eclesiástica no anula el texto claro."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús le respondió: El primer mandamiento de todos es: Oye, Israel, el Señor nuestro Dios, el Señor uno es.» (Marcos 12:29)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el protestante: ¿por qué llamáis incredulidad a nuestra fe si somos monoteístas?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán llamó incredulidad expresamente decir que Dios es el tercero de tres, y el monoteísmo verdadero es negar socio, hijo y composición del Dios uno; la Biblia proclama el Señor nuestro Dios es uno, así que la descripción coránica es juicio por texto y no acusación personal."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Yo Jehová, y ninguno más hay: no hay Dios fuera de mí. Yo te ceñiré, aunque tú no me conociste;» (Isaías 45:5)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن نص القرآن صريح في تكفير القول بثالث ثلاثة، وأن التفرقة اللفظية بين آلهة وأقانيم لا تغير الحقيقة، وأن صيغة الذات الواحدة فلسفة مجمعية بلا نص، وأن التوحيد القرآني والكتابي متناسق ضد التركيب."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que el texto del Corán es expreso en declarar incredulidad decir tercero de tres, que la distinción verbal entre dioses e hipóstasis no cambia la realidad, que la fórmula de esencia única es filosofía conciliar sin texto, y que el monoteísmo coránico y bíblico concuerdan contra la composición."
+        }
+      ]
+    }
+  }
+}

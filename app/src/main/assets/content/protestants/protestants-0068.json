@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "protestants-0068",
+  "windowId": "protestants",
+  "number": 68,
+  "status": "published",
+  "titles": {
+    "ar": "المزامير في الصلاة البروتستانتية",
+    "es": "Los salmos en la oración protestante"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يقول البروتستانتي إن المزامير في الترانيم والأناشيد تسبيح مقبول لله وحده، وأنها لا شفاعة فيها، ونرد بأن المزامير نعم ذكر لله وحده بالقلب، لكن تحويلها ترانيم تمجيد للمسيح ومريم والقديسين مخالفة للتوحيد."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el protestante dice que los salmos en himnos y cánticos son alabanza aceptada solo para Dios y que no hay intercesión en ellos, y respondemos que los salmos sí son recuerdo solo para Dios con el corazón, pero convertirlos en himnos de glorificación a Cristo, María y santos contradice el monoteísmo."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول البروتستانتي: المزامير في ترانيمنا تصلنا بشفاعة المسيح؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن مزامير داود في الكتاب تسبيح لله وحده بالقلب واللسان، لا وسيط بين الله وعباده، والقرآن يقرر أن الشفاعة لله وحده، فتلاوة المزامير في ترانيم تطلب شفاعة المسيح تحويل لمعنى النصوص إلى وساطة ممنوعة."
+        },
+        {
+          "t": "q",
+          "x": "قُل لِّلَّهِ ٱلشَّفَٰعَةُ جَمِيعًۭا ۖ لَّهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ ثُمَّ إِلَيْهِ تُرْجَعُونَ",
+          "ref": "الزمر: 44"
+        },
+        {
+          "t": "q",
+          "x": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌۭ وَلَا نَوْمٌۭ ۚ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍۢ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ",
+          "ref": "البقرة: 255"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلَّذِي يَفْدِي مِنَ ٱلْحُفْرَةِ حَيَاتَكِ. ٱلَّذِي يُكَلِّلُكِ بِٱلرَّحْمَةِ وَٱلرَّأْفَةِ.» (المزامير 103:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «صَلُّوا بِلَا ٱنْقِطَاعٍ.» (1 تسالونيكي 5:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول البروتستانتي: المزامير ألحان مقدسة تشفي النفس وتطهرها؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يجعل الشفاء والطمأنينة بذكر الله وتلاوة كتابه لا بأنغام موسيقية، والمزامير في الكتاب صلوات منطوقة بالقلب لا ألحان طقسية، فالشفاء من الله وحده بالتوبة والذكر لا بلحن تديره كنيسة."
+        },
+        {
+          "t": "q",
+          "x": "وَنُنَزِّلُ مِنَ ٱلْقُرْءَانِ مَا هُوَ شِفَآءٌۭ وَرَحْمَةٌۭ لِّلْمُؤْمِنِينَ ۙ وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا خَسَارًۭا",
+          "ref": "الإسراء: 82"
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ ۗ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ",
+          "ref": "الرعد: 28"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلَّذِي يَفْدِي مِنَ ٱلْحُفْرَةِ حَيَاتَكِ. ٱلَّذِي يُكَلِّلُكِ بِٱلرَّحْمَةِ وَٱلرَّأْفَةِ.» (المزامير 103:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اِعْتَرِفُوا بَعْضُكُمْ لِبَعْضٍ بِٱلزَلَّاتِ، وَصَلُّوا بَعْضُكُمْ لِأَجْلِ بَعْضٍ، لِكَيْ تُشْفَوْا. طَلِبَةُ ٱلْبَارِّ تَقْتَدِرُ كَثِيرًا فِي فِعْلِهَا.» (يعقوب 5:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول البروتستانتي: لماذا تستعملون المزامير في صلاتكم إن كنتم مسلمين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسلم يتلو الزبور المنزل على داود ويأخذ منه الحكمة والذكر لله وحده، والقرآن يذكر الزبور كتابًا منزلًا، والكتاب يمدح مزامير داود تسبيحًا للرب، فالاستعمال توحيدي بالذكر لله لا طقسي بالشفاعة المزعومة."
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّآ أَوْحَيْنَآ إِلَيْكَ كَمَآ أَوْحَيْنَآ إِلَىٰ نُوحٍۢ وَٱلنَّبِيِّۦنَ مِنۢ بَعْدِهِۦ ۚ وَأَوْحَيْنَآ إِلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَٰرُونَ وَسُلَيْمَٰنَ ۚ وَءَاتَيْنَا دَاوُۥدَ زَبُورًۭا",
+          "ref": "النساء: 163"
+        },
+        {
+          "t": "q",
+          "x": "فَغَفَرْنَا لَهُۥ ذَٰلِكَ ۖ وَإِنَّ لَهُۥ عِندَنَا لَزُلْفَىٰ وَحُسْنَ مَـَٔابٍۢ",
+          "ref": "ص: 25"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلَّذِي يَفْدِي مِنَ ٱلْحُفْرَةِ حَيَاتَكِ. ٱلَّذِي يُكَلِّلُكِ بِٱلرَّحْمَةِ وَٱلرَّأْفَةِ.» (المزامير 103:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَمَّا خَلَاصُ ٱلصِّدِّيقِينَ فَمِنْ قِبَلِ ٱلرَّبِّ، حِصْنِهمْ فِي زَمَانِ ٱلضِّيقِ.» (المزامير 37:39)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول البروتستانتي: المزمور 110 يثبت ألوهية المسيح عندنا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المزمور 110 في الكتاب خطاب لداود عن سيادة ملكية لا تجسد إلهي، والقرآن يقرر أن المسيح عبد الله ورسوله، والكتاب نفسه يقول إن الرب قال لربي اجلس عن يميني في سياق ملوكي، فاستعماله إثباتًا للألوهية تحريف سياق."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "q",
+          "x": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+          "ref": "الإخلاص: 4"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَالَ ٱلرَّبُّ لِرَبِّي: «ٱجْلِسْ عَنْ يَمِينِي حَتَّى أَضَعَ أَعْدَاءَكَ مَوْطِئًا لِقَدَمَيْكَ».» (المزامير 110:1)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «سَمِعْتُمْ أَنِّي قُلْتُ لَكُمْ: أَنَا أَذْهَبُ ثُمَّ آتِي إِلَيْكُمْ. لَوْ كُنْتُمْ تُحِبُّونَنِي لَكُنْتُمْ تَفْرَحُونَ لِأَنِّي قُلْتُ أَمْضِي إِلَى ٱلْآبِ، لِأَنَّ أَبِي أَعْظَمُ مِنِّي.» (يوحنا 14:28)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول البروتستانتي: ألحان المزامير في الكنائس تقرب من الملائكة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرب من الله في القرآن بالتقوى والذكر لا بالألحان الكنسية، والملائكة يسبحون الله بلا وساطة بشرية، والكتاب يقول إن الملائكة يخدمون المؤمنين بإذن الله، فلا قرب بملائكة عبر ألحان طقسية."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ ۗ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ",
+          "ref": "الرعد: 28"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَلَيْسَ جَمِيعُهُمْ أَرْوَاحًا خَادِمَةً مُرْسَلَةً لِلْخِدْمَةِ لِأَجْلِ ٱلْعَتِيدِينَ أَنْ يَرِثُوا ٱلْخَلَاصَ!.» (عبرانيين 1:14)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَارِكُوا ٱلرَّبَّ يَا مَلَائِكَتَهُ ٱلْمُقْتَدِرِينَ قُوَّةً، ٱلْفَاعِلِينَ أَمْرَهُ عِنْدَ سَمَاعِ صَوْتِ كَلَامِهِ.» (المزامير 103:20)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول البروتستانتي: لماذا لا تتلون المزامير كاملة في صلواتكم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن صلاة المسلم بالقرآن المنزل وبالأدعية المأثورة، ويتلو من الزبور ما وافق التوحيد للذكر والعبرة، والقرآن يجعله مهيمنًا على الكتب، والكتاب يقول إن المزامير تسبيح لله وحده، فالتلاوة بالانتقاء التوحيدي لا بالطقس الكنسي الكامل."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّآ أَوْحَيْنَآ إِلَيْكَ كَمَآ أَوْحَيْنَآ إِلَىٰ نُوحٍۢ وَٱلنَّبِيِّۦنَ مِنۢ بَعْدِهِۦ ۚ وَأَوْحَيْنَآ إِلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَٰرُونَ وَسُلَيْمَٰنَ ۚ وَءَاتَيْنَا دَاوُۥدَ زَبُورًۭا",
+          "ref": "النساء: 163"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلَّذِي يَفْدِي مِنَ ٱلْحُفْرَةِ حَيَاتَكِ. ٱلَّذِي يُكَلِّلُكِ بِٱلرَّحْمَةِ وَٱلرَّأْفَةِ.» (المزامير 103:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَمَّا خَلَاصُ ٱلصِّدِّيقِينَ فَمِنْ قِبَلِ ٱلرَّبِّ، حِصْنِهمْ فِي زَمَانِ ٱلضِّيقِ.» (المزامير 37:39)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el protestante: ¿los salmos en nuestros himnos nos conectan con la intercesión de Cristo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que los salmos de David en la Biblia son alabanza solo para Dios con corazón y lengua, no mediador entre Dios y sus siervos, y el Corán afirma que la intercesión es solo de Dios, así que recitar salmos en himnos que piden intercesión de Cristo convierte el sentido de los textos en mediación prohibida."
+        },
+        {
+          "t": "q",
+          "x": "Di: “La [potestad de dar permiso de] intercesión pertenece por entero a Dios: Suyo [exclusivamente] es el dominio sobre los cielos y la tierra; y, al final, a Él seréis todos devueltos.”",
+          "ref": "Corán 39:44"
+        },
+        {
+          "t": "q",
+          "x": "DIOS --no hay deidad sino Él, el Viviente, la Fuente Autosubsistente de Todo Ser.Ni la somnolencia ni el sueño se apoderan de Él. Suyo es cuanto hay en los cielos y cuanto hay en la tierra. ¿Quien puede interceder ante Él, si no es con Su venia?Conoce lo está manifiesto ante los hombres y lo que les está oculto, mientras que ellos no abarcan de Su conocimiento sino aquello que Él quiere [que abarquen].Su poder eterno se extiende sobre los cielos y sobre la tierra, y el mantenimiento de estos no le fatiga. Y Él es el altísimo, el grandioso.",
+          "ref": "Corán 2:255"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El que rescata del hoyo tu vida, el que te corona de favores y misericordias;» (Salmos 103:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Orad sin cesar.» (1 Tesalonicenses 5:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el protestante: ¿los salmos son melodías sagradas que curan el alma y la purifican?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán hace la curación y la calma con el recuerdo de Dios y recitar su libro, no con melodías musicales, y los salmos en la Biblia son oraciones pronunciadas con el corazón y no melodías rituales, así que la curación es solo de Dios por arrepentimiento y recuerdo y no por melodía administrada por iglesia."
+        },
+        {
+          "t": "q",
+          "x": "ASÍ HACEMOS descender gradualmente por medio de este Qur’án todo aquello que da salud [al espíritu] y es una misericordia para quienes creen [en Nosotros], mientras que a los malhechores no hace sino aumentar su perdición:",
+          "ref": "Corán 17:82"
+        },
+        {
+          "t": "q",
+          "x": "aquellos que creen, y cuyos corazones encuentran sosiego en el recuerdo de Dios-- pues, en verdad, en el recuerdo de Dios encuentran los corazones [de los hombres] su sosiego --:",
+          "ref": "Corán 13:28"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El que rescata del hoyo tu vida, el que te corona de favores y misericordias;» (Salmos 103:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Confesaos vuestras faltas unos á otros, y rogad los unos por los otros, para que seáis sanos; la oración del justo, obrando eficazmente, puede mucho.» (Santiago 5:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el protestante: ¿por qué usáis los salmos en vuestra oración si sois musulmanes?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el musulmán recita los Salmos revelados a David y toma de ellos sabiduría y recuerdo solo para Dios, y el Corán menciona los Salmos como libro revelado; la Biblia alaba los salmos de David como alabanza al Señor, así que el uso es monoteísta con recuerdo para Dios y no ritual con supuesta intercesión."
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, te hemos inspirado [Oh Profeta] como inspiramos a Noé y a todos los profetas después de él --e inspiramos a Abraham, a Ismail, a Isaac, a Jacob y a sus descendientes, incluyendo a Jesús, Job, Jonás, Aarón y Salomón; y dimos a David un libro de sabiduría divina;",
+          "ref": "Corán 4:163"
+        },
+        {
+          "t": "q",
+          "x": "Por lo que le perdonamos ese [pecado]: ¡y, en verdad, tendrá proximidad a Nosotros [en la Otra Vida], y la más hermosa de las metas!",
+          "ref": "Corán 38:25"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El que rescata del hoyo tu vida, el que te corona de favores y misericordias;» (Salmos 103:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Pero la salvación de los justos es de Jehová, y él es su fortaleza en el tiempo de angustia.» (Salmos 37:39)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el protestante: ¿el salmo 110 prueba la divinidad de Cristo entre nosotros?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Salmo 110 en la Biblia es discurso a David sobre soberanía real y no encarnación divina, y el Corán afirma que Cristo es siervo y enviado de Dios; la Biblia misma dice que el Señor dijo a mi Señor siéntate a mi diestra en contexto real, así que usarlo para probar divinidad es desviar el contexto."
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "q",
+          "x": "“y nada hay que pueda ser comparado con Él.”",
+          "ref": "Corán 112:4"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «JEHOVÁ dijo á mi Señor: Siéntate á mi diestra, en tanto que pongo tus enemigos por estrado de tus pies.» (Salmos 110:1)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Habéis oído cómo yo os he dicho: Voy, y vengo á vosotros. Si me amaseis, ciertamente os gozaríais, porque he dicho que voy al Padre: porque el Padre mayor es que yo.» (Juan 14:28)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el protestante: ¿las melodías de los salmos en las iglesias acercan a los ángeles?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la cercanía a Dios en el Corán es por piedad y recuerdo, no por melodías eclesiásticas, y los ángeles glorifican a Dios sin mediación humana; la Biblia dice que los ángeles sirven a los creyentes con permiso de Dios, así que no hay cercanía a ángeles por melodías rituales."
+        },
+        {
+          "t": "q",
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
+        },
+        {
+          "t": "q",
+          "x": "aquellos que creen, y cuyos corazones encuentran sosiego en el recuerdo de Dios-- pues, en verdad, en el recuerdo de Dios encuentran los corazones [de los hombres] su sosiego --:",
+          "ref": "Corán 13:28"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿No son todos espíritus administradores, enviados para servicio á favor de los que serán herederos de salud?» (Hebreos 1:14)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bendecid á Jehová, vosotros sus ángeles, poderosos en fortaleza, que ejecutáis su palabra, obedeciendo á la voz de su precepto.» (Salmos 103:20)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el protestante: ¿por qué no recitáis los salmos completos en vuestras oraciones?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la oración del musulmán es con el Corán revelado y con las súplicas transmitidas, y recita de los Salmos lo conforme al monoteísmo para recuerdo y reflexión; el Corán se hace dominante sobre los libros, y la Biblia dice que los salmos son alabanza solo para Dios, así que recitar es con selección monoteísta y no con el rito eclesiástico completo."
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, te hemos inspirado [Oh Profeta] como inspiramos a Noé y a todos los profetas después de él --e inspiramos a Abraham, a Ismail, a Isaac, a Jacob y a sus descendientes, incluyendo a Jesús, Job, Jonás, Aarón y Salomón; y dimos a David un libro de sabiduría divina;",
+          "ref": "Corán 4:163"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El que rescata del hoyo tu vida, el que te corona de favores y misericordias;» (Salmos 103:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Pero la salvación de los justos es de Jehová, y él es su fortaleza en el tiempo de angustia.» (Salmos 37:39)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن المزامير ذكر وتسبيح لله وحده بالقلب واللسان لا وساطة مسيح ولا ألحان شفائية، وأن المزمور 110 سياق ملوكي لا ألوهية، وأن المسلم يتلو الزبور للعبرة والتوحيد بميزان القرآن المهيمن."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que los salmos son recuerdo y alabanza solo para Dios con corazón y lengua y no mediación de Cristo ni melodías curativas, que el Salmo 110 es contexto real y no divinidad, y que el musulmán recita los Salmos por reflexión y monoteísmo con la balanza del Corán dominante."
+        }
+      ]
+    }
+  }
+}

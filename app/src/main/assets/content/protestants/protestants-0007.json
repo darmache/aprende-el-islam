@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "id": "protestants-0007",
+  "windowId": "protestants",
+  "number": 7,
+  "status": "published",
+  "titles": {
+    "ar": "مريم العذراء في العقيدة البروتستانتية",
+    "es": "La Virgen María en la fe protestante"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هنا نواجه اعتراضات مريم المشهورة عند البروتستانتي: أنها والدة الإله بمعنى ما، وأنها لا تستحق أي تكريم، ونرد بأنها مصطفاة مطهرة تكرَّم بالاقتداء ولا تُدعى ولا تكون والدة إله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aquí enfrentamos las objeciones conocidas sobre María entre los protestantes: que es Madre de Dios en algún sentido y que no merece ningún honor, y respondemos que es escogida y purificada y se honra siguiéndola, sin invocarla ni ser Madre de Dios."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول البروتستانتي: مريم والدة الإله لأن يسوع الذي ولدته هو الله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الله لا يولد ولا يلد، والقرآن يقرر لم يلد ولم يولد ولم يكن له كفوًا أحد، وأن المسيح عبد الله ورسوله مخلوق كآدم من تراب، والكتاب يقول إن مريم أمة الرب لا أم إله، فاللقب مخالف لنص التوحيد نفسه."
+        },
+        {
+          "t": "q",
+          "x": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "ref": "الإخلاص: 3"
+        },
+        {
+          "t": "q",
+          "x": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+          "ref": "الإخلاص: 4"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ مَثَلَ عِيسَىٰ عِندَ ٱللَّهِ كَمَثَلِ ءَادَمَ ۖ خَلَقَهُۥ مِن تُرَابٍۢ ثُمَّ قَالَ لَهُۥ كُن فَيَكُونُ",
+          "ref": "ال عمران: 59"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَتْ مَرْيَمُ: «هُوَذَا أَنَا أَمَةُ ٱلرَّبِّ. لِيَكُنْ لِي كَقَوْلِكَ». فَمَضَى مِنْ عِنْدِهَا ٱلْمَلَاكُ.» (لوقا 1:38)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول البروتستانتي: مريم لا تستحق أي تكريم فهي بشر عادي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن اصطفاها وطهرها وفضلها على نساء العالمين، والكتاب يقول إنها مباركة لأنها آمنت بكلام الرب، فالتكريم بالاقتداء بطهرها وإيمانها مشروع، والإنكار الكامل لفضلها يعارض نصي الوحيين معًا."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 42"
+        },
+        {
+          "t": "q",
+          "x": "قَالَ كَذَٰلِكِ قَالَ رَبُّكِ هُوَ عَلَىَّ هَيِّنٌۭ ۖ وَلِنَجْعَلَهُۥٓ ءَايَةًۭ لِّلنَّاسِ وَرَحْمَةًۭ مِّنَّا ۚ وَكَانَ أَمْرًۭا مَّقْضِيًّۭا",
+          "ref": "مريم: 21"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَطُوبَى لِلَّتِي آمَنَتْ أَنْ يَتِمَّ مَا قِيلَ لَهَا مِنْ قِبَلِ ٱلرَّبِّ».» (لوقا 1:45)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَتْ مَرْيَمُ: «هُوَذَا أَنَا أَمَةُ ٱلرَّبِّ. لِيَكُنْ لِي كَقَوْلِكَ». فَمَضَى مِنْ عِنْدِهَا ٱلْمَلَاكُ.» (لوقا 1:38)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول البروتستانتي: الكتاب يسمي المولود ابن الله فمريم أم الله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن ابن الله في الكتاب بمعنى الرسول الممسوح والخادم لا البنوة الحقيقية، والقرآن يقرر أن المسيح كلمة الله ألقاها إلى مريم وعبده ورسوله، والكتاب يقول إن مريم باركها الرب وحملت طفلًا مقدسًا يدعى ابن العلي بمعنى التخصيص لا الولادة الإلهية."
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ يُبَشِّرُكِ بِكَلِمَةٍۢ مِّنْهُ ٱسْمُهُ ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ وَجِيهًۭا فِى ٱلدُّنْيَا وَٱلْءَاخِرَةِ وَمِنَ ٱلْمُقَرَّبِينَ",
+          "ref": "ال عمران: 45"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ ٱلْمَلَاكُ وَقَالَ لَها: «اَلرُّوحُ ٱلْقُدُسُ يَحِلُّ عَلَيْكِ، وَقُوَّةُ ٱلْعَلِيِّ تُظَلِّلُكِ، فَلِذَلِكَ أَيْضًا ٱلْقُدُّوسُ ٱلْمَوْلُودُ مِنْكِ يُدْعَى ٱبْنَ ٱللهِ.» (لوقا 1:35)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا هَذِهِ فَقَدْ كُتِبَتْ لِتُؤْمِنُوا أَنَّ يَسُوعَ هُوَ ٱلْمَسِيحُ ٱبْنُ ٱللهِ، وَلِكَيْ تَكُونَ لَكُمْ إِذَا آمَنْتُمْ حَيَاةٌ بِٱسْمِهِ.» (يوحنا 20:31)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول البروتستانتي: لماذا لا ندعو مريم إن كانت مباركة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن البركة لا تبيح الدعاء، والدعاء عبادة لله وحده، والقرآن نهى عن دعاء من دون الله ولو كان صالحًا، والكتاب يقول اسجدوا للرب وحده، فالمباركة تكرَّم بالاقتداء لا بالدعاء والعبادة."
+        },
+        {
+          "t": "q",
+          "x": "قُل لِّلَّهِ ٱلشَّفَٰعَةُ جَمِيعًۭا ۖ لَّهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ ثُمَّ إِلَيْهِ تُرْجَعُونَ",
+          "ref": "الزمر: 44"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنَّ ٱلْمَسَٰجِدَ لِلَّهِ فَلَا تَدْعُوا۟ مَعَ ٱللَّهِ أَحَدًۭا",
+          "ref": "الجن: 18"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «حِينَئِذٍ قَالَ لَهُ يَسُوعُ: «ٱذْهَبْ ياشَيْطَانُ! لِأَنَّهُ مَكْتُوبٌ: لِلرَّبِّ إِلَهِكَ تَسْجُدُ وَإِيَّاهُ وَحْدَهُ تَعْبُدُ».» (متى 4:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَطُوبَى لِلَّتِي آمَنَتْ أَنْ يَتِمَّ مَا قِيلَ لَهَا مِنْ قِبَلِ ٱلرَّبِّ».» (لوقا 1:45)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول البروتستانتي: وقوف مريم عند الصليب يثبت فضلها الخاص؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن وقوفها عند الصليب تعظيم لها كأم مؤمنة صابرة لا يجعلها إلهة ولا يعطيها حق الدعاء والشفاعة المطلقة، والقرآن يذكر مريم بالطهر والاصطفاء والعزلة للعبادة، والكتاب يذكرها في سياق الحزن والرعاية لا العبادة."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 42"
+        },
+        {
+          "t": "q",
+          "x": "وَٱذْكُرْ فِى ٱلْكِتَٰبِ مَرْيَمَ إِذِ ٱنتَبَذَتْ مِنْ أَهْلِهَا مَكَانًۭا شَرْقِيًّۭا",
+          "ref": "مريم: 16"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَانَتْ وَاقِفَاتٍ عِنْدَ صَلِيبِ يَسُوعَ، أُمُّهُ، وَأُخْتُ أُمِّهِ، مَرْيَمُ زَوْجَةُ كِلُوبَا، وَمَرْيَمُ ٱلْمَجْدَلِيَّةُ.» (يوحنا 19:25)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَلَمَّا رَأَى يَسُوعُ أُمَّهُ، وَٱلتِّلْمِيذَ ٱلَّذِي كَانَ يُحِبُّهُ وَاقِفًا، قَالَ لِأُمِّهِ: «يَا ٱمْرَأَةُ، هُوَذَا ٱبْنُكِ».» (يوحنا 19:26)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول البروتستانتي: أليس لقب والدة الإله شرعيًا لاهوتيًا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الشرعية اللاهوتية المجمعية لا تحل تناقض الولادة الإلهية مع التوحيد النصي، والقرآن يقرر أن الله لا ولد له وأن المسيح عبد الله كلمته، والكتاب يعلن أن الرب إلهنا رب واحد، فلا حجة في قرار مجمع على مخالفة الوحي الصريح."
+        },
+        {
+          "t": "q",
+          "x": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "ref": "الإخلاص: 3"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَٱذْهَبُوا وَتَلْمِذُوا جَمِيعَ ٱلْأُمَمِ وَعَمِّدُوهُمْ بِٱسْمِ ٱلْآبِ وَٱلِٱبْنِ وَٱلرُّوحِ ٱلْقُدُسِ.» (متى 28:19)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el protestante: ¿María es Madre de Dios porque Jesús a quien parió es Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que Dios no engendra ni es engendrado; el Corán afirma que no engendra ni es engendrado y nadie es igual a Él, y que Cristo es siervo y enviado de Dios, criado como Adán de tierra; la Biblia dice que María es sierva del Señor y no madre de un dios, así que el título contradice el propio texto del monoteísmo."
+        },
+        {
+          "t": "q",
+          "x": "“No engendra, ni ha sido engendrado;",
+          "ref": "Corán 112:3"
+        },
+        {
+          "t": "q",
+          "x": "“y nada hay que pueda ser comparado con Él.”",
+          "ref": "Corán 112:4"
+        },
+        {
+          "t": "q",
+          "x": "Ciertamente, para Dios, la naturaleza de Jesús es como la naturaleza de Adán, a quien Él creó de tierra y luego le dijo: \"Sé\" --y es.",
+          "ref": "Corán 3:59"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces María dijo: He aquí la sierva del Señor; hágase á mí conforme á tu palabra. Y el ángel partió de ella.» (Lucas 1:38)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el protestante: ¿María no merece ningún honor porque es humana común?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán la escogió, la purificó y la prefirió sobre las mujeres del mundo, y la Biblia dice que es bienaventurada porque creyó en la palabra del Señor, así que honrarla siguiendo su pureza y fe es lícito, y negar por completo su mérito contradice textos de ambas revelaciones juntas."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
+          "ref": "Corán 3:42"
+        },
+        {
+          "t": "q",
+          "x": "[El ángel] dijo: “Así ha de ser; [pues] tu Sustentador dice, ‘Eso es fácil para Mí; y [tendrás un hijo,] para que hagamos de él un signo para la humanidad y una gracia venida de Nosotros.’”Y era un asunto ya decretado [por Dios]:",
+          "ref": "Corán 19:21"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y bienaventurada la que creyó, porque se cumplirán las cosas que le fueron dichas de parte del Señor.» (Lucas 1:45)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces María dijo: He aquí la sierva del Señor; hágase á mí conforme á tu palabra. Y el ángel partió de ella.» (Lucas 1:38)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el protestante: ¿la Biblia llama al nacido Hijo de Dios y María es madre de Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que Hijo de Dios en la Biblia es en sentido de enviado ungido y siervo, no de filiación real; el Corán afirma que Cristo es palabra de Dios enviada a María, su siervo y enviado, y la Biblia dice que María fue bendecida por el Señor y llevó un niño santo llamado Hijo del Altísimo en sentido de consagración y no de nacimiento divino."
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que los ángeles dijeron: \"¡Oh María! En verdad, Dios te anuncia la buena nueva, mediante una palabra procedente de Él, [de un hijo] que será conocido como el Ungido Jesús, hijo de María; de gran eminencia en este mundo y en la Otra Vida, y [será] de los allegados a Dios.",
+          "ref": "Corán 3:45"
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo el ángel le dijo: El Espíritu Santo vendrá sobre ti, y la virtud del Altísimo te hará sombra; por lo cual también lo Santo que nacerá, será llamado Hijo de Dios.» (Lucas 1:35)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Estas empero son escritas, para que creáis que Jesús es el Cristo, el Hijo de Dios; y para que creyendo, tengáis vida en su nombre.» (Juan 20:31)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el protestante: ¿por qué no invocamos a María si es bendita?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la bendición no permite la invocación, y la invocación es adoración solo para Dios; el Corán prohibió invocar a otro que Dios aunque sea virtuoso, y la Biblia dice postraos solo ante el Señor, así que la bendita se honra siguiendo su ejemplo y no invocándola ni adorándola."
+        },
+        {
+          "t": "q",
+          "x": "Di: “La [potestad de dar permiso de] intercesión pertenece por entero a Dios: Suyo [exclusivamente] es el dominio sobre los cielos y la tierra; y, al final, a Él seréis todos devueltos.”",
+          "ref": "Corán 39:44"
+        },
+        {
+          "t": "q",
+          "x": "Y [sabed] que toda adoración es debida [sólo] a Dios: ¡no invoquéis, pues, a nadie junto con Dios!",
+          "ref": "Corán 72:18"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vete, Satanás, que escrito está: Al Señor tu Dios adorarás y á él solo servirás.» (Mateo 4:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y bienaventurada la que creyó, porque se cumplirán las cosas que le fueron dichas de parte del Señor.» (Lucas 1:45)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el protestante: ¿estar María junto a la cruz prueba su mérito especial?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que estar junto a la cruz la honra como madre creyente y paciente, pero no la hace diosa ni le da derecho de invocación e intercesión absoluta; el Corán recuerda a María con pureza, elección y retiro para adorar, y la Biblia la menciona en contexto de dolor y cuidado, no de adoración."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
+          "ref": "Corán 3:42"
+        },
+        {
+          "t": "q",
+          "x": "Y RECUERDA, por medio de esta escritura divina, a María. He ahí que se retiró de su familia a un lugar en el este",
+          "ref": "Corán 19:16"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y estaban junto á la cruz de Jesús su madre, y la hermana de su madre, María mujer de Cleofas, y María Magdalena.» (Juan 19:25)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y como vió Jesús á la madre, y al discípulo que él amaba, que estaba presente, dice á su madre: Mujer, he ahí tu hijo.» (Juan 19:26)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el protestante: ¿el título Madre de Dios no es teológicamente legítimo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la legitimidad teológica conciliar no resuelve la contradicción del nacimiento divino con el monoteísmo textual, y el Corán afirma que Dios no tiene hijo y que Cristo es siervo de Dios y su palabra, y la Biblia proclama que el Señor nuestro Dios es uno, así que no hay argumento en una decisión conciliar contra el texto claro de la revelación."
+        },
+        {
+          "t": "q",
+          "x": "“No engendra, ni ha sido engendrado;",
+          "ref": "Corán 112:3"
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:» (Mateo 28:19)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن مريم مصطفاة مطهرة مؤمنة صابرة تكرَّم بالاقتداء، وأن الله لا أم له ولا ولد، وأن الدعاء والعبادة لله وحده، وأن لقب والدة الإله مخالف لنص التوحيد في القرآن والكتاب."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que María es escogida, purificada, creyente y paciente y se honra siguiéndola, que Dios no tiene madre ni hijo, que invocación y adoración son solo para Dios, y que el título Madre de Dios contradice el texto del monoteísmo en Corán y Biblia."
+        }
+      ]
+    }
+  }
+}

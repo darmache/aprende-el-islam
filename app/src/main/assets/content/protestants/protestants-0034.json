@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "protestants-0034",
+  "windowId": "protestants",
+  "number": 34,
+  "status": "published",
+  "titles": {
+    "ar": "صعود مريم عند البروتستانت",
+    "es": "La asunción de María"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يقول البروتستانتي إن صعود مريم بجسدها عقيدة كاثوليكية باطلة، ونرد بأن الكتاب لا يذكر صعود جسدي لمريم، والقرآن يقرر بشرية الأنبياء ورفع الله للمسيح وحده في سياقه، فلا صعود جسديًا لأحد في النصين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el protestante dice que la asunción corporal de María es doctrina católica vana, y respondemos que la Biblia no menciona ascensión corporal de María, y que el Corán afirma la humanidad de los profetas y la elevación de Cristo solo en su contexto, así que no hay ascensión corporal de nadie en ambos textos."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول البروتستانتي: صعود مريم بجسدها عقيدة كاثوليكية مخترعة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الكتاب لا يذكر صعود جسد مريم ولا قبرها الفارغ، وإعلان الصعود الجسدي كان سنة 1950م بقرار بابوي غربي، والقرآن يقرر بشرية مريم وأنها بشر، فالدعوى تقليد بشري متأخر لا نص وحي ولا شهادة رسل."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 42"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَ ٱللَّهُ يَٰعِيسَى ٱبْنَ مَرْيَمَ ءَأَنتَ قُلْتَ لِلنَّاسِ ٱتَّخِذُونِى وَأُمِّىَ إِلَٰهَيْنِ مِن دُونِ ٱللَّهِ ۖ قَالَ سُبْحَٰنَكَ مَا يَكُونُ لِىٓ أَنْ أَقُولَ مَا لَيْسَ لِى بِحَقٍّ ۚ إِن كُنتُ قُلْتُهُۥ فَقَدْ عَلِمْتَهُۥ ۚ تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ ۚ إِنَّكَ أَنتَ عَلَّٰمُ ٱلْغُيُوبِ",
+          "ref": "المائـدة: 116"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَتْ مَرْيَمُ: «هُوَذَا أَنَا أَمَةُ ٱلرَّبِّ. لِيَكُنْ لِي كَقَوْلِكَ». فَمَضَى مِنْ عِنْدِهَا ٱلْمَلَاكُ.» (لوقا 1:38)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَانَتْ وَاقِفَاتٍ عِنْدَ صَلِيبِ يَسُوعَ، أُمُّهُ، وَأُخْتُ أُمِّهِ، مَرْيَمُ زَوْجَةُ كِلُوبَا، وَمَرْيَمُ ٱلْمَجْدَلِيَّةُ.» (يوحنا 19:25)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول البروتستانتي: قبر مريم الفارغ في أورشليم دليل باطل؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الكتاب لا يذكر قبر مريم ولا فراغه، ومواقع القبور المتنازع عليها لا تثبت عقيدة، والقرآن يقرر أن الله رفع المسيح إليه ولم يذكر رفع مريم بجسدها، فالدليل المزعوم تاريخ بشري مضطرب لا وحي."
+        },
+        {
+          "t": "q",
+          "x": "بَل رَّفَعَهُ ٱللَّهُ إِلَيْهِ ۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًۭا",
+          "ref": "النساء: 158"
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَ ٱللَّهُ يَٰعِيسَىٰٓ إِنِّى مُتَوَفِّيكَ وَرَافِعُكَ إِلَىَّ وَمُطَهِّرُكَ مِنَ ٱلَّذِينَ كَفَرُوا۟ وَجَاعِلُ ٱلَّذِينَ ٱتَّبَعُوكَ فَوْقَ ٱلَّذِينَ كَفَرُوٓا۟ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ ۖ ثُمَّ إِلَىَّ مَرْجِعُكُمْ فَأَحْكُمُ بَيْنَكُمْ فِيمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "ال عمران: 55"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَانَتْ وَاقِفَاتٍ عِنْدَ صَلِيبِ يَسُوعَ، أُمُّهُ، وَأُخْتُ أُمِّهِ، مَرْيَمُ زَوْجَةُ كِلُوبَا، وَمَرْيَمُ ٱلْمَجْدَلِيَّةُ.» (يوحنا 19:25)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««أَيُّهَا ٱلرِّجَالُ ٱلْإِسْرَائِيلِيُّونَ ٱسْمَعُوا هَذِهِ ٱلْأَقْوَالَ: يَسُوعُ ٱلنَّاصِرِيُّ رَجُلٌ قَدْ تَبَرْهَنَ لَكُمْ مِنْ قِبَلِ ٱللهِ بِقُوَّاتٍ وَعَجَائِبَ وَآيَاتٍ صَنَعَهَا ٱللهُ بِيَدِهِ فِي وَسْطِكُمْ، كَمَا أَنْتُمْ أَيْضًا تَعْلَمُونَ.» (أعمال الرسل 2:22)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول البروتستانتي: مريم بلا خطية فمن الطبيعي صعود جسدها؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الطهر لا يستوجب صعود الجسد، والأنبياء الأطهار ماتوا ودفنوا، والقرآن يبين أن المسيح رفع بمعجزة خاصة ولم يرفع غيره بجسده في النصوص، والكتاب يقول إن أجساد القديسين ترى فسادًا، فلا ملازمة بين الطهر والصعود الجسدي."
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَ ٱللَّهُ يَٰعِيسَىٰٓ إِنِّى مُتَوَفِّيكَ وَرَافِعُكَ إِلَىَّ وَمُطَهِّرُكَ مِنَ ٱلَّذِينَ كَفَرُوا۟ وَجَاعِلُ ٱلَّذِينَ ٱتَّبَعُوكَ فَوْقَ ٱلَّذِينَ كَفَرُوٓا۟ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ ۖ ثُمَّ إِلَىَّ مَرْجِعُكُمْ فَأَحْكُمُ بَيْنَكُمْ فِيمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "ال عمران: 55"
+        },
+        {
+          "t": "q",
+          "x": "وَرَفَعْنَٰهُ مَكَانًا عَلِيًّا",
+          "ref": "مريم: 57"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّكَ لَنْ تَتْرُكَ نَفْسِي فِي ٱلْهَاوِيَةِ. لَنْ تَدَعَ تَقِيَّكَ يَرَى فَسَادًا.» (المزامير 16:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ دَاوُدَ بَعْدَ مَا خَدَمَ جِيلَهُ بِمَشُورَةِ ٱللهِ، رَقَدَ وَٱنْضَمَّ إِلَى آبَائِهِ، وَرَأَى فَسَادًا.» (أعمال الرسل 13:36)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول البروتستانتي: صعود مريم يثبت القيامة العامة للأجساد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القيامة العامة يوم القيامة للجميع ببعث الله، والقرآن يقرر أن الناس يبعثون ليحاسبوا، ولا صعود فردي الآن يثبتها، والكتاب يقول إن الموتى سيقومون في يوم الرب، فالصعود الجسدي الفردي ليس دليل القيامة ولا شرطها."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنَّ ٱلسَّاعَةَ ءَاتِيَةٌۭ لَّا رَيْبَ فِيهَا وَأَنَّ ٱللَّهَ يَبْعَثُ مَن فِى ٱلْقُبُورِ",
+          "ref": "الحج: 7"
+        },
+        {
+          "t": "q",
+          "x": "يَوْمَ نَطْوِى ٱلسَّمَآءَ كَطَىِّ ٱلسِّجِلِّ لِلْكُتُبِ ۚ كَمَا بَدَأْنَآ أَوَّلَ خَلْقٍۢ نُّعِيدُهُۥ ۚ وَعْدًا عَلَيْنَآ ۚ إِنَّا كُنَّا فَٰعِلِينَ",
+          "ref": "الأنبياء: 104"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَنَا أَقُولُ لَكُمُ: ٱسْأَلُوا تُعْطَوْا، اُطْلُبُوا تَجِدُوا، اِقْرَعُوا يُفْتَحْ لَكُمْ.» (لوقا 11:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَمَا وُضِعَ لِلنَّاسِ أَنْ يَمُوتُوا مَرَّةً ثُمَّ بَعْدَ ذَلِكَ ٱلدَّيْنُونَةُ،» (عبرانيين 9:27)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول البروتستانتي: الكنيسة أعلنت الصعود فهو جزء من الإيمان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن إعلانًا بابويًا سنة 1950م لا يجعل دعوى جزءًا من وحي المسيح، والقرآن يقرر أن الدين كامل بنص الله لا بقرارات متأخرة، والكتاب ينهى عن إضافة كلام البشر إلى كلام الرب، فالصعود عقيدة مؤسسية لا إيمان رسولي."
+        },
+        {
+          "t": "q",
+          "x": "حُرِّمَتْ عَلَيْكُمُ ٱلْمَيْتَةُ وَٱلدَّمُ وَلَحْمُ ٱلْخِنزِيرِ وَمَآ أُهِلَّ لِغَيْرِ ٱللَّهِ بِهِۦ وَٱلْمُنْخَنِقَةُ وَٱلْمَوْقُوذَةُ وَٱلْمُتَرَدِّيَةُ وَٱلنَّطِيحَةُ وَمَآ أَكَلَ ٱلسَّبُعُ إِلَّا مَا ذَكَّيْتُمْ وَمَا ذُبِحَ عَلَى ٱلنُّصُبِ وَأَن تَسْتَقْسِمُوا۟ بِٱلْأَزْلَٰمِ ۚ ذَٰلِكُمْ فِسْقٌ ۗ ٱلْيَوْمَ يَئِسَ ٱلَّذِينَ كَفَرُوا۟ مِن دِينِكُمْ فَلَا تَخْشَوْهُمْ وَٱخْشَوْنِ ۚ ٱلْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِى وَرَضِيتُ لَكُمُ ٱلْإِسْلَٰمَ دِينًۭا ۚ فَمَنِ ٱضْطُرَّ فِى مَخْمَصَةٍ غَيْرَ مُتَجَانِفٍۢ لِّإِثْمٍۢ ۙ فَإِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌۭ",
+          "ref": "المائـدة: 3"
+        },
+        {
+          "t": "q",
+          "x": "أَمْ لَهُمْ شُرَكَٰٓؤُا۟ شَرَعُوا۟ لَهُم مِّنَ ٱلدِّينِ مَا لَمْ يَأْذَنۢ بِهِ ٱللَّهُ ۚ وَلَوْلَا كَلِمَةُ ٱلْفَصْلِ لَقُضِىَ بَيْنَهُمْ ۗ وَإِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌۭ",
+          "ref": "الشورى: 21"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَزِيدُوا عَلَى ٱلْكَلَامِ ٱلَّذِي أَنَا أُوصِيكُمْ بِهِ وَلَا تُنَقِّصُوا مِنْهُ، لِكَيْ تَحْفَظُوا وَصَايَا ٱلرَّبِّ إِلَهِكُمُ ٱلَّتِي أَنَا أُوصِيكُمْ بِهَا.» (تثنية 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنِّي أَشْهَدُ لِكُلِّ مَنْ يَسْمَعُ أَقْوَالَ نُبُوَّةِ هَذَا ٱلْكِتَابِ: إِنْ كَانَ أَحَدٌ يَزِيدُ عَلَى هَذَا، يَزِيدُ ٱللهُ عَلَيْهِ ٱلضَّرَبَاتِ ٱلْمَكْتُوبَةَ فِي هَذَا ٱلْكِتَابِ.» (الرؤيا 22:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول البروتستانتي: لماذا تنكرون تكريم الله لمريم بالصعود؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن تكريم مريم في القرآن باصطفائها وطهرها ورفعة مقامها عند الله بلا حاجة لدعوى صعود جسدي، والكتاب يقول إنها مباركة مؤمنة، فالله يكرم من يشاء بفضله دون اختراع أحداث لم ينص عليها وحيه."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 42"
+        },
+        {
+          "t": "q",
+          "x": "وَرَفَعْنَٰهُ مَكَانًا عَلِيًّا",
+          "ref": "مريم: 57"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَطُوبَى لِلَّتِي آمَنَتْ أَنْ يَتِمَّ مَا قِيلَ لَهَا مِنْ قِبَلِ ٱلرَّبِّ».» (لوقا 1:45)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَانَتْ وَاقِفَاتٍ عِنْدَ صَلِيبِ يَسُوعَ، أُمُّهُ، وَأُخْتُ أُمِّهِ، مَرْيَمُ زَوْجَةُ كِلُوبَا، وَمَرْيَمُ ٱلْمَجْدَلِيَّةُ.» (يوحنا 19:25)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el protestante: ¿la asunción corporal de María es doctrina católica inventada?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la Biblia no menciona la ascensión del cuerpo de María ni su tumba vacía, y la declaración de la asunción corporal fue en 1950 por decisión papal occidental; el Corán afirma la humanidad de María y que es una humana, así que la pretensión es tradición humana tardía sin texto de revelación ni testimonio de apóstoles."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
+          "ref": "Corán 3:42"
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que Dios dijo: “¡Oh Jesús, hijo de María! ¿Dijiste acaso a la gente: ‘Adoradme a mí y a mi madre como divinidades junto con Dios’?”[Jesús] respondió: “¡Gloria a Ti! ¿Cómo habría de decir algo que no tengo derecho [a decir]? ¡Si lo hubiera dicho, ciertamente, Tú lo habrías sabido! Tú conoces todo lo que hay en mí, mientras que yo no conozco lo que hay en Ti. En verdad, sólo Tú conoces todo lo que está fuera del alcance de la percepción del ser humano.",
+          "ref": "Corán 5:116"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces María dijo: He aquí la sierva del Señor; hágase á mí conforme á tu palabra. Y el ángel partió de ella.» (Lucas 1:38)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y estaban junto á la cruz de Jesús su madre, y la hermana de su madre, María mujer de Cleofas, y María Magdalena.» (Juan 19:25)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el protestante: ¿la tumba vacía de María en Jerusalén es prueba vana?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la Biblia no menciona la tumba de María ni su vacío, y los lugares de tumbas disputados no prueban una doctrina; el Corán afirma que Dios elevó a Cristo a Sí y no mencionó elevar a María con su cuerpo, así que la supuesta prueba es historia humana confusa y no revelación."
+        },
+        {
+          "t": "q",
+          "x": "sino al contrario, Dios lo exaltó hacia Sí --y Dios es en verdad poderoso, sabio.",
+          "ref": "Corán 4:158"
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que Dios dijo: \"¡Oh Jesús! Ciertamente, te haré fallecer y te exaltaré hacia Mí, y te libraré de [la presencia de] los que se empeñan en negar la verdad; y situaré a los que te siguen [muy] por encima de los que se empeñan en negar la verdad, hasta el Día de la Resurrección. Entonces, volveréis todos a Mí y Yo juzgaré entre vosotros sobre aquello en lo que discrepabais.",
+          "ref": "Corán 3:55"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y estaban junto á la cruz de Jesús su madre, y la hermana de su madre, María mujer de Cleofas, y María Magdalena.» (Juan 19:25)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Varones Israelitas, oid estas palabras: Jesús Nazareno, varón aprobado de Dios entre vosotros en maravillas y prodigios y señales, que Dios hizo por él en medio de vosotros, como también vosotros sabéis;» (Hechos 2:22)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el protestante: ¿María sin pecado y es natural que su cuerpo ascienda?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la pureza no exige ascensión del cuerpo, y los profetas puros murieron y fueron enterrados; el Corán dice que Cristo fue elevado por milagro especial y no que otro fuera elevado con su cuerpo en los textos, y la Biblia afirma que los cuerpos de los santos ven corrupción, así que no hay ligazón entre pureza y ascensión corporal."
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que Dios dijo: \"¡Oh Jesús! Ciertamente, te haré fallecer y te exaltaré hacia Mí, y te libraré de [la presencia de] los que se empeñan en negar la verdad; y situaré a los que te siguen [muy] por encima de los que se empeñan en negar la verdad, hasta el Día de la Resurrección. Entonces, volveréis todos a Mí y Yo juzgaré entre vosotros sobre aquello en lo que discrepabais.",
+          "ref": "Corán 3:55"
+        },
+        {
+          "t": "q",
+          "x": "a quien ensalzamos a una posición eminente.",
+          "ref": "Corán 19:57"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque no dejarás mi alma en el sepulcro; ni permitirás que tu santo vea corrupción.» (Salmos 16:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque á la verdad David, habiendo servido en su edad á la voluntad de Dios, durmió, y fué juntado con sus padres, y vió corrupción:» (Hechos 13:36)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el protestante: ¿la asunción de María prueba la resurrección corporal general?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la resurrección general es el día del juicio para todos por resurrección de Dios; el Corán afirma que la gente será resucitada para ser juzgada, y no hay ascensión individual ahora que la pruebe, y la Biblia dice que los muertos resucitarán en el día del Señor, así que la ascensión corporal individual no es prueba ni condición de la resurrección."
+        },
+        {
+          "t": "q",
+          "x": "Y [has de saber, Oh hombre] que la Última Hora ha de llegar, sin duda, y que Dios [en verdad] resucitará a los que están en las tumbas.",
+          "ref": "Corán 22:7"
+        },
+        {
+          "t": "q",
+          "x": "Ese Día enrollaremos los cielos como son enrollados los pergaminos escritos; [y] tal como originamos la primera creación, la repetiremos --una promesa que Nos hemos impuesto: pues, ciertamente, podemos hacer [todas las cosas].",
+          "ref": "Corán 21:104"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y yo os digo: Pedid, y se os dará; buscad, y hallaréis; llamad, y os será abierto.» (Lucas 11:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y de la manera que está establecido á los hombres que mueran una vez, y después el juicio;» (Hebreos 9:27)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el protestante: ¿la Iglesia declaró la asunción y es parte de la fe?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que una declaración papal en 1950 no hace de una pretensión parte de la revelación de Cristo; el Corán afirma que la religión está completa con el texto de Dios y no con decisiones tardías, y la Biblia prohíbe añadir palabras humanas a la palabra del Señor, así que la asunción es doctrina institucional y no fe apostólica."
+        },
+        {
+          "t": "q",
+          "x": "OS ESTÁ prohibido todo animal hallado muerto, la sangre, la carne de cerdo y aquello sobre lo que se ha invocado un nombre distinto del de Dios, y el animal muerto por asfixia, o apaleado, o de una caída, o de una cornada o devorado por una fiera, salvo si estando aún vivo lo sacrificáis [vosotros]; y [os está prohibido] todo aquello que haya sido sacrificado en altares idólatras.Y [os está prohibido] que intentéis saber por medio de la adivinación lo que el futuro os depara: esto es una abominación.Hoy quienes se empeñan en negar la verdad han perdido toda esperanza de [que abandonéis] vuestra religión: ¡no les temáis, pues, a ellos, sino temedme a Mí!Hoy he perfeccionado para vosotros vuestra ley religiosa y os he otorgado la medida completa de Mis bendiciones, y he dispuesto que el autosometimiento a Mí sea vuestra religión.Pero quien se vea empujado [a usar lo prohibido] por necesidad extrema y no con ánimo de transgredir --ciertamente, Dios es indulgente, dispensador de gracia.",
+          "ref": "Corán 5:3"
+        },
+        {
+          "t": "q",
+          "x": "¿Es que [esos que desean sólo esta vida] creen en fuerzas que supuestamente tienen parte en la divinidad de Dios, las cuales les imponen como ley moral algo que Dios no ha sancionado?Pero de no ser por el decreto [divino] del juicio final, todo habría sido en verdad decidido entre ellos [en esta vida]: realmente, un castigo doloroso aguarda a los malhechores [en la Otra Vida].",
+          "ref": "Corán 42:21"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No añadiréis á la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordeno.» (Deuteronomio 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque yo protesto á cualquiera que oye las palabras de la profecía de este libro: Si alguno añadiere á estas cosas, Dios pondrá sobre él las plagas que están escritas en este libro.» (Apocalipsis 22:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el protestante: ¿por qué negáis el honor de Dios a María con la ascensión?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que honrar a María en el Corán es con su elección, pureza y elevación de su rango ante Dios sin necesitar pretensión de ascensión corporal; la Biblia dice que es bienaventurada y creyente, así que Dios honra a quien quiere con su favor sin inventar hechos que su revelación no declaró."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
+          "ref": "Corán 3:42"
+        },
+        {
+          "t": "q",
+          "x": "a quien ensalzamos a una posición eminente.",
+          "ref": "Corán 19:57"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y bienaventurada la que creyó, porque se cumplirán las cosas que le fueron dichas de parte del Señor.» (Lucas 1:45)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y estaban junto á la cruz de Jesús su madre, y la hermana de su madre, María mujer de Cleofas, y María Magdalena.» (Juan 19:25)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن صعود مريم بجسدها إعلان بابوي سنة 1950م لا نص كتابي ولا قرآني، وأن الطهر لا يستوجب صعود الجسد، وأن القيامة العامة يوم الحساب للجميع، وأن تكريم مريم باصطفائها لا بدعوى الصعود."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que la asunción corporal de María es declaración papal de 1950 sin texto bíblico ni coránico, que la pureza no exige ascensión del cuerpo, que la resurrección general es el día del juicio para todos, y que honrar a María es por su elección y no por pretensión de ascensión."
+        }
+      ]
+    }
+  }
+}

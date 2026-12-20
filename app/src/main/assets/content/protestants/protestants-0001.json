@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "id": "protestants-0001",
+  "windowId": "protestants",
+  "number": 1,
+  "status": "published",
+  "titles": {
+    "ar": "من هم البروتستانت؟",
+    "es": "¿Quiénes son los protestantes?"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة نواجه اعتراضات البروتستانتي المشهورة عن هويته: أنه مسيحي وحده بالكتاب، وأن الإسلام يسميه غير مؤمن ظلمًا، وأن رفض الكنسية صواب، ونرد بالقرآن والكتاب معًا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate enfrentamos las objeciones conocidas del protestante sobre su identidad: que solo él es cristiano con la Biblia, que el Islam lo llama no creyente injustamente y que rechazar lo eclesiástico es correcto, y respondemos con el Corán y la Biblia juntos."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول البروتستانتي: نحن مسيحيون بالكتاب وحده فكيف تدعوننا غير مسلمين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الإسلام اسم الدين الذي جاء به المسيح وجميع الأنبياء وهو الخضوع لله وحده، فمن اتبع المسيح حقًا أسلم لله، والقرآن يقرر أن الدين عند الله الإسلام وأن من ابتغى غيره فلن يقبل، والكتاب يبين أن المسيح دعا إلى التوبة وطاعة الله الواحد."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلدِّينَ عِندَ ٱللَّهِ ٱلْإِسْلَٰمُ ۗ وَمَا ٱخْتَلَفَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ إِلَّا مِنۢ بَعْدِ مَا جَآءَهُمُ ٱلْعِلْمُ بَغْيًۢا بَيْنَهُمْ ۗ وَمَن يَكْفُرْ بِـَٔايَٰتِ ٱللَّهِ فَإِنَّ ٱللَّهَ سَرِيعُ ٱلْحِسَابِ",
+          "ref": "ال عمران: 19"
+        },
+        {
+          "t": "q",
+          "x": "وَمَن يَبْتَغِ غَيْرَ ٱلْإِسْلَٰمِ دِينًۭا فَلَن يُقْبَلَ مِنْهُ وَهُوَ فِى ٱلْءَاخِرَةِ مِنَ ٱلْخَٰسِرِينَ",
+          "ref": "ال عمران: 85"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَيَقُولُ: «قَدْ كَمَلَ ٱلزَّمَانُ وَٱقْتَرَبَ مَلَكُوتُ ٱللهِ، فَتُوبُوا وَآمِنُوا بِٱلْإِنْجِيلِ».» (مرقس 1:15)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مِنْ ذَلِكَ ٱلزَّمَانِ ٱبْتَدَأَ يَسُوعُ يَكْرِزُ وَيَقُولُ: «تُوبُوا لِأَنَّهُ قَدِ ٱقْتَرَبَ مَلَكُوتُ ٱلسَّمَاوَاتِ».» (متى 4:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول البروتستانتي: لماذا تسموننا غير مؤمنين ونحن نؤمن بالله والمسيح؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الكفر في القرآن جحود التوحيد والإشراك به، ومن قال إن الله ثالث ثلاثة فقد كفر كما نص القرآن، فالإيمان بثلاثة أقانيم ليس توحيدًا، والكتاب نفسه يعلن الرب إلهنا رب واحد وأنه لا إله غيره."
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا ٱلرَّبُّ وَلَيْسَ آخَرُ. لَا إِلَهَ سِوَايَ. نَطَّقْتُكَ وَأَنْتَ لَمْ تَعْرِفْنِي.» (إشعياء 45:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول البروتستانتي: نحن أتباع الكتاب وحده فكنيستنا هي الحق؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الادعاء بالكتاب وحده لا يكفي ما دام صاحبه على الثالوث وألوهية المسيح والصلب والفداء، والقرآن يقرر أحدية الله ونفي الصلب، والكتاب نفسه يعلن وحدانية الرب وأن الآب أعظم من الابن، فالحق باتباع نص التوحيد لا بانتماء طائفة اسمها إنجيلية."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «سَمِعْتُمْ أَنِّي قُلْتُ لَكُمْ: أَنَا أَذْهَبُ ثُمَّ آتِي إِلَيْكُمْ. لَوْ كُنْتُمْ تُحِبُّونَنِي لَكُنْتُمْ تَفْرَحُونَ لِأَنِّي قُلْتُ أَمْضِي إِلَى ٱلْآبِ، لِأَنَّ أَبِي أَعْظَمُ مِنِّي.» (يوحنا 14:28)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول البروتستانتي: لماذا تقولون إن كتابنا محرف ونحن نحفظه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يؤمن بأصل التوراة والإنجيل ويشهد لهما، لكنه يقرر أن بعض أهل الكتاب كتموا الحق وغيروا بعض ما كتبوا بتحريف اللفظ والنسخ والتبديل، والكتاب نفسه يذم من كتب الكذب ويغير كلام الله، فالرد بالدليل لا بالاتهام."
+        },
+        {
+          "t": "q",
+          "x": "نَزَّلَ عَلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ وَأَنزَلَ ٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ",
+          "ref": "ال عمران: 3"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "فَوَيْلٌۭ لِّلَّذِينَ يَكْتُبُونَ ٱلْكِتَٰبَ بِأَيْدِيهِمْ ثُمَّ يَقُولُونَ هَٰذَا مِنْ عِندِ ٱللَّهِ لِيَشْتَرُوا۟ بِهِۦ ثَمَنًۭا قَلِيلًۭا ۖ فَوَيْلٌۭ لَّهُم مِّمَّا كَتَبَتْ أَيْدِيهِمْ وَوَيْلٌۭ لَّهُم مِّمَّا يَكْسِبُونَ",
+          "ref": "البقرة: 79"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كَيْفَ تَقُولُونَ: نَحْنُ حُكَمَاءُ وَشَرِيعَةُ ٱلرَّبِّ مَعَنَا؟ حَقًّا إِنَّهُ إِلَى ٱلْكَذِبِ حَوَّلَهَا قَلَمُ ٱلْكَتَبَةِ ٱلْكَاذِبُ.» (إرميا 8:8)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كُلُّ ٱلْكِتَابِ هُوَ مُوحًى بِهِ مِنَ ٱللهِ، وَنَافِعٌ لِلتَّعْلِيمِ وَٱلتَّوْبِيخِ، لِلتَّقْوِيمِ وَٱلتَّأْدِيبِ ٱلَّذِي فِي ٱلْبِرِّ،» (2 تيموثاوس 3:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول البروتستانتي: لماذا لا تعترفون بنبوة المسيح كما نؤمن بها؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأننا نؤمن بالمسيح نبيًا وعبدًا ورسولًا وكلمة من الله ونعظم مولده المعجز ورفعه، وننكر فقط ألوهيته وبنوته لله، والقرآن يبين أنه رسول إلى بني إسرائيل وأن الله اصطفاه، والكتاب يشهد أن الله أيده بالمعجزات البينات."
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ يُبَشِّرُكِ بِكَلِمَةٍۢ مِّنْهُ ٱسْمُهُ ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ وَجِيهًۭا فِى ٱلدُّنْيَا وَٱلْءَاخِرَةِ وَمِنَ ٱلْمُقَرَّبِينَ",
+          "ref": "ال عمران: 45"
+        },
+        {
+          "t": "q",
+          "x": "مَا قُلْتُ لَهُمْ إِلَّا مَآ أَمَرْتَنِى بِهِۦٓ أَنِ ٱعْبُدُوا۟ ٱللَّهَ رَبِّى وَرَبَّكُمْ ۚ وَكُنتُ عَلَيْهِمْ شَهِيدًۭا مَّا دُمْتُ فِيهِمْ ۖ فَلَمَّا تَوَفَّيْتَنِى كُنتَ أَنتَ ٱلرَّقِيبَ عَلَيْهِمْ ۚ وَأَنتَ عَلَىٰ كُلِّ شَىْءٍۢ شَهِيدٌ",
+          "ref": "المائـدة: 117"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««أَيُّهَا ٱلرِّجَالُ ٱلْإِسْرَائِيلِيُّونَ ٱسْمَعُوا هَذِهِ ٱلْأَقْوَالَ: يَسُوعُ ٱلنَّاصِرِيُّ رَجُلٌ قَدْ تَبَرْهَنَ لَكُمْ مِنْ قِبَلِ ٱللهِ بِقُوَّاتٍ وَعَجَائِبَ وَآيَاتٍ صَنَعَهَا ٱللهُ بِيَدِهِ فِي وَسْطِكُمْ، كَمَا أَنْتُمْ أَيْضًا تَعْلَمُونَ.» (أعمال الرسل 2:22)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «يَسُوعُ ٱلَّذِي مِنَ ٱلنَّاصِرَةِ كَيْفَ مَسَحَهُ ٱللهُ بِٱلرُّوحِ ٱلْقُدُسِ وَٱلْقُوَّةِ، ٱلَّذِي جَالَ يَصْنَعُ خَيْرًا وَيَشْفِي جَمِيعَ ٱلْمُتَسَلِّطِ عَلَيْهِمْ إِبْلِيسُ، لِأَنَّ ٱللهَ كَانَ مَعَهُ.» (أعمال الرسل 10:38)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول البروتستانتي: لماذا أمرتم بقتالنا إن لم نسلم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن ينهى عن الإكراه في الدين ويأمر بالبر والعدل مع من لم يقاتلنا، والقتال المشروع لدفع العدوان لا لفرض الإيمان، والكتاب يبين أن المسيح نهى عن السيف في نشر رسالته، فالرد على الاعتراض بنص القرآن نفسه."
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «رُدَّ سَيْفَكَ إِلَى مَكَانِهِ. لِأَنَّ كُلَّ ٱلَّذِينَ يَأْخُذُونَ ٱلسَّيْفَ بِٱلسَّيْفِ يَهْلِكُونَ!» (متى 26:52)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَجَابَ يَسُوعُ: «مَمْلَكَتِي لَيْسَتْ مِنْ هَذَا ٱلْعَالَمِ. لَوْ كَانَتْ مَمْلَكَتِي مِنْ هَذَا ٱلْعَالَمِ، لَكَانَ خُدَّامِي يُجَاهِدُونَ لِكَيْ لَا أُسَلَّمَ إِلَى ٱلْيَهُودِ. وَلَكِنِ ٱلْآنَ لَيْسَتْ مَمْلَكَتِي مِنْ هُنَا».» (يوحنا 18:36)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el protestante: somos cristianos solo con la Biblia, ¿cómo nos llamáis no musulmanes?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Islam es el nombre de la religión con que vino Cristo y todos los profetas, someterse solo a Dios; quien sigue de verdad a Cristo se somete a Dios, el Corán afirma que la religión ante Dios es el Islam y quien busque otra no será aceptado, y la Biblia dice que Cristo llamó al arrepentimiento y a obedecer al Dios uno."
+        },
+        {
+          "t": "q",
+          "x": "Ciertamente, la única religión [verdadera] ante Dios es la autosumisión [del hombre] a Él; y aquellos a quienes fue dada la revelación con anterioridad sólo discreparon [sobre este punto], después de haberles llegado el conocimiento [acerca de ello], por envidias mutuas. En cuanto a aquel que niega la verdad de los mensajes divinos --¡ciertamente, Dios es rápido en ajustar cuentas!",
+          "ref": "Corán 3:19"
+        },
+        {
+          "t": "q",
+          "x": "Pues quien busque una religión que no sea la sumisión a Dios, no le será aceptada y en la Otra Vida será de los perdedores.",
+          "ref": "Corán 3:85"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y diciendo: El tiempo es cumplido, y el reino de Dios está cerca: arrepentíos, y creed al evangelio.» (Marcos 1:15)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Desde entonces comenzó Jesús á predicar, y á decir: Arrepentíos, que el reino de los cielos se ha acercado.» (Mateo 4:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el protestante: ¿por qué nos llamáis no creyentes si creemos en Dios y en Cristo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la incredulidad en el Corán es negar el monoteísmo y asociar a Dios; quien dice que Dios es el tercero de tres ha incurrido en incredulidad, como declara el Corán, pues creer en tres hipóstasis no es monoteísmo, y la Biblia misma proclama que el Señor nuestro Dios es uno y no hay otro Dios."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Yo Jehová, y ninguno más hay: no hay Dios fuera de mí. Yo te ceñiré, aunque tú no me conociste;» (Isaías 45:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el protestante: somos seguidores solo de la Biblia, ¿nuestra Iglesia es la verdad?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que pretender solo la Biblia no basta mientras su defensor mantenga Trinidad, divinidad de Cristo, crucifixión y redención; el Corán afirma la unicidad de Dios y niega la crucifixión, y la Biblia misma proclama la unicidad del Señor y que el Padre es mayor que el Hijo, así que la verdad es seguir el texto del monoteísmo y no pertenecer a una confesión llamada evangélica."
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Habéis oído cómo yo os he dicho: Voy, y vengo á vosotros. Si me amaseis, ciertamente os gozaríais, porque he dicho que voy al Padre: porque el Padre mayor es que yo.» (Juan 14:28)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el protestante: ¿por qué decís que nuestro libro está alterado si lo guardamos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán cree en el origen de la Torá y el Evangelio y da testimonio de ellos, pero afirma que parte de la gente del Libro ocultó la verdad y cambió parte de lo escrito por alteración de la palabra, copia y sustitución; la Biblia misma censura a quien escribe mentira y cambia la palabra de Dios, así que responder es con prueba y no con acusación."
+        },
+        {
+          "t": "q",
+          "x": "Él ha hecho descender sobre ti gradualmente esta escritura divina, que expone la verdad en confirmación de lo que aún queda [de anteriores revelaciones]: porque es Él quien hizo descender la Tora y el Evangelio",
+          "ref": "Corán 3:3"
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "¡Ay de aquellos que escriben con sus manos [algo que alegan ser] la escritura divina, y luego dicen: “Esto viene de Dios, ”para obtener con ello un provecho insignificante!; ¡Ay de ellos por lo que han escrito sus manos! ¡Ay de ellos por lo que se han ganado!",
+          "ref": "Corán 2:79"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Cómo decís: Nosotros somos sabios, y la ley de Jehová es con nosotros? Ciertamente, he aquí que en vano se cortó la pluma, por demás fueron los escribas.» (Jeremías 8:8)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,» (2 Timoteo 3:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el protestante: ¿por qué no reconocéis la profecía de Cristo como creemos nosotros?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que creemos en Cristo profeta, siervo, enviado y palabra de Dios, honramos su nacimiento milagroso y su elevación, y solo negamos su divinidad y filiación para Dios; el Corán dice que es enviado a los hijos de Israel y que Dios lo escogió, y la Biblia atestigua que Dios lo apoyó con milagros claros."
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que los ángeles dijeron: \"¡Oh María! En verdad, Dios te anuncia la buena nueva, mediante una palabra procedente de Él, [de un hijo] que será conocido como el Ungido Jesús, hijo de María; de gran eminencia en este mundo y en la Otra Vida, y [será] de los allegados a Dios.",
+          "ref": "Corán 3:45"
+        },
+        {
+          "t": "q",
+          "x": "No les dije sino lo que Tú me ordenaste [que dijera]: ‘¡Adorad a Dios, [que es] mi Señor y también vuestro Señor!’ Y fui testigo de sus acciones mientras permanecí entre ellos; pero desde que Tú me hiciste fallecer, sólo Tú has sido su supervisor: pues Tú eres testigo de todas las cosas.",
+          "ref": "Corán 5:117"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Varones Israelitas, oid estas palabras: Jesús Nazareno, varón aprobado de Dios entre vosotros en maravillas y prodigios y señales, que Dios hizo por él en medio de vosotros, como también vosotros sabéis;» (Hechos 2:22)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Cuanto á Jesús de Nazaret; cómo le ungió Dios de Espíritu Santo y de potencia; el cual anduvo haciendo bienes, y sanando á todos los oprimidos del diablo; porque Dios era con él.» (Hechos 10:38)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el protestante: ¿por qué mandáis combatirnos si no nos hacemos musulmanes?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán prohíbe coacción en religión y manda bondad y justicia a quien no nos combate; el combate lícito es para repeler la agresión, no para imponer la fe, y la Biblia muestra que Cristo prohibió la espada para difundir su mensaje, así que la respuesta a la objeción está en el propio texto coránico."
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vuelve tu espada á su lugar; porque todos los que tomaren espada, á espada perecerán.» (Mateo 26:52)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Respondió Jesús: Mi reino no es de este mundo: si de este mundo fuera mi reino, mis servidores pelearían para que yo no fuera entregado á los Judíos: ahora, pues, mi reino no es de aquí.» (Juan 18:36)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود على اعتراضات الهوية تثبت أن الإسلام دين الأنبياء جميعًا، وأن الكفر هو الشرك وجحود التوحيد بالثالوث، وأن المسيح عبد الله ورسوله، وأن أصل الكتب من الله مع وقوع التحريف في النقل، وأن الدين لا يفرض بالسيف."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas a las objeciones de identidad prueban que el Islam es la religión de todos los profetas, que la incredulidad es asociación y negación del monoteísmo con la Trinidad, que Cristo es siervo y enviado de Dios, que el origen de los libros es de Dios con alteración en la transmisión y que la fe no se impone con la espada."
+        }
+      ]
+    }
+  }
+}

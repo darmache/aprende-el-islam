@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "protestants-0089",
+  "windowId": "protestants",
+  "number": 89,
+  "status": "published",
+  "titles": {
+    "ar": "رسالة الإسلام إلى البروتستانت",
+    "es": "El mensaje del Islam para los protestantes"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هنا نواجه رسالة الإسلام عند البروتستانتي: أنه دين قسوة وفرض، وأنه لا شيء جديد فيه، ونرد بأن رسالته توحيد خالص ورحمة للعالمين وتصحيح لعقائد أضيفت إلى المسيح وأمه، ودعوة للعودة إلى دين الأنبياء الواحد."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aquí enfrentamos el mensaje del Islam entre los protestantes: que es religión de dureza e imposición y que no hay nada nuevo en él, y respondemos que su mensaje es monoteísmo puro y misericordia para los mundos y corrección de creencias añadidas a Cristo y a su madre, y llamada a volver a la religión única de los profetas."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول البروتستانتي: ما الجديد في رسالة الإسلام إلينا جميعًا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الجدة في تصحيح عقائد أضيفت بعد المسيح: نفي الثالوث والصلب والخطيئة الموروثة، وإثبات توحيد الله ومسؤولية كل نفس وبعثها وحسابها، والقرآن يقرر أنه جاء مصدقًا للكتاب ومهيمنًا عليه، فالرسالة تصحيح للتحريف لا دين منافس جديد."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا ٱلرَّبُّ وَلَيْسَ آخَرُ. لَا إِلَهَ سِوَايَ. نَطَّقْتُكَ وَأَنْتَ لَمْ تَعْرِفْنِي.» (إشعياء 45:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول البروتستانتي: رسالة الإسلام قسوة ضد مسيحيتنا الهادئة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن وصف نبيه رحمة للعالمين وأمر بالبر والقسط مع غير المقاتلين، والرسالة دعوة بالحكمة بلا إكراه، والكتاب يأمر بمحبة القريب ورد الشر بالخير، فالصلابة في تصحيح العقيدة لا في معاملة الناس."
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ أَرْسَلْنَٰكَ إِلَّا رَحْمَةًۭ لِّلْعَٰلَمِينَ",
+          "ref": "الأنبياء: 107"
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَٱلثَّانِيَةُ مِثْلُهَا: تُحِبُّ قَرِيبَكَ كَنَفْسِكَ.» (متى 22:39)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا يَغْلِبَنَّكَ ٱلشَّرُّ بَلِ ٱغْلِبِ ٱلشَّرَّ بِٱلْخَيْرِ.» (رومية 12:21)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول البروتستانتي: رسالتكم للمسيحيين اتهام بالتحريف والكفر؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن اتهم الكتبة بالتبديل الجزئي ووصف القول بثالث ثلاثة كفرًا بنصه، وهذا حكم نصي على العقيدة لا إهانة للأشخاص، والكتاب نفسه يذكر تبديل الكتبة وينهى عن إضافة كلام البشر، فالتصحيح بالدليل لا بالخصومة."
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "q",
+          "x": "فَوَيْلٌۭ لِّلَّذِينَ يَكْتُبُونَ ٱلْكِتَٰبَ بِأَيْدِيهِمْ ثُمَّ يَقُولُونَ هَٰذَا مِنْ عِندِ ٱللَّهِ لِيَشْتَرُوا۟ بِهِۦ ثَمَنًۭا قَلِيلًۭا ۖ فَوَيْلٌۭ لَّهُم مِّمَّا كَتَبَتْ أَيْدِيهِمْ وَوَيْلٌۭ لَّهُم مِّمَّا يَكْسِبُونَ",
+          "ref": "البقرة: 79"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كَيْفَ تَقُولُونَ: نَحْنُ حُكَمَاءُ وَشَرِيعَةُ ٱلرَّبِّ مَعَنَا؟ حَقًّا إِنَّهُ إِلَى ٱلْكَذِبِ حَوَّلَهَا قَلَمُ ٱلْكَتَبَةِ ٱلْكَاذِبُ.» (إرميا 8:8)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كُلُّ ٱلْكِتَابِ هُوَ مُوحًى بِهِ مِنَ ٱللهِ، وَنَافِعٌ لِلتَّعْلِيمِ وَٱلتَّوْبِيخِ، لِلتَّقْوِيمِ وَٱلتَّأْدِيبِ ٱلَّذِي فِي ٱلْبِرِّ،» (2 تيموثاوس 3:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول البروتستانتي: ادعاء رحمة الإسلام للعالمين مبالغة خطابية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن سمى محمدًا رحمة للعالمين وأرسله للخير العام بالتوبة والعدل والإحسان، ولم يحصر النفع في أمة واحدة، والكتاب يقول إن الله يحب الجميع ويرسل شمسه على الأبرار والأشرار، فالرحمة وصف قرآني موثق لا شعار."
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ أَرْسَلْنَٰكَ إِلَّا رَحْمَةًۭ لِّلْعَٰلَمِينَ",
+          "ref": "الأنبياء: 107"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول البروتستانتي: كلمة سواء عندكم تعني ذوبان هويتنا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الكلمة السواء هي توحيد الله وحده وترك الشرك، وهي عودة بهويتكم الدينية إلى أصل إبراهيم وموسى وعيسى الموحدين، وليست ذوبانًا في عقيدة بشرية، والكتاب يعلن وحدانية الرب، فالهوية الحقة بالتوحيد لا بالثالوث المضاف."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ يَٰٓأَهْلَ ٱلْكِتَٰبِ تَعَالَوْا۟ إِلَىٰ كَلِمَةٍۢ سَوَآءٍۭ بَيْنَنَا وَبَيْنَكُمْ أَلَّا نَعْبُدَ إِلَّا ٱللَّهَ وَلَا نُشْرِكَ بِهِۦ شَيْـًۭٔا وَلَا يَتَّخِذَ بَعْضُنَا بَعْضًا أَرْبَابًۭا مِّن دُونِ ٱللَّهِ ۚ فَإِن تَوَلَّوْا۟ فَقُولُوا۟ ٱشْهَدُوا۟ بِأَنَّا مُسْلِمُونَ",
+          "ref": "ال عمران: 64"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا ٱلرَّبُّ وَلَيْسَ آخَرُ. لَا إِلَهَ سِوَايَ. نَطَّقْتُكَ وَأَنْتَ لَمْ تَعْرِفْنِي.» (إشعياء 45:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول البروتستانتي: لو قبلنا رسالتكم ماذا نخسر من إيماننا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأنكم لا تخسرون المسيح النبي الرسول ولا مريم الصديقة ولا الكتاب الأصلي، وتتركون فقط ألوهية مدعاة وصلبيًا منفيًا وخطيئة موروثة باطلة، والقرآن يثبت المسيح عبدًا ورسولًا وكلمة الله، فالخسارة لأوهام مضافة لا لأصل الإيمان."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ يُبَشِّرُكِ بِكَلِمَةٍۢ مِّنْهُ ٱسْمُهُ ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ وَجِيهًۭا فِى ٱلدُّنْيَا وَٱلْءَاخِرَةِ وَمِنَ ٱلْمُقَرَّبِينَ",
+          "ref": "ال عمران: 45"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَٱلْكَلِمَةُ صَارَ جَسَدًا وَحَلَّ بَيْنَنَا، وَرَأَيْنَا مَجْدَهُ، مَجْدًا كَمَا لِوَحِيدٍ مِنَ ٱلْآبِ، مَمْلُوءًا نِعْمَةً وَحَقًّا.» (يوحنا 1:14)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «يَسُوعُ ٱلَّذِي مِنَ ٱلنَّاصِرَةِ كَيْفَ مَسَحَهُ ٱللهُ بِٱلرُّوحِ ٱلْقُدُسِ وَٱلْقُوَّةِ، ٱلَّذِي جَالَ يَصْنَعُ خَيْرًا وَيَشْفِي جَمِيعَ ٱلْمُتَسَلِّطِ عَلَيْهِمْ إِبْلِيسُ، لِأَنَّ ٱللهَ كَانَ مَعَهُ.» (أعمال الرسل 10:38)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el protestante: ¿qué hay de nuevo en el mensaje del Islam para todos nosotros?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que lo nuevo es corregir creencias añadidas tras Cristo: negar Trinidad, crucifixión y pecado heredado, y afirmar unicidad de Dios, responsabilidad de cada alma, su resurrección y juicio; el Corán afirma que vino confirmador del Libro y dominante sobre él, así que el mensaje es corrección de alteración y no religión rival nueva."
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Yo Jehová, y ninguno más hay: no hay Dios fuera de mí. Yo te ceñiré, aunque tú no me conociste;» (Isaías 45:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el protestante: ¿el mensaje del Islam es dureza contra nuestro cristianismo tranquilo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán describió a su Profeta misericordia para los mundos y mandó bondad y justicia con quienes no combaten, y el mensaje es llamada con sabiduría sin coacción; la Biblia manda amar al prójimo y devolver el mal con bien, así que la firmeza es corrigiendo creencia y no tratando a la gente."
+        },
+        {
+          "t": "q",
+          "x": "Y [así, Oh Profeta,] te hemos enviado sólo como [prueba de Nuestra] misericordia para todos los mundos.",
+          "ref": "Corán 21:107"
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y el segundo es semejante á éste: Amarás á tu prójimo como á ti mismo.» (Mateo 22:39)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No seas vencido de lo malo; mas vence con el bien el mal.» (Romanos 12:21)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el protestante: ¿vuestro mensaje a los cristianos es acusación de alteración e incredulidad?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán acusó a los escribas de cambio parcial y describió decir el tercero de tres como incredulidad en su texto, y es juicio textual sobre creencia y no ofensa a personas; la Biblia misma menciona el cambio de escribas y prohíbe añadir palabras humanas, así que corregir es con prueba y no con enemistad."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "q",
+          "x": "¡Ay de aquellos que escriben con sus manos [algo que alegan ser] la escritura divina, y luego dicen: “Esto viene de Dios, ”para obtener con ello un provecho insignificante!; ¡Ay de ellos por lo que han escrito sus manos! ¡Ay de ellos por lo que se han ganado!",
+          "ref": "Corán 2:79"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Cómo decís: Nosotros somos sabios, y la ley de Jehová es con nosotros? Ciertamente, he aquí que en vano se cortó la pluma, por demás fueron los escribas.» (Jeremías 8:8)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,» (2 Timoteo 3:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el protestante: ¿pretender que el Islam es misericordia para los mundos es exageración retórica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán llamó a Mahoma misericordia para los mundos y lo envió con bien general de arrepentimiento, justicia y benevolencia, y no limitó el beneficio a una sola nación; la Biblia dice que Dios ama a todos y hace salir su sol sobre justos e injustos, así que misericordia es descripción coránica documentada y no consigna."
+        },
+        {
+          "t": "q",
+          "x": "Y [así, Oh Profeta,] te hemos enviado sólo como [prueba de Nuestra] misericordia para todos los mundos.",
+          "ref": "Corán 21:107"
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el protestante: ¿la palabra común entre vosotros significa disolver nuestra identidad?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la palabra común es unificar solo a Dios y dejar asociación, y es volver con vuestra identidad religiosa al origen de Abraham, Moisés y Jesús monoteístas, y no disolverse en creencia humana; la Biblia proclama la unicidad del Señor, así que la identidad verdadera es por monoteísmo y no por Trinidad añadida."
+        },
+        {
+          "t": "q",
+          "x": "Di: \"¡Oh seguidores de una revelación anterior! Convenid con nosotros un principio aceptable a ambas partes: que no adoraremos sino a Dios y no atribuiremos divinidad a nada junto con Dios y no tomaremos por señores a seres humanos en vez de Dios.\"Y si se apartan, entonces decid: \"Sed testigos de que, ciertamente, nosotros nos sometemos a Él.\"",
+          "ref": "Corán 3:64"
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Yo Jehová, y ninguno más hay: no hay Dios fuera de mí. Yo te ceñiré, aunque tú no me conociste;» (Isaías 45:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el protestante: ¿si aceptáramos vuestro mensaje qué perderíamos de nuestra fe?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que no perdéis a Cristo profeta y enviado, ni a María veraz, ni al Libro original, y solo dejáis divinidad pretendida, crucifixión negada y pecado heredado vano; el Corán afirma a Cristo siervo, enviado y palabra de Dios, así que perder es ilusiones añadidas y no fundamento de fe."
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que los ángeles dijeron: \"¡Oh María! En verdad, Dios te anuncia la buena nueva, mediante una palabra procedente de Él, [de un hijo] que será conocido como el Ungido Jesús, hijo de María; de gran eminencia en este mundo y en la Otra Vida, y [será] de los allegados a Dios.",
+          "ref": "Corán 3:45"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.» (Juan 1:14)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Cuanto á Jesús de Nazaret; cómo le ungió Dios de Espíritu Santo y de potencia; el cual anduvo haciendo bienes, y sanando á todos los oprimidos del diablo; porque Dios era con él.» (Hechos 10:38)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن رسالة الإسلام تصحيح توحيدي لما أضيف إلى المسيح وأمه، ودعوة رحمة وعدل بلا إكراه، وأن اتهام التحريف والقول بثلاثة حكم نصي على العقيدة، وأن قبولها لا يفقد المسيح والكتاب بل يزيل أوهامًا مضافة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que el mensaje del Islam es corrección monoteísta de lo añadido a Cristo y a su madre, y llamada de misericordia y justicia sin coacción, que acusar alteración y decir tres es juicio textual sobre la creencia, y que aceptarlo no pierde a Cristo ni al Libro, sino que quita ilusiones añadidas."
+        }
+      ]
+    }
+  }
+}

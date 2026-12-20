@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "protestants-0035",
+  "windowId": "protestants",
+  "number": 35,
+  "status": "published",
+  "titles": {
+    "ar": "مارتن لوثر والإصلاح",
+    "es": "Martín Lutero y la Reforma"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هنا نواجه تقديس لوثر عند البروتستانتي: أنه مصلح ملهم، وأن تعاليمه وحي، ونرد بأنه بشر مجتهد احتج على فساد روما، لكنه بقي على الثالوث والصلب والتبرير المجرد، والقرآن لا يثبت عصمة مصلح بشر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aquí enfrentamos la santificación de Lutero entre los protestantes: que es reformador inspirado y sus enseñanzas son revelación, y respondemos que fue un ser humano diligente que protestó contra la corrupción de Roma, pero permaneció en Trinidad, crucifixión y justificación abstracta, y que el Corán no prueba protección de reformador humano."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول البروتستانتي: أليست أطروحات لوثر الخمس والتسعون إلهامًا إصلاحيًا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الأطروحات مناظرة أكاديمية بشرية علقها لوثر سنة 1517م احتجاجًا على بيع الغفران، لا كتابًا منزلًا، والقرآن ذم أكل أموال الناس بالباطل باسم الدين، والكتاب نهى عن تقديم أقوال الناس كأنها وحي الرب، فالاحتجاج الصحيح لا يجعل صاحبه ملهمًا."
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَأْكُلُوٓا۟ أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ وَتُدْلُوا۟ بِهَآ إِلَى ٱلْحُكَّامِ لِتَأْكُلُوا۟ فَرِيقًۭا مِّنْ أَمْوَٰلِ ٱلنَّاسِ بِٱلْإِثْمِ وَأَنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 188"
+        },
+        {
+          "t": "q",
+          "x": "ٱتَّخَذُوٓا۟ أَحْبَارَهُمْ وَرُهْبَٰنَهُمْ أَرْبَابًۭا مِّن دُونِ ٱللَّهِ وَٱلْمَسِيحَ ٱبْنَ مَرْيَمَ وَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوٓا۟ إِلَٰهًۭا وَٰحِدًۭا ۖ لَّآ إِلَٰهَ إِلَّا هُوَ ۚ سُبْحَٰنَهُۥ عَمَّا يُشْرِكُونَ",
+          "ref": "التوبة: 31"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّكُمْ تَرَكْتُمْ وَصِيَّةَ ٱللهِ وَتَتَمَسَّكُونَ بِتَقْلِيدِ ٱلنَّاسِ: غَسْلَ ٱلْأَبَارِيقِ وَٱلْكُؤُوسِ، وَأُمُورًا أُخَرَ كَثِيرَةً مِثْلَ هَذِهِ تَفْعَلُونَ».» (مرقس 7:8)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَبَاطِلًا يَعْبُدُونَنِي وَهُمْ يُعَلِّمُونَ تَعَالِيمَ هِيَ وَصَايَا ٱلنَّاسِ».» (متى 15:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول البروتستانتي: تعاليم لوثر عن التبرير بالإيمان وحده حق؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يقرن الإيمان دائمًا بالعمل الصالح، والكتاب نفسه يقول إن الإيمان بلا أعمال ميت، فالتبرير المجرد بلا عمل دعوى لاهوتي بشرية تخالف نصي الوحيين، والخلاص بالتوبة والإيمان والعمل وفضل الله."
+        },
+        {
+          "t": "q",
+          "x": "۞ قَالَتِ ٱلْأَعْرَابُ ءَامَنَّا ۖ قُل لَّمْ تُؤْمِنُوا۟ وَلَٰكِن قُولُوٓا۟ أَسْلَمْنَا وَلَمَّا يَدْخُلِ ٱلْإِيمَٰنُ فِى قُلُوبِكُمْ ۖ وَإِن تُطِيعُوا۟ ٱللَّهَ وَرَسُولَهُۥ لَا يَلِتْكُم مِّنْ أَعْمَٰلِكُمْ شَيْـًٔا ۚ إِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌ",
+          "ref": "الحجرات: 14"
+        },
+        {
+          "t": "q",
+          "x": "وَبَشِّرِ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ أَنَّ لَهُمْ جَنَّٰتٍۢ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ ۖ كُلَّمَا رُزِقُوا۟ مِنْهَا مِن ثَمَرَةٍۢ رِّزْقًۭا ۙ قَالُوا۟ هَٰذَا ٱلَّذِى رُزِقْنَا مِن قَبْلُ ۖ وَأُتُوا۟ بِهِۦ مُتَشَٰبِهًۭا ۖ وَلَهُمْ فِيهَآ أَزْوَٰجٌۭ مُّطَهَّرَةٌۭ ۖ وَهُمْ فِيهَا خَٰلِدُونَ",
+          "ref": "البقرة: 25"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَكَذَا ٱلْإِيمَانُ أَيْضًا، إِنْ لَمْ يَكُنْ لَهُ أَعْمَالٌ، مَيِّتٌ فِي ذَاتِهِ.» (يعقوب 2:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««لَيْسَ كُلُّ مَنْ يَقُولُ لِي: يَارَبُّ، يَارَبُّ! يَدْخُلُ مَلَكُوتَ ٱلسَّمَاوَاتِ. بَلِ ٱلَّذِي يَفْعَلُ إِرَادَةَ أَبِي ٱلَّذِي فِي ٱلسَّمَاوَاتِ.» (متى 7:21)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول البروتستانتي: لوثر قال إن الناموس لعنة حرره المسيح؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يقرر أن التوراة هدى ونور وأن من حكم بغير ما أنزل الله فأولئك هم الظالمون، ولم يجعل التحرر من الناموس إلغاء للوصايا الأخلاقية، والكتاب نفسه يقول إن المسيح لم يأت لينقض بل ليكمل، فتعاليم لوثر عن اللعنة تفسيره لا تعليم المسيح."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّآ أَنزَلْنَا ٱلتَّوْرَىٰةَ فِيهَا هُدًۭى وَنُورٌۭ ۚ يَحْكُمُ بِهَا ٱلنَّبِيُّونَ ٱلَّذِينَ أَسْلَمُوا۟ لِلَّذِينَ هَادُوا۟ وَٱلرَّبَّٰنِيُّونَ وَٱلْأَحْبَارُ بِمَا ٱسْتُحْفِظُوا۟ مِن كِتَٰبِ ٱللَّهِ وَكَانُوا۟ عَلَيْهِ شُهَدَآءَ ۚ فَلَا تَخْشَوُا۟ ٱلنَّاسَ وَٱخْشَوْنِ وَلَا تَشْتَرُوا۟ بِـَٔايَٰتِى ثَمَنًۭا قَلِيلًۭا ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَٰٓئِكَ هُمُ ٱلْكَٰفِرُونَ",
+          "ref": "المائـدة: 44"
+        },
+        {
+          "t": "q",
+          "x": "وَلْيَحْكُمْ أَهْلُ ٱلْإِنجِيلِ بِمَآ أَنزَلَ ٱللَّهُ فِيهِ ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَٰٓئِكَ هُمُ ٱلْفَٰسِقُونَ",
+          "ref": "المائـدة: 47"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««لَا تَظُنُّوا أَنِّي جِئْتُ لِأَنْقُضَ ٱلنَّامُوسَ أَوِ ٱلْأَنْبِيَاءَ. مَا جِئْتُ لِأَنْقُضَ بَلْ لِأُكَمِّلَ.» (متى 5:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلْمَسِيحُ ٱفْتَدَانَا مِنْ لَعْنَةِ ٱلنَّامُوسِ، إِذْ صَارَ لَعْنَةً لِأَجْلِنَا، لِأَنَّهُ مَكْتُوبٌ: «مَلْعُونٌ كُلُّ مَنْ عُلِّقَ عَلَى خَشَبَةٍ».» (غلاطية 3:13)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول البروتستانتي: لوثر أسس المسيحية النقية فهو قديسها؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسيحية الأولى آمنت بالتوحيد الخالص، ولوثر بقي على الثالوث وألوهية المسيح والصلب والفداء، والقرآن يقرر أحدية الله ونفي الصلب، والكتاب يعلن وحدانية الرب، فالتأسيس الإصلاحي لا يثبت نقاء عقدي كاملًا."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «سَمِعْتُمْ أَنِّي قُلْتُ لَكُمْ: أَنَا أَذْهَبُ ثُمَّ آتِي إِلَيْكُمْ. لَوْ كُنْتُمْ تُحِبُّونَنِي لَكُنْتُمْ تَفْرَحُونَ لِأَنِّي قُلْتُ أَمْضِي إِلَى ٱلْآبِ، لِأَنَّ أَبِي أَعْظَمُ مِنِّي.» (يوحنا 14:28)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول البروتستانتي: لماذا ترفضون تعاليم لوثر وهي في كتابكم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسلم يأخذ من الكتاب ما وافق التوحيد وترك ما خالف القرآن من تعاليم لوثر عن التبرير والناموس، والقرآن جعل نفسه مهيمنًا على الكتاب، والكتاب نفسه يقرر أن الإيمان بلا أعمال ميت، فالرفض انتقائي بالميزان القرآني لا رفضًا مطلقًا للنصوص."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "۞ قَالَتِ ٱلْأَعْرَابُ ءَامَنَّا ۖ قُل لَّمْ تُؤْمِنُوا۟ وَلَٰكِن قُولُوٓا۟ أَسْلَمْنَا وَلَمَّا يَدْخُلِ ٱلْإِيمَٰنُ فِى قُلُوبِكُمْ ۖ وَإِن تُطِيعُوا۟ ٱللَّهَ وَرَسُولَهُۥ لَا يَلِتْكُم مِّنْ أَعْمَٰلِكُمْ شَيْـًٔا ۚ إِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌ",
+          "ref": "الحجرات: 14"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَكَذَا ٱلْإِيمَانُ أَيْضًا، إِنْ لَمْ يَكُنْ لَهُ أَعْمَالٌ، مَيِّتٌ فِي ذَاتِهِ.» (يعقوب 2:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذًا نَحْسِبُ أَنَّ ٱلْإِنْسَانَ يَتَبَرَّرُ بِٱلْإِيمَانِ بِدُونِ أَعْمَالِ ٱلنَّامُوسِ.» (رومية 3:28)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول البروتستانتي: أليس لوثر شهيد الإصلاح فهو معصوم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الاحتجاج التاريخي لا يثبت عصمة تعليمية ولا إلهامًا، والقرآن لا يذكر لوثر في الرسل ويجعل العصمة للأنبياء في التبليغ، والكتاب يصور المصلحين بشرًا مجادلين متنازعين، فالاحترام للتاريخ لا عصمة للتعليم."
+        },
+        {
+          "t": "q",
+          "x": "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٍۢ مِّن رِّجَالِكُمْ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّۦنَ ۗ وَكَانَ ٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمًۭا",
+          "ref": "الأحزاب: 40"
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّآ أَوْحَيْنَآ إِلَيْكَ كَمَآ أَوْحَيْنَآ إِلَىٰ نُوحٍۢ وَٱلنَّبِيِّۦنَ مِنۢ بَعْدِهِۦ ۚ وَأَوْحَيْنَآ إِلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَٰرُونَ وَسُلَيْمَٰنَ ۚ وَءَاتَيْنَا دَاوُۥدَ زَبُورًۭا",
+          "ref": "النساء: 163"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكِنْ لَمَّا أَتَى بُطْرُسُ إِلَى أَنْطَاكِيَةَ قَاوَمْتُهُ مُواجَهَةً، لِأَنَّهُ كَانَ مَلُومًا.» (غلاطية 2:11)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَحَدَثَ لِي وَأَنَا ذَاهِبٌ وَمُتَقَرِّبٌ إِلَى دِمَشْقَ أَنَّهُ نَحْوَ نِصْفِ ٱلنَّهَارِ، بَغْتَةً أَبْرَقَ حَوْلِي مِنَ ٱلسَّمَاءِ نُورٌ عَظِيمٌ.» (أعمال الرسل 22:6)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el protestante: ¿las noventa y cinco tesis de Lutero no son inspiración reformadora?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que las tesis son debate académico humano que Lutero fijó en 1517 protestando contra vender indulgencias, no un libro revelado; el Corán censuró comer bienes ajenos con falsedad en nombre de la religión, y la Biblia prohibió presentar dichos humanos como si fueran revelación del Señor, así que protestar con verdad no convierte a su autor en inspirado."
+        },
+        {
+          "t": "q",
+          "x": "NO OS DEVORÉIS la hacienda injustamente unos a otros, ni empleéis artimañas legales tratando de devorar injusta y deliberadamente lo que por derecho pertenece a otros.",
+          "ref": "Corán 2:188"
+        },
+        {
+          "t": "q",
+          "x": "Han tomado a sus rabinos y a sus monjes --y también al Ungido, hijo de María-- por señores suyos junto con Dios,cuando se les ordenó que no adorasen sino al Dios Único --no hay deidad sino Él: ¡absolutamente distante está Él, en Su infinita gloria, de todo a lo que hacen partícipe en Su divinidad!",
+          "ref": "Corán 9:31"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque dejando el mandamiento de Dios, tenéis la tradición de los hombres; las lavaduras de los jarros y de los vasos de beber: y hacéis otras muchas cosas semejantes.» (Marcos 7:8)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas en vano me honran, enseñando doctrinas y mandamientos de hombres.» (Mateo 15:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el protestante: ¿las enseñanzas de Lutero sobre justificación solo por fe son verdad?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán une siempre la fe a la obra buena, y la Biblia misma dice que la fe sin obras está muerta, así que justificación abstracta sin obra es pretensión teológica humana contraria a textos de ambas revelaciones, y la salvación es por arrepentimiento, fe, obra y favor de Dios."
+        },
+        {
+          "t": "q",
+          "x": "LOS BEDUINOS dicen: “Hemos llegado a creer.”Di[-les, Oh Muhámmad]: “No habéis llegado [aún] a creer; decid, más bien: ‘Nos hemos sometido [externamente]’ –pues la [verdadera] fe no ha entrado aún en vuestros corazones. Pero si obedecéis [realmente] a Dios y a Su Enviado, Él no dejará que se pierda nada de vuestras obras: pues, ciertamente, Dios es indulgente, dispensador de gracia.”",
+          "ref": "Corán 49:14"
+        },
+        {
+          "t": "q",
+          "x": "Pero a aquellos que han llegado a creer y hacen buenas obras dales buenas nuevas de que tendrán jardines por los que corren arroyos. Siempre que se les den, como sustento, frutos de ellos, dirán: “¡Esto es lo que antes recibíamos como sustento!” --porque se les dará algo que les evocara aquel [pasado]. Tendrán esposas puras y allí permanecerán.",
+          "ref": "Corán 2:25"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así también la fe, si no tuviere obras, es muerta en sí misma.» (Santiago 2:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No todo el que me dice: Señor, Señor, entrará en el reino de los cielos: mas el que hiciere la voluntad de mi Padre que está en los cielos.» (Mateo 7:21)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el protestante: ¿Lutero dijo que la ley es maldición de la que Cristo nos liberó?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán afirma que la Torá es guía y luz y que quien no juzga según lo revelado por Dios es de los injustos, y no hizo de liberarse de la ley abolición de los mandamientos morales, y la Biblia misma dice que Cristo no vino a abrogar sino a cumplir, así que la enseñanza de Lutero sobre maldición es su interpretación y no enseñanza de Cristo."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, hicimos descender la Tora, en la que había guía y luz. En base a ella los profetas, que se habían sometido a Dios, administraron justicia a los seguidores del judaísmo; como hicieron los [primeros] hombres de Dios y los rabinos, ya que parte de la escritura de Dios había sido confiada a su custodia; y [todos] ellos dieron testimonio de su verdad.Así pues, [Oh hijos de Israel,] no temáis a los hombres, sino temedme a Mí; y no malvendáis Mis mensajes por un provecho insignificante: pues quienes no juzgan de acuerdo con lo que Dios ha hecho descender, esos, precisamente, son los que niegan la verdad.",
+          "ref": "Corán 5:44"
+        },
+        {
+          "t": "q",
+          "x": "Que los seguidores del Evangelio juzguen de acuerdo con lo que Dios ha revelado en él: pues quienes no juzgan en base a lo que Dios ha hecho descender - ¡esos, precisamente, son los perversos!",
+          "ref": "Corán 5:47"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No penséis que he venido para abrogar la ley ó los profetas: no he venido para abrogar, sino á cumplir.» (Mateo 5:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Cristo nos redimió de la maldición de la ley, hecho por nosotros maldición; (porque está escrito: Maldito cualquiera que es colgado en madero:)» (Gálatas 3:13)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el protestante: ¿Lutero fundó el cristianismo puro y es su santo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el primer cristianismo creyó en el monoteísmo puro, y Lutero permaneció en Trinidad, divinidad de Cristo, crucifixión y redención, y el Corán afirma la unicidad de Dios y niega la crucifixión, y la Biblia proclama la unicidad del Señor, así que fundar la reforma no prueba pureza doctrinal completa."
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Habéis oído cómo yo os he dicho: Voy, y vengo á vosotros. Si me amaseis, ciertamente os gozaríais, porque he dicho que voy al Padre: porque el Padre mayor es que yo.» (Juan 14:28)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el protestante: ¿por qué rechazáis las enseñanzas de Lutero si están en vuestro libro?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el musulmán toma de la Biblia lo conforme al monoteísmo y deja lo contrario al Corán de enseñanzas de Lutero sobre justificación y ley; el Corán se hizo dominante sobre el Libro, y la Biblia misma afirma que la fe sin obras está muerta, así que el rechazo es selectivo con la balanza coránica y no rechazo absoluto de los textos."
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "LOS BEDUINOS dicen: “Hemos llegado a creer.”Di[-les, Oh Muhámmad]: “No habéis llegado [aún] a creer; decid, más bien: ‘Nos hemos sometido [externamente]’ –pues la [verdadera] fe no ha entrado aún en vuestros corazones. Pero si obedecéis [realmente] a Dios y a Su Enviado, Él no dejará que se pierda nada de vuestras obras: pues, ciertamente, Dios es indulgente, dispensador de gracia.”",
+          "ref": "Corán 49:14"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así también la fe, si no tuviere obras, es muerta en sí misma.» (Santiago 2:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, concluímos ser el hombre justificado por fe sin las obras de la ley.» (Romanos 3:28)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el protestante: ¿Lutero no es mártir de la Reforma y es protegido?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que protestar históricamente no prueba protección doctrinal ni inspiración, y el Corán no menciona a Lutero entre los enviados y hace la protección para los profetas en la transmisión, y la Biblia presenta a los reformadores como seres humanos disputantes y controversiales, así que respetar la historia no es infalibilidad de la enseñanza."
+        },
+        {
+          "t": "q",
+          "x": "[Y sabed, Oh creyentes, que] Muhámmad no es el padre de ninguno de vuestros hombres, sino el Enviado de Dios y el Sello de todos los Profetas. Y Dios tiene en verdad pleno conocimiento de todo.",
+          "ref": "Corán 33:40"
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, te hemos inspirado [Oh Profeta] como inspiramos a Noé y a todos los profetas después de él --e inspiramos a Abraham, a Ismail, a Isaac, a Jacob y a sus descendientes, incluyendo a Jesús, Job, Jonás, Aarón y Salomón; y dimos a David un libro de sabiduría divina;",
+          "ref": "Corán 4:163"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Empero viniendo Pedro á Antioquía, le resistí en la cara, porque era de condenar.» (Gálatas 2:11)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas aconteció que yendo yo, y llegando cerca de Damasco, como á medio día, de repente me rodeó mucha luz del cielo:» (Hechos 22:6)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن لوثر بشر مجتهد احتج على فساد روما لا معصوم ملهم، وأن تعليمه عن التبرير والناموس يخالف نصي الوحيين، وبقاؤه على الثالوث والصلب ينفي النقاء العقدي الكامل، وأن الاحتجاج التاريخي لا عصمة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que Lutero fue ser humano diligente que protestó contra la corrupción de Roma y no protegido inspirado, que su enseñanza sobre justificación y ley contradice textos de ambas revelaciones, que permanecer en Trinidad y crucifixión niega pureza doctrinal completa, y que protestar históricamente no es protección."
+        }
+      ]
+    }
+  }
+}

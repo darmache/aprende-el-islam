@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "id": "protestants-0003",
+  "windowId": "protestants",
+  "number": 3,
+  "status": "published",
+  "titles": {
+    "ar": "قيادة الكنائس البروتستانتية: من يقودها؟",
+    "es": "¿Quién dirige las Iglesias protestantes?"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يزعم البروتستانتي أن القساوسة وحدهم خدام ملهمون، وأن كهنوت الجميع يعني لا قيادة، ونرد بأن الكتاب يجعل جميع المؤمنين كهنة وقديسين، والقرآن يقرر قرب الله من عباده وإجابته لدعائهم بلا طبقة وسيطة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el protestante pretende que los pastores solos son ministros inspirados y que el sacerdocio de todos significa sin liderazgo, y respondemos que la Biblia hace a todos los creyentes sacerdotes y santos, y que el Corán afirma la cercanía de Dios a sus siervos y su respuesta a su súplica sin clase mediadora."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول البروتستانتي: القساوسة وحدهم خدام ملهمون لجماعاتهم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الكتاب لا يعصم قسيسًا في تفسيره، وجميع المؤمنين كهنة ملوكيون وقديسون لله، والقرآن يقرر أن العلماء مبلغون لا معصومون، فالخدمة بالعلم والقدوة لا بإلهام طبقة قيادية."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+          "ref": "الحجرات: 10"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كُونُوا أَنْتُمْ أَيْضًا مَبْنِيِّينَ -كَحِجَارَةٍ حَيَّةٍ- بَيْتًا رُوحِيًّا، كَهَنُوتًا مُقَدَّسًا، لِتَقْدِيمِ ذَبَائِحَ رُوحِيَّةٍ مَقْبُولَةٍ عِنْدَ ٱللهِ بِيَسُوعَ ٱلْمَسِيحِ.» (1 بطرس 2:5)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتُمْ فَجِنْسٌ مُخْتَارٌ، وَكَهَنُوتٌ مُلُوكِيٌّ، أُمَّةٌ مُقَدَّسَةٌ، شَعْبُ ٱقْتِنَاءٍ، لِكَيْ تُخْبِرُوا بِفَضَائِلِ ٱلَّذِي دَعَاكُمْ مِنَ ٱلظُّلْمَةِ إِلَى نُورِهِ ٱلْعَجِيبِ.» (1 بطرس 2:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول البروتستانتي: كهنوت الجميع يعني فوضى بلا قيادة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الكتاب يجعل جميع المؤمنين كهنة وقديسين مع تنظيم بالعلم والمسؤولية، والقرآن أمر بالشورى والتناصح والتعاون، فالقيادة بالعلم والعدل لا باحتكار مغفرة وأسرار، والفوضى ثمرة احتكارات بشرية متنازعة لا نص الوحي."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ ٱسْتَجَابُوا۟ لِرَبِّهِمْ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ",
+          "ref": "الشورى: 38"
+        },
+        {
+          "t": "q",
+          "x": "وَلْتَكُن مِّنكُمْ أُمَّةٌۭ يَدْعُونَ إِلَى ٱلْخَيْرِ وَيَأْمُرُونَ بِٱلْمَعْرُوفِ وَيَنْهَوْنَ عَنِ ٱلْمُنكَرِ ۚ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+          "ref": "ال عمران: 104"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كُونُوا أَنْتُمْ أَيْضًا مَبْنِيِّينَ -كَحِجَارَةٍ حَيَّةٍ- بَيْتًا رُوحِيًّا، كَهَنُوتًا مُقَدَّسًا، لِتَقْدِيمِ ذَبَائِحَ رُوحِيَّةٍ مَقْبُولَةٍ عِنْدَ ٱللهِ بِيَسُوعَ ٱلْمَسِيحِ.» (1 بطرس 2:5)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَخِيرًا أَيُّهَا ٱلْإِخْوَةُ ٱفْرَحُوا. اِكْمَلُوا. تَعَزَّوْا. اِهْتَمُّوا ٱهْتِمَامًا وَاحِدًا. عِيشُوا بِٱلسَّلَامِ، وَإِلَهُ ٱلْمَحَبَّةِ وَٱلسَّلَامِ سَيَكُونُ مَعَكُمْ.» (2 كورنثوس 13:11)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول البروتستانتي: لماذا ترفضون سلطة روحية مركزية للدين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الإسلام يعرف علماء وأئمة للهداية بالعلم لا بالسلطة المطلقة، ولا يوجد فيه كاهن يغفر أو يمنح الملكوت، والقرآن يقرر أن كل نفس تحاسب بعملها وأن الله قريب يجيب الدعاء، فالمركزية القسيسية اختراع بشري لا أصل له في الوحي."
+        },
+        {
+          "t": "q",
+          "x": "أَلَّا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ",
+          "ref": "النجم: 38"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «تُحِبُّ ٱلرَّبَّ إِلَهَكَ مِنْ كُلِّ قَلْبِكَ، وَمِنْ كُلِّ نَفْسِكَ، وَمِنْ كُلِّ فِكْرِكَ.» (متى 22:37)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول البروتستانتي: مفاتيح الملكوت بيد القساوسة عندنا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن نص المفاتيح لاعتراف بطرس بالمسيح لا لتوريث سلطة قسيس، والمسيح قال مملكتي ليست من هذا العالم فنفى الملك الزمني، والقرآن يقرر أن الملك لله وحده يؤتيه من يشاء، فلا مفاتيح سماوية بيد طبقة بشرية."
+        },
+        {
+          "t": "q",
+          "x": "قُلِ ٱللَّهُمَّ مَٰلِكَ ٱلْمُلْكِ تُؤْتِى ٱلْمُلْكَ مَن تَشَآءُ وَتَنزِعُ ٱلْمُلْكَ مِمَّن تَشَآءُ وَتُعِزُّ مَن تَشَآءُ وَتُذِلُّ مَن تَشَآءُ ۖ بِيَدِكَ ٱلْخَيْرُ ۖ إِنَّكَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌۭ",
+          "ref": "ال عمران: 26"
+        },
+        {
+          "t": "q",
+          "x": "مَا تَعْبُدُونَ مِن دُونِهِۦٓ إِلَّآ أَسْمَآءًۭ سَمَّيْتُمُوهَآ أَنتُمْ وَءَابَآؤُكُم مَّآ أَنزَلَ ٱللَّهُ بِهَا مِن سُلْطَٰنٍ ۚ إِنِ ٱلْحُكْمُ إِلَّا لِلَّهِ ۚ أَمَرَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ ۚ ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+          "ref": "يوسف: 40"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأُعْطِيكَ مَفَاتِيحَ مَلَكُوتِ ٱلسَّمَاوَاتِ، فَكُلُّ مَا تَرْبِطُهُ عَلَى ٱلْأَرْضِ يَكُونُ مَرْبُوطًا فِي ٱلسَّمَاوَاتِ. وَكُلُّ مَا تَحُلُّهُ عَلَى ٱلْأَرْضِ يَكُونُ مَحْلُولًا فِي ٱلسَّمَاوَاتِ».» (متى 16:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَجَابَ يَسُوعُ: «مَمْلَكَتِي لَيْسَتْ مِنْ هَذَا ٱلْعَالَمِ. لَوْ كَانَتْ مَمْلَكَتِي مِنْ هَذَا ٱلْعَالَمِ، لَكَانَ خُدَّامِي يُجَاهِدُونَ لِكَيْ لَا أُسَلَّمَ إِلَى ٱلْيَهُودِ. وَلَكِنِ ٱلْآنَ لَيْسَتْ مَمْلَكَتِي مِنْ هُنَا».» (يوحنا 18:36)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول البروتستانتي: طاعة القسيس في التفسير واجبة كطاعة المسيح؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن طاعة الناس في الكتاب في المعروف فقط، والمسيح قال يجب أن يطاع الله أكثر من الناس، والقرآن نهى عن اتخاذ الأحبار أربابًا باتباعهم في التشريع، فطاعة القسيس المطلقة في التفسير مخالفة لطاعة الله وحده."
+        },
+        {
+          "t": "q",
+          "x": "ٱتَّخَذُوٓا۟ أَحْبَارَهُمْ وَرُهْبَٰنَهُمْ أَرْبَابًۭا مِّن دُونِ ٱللَّهِ وَٱلْمَسِيحَ ٱبْنَ مَرْيَمَ وَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوٓا۟ إِلَٰهًۭا وَٰحِدًۭا ۖ لَّآ إِلَٰهَ إِلَّا هُوَ ۚ سُبْحَٰنَهُۥ عَمَّا يُشْرِكُونَ",
+          "ref": "التوبة: 31"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَطِيعُوا۟ ٱللَّهَ وَأَطِيعُوا۟ ٱلرَّسُولَ وَأُو۟لِى ٱلْأَمْرِ مِنكُمْ ۖ فَإِن تَنَٰزَعْتُمْ فِى شَىْءٍۢ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ إِن كُنتُمْ تُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ ۚ ذَٰلِكَ خَيْرٌۭ وَأَحْسَنُ تَأْوِيلًا",
+          "ref": "النساء: 59"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ بُطْرُسُ وَٱلرُّسُلُ وَقَالُوا: «يَنْبَغِي أَنْ يُطَاعَ ٱللهُ أَكْثَرَ مِنَ ٱلنَّاسِ.» (أعمال الرسل 5:29)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّكُمْ تَرَكْتُمْ وَصِيَّةَ ٱللهِ وَتَتَمَسَّكُونَ بِتَقْلِيدِ ٱلنَّاسِ: غَسْلَ ٱلْأَبَارِيقِ وَٱلْكُؤُوسِ، وَأُمُورًا أُخَرَ كَثِيرَةً مِثْلَ هَذِهِ تَفْعَلُونَ».» (مرقس 7:8)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول البروتستانتي: لماذا تحاربون قادتنا الدينيين إن كانوا رموزًا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأننا لا نحارب أشخاصًا بل نرفض عقيدة عصمتهم وسلطتهم المطلقة بالدليل، ونحترم أتباعهم ونحاورهم بالتي هي أحسن، والقرآن يأمر بالعدل والبر مع المخالف، والكتاب يدعو إلى محبة المخالفين والرد بالحسنى لا بالعداوة."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ لِلَّهِ شُهَدَآءَ بِٱلْقِسْطِ ۖ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ عَلَىٰٓ أَلَّا تَعْدِلُوا۟ ۚ ٱعْدِلُوا۟ هُوَ أَقْرَبُ لِلتَّقْوَىٰ ۖ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ خَبِيرٌۢ بِمَا تَعْمَلُونَ",
+          "ref": "المائـدة: 8"
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "q",
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el protestante: ¿los pastores solos son ministros inspirados de sus comunidades?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la Biblia no protege a pastor alguno en su interpretación, y todos los creyentes son sacerdotes reales y santos para Dios; el Corán afirma que los sabios transmiten y no son infalibles, así que servir es con conocimiento y ejemplo, no con inspiración de una clase dirigente."
+        },
+        {
+          "t": "q",
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
+        },
+        {
+          "t": "q",
+          "x": "Todos los creyentes son hermanos. Por tanto, reconciliad a vuestros hermanos [cuando estén enemistados], y sed conscientes de Dios, para que seáis agraciados con Su misericordia.",
+          "ref": "Corán 49:10"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Vosotros también, como piedras vivas, sed edificados una casa espiritual, y un sacerdocio santo, para ofrecer sacrificios espirituales, agradables á Dios por Jesucristo.» (1 Pedro 2:5)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas vosotros sois linaje escogido, real sacerdocio, gente santa, pueblo adquirido, para que anunciéis las virtudes de aquel que os ha llamado de las tinieblas á su luz admirable:» (1 Pedro 2:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el protestante: ¿el sacerdocio de todos significa caos sin liderazgo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la Biblia hace a todos los creyentes sacerdotes y santos con organización por conocimiento y responsabilidad, y el Corán mandó consulta, consejo mutuo y cooperación, así que liderar es por conocimiento y justicia y no monopolizando perdón y sacramentos, y el caos es fruto de monopolios humanos disputados y no del texto de la revelación."
+        },
+        {
+          "t": "q",
+          "x": "y que responden a [la llamada de] su Sustentador y son constantes en la oración; y que tienen por norma consultarse entre sí [en todos los asuntos de interés común]; y que gastan en los demás de lo que les damos como sustento;",
+          "ref": "Corán 42:38"
+        },
+        {
+          "t": "q",
+          "x": "y para que de vosotros pueda salir una comunidad [de gente] que llame al bien, ordenando la conducta recta y prohibiendo la conducta inmoral: ¡y esos, precisamente, serán los que alcanzarán la felicidad!",
+          "ref": "Corán 3:104"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Vosotros también, como piedras vivas, sed edificados una casa espiritual, y un sacerdocio santo, para ofrecer sacrificios espirituales, agradables á Dios por Jesucristo.» (1 Pedro 2:5)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Resta, hermanos, que tengáis gozo, seáis perfectos, tengáis consolación, sintáis una misma cosa, tengáis paz; y el Dios de paz y de caridad será con vosotros.» (2 Corintios 13:11)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el protestante: ¿por qué rechazáis una autoridad espiritual central para la religión?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Islam conoce sabios e imames de guía por el conocimiento, no por autoridad absoluta, y no hay en él sacerdote que perdone o conceda el reino; el Corán dice que cada alma responde por su obra y que Dios está cerca y responde la súplica, así que la centralidad pastoral es invención humana sin origen en la revelación."
+        },
+        {
+          "t": "q",
+          "x": "que nadie habrá de cargar con la carga de otro;",
+          "ref": "Corán 53:38"
+        },
+        {
+          "t": "q",
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.» (Mateo 22:37)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el protestante: ¿las llaves del reino están en manos de los pastores entre nosotros?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el texto de las llaves fue por la confesión de Pedro de Cristo y no por heredar autoridad de pastor; Cristo dijo mi reino no es de este mundo y negó el reino temporal, y el Corán afirma que el reino es solo de Dios y lo da a quien quiere, así que no hay llaves celestiales en manos de una clase humana."
+        },
+        {
+          "t": "q",
+          "x": "DI: \"¡Oh Dios, Señor de todo el dominio! Tú das el dominio a quien Tú quieres y se lo quitas a quien Tú quieres; Tú exaltas a quien Tú quieres y humillas a quien Tú quieres. En Tu mano está todo el bien. Ciertamente, Tú tienes el poder para disponer cualquier cosa.",
+          "ref": "Corán 3:26"
+        },
+        {
+          "t": "q",
+          "x": "“Todo lo que adoráis en vez de Dios no son sino nombres [vacíos] que habéis inventado --vosotros y vuestros antepasados-- [y] para los cuales Dios no ha hecho descender autorización alguna. El dictamen [de qué es cierto y qué falso] pertenece sólo a Dios --[y] Él ha ordenado que no adoréis a nada excepto a Él; esta es la [única] fe verdadera; pero la mayoría de la gente no lo sabe.",
+          "ref": "Corán 12:40"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y á ti daré las llaves del reino de los cielos; y todo lo que ligares en la tierra será ligado en los cielos; y todo lo que desatares en la tierra será desatado en los cielos.» (Mateo 16:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Respondió Jesús: Mi reino no es de este mundo: si de este mundo fuera mi reino, mis servidores pelearían para que yo no fuera entregado á los Judíos: ahora, pues, mi reino no es de aquí.» (Juan 18:36)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el protestante: ¿obedecer al pastor en interpretación es deber como obedecer a Cristo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que obedecer a la gente en la Biblia es solo en lo lícito, y Cristo dijo que es necesario obedecer a Dios antes que a los hombres, y el Corán prohibió tomar a los rabinos por señores siguiéndolos en legislación, así que obedecer absolutamente al pastor en interpretación contradice obedecer solo a Dios."
+        },
+        {
+          "t": "q",
+          "x": "Han tomado a sus rabinos y a sus monjes --y también al Ungido, hijo de María-- por señores suyos junto con Dios,cuando se les ordenó que no adorasen sino al Dios Único --no hay deidad sino Él: ¡absolutamente distante está Él, en Su infinita gloria, de todo a lo que hacen partícipe en Su divinidad!",
+          "ref": "Corán 9:31"
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Obedeced a Dios, obedeced al Enviado y a aquellos de vosotros a quienes se ha dado autoridad; y si discrepáis en algo, referidlo a Dios y al Enviado, si [en verdad] creéis en Dios y en el Último Día. Esto es lo mejor [para vosotros], y lo mejor en definitiva.",
+          "ref": "Corán 4:59"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo Pedro y los apóstoles, dijeron: Es menester obedecer á Dios antes que á los hombres.» (Hechos 5:29)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque dejando el mandamiento de Dios, tenéis la tradición de los hombres; las lavaduras de los jarros y de los vasos de beber: y hacéis otras muchas cosas semejantes.» (Marcos 7:8)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el protestante: ¿por qué combatís a nuestros líderes religiosos si son símbolos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que no combatimos a personas, sino que rechazamos con prueba su doctrina de infalibilidad y autoridad absoluta, respetamos a sus seguidores y dialogamos con ellos de la mejor manera; el Corán manda justicia y bondad con el que discrepa, y la Biblia llama a amar al que discrepa y responder con buenas maneras, no con enemistad."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Sed firmes en vuestra lealtad a Dios, dando testimonio de la verdad con toda equidad; y que el odio hacia otros no os haga desviaros de la justicia. Sed justos: esto es lo más afín a la consciencia de Dios. Y manteneos conscientes de Dios: en verdad, Dios está bien informado de todo cuanto hacéis.",
+          "ref": "Corán 5:8"
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "q",
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن قيادة القسيسين اجتهاد بشري لا إلهام ولا عصمة، وأن كهنوت جميع المؤمنين مع تنظيم بالعلم والشورى لا فوضى، وأن مفاتيح الملكوت دعوى بلا توريث نصي، وأن الطاعة المطلقة لله وحده."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que liderar los pastores es diligencia humana sin inspiración ni protección, que el sacerdocio de todos los creyentes con organización por conocimiento y consulta no es caos, que las llaves del reino son pretensión sin herencia textual, y que la obediencia absoluta es solo para Dios."
+        }
+      ]
+    }
+  }
+}

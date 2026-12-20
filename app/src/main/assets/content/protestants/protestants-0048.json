@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "protestants-0048",
+  "windowId": "protestants",
+  "number": 48,
+  "status": "published",
+  "titles": {
+    "ar": "الموسيقى الكنسية",
+    "es": "La música sacra"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يقول البروتستانتي إن الموسيقى الكنسية والترانيم ترفع القلوب لله وتمجد المسيح، وأن الأناشيد جزء من العبادة، ونرد بأن الذكر والتلاوة لله وحده، وأن تحويل العبادة إلى أداء موسيقي لمريم والقديسين لا أصل له في الوحي."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el protestante dice que la música eclesiástica y los himnos elevan los corazones a Dios y glorifican a Cristo y que los cánticos son parte de la adoración, y respondemos que el recuerdo y la recitación son solo para Dios, y que convertir la adoración en actuación musical a María y santos no tiene origen en la revelación."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول البروتستانتي: الموسيقى الكنسية ترفع القلوب إلى الله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يجعل رق القلوب بذكر الله وتلاوة آياته لا بأنغام الآلات والأناشيد، والكتاب يقول إن التسبيح للمؤمنين بالقلب واللسان، فإذا تحولت العبادة إلى أداء موسيقي لمريم والقديسين فقد أشركت في المقصد وإن حسنت النغمة."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ ۗ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ",
+          "ref": "الرعد: 28"
+        },
+        {
+          "t": "q",
+          "x": "ٱللَّهُ نَزَّلَ أَحْسَنَ ٱلْحَدِيثِ كِتَٰبًۭا مُّتَشَٰبِهًۭا مَّثَانِىَ تَقْشَعِرُّ مِنْهُ جُلُودُ ٱلَّذِينَ يَخْشَوْنَ رَبَّهُمْ ثُمَّ تَلِينُ جُلُودُهُمْ وَقُلُوبُهُمْ إِلَىٰ ذِكْرِ ٱللَّهِ ۚ ذَٰلِكَ هُدَى ٱللَّهِ يَهْدِى بِهِۦ مَن يَشَآءُ ۚ وَمَن يُضْلِلِ ٱللَّهُ فَمَا لَهُۥ مِنْ هَادٍ",
+          "ref": "الزمر: 23"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِكَيْ يُعْطِيَكُمْ بِحَسَبِ غِنَى مَجْدِهِ، أَنْ تَتَأَيَّدُوا بِٱلْقُوَّةِ بِرُوحِهِ فِي ٱلْإِنْسَانِ ٱلْبَاطِنِ،» (أفسس 3:16)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بِقُوَّةِ آيَاتٍ وَعَجَائِبَ، بِقُوَّةِ رُوحِ ٱللهِ. حَتَّى إِنِّي مِنْ أُورُشَلِيمَ وَمَا حَوْلَهَا إِلَى إِللِّيرِيكُونَ، قَدْ أَكْمَلْتُ ٱلتَّبْشِيرَ بِإِنْجِيلِ ٱلْمَسِيحِ.» (رومية 15:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول البروتستانتي: الترانيم تمجد المسيح كما في الكتاب؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الكتاب يذكر تسبيحًا بالكلمة لله وحده لا آلات وغناء لمريم والقديسين، والقرآن يقرر أن المسيح عبد الله لا يستحق التمجيد الإلهي، فترانيم التمجيد الألوهي للمسيح مخالفة لنص الكتاب الذي يقول إن الآب أعظم منه."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَ ٱللَّهُ يَٰعِيسَى ٱبْنَ مَرْيَمَ ءَأَنتَ قُلْتَ لِلنَّاسِ ٱتَّخِذُونِى وَأُمِّىَ إِلَٰهَيْنِ مِن دُونِ ٱللَّهِ ۖ قَالَ سُبْحَٰنَكَ مَا يَكُونُ لِىٓ أَنْ أَقُولَ مَا لَيْسَ لِى بِحَقٍّ ۚ إِن كُنتُ قُلْتُهُۥ فَقَدْ عَلِمْتَهُۥ ۚ تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ ۚ إِنَّكَ أَنتَ عَلَّٰمُ ٱلْغُيُوبِ",
+          "ref": "المائـدة: 116"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «سَمِعْتُمْ أَنِّي قُلْتُ لَكُمْ: أَنَا أَذْهَبُ ثُمَّ آتِي إِلَيْكُمْ. لَوْ كُنْتُمْ تُحِبُّونَنِي لَكُنْتُمْ تَفْرَحُونَ لِأَنِّي قُلْتُ أَمْضِي إِلَى ٱلْآبِ، لِأَنَّ أَبِي أَعْظَمُ مِنِّي.» (يوحنا 14:28)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بِقُوَّةِ آيَاتٍ وَعَجَائِبَ، بِقُوَّةِ رُوحِ ٱللهِ. حَتَّى إِنِّي مِنْ أُورُشَلِيمَ وَمَا حَوْلَهَا إِلَى إِللِّيرِيكُونَ، قَدْ أَكْمَلْتُ ٱلتَّبْشِيرَ بِإِنْجِيلِ ٱلْمَسِيحِ.» (رومية 15:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول البروتستانتي: الأورغن في الكنيسة يقدس الصلاة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن قداسة الصلاة في القرآن بالإخلاص وحضور القلب لا بآلة موسيقية، والكتاب يقول إن الله روح يُعبد بالروح والحق لا بالأورغن، فلا آلة تقدس صلاة لغير الله ولا تصلح دعاء لمريم والقديسين."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوا۟ ٱللَّهَ مُخْلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ وَيُقِيمُوا۟ ٱلصَّلَوٰةَ وَيُؤْتُوا۟ ٱلزَّكَوٰةَ ۚ وَذَٰلِكَ دِينُ ٱلْقَيِّمَةِ",
+          "ref": "البينة: 5"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱللهُ رُوحٌ. وَٱلَّذِينَ يَسْجُدُونَ لَهُ فَبِالرُّوحِ وَٱلْحَقِّ يَنْبَغِي أَنْ يَسْجُدُوا».» (يوحنا 4:24)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتَ فَمَتَى صَلَّيْتَ فَٱدْخُلْ إِلَى مِخْدَعِكَ وَأَغْلِقْ بَابَكَ، وَصَلِّ إِلَى أَبِيكَ ٱلَّذِي فِي ٱلْخَفَاءِ. فَأَبُوكَ ٱلَّذِي يَرَى فِي ٱلْخَفَاءِ يُجَازِيكَ عَلَانِيَةً.» (متى 6:6)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول البروتستانتي: المزامير في الكتاب دليل على الموسيقى العبادية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المزامير نصوص للتلاوة والذكر كقراءة القرآن، والكتاب يقول إن الصلاة بصوت مسموع بالكلمة لا بآلات التمثيل، فاستعمال المزامير أناشيد موسيقية لمريم والقديسين تحويل لمعنى النصوص من ذكر لله إلى ترفيه كنسي."
+        },
+        {
+          "t": "q",
+          "x": "وَنُنَزِّلُ مِنَ ٱلْقُرْءَانِ مَا هُوَ شِفَآءٌۭ وَرَحْمَةٌۭ لِّلْمُؤْمِنِينَ ۙ وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا خَسَارًۭا",
+          "ref": "الإسراء: 82"
+        },
+        {
+          "t": "q",
+          "x": "فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ",
+          "ref": "البقرة: 152"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَعَلَى أَحَدٍ بَيْنَكُمْ مَشَقَّاتٌ؟ فَلْيُصَلِّ. أَمَسْرُورٌ أَحَدٌ؟ فَلْيُرَتِّلْ.» (يعقوب 5:13)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بِقُوَّةِ آيَاتٍ وَعَجَائِبَ، بِقُوَّةِ رُوحِ ٱللهِ. حَتَّى إِنِّي مِنْ أُورُشَلِيمَ وَمَا حَوْلَهَا إِلَى إِللِّيرِيكُونَ، قَدْ أَكْمَلْتُ ٱلتَّبْشِيرَ بِإِنْجِيلِ ٱلْمَسِيحِ.» (رومية 15:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول البروتستانتي: لماذا تحرمون الأغاني الدينية بينما تبيحون الأناشيد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الإسلام يحرم الغناء الترفيهي والآلات في مواضع اللهو، ويبيح النشيد الهادف بالكلمة الطيبة بلا آلات محرمة ولا تمجيد لغير الله، والقرآن يأمر بالقول الحسن، والكتاب يقول إن كل ما يعمل يعمل لمجد الله لا لمجد القديسين، فالفرق في المضمون لا في الإباحة المطلقة."
+        },
+        {
+          "t": "q",
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
+        },
+        {
+          "t": "q",
+          "x": "وَٱقْصِدْ فِى مَشْيِكَ وَٱغْضُضْ مِن صَوْتِكَ ۚ إِنَّ أَنكَرَ ٱلْأَصْوَٰتِ لَصَوْتُ ٱلْحَمِيرِ",
+          "ref": "لقمان: 19"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَخْرُجْ كَلِمَةٌ رَدِيَّةٌ مِنْ أَفْوَاهِكُمْ، بَلْ كُلُّ مَا كَانَ صَالِحًا لِلْبُنْيَانِ حَسَبَ ٱلْحَاجَةِ، كَيْ يُعْطِيَ نِعْمَةً لِلسَّامِعِينَ.» (أفسس 4:29)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَإِذَا كُنْتُمْ تَأْكُلُونَ أَوْ تَشْرَبُونَ أَوْ تَفْعَلُونَ شَيْئًا، فَٱفْعَلُوا كُلَّ شَيْءٍ لِمَجْدِ ٱللهِ.» (1 كورنثوس 10:31)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول البروتستانتي: الموسيقى تجمع الناس على محبة المسيح؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن محبة الناس للمسيح في القرآن بتصديقه نبيًا وعبادة الله وحده، لا بأناشيد تمجده إلهًا، والكتاب يقول إن المحبة الحقة حفظ وصايا الله، فالاجتماع على التمجيد الألوهي للمسيح اجتماع على شرك لا على محبة مشروعة."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ إِن كُنتُمْ تُحِبُّونَ ٱللَّهَ فَٱتَّبِعُونِى يُحْبِبْكُمُ ٱللَّهُ وَيَغْفِرْ لَكُمْ ذُنُوبَكُمْ ۗ وَٱللَّهُ غَفُورٌۭ رَّحِيمٌۭ",
+          "ref": "ال عمران: 31"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلَّذِي عِنْدَهُ وَصَايَايَ وَيَحْفَظُهَا فَهُوَ ٱلَّذِي يُحِبُّنِي، وَٱلَّذِي يُحِبُّنِي يُحِبُّهُ أَبِي، وَأَنَا أُحِبُّهُ، وَأُظْهِرُ لَهُ ذَاتِي».» (يوحنا 14:21)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَإِنَّ هَذِهِ هِيَ مَحَبَّةُ ٱللهِ: أَنْ نَحْفَظَ وَصَايَاهُ. وَوَصَايَاهُ لَيْسَتْ ثَقِيلَةً،» (1 يوحنا 5:3)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el protestante: ¿la música eclesiástica eleva los corazones a Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán hace ablandar los corazones con el recuerdo de Dios y recitar sus aleyas, no con sonidos de instrumentos y cánticos; la Biblia dice que la alabanza de los creyentes es con corazón y lengua, así que si la adoración se convierte en actuación musical a María y santos ha asociado en el fin aunque la melodía sea buena."
+        },
+        {
+          "t": "q",
+          "x": "aquellos que creen, y cuyos corazones encuentran sosiego en el recuerdo de Dios-- pues, en verdad, en el recuerdo de Dios encuentran los corazones [de los hombres] su sosiego --:",
+          "ref": "Corán 13:28"
+        },
+        {
+          "t": "q",
+          "x": "Dios hace descender la mejor de las enseñanzas en forma de una escritura divina con total coherencia interna, que repite cada formulación [de la verdad] de diversas formas --[una escritura divina] ante la cual se estremece la piel de los que temen a su Sustentador: [pero] después su piel y sus corazones se distienden con el recuerdo de [la gracia de] Dios....Así es la guía de Dios: con ella guía Él a quien quiere [ser guiado] –pero aquel a quien Dios deja que se extravíe jamás podrá hallar quien le guíe.",
+          "ref": "Corán 39:23"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Que os dé, conforme á las riquezas de su gloria, el ser corroborados con potencia en el hombre interior por su Espíritu.» (Efesios 3:16)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Con potencia de milagros y prodigios, en virtud del Espíritu de Dios: de manera que desde Jerusalem, y por los alrededores hasta Ilírico, he llenado todo del evangelio de Cristo.» (Romanos 15:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el protestante: ¿los himnos glorifican a Cristo como en la Biblia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la Biblia menciona alabanza con la palabra solo para Dios y no instrumentos ni canto a María y santos; el Corán afirma que Cristo es siervo de Dios y no merece glorificación divina, así que los himnos de glorificación divina a Cristo contradicen el texto bíblico que dice que el Padre es mayor que él."
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que Dios dijo: “¡Oh Jesús, hijo de María! ¿Dijiste acaso a la gente: ‘Adoradme a mí y a mi madre como divinidades junto con Dios’?”[Jesús] respondió: “¡Gloria a Ti! ¿Cómo habría de decir algo que no tengo derecho [a decir]? ¡Si lo hubiera dicho, ciertamente, Tú lo habrías sabido! Tú conoces todo lo que hay en mí, mientras que yo no conozco lo que hay en Ti. En verdad, sólo Tú conoces todo lo que está fuera del alcance de la percepción del ser humano.",
+          "ref": "Corán 5:116"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Habéis oído cómo yo os he dicho: Voy, y vengo á vosotros. Si me amaseis, ciertamente os gozaríais, porque he dicho que voy al Padre: porque el Padre mayor es que yo.» (Juan 14:28)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Con potencia de milagros y prodigios, en virtud del Espíritu de Dios: de manera que desde Jerusalem, y por los alrededores hasta Ilírico, he llenado todo del evangelio de Cristo.» (Romanos 15:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el protestante: ¿el órgano en la iglesia santifica la oración?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la santidad de la oración en el Corán es por sinceridad y presencia del corazón, no por instrumento musical; la Biblia dice que Dios es espíritu y se le adora en espíritu y verdad, no con órgano, así que ningún instrumento santifica oración a otro que Dios ni corrige súplica a María y santos."
+        },
+        {
+          "t": "q",
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
+        },
+        {
+          "t": "q",
+          "x": "Y sin embargo, no se les ordenó sino que adoraran a Dios, sinceros en su fe en Él solo, apartándose de todo lo falso; y que fueran constantes en la oración, y gastaran en limosnas: pues esta es una ley moral de probada solidez y claridad.",
+          "ref": "Corán 98:5"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Dios es Espíritu; y los que le adoran, en espíritu y en verdad es necesario que adoren.» (Juan 4:24)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas tú, cuando oras, éntrate en tu cámara, y cerrada tu puerta, ora á tu Padre que está en secreto; y tu Padre que ve en secreto, te recompensará en público.» (Mateo 6:6)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el protestante: ¿los salmos en la Biblia prueban la música de culto?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que los salmos son textos para recitar y recordar como la lectura del Corán, y la Biblia dice que la oración con voz audible es con la palabra y no con instrumentos de representación, así que usar los salmos como canciones musicales a María y santos convierte el sentido de los textos de recuerdo de Dios a entretenimiento eclesiástico."
+        },
+        {
+          "t": "q",
+          "x": "ASÍ HACEMOS descender gradualmente por medio de este Qur’án todo aquello que da salud [al espíritu] y es una misericordia para quienes creen [en Nosotros], mientras que a los malhechores no hace sino aumentar su perdición:",
+          "ref": "Corán 17:82"
+        },
+        {
+          "t": "q",
+          "x": "así pues, acordaos de Mí y Yo me acordaré de vosotros; y sed agradecidos conmigo y no Me neguéis.",
+          "ref": "Corán 2:152"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Está alguno entre vosotros afligido? haga oración. ¿Está alguno alegre? cante salmos.» (Santiago 5:13)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Con potencia de milagros y prodigios, en virtud del Espíritu de Dios: de manera que desde Jerusalem, y por los alrededores hasta Ilírico, he llenado todo del evangelio de Cristo.» (Romanos 15:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el protestante: ¿por qué prohibís las canciones religiosas si permitís los cánticos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Islam prohíbe el canto de entretenimiento y los instrumentos en lugares de diversión, y permite el cántico con propósito y palabra buena sin instrumentos prohibidos ni glorificación a otro que Dios; el Corán manda la palabra buena, y la Biblia dice haced todo para gloria de Dios y no de santos, así que la diferencia es el contenido."
+        },
+        {
+          "t": "q",
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
+        },
+        {
+          "t": "q",
+          "x": "\"Así pues, camina con modestia, y baja la voz: pues, ciertamente, la voz más desagradable es la voz [estridente] del asno....\"",
+          "ref": "Corán 31:19"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Ninguna palabra torpe salga de vuestra boca, sino la que sea buena para edificación, para que dé gracia á los oyentes.» (Efesios 4:29)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si pues coméis, ó bebéis, ó hacéis otra cosa, hacedlo todo á gloria de Dios.» (1 Corintios 10:31)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el protestante: ¿la música une a la gente en el amor a Cristo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que amar a Cristo entre la gente en el Corán es creerle profeta y adorar solo a Dios, no con cánticos que lo glorifican como dios; la Biblia dice que el amor verdadero es guardar los mandamientos de Dios, así que reunirse en glorificación divina a Cristo es reunirse en asociación y no en amor lícito."
+        },
+        {
+          "t": "q",
+          "x": "Di [Oh Profeta]: \"Si amáis a Dios, seguidme, [y] Dios os amará y perdonará vuestras ofensas; pues Dios es indulgente, dispensador de gracia.",
+          "ref": "Corán 3:31"
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El que tiene mis mandamientos, y los guarda, aquél es el que me ama; y el que me ama, será amado de mi Padre, y yo le amaré, y me manifestaré á él.» (Juan 14:21)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque este es el amor de Dios, que guardemos sus mandamientos; y sus mandamientos no son penosos.» (1 Juan 5:3)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن رق القلوب بذكر الله وتلاوة القرآن لا بالموسيقى الكنسية، وأن ترانيم تمجيد المسيح ومريم والقديسين مخالفة للتوحيد، وأن النشيد الهادف بالكلمة الطيبة بلا آلات ولا تمجيد لغير الله هو المشروع."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que ablandar corazones es con recuerdo de Dios y recitación del Corán y no con música eclesiástica, que los himnos de glorificación a Cristo, María y santos contradicen el monoteísmo, y que el cántico con propósito y palabra buena sin instrumentos ni glorificación a otro que Dios es lo lícito."
+        }
+      ]
+    }
+  }
+}

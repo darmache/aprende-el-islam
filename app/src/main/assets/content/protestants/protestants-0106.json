@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "protestants-0106",
+  "windowId": "protestants",
+  "number": 106,
+  "status": "published",
+  "titles": {
+    "ar": "حقوق الإنسان في الكتاب والقرآن",
+    "es": "Los derechos humanos en Biblia y Corán"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يقول البروتستانتي إن حقوق الإنسان اختراع علماني، وأن الدين يهملها، ونرد بأن القرآن والكتاب قررا كرامة الإنسان وحق الحياة والعدل وحرية الاعتقاد وحماية الضعفاء قبل إعلانات البشر بقرون."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el protestante dice que derechos humanos son invento secular y que religión los descuida, y respondemos que el Corán y la Biblia afirmaron dignidad humana, derecho a vida, justicia, libertad creencia y proteger débiles antes que declaraciones humanas por siglos."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول البروتستانتي: حقوق الإنسان فكرة غربية لا دينية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن كرّم بني آدم وحرّم قتل النفس وجعل قتل الواحد كقتل الناس جميعًا، والكتاب يقول إن الإنسان خلق على صورة الله، فكرامة الإنسان وحق الحياة أصل وحياني سابق لكل إعلان سياسي حديث."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَلَقَدْ كَرَّمْنَا بَنِىٓ ءَادَمَ وَحَمَلْنَٰهُمْ فِى ٱلْبَرِّ وَٱلْبَحْرِ وَرَزَقْنَٰهُم مِّنَ ٱلطَّيِّبَٰتِ وَفَضَّلْنَٰهُمْ عَلَىٰ كَثِيرٍۢ مِّمَّنْ خَلَقْنَا تَفْضِيلًۭا",
+          "ref": "الإسراء: 70"
+        },
+        {
+          "t": "q",
+          "x": "مِنْ أَجْلِ ذَٰلِكَ كَتَبْنَا عَلَىٰ بَنِىٓ إِسْرَٰٓءِيلَ أَنَّهُۥ مَن قَتَلَ نَفْسًۢا بِغَيْرِ نَفْسٍ أَوْ فَسَادٍۢ فِى ٱلْأَرْضِ فَكَأَنَّمَا قَتَلَ ٱلنَّاسَ جَمِيعًۭا وَمَنْ أَحْيَاهَا فَكَأَنَّمَآ أَحْيَا ٱلنَّاسَ جَمِيعًۭا ۚ وَلَقَدْ جَآءَتْهُمْ رُسُلُنَا بِٱلْبَيِّنَٰتِ ثُمَّ إِنَّ كَثِيرًۭا مِّنْهُم بَعْدَ ذَٰلِكَ فِى ٱلْأَرْضِ لَمُسْرِفُونَ",
+          "ref": "المائـدة: 32"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَخَلَقَ ٱللهُ ٱلْإِنْسَانَ عَلَى صُورَتِهِ. عَلَى صُورَةِ ٱللهِ خَلَقَهُ. ذَكَرًا وَأُنْثَى خَلَقَهُمْ.» (تكوين 1:27)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ هَكَذَا أَحَبَّ ٱللهُ ٱلْعَالَمَ حَتَّى بَذَلَ ٱبْنَهُ ٱلْوَحِيدَ، لِكَيْ لَا يَهْلِكَ كُلُّ مَنْ يُؤْمِنُ بِهِ، بَلْ تَكُونُ لَهُ ٱلْحَيَاةُ ٱلْأَبَدِيَّةُ.» (يوحنا 3:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول البروتستانتي: حرية الاعتقاد حقوق بشرية حديثة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن نص لا إكراه في الدين ودعوة بالحكمة بلا فرض، والكتاب يقدم ملكوت المسيح روحيًا لا سلطانيًا قسريًا، فحرية الاعتقاد أصل قرآني وإنجيلي قبل صياغات المؤتمرات الحديثة بقرون طويلة."
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "q",
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَجَابَ يَسُوعُ: «مَمْلَكَتِي لَيْسَتْ مِنْ هَذَا ٱلْعَالَمِ. لَوْ كَانَتْ مَمْلَكَتِي مِنْ هَذَا ٱلْعَالَمِ، لَكَانَ خُدَّامِي يُجَاهِدُونَ لِكَيْ لَا أُسَلَّمَ إِلَى ٱلْيَهُودِ. وَلَكِنِ ٱلْآنَ لَيْسَتْ مَمْلَكَتِي مِنْ هُنَا».» (يوحنا 18:36)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «رُدَّ سَيْفَكَ إِلَى مَكَانِهِ. لِأَنَّ كُلَّ ٱلَّذِينَ يَأْخُذُونَ ٱلسَّيْفَ بِٱلسَّيْفِ يَهْلِكُونَ!» (متى 26:52)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول البروتستانتي: العدل للضعفاء ليس حقًا دينيًا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن أمر بألا يبخس الناس أشياءهم وجعل حق السائل والمحروم فرضًا، والكتاب ينهى عن ميل القضاء للغني ويأمر بإنصاف المسكين واليتيم، فحماية الضعفاء فريضة شرعية لا مجرد سياسة اجتماعية حديثة."
+        },
+        {
+          "t": "q",
+          "x": "وَيْلٌۭ لِّلْمُطَفِّفِينَ",
+          "ref": "المطففين: 1"
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ فِىٓ أَمْوَٰلِهِمْ حَقٌّۭ مَّعْلُومٌۭ",
+          "ref": "المعارج: 24"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اُعْبُرُوا إِلَى تَرْشِيشَ. وَلْوِلُوا يَا سُكَّانَ ٱلسَّاحِلِ.» (إشعياء 23:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّكَ إِنِ ٱعْتَرَفْتَ بِفَمِكَ بِٱلرَّبِّ يَسُوعَ، وَآمَنْتَ بِقَلْبِكَ أَنَّ ٱللهَ أَقَامَهُ مِنَ ٱلْأَمْوَاتِ، خَلَصْتَ.» (رومية 10:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول البروتستانتي: حقوق المرأة اختراع نسوي حديث؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن أعطى المرأة مهرها وميراثها وحقوقها في الزواج والطلاق بالمعروف، والكتاب قدم المرأة الحكيمة العادلة في أمثال وسفر راعوث وديبورا القاضية، فحقوق المرأة أصل في الوحيين لا استيراد من حركات حديثة."
+        },
+        {
+          "t": "q",
+          "x": "وَءَاتُوا۟ ٱلنِّسَآءَ صَدُقَٰتِهِنَّ نِحْلَةًۭ ۚ فَإِن طِبْنَ لَكُمْ عَن شَىْءٍۢ مِّنْهُ نَفْسًۭا فَكُلُوهُ هَنِيٓـًۭٔا مَّرِيٓـًۭٔا",
+          "ref": "النساء: 4"
+        },
+        {
+          "t": "q",
+          "x": "لِّلرِّجَالِ نَصِيبٌۭ مِّمَّا تَرَكَ ٱلْوَٰلِدَانِ وَٱلْأَقْرَبُونَ وَلِلنِّسَآءِ نَصِيبٌۭ مِّمَّا تَرَكَ ٱلْوَٰلِدَانِ وَٱلْأَقْرَبُونَ مِمَّا قَلَّ مِنْهُ أَوْ كَثُرَ ۚ نَصِيبًۭا مَّفْرُوضًۭا",
+          "ref": "النساء: 7"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «تَفْتَحُ فَمَهَا بِٱلْحِكْمَةِ، وَفِي لِسَانِهَا سُنَّةُ ٱلْمَعْرُوفِ.» (الأمثال 31:26)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَتَبِعَ بَارَاقُ ٱلْمَرْكَبَاتِ وَٱلْجَيْشَ إِلَى حَرُوشَةِ ٱلْأُمَمِ. وَسَقَطَ كُلُّ جَيْشِ سِيسَرَا بِحَدِّ ٱلسَّيْفِ. لَمْ يَبْقَ وَلَا وَاحِدٌ.» (القضاة 4:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول البروتستانتي: التصويت الديمقراطي أساس حقوق الإنسان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن جعل الحقوق من الله فوق تصويت الأغلبية، فلا يجوز لناس أن يصوتوا على قتل بريء أو ظلم ضعيف، والكتاب يقرر أن الحقوق بالعدل الإلهي لا بمزاج الشعوب، فالديمقراطية وسيلة حكم لا مصدر شرعية مطلقة."
+        },
+        {
+          "t": "q",
+          "x": "۞ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ بِٱلْقِسْطِ شُهَدَآءَ لِلَّهِ وَلَوْ عَلَىٰٓ أَنفُسِكُمْ أَوِ ٱلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ ۚ إِن يَكُنْ غَنِيًّا أَوْ فَقِيرًۭا فَٱللَّهُ أَوْلَىٰ بِهِمَا ۖ فَلَا تَتَّبِعُوا۟ ٱلْهَوَىٰٓ أَن تَعْدِلُوا۟ ۚ وَإِن تَلْوُۥٓا۟ أَوْ تُعْرِضُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًۭا",
+          "ref": "النساء: 135"
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ ٱسْتَجَابُوا۟ لِرَبِّهِمْ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ",
+          "ref": "الشورى: 38"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَإِنَّ ٱلْجِبَالَ تَزُولُ، وَٱلْآكَامَ تَتَزَعْزَعُ، أَمَّا إِحْسَانِي فَلَا يَزُولُ عَنْكِ، وَعَهْدُ سَلَامِي لَا يَتَزَعْزَعُ، قَالَ رَاحِمُكِ ٱلرَّبُّ.» (إشعياء 54:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول البروتستانتي: لماذا تدّعون سبق الإسلام في حقوق الإنسان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن السبق موثق بنصوص قرنين قبل إعلانات الغرب: كرامة وحياة وعدل وحرية اعتقاد وحماية ذمة، والكتاب نفسه سبق هو الآخر في كرامة الخليقة، فالدعوى ليست احتكارًا إسلاميًا بل شهادة الوحيين على أصل الحقوق الإلهية."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَلَقَدْ كَرَّمْنَا بَنِىٓ ءَادَمَ وَحَمَلْنَٰهُمْ فِى ٱلْبَرِّ وَٱلْبَحْرِ وَرَزَقْنَٰهُم مِّنَ ٱلطَّيِّبَٰتِ وَفَضَّلْنَٰهُمْ عَلَىٰ كَثِيرٍۢ مِّمَّنْ خَلَقْنَا تَفْضِيلًۭا",
+          "ref": "الإسراء: 70"
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَخَلَقَ ٱللهُ ٱلْإِنْسَانَ عَلَى صُورَتِهِ. عَلَى صُورَةِ ٱللهِ خَلَقَهُ. ذَكَرًا وَأُنْثَى خَلَقَهُمْ.» (تكوين 1:27)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَجَابَ يَسُوعُ: «مَمْلَكَتِي لَيْسَتْ مِنْ هَذَا ٱلْعَالَمِ. لَوْ كَانَتْ مَمْلَكَتِي مِنْ هَذَا ٱلْعَالَمِ، لَكَانَ خُدَّامِي يُجَاهِدُونَ لِكَيْ لَا أُسَلَّمَ إِلَى ٱلْيَهُودِ. وَلَكِنِ ٱلْآنَ لَيْسَتْ مَمْلَكَتِي مِنْ هُنَا».» (يوحنا 18:36)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el protestante: ¿derechos humanos idea occidental no religiosa?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán honró a hijos de Adán, prohibió matar alma e hizo matar a uno como matar a toda gente, y la Biblia dice que ser humano creado a imagen de Dios, así dignidad humana y derecho a vida son origen revelado anterior a toda declaración política moderna."
+        },
+        {
+          "t": "q",
+          "x": "PUES, EN VERDAD, hemos honrado a los hijos de Adán, y los hemos llevado por tierra y por mar, y les hemos dado sustento de las cosas buenas de la vida, y les hemos favorecido por encima de gran parte de Nuestra creación:",
+          "ref": "Corán 17:70"
+        },
+        {
+          "t": "q",
+          "x": "Por esta razón, decretamos para los hijos de Israel que quien matara a un ser humano-- no siendo [como castigo] por asesinato o por sembrar la corrupción en la tierra-- sería como si hubiera matado a toda la humanidad; y, quien salvara una vida, sería como si hubiera salvado las vidas de toda la humanidad.Y, ciertamente, vinieron a ellos Nuestros enviados con todas las pruebas de la verdad: pero, a pesar de esto, muchos de ellos siguen cometiendo todo tipo de excesos en la tierra.",
+          "ref": "Corán 5:32"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.» (Génesis 1:27)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque de tal manera amó Dios al mundo, que ha dado á su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.» (Juan 3:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el protestante: ¿libertad de creencia es derecho humano moderno?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán declaró no hay coacción en religión y llamada con sabiduría sin imposición, y la Biblia presenta reino de Cristo espiritual y no autoritario forzado, así libertad de creencia es origen coránico y evangélico antes que formulaciones conferencias modernas por muchos siglos."
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "q",
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Respondió Jesús: Mi reino no es de este mundo: si de este mundo fuera mi reino, mis servidores pelearían para que yo no fuera entregado á los Judíos: ahora, pues, mi reino no es de aquí.» (Juan 18:36)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vuelve tu espada á su lugar; porque todos los que tomaren espada, á espada perecerán.» (Mateo 26:52)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el protestante: ¿justicia para débiles no es derecho religioso?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán mandó no defraudar a gente sus bienes e hizo derecho del pobre y menesteroso obligación, y la Biblia prohíbe inclinación juicio por rico y manda hacer justicia a menesteroso y huérfano, así proteger débiles es obligación legal y no mera política social moderna."
+        },
+        {
+          "t": "q",
+          "x": "¡AY de los defraudadores:",
+          "ref": "Corán 83:1"
+        },
+        {
+          "t": "q",
+          "x": "y de cuyos bienes una parte es reconocida [por ellos], por derecho,",
+          "ref": "Corán 70:24"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Pasaos á Tarsis; aullad, moradores de la isla.» (Isaías 23:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Que si confesares con tu boca al Señor Jesús, y creyeres en tu corazón que Dios le levantó de los muertos, serás salvo.» (Romanos 10:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el protestante: ¿derechos mujer invento feminista moderno?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán dio a la mujer su dote, herencia y derechos en matrimonio y divorcio con bondad, y la Biblia presentó mujer sabia justa en Proverbios y Rut y Débora jueza, así derechos de mujer son origen en ambas revelaciones y no importación de movimientos modernos."
+        },
+        {
+          "t": "q",
+          "x": "Y dad a las mujeres su dote como un regalo; pero si, voluntariamente, renuncian a una parte en vuestro favor, disfrutadlo complacidos y con buen ánimo.",
+          "ref": "Corán 4:4"
+        },
+        {
+          "t": "q",
+          "x": "A LOS HOMBRES les pertenece una parte de lo que dejen los padres y los parientes, y a las mujeres les pertenece una parte de lo que dejen los padres y los parientes, sea poco o mucho --es una parte prescrita [por Dios].",
+          "ref": "Corán 4:7"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Abrió su boca con sabiduría: y la ley de clemencia está en su lengua.» (Proverbios 31:26)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas Barac siguió los carros y el ejército hasta Haroseth de las Gentes, y todo el ejército de Sísara cayó á filo de espada, hasta no quedar ni uno.» (Jueces 4:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el protestante: ¿voto democrático fundamento derechos humanos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán hizo derechos de Dios por encima votación mayoría, pues no es lícito a gente votar matar inocente u oprimir débil, y la Biblia afirma derechos por justicia divina y no capricho pueblos, así democracia es medio gobierno y no fuente legitimidad absoluta."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Sed firmes en establecer la justicia, dando testimonio de la verdad por Dios, aunque sea en contra vuestra o de vuestros padres y parientes. Tanto si la persona es rica o pobre, el derecho de Dios está por encima de los [derechos] de ambos. No sigáis, pues, vuestros propios deseos, no sea que os apartéis de la justicia: porque si alteráis [la verdad], u os evadís, ¡ciertamente, Dios está bien informado de todo cuanto hacéis!",
+          "ref": "Corán 4:135"
+        },
+        {
+          "t": "q",
+          "x": "y que responden a [la llamada de] su Sustentador y son constantes en la oración; y que tienen por norma consultarse entre sí [en todos los asuntos de interés común]; y que gastan en los demás de lo que les damos como sustento;",
+          "ref": "Corán 42:38"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque los montes se moverán, y los collados temblarán; mas no se apartará de ti mi misericordia, ni el pacto de mi paz vacilará, dijo Jehová, el que tiene misericordia de ti.» (Isaías 54:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el protestante: ¿por qué pretender precedencia Islam derechos humanos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que precedencia documentada por textos catorce siglos antes declaraciones Occidente: dignidad, vida, justicia, libertad creencia y protección pactada, y la Biblia misma precedió también en dignidad creación, así pretensión no monopolio islámico sino testimonio ambas revelaciones sobre origen divino derechos."
+        },
+        {
+          "t": "q",
+          "x": "PUES, EN VERDAD, hemos honrado a los hijos de Adán, y los hemos llevado por tierra y por mar, y les hemos dado sustento de las cosas buenas de la vida, y les hemos favorecido por encima de gran parte de Nuestra creación:",
+          "ref": "Corán 17:70"
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.» (Génesis 1:27)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Respondió Jesús: Mi reino no es de este mundo: si de este mundo fuera mi reino, mis servidores pelearían para que yo no fuera entregado á los Judíos: ahora, pues, mi reino no es de aquí.» (Juan 18:36)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن كرامة الإنسان وحق حياته وحماية الضعيف وحرية الاعتقاد وحقوق المرأة أصول في القرآن والكتاب، وأن الحقوق من الله فوق التصويت، وأن سبق الوحيين للإعلانات الحديثة موثق نصيًا لا دعوى احتكار."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que dignidad humana, derecho vida, proteger débil, libertad creencia y derechos mujer son orígenes en Corán y Biblia, que derechos son de Dios sobre votación, y precedencia ambas revelaciones sobre declaraciones modernas está documentada textualmente y no pretensión monopolio."
+        }
+      ]
+    }
+  }
+}
