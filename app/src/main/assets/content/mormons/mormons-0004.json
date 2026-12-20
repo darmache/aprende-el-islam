@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "mormons-0004",
+  "windowId": "mormons",
+  "number": 4,
+  "status": "published",
+  "titles": {
+    "ar": "السلطة الكهنوتية والرئاسة الأولى",
+    "es": "La autoridad sacerdotal y la Primera Presidencia"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يقول المورموني إن السلطة الكهنوتية استعيدت بسميث عبر يوحنا وبطرس ويعقوب، ونرد بأن القرآن لم يذكر كهنوتًا أهارونيًا وملكيًا مستعادًا ولا مفاتيح هيكل سرية، والكتاب يقدم كهنة المؤمنين جميعًا وقداسة كل مؤمن، فالهرم الكهنوتي المورموني بمفاتيحه وأسراره اجتهاد تنظيمي حديث لا نص وحي قاطع."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el mormón dice que autoridad sacerdotal restaurada por Smith Juan, Pedro y Santiago, y respondemos que el Corán no mencionó sacerdocio aarónico y melquisedec restaurado ni llaves templo secretas, y la Biblia presenta sacerdotes creyentes todos y santidad todo creyente, así jerarquía sacerdotal mormona con llaves y secretos es diligencia organizativa moderna sin texto revelación concluyente."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول المورموني: استعيد الكهنوت بسميث من يوحنا المعمدان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن لم يذكر كهنوتًا أهارونيًا استعيد في نيويورك عام 1829م، وقصة الاستعادة كتبها سميث وحده بعد عقود بلا شهود مستقلين، والكتاب يقدم يوحنا معمدًا نبيًا لا ناقل مفاتيح كهنوتية لرئيس منظمة حديثة، فالادعاء تاريخي متنازع عليه بلا دليل خارجي قاطع في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٍۢ مِّن رِّجَالِكُمْ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّۦنَ ۗ وَكَانَ ٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمًۭا",
+          "ref": "الأحزاب: 40"
+        },
+        {
+          "t": "q",
+          "x": "أَمْ لَهُمْ شُرَكَٰٓؤُا۟ شَرَعُوا۟ لَهُم مِّنَ ٱلدِّينِ مَا لَمْ يَأْذَنۢ بِهِ ٱللَّهُ ۚ وَلَوْلَا كَلِمَةُ ٱلْفَصْلِ لَقُضِىَ بَيْنَهُمْ ۗ وَإِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌۭ",
+          "ref": "الشورى: 21"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ثُمَّ دَخَلَ أَيْضًا إِلَى ٱلْمَجْمَعِ، وَكَانَ هُنَاكَ رَجُلٌ يَدُهُ يَابِسَةٌ.» (مرقس 3:1)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُمْ: «فَبِمَاذَا ٱعْتَمَدْتُمْ؟». فَقَالُوا: «بِمَعْمُودِيَّةِ يُوحَنَّا».» (أعمال الرسل 19:3)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول المورموني: بطرس ويعقوب ويوحنا أعطوه مفاتيح الملكوت؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن نص المفاتيح في الأناجيل لاعتراف بطرس بالمسيح في سياق رسالة لا لتوريث هيكل سري في أمريكا الحديثة، والقرآن قرر أن الملك لله وحده يؤتيه من يشاء، والكتاب يقدم مملكة المسيح ليست من هذا العالم، فمفاتيح الهيكل المورمونية إضافة تنظيمية لا نص إنجيلي قاطع ولا قرآني."
+        },
+        {
+          "t": "q",
+          "x": "قُلِ ٱللَّهُمَّ مَٰلِكَ ٱلْمُلْكِ تُؤْتِى ٱلْمُلْكَ مَن تَشَآءُ وَتَنزِعُ ٱلْمُلْكَ مِمَّن تَشَآءُ وَتُعِزُّ مَن تَشَآءُ وَتُذِلُّ مَن تَشَآءُ ۖ بِيَدِكَ ٱلْخَيْرُ ۖ إِنَّكَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌۭ",
+          "ref": "ال عمران: 26"
+        },
+        {
+          "t": "q",
+          "x": "مَا تَعْبُدُونَ مِن دُونِهِۦٓ إِلَّآ أَسْمَآءًۭ سَمَّيْتُمُوهَآ أَنتُمْ وَءَابَآؤُكُم مَّآ أَنزَلَ ٱللَّهُ بِهَا مِن سُلْطَٰنٍ ۚ إِنِ ٱلْحُكْمُ إِلَّا لِلَّهِ ۚ أَمَرَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ ۚ ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+          "ref": "يوسف: 40"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأُعْطِيكَ مَفَاتِيحَ مَلَكُوتِ ٱلسَّمَاوَاتِ، فَكُلُّ مَا تَرْبِطُهُ عَلَى ٱلْأَرْضِ يَكُونُ مَرْبُوطًا فِي ٱلسَّمَاوَاتِ. وَكُلُّ مَا تَحُلُّهُ عَلَى ٱلْأَرْضِ يَكُونُ مَحْلُولًا فِي ٱلسَّمَاوَاتِ».» (متى 16:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَجَابَ يَسُوعُ: «مَمْلَكَتِي لَيْسَتْ مِنْ هَذَا ٱلْعَالَمِ. لَوْ كَانَتْ مَمْلَكَتِي مِنْ هَذَا ٱلْعَالَمِ، لَكَانَ خُدَّامِي يُجَاهِدُونَ لِكَيْ لَا أُسَلَّمَ إِلَى ٱلْيَهُودِ. وَلَكِنِ ٱلْآنَ لَيْسَتْ مَمْلَكَتِي مِنْ هُنَا».» (يوحنا 18:36)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول المورموني: رئيس الكنيسة يتكلم باسم المسيح كالرسل الأوائل؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن قرر ختم النبوة بمحمد وجعل الرسل رسل الله لا رؤساء منظمات بعده، ودعوى النطق باسم المسيح لرئيس حديث بلا نص قاطع باطلة، والكتاب يقدم الرسل الأوائل معروفين بأسمائهم وشهاداتهم لا مجلسًا يدّعي مفاتيح سرية للهيكل والخلاص الحصري، فالسلطة الرسالية التاريخية لا تورّث لرئيس منظمة أمريكية حديثة."
+        },
+        {
+          "t": "q",
+          "x": "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٍۢ مِّن رِّجَالِكُمْ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّۦنَ ۗ وَكَانَ ٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمًۭا",
+          "ref": "الأحزاب: 40"
+        },
+        {
+          "t": "q",
+          "x": "وَجَٰهِدُوا۟ فِى ٱللَّهِ حَقَّ جِهَادِهِۦ ۚ هُوَ ٱجْتَبَىٰكُمْ وَمَا جَعَلَ عَلَيْكُمْ فِى ٱلدِّينِ مِنْ حَرَجٍۢ ۚ مِّلَّةَ أَبِيكُمْ إِبْرَٰهِيمَ ۚ هُوَ سَمَّىٰكُمُ ٱلْمُسْلِمِينَ مِن قَبْلُ وَفِى هَٰذَا لِيَكُونَ ٱلرَّسُولُ شَهِيدًا عَلَيْكُمْ وَتَكُونُوا۟ شُهَدَآءَ عَلَى ٱلنَّاسِ ۚ فَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ وَٱعْتَصِمُوا۟ بِٱللَّهِ هُوَ مَوْلَىٰكُمْ ۖ فَنِعْمَ ٱلْمَوْلَىٰ وَنِعْمَ ٱلنَّصِيرُ",
+          "ref": "الحج: 78"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَيَنْبَغِي أَنَّ ٱلرِّجَالَ ٱلَّذِينَ ٱجْتَمَعُوا مَعَنَا كُلَّ ٱلزَّمَانِ ٱلَّذِي فِيهِ دَخَلَ إِلَيْنَا ٱلرَّبُّ يَسُوعُ وَخَرَجَ،» (أعمال الرسل 1:21)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتُمْ فَجِنْسٌ مُخْتَارٌ، وَكَهَنُوتٌ مُلُوكِيٌّ، أُمَّةٌ مُقَدَّسَةٌ، شَعْبُ ٱقْتِنَاءٍ، لِكَيْ تُخْبِرُوا بِفَضَائِلِ ٱلَّذِي دَعَاكُمْ مِنَ ٱلظُّلْمَةِ إِلَى نُورِهِ ٱلْعَجِيبِ.» (1 بطرس 2:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول المورموني: الرئاسة الأولى تقودنا بوحي مستمر؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن ادعاء وحي مستمر لرئاسة بشرية يبرر تغيراتها في التعدد والكهنوت والهيكل عبر عقود، والقرآن قرر اكتمال الدين وختم النبوة، والكتاب ينهى عن تقديم أقوال الرؤساء كأنها كلام الرب، فالقيادة النصيحة بالدليل مقبولة والوحي المستمر الملزم لمؤسسة مرفوض في الوحيين معًا."
+        },
+        {
+          "t": "q",
+          "x": "حُرِّمَتْ عَلَيْكُمُ ٱلْمَيْتَةُ وَٱلدَّمُ وَلَحْمُ ٱلْخِنزِيرِ وَمَآ أُهِلَّ لِغَيْرِ ٱللَّهِ بِهِۦ وَٱلْمُنْخَنِقَةُ وَٱلْمَوْقُوذَةُ وَٱلْمُتَرَدِّيَةُ وَٱلنَّطِيحَةُ وَمَآ أَكَلَ ٱلسَّبُعُ إِلَّا مَا ذَكَّيْتُمْ وَمَا ذُبِحَ عَلَى ٱلنُّصُبِ وَأَن تَسْتَقْسِمُوا۟ بِٱلْأَزْلَٰمِ ۚ ذَٰلِكُمْ فِسْقٌ ۗ ٱلْيَوْمَ يَئِسَ ٱلَّذِينَ كَفَرُوا۟ مِن دِينِكُمْ فَلَا تَخْشَوْهُمْ وَٱخْشَوْنِ ۚ ٱلْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِى وَرَضِيتُ لَكُمُ ٱلْإِسْلَٰمَ دِينًۭا ۚ فَمَنِ ٱضْطُرَّ فِى مَخْمَصَةٍ غَيْرَ مُتَجَانِفٍۢ لِّإِثْمٍۢ ۙ فَإِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌۭ",
+          "ref": "المائـدة: 3"
+        },
+        {
+          "t": "q",
+          "x": "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٍۢ مِّن رِّجَالِكُمْ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّۦنَ ۗ وَكَانَ ٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمًۭا",
+          "ref": "الأحزاب: 40"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّكُمْ تَرَكْتُمْ وَصِيَّةَ ٱللهِ وَتَتَمَسَّكُونَ بِتَقْلِيدِ ٱلنَّاسِ: غَسْلَ ٱلْأَبَارِيقِ وَٱلْكُؤُوسِ، وَأُمُورًا أُخَرَ كَثِيرَةً مِثْلَ هَذِهِ تَفْعَلُونَ».» (مرقس 7:8)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَزِيدُوا عَلَى ٱلْكَلَامِ ٱلَّذِي أَنَا أُوصِيكُمْ بِهِ وَلَا تُنَقِّصُوا مِنْهُ، لِكَيْ تَحْفَظُوا وَصَايَا ٱلرَّبِّ إِلَهِكُمُ ٱلَّتِي أَنَا أُوصِيكُمْ بِهَا.» (تثنية 4:2)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول المورموني: الكهنوت ضروري للخلاص والهيكل؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن جعل الخلاص بالتوبة والإيمان والعمل وفضل الله بلا كهنوت وسيط ولا أسرار هيكل سرية، والكتاب يقدم المؤمنين جميعًا كهنة لله يقتربون مباشرة بصلاة وإيمان، فاحتكار الخلاص في حاملي مفاتيح كهنوتية مورمونية دعوى تنظيمية تناقض عموم كهنوت المؤمنين في النصين."
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "q",
+          "x": "۞ قَالَتِ ٱلْأَعْرَابُ ءَامَنَّا ۖ قُل لَّمْ تُؤْمِنُوا۟ وَلَٰكِن قُولُوٓا۟ أَسْلَمْنَا وَلَمَّا يَدْخُلِ ٱلْإِيمَٰنُ فِى قُلُوبِكُمْ ۖ وَإِن تُطِيعُوا۟ ٱللَّهَ وَرَسُولَهُۥ لَا يَلِتْكُم مِّنْ أَعْمَٰلِكُمْ شَيْـًٔا ۚ إِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌ",
+          "ref": "الحجرات: 14"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتُمْ فَجِنْسٌ مُخْتَارٌ، وَكَهَنُوتٌ مُلُوكِيٌّ، أُمَّةٌ مُقَدَّسَةٌ، شَعْبُ ٱقْتِنَاءٍ، لِكَيْ تُخْبِرُوا بِفَضَائِلِ ٱلَّذِي دَعَاكُمْ مِنَ ٱلظُّلْمَةِ إِلَى نُورِهِ ٱلْعَجِيبِ.» (1 بطرس 2:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱللهُ رُوحٌ. وَٱلَّذِينَ يَسْجُدُونَ لَهُ فَبِالرُّوحِ وَٱلْحَقِّ يَنْبَغِي أَنْ يَسْجُدُوا».» (يوحنا 4:24)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول المورموني: لماذا ترفضون سلطتنا الكهنوتية المستعادة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأننا نرفضها لأنها بلا دليل قاطع في القرآن ولا في سياق الأناجيل الصحيح، وقصص استعادتها كتبها سميث وحده بعد عقود، وثمارها هيكل سري وطبقات كهنوتية ووحي رئاسي متغير، والقرآن جعل المؤمنين جميعًا أئمة هدى بالتقوى لا طبقة مفاتيح سرية، والكتاب يقدم الكهنوت العام لكل مؤمن."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍۢ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًۭا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌۭ",
+          "ref": "الحجرات: 13"
+        },
+        {
+          "t": "q",
+          "x": "إِن يَثْقَفُوكُمْ يَكُونُوا۟ لَكُمْ أَعْدَآءًۭ وَيَبْسُطُوٓا۟ إِلَيْكُمْ أَيْدِيَهُمْ وَأَلْسِنَتَهُم بِٱلسُّوٓءِ وَوَدُّوا۟ لَوْ تَكْفُرُونَ",
+          "ref": "الممتحنة: 2"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتُمْ فَجِنْسٌ مُخْتَارٌ، وَكَهَنُوتٌ مُلُوكِيٌّ، أُمَّةٌ مُقَدَّسَةٌ، شَعْبُ ٱقْتِنَاءٍ، لِكَيْ تُخْبِرُوا بِفَضَائِلِ ٱلَّذِي دَعَاكُمْ مِنَ ٱلظُّلْمَةِ إِلَى نُورِهِ ٱلْعَجِيبِ.» (1 بطرس 2:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَهُ يَسُوعُ: «إِنَّ أَوَّلَ كُلِّ ٱلْوَصَايَا هِيَ: ٱسْمَعْ يَا إِسْرَائِيلُ. ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (مرقس 12:29)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el mormón: ¿sacerdocio restaurado con Smith por Juan Bautista?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán no mencionó sacerdocio aarónico restaurado Nueva York 1829, y relato restauración escribió Smith solo décadas después sin testigos independientes, y la Biblia presenta Juan bautista profeta no transmisor llaves sacerdotales presidente organización moderna, así pretensión histórica disputada sin prueba externa concluyente ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "[Y sabed, Oh creyentes, que] Muhámmad no es el padre de ninguno de vuestros hombres, sino el Enviado de Dios y el Sello de todos los Profetas. Y Dios tiene en verdad pleno conocimiento de todo.",
+          "ref": "Corán 33:40"
+        },
+        {
+          "t": "q",
+          "x": "¿Es que [esos que desean sólo esta vida] creen en fuerzas que supuestamente tienen parte en la divinidad de Dios, las cuales les imponen como ley moral algo que Dios no ha sancionado?Pero de no ser por el decreto [divino] del juicio final, todo habría sido en verdad decidido entre ellos [en esta vida]: realmente, un castigo doloroso aguarda a los malhechores [en la Otra Vida].",
+          "ref": "Corán 42:21"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y OTRA vez entró en la sinagoga; y había allí un hombre que tenía una mano seca.» (Marcos 3:1)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces dijo: ¿En qué pues sois bautizados? Y ellos dijeron: En el bautismo de Juan.» (Hechos 19:3)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el mormón: ¿Pedro, Santiago y Juan le dieron llaves reino?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que texto llaves Evangelios fue confesión Pedro Cristo contexto misión no heredar templo secreto América moderna, y el Corán afirmó reino solo Dios lo da quien quiere, y la Biblia presenta reino Cristo no es este mundo, así llaves templo mormonas son añadidura organizativa sin texto evangélico concluyente ni coránico."
+        },
+        {
+          "t": "q",
+          "x": "DI: \"¡Oh Dios, Señor de todo el dominio! Tú das el dominio a quien Tú quieres y se lo quitas a quien Tú quieres; Tú exaltas a quien Tú quieres y humillas a quien Tú quieres. En Tu mano está todo el bien. Ciertamente, Tú tienes el poder para disponer cualquier cosa.",
+          "ref": "Corán 3:26"
+        },
+        {
+          "t": "q",
+          "x": "“Todo lo que adoráis en vez de Dios no son sino nombres [vacíos] que habéis inventado --vosotros y vuestros antepasados-- [y] para los cuales Dios no ha hecho descender autorización alguna. El dictamen [de qué es cierto y qué falso] pertenece sólo a Dios --[y] Él ha ordenado que no adoréis a nada excepto a Él; esta es la [única] fe verdadera; pero la mayoría de la gente no lo sabe.",
+          "ref": "Corán 12:40"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y á ti daré las llaves del reino de los cielos; y todo lo que ligares en la tierra será ligado en los cielos; y todo lo que desatares en la tierra será desatado en los cielos.» (Mateo 16:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Respondió Jesús: Mi reino no es de este mundo: si de este mundo fuera mi reino, mis servidores pelearían para que yo no fuera entregado á los Judíos: ahora, pues, mi reino no es de aquí.» (Juan 18:36)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el mormón: ¿presidente de Iglesia habla en nombre de Cristo como apóstoles primeros?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán afirmó sello de profecía con Mahoma e hizo a enviados enviados de Dios y no presidentes de organizaciones después de él, y pretender que un presidente moderno habla en nombre de Cristo sin texto es vano, y la Biblia presenta apóstoles primeros conocidos por nombres y testimonios y no a consejo de llaves secretas exclusivas, así autoridad apostólica no se hereda a presidente moderno."
+        },
+        {
+          "t": "q",
+          "x": "[Y sabed, Oh creyentes, que] Muhámmad no es el padre de ninguno de vuestros hombres, sino el Enviado de Dios y el Sello de todos los Profetas. Y Dios tiene en verdad pleno conocimiento de todo.",
+          "ref": "Corán 33:40"
+        },
+        {
+          "t": "q",
+          "x": "Y esforzaos por la causa de Dios con todo el esfuerzo que Le es debido: Él os ha elegido [como portadores de Su mensaje], y no os ha impuesto ninguna dificultad en [lo relativo a] la religión, [y ha hecho que sigáis] la fe de vuestro padre Abraham.Él os ha llamado --antes, y también en esta [escritura divina]-- \"los que se han sometido a Dios\", para que el Enviado dé testimonio de la verdad ante vosotros, y para que vosotros deis testimonio de ella ante toda la humanidad.Sed, pues, constantes en la oración, y pagad el impuesto de purificación, y aferraos a Dios. Él es vuestro Señor Supremo: ¡qué excelente Señor Supremo, y qué excelente Auxiliador!",
+          "ref": "Corán 22:78"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Conviene, pues, que de estos hombres que han estado juntos con nosotros todo el tiempo que el Señor Jesús entró y salió entre nosotros,» (Hechos 1:21)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas vosotros sois linaje escogido, real sacerdocio, gente santa, pueblo adquirido, para que anunciéis las virtudes de aquel que os ha llamado de las tinieblas á su luz admirable:» (1 Pedro 2:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el mormón: ¿Primera Presidencia nos dirige revelación continua?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que pretender revelación continua presidencia humana justifica cambios poligamia, sacerdocio y templo durante décadas, y el Corán afirmó religión completa y sello profecía, y la Biblia prohíbe presentar dichos presidentes como palabra Señor, así liderazgo consejero con prueba aceptable y revelación continua obligatoria institución rechazada ambas revelaciones juntas."
+        },
+        {
+          "t": "q",
+          "x": "OS ESTÁ prohibido todo animal hallado muerto, la sangre, la carne de cerdo y aquello sobre lo que se ha invocado un nombre distinto del de Dios, y el animal muerto por asfixia, o apaleado, o de una caída, o de una cornada o devorado por una fiera, salvo si estando aún vivo lo sacrificáis [vosotros]; y [os está prohibido] todo aquello que haya sido sacrificado en altares idólatras.Y [os está prohibido] que intentéis saber por medio de la adivinación lo que el futuro os depara: esto es una abominación.Hoy quienes se empeñan en negar la verdad han perdido toda esperanza de [que abandonéis] vuestra religión: ¡no les temáis, pues, a ellos, sino temedme a Mí!Hoy he perfeccionado para vosotros vuestra ley religiosa y os he otorgado la medida completa de Mis bendiciones, y he dispuesto que el autosometimiento a Mí sea vuestra religión.Pero quien se vea empujado [a usar lo prohibido] por necesidad extrema y no con ánimo de transgredir --ciertamente, Dios es indulgente, dispensador de gracia.",
+          "ref": "Corán 5:3"
+        },
+        {
+          "t": "q",
+          "x": "[Y sabed, Oh creyentes, que] Muhámmad no es el padre de ninguno de vuestros hombres, sino el Enviado de Dios y el Sello de todos los Profetas. Y Dios tiene en verdad pleno conocimiento de todo.",
+          "ref": "Corán 33:40"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque dejando el mandamiento de Dios, tenéis la tradición de los hombres; las lavaduras de los jarros y de los vasos de beber: y hacéis otras muchas cosas semejantes.» (Marcos 7:8)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No añadiréis á la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordeno.» (Deuteronomio 4:2)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el mormón: ¿sacerdocio necesario salvación y templo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán hizo salvación por arrepentimiento, fe, obra y favor Dios sin sacerdocio mediador ni secretos templo ocultos, y la Biblia presenta creyentes todos sacerdotes Dios se acercan directamente oración y fe, así monopolizar salvación portadores llaves sacerdotales mormonas es pretensión organizativa contradice generalidad sacerdocio creyentes ambos textos."
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "q",
+          "x": "LOS BEDUINOS dicen: “Hemos llegado a creer.”Di[-les, Oh Muhámmad]: “No habéis llegado [aún] a creer; decid, más bien: ‘Nos hemos sometido [externamente]’ –pues la [verdadera] fe no ha entrado aún en vuestros corazones. Pero si obedecéis [realmente] a Dios y a Su Enviado, Él no dejará que se pierda nada de vuestras obras: pues, ciertamente, Dios es indulgente, dispensador de gracia.”",
+          "ref": "Corán 49:14"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas vosotros sois linaje escogido, real sacerdocio, gente santa, pueblo adquirido, para que anunciéis las virtudes de aquel que os ha llamado de las tinieblas á su luz admirable:» (1 Pedro 2:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Dios es Espíritu; y los que le adoran, en espíritu y en verdad es necesario que adoren.» (Juan 4:24)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el mormón: ¿por qué rechazáis nuestra autoridad sacerdotal restaurada?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la rechazamos porque carece prueba concluyente en el Corán ni contexto Evangelios correcto, y relatos restauración escribió Smith solo décadas después, y frutos son templo secreto, clases sacerdotales y revelación presidencial cambiante, y el Corán hizo creyentes todos imanes guía piedad no clase llaves secretas, y la Biblia presenta sacerdocio general todo creyente."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh gentes! Ciertamente, os hemos creado a todos de varón y hembra, y os hemos hecho naciones y tribus, para que os reconozcáis unos a otros. Realmente, el más noble de vosotros ante Dios es aquel que es más profundamente consciente de Él. Ciertamente, Dios es omnisciente, consciente de todo.",
+          "ref": "Corán 49:13"
+        },
+        {
+          "t": "q",
+          "x": "Si consiguieran venceros, seguirían [aún] siendo enemigos vuestros, y alargarían sus manos y sus lenguas contra vosotros para haceros daño: porque desean que vosotros [también] neguéis la verdad.",
+          "ref": "Corán 60:2"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas vosotros sois linaje escogido, real sacerdocio, gente santa, pueblo adquirido, para que anunciéis las virtudes de aquel que os ha llamado de las tinieblas á su luz admirable:» (1 Pedro 2:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús le respondió: El primer mandamiento de todos es: Oye, Israel, el Señor nuestro Dios, el Señor uno es.» (Marcos 12:29)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن قصص استعادة الكهنوت المورموني كتبها سميث وحده بعد عقود بلا شهود مستقلين، وأن نص المفاتيح الإنجيلي لا يورث هيكلًا سريًا أمريكيًا حديثًا، وأن القرآن والكتاب جعلا جميع المؤمنين كهنة وقديسين لله بلا طبقة مفاتيح سرية، وأن ادعاءات الطبقات الممسوحة والحاكمة والمفاتيح الملكية اجتهادات تنظيمية لا نص قاطع في الوحيين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que relatos restauración sacerdocio mormón escribió Smith solo décadas después sin testigos independientes, que texto llaves evangélico no hereda templo secreto americano moderno, que Corán y Biblia hicieron creyentes todos sacerdotes y santos Dios sin clase llaves secretas, y pretensiones clases ungidas, gobernantes y llaves melquisedec son diligencias organizativas sin texto concluyente ambas revelaciones."
+        }
+      ]
+    }
+  }
+}

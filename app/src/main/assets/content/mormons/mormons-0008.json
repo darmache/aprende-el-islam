@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "mormons-0008",
+  "windowId": "mormons",
+  "number": 8,
+  "status": "published",
+  "titles": {
+    "ar": "ولادة يسوع عند المورمون",
+    "es": "El nacimiento de Jesús entre los mormones"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يقول المورموني إن يسوع وُلد ابنًا حرفيًا لآب جسماني من مريم، ونرد بأن القرآن يقرر ولادة عيسى بشرًا من مريم بكلمة الله بلا أب بشري ولا أب إلهي جسماني، والكتاب يقدم الحمل من الروح القدس معجزة نبوية لا بنوة حرفية مولودة من صلب إله في عقيدة منظمتكم الخاصة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el mormón dice que Jesús nació hijo literal de Padre corpóreo de María, y respondemos que el Corán afirma nacimiento de Jesús humano de María con palabra de Dios sin padre humano ni padre divino corpóreo, y la Biblia presenta concepción por Espíritu Santo milagro profético no filiación literal nacida lomo dios en creencia propia vuestra organización."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول المورموني: يسوع ابن حرفي للآب قبل مريم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن قال لم يلد ولم يولد، وسمّى عيسى ابن مريم بشرًا ولد بكلمة الله وروح منه بلا أب بشري، والكتاب يقدم الحمل من الروح القدس بلا رجل معجزة نبوية، فالبنوة الحرفية الجسمانية لإله عقيدة مورمونية تناقض نفي الولد في سورة الإخلاص وبشارة الملائكة به بشرًا في الوحيين معًا."
+        },
+        {
+          "t": "q",
+          "x": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "ref": "الإخلاص: 3"
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ يُبَشِّرُكِ بِكَلِمَةٍۢ مِّنْهُ ٱسْمُهُ ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ وَجِيهًۭا فِى ٱلدُّنْيَا وَٱلْءَاخِرَةِ وَمِنَ ٱلْمُقَرَّبِينَ",
+          "ref": "ال عمران: 45"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَتْ مَرْيَمُ لِلْمَلَاكِ: «كَيْفَ يَكُونُ هَذَا وَأَنَا لَسْتُ أَعْرِفُ رَجُلًا؟».» (لوقا 1:34)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ ٱلْمَلَاكُ وَقَالَ لَها: «اَلرُّوحُ ٱلْقُدُسُ يَحِلُّ عَلَيْكِ، وَقُوَّةُ ٱلْعَلِيِّ تُظَلِّلُكِ، فَلِذَلِكَ أَيْضًا ٱلْقُدُّوسُ ٱلْمَوْلُودُ مِنْكِ يُدْعَى ٱبْنَ ٱللهِ.» (لوقا 1:35)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول المورموني: ولادة يسوع ليست عذرية كاملة عندنا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن قال مريم لم يمسسها بشر وتساءلت أنى يكون لي غلام، وأُجيبت بكلمة الله الخالقة، والكتاب يقول الحمل من الروح القدس بلا معرفة رجل، فالعذرية الكاملة ثابتة في الوحيين، وإنكارها أو تقصيرها اجتهاد منظمتكم لا يغير حقيقة الولادة المعجزة البشرية من مريم العذراء ذاتها."
+        },
+        {
+          "t": "q",
+          "x": "قَالَتْ رَبِّ أَنَّىٰ يَكُونُ لِى وَلَدٌۭ وَلَمْ يَمْسَسْنِى بَشَرٌۭ ۖ قَالَ كَذَٰلِكِ ٱللَّهُ يَخْلُقُ مَا يَشَآءُ ۚ إِذَا قَضَىٰٓ أَمْرًۭا فَإِنَّمَا يَقُولُ لَهُۥ كُن فَيَكُونُ",
+          "ref": "ال عمران: 47"
+        },
+        {
+          "t": "q",
+          "x": "قَالَتْ أَنَّىٰ يَكُونُ لِى غُلَٰمٌۭ وَلَمْ يَمْسَسْنِى بَشَرٌۭ وَلَمْ أَكُ بَغِيًّۭا",
+          "ref": "مريم: 20"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَتْ مَرْيَمُ لِلْمَلَاكِ: «كَيْفَ يَكُونُ هَذَا وَأَنَا لَسْتُ أَعْرِفُ رَجُلًا؟».» (لوقا 1:34)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ ٱلْمَلَاكُ وَقَالَ لَها: «اَلرُّوحُ ٱلْقُدُسُ يَحِلُّ عَلَيْكِ، وَقُوَّةُ ٱلْعَلِيِّ تُظَلِّلُكِ، فَلِذَلِكَ أَيْضًا ٱلْقُدُّوسُ ٱلْمَوْلُودُ مِنْكِ يُدْعَى ٱبْنَ ٱللهِ.» (لوقا 1:35)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول المورموني: نحن لا نحتفل بميلاد يسوع كعيد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن ذكر عيسى يوم ولد ويوم يموت ويوم يبعث حيًا سلامًا، لكنه لم يشرع عيد ميلاد سنويًا، والكتاب لا يذكر تاريخ ميلاد ولا أمر بالاحتفال، فرفض العيد متفق فيه، والخلاف في طبيعة المولود ابنًا حرفيًا جسمانيًا لا بشرًا نبيًا بكلمة الله في عقيدة منظمتكم."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلسَّلَٰمُ عَلَىَّ يَوْمَ وُلِدتُّ وَيَوْمَ أَمُوتُ وَيَوْمَ أُبْعَثُ حَيًّۭا",
+          "ref": "مريم: 33"
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ يُبَشِّرُكِ بِكَلِمَةٍۢ مِّنْهُ ٱسْمُهُ ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ وَجِيهًۭا فِى ٱلدُّنْيَا وَٱلْءَاخِرَةِ وَمِنَ ٱلْمُقَرَّبِينَ",
+          "ref": "ال عمران: 45"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَهَا أَنْتِ سَتَحْبَلِينَ وَتَلِدِينَ ٱبْنًا وَتُسَمِّينَهُ يَسُوعَ.» (لوقا 1:31)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَسَتَلِدُ ٱبْنًا وَتَدْعُو ٱسْمَهُ يَسُوعَ. لِأَنَّهُ يُخَلِّصُ شَعْبَهُ مِنْ خَطَايَاهُمْ».» (متى 1:21)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول المورموني: الملائكة بشرت مريم بمولود إلهي جسماني؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن قال الملائكة بشرت مريم بيسوع المسيح كلمة الله وروح منه وجيهًا في الدنيا والآخرة، والكتاب قدم بشارة جبرائيل بولد اسمه يسوع مبارك، فالبشارة بابن بشر مكرم لا بابن حرفي مولود من صلب إله جسماني، والقرب من الله مقام نبوي لا بنوة جسمانية حرفية في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ يُبَشِّرُكِ بِكَلِمَةٍۢ مِّنْهُ ٱسْمُهُ ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ وَجِيهًۭا فِى ٱلدُّنْيَا وَٱلْءَاخِرَةِ وَمِنَ ٱلْمُقَرَّبِينَ",
+          "ref": "ال عمران: 45"
+        },
+        {
+          "t": "q",
+          "x": "وَيُكَلِّمُ ٱلنَّاسَ فِى ٱلْمَهْدِ وَكَهْلًۭا وَمِنَ ٱلصَّٰلِحِينَ",
+          "ref": "ال عمران: 46"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَهَا أَنْتِ سَتَحْبَلِينَ وَتَلِدِينَ ٱبْنًا وَتُسَمِّينَهُ يَسُوعَ.» (لوقا 1:31)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَذَا يَكُونُ عَظِيمًا، وَٱبْنَ ٱلْعَلِيِّ يُدْعَى، وَيُعْطِيهِ ٱلرَّبُّ ٱلْإِلَهُ كُرْسِيَّ دَاوُدَ أَبِيهِ،» (لوقا 1:32)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول المورموني: يسوع وُلد إلهيًا بشريًا بطبيعتين عند الكنائس؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسلم يرفض طبيعتين إلهية وبشرية وطبيعة ثالثة حرفية جسمانية مورمونية، والقرآن جعله بشرًا رسولًا بكلمة الله وروح منه، والكتاب يقدمه إنسانًا كاملًا مولودًا من مريم مسيحًا ممسوحًا من الله، فالولادة النبوية واحدة بشرية بمعجزة كلمته الخالقة لا تركيب طبيعتين ولا بنوة جسمانية حرفية في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ يُبَشِّرُكِ بِكَلِمَةٍۢ مِّنْهُ ٱسْمُهُ ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ وَجِيهًۭا فِى ٱلدُّنْيَا وَٱلْءَاخِرَةِ وَمِنَ ٱلْمُقَرَّبِينَ",
+          "ref": "ال عمران: 45"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَٱلْكَلِمَةُ صَارَ جَسَدًا وَحَلَّ بَيْنَنَا، وَرَأَيْنَا مَجْدَهُ، مَجْدًا كَمَا لِوَحِيدٍ مِنَ ٱلْآبِ، مَمْلُوءًا نِعْمَةً وَحَقًّا.» (يوحنا 1:14)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ ٱلْمَلَاكُ وَقَالَ لَها: «اَلرُّوحُ ٱلْقُدُسُ يَحِلُّ عَلَيْكِ، وَقُوَّةُ ٱلْعَلِيِّ تُظَلِّلُكِ، فَلِذَلِكَ أَيْضًا ٱلْقُدُّوسُ ٱلْمَوْلُودُ مِنْكِ يُدْعَى ٱبْنَ ٱللهِ.» (لوقا 1:35)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول المورموني: لماذا تنكرون وجود يسوع قبل مريم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن قال إن مثل عيسى عند الله كمثل آدم خلقه من تراب ثم قال له كن فيكون، فالمثلية في الخلق بأمر الله لا وجود أخوي روحي أزلي من صلب إله جسماني، والكتاب يقدم ولادته من مريم بداية ظهوره البشري الرسالي، فالسبق المزعوم كأخ أكبر روحي إضافة منظمة لا ولادة موثقة في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ مَثَلَ عِيسَىٰ عِندَ ٱللَّهِ كَمَثَلِ ءَادَمَ ۖ خَلَقَهُۥ مِن تُرَابٍۢ ثُمَّ قَالَ لَهُۥ كُن فَيَكُونُ",
+          "ref": "ال عمران: 59"
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ يُبَشِّرُكِ بِكَلِمَةٍۢ مِّنْهُ ٱسْمُهُ ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ وَجِيهًۭا فِى ٱلدُّنْيَا وَٱلْءَاخِرَةِ وَمِنَ ٱلْمُقَرَّبِينَ",
+          "ref": "ال عمران: 45"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَهَا أَنْتِ سَتَحْبَلِينَ وَتَلِدِينَ ٱبْنًا وَتُسَمِّينَهُ يَسُوعَ.» (لوقا 1:31)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَٱلْكَلِمَةُ صَارَ جَسَدًا وَحَلَّ بَيْنَنَا، وَرَأَيْنَا مَجْدَهُ، مَجْدًا كَمَا لِوَحِيدٍ مِنَ ٱلْآبِ، مَمْلُوءًا نِعْمَةً وَحَقًّا.» (يوحنا 1:14)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el mormón: ¿Jesús es hijo literal del Padre antes de María?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán dijo no engendra ni engendrado, y llamó a Jesús hijo de María humano nacido con palabra de Dios y espíritu de Él sin padre humano, y la Biblia presenta concepción por Espíritu Santo sin varón milagro profético, así filiación literal corporal a dios es creencia mormona contradice negar hijo en sura Ikhlas y anuncio de ángeles de él humano en ambas revelaciones juntas."
+        },
+        {
+          "t": "q",
+          "x": "“No engendra, ni ha sido engendrado;",
+          "ref": "Corán 112:3"
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que los ángeles dijeron: \"¡Oh María! En verdad, Dios te anuncia la buena nueva, mediante una palabra procedente de Él, [de un hijo] que será conocido como el Ungido Jesús, hijo de María; de gran eminencia en este mundo y en la Otra Vida, y [será] de los allegados a Dios.",
+          "ref": "Corán 3:45"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces María dijo al ángel: ¿Cómo será esto? porque no conozco varón.» (Lucas 1:34)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo el ángel le dijo: El Espíritu Santo vendrá sobre ti, y la virtud del Altísimo te hará sombra; por lo cual también lo Santo que nacerá, será llamado Hijo de Dios.» (Lucas 1:35)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el mormón: ¿nacimiento de Jesús no es virginal completo entre nosotros?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán dijo a María no la tocó humano y preguntó cómo tendré hijo, y se respondió con palabra creadora de Dios, y la Biblia dice concepción por Espíritu Santo sin conocer varón, así virginidad completa probada en ambas revelaciones, y negarla o reducirla es diligencia de vuestra organización que no cambia realidad de nacimiento humano milagroso de María Virgen misma."
+        },
+        {
+          "t": "q",
+          "x": "Dijo: \"¡Oh Sustentador mío! ¿Cómo podré tener un hijo, si ningún hombre me ha tocado?\"Respondió [el ángel]: \"Así ha de ser: Dios crea lo que Él quiere: cuando dispone un asunto, le dice tan sólo: “Sé” --y es.",
+          "ref": "Corán 3:47"
+        },
+        {
+          "t": "q",
+          "x": "Ella dijo: “¿Cómo voy a tener un hijo si ningún hombre me ha tocado? --pues, no he sido una mujer licenciosa.”",
+          "ref": "Corán 19:20"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces María dijo al ángel: ¿Cómo será esto? porque no conozco varón.» (Lucas 1:34)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo el ángel le dijo: El Espíritu Santo vendrá sobre ti, y la virtud del Altísimo te hará sombra; por lo cual también lo Santo que nacerá, será llamado Hijo de Dios.» (Lucas 1:35)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el mormón: ¿no celebramos nacimiento de Jesús como fiesta?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán mencionó a Jesús día nació, día muere y día resucita vivo paz, pero no legisló fiesta de nacimiento anual, y la Biblia no menciona fecha de nacimiento ni mandó celebrar, así rechazar fiesta está acordado, y diferencia está naturaleza de nacido hijo literal corporal y no humano profeta con palabra de Dios en creencia de vuestra organización."
+        },
+        {
+          "t": "q",
+          "x": "“¡Y la paz fue conmigo el día en que nací, y [será conmigo] el día en que muera, y el día en que sea devuelto [de nuevo] a la vida!”",
+          "ref": "Corán 19:33"
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que los ángeles dijeron: \"¡Oh María! En verdad, Dios te anuncia la buena nueva, mediante una palabra procedente de Él, [de un hijo] que será conocido como el Ungido Jesús, hijo de María; de gran eminencia en este mundo y en la Otra Vida, y [será] de los allegados a Dios.",
+          "ref": "Corán 3:45"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y he aquí, concebirás en tu seno, y parirás un hijo, y llamarás su nombre JESUS.» (Lucas 1:31)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y parirá un hijo, y llamarás su nombre JESUS, porque él salvará á su pueblo de sus pecados.» (Mateo 1:21)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el mormón: ¿ángeles anunciaron a María nacimiento divino corporal?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán dijo ángeles anunciaron a María Jesús Mesías, palabra de Dios y espíritu de Él, distinguido en este mundo y otro, y la Biblia presentó anuncio de Gabriel de hijo nombre Jesús bendito, así anuncio es de hijo humano honrado y no hijo literal nacido del lomo de dios corpóreo, y cercanía a Dios es rango profético y no filiación corporal literal en ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que los ángeles dijeron: \"¡Oh María! En verdad, Dios te anuncia la buena nueva, mediante una palabra procedente de Él, [de un hijo] que será conocido como el Ungido Jesús, hijo de María; de gran eminencia en este mundo y en la Otra Vida, y [será] de los allegados a Dios.",
+          "ref": "Corán 3:45"
+        },
+        {
+          "t": "q",
+          "x": "Y hablará a la gente desde la cuna y de adulto, y será de los justos.\"",
+          "ref": "Corán 3:46"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y he aquí, concebirás en tu seno, y parirás un hijo, y llamarás su nombre JESUS.» (Lucas 1:31)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Este será grande, y será llamado Hijo del Altísimo: y le dará el Señor Dios el trono de David su padre:» (Lucas 1:32)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el mormón: ¿Jesús nació divino humano dos naturalezas entre Iglesias?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que musulmán rechaza dos naturalezas divina y humana y tercera naturaleza literal corporal mormona, y el Corán lo hizo humano enviado con palabra de Dios y espíritu de Él, y la Biblia lo presenta humano completo nacido de María Cristo ungido por Dios, así nacimiento profético es uno humano con milagro de su palabra creadora y no composición de dos naturalezas ni filiación corporal literal en ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que los ángeles dijeron: \"¡Oh María! En verdad, Dios te anuncia la buena nueva, mediante una palabra procedente de Él, [de un hijo] que será conocido como el Ungido Jesús, hijo de María; de gran eminencia en este mundo y en la Otra Vida, y [será] de los allegados a Dios.",
+          "ref": "Corán 3:45"
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.» (Juan 1:14)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo el ángel le dijo: El Espíritu Santo vendrá sobre ti, y la virtud del Altísimo te hará sombra; por lo cual también lo Santo que nacerá, será llamado Hijo de Dios.» (Lucas 1:35)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el mormón: ¿por qué negáis existencia de Jesús antes de María?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán dijo ejemplo de Jesús ante Dios es como ejemplo de Adán, lo creó de tierra y le dijo sé y fue, así semejanza está en creación por orden de Dios, no en hermandad espiritual eterna, y la Biblia presenta su nacimiento de María inicio de misión, así precedencia como hermano mayor espiritual es añadidura sin texto en ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "Ciertamente, para Dios, la naturaleza de Jesús es como la naturaleza de Adán, a quien Él creó de tierra y luego le dijo: \"Sé\" --y es.",
+          "ref": "Corán 3:59"
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que los ángeles dijeron: \"¡Oh María! En verdad, Dios te anuncia la buena nueva, mediante una palabra procedente de Él, [de un hijo] que será conocido como el Ungido Jesús, hijo de María; de gran eminencia en este mundo y en la Otra Vida, y [será] de los allegados a Dios.",
+          "ref": "Corán 3:45"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y he aquí, concebirás en tu seno, y parirás un hijo, y llamarás su nombre JESUS.» (Lucas 1:31)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.» (Juan 1:14)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن القرآن قدم ولادة عيسى بشرًا من مريم بكلمة الله بلا أب بشري ولا أب إلهي جسماني وبشارة الملائكة به وجيهًا مقربًا، وأن الكتاب أثبت الحمل العذري بولادة بشرية نبوية، وأن وجود يسوع أخًا أكبر روحيًا وابنًا حرفيًا قبل مريم إضافة منظمة لا نص، وأن رفض عيد الميلاد السنوي متفق عليه في الوحيين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que el Corán presentó nacimiento de Jesús humano de María con palabra de Dios sin padre humano ni padre divino corpóreo y anuncio de ángeles de él distinguido allegado, que la Biblia probó concepción virginal con nacimiento humano profético, que existencia de Jesús hermano mayor espiritual e hijo literal antes de María es añadidura de organización y no texto, y rechazar fiesta de Navidad anual está acordado en ambas revelaciones."
+        }
+      ]
+    }
+  }
+}

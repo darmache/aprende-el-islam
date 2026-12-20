@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "mormons-0017",
+  "windowId": "mormons",
+  "number": 17,
+  "status": "published",
+  "titles": {
+    "ar": "مسح المرضى عند المورمون",
+    "es": "La unción de los enfermos"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هنا نواجه مسح المرضى عند المورموني: أن شيوخ الكهنوت يمسحون بالزيت ويباركون المرضى، ونرد بأن القرآن أمر بالتداوي والدعاء لله الشافي وحده بلا كهنوت وسيط ولا زيت تكفيري، والكتاب يقدم الصلاة عن المرضى وشفاء الرب بإذنه، فالزيت الكهنوتي ومفاتيح الكهنوت إضافة تنظيمية لا شرط شفاء وحياني في الوحيين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aquí enfrentamos unción enfermos entre mormones: que ancianos sacerdocio ungen aceite y bendicen enfermos, y respondemos que el Corán mandó tratarse y suplicar a Dios sanador solo sin sacerdocio mediador ni aceite expiatorio, y la Biblia presenta orar por enfermos y curación Señor con permiso, así aceite sacerdotal y llaves sacerdocio son añadidura organizativa no condición curación revelada ambas revelaciones."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول المورموني: شيوخ الكهنوت يمسحون المرضى بالزيت؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن أمر بطلب الشفاء من الله وحده بالدعاء والتداوي، ولم يشرع مسحًا زيتيًا كهنوتيًا بمفاتيح مزعومة، والكتاب يقدم الصلاة عن المرضى وشفاء الرب بإذنه وبلا احتكار طبقة كهنوتية، فالمسح بالزيت طقس تنظيمي لا سبب شفاء وحياني في الوحيين معًا."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ",
+          "ref": "الشعراء: 80"
+        },
+        {
+          "t": "q",
+          "x": "وَنُنَزِّلُ مِنَ ٱلْقُرْءَانِ مَا هُوَ شِفَآءٌۭ وَرَحْمَةٌۭ لِّلْمُؤْمِنِينَ ۙ وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا خَسَارًۭا",
+          "ref": "الإسراء: 82"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَمَرِيضٌ أَحَدٌ بَيْنَكُمْ؟ فَلْيَدْعُ شُيُوخَ ٱلْكَنِيسَةِ فَيُصَلُّوا عَلَيْهِ وَيَدْهُنُوهُ بِزَيْتٍ بِٱسْمِ ٱلرَّبِّ،» (يعقوب 5:14)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اِعْتَرِفُوا بَعْضُكُمْ لِبَعْضٍ بِٱلزَلَّاتِ، وَصَلُّوا بَعْضُكُمْ لِأَجْلِ بَعْضٍ، لِكَيْ تُشْفَوْا. طَلِبَةُ ٱلْبَارِّ تَقْتَدِرُ كَثِيرًا فِي فِعْلِهَا.» (يعقوب 5:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول المورموني: الشفاء بيد الله وحده فلا طب ضروري؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن أمر بالتداوي وأثنى على الأطباء في سيرته، وجعل الشفاء بيد الله مع الأخذ بالأسباب، والكتاب يقدم لوقا الطبيب الحبيب مشاركًا في خدمة المؤمنين، فالسبب الطبي لا ينازع قدرة الله، وإنكار العلاج المشروع باسم الكهنوت والزيت نقص في فهم الوحيين معًا في حفظ النفس البريئة."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ",
+          "ref": "الشعراء: 80"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنفِقُوا۟ فِى سَبِيلِ ٱللَّهِ وَلَا تُلْقُوا۟ بِأَيْدِيكُمْ إِلَى ٱلتَّهْلُكَةِ ۛ وَأَحْسِنُوٓا۟ ۛ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُحْسِنِينَ",
+          "ref": "البقرة: 195"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «يُسَلِّمُ عَلَيْكُمْ لُوقَا ٱلطَّبِيبُ ٱلْحَبِيبُ، وَدِيمَاسُ.» (كولوسي 4:14)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «يَسُوعُ ٱلَّذِي مِنَ ٱلنَّاصِرَةِ كَيْفَ مَسَحَهُ ٱللهُ بِٱلرُّوحِ ٱلْقُدُسِ وَٱلْقُوَّةِ، ٱلَّذِي جَالَ يَصْنَعُ خَيْرًا وَيَشْفِي جَمِيعَ ٱلْمُتَسَلِّطِ عَلَيْهِمْ إِبْلِيسُ، لِأَنَّ ٱللهَ كَانَ مَعَهُ.» (أعمال الرسل 10:38)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول المورموني: بركة الكهنوت تشفي المريض بيقين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن لم يجعل بركة بشرية ضمان شفاء، بل جعل الشفاء بيد الله وحده يهبه لمن يشاء، والكتاب يقدم صلاة الإيمان لا سلطان كهنوت مضمون النتائج، فالدعاء للمريض مشروع تطوعًا واليقين الكهنوتي المزعوم ادعاء سلطة بلا نص قاطع في الوحيين معًا."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ",
+          "ref": "الشعراء: 80"
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ أَرْسَلْنَٰكَ إِلَّا رَحْمَةًۭ لِّلْعَٰلَمِينَ",
+          "ref": "الأنبياء: 107"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَصَلَاةُ ٱلْإِيمَانِ تَشْفِي ٱلْمَرِيضَ، وَٱلرَّبُّ يُقِيمُهُ، وَإِنْ كَانَ قَدْ فَعَلَ خَطِيَّةً تُغْفَرُ لَهُ.» (يعقوب 5:15)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول المورموني: شيوخ الكهنوت وحدهم يصلون عن المرضى؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن أمر المؤمنين جميعًا بالدعاء للمريض والتداوي، ولم يحصر الصلاة في طبقة كهنوتية بمفاتيح مزعومة، والكتاب يقدم صلاة المؤمنين جميعًا تشفي المريض بفضل الله، فالمساعدة الروحية حق لكل مؤمن لا امتياز لشيوخ كهنوت يديرون زيارات ومسحًا زيتيًا باسم المفاتيح المستعادة المزعومة."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ",
+          "ref": "الشعراء: 80"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَمَرِيضٌ أَحَدٌ بَيْنَكُمْ؟ فَلْيَدْعُ شُيُوخَ ٱلْكَنِيسَةِ فَيُصَلُّوا عَلَيْهِ وَيَدْهُنُوهُ بِزَيْتٍ بِٱسْمِ ٱلرَّبِّ،» (يعقوب 5:14)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَصَلَاةُ ٱلْإِيمَانِ تَشْفِي ٱلْمَرِيضَ، وَٱلرَّبُّ يُقِيمُهُ، وَإِنْ كَانَ قَدْ فَعَلَ خَطِيَّةً تُغْفَرُ لَهُ.» (يعقوب 5:15)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول المورموني: نرفض مسح المرضى الكاثوليكي التكفيري؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسلم يوافق على رفض مسح كهنوتي يدّعي التكفير عن الذنوب بزيت ومفاتيح، لكنه يثبت الصلاة والتداوي والدعاء لله الشافي وحده، والقرآن جعل الشفاء بيد الله والتداوي سببًا مشروعًا، والكتاب يقدم الزيارة والصلاة بلا زيت تكفيري، فالمشترك في رفض الطقس والاختلاف في كهنوت منظمتكم البديل."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ",
+          "ref": "الشعراء: 80"
+        },
+        {
+          "t": "q",
+          "x": "وَنُنَزِّلُ مِنَ ٱلْقُرْءَانِ مَا هُوَ شِفَآءٌۭ وَرَحْمَةٌۭ لِّلْمُؤْمِنِينَ ۙ وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا خَسَارًۭا",
+          "ref": "الإسراء: 82"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَمَرِيضٌ أَحَدٌ بَيْنَكُمْ؟ فَلْيَدْعُ شُيُوخَ ٱلْكَنِيسَةِ فَيُصَلُّوا عَلَيْهِ وَيَدْهُنُوهُ بِزَيْتٍ بِٱسْمِ ٱلرَّبِّ،» (يعقوب 5:14)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اِعْتَرِفُوا بَعْضُكُمْ لِبَعْضٍ بِٱلزَلَّاتِ، وَصَلُّوا بَعْضُكُمْ لِأَجْلِ بَعْضٍ، لِكَيْ تُشْفَوْا. طَلِبَةُ ٱلْبَارِّ تَقْتَدِرُ كَثِيرًا فِي فِعْلِهَا.» (يعقوب 5:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول المورموني: لماذا تصرون على الطب مع الصلاة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن جمع بين الأخذ بالأسباب والتوكل: تداووا فإن الله لم ينزل داء إلا أنزل له دواء في السنة النبوية، والكتاب قدم الطبيب الخادم للرب، فالصلاة طلب شفاء من الله والطب سبب جعله الله، وإنكار أحدهما باسم الآخر تعطيل لأحد الوحيين في فهمكم التنظيمي الكهنوتي."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ",
+          "ref": "الشعراء: 80"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنفِقُوا۟ فِى سَبِيلِ ٱللَّهِ وَلَا تُلْقُوا۟ بِأَيْدِيكُمْ إِلَى ٱلتَّهْلُكَةِ ۛ وَأَحْسِنُوٓا۟ ۛ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُحْسِنِينَ",
+          "ref": "البقرة: 195"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «يُسَلِّمُ عَلَيْكُمْ لُوقَا ٱلطَّبِيبُ ٱلْحَبِيبُ، وَدِيمَاسُ.» (كولوسي 4:14)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَمَرِيضٌ أَحَدٌ بَيْنَكُمْ؟ فَلْيَدْعُ شُيُوخَ ٱلْكَنِيسَةِ فَيُصَلُّوا عَلَيْهِ وَيَدْهُنُوهُ بِزَيْتٍ بِٱسْمِ ٱلرَّبِّ،» (يعقوب 5:14)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el mormón: ¿ancianos sacerdocio ungen enfermos con aceite?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán mandó pedir curación solo a Dios con súplica y tratamiento, y no legisló unción aceitosa sacerdotal llaves pretendidas, y la Biblia presenta orar por enfermos y curación Señor con permiso sin monopolio clase sacerdotal, así ungir con aceite es rito organizativo no causa curación revelada ambas revelaciones juntas."
+        },
+        {
+          "t": "q",
+          "x": "y cuando caigo enfermo, es Él quien me devuelve la salud,",
+          "ref": "Corán 26:80"
+        },
+        {
+          "t": "q",
+          "x": "ASÍ HACEMOS descender gradualmente por medio de este Qur’án todo aquello que da salud [al espíritu] y es una misericordia para quienes creen [en Nosotros], mientras que a los malhechores no hace sino aumentar su perdición:",
+          "ref": "Corán 17:82"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Está alguno enfermo entre vosotros? llame á los ancianos de la iglesia, y oren por él, ungiéndole con aceite en el nombre del Señor.» (Santiago 5:14)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Confesaos vuestras faltas unos á otros, y rogad los unos por los otros, para que seáis sanos; la oración del justo, obrando eficazmente, puede mucho.» (Santiago 5:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el mormón: ¿curación solo manos Dios y medicina no necesaria?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán mandó tratarse y alabó médicos en su biografía, e hizo curación manos Dios tomando medios, y la Biblia presenta Lucas médico amado participando servicio creyentes, así causa médica no disputa poder Dios, y negar tratamiento lícito nombre sacerdocio y aceite es defecto entender ambas revelaciones juntas guardar vida inocente."
+        },
+        {
+          "t": "q",
+          "x": "y cuando caigo enfermo, es Él quien me devuelve la salud,",
+          "ref": "Corán 26:80"
+        },
+        {
+          "t": "q",
+          "x": "Y gastad [de buen grado] en la causa de Dios, y que vuestras manos no os arrojen a la destrucción; y perseverad en hacer el bien: ciertamente, Dios ama a quienes hacen el bien.",
+          "ref": "Corán 2:195"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Os saluda Lucas, el médico amado, y Demas.» (Colosenses 4:14)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Cuanto á Jesús de Nazaret; cómo le ungió Dios de Espíritu Santo y de potencia; el cual anduvo haciendo bienes, y sanando á todos los oprimidos del diablo; porque Dios era con él.» (Hechos 10:38)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el mormón: ¿bendición sacerdocio cura enfermo con certeza?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán no hizo bendición humana garantía curación, sino hizo curación solo manos Dios la da quien quiere, y la Biblia presenta oración fe no autoridad sacerdocio resultados garantizados, así suplicar por enfermo es lícito voluntariamente y certeza sacerdotal pretendida es pretensión autoridad sin texto concluyente ambas revelaciones juntas."
+        },
+        {
+          "t": "q",
+          "x": "y cuando caigo enfermo, es Él quien me devuelve la salud,",
+          "ref": "Corán 26:80"
+        },
+        {
+          "t": "q",
+          "x": "Y [así, Oh Profeta,] te hemos enviado sólo como [prueba de Nuestra] misericordia para todos los mundos.",
+          "ref": "Corán 21:107"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y la oración de fe salvará al enfermo, y el Señor lo levantará; y si estuviere en pecados, le serán perdonados.» (Santiago 5:15)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el mormón: ¿solo ancianos sacerdocio oran por enfermos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán mandó a creyentes todos suplicar por enfermo y tratarse, y no limitó oración clase sacerdotal llaves pretendidas, y la Biblia presenta oración creyentes todos sana enfermo por favor Dios, así ayuda espiritual es derecho todo creyente no privilegio ancianos sacerdocio administran visitas y unción aceitosa nombre llaves restauradas pretendidas."
+        },
+        {
+          "t": "q",
+          "x": "y cuando caigo enfermo, es Él quien me devuelve la salud,",
+          "ref": "Corán 26:80"
+        },
+        {
+          "t": "q",
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Está alguno enfermo entre vosotros? llame á los ancianos de la iglesia, y oren por él, ungiéndole con aceite en el nombre del Señor.» (Santiago 5:14)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y la oración de fe salvará al enfermo, y el Señor lo levantará; y si estuviere en pecados, le serán perdonados.» (Santiago 5:15)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el mormón: ¿rechazamos unción enfermos católica expiatoria?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que musulmán coincide rechazar unción sacerdotal pretende expiar pecados con aceite y llaves, pero afirma oración, tratamiento y súplica Dios sanador solo, y el Corán hizo curación manos Dios y tratarse causa lícita, y la Biblia presenta visita y oración sin aceite expiatorio, así común rechazar rito y discrepancia sacerdocio sustituto vuestra organización."
+        },
+        {
+          "t": "q",
+          "x": "y cuando caigo enfermo, es Él quien me devuelve la salud,",
+          "ref": "Corán 26:80"
+        },
+        {
+          "t": "q",
+          "x": "ASÍ HACEMOS descender gradualmente por medio de este Qur’án todo aquello que da salud [al espíritu] y es una misericordia para quienes creen [en Nosotros], mientras que a los malhechores no hace sino aumentar su perdición:",
+          "ref": "Corán 17:82"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Está alguno enfermo entre vosotros? llame á los ancianos de la iglesia, y oren por él, ungiéndole con aceite en el nombre del Señor.» (Santiago 5:14)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Confesaos vuestras faltas unos á otros, y rogad los unos por los otros, para que seáis sanos; la oración del justo, obrando eficazmente, puede mucho.» (Santiago 5:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el mormón: ¿por qué insistís en medicina con oración?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán reunió tomar medios y confiar: trataos, Dios no bajó enfermedad sin bajar medicina en Sunna profética, y la Biblia presentó médico siervo Señor, así oración es pedir curación Dios y medicina causa puesta Dios, y negar uno nombre otro es inutilizar una ambas revelaciones en vuestro entender organizativo sacerdotal."
+        },
+        {
+          "t": "q",
+          "x": "y cuando caigo enfermo, es Él quien me devuelve la salud,",
+          "ref": "Corán 26:80"
+        },
+        {
+          "t": "q",
+          "x": "Y gastad [de buen grado] en la causa de Dios, y que vuestras manos no os arrojen a la destrucción; y perseverad en hacer el bien: ciertamente, Dios ama a quienes hacen el bien.",
+          "ref": "Corán 2:195"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Os saluda Lucas, el médico amado, y Demas.» (Colosenses 4:14)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Está alguno enfermo entre vosotros? llame á los ancianos de la iglesia, y oren por él, ungiéndole con aceite en el nombre del Señor.» (Santiago 5:14)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن الصلاة عن المرضى والتداوي معًا شرع في القرآن والكتاب، وأن الشفاء بيد الله وحده بلا شرط كهنوت ولا زيت تكفيري ولا مفاتيح مزعومة، وأن بركة الكهنوت المورموني طقس تنظيمي لا ضمان شفاء وحياني، وأن الطب سبب مشروع لا ينازع قدرة الله في الوحيين معًا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que orar por enfermos y tratarse juntos es ley en Corán y Biblia, que curación es solo manos Dios sin condición sacerdocio ni aceite expiatorio ni llaves pretendidas, que bendición sacerdocio mormón es rito organizativo no garantía curación revelada, y medicina es causa lícita no disputa poder Dios en ambas revelaciones juntas."
+        }
+      ]
+    }
+  }
+}

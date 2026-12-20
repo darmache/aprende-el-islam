@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "mormons-0108",
+  "windowId": "mormons",
+  "number": 108,
+  "status": "published",
+  "titles": {
+    "ar": "تربية الأبناء بين المدارس",
+    "es": "La crianza de los hijos en las distintas tradiciones"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يقول المورموني إن تربية الأبناء عندهم تعليم منظمة ومقابلات أهلية، ونرد بأن القرآن أمر الأهل بوقاية أولادهم وتعليم الصلاة في البيت، والكتاب أوصى بتعليمهم كلمات الرب في البيت والطريق، فالتربية أمانة أبوية وأمومية مشتركة مقيدة بالوحي لا تقارير منظمة ومقابلات أهلية هيكلية تحكم بيوت المؤمنين في الوحيين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el mormón dice que crianza hijos entre ellos es enseñanza organización y entrevistas elegibilidad, y respondemos que el Corán mandó a familia proteger hijos y enseñar oración en casa, y la Biblia recomendó enseñarles palabras del Señor en casa y camino, así crianza es depósito paternal y maternal compartido regulado por revelación y no informes organización y entrevistas elegibilidad templo gobiernan hogares creyentes en ambas revelaciones."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول المورموني: تربية الأولاد عندنا تعليم منظمة ومقابلات؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن أمر الأهل بوقاية أولادهم من النار وتعليم الصلاة في البيت، ولم يجعل مقابلات أهلية هيكلية وتقارير منظمة شرط تربية صحيحة، والكتاب أوصى بتعليم الوصايا في البيت وعلى الطريق وعند النوم، فالتربية فريضة أبوية وأمومية وحيانية لا إدارة لجان منظمة تقرر نجاح كل بيت بمقابلاتها وتقاريرها الشهرية المرفوعة لها في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ قُوٓا۟ أَنفُسَكُمْ وَأَهْلِيكُمْ نَارًۭا وَقُودُهَا ٱلنَّاسُ وَٱلْحِجَارَةُ عَلَيْهَا مَلَٰٓئِكَةٌ غِلَاظٌۭ شِدَادٌۭ لَّا يَعْصُونَ ٱللَّهَ مَآ أَمَرَهُمْ وَيَفْعَلُونَ مَا يُؤْمَرُونَ",
+          "ref": "التحريم: 6"
+        },
+        {
+          "t": "q",
+          "x": "وَأْمُرْ أَهْلَكَ بِٱلصَّلَوٰةِ وَٱصْطَبِرْ عَلَيْهَا ۖ لَا نَسْـَٔلُكَ رِزْقًۭا ۖ نَّحْنُ نَرْزُقُكَ ۗ وَٱلْعَٰقِبَةُ لِلتَّقْوَىٰ",
+          "ref": "طه: 132"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَقُصَّهَا عَلَى أَوْلَادِكَ، وَتَكَلَّمْ بِهَا حِينَ تَجْلِسُ فِي بَيْتِكَ، وَحِينَ تَمْشِي فِي ٱلطَّرِيقِ، وَحِينَ تَنَامُ وَحِينَ تَقُومُ،» (تثنية 6:7)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «رَبِّ ٱلْوَلَدَ فِي طَرِيقِهِ، فَمَتَى شَاخَ أَيْضًا لَا يَحِيدُ عَنْهُ.» (الأمثال 22:6)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول المورموني: الطفل يختار دينه وحده بلا توجيه أبوي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن أمر الأهل بتعليم الصلاة منذ الصغر وتربية الطفل على الفطرة بالمحبة والدليل، والكتاب يقول ربوا الأولاد في تأديب الرب وتعليمه، فالتوجيه الأبوي أساس لا إلغاء لشخصية الطفل، والاختيار الناضج يثمر ما زرع الأهل بالقدوة والتلقين المحب لا بمقابلات أهلية هيكلية تراقب كل بيت مؤمن في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَ لُقْمَٰنُ لِٱبْنِهِۦ وَهُوَ يَعِظُهُۥ يَٰبُنَىَّ لَا تُشْرِكْ بِٱللَّهِ ۖ إِنَّ ٱلشِّرْكَ لَظُلْمٌ عَظِيمٌۭ",
+          "ref": "لقمان: 13"
+        },
+        {
+          "t": "q",
+          "x": "وَأْمُرْ أَهْلَكَ بِٱلصَّلَوٰةِ وَٱصْطَبِرْ عَلَيْهَا ۖ لَا نَسْـَٔلُكَ رِزْقًۭا ۖ نَّحْنُ نَرْزُقُكَ ۗ وَٱلْعَٰقِبَةُ لِلتَّقْوَىٰ",
+          "ref": "طه: 132"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَنْتُمْ أَيُّهَا ٱلْآبَاءُ، لَا تُغِيظُوا أَوْلَادَكُمْ، بَلْ رَبُّوهُمْ بِتَأْدِيبِ ٱلرَّبِّ وَإِنْذَارِهِ.» (أفسس 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَقُصَّهَا عَلَى أَوْلَادِكَ، وَتَكَلَّمْ بِهَا حِينَ تَجْلِسُ فِي بَيْتِكَ، وَحِينَ تَمْشِي فِي ٱلطَّرِيقِ، وَحِينَ تَنَامُ وَحِينَ تَقُومُ،» (تثنية 6:7)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول المورموني: تأديب الأولاد عندنا محظور باسم الرحمة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن أجاز التأديب المهذب بالتناصح والهجر المؤقت المخفف في النشوز بضوابط لا عنف ولا إيذاء، والكتاب يقول من حرم العصا عن ابنه أبغضه ومن أحبه أدبه بإخلاص بمعنى التربية الحازمة الرحيمة، فالتربية حزم برحمة لا إهمال ولا ضرب مبرح في الوحيين، ومقابلات المنظمة لا تصنع تأديبًا أبويًا صحيحًا في الوحيين معًا."
+        },
+        {
+          "t": "q",
+          "x": "ٱلرِّجَالُ قَوَّٰمُونَ عَلَى ٱلنِّسَآءِ بِمَا فَضَّلَ ٱللَّهُ بَعْضَهُمْ عَلَىٰ بَعْضٍۢ وَبِمَآ أَنفَقُوا۟ مِنْ أَمْوَٰلِهِمْ ۚ فَٱلصَّٰلِحَٰتُ قَٰنِتَٰتٌ حَٰفِظَٰتٌۭ لِّلْغَيْبِ بِمَا حَفِظَ ٱللَّهُ ۚ وَٱلَّٰتِى تَخَافُونَ نُشُوزَهُنَّ فَعِظُوهُنَّ وَٱهْجُرُوهُنَّ فِى ٱلْمَضَاجِعِ وَٱضْرِبُوهُنَّ ۖ فَإِنْ أَطَعْنَكُمْ فَلَا تَبْغُوا۟ عَلَيْهِنَّ سَبِيلًا ۗ إِنَّ ٱللَّهَ كَانَ عَلِيًّۭا كَبِيرًۭا",
+          "ref": "النساء: 34"
+        },
+        {
+          "t": "q",
+          "x": "يَٰبُنَىَّ أَقِمِ ٱلصَّلَوٰةَ وَأْمُرْ بِٱلْمَعْرُوفِ وَٱنْهَ عَنِ ٱلْمُنكَرِ وَٱصْبِرْ عَلَىٰ مَآ أَصَابَكَ ۖ إِنَّ ذَٰلِكَ مِنْ عَزْمِ ٱلْأُمُورِ",
+          "ref": "لقمان: 17"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَمْنَعِ ٱلتَّأْدِيبَ عَنِ ٱلْوَلَدِ، لِأَنَّكَ إِنْ ضَرَبْتَهُ بِعَصًا لَا يَمُوتُ.» (الأمثال 23:13)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «تَضْرِبُهُ أَنْتَ بِعَصًا فَتُنْقِذُ نَفْسَهُ مِنَ ٱلْهَاوِيَةِ.» (الأمثال 23:14)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول المورموني: التعليم الديني في البيت تلقين قسري؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن أمر بالحكمة والموعظة الحسنة في التعليم وترك الهداية لله بلا إكراه، والكتاب يقدم تعليم الأولاد بالقدوة والقصص لا بالقهر، فالتلقين بالمحبة والدليل تربية مشروعة، والإكراه مرفوض في الوحيين لا وسيلة تعليم مقبولة، ومنظمة المورمون نفسها تلقّن أطفالها كتبها وتقاريرها باسم التربية الروحية المنظمة في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَقُصَّهَا عَلَى أَوْلَادِكَ، وَتَكَلَّمْ بِهَا حِينَ تَجْلِسُ فِي بَيْتِكَ، وَحِينَ تَمْشِي فِي ٱلطَّرِيقِ، وَحِينَ تَنَامُ وَحِينَ تَقُومُ،» (تثنية 6:7)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَٱلثَّانِيَةُ مِثْلُهَا: تُحِبُّ قَرِيبَكَ كَنَفْسِكَ.» (متى 22:39)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول المورموني: مدارس الدولة تكفي بلا دور للأسرة عندنا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن جعل الأهل أولى بتعليم الصلاة والقرآن قبل المدرسة، والكتاب يأمر الوالدين بتعليم الوصايا أبناءهم في البيوت وعلى الطريق، فالمدرسة مكملة لا بديلة عن مسؤولية الأبوين الأصلية في التربية الإيمانية والخلقية لأولادهم، ومنظمة المورمون تستبدل البيت والمدرسة معًا بمقابلات أهلية وتقارير شهرية للأطفال ترفع للكهنوت في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "وَأْمُرْ أَهْلَكَ بِٱلصَّلَوٰةِ وَٱصْطَبِرْ عَلَيْهَا ۖ لَا نَسْـَٔلُكَ رِزْقًۭا ۖ نَّحْنُ نَرْزُقُكَ ۗ وَٱلْعَٰقِبَةُ لِلتَّقْوَىٰ",
+          "ref": "طه: 132"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ قُوٓا۟ أَنفُسَكُمْ وَأَهْلِيكُمْ نَارًۭا وَقُودُهَا ٱلنَّاسُ وَٱلْحِجَارَةُ عَلَيْهَا مَلَٰٓئِكَةٌ غِلَاظٌۭ شِدَادٌۭ لَّا يَعْصُونَ ٱللَّهَ مَآ أَمَرَهُمْ وَيَفْعَلُونَ مَا يُؤْمَرُونَ",
+          "ref": "التحريم: 6"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَقُصَّهَا عَلَى أَوْلَادِكَ، وَتَكَلَّمْ بِهَا حِينَ تَجْلِسُ فِي بَيْتِكَ، وَحِينَ تَمْشِي فِي ٱلطَّرِيقِ، وَحِينَ تَنَامُ وَحِينَ تَقُومُ،» (تثنية 6:7)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَنْتُمْ أَيُّهَا ٱلْآبَاءُ، لَا تُغِيظُوا أَوْلَادَكُمْ، بَلْ رَبُّوهُمْ بِتَأْدِيبِ ٱلرَّبِّ وَإِنْذَارِهِ.» (أفسس 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول المورموني: لماذا تربون أبناءكم على رفض عقائدنا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأننا نربيهم على الإيمان بالتوراة والإنجيل أصلين وتصحيح آلهة منفصلة وبنوة حرفية وفداء صليب وهيكل سري بالقرآن المهيمن، مع البر للناس جميعًا، والكتاب يقول اختبروا كل شيء وتمسكوا بالحسن، فالرفض لعقائد مضافة منظمة لا لشخص المسيح النبي ولا لأتباعه كأشخاص مؤمنين بالله في أصل التوحيد في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱمْتَحِنُوا كُلَّ شَيْءٍ، تَمَسَّكُوا بِٱلْحَسَنِ.» (1 تسالونيكي 5:21)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el mormón: ¿crianza hijos entre nosotros enseñanza organización entrevistas?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán mandó a familia proteger hijos del fuego y enseñar oración en casa, y no hizo entrevistas elegibilidad templo e informes organización condición crianza correcta, y la Biblia recomendó enseñar mandamientos en casa, camino y al dormir, así crianza es obligación paternal y maternal revelada no administración comités organización deciden éxito cada hogar con entrevistas e informes mensuales subidos en ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Guardaos vosotros y a aquellos próximos a vosotros de ese fuego [del más allá] cuyo combustible son los seres humanos y las piedras: [velando] sobre él hay poderes angélicos, duros [y] severos, que no desobedecen a Dios en lo que les ordena, sino que ejecutan [siempre] lo que se les ordena hacer.",
+          "ref": "Corán 66:6"
+        },
+        {
+          "t": "q",
+          "x": "Y ordena a tu gente la oración, y persevera en ella. [Pero recuerda:] no te pedimos que [Nos] proveas de sustento: somos Nosotros quienes te proveemos. Y el futuro es de los conscientes de Dios.",
+          "ref": "Corán 20:132"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y las repetirás á tus hijos, y hablarás de ellas estando en tu casa, y andando por el camino, y al acostarte, y cuando te levantes:» (Deuteronomio 6:7)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Instruye al niño en su carrera: aun cuando fuere viejo no se apartará de ella.» (Proverbios 22:6)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el mormón: ¿niño elige su religión solo sin orientación parental?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán mandó a familia enseñar oración desde pequeños y educar niño en disposición natural con amor y prueba, y la Biblia dice criad hijos en disciplina y amonestación del Señor, así orientación parental es fundamento no anula personalidad niño, y elección madura fructifica lo sembrado familia con ejemplo y adoctrinamiento amoroso no entrevistas elegibilidad templo vigilan cada hogar creyente en ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "Y, ¡he ahí! que Luqmán habló así a su hijo, amonestándole: \"¡Oh mi querido hijo! No atribuyas poderes divinos a nada junto con Dios: pues, ¡ciertamente, esa [falsa] atribución de divinidad es en verdad una ofensa enorme!",
+          "ref": "Corán 31:13"
+        },
+        {
+          "t": "q",
+          "x": "Y ordena a tu gente la oración, y persevera en ella. [Pero recuerda:] no te pedimos que [Nos] proveas de sustento: somos Nosotros quienes te proveemos. Y el futuro es de los conscientes de Dios.",
+          "ref": "Corán 20:132"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y vosotros, padres, no provoquéis á ira á vuestros hijos; sino criadlos en disciplina y amonestación del Señor.» (Efesios 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y las repetirás á tus hijos, y hablarás de ellas estando en tu casa, y andando por el camino, y al acostarte, y cuando te levantes:» (Deuteronomio 6:7)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el mormón: ¿disciplinar hijos entre nosotros prohibido nombre misericordia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán permitió disciplina educada aconsejando y apartamiento temporal aliviado en rebeldía con normas sin violencia ni daño, y la Biblia dice quien detiene vara de hijo lo aborrece y quien lo ama lo disciplina con diligencia en sentido crianza firme misericordiosa, así crianza es firmeza con misericordia no abandono ni golpe severo en ambas revelaciones, y entrevistas organización no crean disciplina parental correcta en ambas revelaciones juntas."
+        },
+        {
+          "t": "q",
+          "x": "LOS HOMBRES son responsables del cuidado de las mujeres en virtud de lo que Dios les ha concedido en mayor abundancia a ellos que a ellas, y de lo que ellos gastan de sus bienes. Y las mujeres virtuosas son las verdaderamente devotas, que guardan la intimidad que Dios ha [ordenado] que se guarde.Pero a aquellas cuya animadversión temáis, amonestadlas [primero]; luego dejadlas solas en el lecho; luego pegadles; pero si entonces os obedecen, no tratéis de hacerles daño. ¡Ciertamente, Dios es en verdad excelso, grande!",
+          "ref": "Corán 4:34"
+        },
+        {
+          "t": "q",
+          "x": "\"¡Oh mi querido hijo! Sé constante en la oración, ordena la conducta recta y prohibe la conducta inmoral, y soporta con paciencia lo [malo] que te suceda: ¡esto es, ciertamente, algo que requiere de la mayor determinación!",
+          "ref": "Corán 31:17"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No rehuses la corrección del muchacho: porque si lo hirieres con vara, no morirá.» (Proverbios 23:13)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Tú lo herirás con vara, y librarás su alma del infierno.» (Proverbios 23:14)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el mormón: ¿enseñanza religiosa en casa adoctrinamiento forzado?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán mandó sabiduría y buena exhortación al enseñar y dejar guía a Dios sin coacción, y la Biblia presenta enseñar hijos con ejemplo e historias y no con coerción, así adoctrinamiento con amor y prueba es crianza lícita, y coacción rechazada en ambas revelaciones no medio enseñanza aceptable, y organización mormona misma adoctrina a hijos con libros e informes nombre crianza espiritual organizativa en ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y las repetirás á tus hijos, y hablarás de ellas estando en tu casa, y andando por el camino, y al acostarte, y cuando te levantes:» (Deuteronomio 6:7)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y el segundo es semejante á éste: Amarás á tu prójimo como á ti mismo.» (Mateo 22:39)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el mormón: ¿escuelas Estado bastan sin papel familia entre nosotros?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán hizo a familia primera en enseñar oración y Corán antes que escuela, y la Biblia manda a padres enseñar mandamientos a hijos en casas y camino, así escuela complementa y no sustituye responsabilidad originaria de padres en crianza de fe y moral de hijos, y organización mormona sustituye casa y escuela juntas con entrevistas elegibilidad e informes mensuales niños suben sacerdocio en ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "Y ordena a tu gente la oración, y persevera en ella. [Pero recuerda:] no te pedimos que [Nos] proveas de sustento: somos Nosotros quienes te proveemos. Y el futuro es de los conscientes de Dios.",
+          "ref": "Corán 20:132"
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Guardaos vosotros y a aquellos próximos a vosotros de ese fuego [del más allá] cuyo combustible son los seres humanos y las piedras: [velando] sobre él hay poderes angélicos, duros [y] severos, que no desobedecen a Dios en lo que les ordena, sino que ejecutan [siempre] lo que se les ordena hacer.",
+          "ref": "Corán 66:6"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y las repetirás á tus hijos, y hablarás de ellas estando en tu casa, y andando por el camino, y al acostarte, y cuando te levantes:» (Deuteronomio 6:7)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y vosotros, padres, no provoquéis á ira á vuestros hijos; sino criadlos en disciplina y amonestación del Señor.» (Efesios 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el mormón: ¿por qué educáis hijos rechazar nuestras creencias?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que los educamos en creer Torá y Evangelio orígenes y corregir dioses separados, filiación literal, rescate cruz y templo secreto con Corán dominante, con bondad para toda gente, y la Biblia dice examinadlo todo y retened lo bueno, así rechazo es a creencias añadidas organización no a persona Cristo profeta ni a seguidores como personas creyentes en Dios en origen de monoteísmo en ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Examinadlo todo; retened lo bueno.» (1 Tesalonicenses 5:21)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن القرآن والكتاب أمرا الأهل بتعليم الأولاد الصلاة والوصايا في البيت والطريق، وأن التوجيه الأبوي بالمحبة والدليل والقدوة أساس التربية، وأن التأديب المهذب بحزم ورحمة جائز بلا عنف وإهمال، وأن المدرسة والمنظمة مكملتان لا بديلتان عن الأسرة، وأن تقارير المنظمة ومقابلات الأهلية الهيكلية اجتهادات بشرية لا نص تربية وحياني في الوحيين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que Corán y Biblia mandaron a familia enseñar hijos oración y mandamientos en casa y camino, que orientación parental con amor, prueba y ejemplo es fundamento de crianza, que disciplinar educado con firmeza y misericordia es lícito sin violencia ni abandono, que escuela y organización son complementarias y no sustitutas de familia, e informes organización y entrevistas elegibilidad templo son diligencias humanas sin texto crianza revelada en ambas revelaciones."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "mormons-0034",
+  "windowId": "mormons",
+  "number": 34,
+  "status": "published",
+  "titles": {
+    "ar": "مريم عند المورمون بلا صعود",
+    "es": "María entre los mormones sin asunción"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يقول المورموني إن مريم ماتت كموت البشر بلا صعود، ونرد بأن القرآن لم يذكر موتها ولا صعودها تفصيليًا، لكنه أثبت اصطفاءها وطهرها في الدنيا، والمسلم لا يبني عقيدة على صعود لم يثبت، والكتاب يقدمها مؤمنة مباركة لا جسد صاعد موثق في نصوصه التاريخية."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el mormón dice que María murió muerte humanos sin asunción, y respondemos que el Corán no mencionó muerte ni asunción detalladamente, pero afirmó elección y pureza en este mundo, y musulmán no construye creencia sobre asunción no probada, y la Biblia la presenta creyente bendita no cuerpo ascendido documentado textos históricos."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول المورموني: مريم ماتت كبقية البشر بلا صعود؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن سكت عن موتها وصعودها، ولم يجعل مصير جسدها عقيدة ملزمة، لكنه أنزل سورة باسمها وأثبت اصطفاءها وطهرها، والكتاب لا يذكر صعودها، فالمسلم يوافق على عدم إثبات صعود جسدي لم يثبت بنص، ويخالف إنكار اصطفائها وطهرها المثبتين قرآنيًا في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 42"
+        },
+        {
+          "t": "q",
+          "x": "وَٱذْكُرْ فِى ٱلْكِتَٰبِ مَرْيَمَ إِذِ ٱنتَبَذَتْ مِنْ أَهْلِهَا مَكَانًۭا شَرْقِيًّۭا",
+          "ref": "مريم: 16"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَطُوبَى لِلَّتِي آمَنَتْ أَنْ يَتِمَّ مَا قِيلَ لَهَا مِنْ قِبَلِ ٱلرَّبِّ».» (لوقا 1:45)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَتْ مَرْيَمُ: «هُوَذَا أَنَا أَمَةُ ٱلرَّبِّ. لِيَكُنْ لِي كَقَوْلِكَ». فَمَضَى مِنْ عِنْدِهَا ٱلْمَلَاكُ.» (لوقا 1:38)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول المورموني: صعود مريم اختراع كاثوليكي متأخر؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسلم يوافق أنها لم تثبت في قرآن ولا إنجيل، ولم يجعلها عقيدة، لكنه يثبت مريم مصطفاة مطهرة مفضلة على نساء العالمين، والكتاب يقدمها أمة مباركة، فالنقد للصعود الكاثوليكي لا يعني إنكار طهرها واصطفائها القرآنيين الخاصين اللذين تقررهما سورتا آل عمران ومريم صراحة في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 42"
+        },
+        {
+          "t": "q",
+          "x": "يَٰمَرْيَمُ ٱقْنُتِى لِرَبِّكِ وَٱسْجُدِى وَٱرْكَعِى مَعَ ٱلرَّٰكِعِينَ",
+          "ref": "ال عمران: 43"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَصَرَخَتْ بِصَوْتٍ عَظِيمٍ وَقَالَتْ: «مُبَارَكَةٌ أَنْتِ فِي ٱلنِّسَاءِ وَمُبَارَكَةٌ هِيَ ثَمَرَةُ بَطْنِكِ!» (لوقا 1:42)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَتْ مَرْيَمُ: «هُوَذَا أَنَا أَمَةُ ٱلرَّبِّ. لِيَكُنْ لِي كَقَوْلِكَ». فَمَضَى مِنْ عِنْدِهَا ٱلْمَلَاكُ.» (لوقا 1:38)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول المورموني: مريم روح نائمة بلا حياة عندنا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن لم يذكر نوم روح مريم تفصيليًا، وجعل البعث والحساب لله يوم القيامة فلا نوم أبدي لأحد، والكتاب يقدم الأموات نائمين بمعنى انتظار البعث العام، فعقيدة النوم الروحي حتى البعث تفسير تنظيمي لا نص قرآني يفصل حالة الأرواح بين الموت والقيامة في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنَّ ٱلسَّاعَةَ ءَاتِيَةٌۭ لَّا رَيْبَ فِيهَا وَأَنَّ ٱللَّهَ يَبْعَثُ مَن فِى ٱلْقُبُورِ",
+          "ref": "الحج: 7"
+        },
+        {
+          "t": "q",
+          "x": "يَوْمَئِذٍۢ يَصْدُرُ ٱلنَّاسُ أَشْتَاتًۭا لِّيُرَوْا۟ أَعْمَٰلَهُمْ",
+          "ref": "الزلزلة: 6"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَمَا وُضِعَ لِلنَّاسِ أَنْ يَمُوتُوا مَرَّةً ثُمَّ بَعْدَ ذَلِكَ ٱلدَّيْنُونَةُ،» (عبرانيين 9:27)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَتَعَجَّبُوا مِنْ هَذَا، فَإِنَّهُ تَأْتِي سَاعَةٌ فِيهَا يَسْمَعُ جَمِيعُ ٱلَّذِينَ فِي ٱلْقُبُورِ صَوْتَهُ،» (يوحنا 5:28)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول المورموني: مريم كغيرها تبعث بفضل فداء يسوع؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن جعل البعث العام بفعل الله وحده يوم الحساب، ونفى موت المسيح وصلبه فلا فداء يبعث أحدًا، وكل نفس تحاسب بعملها، والكتاب يقدم البعث العام يوم الدينونة، فبعث مريم عند المسلم بفضل الله وقدرته لا بفداء ميخائيل على خشبة كما تزعم منظمتكم في تعاليمها."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنَّ ٱلسَّاعَةَ ءَاتِيَةٌۭ لَّا رَيْبَ فِيهَا وَأَنَّ ٱللَّهَ يَبْعَثُ مَن فِى ٱلْقُبُورِ",
+          "ref": "الحج: 7"
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَتَعَجَّبُوا مِنْ هَذَا، فَإِنَّهُ تَأْتِي سَاعَةٌ فِيهَا يَسْمَعُ جَمِيعُ ٱلَّذِينَ فِي ٱلْقُبُورِ صَوْتَهُ،» (يوحنا 5:28)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَمَا وُضِعَ لِلنَّاسِ أَنْ يَمُوتُوا مَرَّةً ثُمَّ بَعْدَ ذَلِكَ ٱلدَّيْنُونَةُ،» (عبرانيين 9:27)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول المورموني: لماذا لا تؤمنون بصعود مريم مثل الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسلم لا يبني عقيدة على نص غير ثابت في قرآن ولا إنجيل، ويثبت مريم مصطفاة مطهرة حاملة كلمة الله عبده ورسوله، والكتاب يقدمها مباركة مؤمنة، فالإيمان بالاصطفاء والطهر واجب نصي، والإيمان بصعود جسدي لم يثبت اجتهاد بشري متأخر مرفوض منهجيًا في الوحيين معًا."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 42"
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ يُبَشِّرُكِ بِكَلِمَةٍۢ مِّنْهُ ٱسْمُهُ ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ وَجِيهًۭا فِى ٱلدُّنْيَا وَٱلْءَاخِرَةِ وَمِنَ ٱلْمُقَرَّبِينَ",
+          "ref": "ال عمران: 45"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَطُوبَى لِلَّتِي آمَنَتْ أَنْ يَتِمَّ مَا قِيلَ لَهَا مِنْ قِبَلِ ٱلرَّبِّ».» (لوقا 1:45)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَهَا أَنْتِ سَتَحْبَلِينَ وَتَلِدِينَ ٱبْنًا وَتُسَمِّينَهُ يَسُوعَ.» (لوقا 1:31)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول المورموني: ما مكانة مريم بعد موتها عندكم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن لم يفصل حالتها بعد الموت، وجعل المصير لله وحده وحساب كل نفس بعملها، وهي مصطفاة مطهرة في الدنيا أمة لله، والكتاب يقدمها مباركة آمنت، فالمكانة الموثقة دنيوية بالاصطفاء والطهر، وما وراء الموت لله يحكم فيه بفضله وعدله وحده في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 42"
+        },
+        {
+          "t": "q",
+          "x": "أَلَّا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ",
+          "ref": "النجم: 38"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَطُوبَى لِلَّتِي آمَنَتْ أَنْ يَتِمَّ مَا قِيلَ لَهَا مِنْ قِبَلِ ٱلرَّبِّ».» (لوقا 1:45)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَمَا وُضِعَ لِلنَّاسِ أَنْ يَمُوتُوا مَرَّةً ثُمَّ بَعْدَ ذَلِكَ ٱلدَّيْنُونَةُ،» (عبرانيين 9:27)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el mormón: ¿María murió como resto humanos sin asunción?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán calló sobre muerte y asunción, y no hizo destino cuerpo creencia obligatoria, pero bajó sura con nombre y afirmó elección y pureza, y la Biblia no menciona asunción, así musulmán coincide no probar asunción corporal sin texto, y discrepa negar elección y pureza probadas coránicamente ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
+          "ref": "Corán 3:42"
+        },
+        {
+          "t": "q",
+          "x": "Y RECUERDA, por medio de esta escritura divina, a María. He ahí que se retiró de su familia a un lugar en el este",
+          "ref": "Corán 19:16"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y bienaventurada la que creyó, porque se cumplirán las cosas que le fueron dichas de parte del Señor.» (Lucas 1:45)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces María dijo: He aquí la sierva del Señor; hágase á mí conforme á tu palabra. Y el ángel partió de ella.» (Lucas 1:38)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el mormón: ¿asunción María invención católica tardía?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que musulmán coincide no probada Corán ni Evangelio, y no la hizo creencia, pero afirma María escogida purificada preferida sobre mujeres mundos, y la Biblia presenta sierva bendita, así criticar asunción católica no significa negar pureza y elección coránicas especiales afirmadas expresamente suras Familia Imrán y María ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
+          "ref": "Corán 3:42"
+        },
+        {
+          "t": "q",
+          "x": "¡Oh María! Conságrate por entero a tu Sustentador y póstrate en adoración, e inclínate con los que se inclinan [ante Él].\"",
+          "ref": "Corán 3:43"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y exclamó á gran voz, y dijo: Bendita tú entre las mujeres, y bendito el fruto de tu vientre.» (Lucas 1:42)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces María dijo: He aquí la sierva del Señor; hágase á mí conforme á tu palabra. Y el ángel partió de ella.» (Lucas 1:38)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el mormón: ¿María espíritu dormido sin vida entre nosotros?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán no mencionó sueño espíritu María detalladamente, e hizo resurrección e juicio para Dios día resurrección, así no sueño eterno nadie, y la Biblia presenta muertos dormidos sentido esperar resurrección general, así creencia sueño espiritual hasta resurrección es interpretación organizativa sin texto coránico detalle estado espíritus entre muerte y resurrección ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "Y [has de saber, Oh hombre] que la Última Hora ha de llegar, sin duda, y que Dios [en verdad] resucitará a los que están en las tumbas.",
+          "ref": "Corán 22:7"
+        },
+        {
+          "t": "q",
+          "x": "Ese Día surgirán los hombres, separados unos de otros, para que se les muestren sus obras [pasadas].",
+          "ref": "Corán 99:6"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y de la manera que está establecido á los hombres que mueran una vez, y después el juicio;» (Hebreos 9:27)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No os maravilléis de esto; porque vendrá hora, cuando todos los que están en los sepulcros oirán su voz;» (Juan 5:28)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el mormón: ¿María como otros resucita por favor rescate Jesús?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán hizo resurrección general por acto solo Dios día juicio, y negó muerte y crucifixión Cristo, así no rescate resucita nadie, y cada alma responde obra, y la Biblia presenta resurrección general día juicio, así resucitar María entre musulmanes es favor y poder Dios no rescate Miguel estaca como pretende vuestra organización enseñanzas."
+        },
+        {
+          "t": "q",
+          "x": "Y [has de saber, Oh hombre] que la Última Hora ha de llegar, sin duda, y que Dios [en verdad] resucitará a los que están en las tumbas.",
+          "ref": "Corán 22:7"
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No os maravilléis de esto; porque vendrá hora, cuando todos los que están en los sepulcros oirán su voz;» (Juan 5:28)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y de la manera que está establecido á los hombres que mueran una vez, y después el juicio;» (Hebreos 9:27)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el mormón: ¿por qué no creéis asunción María como católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que musulmán no construye creencia sobre texto no probado Corán ni Evangelio, y afirma María escogida purificada que llevó palabra Dios, siervo y enviado, y la Biblia presenta bendita creyente, así creer elección y pureza es deber textual, y creer asunción corporal no probada es diligencia humana tardía rechazada metodológicamente ambas revelaciones juntas."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
+          "ref": "Corán 3:42"
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que los ángeles dijeron: \"¡Oh María! En verdad, Dios te anuncia la buena nueva, mediante una palabra procedente de Él, [de un hijo] que será conocido como el Ungido Jesús, hijo de María; de gran eminencia en este mundo y en la Otra Vida, y [será] de los allegados a Dios.",
+          "ref": "Corán 3:45"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y bienaventurada la que creyó, porque se cumplirán las cosas que le fueron dichas de parte del Señor.» (Lucas 1:45)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y he aquí, concebirás en tu seno, y parirás un hijo, y llamarás su nombre JESUS.» (Lucas 1:31)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el mormón: ¿cuál rango María tras muerte entre vosotros?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán no detalló estado tras muerte, e hizo destino solo Dios y juicio cada alma por obra, y ella escogida purificada mundo sierva Dios, y la Biblia presenta bendita creyó, así rango documentado es mundano elección y pureza, y más allá muerte es Dios juzga favor y justicia solo ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
+          "ref": "Corán 3:42"
+        },
+        {
+          "t": "q",
+          "x": "que nadie habrá de cargar con la carga de otro;",
+          "ref": "Corán 53:38"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y bienaventurada la que creyó, porque se cumplirán las cosas que le fueron dichas de parte del Señor.» (Lucas 1:45)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y de la manera que está establecido á los hombres que mueran una vez, y después el juicio;» (Hebreos 9:27)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن القرآن لم يثبت صعود مريم ولا فصل حالها بعد الموت، وأن المسلم يوافق على رفض صعود كاثوليكي غير موثق، وأن القرآن أثبت اصطفاءها وطهرها وتفضيلها في الدنيا، وأن البعث العام بفعل الله وحده بلا فداء ميخائيل، وأن مصيرها لله وحده بفضله وعدله في الوحيين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que el Corán no probó asunción María ni detalló estado tras muerte, que musulmán coincide rechazar asunción católica no documentada, que el Corán afirmó elección, pureza y preferencia en este mundo, que resurrección general es acto solo Dios sin rescate Miguel, y destino es solo Dios favor y justicia ambas revelaciones."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "mormons-0005",
+  "windowId": "mormons",
+  "number": 5,
+  "status": "published",
+  "titles": {
+    "ar": "الآلهة عند المورمون: ألوهية منفصلة",
+    "es": "La deidad mormona: dioses separados"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هنا نواجه ألوهية المورمون عند المورموني: أن الآب والابن والروح ثلاثة آلهة منفصلة، ونرد بأن القرآن قرر أحدية الله ونفي الشريك والولد والصاحبة، والكتاب يعلن الرب إلهنا رب واحد، فآلهة منفصلة وارتقاء بشر آلهة بدائل مخلوقة تناقض أحدية الوحيين الخالصة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aquí enfrentamos deidad mormona entre mormones: que Padre, Hijo y Espíritu son tres dioses separados, y respondemos que el Corán afirmó unicidad de Dios y negó socio, hijo y consorte, y la Biblia proclama el Señor nuestro Dios uno, así dioses separados y exaltación de humanos a dioses son sustitutos creados que contradicen unicidad pura de ambas revelaciones."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول المورموني: الآب والابن والروح ثلاثة آلهة منفصلة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن قال لقد كفر الذين قالوا إن الله ثالث ثلاثة، والكتاب يعلن الرب إلهنا رب واحد، فثلاثة آلهة منفصلة بذوات مستقلة كفر بنص القرآن، والأحدية الخالصة لله وحده بلا شريك ولا ولد هي عقيدة الوحيين المشتركة ضد الكنائس ومنظمتكم معًا."
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَٱذْهَبُوا وَتَلْمِذُوا جَمِيعَ ٱلْأُمَمِ وَعَمِّدُوهُمْ بِٱسْمِ ٱلْآبِ وَٱلِٱبْنِ وَٱلرُّوحِ ٱلْقُدُسِ.» (متى 28:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول المورموني: الآب جسماني كإنسان ممجد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن قرر ليس كمثله شيء وأنه لم يلد ولم يولد، فنفى الجسمانية والولد عن ذات الله، والكتاب يقول إن الله روح يُعبد بالروح والحق، فتجسيد الآب إنسانًا ممجدًا عقيدة مورمونية تناقض تنزيه الوحيين لله عن المثلية والجسمانية معًا."
+        },
+        {
+          "t": "q",
+          "x": "فَاطِرُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ جَعَلَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًۭا وَمِنَ ٱلْأَنْعَٰمِ أَزْوَٰجًۭا ۖ يَذْرَؤُكُمْ فِيهِ ۚ لَيْسَ كَمِثْلِهِۦ شَىْءٌۭ ۖ وَهُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ",
+          "ref": "الشورى: 11"
+        },
+        {
+          "t": "q",
+          "x": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+          "ref": "الإخلاص: 4"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱللهُ رُوحٌ. وَٱلَّذِينَ يَسْجُدُونَ لَهُ فَبِالرُّوحِ وَٱلْحَقِّ يَنْبَغِي أَنْ يَسْجُدُوا».» (يوحنا 4:24)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَخَلَقَ ٱللهُ ٱلْإِنْسَانَ عَلَى صُورَتِهِ. عَلَى صُورَةِ ٱللهِ خَلَقَهُ. ذَكَرًا وَأُنْثَى خَلَقَهُمْ.» (تكوين 1:27)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول المورموني: البشر أرواح أبناء الله قبل الأرض؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن قال إن مثل عيسى كمثل آدم خلقه من تراب ثم قال له كن فيكون، فالخلق بكلمة الله لا ولادة روحية من صلب إله جسماني، والكتاب يقدم الإنسان مخلوقًا على صورة الله، فأبوة الخلق لا تعني بنوة حرفية مولودة من آلهة منفصلة في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ مَثَلَ عِيسَىٰ عِندَ ٱللَّهِ كَمَثَلِ ءَادَمَ ۖ خَلَقَهُۥ مِن تُرَابٍۢ ثُمَّ قَالَ لَهُۥ كُن فَيَكُونُ",
+          "ref": "ال عمران: 59"
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ يُبَشِّرُكِ بِكَلِمَةٍۢ مِّنْهُ ٱسْمُهُ ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ وَجِيهًۭا فِى ٱلدُّنْيَا وَٱلْءَاخِرَةِ وَمِنَ ٱلْمُقَرَّبِينَ",
+          "ref": "ال عمران: 45"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَخَلَقَ ٱللهُ ٱلْإِنْسَانَ عَلَى صُورَتِهِ. عَلَى صُورَةِ ٱللهِ خَلَقَهُ. ذَكَرًا وَأُنْثَى خَلَقَهُمْ.» (تكوين 1:27)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَٱلْكَلِمَةُ صَارَ جَسَدًا وَحَلَّ بَيْنَنَا، وَرَأَيْنَا مَجْدَهُ، مَجْدًا كَمَا لِوَحِيدٍ مِنَ ٱلْآبِ، مَمْلُوءًا نِعْمَةً وَحَقًّا.» (يوحنا 1:14)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول المورموني: الإنسان يرتقي ليصير إلهًا في الخلود؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن قرر أن الله أحد لم يلد ولم يولد ولم يكن له كفوًا أحد، فلا ارتقاء بشري إلى ألوهية مستقلة أبدًا، والكتاب يقول إن الله وحده لا شريك له، فعقيدة التقدم الأبدي والارتقاء آلهة بدعة مورمونية تناقض أحدية الوحيين الخالصة في ذات الله ومصير الإنسان معًا."
+        },
+        {
+          "t": "q",
+          "x": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+          "ref": "الإخلاص: 4"
+        },
+        {
+          "t": "q",
+          "x": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "ref": "الإخلاص: 3"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا ٱلرَّبُّ وَلَيْسَ آخَرُ. لَا إِلَهَ سِوَايَ. نَطَّقْتُكَ وَأَنْتَ لَمْ تَعْرِفْنِي.» (إشعياء 45:5)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول المورموني: الروح القدس شخصية منفصلة ثالثة قائمة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن ذكر روح القدس وحيًا وملائكة تنزل من الله، لا إلهًا ثالثًا قائمًا بذاته، والكتاب يقدم الروح يعلم بإذن الله ويهدي المؤمنين، فالشخصية المستقلة الثالثة إضافة مورمونية وكنسية تناقض أحدية الله، والروح في النصين وحي وتأييد من الله وحده لا إله ثالث منفصل."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+          "ref": "النحل: 102"
+        },
+        {
+          "t": "q",
+          "x": "تَنَزَّلُ ٱلْمَلَٰٓئِكَةُ وَٱلرُّوحُ فِيهَا بِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍۢ",
+          "ref": "القدر: 4"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا ٱلْمُعَزِّي، ٱلرُّوحُ ٱلْقُدُسُ، ٱلَّذِي سَيُرْسِلُهُ ٱلْآبُ بِٱسْمِي، فَهُوَ يُعَلِّمُكُمْ كُلَّ شَيْءٍ، وَيُذَكِّرُكُمْ بِكُلِّ مَا قُلْتُهُ لَكُمْ.» (يوحنا 14:26)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَمَّا حَضَرَ يَوْمُ ٱلْخَمْسِينَ كَانَ ٱلْجَمِيعُ مَعًا بِنَفْسٍ وَاحِدَةٍ،» (أعمال الرسل 2:1)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول المورموني: لماذا تنكرون آلهة منفصلة وارتقاء البشر؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن أثبت أحدية خالصة لله بلا شريك ولا ولد ولا نظير، والكتاب أعلن الرب إلهنا رب واحد بلا تركيب، فآلهة منفصلة وبشر يرتقون آلهة تعدد شرك يناقض توحيد الوحيين، والمسلم يثبت لله وحده الألوهية وللبشر العبودية والخلافة في الأرض بلا ارتقاء إلهي أبدًا."
+        },
+        {
+          "t": "q",
+          "x": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+          "ref": "الإخلاص: 4"
+        },
+        {
+          "t": "q",
+          "x": "فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًۭا ۚ فِطْرَتَ ٱللَّهِ ٱلَّتِى فَطَرَ ٱلنَّاسَ عَلَيْهَا ۚ لَا تَبْدِيلَ لِخَلْقِ ٱللَّهِ ۚ ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+          "ref": "الروم: 30"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَائِلِينَ: هَؤُلَاءِ ٱلْآخِرُونَ عَمِلُوا سَاعَةً وَاحِدَةً، وَقَدْ سَاوَيْتَهُمْ بِنَا نَحْنُ ٱلَّذِينَ ٱحْتَمَلْنَا ثِقَلَ ٱلنَّهَارِ وَٱلْحَرَّ!» (متى 20:12)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el mormón: ¿Padre, Hijo y Espíritu son tres dioses separados?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán dijo ciertamente incrédulos quienes dijeron Dios es tercero de tres, y la Biblia proclama el Señor nuestro Dios uno, así tres dioses separados esencias independientes es incredulidad por texto coránico, y unicidad pura solo Dios sin socio ni hijo es creencia común de ambas revelaciones contra Iglesias y vuestra organización juntas."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:» (Mateo 28:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el mormón: ¿el Padre es corpóreo como ser humano glorificado?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán afirmó nada como Él y no engendra ni engendrado, así negó corporeidad e hijo de esencia de Dios, y la Biblia dice Dios es espíritu se adora en espíritu y verdad, así corporeizar al Padre como humano glorificado es creencia mormona contradice purificación de ambas revelaciones sobre Dios de semejanza y corporeidad juntas."
+        },
+        {
+          "t": "q",
+          "x": "El Originador de los cielos y la tierra. Os ha dado cónyuges de entre vosotros mismos --igual que [ha dispuesto que] en el ganado [haya] parejas—para así multiplicaros: [pero] nada hay que se asemeje a Él, y sólo Él todo lo oye, todo lo ve.",
+          "ref": "Corán 42:11"
+        },
+        {
+          "t": "q",
+          "x": "“y nada hay que pueda ser comparado con Él.”",
+          "ref": "Corán 112:4"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Dios es Espíritu; y los que le adoran, en espíritu y en verdad es necesario que adoren.» (Juan 4:24)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.» (Génesis 1:27)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el mormón: ¿humanos son espíritus hijos de Dios antes de tierra?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán dijo ejemplo de Jesús como ejemplo de Adán, lo creó de tierra y le dijo sé y fue, así crear es con palabra de Dios y no nacimiento espiritual del lomo de dios corpóreo, y la Biblia presenta al ser humano creado a imagen de Dios, así paternidad de creación no significa filiación literal nacida de dioses separados en ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "Ciertamente, para Dios, la naturaleza de Jesús es como la naturaleza de Adán, a quien Él creó de tierra y luego le dijo: \"Sé\" --y es.",
+          "ref": "Corán 3:59"
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que los ángeles dijeron: \"¡Oh María! En verdad, Dios te anuncia la buena nueva, mediante una palabra procedente de Él, [de un hijo] que será conocido como el Ungido Jesús, hijo de María; de gran eminencia en este mundo y en la Otra Vida, y [será] de los allegados a Dios.",
+          "ref": "Corán 3:45"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.» (Génesis 1:27)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.» (Juan 1:14)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el mormón: ¿ser humano se exalta para ser dios en eternidad?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán afirmó Dios es uno, no engendra ni engendrado y nadie es igual a Él, así no hay exaltación humana a divinidad independiente nunca, y la Biblia dice solo Dios sin socio, así creencia de progresión eterna y exaltación a dioses es herejía mormona contradice unicidad pura de ambas revelaciones en esencia de Dios y destino de ser humano juntas."
+        },
+        {
+          "t": "q",
+          "x": "“y nada hay que pueda ser comparado con Él.”",
+          "ref": "Corán 112:4"
+        },
+        {
+          "t": "q",
+          "x": "“No engendra, ni ha sido engendrado;",
+          "ref": "Corán 112:3"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Yo Jehová, y ninguno más hay: no hay Dios fuera de mí. Yo te ceñiré, aunque tú no me conociste;» (Isaías 45:5)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el mormón: ¿Espíritu Santo es personalidad separada tercera subsistente?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán mencionó al Espíritu Santo como revelación y ángeles que descienden de Dios, no un tercer dios subsistente por sí, y la Biblia presenta al Espíritu enseña con permiso de Dios y guía a creyentes, así personalidad independiente tercera es añadidura mormona y eclesiástica contradice unicidad de Dios, y Espíritu en ambos textos es revelación y apoyo solo de Dios y no tercer dios separado."
+        },
+        {
+          "t": "q",
+          "x": "Di: “La sagrada inspiración lo ha hecho descender gradualmente, como exposición de la verdad, para que dé firmeza a los que han llegado a creer, y para que sirva de guía y buena nueva a todos los que se han sometido a Dios.”",
+          "ref": "Corán 16:102"
+        },
+        {
+          "t": "q",
+          "x": "los ángeles descienden en ella en huestes, portando la inspiración divina con la venia de su Sustentador; contra todo lo [malo] que pueda ocurrir",
+          "ref": "Corán 97:4"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas el Consolador, el Espíritu Santo, al cual el Padre enviará en mi nombre, él os enseñará todas las cosas, y os recordará todas las cosas que os he dicho.» (Juan 14:26)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y COMO se cumplieron los días de Pentecostés, estaban todos unánimes juntos;» (Hechos 2:1)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el mormón: ¿por qué negáis dioses separados y exaltación de humanos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que las negamos porque el Corán afirmó unicidad pura solo de Dios sin socio, hijo ni igual, y la Biblia proclamó el Señor nuestro Dios uno sin composición, así dioses separados y humanos exaltados a dioses es pluralidad de asociación contradice monoteísmo de ambas revelaciones, y musulmán afirma solo Dios divinidad y humanos servidumbre y vicegerencia en tierra sin exaltación divina nunca."
+        },
+        {
+          "t": "q",
+          "x": "“y nada hay que pueda ser comparado con Él.”",
+          "ref": "Corán 112:4"
+        },
+        {
+          "t": "q",
+          "x": "ASÍ PUES, dirige tu rostro con firmeza hacia la fe [verdadera y perenne], apartándote de todo lo falso, conforme a la disposición natural que Dios ha infundido al hombre: [pues,] no permitir que ningún cambio corrompa lo que Dios ha creado así --tal es [el propósito de] la fe verdadera y perenne; pero la mayoría de la gente no lo sabe.",
+          "ref": "Corán 30:30"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Diciendo: Estos postreros sólo han trabajado una hora, y los has hecho iguales á nosotros, que hemos llevado la carga y el calor del día.» (Mateo 20:12)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن القرآن والكتاب أعلنا أحدية الله بلا شريك ولا ولد ولا صاحبة ولا نظير، وأن آلهة المورمون المنفصلة وجسمانية الآب وبنوة البشر الروحية وارتقاءهم آلهة عقائد مخلوقة تناقض تنزيه الوحيين لله عن المثلية والتركيب والولادة، وأن الروح وحي وتأييد من الله وحده لا شخصية إلهية ثالثة قائمة بذاتها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que el Corán y la Biblia proclamaron unicidad de Dios sin socio, hijo, consorte ni igual, que dioses separados mormones, corporeidad del Padre, filiación espiritual humana y exaltación a dioses son creencias creadas contradicen purificación de ambas revelaciones sobre Dios de semejanza, composición y nacimiento, y Espíritu es revelación y apoyo solo de Dios y no personalidad divina tercera subsistente por sí."
+        }
+      ]
+    }
+  }
+}

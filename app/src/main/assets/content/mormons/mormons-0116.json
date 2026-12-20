@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "mormons-0116",
+  "windowId": "mormons",
+  "number": 116,
+  "status": "published",
+  "titles": {
+    "ar": "العشور والصدقة والرفاه عند المورمون",
+    "es": "El diezmo, la caridad y el bienestar entre los mormones"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يقول المورموني إن عشوره وصدقته ورفاهه يكفي الفقراء، ونرد بأن القرآن فرض الزكاة حقًا معلومًا للفقراء من الناس جميعًا وجعل الصدقة التطوعية فضلًا مضافًا، والكتاب يمدح العطاء السخي ويعد إقراض المسكين إقراضًا للرب، فالرفاه العام فريضة وحيانية لا إدارة مخازن منظمة انتقائية لأعضائها وحدهم في الوحيين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el mormón dice que diezmo, caridad y bienestar bastan pobres, y respondemos que el Corán impuso limosna legal derecho conocido pobres toda gente e hizo caridad voluntaria mérito añadido, y la Biblia alaba dar generoso y cuenta prestar menesteroso prestar Señor, así bienestar general es obligación revelada no administración almacenes organización selectiva solo miembros en ambas revelaciones."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول المورموني: عشورنا ورفاهنا يكفي الفقراء عندنا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن جعل في أموال الأغنياء حقًا معلومًا للسائل والمحروم من الناس جميعًا، لا لأعضاء منظمة وحدهم، وعشور منظمتكم ورفاهها إدارة داخلية انتقائية لا تلغي فرض الزكاة العام، والكتاب يقول من يعطي المسكين فقد أقرض الرب، فالرحمة العامة المفروضة أولى من تبرع منظمة لأعضائها وحدهم في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ فِىٓ أَمْوَٰلِهِمْ حَقٌّۭ مَّعْلُومٌۭ",
+          "ref": "المعارج: 24"
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّمَا ٱلصَّدَقَٰتُ لِلْفُقَرَآءِ وَٱلْمَسَٰكِينِ وَٱلْعَٰمِلِينَ عَلَيْهَا وَٱلْمُؤَلَّفَةِ قُلُوبُهُمْ وَفِى ٱلرِّقَابِ وَٱلْغَٰرِمِينَ وَفِى سَبِيلِ ٱللَّهِ وَٱبْنِ ٱلسَّبِيلِ ۖ فَرِيضَةًۭ مِّنَ ٱللَّهِ ۗ وَٱللَّهُ عَلِيمٌ حَكِيمٌۭ",
+          "ref": "التوبة: 60"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلشِّرِّيرُ يَسْتَقْرِضُ وَلَا يَفِي، أَمَّا ٱلصِّدِّيقُ فَيَتَرَأَّفُ وَيُعْطِي.» (المزامير 37:21)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَادِّينَ بَعْضُكُمْ بَعْضًا بِٱلْمَحَبَّةِ ٱلْأَخَوِيَّةِ، مُقَدِّمِينَ بَعْضُكُمْ بَعْضًا فِي ٱلْكَرَامَةِ.» (رومية 12:10)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول المورموني: العمل الخيري المنظمي يكفي الفقراء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن أمر بنظام زكاة دائم ودولة تجمعه وتصرفه لمصارفه، ولم يجعله حملة منظمة موسمية لأعضائها، والكتاب يمدح الكنيسة الأولى في توزيع الحاجات لكن الفرض وحده يضمن الاستمرار والعدل، فالخيرية وحدها لا تكفي بلا حق معلوم مفروض بنص الوحي لجميع الفقراء خارج المنظمة أيضًا في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّمَا ٱلصَّدَقَٰتُ لِلْفُقَرَآءِ وَٱلْمَسَٰكِينِ وَٱلْعَٰمِلِينَ عَلَيْهَا وَٱلْمُؤَلَّفَةِ قُلُوبُهُمْ وَفِى ٱلرِّقَابِ وَٱلْغَٰرِمِينَ وَفِى سَبِيلِ ٱللَّهِ وَٱبْنِ ٱلسَّبِيلِ ۖ فَرِيضَةًۭ مِّنَ ٱللَّهِ ۗ وَٱللَّهُ عَلِيمٌ حَكِيمٌۭ",
+          "ref": "التوبة: 60"
+        },
+        {
+          "t": "q",
+          "x": "خُذْ مِنْ أَمْوَٰلِهِمْ صَدَقَةًۭ تُطَهِّرُهُمْ وَتُزَكِّيهِم بِهَا وَصَلِّ عَلَيْهِمْ ۖ إِنَّ صَلَوٰتَكَ سَكَنٌۭ لَّهُمْ ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "التوبة: 103"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذْ لَمْ يَكُنْ فِيهِمْ أَحَدٌ مُحْتَاجًا، لِأَنَّ كُلَّ ٱلَّذِينَ كَانُوا أَصْحَابَ حُقُولٍ أَوْ بُيُوتٍ كَانُوا يَبِيعُونَهَا، وَيَأْتُونَ بِأَثْمَانِ ٱلْمَبِيعَاتِ،» (أعمال الرسل 4:34)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَيَضَعُونَهَا عِنْدَ أَرْجُلِ ٱلرُّسُلِ، فَكَانَ يُوزَّعُ عَلَى كُلِّ أَحَدٍ كَمَا يَكُونُ لَهُ ٱحْتِيَاجٌ.» (أعمال الرسل 4:35)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول المورموني: إخفاء الصدقة عندكم أفضل من إعلانها؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن مدح إخفاء الصدقة سرًا للفقراء ومدح إبداء الزكاة المفروضة للقدوة وجمعها، فالفرض علني التنظيم والصدقة التطوعية سرية القصد، والكتاب ينهى عن الرياء في العطاء، فالميزان نية خالصة وفعل نافع لا إعلان ولا إخفاء مطلق باسم المنظمة وحدها في الوحيين ضد منظمتكم والكنائس معًا."
+        },
+        {
+          "t": "q",
+          "x": "إِن تُبْدُوا۟ ٱلصَّدَقَٰتِ فَنِعِمَّا هِىَ ۖ وَإِن تُخْفُوهَا وَتُؤْتُوهَا ٱلْفُقَرَآءَ فَهُوَ خَيْرٌۭ لَّكُمْ ۚ وَيُكَفِّرُ عَنكُم مِّن سَيِّـَٔاتِكُمْ ۗ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌۭ",
+          "ref": "البقرة: 271"
+        },
+        {
+          "t": "q",
+          "x": "لِلْفُقَرَآءِ ٱلَّذِينَ أُحْصِرُوا۟ فِى سَبِيلِ ٱللَّهِ لَا يَسْتَطِيعُونَ ضَرْبًۭا فِى ٱلْأَرْضِ يَحْسَبُهُمُ ٱلْجَاهِلُ أَغْنِيَآءَ مِنَ ٱلتَّعَفُّفِ تَعْرِفُهُم بِسِيمَٰهُمْ لَا يَسْـَٔلُونَ ٱلنَّاسَ إِلْحَافًۭا ۗ وَمَا تُنفِقُوا۟ مِنْ خَيْرٍۢ فَإِنَّ ٱللَّهَ بِهِۦ عَلِيمٌ",
+          "ref": "البقرة: 273"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتَ فَمَتَى صَنَعْتَ صَدَقَةً فَلَا تُعَرِّفْ شِمَالَكَ مَا تَفْعَلُ يَمِينُكَ،» (متى 6:3)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِكَيْ تَكُونَ صَدَقَتُكَ فِي ٱلْخَفَاءِ. فَأَبُوكَ ٱلَّذِي يَرَى فِي ٱلْخَفَاءِ هُوَ يُجَازِيكَ عَلَانِيَةً.» (متى 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول المورموني: الصدقة تشتري خلاصًا عندكم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن جعل الزكاة طهرة ونماء وتكفيرًا بفضل الله لا ثمنًا لجنتة، وشرط الإيمان والعمل الصالح للقبول، والكتاب يقول إن الصدقة تطفئ الخطية كما يطفئ الماء النار في سياق التوبة، فالمال وسيلة بر لا عملة فداء، ولا عشور منظمة يشتري قبولًا تنظيميًا ولا خلاصًا أبديًا بذاته في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "خُذْ مِنْ أَمْوَٰلِهِمْ صَدَقَةًۭ تُطَهِّرُهُمْ وَتُزَكِّيهِم بِهَا وَصَلِّ عَلَيْهِمْ ۖ إِنَّ صَلَوٰتَكَ سَكَنٌۭ لَّهُمْ ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "التوبة: 103"
+        },
+        {
+          "t": "q",
+          "x": "وَلْيَسْتَعْفِفِ ٱلَّذِينَ لَا يَجِدُونَ نِكَاحًا حَتَّىٰ يُغْنِيَهُمُ ٱللَّهُ مِن فَضْلِهِۦ ۗ وَٱلَّذِينَ يَبْتَغُونَ ٱلْكِتَٰبَ مِمَّا مَلَكَتْ أَيْمَٰنُكُمْ فَكَاتِبُوهُمْ إِنْ عَلِمْتُمْ فِيهِمْ خَيْرًۭا ۖ وَءَاتُوهُم مِّن مَّالِ ٱللَّهِ ٱلَّذِىٓ ءَاتَىٰكُمْ ۚ وَلَا تُكْرِهُوا۟ فَتَيَٰتِكُمْ عَلَى ٱلْبِغَآءِ إِنْ أَرَدْنَ تَحَصُّنًۭا لِّتَبْتَغُوا۟ عَرَضَ ٱلْحَيَوٰةِ ٱلدُّنْيَا ۚ وَمَن يُكْرِههُّنَّ فَإِنَّ ٱللَّهَ مِنۢ بَعْدِ إِكْرَٰهِهِنَّ غَفُورٌۭ رَّحِيمٌۭ",
+          "ref": "النور: 33"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلْبُغْضَةُ تُهَيِّجُ خُصُومَاتٍ، وَٱلْمَحَبَّةُ تَسْتُرُ كُلَّ ٱلذُّنُوبِ.» (الأمثال 10:12)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اِعْتَرِفُوا بَعْضُكُمْ لِبَعْضٍ بِٱلزَلَّاتِ، وَصَلُّوا بَعْضُكُمْ لِأَجْلِ بَعْضٍ، لِكَيْ تُشْفَوْا. طَلِبَةُ ٱلْبَارِّ تَقْتَدِرُ كَثِيرًا فِي فِعْلِهَا.» (يعقوب 5:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول المورموني: لماذا تفرضون العشور والزكاة باسم الدين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الفرض القرآني حق للفقراء في أموال الأغنياء لا جباية تعسفية، وجعله الله طهرة للغني ونماء ماله، والكتاب يقدم العطاء الواجب للمسكين عبادة للرب، فالإلزام حماية للضعيف من بخل القلوب لا عقوبة على الغنى المشروع، وعشور منظمتكم نسبة تنظيمية لا تغني عن حق فرضه الله للفقراء جميعًا في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ فِىٓ أَمْوَٰلِهِمْ حَقٌّۭ مَّعْلُومٌۭ",
+          "ref": "المعارج: 24"
+        },
+        {
+          "t": "q",
+          "x": "وَفِىٓ أَمْوَٰلِهِمْ حَقٌّۭ لِّلسَّآئِلِ وَٱلْمَحْرُومِ",
+          "ref": "الذاريات: 19"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلشِّرِّيرُ يَسْتَقْرِضُ وَلَا يَفِي، أَمَّا ٱلصِّدِّيقُ فَيَتَرَأَّفُ وَيُعْطِي.» (المزامير 37:21)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَادِّينَ بَعْضُكُمْ بَعْضًا بِٱلْمَحَبَّةِ ٱلْأَخَوِيَّةِ، مُقَدِّمِينَ بَعْضُكُمْ بَعْضًا فِي ٱلْكَرَامَةِ.» (رومية 12:10)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول المورموني: أعمالنا الخيرية تغني عن زكاة مرهقة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن لم يعفِ الغني من الزكاة إن تصدق تطوعًا، بل جمع بين الفرض المعلوم والفضل الإضافي، والكتاب يمدح من يعطي بسخاء فوق الحقوق، فالخيرية المنظمية الداخلية لا تلغي حقًا شرعيًا فرضه الله للفقراء جميعًا في أموال الأغنياء، والصدقة العامة المفروضة أولى من تبرعات منظمة لأعضائها وحدهم في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّمَا ٱلصَّدَقَٰتُ لِلْفُقَرَآءِ وَٱلْمَسَٰكِينِ وَٱلْعَٰمِلِينَ عَلَيْهَا وَٱلْمُؤَلَّفَةِ قُلُوبُهُمْ وَفِى ٱلرِّقَابِ وَٱلْغَٰرِمِينَ وَفِى سَبِيلِ ٱللَّهِ وَٱبْنِ ٱلسَّبِيلِ ۖ فَرِيضَةًۭ مِّنَ ٱللَّهِ ۗ وَٱللَّهُ عَلِيمٌ حَكِيمٌۭ",
+          "ref": "التوبة: 60"
+        },
+        {
+          "t": "q",
+          "x": "وَفِىٓ أَمْوَٰلِهِمْ حَقٌّۭ لِّلسَّآئِلِ وَٱلْمَحْرُومِ",
+          "ref": "الذاريات: 19"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مَنْ تَجَنَّدَ قَطُّ بِنَفَقَةِ نَفْسِهِ؟ وَمَنْ يَغْرِسُ كَرْمًا وَمِنْ ثَمَرِهِ لَا يَأْكُلُ؟ أَوْ مَنْ يَرْعَى رَعِيَّةً وَمِنْ لَبَنِ ٱلرَّعِيَّةِ لَا يَأْكُلُ؟» (1 كورنثوس 9:7)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلشِّرِّيرُ يَسْتَقْرِضُ وَلَا يَفِي، أَمَّا ٱلصِّدِّيقُ فَيَتَرَأَّفُ وَيُعْطِي.» (المزامير 37:21)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el mormón: ¿nuestro diezmo y bienestar bastan pobres entre nosotros?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán hizo en bienes de ricos derecho conocido para pobre y menesteroso de toda gente, no solo miembros organización, y diezmo organización vuestra y bienestar son administración interna selectiva no anula obligación limosna legal general, y la Biblia dice quien da a menesteroso ha prestado al Señor, así misericordia general obligatoria es prioritaria que donación organización solo miembros en ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "y de cuyos bienes una parte es reconocida [por ellos], por derecho,",
+          "ref": "Corán 70:24"
+        },
+        {
+          "t": "q",
+          "x": "Las ofrendas dadas por Dios son sólo para los pobres, los necesitados, los que se ocupan de ellas, aquellos cuyos corazones deben ser reconciliados, para la liberación de seres humanos de la esclavitud, [para] aquellos que están agobiados por deudas, [para toda lucha] por la causa de Dios y [para] el viajero: [esta es] una prescripción de Dios --y Dios es omnisciente, sabio.",
+          "ref": "Corán 9:60"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El impío toma prestado, y no paga; mas el justo tiene misericordia, y da.» (Salmos 37:21)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Amándoos los unos á los otros con caridad fraternal; previniéndoos con honra los unos á los otros;» (Romanos 12:10)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el mormón: ¿obra benéfica organizativa basta pobres?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán mandó sistema limosna legal permanente y Estado que recoge y gasta en destinos, y no lo hizo campaña organización estacional para miembros, y la Biblia alaba primera Iglesia distribuyendo necesidades pero obligación sola garantiza continuidad y justicia, así beneficencia sola no basta sin derecho conocido impuesto texto revelación todos pobres fuera organización también en ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "Las ofrendas dadas por Dios son sólo para los pobres, los necesitados, los que se ocupan de ellas, aquellos cuyos corazones deben ser reconciliados, para la liberación de seres humanos de la esclavitud, [para] aquellos que están agobiados por deudas, [para toda lucha] por la causa de Dios y [para] el viajero: [esta es] una prescripción de Dios --y Dios es omnisciente, sabio.",
+          "ref": "Corán 9:60"
+        },
+        {
+          "t": "q",
+          "x": "[Así pues, Oh Profeta,] acepta esa [porción] de sus bienes ofrecida por amor a Dios, para que puedas así limpiarles y hacer que crezcan en pureza, y reza por ellos: ciertamente, tu oración será [una fuente de] sosiego para ellos --pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 9:103"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Que ningún necesitado había entre ellos: porque todos los que poseían heredades ó casas, vendiéndolas, traían el precio de lo vendido,» (Hechos 4:34)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y lo ponían á los pies de los apóstoles; y era repartido á cada uno según que había menester.» (Hechos 4:35)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el mormón: ¿ocultar caridad entre vosotros mejor que anunciarla?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán alabó ocultar caridad secreto para pobres y alabó mostrar limosna legal obligatoria ejemplo y recogerla, así obligación es organización pública y caridad voluntaria intención secreta, y la Biblia prohíbe hipocresía al dar, así medida intención pura y acto útil no anuncio ni ocultación absoluta nombre organización sola en ambas revelaciones contra organización vuestra e Iglesias juntas."
+        },
+        {
+          "t": "q",
+          "x": "Si dais limosna públicamente, excelente; pero si la entregáis a los pobres en secreto, mejor aún para vosotros, y os servirá como expiación de parte de vuestras faltas. Y Dios está bien informado de todo cuanto hacéis.",
+          "ref": "Corán 2:271"
+        },
+        {
+          "t": "q",
+          "x": "[Y dad] a [aquellos] necesitados que por estar totalmente entregados a la causa de Dios, no pueden ocuparse de buscar su sustento. El que ignora [su situación] pensaría que son ricos, porque se abstienen [de pedir]; [pero] podréis reconocerles por su marca especial: no piden a la gente inoportunamente. Y cualquier bien que gastéis [en ellos], ciertamente, Dios lo conoce.",
+          "ref": "Corán 2:273"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas cuando tú haces limosna, no sepa tu izquierda lo que hace tu derecha;» (Mateo 6:3)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Para que sea tu limosna en secreto: y tu Padre que ve en secreto, él te recompensará en público.» (Mateo 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el mormón: ¿caridad compra salvación entre vosotros?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán hizo limosna legal purificación, crecimiento y expiación por favor de Dios y no precio Paraíso, y exigió fe y obra buena para aceptación, y la Biblia dice caridad apaga pecado como agua fuego contexto arrepentimiento, así dinero es medio bondad no moneda rescate, y diezmo organización no compra aceptación organizativa ni salvación eterna por sí en ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "[Así pues, Oh Profeta,] acepta esa [porción] de sus bienes ofrecida por amor a Dios, para que puedas así limpiarles y hacer que crezcan en pureza, y reza por ellos: ciertamente, tu oración será [una fuente de] sosiego para ellos --pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 9:103"
+        },
+        {
+          "t": "q",
+          "x": "Y los que no puedan casarse, que vivan en continencia hasta que Dios les dé de Su favor lo que necesitan.Y si alguno de vuestros esclavos desea [obtener] la escritura de emancipación, dádsela si reconocéis bien en ellos: y dadles [su parte] de la riqueza de Dios que Él os ha dado.Y no obliguéis a vuestras esclavas a prostituirse si desean contraer matrimonio, a fin de conseguir algunos de los placeres pasajeros de esta vida; y si alguien las fuerza, entonces, en verdad, después de que hayan sido obligadas [a someterse por su indefensión], Dios será indulgente, dispensador de gracia.",
+          "ref": "Corán 24:33"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El odio despierta rencillas: mas la caridad cubrirá todas las faltas.» (Proverbios 10:12)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Confesaos vuestras faltas unos á otros, y rogad los unos por los otros, para que seáis sanos; la oración del justo, obrando eficazmente, puede mucho.» (Santiago 5:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el mormón: ¿por qué imponéis diezmos limosna legal nombre religión?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que obligación coránica es derecho de pobres en bienes ricos y no exacción arbitraria, y Dios la hizo purificación rico y crecimiento bienes, y la Biblia presenta dar obligatorio a menesteroso adoración Señor, así obligar protege débil avaricia corazones no castiga riqueza lícita, y diezmo organización vuestra porcentaje organizativo no basta derecho impuesto Dios pobres todos en ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "y de cuyos bienes una parte es reconocida [por ellos], por derecho,",
+          "ref": "Corán 70:24"
+        },
+        {
+          "t": "q",
+          "x": "y de sus bienes una parte era, por derecho, de los que pidieran [ayuda] o de quienes sufrieran privación.",
+          "ref": "Corán 51:19"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El impío toma prestado, y no paga; mas el justo tiene misericordia, y da.» (Salmos 37:21)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Amándoos los unos á los otros con caridad fraternal; previniéndoos con honra los unos á los otros;» (Romanos 12:10)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el mormón: ¿nuestras obras benéficas dispensan limosna legal gravosa?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán no eximió a rico de limosna legal si da voluntariamente, sino reunió obligación conocida y mérito añadido, y la Biblia alaba a quien da generosamente más allá derechos, así beneficencia organizativa interna no anula derecho legal impuesto por Dios para pobres todos bienes ricos, y caridad general obligatoria es prioritaria que donaciones organización solo miembros en ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "Las ofrendas dadas por Dios son sólo para los pobres, los necesitados, los que se ocupan de ellas, aquellos cuyos corazones deben ser reconciliados, para la liberación de seres humanos de la esclavitud, [para] aquellos que están agobiados por deudas, [para toda lucha] por la causa de Dios y [para] el viajero: [esta es] una prescripción de Dios --y Dios es omnisciente, sabio.",
+          "ref": "Corán 9:60"
+        },
+        {
+          "t": "q",
+          "x": "y de sus bienes una parte era, por derecho, de los que pidieran [ayuda] o de quienes sufrieran privación.",
+          "ref": "Corán 51:19"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Quién jamás peleó á sus expensas? ¿quién planta viña, y no come de su fruto? ¿ó quién apacienta el ganado, y no come de la leche del ganado?» (1 Corintios 9:7)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El impío toma prestado, y no paga; mas el justo tiene misericordia, y da.» (Salmos 37:21)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن القرآن فرض الزكاة حقًا معلومًا دائمًا للفقراء من الناس جميعًا وجعل الصدقة التطوعية فضلًا إضافيًا، وأن عشور المنظمة ورفاهها الانتقائي لأعضائها وحدهم لا يلغي الفرض العام، وأن الإخفاء والإبداء بحسب القصد والقدوة والفرض المنظم، وأن الصدقة طهرة بفضل الله لا ثمن فداء ولا قبول تنظيمي يشترى بمال في الوحيين ضد منظمتكم والكنائس معًا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que el Corán impuso limosna legal derecho conocido permanente para pobres de toda gente e hizo caridad voluntaria mérito añadido, que diezmo organización y bienestar selectivo solo miembros no anula obligación general, que ocultar y mostrar según intención, ejemplo y obligación organizada, y caridad es purificación por favor Dios no precio rescate ni aceptación organizativa comprada dinero en ambas revelaciones contra organización vuestra e Iglesias juntas."
+        }
+      ]
+    }
+  }
+}
