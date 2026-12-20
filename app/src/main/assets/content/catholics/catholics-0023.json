@@ -13,13 +13,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "الروزاري أو المسبحة الوردية عند الكاثوليك سلسلة من الخرزات يُتلى بكل خرزة منها سلام على مريم أو الصلاة الربانية، ويتأمل المؤمن خلالها في أسرار من حياة المسيح وأمه. وقد شاع في العصور الوسطى، ويقصده الكاثوليك في كنائسهم وبيوتهم وأعيادهم، ويزعمون فيه فضائل عديدة."
+          "x": "هنا نواجه اعتراض المسبحة المشهور: أنها ألفاظ مقدسة تصل بالله وتمنح بركة مضمونة، وأن تكرارها يرقى بالروح، ونرد بأن الذكر عند المسلمين بالقلب واللسان لله وحده، وأن التكرار الآلي لصلوات لمريم لا أصل له في الوحي."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "El rosario católico es una cadena de cuentas con la que se reza el Avemaría o el Padre Nuestro, meditando en misterios de la vida de Cristo y de su madre. Se difundió en la Edad Media, los católicos lo rezan en sus iglesias, casas y fiestas, y le atribuyen muchas virtudes."
+          "x": "Aquí enfrentamos la objeción conocida del rosario: que sus palabras sagradas conectan con Dios y dan bendición asegurada y que repetirlas eleva el espíritu, y respondemos que el recuerdo entre los musulmanes es con corazón y lengua solo para Dios, y que repetir oraciones a María no tiene origen en la revelación."
         }
       ]
     },
@@ -27,86 +27,11 @@
       "ar": [
         {
           "t": "h2",
-          "x": "س 1: ما هو الروزاري؟"
+          "x": "س 1: يقول الكاثوليكي: المسبحة تربطني بالله وتصلح قلبي بالتكرار؟"
         },
         {
           "t": "p",
-          "x": "الجواب: هو مسبحة من الخرزات يتلو المؤمن معها صلوات قصيرة تتكرر: السلام عليك يا مريم، والأبانا الذي في السماوات، والمجد للآب، مع تأمل في أسرار حياة المسيح ومريم، وتُقسم إلى خمس دورات في كل دورة عشر صلوات لمريم."
-        },
-        {
-          "t": "q",
-          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
-          "ref": "البقرة: 186"
-        },
-        {
-          "t": "q",
-          "x": "وَلِلَّهِ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ فَٱدْعُوهُ بِهَا ۖ وَذَرُوا۟ ٱلَّذِينَ يُلْحِدُونَ فِىٓ أَسْمَٰٓئِهِۦ ۚ سَيُجْزَوْنَ مَا كَانُوا۟ يَعْمَلُونَ",
-          "ref": "الأعراف: 180"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «وَحِينَمَا تُصَلُّونَ لَا تُكَرِّرُوا ٱلْكَلَامَ بَاطِلًا كَٱلْأُمَمِ، فَإِنَّهُمْ يَظُنُّونَ أَنَّهُ بِكَثْرَةِ كَلَامِهِمْ يُسْتَجَابُ لَهُمْ.» (متى 6:7)."
-        },
-        {
-          "t": "h2",
-          "x": "س 2: ما معنى صلاة السلام عليك يا مريم؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: هي ترجمة تحية الملاك جبرائيل لمريم: السلام عليك يا ممتلئة نعمة، الرب معك، مباركة أنت في النساء، ثم تضيف الكنيسة عبارات ليست منها: يا قديسة مريم أم الله صلّي لأجلنا نحن الخطاة الآن وفي ساعة موتنا."
-        },
-        {
-          "t": "q",
-          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
-          "ref": "ال عمران: 42"
-        },
-        {
-          "t": "q",
-          "x": "فَٱتَّخَذَتْ مِن دُونِهِمْ حِجَابًۭا فَأَرْسَلْنَآ إِلَيْهَا رُوحَنَا فَتَمَثَّلَ لَهَا بَشَرًۭا سَوِيًّۭا",
-          "ref": "مريم: 17"
-        },
-        {
-          "t": "q",
-          "x": "وَمَرْيَمَ ٱبْنَتَ عِمْرَٰنَ ٱلَّتِىٓ أَحْصَنَتْ فَرْجَهَا فَنَفَخْنَا فِيهِ مِن رُّوحِنَا وَصَدَّقَتْ بِكَلِمَٰتِ رَبِّهَا وَكُتُبِهِۦ وَكَانَتْ مِنَ ٱلْقَٰنِتِينَ",
-          "ref": "التحريم: 12"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «فَدَخَلَ إِلَيْهَا ٱلْمَلَاكُ وَقَالَ: «سَلَامٌ لَكِ أَيَّتُهَا ٱلْمُنْعَمُ عَلَيْهَا! اَلرَّبُّ مَعَكِ. مُبَارَكَةٌ أَنْتِ فِي ٱلنِّسَاءِ».» (لوقا 1:28)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «وَصَرَخَتْ بِصَوْتٍ عَظِيمٍ وَقَالَتْ: «مُبَارَكَةٌ أَنْتِ فِي ٱلنِّسَاءِ وَمُبَارَكَةٌ هِيَ ثَمَرَةُ بَطْنِكِ!» (لوقا 1:42)."
-        },
-        {
-          "t": "h2",
-          "x": "س 3: ما الأسرار التي يتأمل فيها الروزاري؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: يتأمل المؤمن في أسرار حياة المسيح: ميلاده ومعجزاته وآلامه وصلبه وقيامه وصعود أمه، وهي أكثر من عشرين سرًا بين فرح وآلام ومجد، وقد أضيفت فيها أسرار نورانية بعد المجمع الفاتيكاني الثاني."
-        },
-        {
-          "t": "q",
-          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
-          "ref": "النساء: 157"
-        },
-        {
-          "t": "q",
-          "x": "وَٱلسَّلَٰمُ عَلَىَّ يَوْمَ وُلِدتُّ وَيَوْمَ أَمُوتُ وَيَوْمَ أُبْعَثُ حَيًّۭا",
-          "ref": "مريم: 33"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «وَأَمَّا مَرْيَمُ فَكَانَتْ تَحْفَظُ جَمِيعَ هَذَا ٱلْكَلَامِ مُتَفَكِّرَةً بِهِ فِي قَلْبِهَا.» (لوقا 2:19)."
-        },
-        {
-          "t": "h2",
-          "x": "س 4: ما موقف الإسلام من المسبحة الروزاري؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: المسلم يستعمل المسبحة لعد التسبيح والتحميد والتكبير، لكنه لا يعتقد فيها نفعًا بذاتها، بل هي أداة ذكر، وهو يذكر الله قائمًا وقاعدًا وعلى جنبه، ومن أنكر سنة النبي في الذكر لجأ إلى ما لا أصل له."
+          "x": "الجواب: نرد بأن القرآن يأمر بذكر الله كثيرًا قيامًا وقعودًا وعلى جنوبكم، وأن القلوب تطمئن بذكر الله لا بحبات منظمة، والكتاب ينهى عن الفراغ في الصلاة كالأمم، فالذكر المشروع حاضر القلب لله وحده لا تكرار آلي لأسماء القديسين."
         },
         {
           "t": "q",
@@ -115,8 +40,38 @@
         },
         {
           "t": "q",
-          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
-          "ref": "البقرة: 186"
+          "x": "ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ ۗ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ",
+          "ref": "الرعد: 28"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَحِينَمَا تُصَلُّونَ لَا تُكَرِّرُوا ٱلْكَلَامَ بَاطِلًا كَٱلْأُمَمِ، فَإِنَّهُمْ يَظُنُّونَ أَنَّهُ بِكَثْرَةِ كَلَامِهِمْ يُسْتَجَابُ لَهُمْ.» (متى 6:7)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «صَلُّوا بِلَا ٱنْقِطَاعٍ.» (1 تسالونيكي 5:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الكاثوليكي: السلام عليك يا مريم تكرارها يجلب بركة مضمونة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الكتاب يذكر تحية الملاك لمريم مرة واحدة لا تكرارًا طقسيًا مائة وخمسين مرة، والقرآن يقرر أن البركة من الله وحده وأن الدعاء له وحده، فالبركة المضمونة بهذا التكرار دعوى بلا نص من الله."
+        },
+        {
+          "t": "q",
+          "x": "فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ",
+          "ref": "البقرة: 152"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 42"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَدَخَلَ إِلَيْهَا ٱلْمَلَاكُ وَقَالَ: «سَلَامٌ لَكِ أَيَّتُهَا ٱلْمُنْعَمُ عَلَيْهَا! اَلرَّبُّ مَعَكِ. مُبَارَكَةٌ أَنْتِ فِي ٱلنِّسَاءِ».» (لوقا 1:28)."
         },
         {
           "t": "p",
@@ -124,132 +79,117 @@
         },
         {
           "t": "h2",
-          "x": "س 5: هل تكرر الصلوات في الإسلام كما في الروزاري؟"
+          "x": "س 3: يقول الكاثوليكي: الأبانا في المسبحة تعلمنا الصلاة الصحيحة؟"
         },
         {
           "t": "p",
-          "x": "الجواب: نعم، للمسلم أذكار تكرر بالأعداد كالتسبيح والتحميد والتكبير والاستغفار، لكنها ليست قاصرة على أعياد ولا طقوس كنسية، ولا تُطلب من أحد من دون الله، بل كلها لله وحده، وأحب الذكر ما واظب عليه صاحبه وإن كان قليلًا."
+          "x": "الجواب: نرد بأن المسيح علّم الصلاة الربانية مرة في موعظة الجبل لا مسبحة متكررة، والقرآن يأمر بالدعاء المباشر والحاضر، والكتاب يقول إن التلاميذ طلبوا تعليم الصلاة فعلمهم المسيح مرة، فالتكرار الطقسي ليس من تعليم المسيح."
         },
         {
           "t": "q",
-          "x": "إِنَّ ٱلْمُسْلِمِينَ وَٱلْمُسْلِمَٰتِ وَٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ وَٱلْقَٰنِتِينَ وَٱلْقَٰنِتَٰتِ وَٱلصَّٰدِقِينَ وَٱلصَّٰدِقَٰتِ وَٱلصَّٰبِرِينَ وَٱلصَّٰبِرَٰتِ وَٱلْخَٰشِعِينَ وَٱلْخَٰشِعَٰتِ وَٱلْمُتَصَدِّقِينَ وَٱلْمُتَصَدِّقَٰتِ وَٱلصَّٰٓئِمِينَ وَٱلصَّٰٓئِمَٰتِ وَٱلْحَٰفِظِينَ فُرُوجَهُمْ وَٱلْحَٰفِظَٰتِ وَٱلذَّٰكِرِينَ ٱللَّهَ كَثِيرًۭا وَٱلذَّٰكِرَٰتِ أَعَدَّ ٱللَّهُ لَهُم مَّغْفِرَةًۭ وَأَجْرًا عَظِيمًۭا",
-          "ref": "الأحزاب: 35"
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
         },
         {
           "t": "q",
-          "x": "فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ",
-          "ref": "البقرة: 152"
+          "x": "وَقَالَ رَبُّكُمُ ٱدْعُونِىٓ أَسْتَجِبْ لَكُمْ ۚ إِنَّ ٱلَّذِينَ يَسْتَكْبِرُونَ عَنْ عِبَادَتِى سَيَدْخُلُونَ جَهَنَّمَ دَاخِرِينَ",
+          "ref": "غافر: 60"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «بَلْ فِي كُلِّ أُمَّةٍ، ٱلَّذِي يَتَّقِيهِ وَيَصْنَعُ ٱلْبِرَّ مَقْبُولٌ عِنْدَهُ.» (أعمال الرسل 10:35)."
+          "x": "ومن الكتاب المقدس: ««فَصَلُّوا أَنْتُمْ هَكَذَا: أَبَانَا ٱلَّذِي فِي ٱلسَّمَاوَاتِ، لِيَتَقَدَّسِ ٱسْمُكَ.» (متى 6:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَإِذْ كَانَ يُصَلِّي فِي مَوْضِعٍ، لَمَّا فَرَغَ، قَالَ وَاحِدٌ مِنْ تَلَامِيذِهِ: «يَارَبُّ، عَلِّمْنَا أَنْ نُصَلِّيَ كَمَا عَلَّمَ يُوحَنَّا أَيْضًا تَلَامِيذَهُ».» (لوقا 11:1)."
         },
         {
           "t": "h2",
-          "x": "س 6: كيف نوجه محب الذكر إلى ما هو أنفع؟"
+          "x": "س 4: يقول الكاثوليكي: حبات المسبحة تساعدني على التركيز في الصلاة؟"
         },
         {
           "t": "p",
-          "x": "الجواب: ندعو إلى أن يبقى الذكر طاعة لله وحده، بلا غلو في الألفاظ ولا رهبانية مبتدعة، ويجمع بين النطق والقلب والعمل الصالح، فالتسبيح الذي لا يثمر خلقًا وعملًا ناقص، والله يحب المؤمن الذاكر الشاكر."
+          "x": "الجواب: نرد بأن المسلم يذكر الله بالأصابع والقلب بلا حبات، والقرآن يقرر أن الذكر بالقلب الحاضر أبلغ، والكتاب يقول إن صلوات القديسين ترتفع كرائحة زكية أمام الله لا بعد الحبات، فالأداة لا تصنع التركيز وإنما حضور القلب."
         },
         {
           "t": "q",
-          "x": "فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ",
-          "ref": "البقرة: 152"
+          "x": "ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ ۗ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ",
+          "ref": "الرعد: 28"
         },
         {
           "t": "q",
-          "x": "ثُمَّ قَفَّيْنَا عَلَىٰٓ ءَاثَٰرِهِم بِرُسُلِنَا وَقَفَّيْنَا بِعِيسَى ٱبْنِ مَرْيَمَ وَءَاتَيْنَٰهُ ٱلْإِنجِيلَ وَجَعَلْنَا فِى قُلُوبِ ٱلَّذِينَ ٱتَّبَعُوهُ رَأْفَةًۭ وَرَحْمَةًۭ وَرَهْبَانِيَّةً ٱبْتَدَعُوهَا مَا كَتَبْنَٰهَا عَلَيْهِمْ إِلَّا ٱبْتِغَآءَ رِضْوَٰنِ ٱللَّهِ فَمَا رَعَوْهَا حَقَّ رِعَايَتِهَا ۖ فَـَٔاتَيْنَا ٱلَّذِينَ ءَامَنُوا۟ مِنْهُمْ أَجْرَهُمْ ۖ وَكَثِيرٌۭ مِّنْهُمْ فَٰسِقُونَ",
-          "ref": "الحديد: 27"
+          "x": "وَلَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ وَنَعْلَمُ مَا تُوَسْوِسُ بِهِۦ نَفْسُهُۥ ۖ وَنَحْنُ أَقْرَبُ إِلَيْهِ مِنْ حَبْلِ ٱلْوَرِيدِ",
+          "ref": "ق: 16"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «بَلْ فِي كُلِّ أُمَّةٍ، ٱلَّذِي يَتَّقِيهِ وَيَصْنَعُ ٱلْبِرَّ مَقْبُولٌ عِنْدَهُ.» (أعمال الرسل 10:35)."
+          "x": "ومن الكتاب المقدس: «فَصَعِدَ دُخَانُ ٱلْبَخُورِ مَعَ صَلَوَاتِ ٱلْقِدِّيسِينَ مِنْ يَدِ ٱلْمَلَاكِ أَمَامَ ٱللهِ.» (الرؤيا 8:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «صَلُّوا بِلَا ٱنْقِطَاعٍ.» (1 تسالونيكي 5:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الكاثوليكي: المسبحة تقربني من مريم فأحصل على شفاعتها؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الشفاعة كلها لله ولا تكون إلا بإذنه، والقرآن يبين أن دعاء من دون الله لا يغني شيئًا، والكتاب يقول إن الله وحده المخلص، فالاقتراب من مريم بالمسبحة لا يمنح شفاعة مستقلة ولا رضا الله."
+        },
+        {
+          "t": "q",
+          "x": "قُل لِّلَّهِ ٱلشَّفَٰعَةُ جَمِيعًۭا ۖ لَّهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ ثُمَّ إِلَيْهِ تُرْجَعُونَ",
+          "ref": "الزمر: 44"
+        },
+        {
+          "t": "q",
+          "x": "وَمَنْ أَضَلُّ مِمَّن يَدْعُوا۟ مِن دُونِ ٱللَّهِ مَن لَّا يَسْتَجِيبُ لَهُۥٓ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ وَهُمْ عَن دُعَآئِهِمْ غَٰفِلُونَ",
+          "ref": "الأحقاف: 5"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا أَنَا ٱلرَّبُّ، وَلَيْسَ غَيْرِي مُخَلِّصٌ.» (إشعياء 43:11)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَيْسَ ٱلْأَمْوَاتُ يُسَبِّحُونَ ٱلرَّبَّ، وَلَا مَنْ يَنْحَدِرُ إِلَى أَرْضِ ٱلسُّكُوتِ.» (المزامير 115:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الكاثوليكي: لماذا تعيبون ذكرًا لا يضر أحدًا بل ينفع النفس؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الضرر في الشرك الخفي بالدعاء لمريم وتكرار اسمها كتعويذة، والقرآن يحذر من دعاء غير الله وإن حسن قصد قائله، والكتاب يقول إن الصلاة لله وحده في الخفاء، فذكر الله وحده نافع وذكر القديسين دعاء لغير الله."
+        },
+        {
+          "t": "q",
+          "x": "وَيَعْبُدُونَ مِن دُونِ ٱللَّهِ مَا لَا يَضُرُّهُمْ وَلَا يَنفَعُهُمْ وَيَقُولُونَ هَٰٓؤُلَآءِ شُفَعَٰٓؤُنَا عِندَ ٱللَّهِ ۚ قُلْ أَتُنَبِّـُٔونَ ٱللَّهَ بِمَا لَا يَعْلَمُ فِى ٱلسَّمَٰوَٰتِ وَلَا فِى ٱلْأَرْضِ ۚ سُبْحَٰنَهُۥ وَتَعَٰلَىٰ عَمَّا يُشْرِكُونَ",
+          "ref": "يونس: 18"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَسُبُّوا۟ ٱلَّذِينَ يَدْعُونَ مِن دُونِ ٱللَّهِ فَيَسُبُّوا۟ ٱللَّهَ عَدْوًۢا بِغَيْرِ عِلْمٍۢ ۗ كَذَٰلِكَ زَيَّنَّا لِكُلِّ أُمَّةٍ عَمَلَهُمْ ثُمَّ إِلَىٰ رَبِّهِم مَّرْجِعُهُمْ فَيُنَبِّئُهُم بِمَا كَانُوا۟ يَعْمَلُونَ",
+          "ref": "الأنعام: 108"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتَ فَمَتَى صَلَّيْتَ فَٱدْخُلْ إِلَى مِخْدَعِكَ وَأَغْلِقْ بَابَكَ، وَصَلِّ إِلَى أَبِيكَ ٱلَّذِي فِي ٱلْخَفَاءِ. فَأَبُوكَ ٱلَّذِي يَرَى فِي ٱلْخَفَاءِ يُجَازِيكَ عَلَانِيَةً.» (متى 6:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَبَاطِلًا يَعْبُدُونَنِي وَهُمْ يُعَلِّمُونَ تَعَالِيمَ هِيَ وَصَايَا ٱلنَّاسِ.» (مرقس 7:7)."
         }
       ],
       "es": [
         {
           "t": "h2",
-          "x": "Pregunta 1: ¿Qué es el rosario?"
+          "x": "Pregunta 1: Dice el católico: ¿el rosario me une a Dios y corrige mi corazón repitiendo?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Es una cadena de cuentas con la que el fiel reza oraciones breves repetidas: Avemaría, Padre Nuestro y Gloria al Padre, meditando misterios de la vida de Cristo y de María; se divide en cinco decenas, cada una con diez Avemarías."
-        },
-        {
-          "t": "q",
-          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
-          "ref": "Corán 2:186"
-        },
-        {
-          "t": "q",
-          "x": "Y [SOLO] de Dios son los atributos de perfección; así pues, invocadle por medio de ellos y alejaos de aquellos que desvirtúan el significado de Sus atributos: ¡serán retribuidos por todo lo que solían hacer!",
-          "ref": "Corán 7:180"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Y orando, no seáis prolijos, como los Gentiles; que piensan que por su parlería serán oídos.» (Mateo 6:7)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 2: ¿Qué significa la oración del Avemaría?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: Es la traducción del saludo del ángel Gabriel a María: alégrate, llena de gracia, el Señor es contigo, bendita eres entre las mujeres; luego la Iglesia añade frases que no son de él: santa María, madre de Dios, ruega por nosotros pecadores ahora y en la hora de nuestra muerte."
-        },
-        {
-          "t": "q",
-          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
-          "ref": "Corán 3:42"
-        },
-        {
-          "t": "q",
-          "x": "y se recluyó apartada de ellos, y entonces le enviamos a Nuestro ángel de la revelación, que se apareció a ella en la forma perfecta de un ser humano.",
-          "ref": "Corán 19:17"
-        },
-        {
-          "t": "q",
-          "x": "Y [hemos planteado además otra parábola de la conciencia de Dios en la historia de] María, hija de Imrán, que guardó su castidad, y luego insuflamos [algo] de Nuestro espíritu en eso [que había en su vientre], y que confirmó la verdad de las palabras de su Sustentador –y [con ello,] Sus revelaciones --y fue de las realmente devotas.",
-          "ref": "Corán 66:12"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Y entrando el ángel á donde estaba, dijo, ¡Salve, muy favorecida! el Señor es contigo: bendita tú entre las mujeres.» (Lucas 1:28)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Y exclamó á gran voz, y dijo: Bendita tú entre las mujeres, y bendito el fruto de tu vientre.» (Lucas 1:42)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 3: ¿Qué misterios se meditan en el rosario?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: El fiel medita en misterios de la vida de Cristo: su nacimiento, sus milagros, su pasión, crucifixión, resurrección y la asunción de su madre; son más de veinte entre gozosos, dolorosos y gloriosos, y se añadieron misterios luminosos tras el concilio Vaticano segundo."
-        },
-        {
-          "t": "q",
-          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
-          "ref": "Corán 4:157"
-        },
-        {
-          "t": "q",
-          "x": "“¡Y la paz fue conmigo el día en que nací, y [será conmigo] el día en que muera, y el día en que sea devuelto [de nuevo] a la vida!”",
-          "ref": "Corán 19:33"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Mas María guardaba todas estas cosas, confiriéndolas en su corazón.» (Lucas 2:19)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 4: ¿Cuál es la postura del Islam ante el rosario?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: El musulmán usa cuentas para contar el glorificar, alabar y engrandecer, pero no cree en ellas beneficio propio: son instrumento de recuerdo; él recuerda a Dios de pie, sentado y acostado, y quien niega la práctica del Profeta en el recuerdo acude a lo que no tiene base."
+          "x": "Respuesta: Respondemos que el Corán manda recordar a Dios mucho de pie, sentado y acostado, y que los corazones se calman con el recuerdo de Dios y no con cuentas ordenadas; la Biblia prohíbe la vana repetición en oración como las naciones, así que el recuerdo lícito es con el corazón presente solo para Dios, no repetición automática de nombres de santos."
         },
         {
           "t": "q",
@@ -258,8 +198,38 @@
         },
         {
           "t": "q",
-          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
-          "ref": "Corán 2:186"
+          "x": "aquellos que creen, y cuyos corazones encuentran sosiego en el recuerdo de Dios-- pues, en verdad, en el recuerdo de Dios encuentran los corazones [de los hombres] su sosiego --:",
+          "ref": "Corán 13:28"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y orando, no seáis prolijos, como los Gentiles; que piensan que por su parlería serán oídos.» (Mateo 6:7)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Orad sin cesar.» (1 Tesalonicenses 5:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el católico: ¿repetir el Ave María trae bendición asegurada?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la Biblia menciona el saludo del ángel a María una vez, no repetición ritual ciento cincuenta veces; el Corán afirma que la bendición es solo de Dios y la súplica solo para Él, así que la bendición asegurada por esta repetición es pretensión sin texto de Dios."
+        },
+        {
+          "t": "q",
+          "x": "así pues, acordaos de Mí y Yo me acordaré de vosotros; y sed agradecidos conmigo y no Me neguéis.",
+          "ref": "Corán 2:152"
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
+          "ref": "Corán 3:42"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y entrando el ángel á donde estaba, dijo, ¡Salve, muy favorecida! el Señor es contigo: bendita tú entre las mujeres.» (Lucas 1:28)."
         },
         {
           "t": "p",
@@ -267,47 +237,107 @@
         },
         {
           "t": "h2",
-          "x": "Pregunta 5: ¿Se repiten las oraciones en el Islam como en el rosario?"
+          "x": "Pregunta 3: Dice el católico: ¿el Padrenuestro en el rosario nos enseña la oración correcta?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Sí: el musulmán tiene recuerdos repetidos en números, como glorificar, alabar, engrandecer y pedir perdón, pero no se limitan a fiestas ni ritos eclesiásticos ni se piden a nadie fuera de Dios: todo es solo para Dios, y el recuerdo más amado es el que se mantiene aunque sea poco."
+          "x": "Respuesta: Respondemos que Cristo enseñó el Padre Nuestro una vez en el sermón del monte, no en rosario repetido; el Corán manda la súplica directa y presente, y la Biblia dice que los discípulos pidieron aprender a orar y Cristo les enseñó una vez, así que la repetición ritual no es de la enseñanza de Cristo."
         },
         {
           "t": "q",
-          "x": "EN VERDAD, para [todos] los hombres y mujeres que se han sometido a Dios, los creyentes y las creyentes, los hombres y mujeres realmente devotos, los hombres y mujeres fieles a su palabra, los hombres y mujeres pacientes en la adversidad, los hombres y mujeres humildes [ante Dios], los hombres y mujeres que dan limosna, los abstinentes y las abstinentes, los hombres y mujeres que guardan su castidad, y los hombres y mujeres que recuerdan mucho a Dios: para [todos] ellos ha preparado Dios perdón de los pecados y una magnífica recompensa.",
-          "ref": "Corán 33:35"
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
         },
         {
           "t": "q",
-          "x": "así pues, acordaos de Mí y Yo me acordaré de vosotros; y sed agradecidos conmigo y no Me neguéis.",
-          "ref": "Corán 2:152"
+          "x": "Sin embargo, vuestro Sustentador dice: “¡Invocadme, [y] os responderé! ¡Ciertamente, los que sean demasiado orgullosos como para adorarme entrarán, humillados, en el infierno!”",
+          "ref": "Corán 40:60"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Sino que de cualquiera nación que le teme y obra justicia, se agrada.» (Hechos 10:35)."
+          "x": "De la Biblia: «Vosotros pues, oraréis así: Padre nuestro que estás en los cielos, santificado sea tu nombre.» (Mateo 6:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y ACONTECIÓ que estando él orando en un lugar, como acabó, uno de sus discípulos le dijo: Señor, enséñanos á orar, como también Juan enseñó á sus discípulos.» (Lucas 11:1)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 6: ¿Cómo orientamos al amante del recuerdo a lo más útil?"
+          "x": "Pregunta 4: Dice el católico: ¿las cuentas del rosario me ayudan a concentrarme en la oración?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Llamamos a que el recuerdo sea obediencia solo a Dios, sin exceso en las palabras ni monasticismo inventado, uniendo lengua, corazón y obra buena; la alabanza que no da fruto en carácter y acción es defectuosa, y Dios ama al creyente que recuerda y agradece."
+          "x": "Respuesta: Respondemos que el musulmán recuerda a Dios con los dedos y el corazón sin cuentas; el Corán afirma que el recuerdo con el corazón presente es mayor, y la Biblia dice que las oraciones de los santos suben como incienso agradable ante Dios, no contando cuentas, así que el instrumento no crea la concentración, sino la presencia del corazón."
         },
         {
           "t": "q",
-          "x": "así pues, acordaos de Mí y Yo me acordaré de vosotros; y sed agradecidos conmigo y no Me neguéis.",
-          "ref": "Corán 2:152"
+          "x": "aquellos que creen, y cuyos corazones encuentran sosiego en el recuerdo de Dios-- pues, en verdad, en el recuerdo de Dios encuentran los corazones [de los hombres] su sosiego --:",
+          "ref": "Corán 13:28"
         },
         {
           "t": "q",
-          "x": "Y luego hicimos que [otros] enviados Nuestros siguieran sus pasos; y [pasado un tiempo] hicimos que les siguiera Jesús, hijo de María, a quien dimos el Evangelio; y pusimos en los corazones de los que [realmente] le seguían compasión y misericordia. En cuanto al monacato --no se lo ordenamos Nosotros: lo inventaron ellos buscando la complacencia de Dios. Pero no [siempre] lo observaron como debían: recompensamos, entonces, a aquellos que [realmente] habían llegado a creer, pero muchos se volvieron perversos.",
-          "ref": "Corán 57:27"
+          "x": "SI, EN VERDAD, Nosotros hemos creado al hombre y sabemos lo que su mente le susurra: pues estamos más cerca de él que su vena yugular.",
+          "ref": "Corán 50:16"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Sino que de cualquiera nación que le teme y obra justicia, se agrada.» (Hechos 10:35)."
+          "x": "De la Biblia: «Y el humo del incienso subió de la mano del ángel delante de Dios, con las oraciones de los santos.» (Apocalipsis 8:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Orad sin cesar.» (1 Tesalonicenses 5:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el católico: ¿el rosario me acerca a María y obtengo su intercesión?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que toda intercesión es de Dios y no es sino con su permiso; el Corán dice que invocar fuera de Dios no aprovecha nada, y la Biblia afirma que solo Dios es el Salvador, así que acercarse a María con el rosario no concede intercesión independiente ni complacencia de Dios."
+        },
+        {
+          "t": "q",
+          "x": "Di: “La [potestad de dar permiso de] intercesión pertenece por entero a Dios: Suyo [exclusivamente] es el dominio sobre los cielos y la tierra; y, al final, a Él seréis todos devueltos.”",
+          "ref": "Corán 39:44"
+        },
+        {
+          "t": "q",
+          "x": "¿Y quién puede estar más extraviado que el que invoca, en lugar de Dios, a lo que no habrá de responderle, ni ahora ni en el Día de la Resurrección, y que ni siquiera es consciente de estar siendo invocado, –",
+          "ref": "Corán 46:5"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Yo, yo Jehová; y fuera de mí no hay quien salve.» (Isaías 43:11)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No alabarán los muertos á JAH, ni cuantos descienden al silencio;» (Salmos 115:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el católico: ¿por qué criticáis un recuerdo que no daña a nadie y beneficia el alma?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el daño está en la asociación oculta invocando a María y repitiendo su nombre como talismán; el Corán advierte de invocar a otro que Dios aunque sea buena la intención de quien lo dice, y la Biblia dice que la oración es solo para Dios en secreto, así que recordar solo a Dios aprovecha y recordar a los santos es invocar a otro que Dios."
+        },
+        {
+          "t": "q",
+          "x": "como [no lo harán] quienes adoran, junto con Dios, a objetos y seres que no pueden causarles daño ni beneficiarles, y que dicen [entre ellos]: “¡Estos son nuestros intercesores ante Dios!”Di: ¿Es que [creéis poder] informar a Dios de algo, en los cielos o en la tierra, que Él no conozca? ¡Infinita es Su gloria, y Él está sublimemente exaltado por encima de todo a lo que hacen partícipe en Su divinidad!",
+          "ref": "Corán 10:18"
+        },
+        {
+          "t": "q",
+          "x": "Pero no insultéis a aquellos [seres] a los que invocan en lugar de Dios, no sea que por despecho insulten ellos a Dios, sin tener conocimiento: pues hemos hecho aparecer gratas a cada comunidad sus propias obras. En su momento, [sin embargo,] habrán de regresar a su Sustentador: y entonces Él les hará entender [realmente] todo lo que hacían.",
+          "ref": "Corán 6:108"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas tú, cuando oras, éntrate en tu cámara, y cerrada tu puerta, ora á tu Padre que está en secreto; y tu Padre que ve en secreto, te recompensará en público.» (Mateo 6:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y en vano me honran, enseñando como doctrinas mandamientos de hombres.» (Marcos 7:7)."
         }
       ]
     },
@@ -315,13 +345,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "الروزاري مسبحة يتلو معها الكاثوليك صلوات مكررة وتحيات لمريم وتأملًا في أسرار المسيح. والمسلم يستعمل المسبحة أداة لعد ذكر الله وحده دون غلو ولا ابتداع."
+          "x": "الردود تثبت أن الذكر المشروع لله وحده بحضور القلب، وأن تكرار السلام على مريم والأبانا في مسبحة منظمة لا أصل له في تعليم المسيح، وأن البركة والشفاعة من الله وحده لا بترتيب الحبات."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "El rosario es una cadena con la que los católicos rezan oraciones repetidas y saludos a María meditando misterios de Cristo. El musulmán usa cuentas como instrumento para contar el recuerdo de Dios solo, sin exceso ni innovación."
+          "x": "Las respuestas prueban que el recuerdo lícito es solo para Dios con presencia del corazón, que repetir el saludo a María y el Padrenuestro en rosario ordenado no tiene origen en la enseñanza de Cristo, y que bendición e intercesión son solo de Dios y no por ordenar cuentas."
         }
       ]
     }

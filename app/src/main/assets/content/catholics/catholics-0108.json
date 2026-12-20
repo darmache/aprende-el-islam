@@ -13,13 +13,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "يعرض الدرس تربية الأبناء في الإسلام على العقيدة والصلاة والأخلاق والاستقلال، ومسؤولية الوالدين، ونظرة الكنيسة إلى التربية الدينية، والتحديات المعاصرة كالإعلام والرفاق، وتعاون الوالدين وتربية الأبناء على احترام المخالف."
+          "x": "في هذه المناظرة يقول الكاثوليكي إن تربية الأبناء المسلمين تلقين تعصب، ونرد بأن القرآن جعل الوالدين مسؤولين بالقدوة والتلقين والرحمة والعدل، والكتاب يأمر بتعليم الأبناء كلمات الرب في البيت."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "La lección expone la crianza de los hijos en el Islam sobre la creencia, la oración, la moral y la independencia, la responsabilidad de los padres, la visión de la Iglesia sobre la educación religiosa, los desafíos actuales como los medios y los compañeros, la cooperación de los padres y educar a los hijos en el respeto al que discrepa."
+          "x": "En este debate el católico dice que criar a los hijos musulmanes es inculcar fanatismo, y respondemos que el Corán hizo a los padres responsables con ejemplo, enseñanza, misericordia y justicia, y que la Biblia manda enseñar a los hijos las palabras del Señor en casa."
         }
       ]
     },
@@ -27,16 +27,63 @@
       "ar": [
         {
           "t": "h2",
-          "x": "س 1: كيف يربي الإسلام الأبناء على الإيمان والأخلاق؟"
+          "x": "س 1: يقول الكاثوليكي: تربية أبنائكم تلقين أعمى لا تفكير؟"
         },
         {
           "t": "p",
-          "x": "الجواب: يبدأ بتلقين التوحيد ولقمان يوصي ابنه ألا يشرك بالله، ثم تعليم الصلاة والأمر بها والصبر عليها، وتدريبهم على الصدق والحياء وبر الوالدين وحسن الخلق، والقرآن يأمر بأداء الصلاة للأهل وبالصبر عليها، والكتاب يأمر بتعليم الأبناء وصايا الله في البيت والطريق."
+          "x": "الجواب: نرد بأن القرآن أمر بتعليم الأولاد الصلاة والتوحيد مع التدبر والقدوة، وليس تلقينًا أعمى، والكتاب يقول علموا أولادكم كلمات الرب تحدثًا بها في البيت والطريق، فالتربية بالفهم والقدوة في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "وَأْمُرْ أَهْلَكَ بِٱلصَّلَوٰةِ وَٱصْطَبِرْ عَلَيْهَا ۖ لَا نَسْـَٔلُكَ رِزْقًۭا ۖ نَّحْنُ نَرْزُقُكَ ۗ وَٱلْعَٰقِبَةُ لِلتَّقْوَىٰ",
+          "ref": "طه: 132"
         },
         {
           "t": "q",
           "x": "وَإِذْ قَالَ لُقْمَٰنُ لِٱبْنِهِۦ وَهُوَ يَعِظُهُۥ يَٰبُنَىَّ لَا تُشْرِكْ بِٱللَّهِ ۖ إِنَّ ٱلشِّرْكَ لَظُلْمٌ عَظِيمٌۭ",
           "ref": "لقمان: 13"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَقُصَّهَا عَلَى أَوْلَادِكَ، وَتَكَلَّمْ بِهَا حِينَ تَجْلِسُ فِي بَيْتِكَ، وَحِينَ تَمْشِي فِي ٱلطَّرِيقِ، وَحِينَ تَنَامُ وَحِينَ تَقُومُ،» (تثنية 6:7)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «رَبِّ ٱلْوَلَدَ فِي طَرِيقِهِ، فَمَتَى شَاخَ أَيْضًا لَا يَحِيدُ عَنْهُ.» (الأمثال 22:6)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الكاثوليكي: مسؤولية الوالدين عندكم ترهيب وكبت؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن جعل الوالدين رعاة مسؤولين بالرحمة والعدل والقدوة لا بالترهيب، وحرم الإضرار بالأولاد، والكتاب يقول لا تغيظوا أولادكم بل ربوهم في تأديب الرب، فالتأديب بالحكمة لا بالكبت."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ قُوٓا۟ أَنفُسَكُمْ وَأَهْلِيكُمْ نَارًۭا وَقُودُهَا ٱلنَّاسُ وَٱلْحِجَارَةُ عَلَيْهَا مَلَٰٓئِكَةٌ غِلَاظٌۭ شِدَادٌۭ لَّا يَعْصُونَ ٱللَّهَ مَآ أَمَرَهُمْ وَيَفْعَلُونَ مَا يُؤْمَرُونَ",
+          "ref": "التحريم: 6"
+        },
+        {
+          "t": "q",
+          "x": "وَٱخْفِضْ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحْمَةِ وَقُل رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًۭا",
+          "ref": "الإسراء: 24"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَنْتُمْ أَيُّهَا ٱلْآبَاءُ، لَا تُغِيظُوا أَوْلَادَكُمْ، بَلْ رَبُّوهُمْ بِتَأْدِيبِ ٱلرَّبِّ وَإِنْذَارِهِ.» (أفسس 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «رَبِّ ٱلْوَلَدَ فِي طَرِيقِهِ، فَمَتَى شَاخَ أَيْضًا لَا يَحِيدُ عَنْهُ.» (الأمثال 22:6)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الكاثوليكي: التربية الكنسية أفضل من البيتية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن جعل البيت أول مدرسة للصلاة والأخلاق، والكتاب يأمر الوالدين بتعليم الأبناء في البيت قبل أي مؤسسة، فالكنيسة وسيلة مساعدة لا بديل عن مسؤولية الوالدين الأصلية."
         },
         {
           "t": "q",
@@ -58,73 +105,11 @@
         },
         {
           "t": "h2",
-          "x": "س 2: ما مسؤولية الوالدين في الإسلام؟"
+          "x": "س 4: يقول الكاثوليكي: الشاشات والصحبة السيئة مسؤولية من في تربيتكم؟"
         },
         {
           "t": "p",
-          "x": "الجواب: الوالدان راعيان مسؤولان عن رعيتهما، مسؤولان عن تربية أبنائهما دينًا وأخلاقًا وحمايةً من النار، بالقدوة الحسنة والرحمة والعدل بينهم، قال النبي ﷺ كلكم راع وكلكم مسؤول عن رعيته، والقرآن يأمر بوقاية الأهل من النار وبالإحسان إلى الوالدين، والكتاب يوصي بالتوجيه الحسن."
-        },
-        {
-          "t": "q",
-          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ قُوٓا۟ أَنفُسَكُمْ وَأَهْلِيكُمْ نَارًۭا وَقُودُهَا ٱلنَّاسُ وَٱلْحِجَارَةُ عَلَيْهَا مَلَٰٓئِكَةٌ غِلَاظٌۭ شِدَادٌۭ لَّا يَعْصُونَ ٱللَّهَ مَآ أَمَرَهُمْ وَيَفْعَلُونَ مَا يُؤْمَرُونَ",
-          "ref": "التحريم: 6"
-        },
-        {
-          "t": "q",
-          "x": "۞ وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًا ۚ إِمَّا يَبْلُغَنَّ عِندَكَ ٱلْكِبَرَ أَحَدُهُمَآ أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفٍّۢ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًۭا كَرِيمًۭا",
-          "ref": "الإسراء: 23"
-        },
-        {
-          "t": "q",
-          "x": "وَٱخْفِضْ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحْمَةِ وَقُل رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًۭا",
-          "ref": "الإسراء: 24"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «رَبِّ ٱلْوَلَدَ فِي طَرِيقِهِ، فَمَتَى شَاخَ أَيْضًا لَا يَحِيدُ عَنْهُ.» (الأمثال 22:6)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «وَأَنْتُمْ أَيُّهَا ٱلْآبَاءُ، لَا تُغِيظُوا أَوْلَادَكُمْ، بَلْ رَبُّوهُمْ بِتَأْدِيبِ ٱلرَّبِّ وَإِنْذَارِهِ.» (أفسس 6:4)."
-        },
-        {
-          "t": "h2",
-          "x": "س 3: كيف تنظر الكنيسة الكاثوليكية إلى تربية الأبناء؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: تعتبر الأسرة الكنيسة الصغرى ومدرسة الفضائل، وتلزم الوالدين بتعليم الأبناء الإيمان والصلاة، وتقدم التعليم المسيحي في الرعية، وتؤكد حق الطفل في والديه ورعايتهما، والإسلام يوافق على مسؤولية الأسرة وتربية الأبناء على الفضيلة، والكتاب يقدم الوالدين المثل والتربية."
-        },
-        {
-          "t": "q",
-          "x": "وَمِنْ ءَايَٰتِهِۦٓ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًۭا لِّتَسْكُنُوٓا۟ إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةًۭ وَرَحْمَةً ۚ إِنَّ فِى ذَٰلِكَ لَءَايَٰتٍۢ لِّقَوْمٍۢ يَتَفَكَّرُونَ",
-          "ref": "الروم: 21"
-        },
-        {
-          "t": "q",
-          "x": "وَلْيَخْشَ ٱلَّذِينَ لَوْ تَرَكُوا۟ مِنْ خَلْفِهِمْ ذُرِّيَّةًۭ ضِعَٰفًا خَافُوا۟ عَلَيْهِمْ فَلْيَتَّقُوا۟ ٱللَّهَ وَلْيَقُولُوا۟ قَوْلًۭا سَدِيدًا",
-          "ref": "النساء: 9"
-        },
-        {
-          "t": "q",
-          "x": "۞ وَٱلْوَٰلِدَٰتُ يُرْضِعْنَ أَوْلَٰدَهُنَّ حَوْلَيْنِ كَامِلَيْنِ ۖ لِمَنْ أَرَادَ أَن يُتِمَّ ٱلرَّضَاعَةَ ۚ وَعَلَى ٱلْمَوْلُودِ لَهُۥ رِزْقُهُنَّ وَكِسْوَتُهُنَّ بِٱلْمَعْرُوفِ ۚ لَا تُكَلَّفُ نَفْسٌ إِلَّا وُسْعَهَا ۚ لَا تُضَآرَّ وَٰلِدَةٌۢ بِوَلَدِهَا وَلَا مَوْلُودٌۭ لَّهُۥ بِوَلَدِهِۦ ۚ وَعَلَى ٱلْوَارِثِ مِثْلُ ذَٰلِكَ ۗ فَإِنْ أَرَادَا فِصَالًا عَن تَرَاضٍۢ مِّنْهُمَا وَتَشَاوُرٍۢ فَلَا جُنَاحَ عَلَيْهِمَا ۗ وَإِنْ أَرَدتُّمْ أَن تَسْتَرْضِعُوٓا۟ أَوْلَٰدَكُمْ فَلَا جُنَاحَ عَلَيْكُمْ إِذَا سَلَّمْتُم مَّآ ءَاتَيْتُم بِٱلْمَعْرُوفِ ۗ وَٱتَّقُوا۟ ٱللَّهَ وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌۭ",
-          "ref": "البقرة: 233"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «وَلْتَكُنْ هَذِهِ ٱلْكَلِمَاتُ ٱلَّتِي أَنَا أُوصِيكَ بِهَا ٱلْيَوْمَ عَلَى قَلْبِكَ،» (تثنية 6:6)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «وَقَالَ: مِنْ أَجْلِ هَذَا يَتْرُكُ ٱلرَّجُلُ أَبَاهُ وَأُمَّهُ وَيَلْتَصِقُ بِٱمْرَأَتِهِ، وَيَكُونُ ٱلِٱثْنَانِ جَسَدًا وَاحِدًا.» (متى 19:5)."
-        },
-        {
-          "t": "h2",
-          "x": "س 4: ما التحديات المعاصرة التي تواجه تربية الأبناء؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: منها إدمان الشاشات والإعلام المفسد والرفاق السوء، وغياب الوالدين لضغوط العمل، والتفكك الأسري، ونقص التربية الدينية، والقرآن يحذر من الأموال والأولاد فتنة ومن أعدائكم من أهليكم، ويأمر بحسن التربية، والكتاب يحذر من إهمال التوجيه."
+          "x": "الجواب: نرد بأن القرآن حذر من فتنة الأولاد والأموال وأمر بحفظ الأهل بالتربية والمراقبة، والكتاب يقول إن رفقة الأشرار تفسد العادات، فمسؤولية الوالدين المراقبة والاختيار الحكيم للصحبة والمحتوى."
         },
         {
           "t": "q",
@@ -137,25 +122,20 @@
           "ref": "التغابن: 14"
         },
         {
-          "t": "q",
-          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تُلْهِكُمْ أَمْوَٰلُكُمْ وَلَآ أَوْلَٰدُكُمْ عَن ذِكْرِ ٱللَّهِ ۚ وَمَن يَفْعَلْ ذَٰلِكَ فَأُو۟لَٰٓئِكَ هُمُ ٱلْخَٰسِرُونَ",
-          "ref": "المنافقون: 9"
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَضِلُّوا: «فَإِنَّ ٱلْمُعَاشَرَاتِ ٱلرَّدِيَّةَ تُفْسِدُ ٱلْأَخْلَاقَ ٱلْجَيِّدَةَ».» (1 كورنثوس 15:33)."
         },
         {
           "t": "p",
           "x": "ومن الكتاب المقدس: «اَلْجَهَالَةُ مُرْتَبِطَةٌ بِقَلْبِ ٱلْوَلَدِ. عَصَا ٱلتَّأْدِيبِ تُبْعِدُهَا عَنْهُ.» (الأمثال 22:15)."
         },
         {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «تَعَلَّمُوا فَعْلَ ٱلْخَيْرِ. ٱطْلُبُوا ٱلْحَقَّ. ٱنْصِفُوا ٱلْمَظْلُومَ. ٱقْضُوا لِلْيَتِيمِ. حَامُوا عَنِ ٱلْأَرْمَلَةِ.» (إشعياء 1:17)."
-        },
-        {
           "t": "h2",
-          "x": "س 5: كيف يتعاون الوالدان في التربية؟"
+          "x": "س 5: يقول الكاثوليكي: تعاون الوالدين في التربية عندكم غائب؟"
         },
         {
           "t": "p",
-          "x": "الجواب: بالتشاور والتآزر وتوزيع الأدوار وعدم التناقض أمام الأبناء، وبالرحمة والحوار والقدوة، وحل الخلاف بعيدًا عنهم، والقرآن يقرر أن الأزواج أولياء بينهم بالمعروف وأن الإصلاح بينهما واجب، والكتاب يأمر بالاتفاق والمحبة والرحمة وتربية الأبناء برفق."
+          "x": "الجواب: نرد بأن القرآن جعل الزوجين أولياء بالمعروف وأمر بالإصلاح بينهما، فالتعاون الأسري بالتشاور والتآزر واجب، والكتاب يمدح الوحدة والمحبة بين الزوجين، فالتربية ثمرة تعاون لا صراع."
         },
         {
           "t": "q",
@@ -168,13 +148,8 @@
           "ref": "النساء: 35"
         },
         {
-          "t": "q",
-          "x": "۞ وَٱلْوَٰلِدَٰتُ يُرْضِعْنَ أَوْلَٰدَهُنَّ حَوْلَيْنِ كَامِلَيْنِ ۖ لِمَنْ أَرَادَ أَن يُتِمَّ ٱلرَّضَاعَةَ ۚ وَعَلَى ٱلْمَوْلُودِ لَهُۥ رِزْقُهُنَّ وَكِسْوَتُهُنَّ بِٱلْمَعْرُوفِ ۚ لَا تُكَلَّفُ نَفْسٌ إِلَّا وُسْعَهَا ۚ لَا تُضَآرَّ وَٰلِدَةٌۢ بِوَلَدِهَا وَلَا مَوْلُودٌۭ لَّهُۥ بِوَلَدِهِۦ ۚ وَعَلَى ٱلْوَارِثِ مِثْلُ ذَٰلِكَ ۗ فَإِنْ أَرَادَا فِصَالًا عَن تَرَاضٍۢ مِّنْهُمَا وَتَشَاوُرٍۢ فَلَا جُنَاحَ عَلَيْهِمَا ۗ وَإِنْ أَرَدتُّمْ أَن تَسْتَرْضِعُوٓا۟ أَوْلَٰدَكُمْ فَلَا جُنَاحَ عَلَيْكُمْ إِذَا سَلَّمْتُم مَّآ ءَاتَيْتُم بِٱلْمَعْرُوفِ ۗ وَٱتَّقُوا۟ ٱللَّهَ وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌۭ",
-          "ref": "البقرة: 233"
-        },
-        {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «لِيُرْفَعْ مِنْ بَيْنِكُمْ كُلُّ مَرَارَةٍ وَسَخَطٍ وَغَضَبٍ وَصِيَاحٍ وَتَجْدِيفٍ مَعَ كُلِّ خُبْثٍ.» (أفسس 4:31)."
+          "x": "ومن الكتاب المقدس: «فَإِنَّ ٱلْحَيَوَانَاتِ ٱلَّتِي يُدْخَلُ بِدَمِهَا عَنِ ٱلْخَطِيَّةِ إِلَى «ٱلْأَقْدَاسِ» بِيَدِ رَئِيسِ ٱلْكَهَنَةِ تُحْرَقُ أَجْسَامُهَا خَارِجَ ٱلْمَحَلَّةِ.» (عبرانيين 13:11)."
         },
         {
           "t": "p",
@@ -182,21 +157,16 @@
         },
         {
           "t": "h2",
-          "x": "س 6: كيف نربي الأبناء على احترام مخالفيهم؟"
+          "x": "س 6: يقول الكاثوليكي: أبناؤكم يتعلمون ازدراء المخالفين؟"
         },
         {
           "t": "p",
-          "x": "الجواب: بتعليمهم أن الناس خلقوا شعوبًا وقبائل للتعارف، وأن الاختلاف سنة، وأن لا يسخروا من أحد ولا يلمزوا، وأن يحاوروا بالحسنى ويعدلوا مع الجميع، مع الاعتزاز بعقيدتهم، والقرآن ينهى عن السخرية واللمز والغيبة ويأمر بالعدل، والكتاب يأمر بمعاملة الناس بما نحب لهم."
+          "x": "الجواب: نرد بأن القرآن نهى عن السخرية واللمز والغيبة وأمر بالعدل مع الجميع، وعلّم احترام اختلاف الناس للتعارف، والكتاب يأمر بمعاملة الناس كما تحب أن يعاملوك، فالتربية على الاحترام والعدل لا الازدراء."
         },
         {
           "t": "q",
           "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا يَسْخَرْ قَوْمٌۭ مِّن قَوْمٍ عَسَىٰٓ أَن يَكُونُوا۟ خَيْرًۭا مِّنْهُمْ وَلَا نِسَآءٌۭ مِّن نِّسَآءٍ عَسَىٰٓ أَن يَكُنَّ خَيْرًۭا مِّنْهُنَّ ۖ وَلَا تَلْمِزُوٓا۟ أَنفُسَكُمْ وَلَا تَنَابَزُوا۟ بِٱلْأَلْقَٰبِ ۖ بِئْسَ ٱلِٱسْمُ ٱلْفُسُوقُ بَعْدَ ٱلْإِيمَٰنِ ۚ وَمَن لَّمْ يَتُبْ فَأُو۟لَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ",
           "ref": "الحجرات: 11"
-        },
-        {
-          "t": "q",
-          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱجْتَنِبُوا۟ كَثِيرًۭا مِّنَ ٱلظَّنِّ إِنَّ بَعْضَ ٱلظَّنِّ إِثْمٌۭ ۖ وَلَا تَجَسَّسُوا۟ وَلَا يَغْتَب بَّعْضُكُم بَعْضًا ۚ أَيُحِبُّ أَحَدُكُمْ أَن يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًۭا فَكَرِهْتُمُوهُ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ تَوَّابٌۭ رَّحِيمٌۭ",
-          "ref": "الحجرات: 12"
         },
         {
           "t": "q",
@@ -215,16 +185,63 @@
       "es": [
         {
           "t": "h2",
-          "x": "Pregunta 1: ¿Cómo cría el Islam a los hijos en la fe y la moral?"
+          "x": "Pregunta 1: Dice el católico: ¿criar a vuestros hijos es inculcación ciega sin reflexión?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Empieza enseñando el monoteísmo, pues Luqman aconseja a su hijo no asociar a Dios, luego la oración, ordenarla y ser paciente en ella, y entrenarlos en la verdad, el pudor, la piedad con los padres y el buen carácter; el Corán manda ordenar la oración a la familia y ser paciente, y la Biblia manda enseñar a los hijos los mandatos de Dios en casa y el camino."
+          "x": "Respuesta: Respondemos que el Corán mandó enseñar a los hijos oración y monoteísmo con reflexión y ejemplo, no inculcación ciega, y la Biblia dice enseñad a vuestros hijos las palabras del Señor hablando de ellas en casa y camino, así que educar es con entendimiento y ejemplo en ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "Y ordena a tu gente la oración, y persevera en ella. [Pero recuerda:] no te pedimos que [Nos] proveas de sustento: somos Nosotros quienes te proveemos. Y el futuro es de los conscientes de Dios.",
+          "ref": "Corán 20:132"
         },
         {
           "t": "q",
           "x": "Y, ¡he ahí! que Luqmán habló así a su hijo, amonestándole: \"¡Oh mi querido hijo! No atribuyas poderes divinos a nada junto con Dios: pues, ¡ciertamente, esa [falsa] atribución de divinidad es en verdad una ofensa enorme!",
           "ref": "Corán 31:13"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y las repetirás á tus hijos, y hablarás de ellas estando en tu casa, y andando por el camino, y al acostarte, y cuando te levantes:» (Deuteronomio 6:7)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Instruye al niño en su carrera: aun cuando fuere viejo no se apartará de ella.» (Proverbios 22:6)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el católico: ¿la responsabilidad de los padres entre vosotros es intimidación y represión?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán hizo a los padres pastores responsables con misericordia, justicia y ejemplo, no con intimidación, y prohibió dañar a los hijos; la Biblia dice no provoquéis a ira a vuestros hijos, sino criadlos en disciplina del Señor, así que disciplinar es con sabiduría y no con represión."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Guardaos vosotros y a aquellos próximos a vosotros de ese fuego [del más allá] cuyo combustible son los seres humanos y las piedras: [velando] sobre él hay poderes angélicos, duros [y] severos, que no desobedecen a Dios en lo que les ordena, sino que ejecutan [siempre] lo que se les ordena hacer.",
+          "ref": "Corán 66:6"
+        },
+        {
+          "t": "q",
+          "x": "y extiende sobre ellos con humildad las alas de tu benevolencia, y di: ¡Oh Sustentador mío! ¡Apiádate de ellos, como ellos cuidaron de mí y me educaron siendo niño!”",
+          "ref": "Corán 17:24"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y vosotros, padres, no provoquéis á ira á vuestros hijos; sino criadlos en disciplina y amonestación del Señor.» (Efesios 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Instruye al niño en su carrera: aun cuando fuere viejo no se apartará de ella.» (Proverbios 22:6)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el católico: ¿educar eclesiásticamente es mejor que en casa?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán hizo de la casa primera escuela de oración y moral, y la Biblia manda a los padres enseñar a los hijos en casa antes que cualquier institución, así que la Iglesia es medio auxiliar y no sustituto de la responsabilidad original de los padres."
         },
         {
           "t": "q",
@@ -246,73 +263,11 @@
         },
         {
           "t": "h2",
-          "x": "Pregunta 2: ¿Cuál es la responsabilidad de los padres en el Islam?"
+          "x": "Pregunta 4: Dice el católico: ¿pantallas y mala compañía de quién es responsabilidad en vuestra crianza?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Los padres son pastores responsables de su rebaño: responden de criar a sus hijos en religión, moral y protegerlos del fuego, con el buen ejemplo, la misericordia y la justicia entre ellos; el Profeta dijo que todos son pastores y responsables de su rebaño, el Corán manda guardar a la familia del fuego y ser bueno con los padres, y la Biblia recomienda la buena instrucción."
-        },
-        {
-          "t": "q",
-          "x": "¡OH VOSOTROS que habéis llegado a creer! Guardaos vosotros y a aquellos próximos a vosotros de ese fuego [del más allá] cuyo combustible son los seres humanos y las piedras: [velando] sobre él hay poderes angélicos, duros [y] severos, que no desobedecen a Dios en lo que les ordena, sino que ejecutan [siempre] lo que se les ordena hacer.",
-          "ref": "Corán 66:6"
-        },
-        {
-          "t": "q",
-          "x": "pues tu Sustentador ha ordenado que no adoréis a nada excepto a Él.Y haced el bien a [vuestros] padres. Si a uno de ellos, o a ambos, les llega la vejez estando contigo, jamás les digas “¡Uf!” ni les riñas, sino háblales [siempre] con respeto,",
-          "ref": "Corán 17:23"
-        },
-        {
-          "t": "q",
-          "x": "y extiende sobre ellos con humildad las alas de tu benevolencia, y di: ¡Oh Sustentador mío! ¡Apiádate de ellos, como ellos cuidaron de mí y me educaron siendo niño!”",
-          "ref": "Corán 17:24"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Instruye al niño en su carrera: aun cuando fuere viejo no se apartará de ella.» (Proverbios 22:6)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Y vosotros, padres, no provoquéis á ira á vuestros hijos; sino criadlos en disciplina y amonestación del Señor.» (Efesios 6:4)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 3: ¿Cómo ve la Iglesia católica la crianza de los hijos?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: Considera la familia iglesia doméstica y escuela de virtudes, obliga a los padres a enseñar a los hijos la fe y la oración y ofrece enseñanza cristiana en la parroquia, y afirma el derecho del niño a sus padres y a su cuidado; el Islam coincide en la responsabilidad de la familia y educar en la virtud, y la Biblia da a los padres ejemplo y crianza."
-        },
-        {
-          "t": "q",
-          "x": "Y entre Sus portentos está el haber creado para vosotros parejas de vuestra misma especie, para que os inclinéis hacia ellas, y haber engendrado amor y ternura entre vosotros: ¡ciertamente, en esto hay en verdad mensajes para una gente que reflexiona!",
-          "ref": "Corán 30:21"
-        },
-        {
-          "t": "q",
-          "x": "Y que teman [a Dios] aquellos [herederos legales] que si dejaran una descendencia débil temerían por ellos --y que sean conscientes de Dios y hablen [a los pobres] de forma correcta.",
-          "ref": "Corán 4:9"
-        },
-        {
-          "t": "q",
-          "x": "Y las madres [divorciadas] amamantarán a sus hijos dos años enteros, si desean completar la lactancia; y el progenitor deberá sustentarles y vestirles en forma honorable. A nadie se le impone una carga superior a sus fuerzas: no se impondrá un perjuicio a la madre por causa de su hijo ni, por igual causa, a quien lo engendró. Y la misma obligación recaerá sobre el heredero [del padre].Y si ambos [padres], previo consejo y acuerdo mutuos, deciden la separación [de madre e hijo], no incurrirán [por ello] en falta; y si decidís encomendar a vuestros hijos a una nodriza, no incurriréis en falta siempre que os aseguréis, en forma honorable, del bienestar del niño que entregáis. Y manteneos conscientes de Dios, y sabed que Dios ve todo lo que hacéis.",
-          "ref": "Corán 2:233"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Y estas palabras que yo te mando hoy, estarán sobre tu corazón:» (Deuteronomio 6:6)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Y dijo: Por tanto, el hombre dejará padre y madre, y se unirá á su mujer, y serán dos en una carne?» (Mateo 19:5)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 4: ¿Qué desafíos actuales enfrenta la crianza de los hijos?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: Entre ellos la adicción a las pantallas, los medios corruptores, los malos compañeros, la ausencia de los padres por el trabajo, la desintegración familiar y la falta de educación religiosa; el Corán advierte que bienes e hijos son prueba y que entre vuestros familiares hay enemigos, y manda buena crianza, y la Biblia advierte de descuidar la instrucción."
+          "x": "Respuesta: Respondemos que el Corán advirtió de la prueba de hijos y bienes y mandó guardar a la familia con educación y vigilancia, y la Biblia dice que las malas compañías corrompen las buenas costumbres, así que responsabilidad de los padres es vigilar y elegir sabiamente compañía y contenido."
         },
         {
           "t": "q",
@@ -325,25 +280,20 @@
           "ref": "Corán 64:14"
         },
         {
-          "t": "q",
-          "x": "¡OH VOSOTROS que habéis llegado a creer! No dejéis que vuestros bienes o vuestros hijos os distraigan del recuerdo de Dios: pues quien tal haga --¡esos, precisamente, son los perdedores!",
-          "ref": "Corán 63:9"
+          "t": "p",
+          "x": "De la Biblia: «No erréis: las malas conversaciones corrompen las buenas costumbres.» (1 Corintios 15:33)."
         },
         {
           "t": "p",
           "x": "De la Biblia: «La necedad está ligada en el corazón del muchacho; mas la vara de la corrección la hará alejar de él.» (Proverbios 22:15)."
         },
         {
-          "t": "p",
-          "x": "De la Biblia: «Aprended á hacer bien; buscad juicio, restituid al agraviado, oid en derecho al huérfano, amparad á la viuda.» (Isaías 1:17)."
-        },
-        {
           "t": "h2",
-          "x": "Pregunta 5: ¿Cómo cooperan los padres en la crianza?"
+          "x": "Pregunta 5: Dice el católico: ¿cooperar los padres en educar entre vosotros está ausente?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Con consulta, apoyo mutuo, reparto de papeles, sin contradecirse ante los hijos, con misericordia, diálogo y buen ejemplo y resolviendo sus diferencias lejos de ellos; el Corán dice que los esposos son protectores con buen trato y que reconciliarlos es deber, y la Biblia manda acuerdo, amor, misericordia y criar a los hijos con ternura."
+          "x": "Respuesta: Respondemos que el Corán hizo a los esposos protectores con buen trato y mandó enmendar entre ellos, así que cooperar en familia con consulta y apoyo es deber; la Biblia alaba unidad y amor entre esposos, así que educar es fruto de cooperación y no de lucha."
         },
         {
           "t": "q",
@@ -356,13 +306,8 @@
           "ref": "Corán 4:35"
         },
         {
-          "t": "q",
-          "x": "Y las madres [divorciadas] amamantarán a sus hijos dos años enteros, si desean completar la lactancia; y el progenitor deberá sustentarles y vestirles en forma honorable. A nadie se le impone una carga superior a sus fuerzas: no se impondrá un perjuicio a la madre por causa de su hijo ni, por igual causa, a quien lo engendró. Y la misma obligación recaerá sobre el heredero [del padre].Y si ambos [padres], previo consejo y acuerdo mutuos, deciden la separación [de madre e hijo], no incurrirán [por ello] en falta; y si decidís encomendar a vuestros hijos a una nodriza, no incurriréis en falta siempre que os aseguréis, en forma honorable, del bienestar del niño que entregáis. Y manteneos conscientes de Dios, y sabed que Dios ve todo lo que hacéis.",
-          "ref": "Corán 2:233"
-        },
-        {
           "t": "p",
-          "x": "De la Biblia: «Toda amargura, y enojo, é ira, y voces, y maledicencia sea quitada de vosotros, y toda malicia:» (Efesios 4:31)."
+          "x": "De la Biblia: «Porque los cuerpos de aquellos animales, la sangre de los cuales es metida por el pecado en el santuario por el pontífice, son quemados fuera del real.» (Hebreos 13:11)."
         },
         {
           "t": "p",
@@ -370,21 +315,16 @@
         },
         {
           "t": "h2",
-          "x": "Pregunta 6: ¿Cómo educamos a los hijos en el respeto al que discrepa?"
+          "x": "Pregunta 6: Dice el católico: ¿vuestros hijos aprenden a despreciar a quienes discrepan?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Enseñándoles que la gente fue creada pueblos y tribus para conocerse, que la diferencia es ley, que no se burlen ni desprecien a nadie, que dialoguen con buenas maneras y sean justos con todos, con orgullo de su fe; el Corán prohíbe la burla, el desprecio y la maledicencia y manda justicia, y la Biblia manda tratar a los demás como queremos para nosotros."
+          "x": "Respuesta: Respondemos que el Corán prohibió burla, desprecio y maledicencia y mandó justicia con todos, y enseñó respetar la diferencia de la gente para conocerse; la Biblia manda tratar a los demás como quieres que te traten, así que educar es en respeto y justicia, no en desprecio."
         },
         {
           "t": "q",
           "x": "¡OH VOSOTROS que habéis llegado a creer! No os burléis unos de otros: puede que esos [de quienes se burlan] sean mejores que ellos; ni las mujeres unas de otras: puede que esas [de quienes se burlan] sean mejores que ellas. Y no os difaméis unos a otros, ni os insultéis con motes [ofensivos]; mala es toda imputación de iniquidad después de [haber alcanzado] la fe; y los que [siendo culpables de ello] no se arrepientan –¡ésos, precisamente, son los malhechores!",
           "ref": "Corán 49:11"
-        },
-        {
-          "t": "q",
-          "x": "¡Oh vosotros que habéis llegado a creer! Evitad la mayoría de las conjeturas [sobre otra gente] –pues, ciertamente, una parte de [esas] conjeturas es [en sí] pecado; y no os espiéis unos a otros, ni murmuréis unos de otros. ¿Le gustaría a alguno de vosotros comer la carne de su hermano muerto? ¡Os resultaría repugnante!Y sed conscientes de Dios. ¡Realmente, Dios acepta el arrepentimiento y es dispensador de gracia!",
-          "ref": "Corán 49:12"
         },
         {
           "t": "q",
@@ -405,13 +345,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "تربية الأبناء في الإسلام تبدأ بالتوحيد والصلاة والأخلاق، والوالدان راعيان مسؤولان بالقدوة والرحمة والعدل. والكنيسة تجعل الأسرة كنيسة صغرى ومدرسة للإيمان، وتواجه التربية اليوم تحديات الشاشات والرفاق والتفكك، فيتعاون الوالدان بالحوار والتآزر، ويعلمان الأبناء احترام المخالف والعدل مع الجميع."
+          "x": "الردود تثبت أن تربية الأبناء في القرآن والكتاب مسؤولية الوالدين بالقدوة والتعليم والرحمة والعدل والمراقبة، وأن البيت أصل التربية قبل المؤسسة، وأن تعاون الزوجين واحترام المخالف جزء من التربية الصحيحة."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "La crianza en el Islam empieza por el monoteísmo, la oración y la moral, y los padres son responsables con ejemplo, misericordia y justicia. La Iglesia hace de la familia iglesia doméstica y escuela de fe, y la crianza enfrenta hoy pantallas, compañeros y desintegración; los padres cooperan con diálogo y apoyo y enseñan a los hijos a respetar al que discrepa y ser justos con todos."
+          "x": "Las respuestas prueban que criar hijos en Corán y Biblia es responsabilidad de padres con ejemplo, enseñanza, misericordia, justicia y vigilancia, que la casa es origen de educación antes que la institución, y que cooperación de esposos y respeto a quien discrepa son parte de educar bien."
         }
       ]
     }

@@ -13,13 +13,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "يعرض الدرس أبرز أعياد الكاثوليك ومعانيها الدينية، وموقف الإسلام من المشاركة فيها، وأدب المسلم مع جيرانه في مناسباتهم، وأعياد المسلمين وخصائصها، وحكمة تنوع الشرائع والمناسبات بين الأمم."
+          "x": "هنا نواجه اعتراض الأعياد المشهور: أن المسلم يشارك في كل أعياد جيرانه أو يعاديهم إن امتنع، ونرد بأنه لا يشارك في شعائر مخالفة للتوحيد لكنه يحسن لجيرانه ويعاملهم بالرحمة."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "La lección expone las principales fiestas católicas y sus sentidos religiosos, la postura del Islam ante participar en ellas, las normas del musulmán con sus vecinos en sus ocasiones, las fiestas musulmanas y sus rasgos, y la sabiduría de la variedad de leyes y ocasiones entre los pueblos."
+          "x": "Aquí enfrentamos la objeción conocida de las fiestas: que el musulmán participa en todas las fiestas de sus vecinos o los hostiga si se abstiene, y respondemos que no participa en ritos contrarios al monoteísmo, pero hace el bien a sus vecinos y los trata con misericordia."
         }
       ]
     },
@@ -27,11 +27,16 @@
       "ar": [
         {
           "t": "h2",
-          "x": "س 1: ما أبرز أعياد الكاثوليك وما معانيها الدينية؟"
+          "x": "س 1: يقول الكاثوليكي: أعيادنا الميلاد والفصح تثبت لاهوت المسيح؟"
         },
         {
           "t": "p",
-          "x": "الجواب: منها عيد الميلاد ذكرى مولد المسيح، والفصح ذكرى القيامة من الصلب، والعنصرة ذكرى حلول الروح القدس، وأعياد مريم والقديسين، والصوم الكبير، وكلها ترتبط بعقائد يخالفهم المسلم في أصلها، والقرآن يبين أن المسيح لم يُصلب ولم يُقتل بل رفعه الله، والكتاب نفسه يذكر مريم والمسيح."
+          "x": "الجواب: نرد بأن القرآن يؤمن بميلاد عيسى العذراوي وينفي صلبه، فالميلاد آية بشرية لا تجسد إله، والفصح مبني على موت لم يقع، والكتاب نفسه يعلن وحدانية الرب، فالأعياد لا تثبت عقيدة الثالوث ولا الفداء."
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ يُبَشِّرُكِ بِكَلِمَةٍۢ مِّنْهُ ٱسْمُهُ ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ وَجِيهًۭا فِى ٱلدُّنْيَا وَٱلْءَاخِرَةِ وَمِنَ ٱلْمُقَرَّبِينَ",
+          "ref": "ال عمران: 45"
         },
         {
           "t": "q",
@@ -39,30 +44,20 @@
           "ref": "النساء: 157"
         },
         {
-          "t": "q",
-          "x": "بَل رَّفَعَهُ ٱللَّهُ إِلَيْهِ ۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًۭا",
-          "ref": "النساء: 158"
-        },
-        {
-          "t": "q",
-          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
-          "ref": "النساء: 171"
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «وَكَانَتْ وَاقِفَاتٍ عِنْدَ صَلِيبِ يَسُوعَ، أُمُّهُ، وَأُخْتُ أُمِّهِ، مَرْيَمُ زَوْجَةُ كِلُوبَا، وَمَرْيَمُ ٱلْمَجْدَلِيَّةُ.» (يوحنا 19:25)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «فَسَتَلِدُ ٱبْنًا وَتَدْعُو ٱسْمَهُ يَسُوعَ. لِأَنَّهُ يُخَلِّصُ شَعْبَهُ مِنْ خَطَايَاهُمْ».» (متى 1:21)."
+          "x": "ومن الكتاب المقدس: «وَٱلْكَلِمَةُ صَارَ جَسَدًا وَحَلَّ بَيْنَنَا، وَرَأَيْنَا مَجْدَهُ، مَجْدًا كَمَا لِوَحِيدٍ مِنَ ٱلْآبِ، مَمْلُوءًا نِعْمَةً وَحَقًّا.» (يوحنا 1:14)."
         },
         {
           "t": "h2",
-          "x": "س 2: ما موقف الإسلام من مشاركة غير المسلمين في أعيادهم؟"
+          "x": "س 2: يقول الكاثوليكي: لماذا لا تشاركوننا أعيادنا حبًا وتسامحًا؟"
         },
         {
           "t": "p",
-          "x": "الجواب: لا يشارك المسلم في شعائر أعياد غير المسلمين لأنها تعبد فيها غير الله أو تقرر عقائد يخالفها، لكنه يحسن إلى جاره ويكرمه ويجيب دعوته في المباحات، والقرآن يقول لكم دينكم ولي دين، ويأمر بالبر مع من لم يقاتلنا، والكتاب ينهى عن مخالطة الشرك."
+          "x": "الجواب: نرد بأن القرآن قال لكم دينكم ولي دين، وأمر بالبر مع من لم يقاتلنا بلا مشاركة في شعائر الشرك، والكتاب ينهى عن مخالطة المفسدين في شرورهم، فالتسامح في المعاملة لا في المشاركة العبادية."
         },
         {
           "t": "q",
@@ -75,25 +70,20 @@
           "ref": "الممتحنة: 8"
         },
         {
-          "t": "q",
-          "x": "وَلَا تَسُبُّوا۟ ٱلَّذِينَ يَدْعُونَ مِن دُونِ ٱللَّهِ فَيَسُبُّوا۟ ٱللَّهَ عَدْوًۢا بِغَيْرِ عِلْمٍۢ ۗ كَذَٰلِكَ زَيَّنَّا لِكُلِّ أُمَّةٍ عَمَلَهُمْ ثُمَّ إِلَىٰ رَبِّهِم مَّرْجِعُهُمْ فَيُنَبِّئُهُم بِمَا كَانُوا۟ يَعْمَلُونَ",
-          "ref": "الأنعام: 108"
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تُجَازُوا أَحَدًا عَنْ شَرٍّ بِشَرٍّ. مُعْتَنِينَ بِأُمُورٍ حَسَنَةٍ قُدَّامَ جَمِيعِ ٱلنَّاسِ.» (رومية 12:17)."
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «تُخْرِبُونَ جَمِيعَ ٱلْأَمَاكِنِ حَيْثُ عَبَدَتِ ٱلْأُمَمُ ٱلَّتِي تَرِثُونَهَا آلِهَتَهَا عَلَى ٱلْجِبَالِ ٱلشَّامِخَةِ، وَعَلَى ٱلتِّلَالِ، وَتَحْتَ كُلِّ شَجَرَةٍ خَضْرَاءَ.» (تثنية 12:2)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
         },
         {
           "t": "h2",
-          "x": "س 3: كيف يتعامل المسلم مع جيرانه الكاثوليك في مناسباتهم؟"
+          "x": "س 3: يقول الكاثوليكي: كيف تعاملون جيراننا الكاثوليك في أعيادهم؟"
         },
         {
           "t": "p",
-          "x": "الجواب: يكون طيب المعاملة والوجه، ويهنئهم بألفاظ عامة لا تقرر عقيدة، ويقبل هداياهم المباحة، ويزور مرضاهم، ويعتذر بلطف عن المشاركة في شعائرهم، ويحفظ حقوقهم وخصوصيتهم، والقرآن يأمر بالإحسان إلى الجار وحسن القول، والكتاب يأمر بمعاملة الناس بالرحمة."
+          "x": "الجواب: نرد بأن القرآن أمر بالإحسان إلى الجار وحسن القول والبر، والمسلم يهنئ بألفاظ عامة لا تقرر عقيدة ويقبل هداياهم المباحة ويزور مرضاهم، والكتاب يأمر بمحبة القريب، فالمعاملة بالرحمة بلا مشاركة شعائرية."
         },
         {
           "t": "q",
@@ -106,11 +96,6 @@
           "ref": "الممتحنة: 8"
         },
         {
-          "t": "q",
-          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
-          "ref": "النحل: 125"
-        },
-        {
           "t": "p",
           "x": "ومن الكتاب المقدس: «فَكُلُّ مَا تُرِيدُونَ أَنْ يَفْعَلَ ٱلنَّاسُ بِكُمُ ٱفْعَلُوا هَكَذَا أَنْتُمْ أَيْضًا بِهِمْ، لِأَنَّ هَذَا هُوَ ٱلنَّامُوسُ وَٱلْأَنْبِيَاءُ.» (متى 7:12)."
         },
@@ -120,11 +105,11 @@
         },
         {
           "t": "h2",
-          "x": "س 4: ما أعياد المسلمين وما خصائصها؟"
+          "x": "س 4: يقول الكاثوليكي: ما أعيادكم أنتم فهي أعياد دماء؟"
         },
         {
           "t": "p",
-          "x": "الجواب: عيد الفطر بعد صيام رمضان، وعيد الأضحى في يوم النحر، ويوم عرفة وعشر ذي الحجة، والجمعة عيد الأسبوع، وخصائصها أنها لله وحده بالصلاة والتكبير والصلة والصدقة، والقرآن يذكر تكبير الله وشكره ويأمر بالصلاة، والكتاب يذكر أعياد بني إسرائيل وشرائعهم."
+          "x": "الجواب: نرد بأن عيدي المسلمين الفطر بعد صيام رمضان والأضحى بشعائر معلومة لله وحده بالصلاة والصدقة والصلة، والقرآن ذكر التكبير وشكر الله، والكتاب يذكر أعياد بني إسرائيل لله، فالأضحى قربان لله لا سفك عبثي."
         },
         {
           "t": "q",
@@ -137,30 +122,20 @@
           "ref": "الحج: 28"
         },
         {
-          "t": "q",
-          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا نُودِىَ لِلصَّلَوٰةِ مِن يَوْمِ ٱلْجُمُعَةِ فَٱسْعَوْا۟ إِلَىٰ ذِكْرِ ٱللَّهِ وَذَرُوا۟ ٱلْبَيْعَ ۚ ذَٰلِكُمْ خَيْرٌۭ لَّكُمْ إِن كُنتُمْ تَعْلَمُونَ",
-          "ref": "الجمعة: 9"
-        },
-        {
           "t": "p",
           "x": "ومن الكتاب المقدس: «سَبْعَةَ أَيَّامٍ تُعَيِّدُ لِلرَّبِّ إِلَهِكَ فِي ٱلْمَكَانِ ٱلَّذِي يَخْتَارُهُ ٱلرَّبُّ، لِأَنَّ ٱلرَّبَّ إِلَهَكَ يُبَارِكُكَ فِي كُلِّ مَحْصُولِكَ وَفِي كُلِّ عَمَلِ يَدَيْكَ، فَلَا تَكُونُ إِلَّا فَرِحًا.» (تثنية 16:15)."
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: ««ثَلَاثَ مَرَّاتٍ فِي ٱلسَّنَةِ يَحْضُرُ جَمِيعُ ذُكُورِكَ أَمَامَ ٱلرَّبِّ إِلَهِكَ فِي ٱلْمَكَانِ ٱلَّذِي يَخْتَارُهُ، فِي عِيدِ ٱلْفَطِيرِ وَعِيدِ ٱلْأَسَابِيعِ وَعِيدِ ٱلْمَظَالِّ. وَلَا يَحْضُرُوا أَمَامَ ٱلرَّبِّ فَارِغِينَ.» (تثنية 16:16)."
+          "x": "ومن الكتاب المقدس: «حِينَئِذٍ قَالَ لَهُ يَسُوعُ: «ٱذْهَبْ ياشَيْطَانُ! لِأَنَّهُ مَكْتُوبٌ: لِلرَّبِّ إِلَهِكَ تَسْجُدُ وَإِيَّاهُ وَحْدَهُ تَعْبُدُ».» (متى 4:10)."
         },
         {
           "t": "h2",
-          "x": "س 5: ما موقف المسلم من زينة الأعياد في الأسواق؟"
+          "x": "س 5: يقول الكاثوليكي: زينة الأعياد عندكم في الأسواق تشبهنا؟"
         },
         {
           "t": "p",
-          "x": "الجواب: لا يشارك في شراء ما يخص شعائرها ولا في إظهار الفرح بعقائدها، ويحفظ حرمة دينه، ويبقي معاملاته بالعدل في البيع والشراء للمخالف، ويبتعد عن الإسراف والتشبه، والقرآن ينهى عن حضور لغو المشركين ويمدح الذين يعرضون عنه، والكتاب ينهى عن ملاءمة هذا العالم."
-        },
-        {
-          "t": "q",
-          "x": "وَٱلَّذِينَ لَا يَشْهَدُونَ ٱلزُّورَ وَإِذَا مَرُّوا۟ بِٱللَّغْوِ مَرُّوا۟ كِرَامًۭا",
-          "ref": "الفرقان: 72"
+          "x": "الجواب: نرد بأن المسلم لا يشتري ما يخص شعائر غيره ولا يظهر فرحه بعقائد مخالفة للتوحيد، ويحفظ حرمة دينه في البيع والشراء العادل، والقرآن نهى عن التشبه بأهل الباطل في عبادتهم، والكتاب ينهى عن ملاءمة هذا الدهر."
         },
         {
           "t": "q",
@@ -169,24 +144,24 @@
         },
         {
           "t": "q",
-          "x": "لِّكَيْلَا تَأْسَوْا۟ عَلَىٰ مَا فَاتَكُمْ وَلَا تَفْرَحُوا۟ بِمَآ ءَاتَىٰكُمْ ۗ وَٱللَّهُ لَا يُحِبُّ كُلَّ مُخْتَالٍۢ فَخُورٍ",
-          "ref": "الحديد: 23"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: ««قُضَاةً وَعُرَفَاءَ تَجْعَلُ لَكَ فِي جَمِيعِ أَبْوَابِكَ ٱلَّتِي يُعْطِيكَ ٱلرَّبُّ إِلَهُكَ حَسَبَ أَسْبَاطِكَ، فَيَقْضُونَ لِلشَّعْبِ قَضَاءً عَادِلًا.» (تثنية 16:18)."
+          "x": "وَٱلَّذِينَ لَا يَشْهَدُونَ ٱلزُّورَ وَإِذَا مَرُّوا۟ بِٱللَّغْوِ مَرُّوا۟ كِرَامًۭا",
+          "ref": "الفرقان: 72"
         },
         {
           "t": "p",
           "x": "ومن الكتاب المقدس: «وَلَا تُشَاكِلُوا هَذَا ٱلدَّهْرَ، بَلْ تَغَيَّرُوا عَنْ شَكْلِكُمْ بِتَجْدِيدِ أَذْهَانِكُمْ، لِتَخْتَبِرُوا مَا هِيَ إِرَادَةُ ٱللهِ: ٱلصَّالِحَةُ ٱلْمَرْضِيَّةُ ٱلْكَامِلَةُ.» (رومية 12:2)."
         },
         {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَزِيدُوا عَلَى ٱلْكَلَامِ ٱلَّذِي أَنَا أُوصِيكُمْ بِهِ وَلَا تُنَقِّصُوا مِنْهُ، لِكَيْ تَحْفَظُوا وَصَايَا ٱلرَّبِّ إِلَهِكُمُ ٱلَّتِي أَنَا أُوصِيكُمْ بِهَا.» (تثنية 4:2)."
+        },
+        {
           "t": "h2",
-          "x": "س 6: ما حكمة تنوع الأعياد والشرائع بين الأمم؟"
+          "x": "س 6: يقول الكاثوليكي: لماذا تنوع الأعياد بين الأمم إن كان الله واحدًا؟"
         },
         {
           "t": "p",
-          "x": "الجواب: جعل الله لكل أمة شرعة ومنهاجًا ومناسك، واختلاف الشعوب للتعارف لا للتنازع، فلكل أمة عيدها وشريعتها وحسابها عند الله، والقرآن يقرر ذلك ويرفض الإكراه، والكتاب يبين أن الله قضى لكل أمة طريقها، فالمسلم يعتز بدينه ويحترم الآخر."
+          "x": "الجواب: نرد بأن القرآن قرر لكل أمة شرعة ومنهاجًا ومناسك، فاختلاف الأعياد تشريعي لا عقدي في أصل التوحيد، والكتاب يبين أن الله قضى لكل أمة طريقها، والمسلم يحترم الآخر ويعتز بدينه بلا إكراه."
         },
         {
           "t": "q",
@@ -197,11 +172,6 @@
           "t": "q",
           "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
           "ref": "المائـدة: 48"
-        },
-        {
-          "t": "q",
-          "x": "يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍۢ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًۭا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌۭ",
-          "ref": "الحجرات: 13"
         },
         {
           "t": "p",
@@ -215,11 +185,16 @@
       "es": [
         {
           "t": "h2",
-          "x": "Pregunta 1: ¿Cuáles son las fiestas católicas principales y sus sentidos religiosos?"
+          "x": "Pregunta 1: Dice el católico: ¿nuestras fiestas Navidad y Pascua prueban la divinidad de Cristo?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Entre ellas la Navidad, memoria del nacimiento de Cristo; la Pascua, memoria de la resurrección tras la crucifixión; Pentecostés, memoria de la venida del Espíritu Santo; las fiestas de María y los santos y la Cuaresma, todas ligadas a creencias que el musulmán discrepa en su origen; el Corán dice que Cristo no fue crucificado ni muerto sino elevado por Dios, y la Biblia menciona a María y a Cristo."
+          "x": "Respuesta: Respondemos que el Corán cree en el nacimiento virginal de Jesús y niega su crucifixión, así que el nacimiento es signo humano y no encarnación de Dios, y la Pascua se basa en una muerte que no ocurrió; la Biblia misma proclama la unicidad del Señor, así que las fiestas no prueban fe en Trinidad ni redención."
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que los ángeles dijeron: \"¡Oh María! En verdad, Dios te anuncia la buena nueva, mediante una palabra procedente de Él, [de un hijo] que será conocido como el Ungido Jesús, hijo de María; de gran eminencia en este mundo y en la Otra Vida, y [será] de los allegados a Dios.",
+          "ref": "Corán 3:45"
         },
         {
           "t": "q",
@@ -227,30 +202,20 @@
           "ref": "Corán 4:157"
         },
         {
-          "t": "q",
-          "x": "sino al contrario, Dios lo exaltó hacia Sí --y Dios es en verdad poderoso, sabio.",
-          "ref": "Corán 4:158"
-        },
-        {
-          "t": "q",
-          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
-          "ref": "Corán 4:171"
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Y estaban junto á la cruz de Jesús su madre, y la hermana de su madre, María mujer de Cleofas, y María Magdalena.» (Juan 19:25)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Y parirá un hijo, y llamarás su nombre JESUS, porque él salvará á su pueblo de sus pecados.» (Mateo 1:21)."
+          "x": "De la Biblia: «Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.» (Juan 1:14)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 2: ¿Cuál es la postura del Islam ante participar en las fiestas de los no musulmanes?"
+          "x": "Pregunta 2: Dice el católico: ¿por qué no participáis en nuestras fiestas por amor y tolerancia?"
         },
         {
           "t": "p",
-          "x": "Respuesta: El musulmán no participa en los ritos de las fiestas ajenas porque en ellas se adora a otro que Dios o se afirman creencias contrarias, pero es bueno con su vecino, le honra y responde a su invitación en lo lícito; el Corán dice que cada uno tiene su religión y manda bondad con quien no nos combate, y la Biblia prohíbe asociarse al culto falso."
+          "x": "Respuesta: Respondemos que el Corán dijo para vosotros vuestra religión y para mí la mía, y mandó bondad con quien no nos combate sin participar en ritos de asociación; la Biblia prohíbe asociarse a corruptos en sus males, así que tolerancia es en el trato y no en participación cultual."
         },
         {
           "t": "q",
@@ -263,25 +228,20 @@
           "ref": "Corán 60:8"
         },
         {
-          "t": "q",
-          "x": "Pero no insultéis a aquellos [seres] a los que invocan en lugar de Dios, no sea que por despecho insulten ellos a Dios, sin tener conocimiento: pues hemos hecho aparecer gratas a cada comunidad sus propias obras. En su momento, [sin embargo,] habrán de regresar a su Sustentador: y entonces Él les hará entender [realmente] todo lo que hacían.",
-          "ref": "Corán 6:108"
+          "t": "p",
+          "x": "De la Biblia: «No paguéis á nadie mal por mal; procurad lo bueno delante de todos los hombres.» (Romanos 12:17)."
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Destruiréis enteramente todos los lugares donde las gentes que vosotros heredareis sirvieron á sus dioses, sobre los montes altos, y sobre los collados, y debajo de todo árbol espeso:» (Deuteronomio 12:2)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 3: ¿Cómo trata el musulmán a sus vecinos católicos en sus ocasiones?"
+          "x": "Pregunta 3: Dice el católico: ¿cómo tratáis a vuestros vecinos católicos en sus fiestas?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Con buen trato y buen rostro, les felicita con palabras generales que no afirmen una creencia, acepta sus regalos lícitos, visita a sus enfermos y se excusa con delicadeza de participar en sus ritos, guardando sus derechos y su intimidad; el Corán manda hacer el bien al vecino y hablar bien, y la Biblia manda tratar a la gente con misericordia."
+          "x": "Respuesta: Respondemos que el Corán mandó hacer el bien al vecino, buena palabra y bondad, y el musulmán felicita con palabras generales que no afirman creencia, acepta sus regalos lícitos y visita a sus enfermos; la Biblia manda amar al prójimo, así que tratar es con misericordia sin participación ritual."
         },
         {
           "t": "q",
@@ -294,11 +254,6 @@
           "ref": "Corán 60:8"
         },
         {
-          "t": "q",
-          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
-          "ref": "Corán 16:125"
-        },
-        {
           "t": "p",
           "x": "De la Biblia: «Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.» (Mateo 7:12)."
         },
@@ -308,11 +263,11 @@
         },
         {
           "t": "h2",
-          "x": "Pregunta 4: ¿Cuáles son las fiestas de los musulmanes y sus rasgos?"
+          "x": "Pregunta 4: Dice el católico: ¿cuáles son vuestras fiestas, son fiestas de sangre?"
         },
         {
           "t": "p",
-          "x": "Respuesta: La fiesta del fin del ayuno de ramadán, la del sacrificio en el día del degüello, el día de Arafat y los diez primeros días, y el viernes es la fiesta semanal; su rasgo es que son solo para Dios con oración, engrandecimiento, lazos familiares y limosna; el Corán menciona engrandecer y agradecer a Dios y manda la oración, y la Biblia menciona las fiestas de los israelitas."
+          "x": "Respuesta: Respondemos que las dos fiestas musulmanas son el fin del ayuno de ramadán y el sacrificio con ritos conocidos solo para Dios con oración, limosna y lazos familiares, y el Corán mencionó engrandecer y agradecer a Dios, y la Biblia menciona fiestas de israelitas para Dios, así que el sacrificio es ofrenda para Dios y no derramamiento caprichoso."
         },
         {
           "t": "q",
@@ -325,30 +280,20 @@
           "ref": "Corán 22:28"
         },
         {
-          "t": "q",
-          "x": "¡OH VOSOTROS que habéis llegado a creer! Cuando se llame a la oración en el día de la congregación, apresuraos al recuerdo de Dios, y dejad todo comercio mundano: esto es por vuestro propio bien, si lo supierais.",
-          "ref": "Corán 62:9"
-        },
-        {
           "t": "p",
           "x": "De la Biblia: «Siete días celebrarás solemnidad á Jehová tu Dios en el lugar que Jehová escogiere; porque te habrá bendecido Jehová tu Dios en todos tus frutos, y en toda obra de tus manos, y estarás ciertamente alegre.» (Deuteronomio 16:15)."
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Tres veces cada un año parecerá todo varón tuyo delante de Jehová tu Dios en el lugar que él escogiere: en la solemnidad de los ázimos, y en la solemnidad de las semanas, y en la solemnidad de las cabañas. Y no parecerá vacío delante de Jehová:» (Deuteronomio 16:16)."
+          "x": "De la Biblia: «Entonces Jesús le dice: Vete, Satanás, que escrito está: Al Señor tu Dios adorarás y á él solo servirás.» (Mateo 4:10)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 5: ¿Cuál es la postura del musulmán ante los adornos de las fiestas en los mercados?"
+          "x": "Pregunta 5: Dice el católico: ¿los adornos de fiestas entre vosotros en mercados se parecen a los nuestros?"
         },
         {
           "t": "p",
-          "x": "Respuesta: No participa en comprar lo propio de sus ritos ni en mostrar alegría por sus creencias, guarda la santidad de su religión y mantiene el trato justo en compra y venta con el que discrepa, alejándose del derroche y la imitación; el Corán prohíbe asistir a lo vano de los idólatras y alaba a quien se aparta, y la Biblia prohíbe conformarse a este mundo."
-        },
-        {
-          "t": "q",
-          "x": "Y [sabed que los siervos sinceros de Dios son sólo] aquellos que nunca dan testimonio de lo que es falso, y [que], cuando pasan al lado de [gente ocupada en] la frivolidad, pasan de largo con dignidad;",
-          "ref": "Corán 25:72"
+          "x": "Respuesta: Respondemos que el musulmán no compra lo propio de ritos ajenos ni muestra alegría por creencias contrarias al monoteísmo, y guarda santidad de su religión en compra y venta justa; el Corán prohibió imitar a la gente del error en su adoración, y la Biblia prohíbe conformarse a este siglo."
         },
         {
           "t": "q",
@@ -357,24 +302,24 @@
         },
         {
           "t": "q",
-          "x": "¡[Recordad esto,] para que no desesperéis por lo [bueno] que se os ha escapado ni os alegréis [en exceso] por lo [bueno] que os ha llegado: pues Dios no ama a los que, por vanidad, actúan de forma jactanciosa --",
-          "ref": "Corán 57:23"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Jueces y alcaldes te pondrás en todas tus ciudades que Jehová tu Dios te dará en tus tribus, los cuales juzgarán al pueblo con justo juicio.» (Deuteronomio 16:18)."
+          "x": "Y [sabed que los siervos sinceros de Dios son sólo] aquellos que nunca dan testimonio de lo que es falso, y [que], cuando pasan al lado de [gente ocupada en] la frivolidad, pasan de largo con dignidad;",
+          "ref": "Corán 25:72"
         },
         {
           "t": "p",
           "x": "De la Biblia: «Y no os conforméis á este siglo; mas reformaos por la renovación de vuestro entendimiento, para que experimentéis cuál sea la buena voluntad de Dios, agradable y perfecta.» (Romanos 12:2)."
         },
         {
+          "t": "p",
+          "x": "De la Biblia: «No añadiréis á la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordeno.» (Deuteronomio 4:2)."
+        },
+        {
           "t": "h2",
-          "x": "Pregunta 6: ¿Cuál es la sabiduría de la variedad de fiestas y leyes entre los pueblos?"
+          "x": "Pregunta 6: Dice el católico: ¿por qué variedad de fiestas entre pueblos si Dios es uno?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Dios dio a cada comunidad una ley, un camino y ritos, y la diferencia de los pueblos es para conocerse y no para disputar: cada comunidad tiene su fiesta, su ley y su cuenta ante Dios; el Corán lo afirma y rechaza la coacción, y la Biblia muestra que Dios dispuso un camino para cada pueblo, así el musulmán se enorgullece de su fe y respeta al otro."
+          "x": "Respuesta: Respondemos que el Corán afirmó que a cada comunidad le dio Dios ley, camino y ritos, así que la variedad de fiestas es legislativa y no doctrinal en el fundamento del monoteísmo; la Biblia muestra que Dios dispuso un camino para cada pueblo, y el musulmán respeta al otro y se enorgullece de su religión sin coacción."
         },
         {
           "t": "q",
@@ -385,11 +330,6 @@
           "t": "q",
           "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
           "ref": "Corán 5:48"
-        },
-        {
-          "t": "q",
-          "x": "¡Oh gentes! Ciertamente, os hemos creado a todos de varón y hembra, y os hemos hecho naciones y tribus, para que os reconozcáis unos a otros. Realmente, el más noble de vosotros ante Dios es aquel que es más profundamente consciente de Él. Ciertamente, Dios es omnisciente, consciente de todo.",
-          "ref": "Corán 49:13"
         },
         {
           "t": "p",
@@ -405,13 +345,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "أعياد الكاثوليك كالميلاد والفصح والعنصرة ترتبط بعقائد يخالف فيها المسلم أصلها، فلا يشارك في شعائرها لكنه يحسن لجيرانه ويعاملهم بالرحمة ويعتذر بلطف عن المناسك. وأعياد المسلمين للفط والأضحى والجمعة لله وحده، وهم يعتزون بدينهم ويحترمون الآخرين."
+          "x": "الردود تثبت أن أعياد الكاثوليك مبنية على عقائد الثالوث والصلب المنفية قرآنيًا، وأن المسلم لا يشارك في شعائرها لكنه يحسن لجيرانه ويرحمهم بلا إقرار عقدي، وأن أعياده لله وحده، وأن تنوع الشرائع تشريعي بلا إكراه."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "Las fiestas católicas como Navidad, Pascua y Pentecostés se vinculan a creencias cuyo origen el musulmán rechaza: no participa en sus ritos pero trata con bondad y misericordia a sus vecinos y se excusa con delicadeza de sus ceremonias. Las fiestas musulmanas del fin del ayuno, el sacrificio y el viernes son solo para Dios, y se enorgullecen de su fe y respetan a los demás."
+          "x": "Las respuestas prueban que las fiestas católicas se basan en creencias de Trinidad y crucifixión negadas coránicamente, que el musulmán no participa en sus ritos pero hace el bien a sus vecinos y los compadece sin afirmar creencia, que sus fiestas son solo para Dios, y que la variedad de leyes es legislativa sin coacción."
         }
       ]
     }

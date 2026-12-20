@@ -13,13 +13,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "يجيب الدرس عن أسئلة شائعة عن الكاثوليكية: هل هم مسلمون؟ وهل يعبدون مريم؟ ولماذا تتعدد كنائسهم؟ وما حكم الشراكة والطعام معهم؟ وهل يكرههم الإسلام؟ وكيف يصحح المسلم صورتهم عن الإسلام."
+          "x": "في هذه المناظرة نجمع الأسئلة الشائعة عن الكاثوليكية: هل هم مسلمون؟ هل يعبدون مريم؟ لماذا تتعدد كنائسهم؟ ما حكم الطعام والزواج منهم؟ هل يكرههم الإسلام؟ ونرد على كل سؤال بالقرآن والكتاب."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "La lección responde a preguntas frecuentes sobre el catolicismo: ¿son musulmanes?, ¿adoran a María?, ¿por qué se multiplican sus iglesias?, ¿cuál es la norma sobre asociarse o comer con ellos?, ¿los odia el Islam? y cómo corregir el musulmán su imagen del Islam."
+          "x": "En este debate reunimos las preguntas frecuentes sobre el catolicismo: ¿son musulmanes?, ¿adoran a María?, ¿por qué se multiplican sus iglesias?, ¿cuál es la norma sobre su comida y casarse con ellos?, ¿los odia el Islam?, y respondemos a cada pregunta con Corán y Biblia."
         }
       ]
     },
@@ -27,11 +27,11 @@
       "ar": [
         {
           "t": "h2",
-          "x": "س 1: هل الكاثوليك مسلمون؟"
+          "x": "س 1: يسأل السائل: هل الكاثوليك مسلمون يتبعون ديننا؟"
         },
         {
           "t": "p",
-          "x": "الجواب: لا، الكاثوليك نصارى يتبعون الكنيسة الرومانية بعقيدة الثالوث وسلطة البابا والأسرار السبعة، والمسلم يدين لله وحده ويتبع خاتم النبيين، وقد قال القرآن إن الذين آمنوا والذين هادوا والنصارى والصابئين لهم أجرهم عند ربهم، فالمسلم يحسن إليهم ولا يعتدي عليهم."
+          "x": "الجواب: نرد بأن الكاثوليك نصارى يتبعون الثالوث وألوهية المسيح وسلطة البابا والأسرار، والمسلم يعبد الله وحده ويتبع خاتم النبيين، والقرآن يقرر أن الذين آمنوا واليهود والنصارى لهم أجرهم عند ربهم إن آمنوا بالله واليوم الآخر وعملوا صالحًا، فالفرق عقدي جوهري لا اسمي."
         },
         {
           "t": "q",
@@ -44,25 +44,20 @@
           "ref": "البقرة: 62"
         },
         {
-          "t": "q",
-          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
-          "ref": "المائـدة: 73"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «فَٱذْهَبُوا وَتَلْمِذُوا جَمِيعَ ٱلْأُمَمِ وَعَمِّدُوهُمْ بِٱسْمِ ٱلْآبِ وَٱلِٱبْنِ وَٱلرُّوحِ ٱلْقُدُسِ.» (متى 28:19)."
-        },
-        {
           "t": "p",
           "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
         },
         {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «سَمِعْتُمْ أَنِّي قُلْتُ لَكُمْ: أَنَا أَذْهَبُ ثُمَّ آتِي إِلَيْكُمْ. لَوْ كُنْتُمْ تُحِبُّونَنِي لَكُنْتُمْ تَفْرَحُونَ لِأَنِّي قُلْتُ أَمْضِي إِلَى ٱلْآبِ، لِأَنَّ أَبِي أَعْظَمُ مِنِّي.» (يوحنا 14:28)."
+        },
+        {
           "t": "h2",
-          "x": "س 2: هل يعبد الكاثوليك مريم؟"
+          "x": "س 2: يسأل السائل: هل يعبد الكاثوليك مريم في الواقع؟"
         },
         {
           "t": "p",
-          "x": "الجواب: يفرق الكاثوليك بين عبادة الله وتعظيم مريم والقديسين، فيقولون إنهم يوقرونها ولا يعبدونها، لكنهم يدعونها ويتوسلون بها ويسجدون لتماثيلها، والمسلم يرى الدعاء عبادة والقرآن يذكر تبرؤ المسيح ومريم من اتخاذهما إلهين من دون الله، والكتاب يمدح مريم ولا يجعلها إلهة."
+          "x": "الجواب: نرد بأنهم يفرقون لفظيًا بين عبادة الله وتعظيم مريم، لكنهم يدعونها ويتوسلون بها ويسجدون لصورها، والدعاء والسجود عبادة في القرآن، فواقع عملهم عبادة لمريم وإن أنكروا اللفظ، والكتاب لا يجعل مريم إلهة بل أمة لله."
         },
         {
           "t": "q",
@@ -71,29 +66,24 @@
         },
         {
           "t": "q",
-          "x": "قُلْ يَٰٓأَهْلَ ٱلْكِتَٰبِ تَعَالَوْا۟ إِلَىٰ كَلِمَةٍۢ سَوَآءٍۭ بَيْنَنَا وَبَيْنَكُمْ أَلَّا نَعْبُدَ إِلَّا ٱللَّهَ وَلَا نُشْرِكَ بِهِۦ شَيْـًۭٔا وَلَا يَتَّخِذَ بَعْضُنَا بَعْضًا أَرْبَابًۭا مِّن دُونِ ٱللَّهِ ۚ فَإِن تَوَلَّوْا۟ فَقُولُوا۟ ٱشْهَدُوا۟ بِأَنَّا مُسْلِمُونَ",
-          "ref": "ال عمران: 64"
-        },
-        {
-          "t": "q",
-          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
-          "ref": "النساء: 171"
+          "x": "قُل لِّلَّهِ ٱلشَّفَٰعَةُ جَمِيعًۭا ۖ لَّهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ ثُمَّ إِلَيْهِ تُرْجَعُونَ",
+          "ref": "الزمر: 44"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «وَفِيمَا هُوَ يَتَكَلَّمُ بِهَذَا، رَفَعَتِ ٱمْرَأَةٌ صَوْتَهَا مِنَ ٱلْجَمْعِ وَقَالَتْ لَهُ: «طُوبَى لِلْبَطْنِ ٱلَّذِي حَمَلَكَ وَٱلثَّدْيَيْنِ ٱللَّذَيْنِ رَضِعْتَهُمَا».» (لوقا 11:27)."
+          "x": "ومن الكتاب المقدس: «فَقَالَتْ مَرْيَمُ: «هُوَذَا أَنَا أَمَةُ ٱلرَّبِّ. لِيَكُنْ لِي كَقَوْلِكَ». فَمَضَى مِنْ عِنْدِهَا ٱلْمَلَاكُ.» (لوقا 1:38)."
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «أَمَّا هُوَ فَقَالَ: «بَلْ طُوبَى لِلَّذِينَ يَسْمَعُونَ كَلَامَ ٱللهِ وَيَحْفَظُونَهُ».» (لوقا 11:28)."
+          "x": "ومن الكتاب المقدس: «لَا تَسْجُدْ لَهُنَّ وَلَا تَعْبُدْهُنَّ، لِأَنِّي أَنَا ٱلرَّبَّ إِلَهَكَ إِلَهٌ غَيُورٌ، أَفْتَقِدُ ذُنُوبَ ٱلْآبَاءِ فِي ٱلْأَبْنَاءِ فِي ٱلْجِيلِ ٱلثَّالِثِ وَٱلرَّابِعِ مِنْ مُبْغِضِيَّ،» (خروج 20:5)."
         },
         {
           "t": "h2",
-          "x": "س 3: لماذا تتعدد الكنائس عند المسيحيين؟"
+          "x": "س 3: يسأل السائل: لماذا تتكاثر الطوائف المسيحية بلا ضابط؟"
         },
         {
           "t": "p",
-          "x": "الجواب: بسبب اختلافهم في سلطة البابا والتقليد والأسرار والطقوس والاجتهادات، فافترقوا إلى كاثوليك وأرثوذكس وبروتستانت وطوائف كثيرة، وقد حذر الإسلام من التفرق في الدين، والقرآن يبين أن الذين تفرقوا ليسوا على شيء، والكتاب ينهى عن الشقاق ويأمر بالوحدة."
+          "x": "الجواب: نرد بأن اختلافهم في سلطة البابا والتقليد والأسرار والاجتهادات أنتج كاثوليكًا وأرثوذكس وبروتستانت وطوائف لا تحصى، والقرآن ذم الفرقة وأمر بالاعتصام بحبل الله، والكتاب نهى عن الشقاق، فالعلاج وحي موحد لا مؤسسة مفسرة محتكرًا."
         },
         {
           "t": "q",
@@ -106,11 +96,6 @@
           "ref": "ال عمران: 103"
         },
         {
-          "t": "q",
-          "x": "مِنَ ٱلَّذِينَ فَرَّقُوا۟ دِينَهُمْ وَكَانُوا۟ شِيَعًۭا ۖ كُلُّ حِزْبٍۭ بِمَا لَدَيْهِمْ فَرِحُونَ",
-          "ref": "الروم: 32"
-        },
-        {
           "t": "p",
           "x": "ومن الكتاب المقدس: «وَلَكِنَّنِي أَطْلُبُ إِلَيْكُمْ أَيُّهَا ٱلْإِخْوَةُ، بِٱسْمِ رَبِّنَا يَسُوعَ ٱلْمَسِيحِ، أَنْ تَقُولُوا جَمِيعُكُمْ قَوْلًا وَاحِدًا، وَلَا يَكُونَ بَيْنَكُمُ ٱنْشِقَاقَاتٌ، بَلْ كُونُوا كَامِلِينَ فِي فِكْرٍ وَاحِدٍ وَرَأْيٍ وَاحِدٍ،» (1 كورنثوس 1:10)."
         },
@@ -120,11 +105,11 @@
         },
         {
           "t": "h2",
-          "x": "س 4: ما حكم الطعام والشراكة مع الكاثوليك في الإسلام؟"
+          "x": "س 4: يسأل السائل: ما حكم طعام الكاثوليك والزواج من كتابياتهم؟"
         },
         {
           "t": "p",
-          "x": "الجواب: ذبائح أهل الكتاب وطعامهم حل للمسلم عند جمهور العلماء بشروط التسمية، ويجوز التعامل والبيع والشراء والهدية، ويحرم الإثم والعدوان، ويجوز الزواج من الكتابية عند جماعة من العلماء بشروط حفظ الدين، والقرآن يبين ذلك، والكتاب يأمر بالمعاملة الحسنة."
+          "x": "الجواب: نرد بأن القرآن أحل طعام أهل الكتاب وذبائحهم ونكاح المحصنات منهم بشروط حفظ الدين عند جمهور العلماء، والمسلم يعاملهم بالبيع والهدية والمعروف، والكتاب يأمر بالمعاملة الحسنة، فالإباحة المشروطة قائمة بلا مشاركة في الحرام والشرك."
         },
         {
           "t": "q",
@@ -137,11 +122,6 @@
           "ref": "الممتحنة: 8"
         },
         {
-          "t": "q",
-          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تُحِلُّوا۟ شَعَٰٓئِرَ ٱللَّهِ وَلَا ٱلشَّهْرَ ٱلْحَرَامَ وَلَا ٱلْهَدْىَ وَلَا ٱلْقَلَٰٓئِدَ وَلَآ ءَآمِّينَ ٱلْبَيْتَ ٱلْحَرَامَ يَبْتَغُونَ فَضْلًۭا مِّن رَّبِّهِمْ وَرِضْوَٰنًۭا ۚ وَإِذَا حَلَلْتُمْ فَٱصْطَادُوا۟ ۚ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ أَن صَدُّوكُمْ عَنِ ٱلْمَسْجِدِ ٱلْحَرَامِ أَن تَعْتَدُوا۟ ۘ وَتَعَاوَنُوا۟ عَلَى ٱلْبِرِّ وَٱلتَّقْوَىٰ ۖ وَلَا تَعَاوَنُوا۟ عَلَى ٱلْإِثْمِ وَٱلْعُدْوَٰنِ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۖ إِنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
-          "ref": "المائـدة: 2"
-        },
-        {
           "t": "p",
           "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
         },
@@ -151,11 +131,11 @@
         },
         {
           "t": "h2",
-          "x": "س 5: هل يكره الإسلام المسيحيين؟"
+          "x": "س 5: يسأل السائل: هل يكره الإسلام المسيحيين بصفة عامة؟"
         },
         {
           "t": "p",
-          "x": "الجواب: لا، فالإسلام ينهى عن قتال من لم يقاتلنا ويعتبر البر والعدل واجبًا معه، ويثني على الذين قالوا إنا نصارى لرقتهم وعلْمهم، ويحفظ للمسيحيين في بلاد المسلمين كنائسهم وحقوقهم، والقرآن يقول لا إكراه في الدين، والكتاب يقول أحبوا أعداءكم."
+          "x": "الجواب: نرد بأن القرآن نهى عن قتال من لم يقاتلنا وأمر بالبر والقسط معهم، ومدح رقة النصارى وأهل العلم منهم، والكتاب يقول أحبوا أعداءكم، فلا كراهية عقدية للأشخاص بل رفض للشرك بالحسنى وعدل."
         },
         {
           "t": "q",
@@ -168,11 +148,6 @@
           "ref": "المائـدة: 82"
         },
         {
-          "t": "q",
-          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
-          "ref": "البقرة: 256"
-        },
-        {
           "t": "p",
           "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
         },
@@ -182,16 +157,11 @@
         },
         {
           "t": "h2",
-          "x": "س 6: كيف يصحح المسلم الصورة النمطية عن الإسلام؟"
+          "x": "س 6: يسأل السائل: كيف نصحح صورتنا الخاطئة عند الكاثوليك؟"
         },
         {
           "t": "p",
-          "x": "الجواب: بسلوكه الحسن وأمانته وأدائه لحقوق جيرانه وزملائه، وحواره الهادئ بالحكمة والدليل، وتجنبه العنف والتشدد والتكفير، وتوضيح أن الإسلام دين الرحمة والعدل والتوحيد، والقرآن يأمر بمجادلة أهل الكتاب بالتي هي أحسن، والكتاب يأمر بتقديم الجواب بوداعة."
-        },
-        {
-          "t": "q",
-          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
-          "ref": "النحل: 125"
+          "x": "الجواب: نرد بأن المسلم يصححها بسلوكه الحسن وأمانته وحوار هادئ بالحكمة والدليل وتجنب العنف والتشدد، والقرآن أمر بمجادلة أهل الكتاب بالتي هي أحسن، والكتاب يقول كونوا مستعدين للجواب بوداعة، فالصورة بالأخلاق والحجة لا بالدعاية."
         },
         {
           "t": "q",
@@ -200,8 +170,8 @@
         },
         {
           "t": "q",
-          "x": "فَبِمَا رَحْمَةٍۢ مِّنَ ٱللَّهِ لِنتَ لَهُمْ ۖ وَلَوْ كُنتَ فَظًّا غَلِيظَ ٱلْقَلْبِ لَٱنفَضُّوا۟ مِنْ حَوْلِكَ ۖ فَٱعْفُ عَنْهُمْ وَٱسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِى ٱلْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَوَكِّلِينَ",
-          "ref": "ال عمران: 159"
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
         },
         {
           "t": "p",
@@ -215,11 +185,11 @@
       "es": [
         {
           "t": "h2",
-          "x": "Pregunta 1: ¿Son los católicos musulmanes?"
+          "x": "Pregunta 1: Pregunta quien pregunta: ¿los católicos son musulmanes que siguen nuestra religión?"
         },
         {
           "t": "p",
-          "x": "Respuesta: No: los católicos son cristianos que siguen la Iglesia romana con la doctrina de la Trinidad, la autoridad del Papa y los siete sacramentos, y el musulmán adora solo a Dios y sigue al sello de los profetas; el Corán dice que los creyentes, los judíos, los cristianos y los sabeos tienen su recompensa ante su Señor, y el musulmán les hace el bien y no agrede."
+          "x": "Respuesta: Respondemos que los católicos son cristianos que siguen Trinidad, divinidad de Cristo, autoridad del Papa y sacramentos, y el musulmán adora solo a Dios y sigue al sello de los profetas; el Corán afirma que los creyentes, judíos, cristianos y sabeos tienen su recompensa ante su Señor si creen en Dios y el más allá y obran bien, así que la diferencia es doctrinal sustancial y no nominal."
         },
         {
           "t": "q",
@@ -232,25 +202,20 @@
           "ref": "Corán 2:62"
         },
         {
-          "t": "q",
-          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
-          "ref": "Corán 5:73"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:» (Mateo 28:19)."
-        },
-        {
           "t": "p",
           "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
         },
         {
+          "t": "p",
+          "x": "De la Biblia: «Habéis oído cómo yo os he dicho: Voy, y vengo á vosotros. Si me amaseis, ciertamente os gozaríais, porque he dicho que voy al Padre: porque el Padre mayor es que yo.» (Juan 14:28)."
+        },
+        {
           "t": "h2",
-          "x": "Pregunta 2: ¿Adoran los católicos a María?"
+          "x": "Pregunta 2: Pregunta quien pregunta: ¿los católicos adoran a María en realidad?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Los católicos distinguen entre adorar a Dios y honrar a María y los santos: dicen venerarla sin adorarla, pero la invocan, interceden por ella y se postran ante sus imágenes; el musulmán ve la invocación adoración y el Corán menciona que Jesús y María se declaran libres de ser tomados como dioses fuera de Dios, y la Biblia alaba a María sin hacerla diosa."
+          "x": "Respuesta: Respondemos que distinguen verbalmente entre adorar a Dios y honrar a María, pero la invocan, interceden por ella y se postran ante sus imágenes, y invocación y postración son adoración en el Corán, así que la realidad de su obra es adorar a María aunque nieguen la palabra; la Biblia no hace a María diosa, sino sierva de Dios."
         },
         {
           "t": "q",
@@ -259,29 +224,24 @@
         },
         {
           "t": "q",
-          "x": "Di: \"¡Oh seguidores de una revelación anterior! Convenid con nosotros un principio aceptable a ambas partes: que no adoraremos sino a Dios y no atribuiremos divinidad a nada junto con Dios y no tomaremos por señores a seres humanos en vez de Dios.\"Y si se apartan, entonces decid: \"Sed testigos de que, ciertamente, nosotros nos sometemos a Él.\"",
-          "ref": "Corán 3:64"
-        },
-        {
-          "t": "q",
-          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
-          "ref": "Corán 4:171"
+          "x": "Di: “La [potestad de dar permiso de] intercesión pertenece por entero a Dios: Suyo [exclusivamente] es el dominio sobre los cielos y la tierra; y, al final, a Él seréis todos devueltos.”",
+          "ref": "Corán 39:44"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Y aconteció que diciendo estas cosas, una mujer de la compañía, levantando la voz, le dijo: Bienaventurado el vientre que te trajo, y los pechos que mamaste.» (Lucas 11:27)."
+          "x": "De la Biblia: «Entonces María dijo: He aquí la sierva del Señor; hágase á mí conforme á tu palabra. Y el ángel partió de ella.» (Lucas 1:38)."
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Y él dijo: Antes bienaventurados los que oyen la palabra de Dios, y la guardan.» (Lucas 11:28)."
+          "x": "De la Biblia: «No te inclinarás á ellas, ni las honrarás; porque yo soy Jehová tu Dios, fuerte, celoso, que visito la maldad de los padres sobre los hijos, sobre los terceros y sobre los cuartos, á los que me aborrecen,» (Éxodo 20:5)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 3: ¿Por qué se multiplican las iglesias entre los cristianos?"
+          "x": "Pregunta 3: Pregunta quien pregunta: ¿por qué se multiplican las confesiones cristianas sin criterio?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Por sus diferencias sobre la autoridad del Papa, la tradición, los sacramentos, los ritos y las opiniones: se separaron en católicos, ortodoxos, protestantes y muchas confesiones; el Islam advierte de dividirse en la religión, el Corán dice que quienes se dividieron no siguen nada, y la Biblia prohíbe el cisma y manda la unidad."
+          "x": "Respuesta: Respondemos que su diferencia sobre autoridad del Papa, tradición, sacramentos y opiniones produjo católicos, ortodoxos, protestantes y confesiones incontables, y el Corán censuró la división y mandó asirse al pacto de Dios; la Biblia prohibió el cisma, así que el remedio es revelación unificada y no institución interpretadora monopolizadora."
         },
         {
           "t": "q",
@@ -294,11 +254,6 @@
           "ref": "Corán 3:103"
         },
         {
-          "t": "q",
-          "x": "[ni] de los que han roto la unidad de su religión y se han escindido en sectas, deleitándose cada grupo sólo con las [doctrinas] que le son propias.",
-          "ref": "Corán 30:32"
-        },
-        {
           "t": "p",
           "x": "De la Biblia: «Os ruego pues, hermanos, por el nombre de nuestro Señor Jesucristo, que habléis todos una misma cosa, y que no haya entre vosotros disensiones, antes seáis perfectamente unidos en una misma mente y en un mismo parecer.» (1 Corintios 1:10)."
         },
@@ -308,11 +263,11 @@
         },
         {
           "t": "h2",
-          "x": "Pregunta 4: ¿Cuál es la norma sobre la comida y la asociación con católicos en el Islam?"
+          "x": "Pregunta 4: Pregunta quien pregunta: ¿cuál es la norma sobre comida de católicos y casarse con mujeres del Libro?"
         },
         {
           "t": "p",
-          "x": "Respuesta: La comida y los animales sacrificados por la gente del Libro son lícitos para el musulmán según la mayoría de los sabios con condiciones, se permite tratar, comprar, vender y aceptar regalos, y se prohíbe el pecado y la agresión; algunos sabios permiten casarse con mujer del Libro con condiciones de guardar la fe; el Corán lo aclara y la Biblia manda buen trato."
+          "x": "Respuesta: Respondemos que el Corán permitió la comida de la gente del Libro y sus sacrificios y casarse con mujeres castas de ellas con condiciones de guardar la religión según la mayoría de sabios, y el musulmán los trata con compra, venta, regalo y buen trato; la Biblia manda buen trato, así que la permisión condicionada permanece sin participar en lo ilícito y en la asociación."
         },
         {
           "t": "q",
@@ -325,11 +280,6 @@
           "ref": "Corán 60:8"
         },
         {
-          "t": "q",
-          "x": "¡Oh vosotros que habéis llegado a creer! No profanéis los símbolos que Dios ha establecido, ni el mes sagrado [de la Peregrinación], ni las ofrendas engalanadas, ni a quienes acuden al Templo Inviolable buscando el favor de su Sustentador y Su complacencia; y [sólo] una vez finalizada vuestra peregrinación podréis cazar.Y no dejéis que vuestro odio hacia aquellos que os impiden el acceso a la Casa Inviolable de Adoración os lleve a transgredir: sino al contrario, colaborad en fomentar la virtud y la consciencia de Dios, y no colaboréis en fomentar la maldad y la enemistad; y manteneos conscientes de Dios: ¡pues, ciertamente, Dios es severo castigando!",
-          "ref": "Corán 5:2"
-        },
-        {
           "t": "p",
           "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
         },
@@ -339,11 +289,11 @@
         },
         {
           "t": "h2",
-          "x": "Pregunta 5: ¿Odia el Islam a los cristianos?"
+          "x": "Pregunta 5: Pregunta quien pregunta: ¿el Islam odia en general a los cristianos?"
         },
         {
           "t": "p",
-          "x": "Respuesta: No: el Islam prohíbe combatir a quien no nos combate y considera deber la bondad y la justicia con él, elogia a quienes dicen ser cristianos por su ternura y su ciencia y guarda a los cristianos en tierras musulmanas sus iglesias y derechos; el Corán dice que no hay coacción en la religión, y la Biblia manda amar a los enemigos."
+          "x": "Respuesta: Respondemos que el Corán prohibió combatir a quien no nos combate y mandó bondad y justicia con ellos, y alabó ternura y conocimiento de algunos cristianos; la Biblia dice amad a vuestros enemigos, así que no hay odio doctrinal a las personas, sino rechazo de la asociación con buenas maneras y justicia."
         },
         {
           "t": "q",
@@ -356,11 +306,6 @@
           "ref": "Corán 5:82"
         },
         {
-          "t": "q",
-          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
-          "ref": "Corán 2:256"
-        },
-        {
           "t": "p",
           "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
         },
@@ -370,16 +315,11 @@
         },
         {
           "t": "h2",
-          "x": "Pregunta 6: ¿Cómo corrige el musulmán la imagen estereotipada del Islam?"
+          "x": "Pregunta 6: Pregunta quien pregunta: ¿cómo corregimos nuestra imagen falsa ante los católicos?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Con su buena conducta, su lealtad y el cumplimiento de los derechos de vecinos y colegas, su diálogo sereno con sabiduría y prueba, evitando la violencia, el extremismo y declarar infieles, y explicando que el Islam es religión de misericordia, justicia y monoteísmo; el Corán manda disputar con la gente del Libro de la mejor manera, y la Biblia manda responder con mansedumbre."
-        },
-        {
-          "t": "q",
-          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
-          "ref": "Corán 16:125"
+          "x": "Respuesta: Respondemos que el musulmán la corrige con su buena conducta, lealtad, diálogo sereno con sabiduría y prueba, evitando violencia y extremismo; el Corán mandó disputar con la gente del Libro de la mejor manera, y la Biblia dice estad aparejados para responder con mansedumbre, así que la imagen es por moral y prueba y no por propaganda."
         },
         {
           "t": "q",
@@ -388,8 +328,8 @@
         },
         {
           "t": "q",
-          "x": "Y fue por una misericordia de Dios, que trataste [Oh Profeta] con suavidad a tus seguidores: porque si hubieras sido severo y duro de corazón, ciertamente, se habrían apartado de ti. Así pues, perdónales y pide perdón por ellos.Y consulta con ellos en todos los asuntos de interés público; luego, cuando hayas tomado una decisión, pon tu confianza en Dios: pues, ciertamente, Dios ama a quienes ponen su confianza en Él.",
-          "ref": "Corán 3:159"
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
         },
         {
           "t": "p",
@@ -405,13 +345,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "الكاثوليك نصارى يتبعون الثالوث وسلطة البابا والأسرار، ومريم عندهم معظمة لا معبودة لكن يدعونها، وتعددت كنائسهم للاختلاف في السلطة والتقليد. ويجوز شراء طعامهم وذبائحهم والتعامل معهم بالمعاملة الحسنة، والإسلام لا يكرههم بل يأمر بالبر والعدل مع من لم يقاتلنا، والمسلم يصحح صورتهم بخلقه وحواره."
+          "x": "الردود تثبت أن الكاثوليك نصارى على الثالوث لا مسلمين، وأن واقع دعاء مريم وسجود صورها عبادة وإن أنكروا اللفظ، وأن تعدد الطوائف ثمرة احتكار التفسير، وأن طعامهم والزواج من كتابياتهم جائز بشروط، وأن الإسلام يبرهم بالعدل بلا كراهية أشخاص."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "Los católicos son cristianos que siguen la Trinidad, la autoridad del Papa y los sacramentos; María es honrada, no adorada, pero la invocan, y sus iglesias se multiplicaron por diferencias de autoridad y tradición. Se permite comprar su comida y sacrificios y tratarles con buenas maneras; el Islam no los odia, manda bondad y justicia con quien no nos combate, y el musulmán corrige su imagen con su conducta y diálogo."
+          "x": "Las respuestas prueban que los católicos son cristianos de la Trinidad y no musulmanes, que la realidad de invocar a María y postrarse ante sus imágenes es adoración aunque nieguen la palabra, que multiplicarse confesiones es fruto del monopolio interpretativo, que su comida y casarse con mujeres del Libro es permitido con condiciones, y que el Islam les trata con justicia sin odio a personas."
         }
       ]
     }

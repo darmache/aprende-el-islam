@@ -13,13 +13,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "يقدم الدرس تعريف الحملات الصليبية وتسلسلها وأهدافها ودوافعها، وموقف الإسلام الدفاعي منها، وموقف الفاتيكان الحديث واعتذار يوحنا بولس الثاني، ويربط ذلك بحكم الجهاد وعدم الإكراه في الدين وعلاج آثار الماضي."
+          "x": "هنا نواجه تبرير الحملات المشهور: أنها دفاع مسيحي مشروع عن القبر المقدس، ونرد بأنها حروب بابوية بدوافع سياسية واستعمارية سفكت الدماء، والقرآن والكتاب يحرمان العدوان وسفك الدم البريء."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "La lección presenta la definición de las cruzadas, su sucesión, fines y motivos, la postura defensiva del Islam ante ellas, la postura moderna del Vaticano y la disculpa de Juan Pablo II, y lo relaciona con la norma de la guerra justa, la ausencia de coacción en la religión y la curación de las heridas del pasado."
+          "x": "Aquí enfrentamos la justificación conocida de las cruzadas: que son defensa cristiana legítima del Santo Sepulcro, y respondemos que fueron guerras papales con motivos políticos y coloniales que derramaron sangre, y que Corán y Biblia prohíben agresión y derramar sangre inocente."
         }
       ]
     },
@@ -27,11 +27,11 @@
       "ar": [
         {
           "t": "h2",
-          "x": "س 1: ما الحملات الصليبية وما أهدافها؟"
+          "x": "س 1: يقول الكاثوليكي: الحملات دفاع مشروع عن القبر المقدس؟"
         },
         {
           "t": "p",
-          "x": "الجواب: هي حملات عسكرية أطلقها باباوات روما من القرن الحادي عشر إلى الثالث عشر لاستعادة بيت المقدس والشرق، بدعوى تحرير القبر المقدس، وامتزجت بدوافع الاستعمار والغنيمة والسلطة، فسفكت الدماء وخربت المدن، والقرآن يبين أن العدوان محرم وأن الله لا يحب المعتدين، والكتاب ينهى عن سفك الدم البريء."
+          "x": "الجواب: نرد بأن القرآن حرم العدوان وقال لا يحب المعتدين، وسمح المسلمون للمسيحيين بزيارة كنائسهم قرونًا قبل الحملات، والكتاب ينهى عن سفك الدم البريء، فذريعة القبر ستار لحروب سياسية وغنائم واستعمار."
         },
         {
           "t": "q",
@@ -44,11 +44,6 @@
           "ref": "المائـدة: 32"
         },
         {
-          "t": "q",
-          "x": "وَلَا تُفْسِدُوا۟ فِى ٱلْأَرْضِ بَعْدَ إِصْلَٰحِهَا وَٱدْعُوهُ خَوْفًۭا وَطَمَعًا ۚ إِنَّ رَحْمَتَ ٱللَّهِ قَرِيبٌۭ مِّنَ ٱلْمُحْسِنِينَ",
-          "ref": "الأعراف: 56"
-        },
-        {
           "t": "p",
           "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «رُدَّ سَيْفَكَ إِلَى مَكَانِهِ. لِأَنَّ كُلَّ ٱلَّذِينَ يَأْخُذُونَ ٱلسَّيْفَ بِٱلسَّيْفِ يَهْلِكُونَ!» (متى 26:52)."
         },
@@ -58,109 +53,11 @@
         },
         {
           "t": "h2",
-          "x": "س 2: كيف رد المسلمون على الحملات الصليبية؟"
+          "x": "س 2: يقول الكاثوليكي: صلاح الدين مذبوح الأسرى فالحملات رد عادل؟"
         },
         {
           "t": "p",
-          "x": "الجواب: دافع المسلمون عن ديارهم وأهلهم، ووحدوا الصفوف بقيادة عماد الدين ونور الدين وصلاح الدين، وعامل صلاح الدين الأسرى والمدنيين بالرحمة، ولم يفرضوا الإسلام على أحد، والقرآن يأذن بالقتال لدفع العدوان ويأمر بالعدل والإحسان عند القدرة، والكتاب يأمر بمحبة الأعداء والإحسان إليهم."
-        },
-        {
-          "t": "q",
-          "x": "أُذِنَ لِلَّذِينَ يُقَٰتَلُونَ بِأَنَّهُمْ ظُلِمُوا۟ ۚ وَإِنَّ ٱللَّهَ عَلَىٰ نَصْرِهِمْ لَقَدِيرٌ",
-          "ref": "الحج: 39"
-        },
-        {
-          "t": "q",
-          "x": "وَقَٰتِلُوا۟ فِى سَبِيلِ ٱللَّهِ ٱلَّذِينَ يُقَٰتِلُونَكُمْ وَلَا تَعْتَدُوٓا۟ ۚ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْمُعْتَدِينَ",
-          "ref": "البقرة: 190"
-        },
-        {
-          "t": "q",
-          "x": "وَلَا تَسْتَوِى ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُ ۚ ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ فَإِذَا ٱلَّذِى بَيْنَكَ وَبَيْنَهُۥ عَدَٰوَةٌۭ كَأَنَّهُۥ وَلِىٌّ حَمِيمٌۭ",
-          "ref": "فصلت: 34"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «رُدَّ سَيْفَكَ إِلَى مَكَانِهِ. لِأَنَّ كُلَّ ٱلَّذِينَ يَأْخُذُونَ ٱلسَّيْفَ بِٱلسَّيْفِ يَهْلِكُونَ!» (متى 26:52)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
-        },
-        {
-          "t": "h2",
-          "x": "س 3: ما موقف الكنيسة الكاثوليكية اليوم من الحملات الصليبية؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: ندد المجمع الفاتيكاني الثاني بالحروب التي تفرض الدين بالقوة، وقدم يوحنا بولس الثاني في سنة ألفين اعتذارًا عن أخطاء أبناء الكنيسة في الماضي ومنها الحملات الصليبية، والتوبة واجبة في الإسلام والمسيحية، والقرآن يبين أن الإكراه لا يصح في الدين، والكتاب يبين أن الله لا يريد موت الخاطئ بل توبته."
-        },
-        {
-          "t": "q",
-          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
-          "ref": "البقرة: 256"
-        },
-        {
-          "t": "q",
-          "x": "وَلَوْ شَآءَ رَبُّكَ لَءَامَنَ مَن فِى ٱلْأَرْضِ كُلُّهُمْ جَمِيعًا ۚ أَفَأَنتَ تُكْرِهُ ٱلنَّاسَ حَتَّىٰ يَكُونُوا۟ مُؤْمِنِينَ",
-          "ref": "يونس: 99"
-        },
-        {
-          "t": "q",
-          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
-          "ref": "الزمر: 53"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «رُدَّ سَيْفَكَ إِلَى مَكَانِهِ. لِأَنَّ كُلَّ ٱلَّذِينَ يَأْخُذُونَ ٱلسَّيْفَ بِٱلسَّيْفِ يَهْلِكُونَ!» (متى 26:52)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «فَأَجَابَ بُطْرُسُ وَٱلرُّسُلُ وَقَالُوا: «يَنْبَغِي أَنْ يُطَاعَ ٱللهُ أَكْثَرَ مِنَ ٱلنَّاسِ.» (أعمال الرسل 5:29)."
-        },
-        {
-          "t": "h2",
-          "x": "س 4: هل يجوز في الإسلام القتال لفرض الدين؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: لا، فالإيمان لا يصح بالإكراه، والآية تقول لا إكراه في الدين، والجهاد في الإسلام لدفع العدوان وحفظ النفس والمساجد والكنائس، وليس لإجبار الناس على الإسلام، وقد نهى القرآن عن سب معبودات المخالفين، والكتاب يبين أن المسيح نهى تلاميذه عن استعمال السيف لفرض رسالته."
-        },
-        {
-          "t": "q",
-          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
-          "ref": "البقرة: 256"
-        },
-        {
-          "t": "q",
-          "x": "ٱلَّذِينَ أُخْرِجُوا۟ مِن دِيَٰرِهِم بِغَيْرِ حَقٍّ إِلَّآ أَن يَقُولُوا۟ رَبُّنَا ٱللَّهُ ۗ وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍۢ لَّهُدِّمَتْ صَوَٰمِعُ وَبِيَعٌۭ وَصَلَوَٰتٌۭ وَمَسَٰجِدُ يُذْكَرُ فِيهَا ٱسْمُ ٱللَّهِ كَثِيرًۭا ۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓ ۗ إِنَّ ٱللَّهَ لَقَوِىٌّ عَزِيزٌ",
-          "ref": "الحج: 40"
-        },
-        {
-          "t": "q",
-          "x": "وَلَا تَسُبُّوا۟ ٱلَّذِينَ يَدْعُونَ مِن دُونِ ٱللَّهِ فَيَسُبُّوا۟ ٱللَّهَ عَدْوًۢا بِغَيْرِ عِلْمٍۢ ۗ كَذَٰلِكَ زَيَّنَّا لِكُلِّ أُمَّةٍ عَمَلَهُمْ ثُمَّ إِلَىٰ رَبِّهِم مَّرْجِعُهُمْ فَيُنَبِّئُهُم بِمَا كَانُوا۟ يَعْمَلُونَ",
-          "ref": "الأنعام: 108"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «أَجَابَ يَسُوعُ: «مَمْلَكَتِي لَيْسَتْ مِنْ هَذَا ٱلْعَالَمِ. لَوْ كَانَتْ مَمْلَكَتِي مِنْ هَذَا ٱلْعَالَمِ، لَكَانَ خُدَّامِي يُجَاهِدُونَ لِكَيْ لَا أُسَلَّمَ إِلَى ٱلْيَهُودِ. وَلَكِنِ ٱلْآنَ لَيْسَتْ مَمْلَكَتِي مِنْ هُنَا».» (يوحنا 18:36)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «رُدَّ سَيْفَكَ إِلَى مَكَانِهِ. لِأَنَّ كُلَّ ٱلَّذِينَ يَأْخُذُونَ ٱلسَّيْفَ بِٱلسَّيْفِ يَهْلِكُونَ!» (متى 26:52)."
-        },
-        {
-          "t": "h2",
-          "x": "س 5: كيف نعالج آثار الحملات الصليبية في العلاقة المعاصرة؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: بالتذكير بأن كل نفس تحاسب بعملها ولا تزر وازرة وزر أخرى، وبالدعوة إلى العفو والصفح، والمحاورة بالحسنى، وبيان حقيقة الإسلام ومبادئه، وقطع الاستغلال السياسي للتاريخ، والقرآن يأمر بالعدل والبر مع من لم يقاتلنا، والكتاب يدعو إلى المحبة والسلام ونبذ العداوة."
-        },
-        {
-          "t": "q",
-          "x": "أَلَّا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ",
-          "ref": "النجم: 38"
+          "x": "الجواب: نرد بأن التاريخ يوثق رحمة صلاح الدين بأسرى القدس ومدنييها بعد استردادها، ولم يفرض الإسلام على أحد، والقرآن يأمر بالعدل والإحسان عند القدرة، والكتاب يقول أحبوا أعداءكم، فالتعميم الدعائي لا يغير وقائع الرحمة الموثقة."
         },
         {
           "t": "q",
@@ -182,11 +79,37 @@
         },
         {
           "t": "h2",
-          "x": "س 6: ما نظرة المسلم إلى الحروب الدينية في التاريخ المسيحي؟"
+          "x": "س 3: يقول الكاثوليكي: الكنيسة اليوم تندد بها فالماضي لا يلزمها؟"
         },
         {
           "t": "p",
-          "x": "الجواب: يرى أن الأنبياء بريئون من سفك الدماء، وأن الذين أراقوها خالفوا تعاليم المسيح القاضية بالمحبة وحمل السلام والسيف بالقلب لا بالسيف، ويعتذر عن أخطاء المنتسبين إلى الإسلام، والقرآن يبين أن الله لا يحب المعتدين وأنه لا يكلف نفسًا إلا وسعها، والكتاب يبين أن ثمر البر للذين يفعلون السلام."
+          "x": "الجواب: نرد بأن تنديد المجمع الفاتيكاني الثاني واعتذار يوحنا بولس الثاني سنة 2000م اعتراف متأخر بخطأ الماضي، وهو محمود لكنه لا يمحو سفك الدماء، والقرآن يقرر أن التوبة لله وحده، فالاعتذار بداية لا تبرئة كاملة."
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «رُدَّ سَيْفَكَ إِلَى مَكَانِهِ. لِأَنَّ كُلَّ ٱلَّذِينَ يَأْخُذُونَ ٱلسَّيْفَ بِٱلسَّيْفِ يَهْلِكُونَ!» (متى 26:52)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ بُطْرُسُ وَٱلرُّسُلُ وَقَالُوا: «يَنْبَغِي أَنْ يُطَاعَ ٱللهُ أَكْثَرَ مِنَ ٱلنَّاسِ.» (أعمال الرسل 5:29)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الكاثوليكي: الجهاد الإسلامي أصل فالحملات رد عليه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الجهاد في القرآن دفاع ضد العدوان لا فرض دين، والحملات أطلقها بابوات روما سنة 1095م بدعوى دينية ومطامع سياسية، والكتاب ينهى عن السيف في نشر الدين، فالتسلسل التاريخي والنصي ينقض الادعاء."
         },
         {
           "t": "q",
@@ -195,31 +118,78 @@
         },
         {
           "t": "q",
-          "x": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًۭا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
-          "ref": "البقرة: 286"
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَجَابَ يَسُوعُ: «مَمْلَكَتِي لَيْسَتْ مِنْ هَذَا ٱلْعَالَمِ. لَوْ كَانَتْ مَمْلَكَتِي مِنْ هَذَا ٱلْعَالَمِ، لَكَانَ خُدَّامِي يُجَاهِدُونَ لِكَيْ لَا أُسَلَّمَ إِلَى ٱلْيَهُودِ. وَلَكِنِ ٱلْآنَ لَيْسَتْ مَمْلَكَتِي مِنْ هُنَا».» (يوحنا 18:36)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «رُدَّ سَيْفَكَ إِلَى مَكَانِهِ. لِأَنَّ كُلَّ ٱلَّذِينَ يَأْخُذُونَ ٱلسَّيْفَ بِٱلسَّيْفِ يَهْلِكُونَ!» (متى 26:52)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الكاثوليكي: لماذا تذكرون الحملات دائمًا في مناظراتكم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن ذكرها لأن بابوات روما برروها دينيًا بسلطة كنسية، والمناظرة عن مسؤولية المؤسسة لا عن الشعب المسيحي، والقرآن يقرر أن كل نفس تحاسب بعملها، فالنقد للمؤسسة البابوية لا لعامة المسيحيين بالعداوة."
         },
         {
           "t": "q",
-          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تُحِلُّوا۟ شَعَٰٓئِرَ ٱللَّهِ وَلَا ٱلشَّهْرَ ٱلْحَرَامَ وَلَا ٱلْهَدْىَ وَلَا ٱلْقَلَٰٓئِدَ وَلَآ ءَآمِّينَ ٱلْبَيْتَ ٱلْحَرَامَ يَبْتَغُونَ فَضْلًۭا مِّن رَّبِّهِمْ وَرِضْوَٰنًۭا ۚ وَإِذَا حَلَلْتُمْ فَٱصْطَادُوا۟ ۚ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ أَن صَدُّوكُمْ عَنِ ٱلْمَسْجِدِ ٱلْحَرَامِ أَن تَعْتَدُوا۟ ۘ وَتَعَاوَنُوا۟ عَلَى ٱلْبِرِّ وَٱلتَّقْوَىٰ ۖ وَلَا تَعَاوَنُوا۟ عَلَى ٱلْإِثْمِ وَٱلْعُدْوَٰنِ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۖ إِنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
-          "ref": "المائـدة: 2"
+          "x": "أَلَّا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ",
+          "ref": "النجم: 38"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَسْتَوِى ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُ ۚ ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ فَإِذَا ٱلَّذِى بَيْنَكَ وَبَيْنَهُۥ عَدَٰوَةٌۭ كَأَنَّهُۥ وَلِىٌّ حَمِيمٌۭ",
+          "ref": "فصلت: 34"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «مِنْ أَيْنَ ٱلْحُرُوبُ وَٱلْخُصُومَاتُ بَيْنَكُمْ؟ أَلَيْسَتْ مِنْ هُنَا: مِنْ لَذَّاتِكُمُ ٱلْمُحَارِبَةِ فِي أَعْضَائِكُمْ؟» (يعقوب 4:1)."
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «تَشْتَهُونَ وَلَسْتُمْ تَمْتَلِكُونَ. تَقْتُلُونَ وَتَحْسِدُونَ وَلَسْتُمْ تَقْدِرُونَ أَنْ تَنَالُوا. تُخَاصِمُونَ وَتُحَارِبُونَ وَلَسْتُمْ تَمْتَلِكُونَ، لِأَنَّكُمْ لَا تَطْلُبُونَ.» (يعقوب 4:2)."
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الكاثوليكي: أليس الماضي مشترك الآلام فنتسامح؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن التسامح بالعفو والعدل والحوار مأمور به في القرآن والكتاب، لكنه لا يعني محو الحقائق التاريخية ولا تبرئة المعتدين، فالمصالحة بالاعتراف والعدل لا بالنسيان القسري."
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَسْتَوِى ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُ ۚ ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ فَإِذَا ٱلَّذِى بَيْنَكَ وَبَيْنَهُۥ عَدَٰوَةٌۭ كَأَنَّهُۥ وَلِىٌّ حَمِيمٌۭ",
+          "ref": "فصلت: 34"
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
         }
       ],
       "es": [
         {
           "t": "h2",
-          "x": "Pregunta 1: ¿Qué fueron las cruzadas y cuáles fueron sus fines?"
+          "x": "Pregunta 1: Dice el católico: ¿las cruzadas son defensa legítima del Santo Sepulcro?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Fueron campañas militares lanzadas por los papas de Roma entre los siglos once y trece para recuperar Jerusalén y Oriente, con el pretexto de liberar el Santo Sepulcro, mezcladas con motivos de conquista, botín y poder: derramaron sangre y devastaron ciudades; el Corán muestra que la agresión está prohibida y que Dios no ama a los agresores, y la Biblia prohíbe derramar sangre inocente."
+          "x": "Respuesta: Respondemos que el Corán prohibió la agresión y dijo que Dios no ama a los agresores, y los musulmanes permitieron a los cristianos visitar sus iglesias siglos antes de las cruzadas; la Biblia prohíbe derramar sangre inocente, así que el pretexto del Sepulcro es velo de guerras políticas, botines y colonialismo."
         },
         {
           "t": "q",
@@ -232,11 +202,6 @@
           "ref": "Corán 5:32"
         },
         {
-          "t": "q",
-          "x": "así pues, no sembréis la corrupción en la tierra después de haber sido puesta en orden. E invocadle con temor y anhelo: ¡ciertamente, la gracia de Dios está siempre cerca de quienes hacen el bien!",
-          "ref": "Corán 7:56"
-        },
-        {
           "t": "p",
           "x": "De la Biblia: «Entonces Jesús le dice: Vuelve tu espada á su lugar; porque todos los que tomaren espada, á espada perecerán.» (Mateo 26:52)."
         },
@@ -246,109 +211,11 @@
         },
         {
           "t": "h2",
-          "x": "Pregunta 2: ¿Cómo respondieron los musulmanes a las cruzadas?"
+          "x": "Pregunta 2: Dice el católico: ¿Saladino degolló prisioneros y las cruzadas son justa respuesta?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Los musulmanes defendieron su tierra y su gente, unieron filas bajo Imad al-Din, Nur al-Din y Saladino, que trató con misericordia a prisioneros y civiles, y no impusieron el Islam a nadie; el Corán permite combatir para rechazar la agresión y manda justicia y benevolencia cuando se puede, y la Biblia manda amar a los enemigos y hacerles bien."
-        },
-        {
-          "t": "q",
-          "x": "LES ESTÁ PERMITIDO [combatir] a aquellos que son víctimas de una agresión injusta --y, ciertamente, Dios tiene en verdad poder para auxiliarles-- :",
-          "ref": "Corán 22:39"
-        },
-        {
-          "t": "q",
-          "x": "Y COMBATID por la causa de Dios a aquellos que os combatan, pero no cometáis agresión --pues, ciertamente, Dios no ama a los agresores.",
-          "ref": "Corán 2:190"
-        },
-        {
-          "t": "q",
-          "x": "Pero [como] el bien y el mal no pueden equipararse, repele [el mal] con algo que sea mejor --¡y, he ahí, que aquel entre el cual y tú existía enemistad [se volverá entonces] como si [siempre] hubiera estado cercano [a ti], un verdadero amigo!",
-          "ref": "Corán 41:34"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Entonces Jesús le dice: Vuelve tu espada á su lugar; porque todos los que tomaren espada, á espada perecerán.» (Mateo 26:52)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 3: ¿Cuál es la postura actual de la Iglesia católica ante las cruzadas?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: El Concilio Vaticano II condenó las guerras que imponen la religión por la fuerza, y Juan Pablo II pidió perdón el año 2000 por las faltas de los hijos de la Iglesia, entre ellas las cruzadas; el arrepentimiento es deber en el Islam y el cristianismo, el Corán dice que no hay coacción en la religión, y la Biblia que Dios no quiere la muerte del pecador sino su conversión."
-        },
-        {
-          "t": "q",
-          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
-          "ref": "Corán 2:256"
-        },
-        {
-          "t": "q",
-          "x": "Y [así es:] si tu Sustentador hubiera querido, ciertamente todos los habitantes de la tierra, absolutamente todos, habrían creído: ¿piensas, acaso, que podrías tú obligar a la gente a creer,",
-          "ref": "Corán 10:99"
-        },
-        {
-          "t": "q",
-          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
-          "ref": "Corán 39:53"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Entonces Jesús le dice: Vuelve tu espada á su lugar; porque todos los que tomaren espada, á espada perecerán.» (Mateo 26:52)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Y respondiendo Pedro y los apóstoles, dijeron: Es menester obedecer á Dios antes que á los hombres.» (Hechos 5:29)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 4: ¿Está permitido en el Islam combatir para imponer la religión?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: No: la fe no es válida por la fuerza, la aleya dice que no hay coacción en la religión, y la lucha en el Islam es para rechazar la agresión y proteger la vida, las mezquitas y las iglesias, no para forzar a la gente al Islam; el Corán prohíbe insultar los ídolos ajenos, y la Biblia muestra que Cristo prohibió usar la espada para imponer su mensaje."
-        },
-        {
-          "t": "q",
-          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
-          "ref": "Corán 2:256"
-        },
-        {
-          "t": "q",
-          "x": "aquellos que han sido expulsados de sus hogares, contra todo derecho, sólo por haber dicho: \"¡Nuestro Sustentador es Dios!\"Pues, si Dios no hubiera permitido que la gente se defendiera a sí misma unos contra otros, [todos] los monasterios, iglesias, sinagogas y mezquitas --en [todos] los cuales se menciona el nombre de Dios en abundancia-- habrían sido [ya] destruidos.Y Dios, sin duda, ha de auxiliar a quien auxilia a Su causa: pues, ciertamente, Dios es en verdad fuerte, todopoderoso,",
-          "ref": "Corán 22:40"
-        },
-        {
-          "t": "q",
-          "x": "Pero no insultéis a aquellos [seres] a los que invocan en lugar de Dios, no sea que por despecho insulten ellos a Dios, sin tener conocimiento: pues hemos hecho aparecer gratas a cada comunidad sus propias obras. En su momento, [sin embargo,] habrán de regresar a su Sustentador: y entonces Él les hará entender [realmente] todo lo que hacían.",
-          "ref": "Corán 6:108"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Respondió Jesús: Mi reino no es de este mundo: si de este mundo fuera mi reino, mis servidores pelearían para que yo no fuera entregado á los Judíos: ahora, pues, mi reino no es de aquí.» (Juan 18:36)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Entonces Jesús le dice: Vuelve tu espada á su lugar; porque todos los que tomaren espada, á espada perecerán.» (Mateo 26:52)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 5: ¿Cómo sanamos hoy las secuelas de las cruzadas en la relación actual?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: Recordando que cada alma responde por su obra y nadie carga culpa ajena, llamando al perdón y la clemencia, dialogando de la mejor manera, mostrando la verdad del Islam y cortando el uso político de la historia; el Corán manda justicia y bondad con quien no nos combate, y la Biblia llama al amor, la paz y dejar el odio."
-        },
-        {
-          "t": "q",
-          "x": "que nadie habrá de cargar con la carga de otro;",
-          "ref": "Corán 53:38"
+          "x": "Respuesta: Respondemos que la historia documenta la misericordia de Saladino con prisioneros y civiles de Jerusalén tras recuperarla, y el Islam no impuso a nadie; el Corán manda justicia y benevolencia cuando se puede, y la Biblia dice amad a vuestros enemigos, así que la generalización propagandística no cambia los hechos documentados de misericordia."
         },
         {
           "t": "q",
@@ -370,11 +237,37 @@
         },
         {
           "t": "h2",
-          "x": "Pregunta 6: ¿Cómo ve el musulmán las guerras religiosas en la historia cristiana?"
+          "x": "Pregunta 3: Dice el católico: ¿la Iglesia hoy las condena y el pasado no la obliga?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Cree que los profetas son inocentes de derramar sangre y que quienes la derramaron contradijeron las enseñanzas de Cristo de amor y paz, y se disculpa por las faltas de los que se atribuyen el Islam; el Corán dice que Dios no ama a los agresores y no carga a un alma sino con su capacidad, y la Biblia que el fruto de la justicia es para los pacíficos."
+          "x": "Respuesta: Respondemos que la condena del Concilio Vaticano II y la disculpa de Juan Pablo II en 2000 son reconocimiento tardío del error pasado, y es alabado pero no borra el derramamiento de sangre; el Corán afirma que el arrepentimiento es solo para Dios, así que disculparse es comienzo y no absolución completa."
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vuelve tu espada á su lugar; porque todos los que tomaren espada, á espada perecerán.» (Mateo 26:52)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo Pedro y los apóstoles, dijeron: Es menester obedecer á Dios antes que á los hombres.» (Hechos 5:29)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el católico: ¿la yihad islámica es origen y las cruzadas respuesta?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la yihad en el Corán es defensa contra agresión y no imposición de religión, y las cruzadas las lanzaron papas de Roma en 1095 con pretexto religioso y ambiciones políticas; la Biblia prohíbe la espada para difundir la religión, así que la secuencia histórica y textual refuta la pretensión."
         },
         {
           "t": "q",
@@ -383,21 +276,68 @@
         },
         {
           "t": "q",
-          "x": "\"Dios no impone a nadie sino en la medida de su capacidad: a su favor tendrá el bien que haga, y en su contra el mal que haga.\"¡Oh Sustentador nuestro! ¡No nos culpes si olvidamos o erramos, sin querer!\"¡Oh Sustentador nuestro! ¡No nos impongas una carga como la que impusiste sobre los que nos precedieron! ¡Oh Sustentador nuestro! ¡No nos hagas llevar una carga que no podamos soportar!\"¡Y borra nuestras faltas, perdónanos y concédenos Tu misericordia! ¡Tú eres nuestro Supremo Señor: auxílianos, pues, contra las gentes que rechazan la verdad!\"",
-          "ref": "Corán 2:286"
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Respondió Jesús: Mi reino no es de este mundo: si de este mundo fuera mi reino, mis servidores pelearían para que yo no fuera entregado á los Judíos: ahora, pues, mi reino no es de aquí.» (Juan 18:36)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vuelve tu espada á su lugar; porque todos los que tomaren espada, á espada perecerán.» (Mateo 26:52)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el católico: ¿por qué recordáis siempre las cruzadas en vuestros debates?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que recordarlas es porque los papas de Roma las justificaron religiosamente con autoridad eclesiástica, y debatir es sobre la responsabilidad de la institución y no sobre el pueblo cristiano, y el Corán afirma que cada alma responde por su obra, así que la crítica es a la institución papal y no a los cristianos comunes con enemistad."
         },
         {
           "t": "q",
-          "x": "¡Oh vosotros que habéis llegado a creer! No profanéis los símbolos que Dios ha establecido, ni el mes sagrado [de la Peregrinación], ni las ofrendas engalanadas, ni a quienes acuden al Templo Inviolable buscando el favor de su Sustentador y Su complacencia; y [sólo] una vez finalizada vuestra peregrinación podréis cazar.Y no dejéis que vuestro odio hacia aquellos que os impiden el acceso a la Casa Inviolable de Adoración os lleve a transgredir: sino al contrario, colaborad en fomentar la virtud y la consciencia de Dios, y no colaboréis en fomentar la maldad y la enemistad; y manteneos conscientes de Dios: ¡pues, ciertamente, Dios es severo castigando!",
-          "ref": "Corán 5:2"
+          "x": "que nadie habrá de cargar con la carga de otro;",
+          "ref": "Corán 53:38"
+        },
+        {
+          "t": "q",
+          "x": "Pero [como] el bien y el mal no pueden equipararse, repele [el mal] con algo que sea mejor --¡y, he ahí, que aquel entre el cual y tú existía enemistad [se volverá entonces] como si [siempre] hubiera estado cercano [a ti], un verdadero amigo!",
+          "ref": "Corán 41:34"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «¿DE dónde vienen las guerras y los pleitos entre vosotros? ¿No son de vuestras concupiscencias, las cuales combaten en vuestros miembros?» (Santiago 4:1)."
+          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Codiciáis, y no tenéis; matáis y ardéis de envidia, y no podéis alcanzar; combatís y guerreáis, y no tenéis lo que deseáis, porque no pedís.» (Santiago 4:2)."
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el católico: ¿no es el pasado dolores comunes para que nos perdonemos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que tolerar con perdón, justicia y diálogo está mandado en Corán y Biblia, pero no significa borrar los hechos históricos ni absolver a los agresores, así que reconciliar es con reconocimiento y justicia y no con olvido forzado."
+        },
+        {
+          "t": "q",
+          "x": "Pero [como] el bien y el mal no pueden equipararse, repele [el mal] con algo que sea mejor --¡y, he ahí, que aquel entre el cual y tú existía enemistad [se volverá entonces] como si [siempre] hubiera estado cercano [a ti], un verdadero amigo!",
+          "ref": "Corán 41:34"
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
         }
       ]
     },
@@ -405,13 +345,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "الحملات الصليبية حروب أطلقها بابوات روما بدعوى تحرير القبر المقدس مع دوافع أخرى، فدافع المسلمون عن ديارهم بقيادة صلاح الدين الذي عامل الناس برحمة. وقد ندد الفاتيكان الثاني بالحروب الدينية واعتذر يوحنا بولس الثاني. والإسلام يرفض فرض الدين بالقوة، ونداوي الماضي بالعفو والعدل والحوار."
+          "x": "الردود تثبت أن الحملات حروب بابوية بذريعة القبر ودوافع سياسية، وأن القرآن والكتاب يحرمان العدوان وسفك الدم البريء ويأمران بالعدل والعفو، وأن اعتذار الكنيسة متأخر محمود لا يمح التاريخ، وأن النقد للمؤسسة لا للشعب."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "Las cruzadas fueron guerras lanzadas por los papas de Roma con el pretexto de liberar el Santo Sepulcro y otros motivos; los musulmanes defendieron su tierra bajo Saladino, que trató a la gente con misericordia. El Vaticano II condenó las guerras religiosas y Juan Pablo II pidió perdón. El Islam rechaza imponer la fe por la fuerza y curamos el pasado con perdón, justicia y diálogo."
+          "x": "Las respuestas prueban que las cruzadas fueron guerras papales con pretexto del Sepulcro y motivos políticos, que Corán y Biblia prohíben agresión y derramar sangre inocente y mandan justicia y perdón, que la disculpa de la Iglesia es tardía alabada y no borra la historia, y que la crítica es a la institución y no al pueblo."
         }
       ]
     }

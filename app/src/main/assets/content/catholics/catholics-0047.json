@@ -13,13 +13,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "عُنيت الكنيسة الكاثوليكية بالفن كثيرًا، فشيدت الكاتدرائيات وزينتها بالفسيفساء والجداريات والنحت والزجاج المعشق، وتطورت عندها مدرسة الأيقونات في الشرق والغرب. ويتأرجح موقفها بين إجلال الصور والتماثيل وبين رفضها عند الإصلاح. والإسلام يحرم التصوير والتماثيل ذريعةً للشرك، ويبيح الجمال والزخرفة والعمارة."
+          "x": "هنا نواجه اعتراض الفن الكنسي المشهور: أن الرسوم والتماثيل تعليم مرئي للأميين وعبادة جمالية، ونرد بأن الكتاب والقرآن ينهيان عن صنع التماثيل والصور للعبادة، وأن الفن المشروع بلا سجود لصنعة بشرية."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "La Iglesia católica cultivó mucho el arte: construyó catedrales y las adornó con mosaicos, murales, escultura y vidrieras, y desarrolló la escuela de iconos en Oriente y Occidente. Su postura oscila entre venerar imágenes y estatuas y rechazarlas en la Reforma. El Islam prohíbe imágenes y estatuas por ser pretexto de idolatría, y permite la belleza, el ornamento y la arquitectura."
+          "x": "Aquí enfrentamos la objeción conocida del arte eclesiástico: que dibujos y estatuas son enseñanza visual para analfabetos y adoración estética, y respondemos que Corán y Biblia prohíben hacer estatuas e imágenes para adorar, y que el arte lícito es sin postrarse ante manufactura humana."
         }
       ]
     },
@@ -27,63 +27,21 @@
       "ar": [
         {
           "t": "h2",
-          "x": "س 1: ما علاقة الكنيسة الكاثوليكية بالفن؟"
+          "x": "س 1: يقول الكاثوليكي: الفن الكنسي يعلم الأميين الإيمان بالصور؟"
         },
         {
           "t": "p",
-          "x": "الجواب: عُنيت الكنيسة بالفن في الكاتدرائيات والمذابح والفسيفساء والنحت والأيقونات، واستخدمت المواهب الفنية في تزيين بيوت العبادة، وتبارى الباباوات والأساقفة والمدن في بناء الكاتدرائيات، والمسلم يرى أن الله هو المصور الخالق وأن الإنسان يستعير من خلقه."
+          "x": "الجواب: نرد بأن التعليم في القرآن بالقراءة والبيان والوعظ لا بالتماثيل، وقد ملأت الصور الكنائس بالسجود والخرافات بدل التعليم، والكتاب ينهى عن صنع التماثيل المنحوتة قطعًا، فالتعليم المشروع بالكلمة لا بالصورة المنحوتة."
         },
         {
           "t": "q",
-          "x": "هُوَ ٱللَّهُ ٱلْخَٰلِقُ ٱلْبَارِئُ ٱلْمُصَوِّرُ ۖ لَهُ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ ۚ يُسَبِّحُ لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
-          "ref": "الحشر: 24"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: ««اُنْظُرْ. قَدْ دَعَوْتُ بَصَلْئِيلَ بْنَ أُورِي بْنَ حُورَ مِنْ سِبْطِ يَهُوذَا بِٱسْمِهِ،» (خروج 31:2)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «وَمَلَأْتُهُ مِنْ رُوحِ ٱللهِ بِٱلْحِكْمَةِ وَٱلْفَهْمِ وَٱلْمَعْرِفَةِ وَكُلِّ صَنْعَةٍ،» (خروج 31:3)."
-        },
-        {
-          "t": "h2",
-          "x": "س 2: ما أهم فنون الكنيسة الكاثوليكية؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: العمارة الكنسية كالكاتدرائيات، والفسيفساء، والجداريات والتصوير، والنحت على الخشب والحجر، والزجاج المعشق، والموسيقى، والخط في المخطوطات، وقد بلغ فن الكاتدرائية في القرون الوسطى ذروته ثم امتد إلى عصر النهضة والباروك."
+          "x": "ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ",
+          "ref": "العلق: 4"
         },
         {
           "t": "q",
-          "x": "يَعْمَلُونَ لَهُۥ مَا يَشَآءُ مِن مَّحَٰرِيبَ وَتَمَٰثِيلَ وَجِفَانٍۢ كَٱلْجَوَابِ وَقُدُورٍۢ رَّاسِيَٰتٍ ۚ ٱعْمَلُوٓا۟ ءَالَ دَاوُۥدَ شُكْرًۭا ۚ وَقَلِيلٌۭ مِّنْ عِبَادِىَ ٱلشَّكُورُ",
-          "ref": "سبإ: 13"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «وَلِٱخْتِرَاعِ مُخْتَرَعَاتٍ، لِيَعْمَلَ فِي ٱلذَّهَبِ وَٱلْفِضَّةِ وَٱلنُّحَاسِ،» (خروج 35:32)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «وَنَقْشِ حِجَارَةٍ لِلتَّرْصِيعِ، وَنِجَارَةِ ٱلْخَشَبِ، لِيَعْمَلَ فِي كُلِّ صَنْعَةٍ مِنَ ٱلْمُخْتَرَعَاتِ.» (خروج 35:33)."
-        },
-        {
-          "t": "h2",
-          "x": "س 3: لماذا انتشر فن الأيقونات في الكنائس؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: الأيقونات صور مصورة للمسيح ومريم والقديسين، انتشرت في الكنائس الشرقية والغربية وتُعلق في البيوت، ويقولون إنها كتب المصورين، وقد أقر تكريمها مجمع نيقية الثاني سنة 787م، وخالفهم الإصلاحيون فرفضوها."
-        },
-        {
-          "t": "q",
-          "x": "وَٱتَّخَذَ قَوْمُ مُوسَىٰ مِنۢ بَعْدِهِۦ مِنْ حُلِيِّهِمْ عِجْلًۭا جَسَدًۭا لَّهُۥ خُوَارٌ ۚ أَلَمْ يَرَوْا۟ أَنَّهُۥ لَا يُكَلِّمُهُمْ وَلَا يَهْدِيهِمْ سَبِيلًا ۘ ٱتَّخَذُوهُ وَكَانُوا۟ ظَٰلِمِينَ",
-          "ref": "الأعراف: 148"
-        },
-        {
-          "t": "q",
-          "x": "إِذْ قَالَ لِأَبِيهِ وَقَوْمِهِۦ مَا هَٰذِهِ ٱلتَّمَاثِيلُ ٱلَّتِىٓ أَنتُمْ لَهَا عَٰكِفُونَ",
-          "ref": "الأنبياء: 52"
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
         },
         {
           "t": "p",
@@ -91,20 +49,46 @@
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «اَلصَّنَمُ يَسْبِكُهُ ٱلصَّانِعُ، وَٱلصَّائِغُ يُغَشِّيهِ بِذَهَبٍ وَيَصُوغُ سَلَاسِلَ فِضَّةٍ.» (إشعياء 40:19)."
+          "x": "ومن الكتاب المقدس: «لَا تَزِيدُوا عَلَى ٱلْكَلَامِ ٱلَّذِي أَنَا أُوصِيكُمْ بِهِ وَلَا تُنَقِّصُوا مِنْهُ، لِكَيْ تَحْفَظُوا وَصَايَا ٱلرَّبِّ إِلَهِكُمُ ٱلَّتِي أَنَا أُوصِيكُمْ بِهَا.» (تثنية 4:2)."
         },
         {
           "t": "h2",
-          "x": "س 4: ما موقف الإسلام من التصوير والتماثيل؟"
+          "x": "س 2: يقول الكاثوليكي: الجمال في الكاتدرائيات يقربنا من الله أكثر؟"
         },
         {
           "t": "p",
-          "x": "الجواب: يحرم الإسلام تصوير ذوات الأرواح من إنسان وحيوان، ويحرم التماثيل لأنها ذريعة إلى الشرك، وقد كسر إبراهيم الأصنام وأنكرها القرآن، والنبيون نهوا أقوامهم عن عبادة التماثيل، أما صور الأشجار والجماد للزينة فلا تحرم إذا لم تكن ذريعة."
+          "x": "الجواب: نرد بأن القرب من الله في القرآن بالتقوى والدعاء لا بالذهب والزخارف، والكتاب يقول إن الله لا يسكن في هياكل مصنوعة بيد البشر، فجمال البناء لا يقرب قلبًا غافلًا عن الله، والعبادة للإله وحده بلا زخرف تماثيل."
         },
         {
           "t": "q",
-          "x": "وَٱتَّخَذَ قَوْمُ مُوسَىٰ مِنۢ بَعْدِهِۦ مِنْ حُلِيِّهِمْ عِجْلًۭا جَسَدًۭا لَّهُۥ خُوَارٌ ۚ أَلَمْ يَرَوْا۟ أَنَّهُۥ لَا يُكَلِّمُهُمْ وَلَا يَهْدِيهِمْ سَبِيلًا ۘ ٱتَّخَذُوهُ وَكَانُوا۟ ظَٰلِمِينَ",
-          "ref": "الأعراف: 148"
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
+        },
+        {
+          "t": "q",
+          "x": "۞ ٱللَّهُ نُورُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ مَثَلُ نُورِهِۦ كَمِشْكَوٰةٍۢ فِيهَا مِصْبَاحٌ ۖ ٱلْمِصْبَاحُ فِى زُجَاجَةٍ ۖ ٱلزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌۭ دُرِّىٌّۭ يُوقَدُ مِن شَجَرَةٍۢ مُّبَٰرَكَةٍۢ زَيْتُونَةٍۢ لَّا شَرْقِيَّةٍۢ وَلَا غَرْبِيَّةٍۢ يَكَادُ زَيْتُهَا يُضِىٓءُ وَلَوْ لَمْ تَمْسَسْهُ نَارٌۭ ۚ نُّورٌ عَلَىٰ نُورٍۢ ۗ يَهْدِى ٱللَّهُ لِنُورِهِۦ مَن يَشَآءُ ۚ وَيَضْرِبُ ٱللَّهُ ٱلْأَمْثَٰلَ لِلنَّاسِ ۗ وَٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمٌۭ",
+          "ref": "النور: 35"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَكِنَّ ٱلْعَلِيَّ لَا يَسْكُنُ فِي هَيَاكِلَ مَصْنُوعَاتِ ٱلْأَيَادِي، كَمَا يَقُولُ ٱلنَّبِيُّ:» (أعمال الرسل 7:48)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «حِينَئِذٍ قَالَ لَهُ يَسُوعُ: «ٱذْهَبْ ياشَيْطَانُ! لِأَنَّهُ مَكْتُوبٌ: لِلرَّبِّ إِلَهِكَ تَسْجُدُ وَإِيَّاهُ وَحْدَهُ تَعْبُدُ».» (متى 4:10)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الكاثوليكي: الكتاب أمر بصنع زخارف التابوت والمذبح؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن زخارف التابوت كانت في قدس الأقداس لا تعرض للسجود ولا للتقبيل، والقرآن يحرم عكوف الناس على التماثيل، والكتاب نفسه ينهى عن السجود للمنحوتات، فالقياس على التابوت لا يبيح تماثيل الكنائس المعروضة للعبادة."
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَ لِأَبِيهِ وَقَوْمِهِۦ مَا هَٰذِهِ ٱلتَّمَاثِيلُ ٱلَّتِىٓ أَنتُمْ لَهَا عَٰكِفُونَ",
+          "ref": "الأنبياء: 52"
         },
         {
           "t": "q",
@@ -117,121 +101,105 @@
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «اَلصَّنَمُ يَسْبِكُهُ ٱلصَّانِعُ، وَٱلصَّائِغُ يُغَشِّيهِ بِذَهَبٍ وَيَصُوغُ سَلَاسِلَ فِضَّةٍ.» (إشعياء 40:19)."
+          "x": "ومن الكتاب المقدس: «لَا تَسْجُدْ لَهُنَّ وَلَا تَعْبُدْهُنَّ، لِأَنِّي أَنَا ٱلرَّبَّ إِلَهَكَ إِلَهٌ غَيُورٌ، أَفْتَقِدُ ذُنُوبَ ٱلْآبَاءِ فِي ٱلْأَبْنَاءِ فِي ٱلْجِيلِ ٱلثَّالِثِ وَٱلرَّابِعِ مِنْ مُبْغِضِيَّ،» (خروج 20:5)."
         },
         {
           "t": "h2",
-          "x": "س 5: هل أباح الإسلام الزخرفة والجمال؟"
+          "x": "س 4: يقول الكاثوليكي: الفن المسيحي يحفظ تراث الرسل والقديسين؟"
         },
         {
           "t": "p",
-          "x": "الجواب: أباح الإسلام التجمل والزخرفة والبناء الحسن ما لم يكن فيه تشبه محرم ولا غلو، وذكر أن الله جميل يحب الجمال، وأمر بالنظر في السماوات والأرض، وقد أبدع المسلمون في العمارة والزخرفة والخط والنجارة من غير صور محرمة."
+          "x": "الجواب: نرد بأن حفظ التراث يكون بنصوص الوحي لا بتماثيل بشرية متنازع عليها، والقرآن يجعل كتاب الله حافظًا ومهيمنًا، والكتاب يذم من أضاف إلى كلام الرب، فالتماثيل المنسوبة للقديسين ليست حفظًا للوحي بل إضافة بشرية."
         },
         {
           "t": "q",
-          "x": "قُلْ مَنْ حَرَّمَ زِينَةَ ٱللَّهِ ٱلَّتِىٓ أَخْرَجَ لِعِبَادِهِۦ وَٱلطَّيِّبَٰتِ مِنَ ٱلرِّزْقِ ۚ قُلْ هِىَ لِلَّذِينَ ءَامَنُوا۟ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا خَالِصَةًۭ يَوْمَ ٱلْقِيَٰمَةِ ۗ كَذَٰلِكَ نُفَصِّلُ ٱلْءَايَٰتِ لِقَوْمٍۢ يَعْلَمُونَ",
-          "ref": "الأعراف: 32"
+          "x": "إِنَّا نَحْنُ نَزَّلْنَا ٱلذِّكْرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ",
+          "ref": "الحجر: 9"
         },
         {
           "t": "q",
-          "x": "هُوَ ٱللَّهُ ٱلْخَٰلِقُ ٱلْبَارِئُ ٱلْمُصَوِّرُ ۖ لَهُ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ ۚ يُسَبِّحُ لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
-          "ref": "الحشر: 24"
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «وَلِٱخْتِرَاعِ مُخْتَرَعَاتٍ، لِيَعْمَلَ فِي ٱلذَّهَبِ وَٱلْفِضَّةِ وَٱلنُّحَاسِ،» (خروج 35:32)."
+          "x": "ومن الكتاب المقدس: «لَا تَزِيدُوا عَلَى ٱلْكَلَامِ ٱلَّذِي أَنَا أُوصِيكُمْ بِهِ وَلَا تُنَقِّصُوا مِنْهُ، لِكَيْ تَحْفَظُوا وَصَايَا ٱلرَّبِّ إِلَهِكُمُ ٱلَّتِي أَنَا أُوصِيكُمْ بِهَا.» (تثنية 4:2)."
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «لِأَنَّ أُمُورَهُ غَيْرَ ٱلْمَنْظُورَةِ تُرىَ مُنْذُ خَلْقِ ٱلْعَالَمِ مُدْرَكَةً بِٱلْمَصْنُوعَاتِ، قُدْرَتَهُ ٱلسَّرْمَدِيَّةَ وَلَاهُوتَهُ، حَتَّى إِنَّهُمْ بِلَا عُذْرٍ.» (رومية 1:20)."
+          "x": "ومن الكتاب المقدس: «لِأَنِّي أَشْهَدُ لِكُلِّ مَنْ يَسْمَعُ أَقْوَالَ نُبُوَّةِ هَذَا ٱلْكِتَابِ: إِنْ كَانَ أَحَدٌ يَزِيدُ عَلَى هَذَا، يَزِيدُ ٱللهُ عَلَيْهِ ٱلضَّرَبَاتِ ٱلْمَكْتُوبَةَ فِي هَذَا ٱلْكِتَابِ.» (الرؤيا 22:18)."
         },
         {
           "t": "h2",
-          "x": "س 6: كيف يتعامل المسلم مع الفنون الدينية لغير المسلمين؟"
+          "x": "س 5: يقول الكاثوليكي: لماذا تحرمون الفن ونحن نراه عبادة جميلة؟"
         },
         {
           "t": "p",
-          "x": "الجواب: يعامل المسلم الناس بالعدل والرحمة، فلا يعتدي على كنائسهم ولا على آثارهم وفنونهم، لأن الله لم يأذن بذلك، ويدعو إلى دينه بالحكمة والموعظة الحسنة، ولا يقر باطلهم ولا يجامل فيه، ويتمسك بتوحيده."
+          "x": "الجواب: نرد بأن الإسلام يحرم فقط صنع الصور والتماثيل للعبادة والسجود لها، ويبيح الزخرفة والخط والعمارة بلا عبادة أصنام، والقرآن يقرر أن السجود لله وحده، والكتاب ينهى عن جعل المنحوتات وسيلة عبادة، فالمحرم هو الشرك لا الجمال."
         },
         {
           "t": "q",
-          "x": "وَلَا تَسُبُّوا۟ ٱلَّذِينَ يَدْعُونَ مِن دُونِ ٱللَّهِ فَيَسُبُّوا۟ ٱللَّهَ عَدْوًۢا بِغَيْرِ عِلْمٍۢ ۗ كَذَٰلِكَ زَيَّنَّا لِكُلِّ أُمَّةٍ عَمَلَهُمْ ثُمَّ إِلَىٰ رَبِّهِم مَّرْجِعُهُمْ فَيُنَبِّئُهُم بِمَا كَانُوا۟ يَعْمَلُونَ",
-          "ref": "الأنعام: 108"
+          "x": "أَلَمْ تَرَ أَنَّ ٱللَّهَ يَسْجُدُ لَهُۥ مَن فِى ٱلسَّمَٰوَٰتِ وَمَن فِى ٱلْأَرْضِ وَٱلشَّمْسُ وَٱلْقَمَرُ وَٱلنُّجُومُ وَٱلْجِبَالُ وَٱلشَّجَرُ وَٱلدَّوَآبُّ وَكَثِيرٌۭ مِّنَ ٱلنَّاسِ ۖ وَكَثِيرٌ حَقَّ عَلَيْهِ ٱلْعَذَابُ ۗ وَمَن يُهِنِ ٱللَّهُ فَمَا لَهُۥ مِن مُّكْرِمٍ ۚ إِنَّ ٱللَّهَ يَفْعَلُ مَا يَشَآءُ ۩",
+          "ref": "الحج: 18"
         },
         {
           "t": "q",
-          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
-          "ref": "الممتحنة: 8"
+          "x": "وَمِنْ ءَايَٰتِهِ ٱلَّيْلُ وَٱلنَّهَارُ وَٱلشَّمْسُ وَٱلْقَمَرُ ۚ لَا تَسْجُدُوا۟ لِلشَّمْسِ وَلَا لِلْقَمَرِ وَٱسْجُدُوا۟ لِلَّهِ ٱلَّذِى خَلَقَهُنَّ إِن كُنتُمْ إِيَّاهُ تَعْبُدُونَ",
+          "ref": "فصلت: 37"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «وَٱلثَّانِيَةُ مِثْلُهَا: تُحِبُّ قَرِيبَكَ كَنَفْسِكَ.» (متى 22:39)."
+          "x": "ومن الكتاب المقدس: «لَا تَصْنَعْ لَكَ تِمْثَالًا مَنْحُوتًا، وَلَا صُورَةً مَا مِمَّا فِي ٱلسَّمَاءِ مِنْ فَوْقُ، وَمَا فِي ٱلْأَرْضِ مِنْ تَحْتُ، وَمَا فِي ٱلْمَاءِ مِنْ تَحْتِ ٱلْأَرْضِ.» (خروج 20:4)."
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «فَكُلُّ مَا تُرِيدُونَ أَنْ يَفْعَلَ ٱلنَّاسُ بِكُمُ ٱفْعَلُوا هَكَذَا أَنْتُمْ أَيْضًا بِهِمْ، لِأَنَّ هَذَا هُوَ ٱلنَّامُوسُ وَٱلْأَنْبِيَاءُ.» (متى 7:12)."
+          "x": "ومن الكتاب المقدس: «حِينَئِذٍ قَالَ لَهُ يَسُوعُ: «ٱذْهَبْ ياشَيْطَانُ! لِأَنَّهُ مَكْتُوبٌ: لِلرَّبِّ إِلَهِكَ تَسْجُدُ وَإِيَّاهُ وَحْدَهُ تَعْبُدُ».» (متى 4:10)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الكاثوليكي: تمثال مريم الجميل يلهم قلوبنا للتقوى أكثر؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن إلهام التقوى في القرآن بذكر الله وقراءة القرآن لا بتمثال منحوت، وقد تحولت تماثيل مريم إلى معبودات تقبل ويسجد لها، والكتاب يقول إن مريم أمة الله لا إلهة، فالجمال المنحوت لا يصنع تقوى بل يجر إلى الشرك."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ ۗ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ",
+          "ref": "الرعد: 28"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَ ٱللَّهُ يَٰعِيسَى ٱبْنَ مَرْيَمَ ءَأَنتَ قُلْتَ لِلنَّاسِ ٱتَّخِذُونِى وَأُمِّىَ إِلَٰهَيْنِ مِن دُونِ ٱللَّهِ ۖ قَالَ سُبْحَٰنَكَ مَا يَكُونُ لِىٓ أَنْ أَقُولَ مَا لَيْسَ لِى بِحَقٍّ ۚ إِن كُنتُ قُلْتُهُۥ فَقَدْ عَلِمْتَهُۥ ۚ تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ ۚ إِنَّكَ أَنتَ عَلَّٰمُ ٱلْغُيُوبِ",
+          "ref": "المائـدة: 116"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَتْ مَرْيَمُ: «هُوَذَا أَنَا أَمَةُ ٱلرَّبِّ. لِيَكُنْ لِي كَقَوْلِكَ». فَمَضَى مِنْ عِنْدِهَا ٱلْمَلَاكُ.» (لوقا 1:38)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَسْجُدْ لَهُنَّ وَلَا تَعْبُدْهُنَّ، لِأَنِّي أَنَا ٱلرَّبَّ إِلَهَكَ إِلَهٌ غَيُورٌ، أَفْتَقِدُ ذُنُوبَ ٱلْآبَاءِ فِي ٱلْأَبْنَاءِ فِي ٱلْجِيلِ ٱلثَّالِثِ وَٱلرَّابِعِ مِنْ مُبْغِضِيَّ،» (خروج 20:5)."
         }
       ],
       "es": [
         {
           "t": "h2",
-          "x": "Pregunta 1: ¿Qué relación tiene la Iglesia católica con el arte?"
+          "x": "Pregunta 1: Dice el católico: ¿el arte eclesiástico enseña la fe a los analfabetos con imágenes?"
         },
         {
           "t": "p",
-          "x": "Respuesta: La Iglesia cultivó el arte en catedrales, altares, mosaicos, escultura e iconos, usó las habilidades artísticas para adornar sus templos, y papas, obispos y ciudades compitieron en construir catedrales; el musulmán ve que Dios es el Creador y Formador y que el hombre toma de Su creación."
+          "x": "Respuesta: Respondemos que enseñar en el Corán es con lectura, claridad y exhortación, no con estatuas, y las imágenes llenaron las iglesias de postraciones y supersticiones en vez de enseñanza; la Biblia prohíbe terminantemente hacer estatuas talladas, así que enseñar lícito es con la palabra y no con la imagen tallada."
         },
         {
           "t": "q",
-          "x": "¡Él es Dios, el Creador, el Hacedor que modela todas las formas y apariencias! ¡Suyos [en exclusiva] son los atributos de perfección. Todo cuanto hay en los cielos y en la tierra proclama Su infinita gloria: pues sólo Él es todopoderoso, realmente sabio!",
-          "ref": "Corán 59:24"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Mira, yo he llamado por su nombre á Bezaleel, hijo de Uri, hijo de Hur, de la tribu de Judá;» (Éxodo 31:2)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Y lo he henchido de espíritu de Dios, en sabiduría, y en inteligencia, y en ciencia, y en todo artificio,» (Éxodo 31:3)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 2: ¿Cuáles son las artes principales de la Iglesia católica?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: La arquitectura eclesiástica como las catedrales, el mosaico, los murales y la pintura, la escultura en madera y piedra, las vidrieras, la música y la caligrafía de manuscritos; el arte de las catedrales llegó a su cumbre en la Edad Media y luego pasó al Renacimiento y el Barroco."
+          "x": "Ha enseñado [al hombre] el uso de la pluma --",
+          "ref": "Corán 96:4"
         },
         {
           "t": "q",
-          "x": "Y [SOMETIMOS] el viento a Salomón: su recorrido matinal [cubría la distancia de] un mes de camino, y su recorrido vespertino, un mes de camino.E hicimos que manara para él una fuente de cobre fundido; y [así mismo] entre los seres invisibles algunos habían [sido forzados a] trabajar para él con la venia de su Sustentador --y aquel de ellos que se apartara de Nuestra orden, a ese le haríamos saborear el castigo de un fuego abrasador --:",
-          "ref": "Corán 34:13"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Para proyectar inventos, para trabajar en oro, y en plata, y en metal,» (Éxodo 35:32)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Y en obra de pedrería para engastar, y en obra de madera, para trabajar en toda invención ingeniosa.» (Éxodo 35:33)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 3: ¿Por qué se difundió el arte de los iconos en las iglesias?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: Los iconos son imágenes pintadas de Cristo, María y los santos; se difundieron en las iglesias de Oriente y Occidente y se cuelgan en las casas; dicen que son libros de los iletrados; el segundo concilio de Nicea el año 787 aprobó su veneración, y los reformadores los rechazaron."
-        },
-        {
-          "t": "q",
-          "x": "Y EN SU ausencia, el pueblo de Moisés dio en adorar la efigie [hecha] con sus ornamentos, de un becerro que emitía un mujido. ¿No veían acaso que no podía hablarles ni les guiaba de ningún modo? [Y aún así] dieron en adorarle, porque eran malhechores:",
-          "ref": "Corán 7:148"
-        },
-        {
-          "t": "q",
-          "x": "cuando les dijo a su padre y a su gente: “¿Qué son esas imágenes de las que sois tan intensamente devotos?”",
-          "ref": "Corán 21:52"
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
         },
         {
           "t": "p",
@@ -239,20 +207,46 @@
         },
         {
           "t": "p",
-          "x": "De la Biblia: «El artífice apareja la imagen de talla, el platero le extiende el oro, y le funde cadenas de plata.» (Isaías 40:19)."
+          "x": "De la Biblia: «No añadiréis á la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordeno.» (Deuteronomio 4:2)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 4: ¿Cuál es la postura del Islam ante la pintura y las estatuas?"
+          "x": "Pregunta 2: Dice el católico: ¿la belleza en las catedrales nos acerca más a Dios?"
         },
         {
           "t": "p",
-          "x": "Respuesta: El Islam prohíbe pintar seres con alma, humanos y animales, y prohíbe las estatuas por ser pretexto de idolatría; Abraham rompió los ídolos y el Corán los rechazó, y los profetas prohibieron a sus pueblos adorar estatuas; las imágenes de árboles y cosas inanimadas para adorno no se prohíben si no son pretexto."
+          "x": "Respuesta: Respondemos que la cercanía a Dios en el Corán es por piedad y súplica, no por oro y adornos; la Biblia dice que Dios no habita en templos hechos por manos humanas, así que la belleza del edificio no acerca un corazón distraído de Dios, y la adoración es solo para Él sin adornos de estatuas."
         },
         {
           "t": "q",
-          "x": "Y EN SU ausencia, el pueblo de Moisés dio en adorar la efigie [hecha] con sus ornamentos, de un becerro que emitía un mujido. ¿No veían acaso que no podía hablarles ni les guiaba de ningún modo? [Y aún así] dieron en adorarle, porque eran malhechores:",
-          "ref": "Corán 7:148"
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
+        },
+        {
+          "t": "q",
+          "x": "Dios es la Luz de los cielos y de la tierra. La parábola de Su luz es como un nicho que contiene una lámpara; la lámpara está [encerrada] en cristal, el cristal [brilla] como una estrella radiante: [una lámpara] que se enciende gracias a un árbol bendecido --un olivo que no es del este ni del oeste --cuyo aceite [es tan brillante que] casi alumbra [por sí solo] aunque no haya sido tocado por el fuego: ¡luz sobre luz!Dios guía hacia Su luz a quien quiere [ser guiado]; y [con tal fin] Dios plantea parábolas a los hombres, pues [sólo] Dios tiene pleno conocimiento de todo.",
+          "ref": "Corán 24:35"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si bien el Altísimo no habita en templos hechos de mano; como el profeta dice:» (Hechos 7:48)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vete, Satanás, que escrito está: Al Señor tu Dios adorarás y á él solo servirás.» (Mateo 4:10)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el católico: ¿la Biblia mandó hacer adornos del arca y del altar?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que los adornos del arca estaban en el lugar santísimo, no expuestos para postrarse ni besarlos; el Corán prohíbe que la gente se postre ante estatuas, y la Biblia misma prohíbe postrarse ante tallas, así que la analogía con el arca no permite estatuas de iglesias expuestas a la adoración."
+        },
+        {
+          "t": "q",
+          "x": "cuando les dijo a su padre y a su gente: “¿Qué son esas imágenes de las que sois tan intensamente devotos?”",
+          "ref": "Corán 21:52"
         },
         {
           "t": "q",
@@ -265,59 +259,85 @@
         },
         {
           "t": "p",
-          "x": "De la Biblia: «El artífice apareja la imagen de talla, el platero le extiende el oro, y le funde cadenas de plata.» (Isaías 40:19)."
+          "x": "De la Biblia: «No te inclinarás á ellas, ni las honrarás; porque yo soy Jehová tu Dios, fuerte, celoso, que visito la maldad de los padres sobre los hijos, sobre los terceros y sobre los cuartos, á los que me aborrecen,» (Éxodo 20:5)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 5: ¿Permitió el Islam la decoración y la belleza?"
+          "x": "Pregunta 4: Dice el católico: ¿el arte cristiano guarda la herencia de apóstoles y santos?"
         },
         {
           "t": "p",
-          "x": "Respuesta: El Islam permitió el aseo, el ornamento y la bella construcción mientras no haya imitación prohibida ni exceso; mencionó que Dios es bello y ama la belleza, mandó mirar los cielos y la tierra, y los musulmanes destacaron en arquitectura, ornamento, caligrafía y carpintería sin imágenes prohibidas."
+          "x": "Respuesta: Respondemos que guardar la herencia es por los textos de revelación y no por estatuas humanas disputadas; el Corán hace del libro de Dios guardián y dominante, y la Biblia censura a quien añade a la palabra del Señor, así que las estatuas atribuidas a santos no son guarda de la revelación, sino añadidura humana."
         },
         {
           "t": "q",
-          "x": "Di: “¿Quien ha de prohibir la belleza que Dios ha creado para Sus criaturas y las cosas buenas de que os ha proveído?”Di: “Esto es [lícito] en esta vida para todos los que han llegado a creer --y será suyo en exclusiva en el Día de la Resurrección.”¡Así es como exponemos con claridad estos mensajes para una gente de conocimiento [innato]!",
-          "ref": "Corán 7:32"
+          "x": "Ciertamente, somos Nosotros quienes hemos hecho descender, gradualmente, este recordatorio: y, ciertamente, somos Nosotros quienes en verdad lo protegemos [de toda alteración].",
+          "ref": "Corán 15:9"
         },
         {
           "t": "q",
-          "x": "¡Él es Dios, el Creador, el Hacedor que modela todas las formas y apariencias! ¡Suyos [en exclusiva] son los atributos de perfección. Todo cuanto hay en los cielos y en la tierra proclama Su infinita gloria: pues sólo Él es todopoderoso, realmente sabio!",
-          "ref": "Corán 59:24"
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Para proyectar inventos, para trabajar en oro, y en plata, y en metal,» (Éxodo 35:32)."
+          "x": "De la Biblia: «No añadiréis á la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordeno.» (Deuteronomio 4:2)."
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Porque las cosas invisibles de él, su eterna potencia y divinidad, se echan de ver desde la creación del mundo, siendo entendidas por las cosas que son hechas; de modo que son inexcusables:» (Romanos 1:20)."
+          "x": "De la Biblia: «Porque yo protesto á cualquiera que oye las palabras de la profecía de este libro: Si alguno añadiere á estas cosas, Dios pondrá sobre él las plagas que están escritas en este libro.» (Apocalipsis 22:18)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 6: ¿Cómo trata el musulmán las artes religiosas de otros?"
+          "x": "Pregunta 5: Dice el católico: ¿por qué prohibís el arte si lo vemos adoración hermosa?"
         },
         {
           "t": "p",
-          "x": "Respuesta: El musulmán trata a la gente con justicia y misericordia: no agrede sus iglesias ni sus monumentos y artes, porque Dios no lo permitió; invita a su religión con sabiduría y buena exhortación, no aprueba su error ni transige en él, y se aferra a su monoteísmo."
+          "x": "Respuesta: Respondemos que el Islam solo prohíbe hacer imágenes y estatuas para adorar y postrarse ante ellas, y permite adorno, caligrafía y arquitectura sin adorar ídolos; el Corán afirma que la postración es solo para Dios, y la Biblia prohíbe hacer de las tallas medio de culto, así que lo prohibido es la asociación y no la belleza."
         },
         {
           "t": "q",
-          "x": "Pero no insultéis a aquellos [seres] a los que invocan en lugar de Dios, no sea que por despecho insulten ellos a Dios, sin tener conocimiento: pues hemos hecho aparecer gratas a cada comunidad sus propias obras. En su momento, [sin embargo,] habrán de regresar a su Sustentador: y entonces Él les hará entender [realmente] todo lo que hacían.",
-          "ref": "Corán 6:108"
+          "x": "¿NO VES que ante Dios se postran cuantos [seres y cosas] hay en los cielos y cuantos hay en la tierra --el sol, la luna, las estrellas, las montañas, los árboles y los animales?Y muchos seres humanos [se someten a Dios conscientemente], mientras que muchos [otros, que Le desobedecen,] habrán de sufrir inevitablemente [en la Otra Vida]; y aquel a quien Dios desdeñe [en el Día de la Resurrección] no hallará quien le conceda honor: pues, en verdad, Dios hace lo que quiere.",
+          "ref": "Corán 22:18"
         },
         {
           "t": "q",
-          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
-          "ref": "Corán 60:8"
+          "x": "Y entre Sus signos están la noche y el día, y también el sol y la luna: [así pues,] no os postréis ante el sol o la luna, sino postraos ante Dios, que los ha creado –si es a Él [realmente] a quien adoráis.",
+          "ref": "Corán 41:37"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Y el segundo es semejante á éste: Amarás á tu prójimo como á ti mismo.» (Mateo 22:39)."
+          "x": "De la Biblia: «No te harás imagen, ni ninguna semejanza de cosa que esté arriba en el cielo, ni abajo en la tierra, ni en las aguas debajo de la tierra:» (Éxodo 20:4)."
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.» (Mateo 7:12)."
+          "x": "De la Biblia: «Entonces Jesús le dice: Vete, Satanás, que escrito está: Al Señor tu Dios adorarás y á él solo servirás.» (Mateo 4:10)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el católico: ¿una estatua hermosa de María inspira nuestros corazones a la piedad más?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que inspirar piedad en el Corán es recordando a Dios y leyendo el Corán, no con estatua tallada; las estatuas de María se convirtieron en adoradas que se besan y ante las que se postran, y la Biblia dice que María es sierva de Dios y no diosa, así que la belleza tallada no crea piedad, sino que arrastra a la asociación."
+        },
+        {
+          "t": "q",
+          "x": "aquellos que creen, y cuyos corazones encuentran sosiego en el recuerdo de Dios-- pues, en verdad, en el recuerdo de Dios encuentran los corazones [de los hombres] su sosiego --:",
+          "ref": "Corán 13:28"
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que Dios dijo: “¡Oh Jesús, hijo de María! ¿Dijiste acaso a la gente: ‘Adoradme a mí y a mi madre como divinidades junto con Dios’?”[Jesús] respondió: “¡Gloria a Ti! ¿Cómo habría de decir algo que no tengo derecho [a decir]? ¡Si lo hubiera dicho, ciertamente, Tú lo habrías sabido! Tú conoces todo lo que hay en mí, mientras que yo no conozco lo que hay en Ti. En verdad, sólo Tú conoces todo lo que está fuera del alcance de la percepción del ser humano.",
+          "ref": "Corán 5:116"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces María dijo: He aquí la sierva del Señor; hágase á mí conforme á tu palabra. Y el ángel partió de ella.» (Lucas 1:38)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No te inclinarás á ellas, ni las honrarás; porque yo soy Jehová tu Dios, fuerte, celoso, que visito la maldad de los padres sobre los hijos, sobre los terceros y sobre los cuartos, á los que me aborrecen,» (Éxodo 20:5)."
         }
       ]
     },
@@ -325,13 +345,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "الكنيسة الكاثوليكية رعت فن العمارة والفسيفساء والنحت والأيقونات، وخالفها الإصلاحيون في الصور. والإسلام يحرم تصوير ذوات الأرواح والتماثيل، ويبيح الزخرفة والعمارة، ويدعو إلى معاملة أهل الأديان بالعدل."
+          "x": "الردود تثبت أن فن الكنائس القائم على التماثيل والصور المعروضة للسجود محرم بنص القرآن والكتاب، وأن التعليم والقرب من الله بالكلمة والتقوى لا بالزخارف، وأن المحرم هو عبادة المنحوت لا الجمال المباح."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "La Iglesia católica cultivó arquitectura, mosaico, escultura e iconos, y los reformadores rechazaron las imágenes. El Islam prohíbe pintar seres con alma y las estatuas, permite ornamento y arquitectura, e invita a tratar a la gente de otras religiones con justicia."
+          "x": "Las respuestas prueban que el arte de iglesias basado en estatuas e imágenes expuestas a postración está prohibido por textos del Corán y la Biblia, que enseñar y acercarse a Dios es por la palabra y la piedad y no por adornos, y que lo prohibido es adorar lo tallado y no la belleza permitida."
         }
       ]
     }

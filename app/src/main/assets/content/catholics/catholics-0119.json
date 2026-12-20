@@ -13,13 +13,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "يجمع الدرس خلاصة رسالة الإسلام إلى الكاثوليك في العقيدة والأخلاق والدعوة والحوار، ويبين موقف المسلم ممن استجاب وممن لم يستجب، ويختم بالدعاء والرجاء في هداية الله."
+          "x": "هنا نختم برسالة الإسلام الجامعة: توحيد الله وحده واتباع خاتم النبيين، وتصحيح العقائد وحفظ القيم والتعايش بالعدل، والدعاء بالهداية وترك الحساب لله لمن لم يستجب."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "La lección reúne el resumen del mensaje del Islam a los católicos en creencia, moral, invitación y diálogo, expone la postura del musulmán ante quien responde y quien no, y cierra con la súplica y la esperanza en la guía de Dios."
+          "x": "Aquí cerramos con el mensaje integral del Islam: unificar solo a Dios y seguir al sello de los profetas, corregir creencias, guardar valores y convivir con justicia, y suplicar guía y dejar el juicio a Dios para quien no responda."
         }
       ]
     },
@@ -27,11 +27,11 @@
       "ar": [
         {
           "t": "h2",
-          "x": "س 1: ما خلاصة رسالة الإسلام للكاثوليك؟"
+          "x": "س 1: يقول الكاثوليكي: ما رسالتكم الختامية إلينا في جملة؟"
         },
         {
           "t": "p",
-          "x": "الجواب: خلاصتها الدعوة إلى الله الواحد الأحد وترك الشرك، واتباع خاتم النبيين محمد ﷺ، والإيمان بجميع الأنبياء والكتب، والعمل الصالح والاستعداد ليوم الحساب، وقد قال الله قل يا أهل الكتاب تعالوا إلى كلمة سواء بيننا وبينكم ألا نعبد إلا الله، والكتاب نفسه يقرر الرب إلهنا رب واحد."
+          "x": "الجواب: نرد بأن رسالتنا أن تعبدوا الله وحده لا شريك له وتتبعوا خاتم النبيين محمدًا ﷺ وتؤمنوا بجميع أنبيائه وكتبه وتعملوا الصالحات، والقرآن دعا إلى كلمة سواء ألا نعبد إلا الله، والكتاب نفسه يقرر وحدانية الرب، فهذه خلاصة دعوتنا كلها."
         },
         {
           "t": "q",
@@ -44,11 +44,6 @@
           "ref": "الأحزاب: 40"
         },
         {
-          "t": "q",
-          "x": "وَمَآ أَرْسَلْنَٰكَ إِلَّا رَحْمَةًۭ لِّلْعَٰلَمِينَ",
-          "ref": "الأنبياء: 107"
-        },
-        {
           "t": "p",
           "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
         },
@@ -58,16 +53,11 @@
         },
         {
           "t": "h2",
-          "x": "س 2: ما الذي يدعو إليه الإسلام في العقيدة؟"
+          "x": "س 2: يقول الكاثوليكي: ما أصل العقيدة الذي تدعوننا إليه؟"
         },
         {
           "t": "p",
-          "x": "الجواب: يدعو إلى توحيد الله في ربوبيته وألوهيته وأسمائه وصفاته، وإفراده بالعبادة دون سواه، ونفي الشريك والولد والصاحبة، وتنزيهه عن الحلول والاتحاد، والإيمان بملائكته وكتبه ورسله واليوم الآخر والقدر، والقرآن يبين ذلك في سورة الإخلاص وغيرها، والكتاب يعلن أن الله ليس كمثله شيء."
-        },
-        {
-          "t": "q",
-          "x": "وَإِلَٰهُكُمْ إِلَٰهٌۭ وَٰحِدٌۭ ۖ لَّآ إِلَٰهَ إِلَّا هُوَ ٱلرَّحْمَٰنُ ٱلرَّحِيمُ",
-          "ref": "البقرة: 163"
+          "x": "الجواب: نرد بأن أصله توحيد الله في ربوبيته وألوهيته وأسمائه وصفاته وإفراده بالعبادة ونفي الشريك والولد والصاحبة وتنزيهه عن الحلول والتركيب، والقرآن قرره في الإخلاص وغيرها، والكتاب يعلن أن الله ليس كمثله شيء وأنه وحده الإله."
         },
         {
           "t": "q",
@@ -76,8 +66,8 @@
         },
         {
           "t": "q",
-          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
-          "ref": "النساء: 171"
+          "x": "فَاطِرُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ جَعَلَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًۭا وَمِنَ ٱلْأَنْعَٰمِ أَزْوَٰجًۭا ۖ يَذْرَؤُكُمْ فِيهِ ۚ لَيْسَ كَمِثْلِهِۦ شَىْءٌۭ ۖ وَهُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ",
+          "ref": "الشورى: 11"
         },
         {
           "t": "p",
@@ -85,15 +75,15 @@
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «تُحِبُّ ٱلرَّبَّ إِلَهَكَ مِنْ كُلِّ قَلْبِكَ، وَمِنْ كُلِّ نَفْسِكَ، وَمِنْ كُلِّ فِكْرِكَ.» (متى 22:37)."
+          "x": "ومن الكتاب المقدس: «أَنَا ٱلرَّبُّ وَلَيْسَ آخَرُ. لَا إِلَهَ سِوَايَ. نَطَّقْتُكَ وَأَنْتَ لَمْ تَعْرِفْنِي.» (إشعياء 45:5)."
         },
         {
           "t": "h2",
-          "x": "س 3: ما الذي يدعو إليه الإسلام في الأخلاق؟"
+          "x": "س 3: يقول الكاثوليكي: ما الأخلاق التي تدعوننا إليها؟"
         },
         {
           "t": "p",
-          "x": "الجواب: يدعو إلى الصدق والأمانة والعدل والإحسان، وبر الوالدين وصلة الأرحام، والرحمة بالفقراء واليتامى، والعفة والحياء، والوفاء بالعهد، ومحبة القريب، وترك الظلم والكذب والزنا والخيانة، والقرآن يجمع ذلك في العدل والإحسان، والكتاب في محبة الله ومحبة القريب."
+          "x": "الجواب: نرد بأنها الصدق والأمانة والعدل والإحسان وبر الوالدين وصلة الأرحام والرحمة بالفقراء والعفة والحياء والوفاء بالعهد ومحبة القريب وترك الظلم والكذب والزنا والخيانة، والقرآن جمعها في العدل والإحسان، والكتاب في محبة الرب والقريب."
         },
         {
           "t": "q",
@@ -106,30 +96,20 @@
           "ref": "الإسراء: 34"
         },
         {
-          "t": "q",
-          "x": "۞ لَّيْسَ ٱلْبِرَّ أَن تُوَلُّوا۟ وُجُوهَكُمْ قِبَلَ ٱلْمَشْرِقِ وَٱلْمَغْرِبِ وَلَٰكِنَّ ٱلْبِرَّ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَٱلْمَلَٰٓئِكَةِ وَٱلْكِتَٰبِ وَٱلنَّبِيِّۦنَ وَءَاتَى ٱلْمَالَ عَلَىٰ حُبِّهِۦ ذَوِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينَ وَٱبْنَ ٱلسَّبِيلِ وَٱلسَّآئِلِينَ وَفِى ٱلرِّقَابِ وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰةَ وَٱلْمُوفُونَ بِعَهْدِهِمْ إِذَا عَٰهَدُوا۟ ۖ وَٱلصَّٰبِرِينَ فِى ٱلْبَأْسَآءِ وَٱلضَّرَّآءِ وَحِينَ ٱلْبَأْسِ ۗ أُو۟لَٰٓئِكَ ٱلَّذِينَ صَدَقُوا۟ ۖ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُتَّقُونَ",
-          "ref": "البقرة: 177"
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «تُحِبُّ ٱلرَّبَّ إِلَهَكَ مِنْ كُلِّ قَلْبِكَ، وَمِنْ كُلِّ نَفْسِكَ، وَمِنْ كُلِّ فِكْرِكَ.» (متى 22:37)."
         },
         {
           "t": "p",
           "x": "ومن الكتاب المقدس: «وَٱلثَّانِيَةُ مِثْلُهَا: تُحِبُّ قَرِيبَكَ كَنَفْسِكَ.» (متى 22:39)."
         },
         {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «فَكُلُّ مَا تُرِيدُونَ أَنْ يَفْعَلَ ٱلنَّاسُ بِكُمُ ٱفْعَلُوا هَكَذَا أَنْتُمْ أَيْضًا بِهِمْ، لِأَنَّ هَذَا هُوَ ٱلنَّامُوسُ وَٱلْأَنْبِيَاءُ.» (متى 7:12)."
-        },
-        {
           "t": "h2",
-          "x": "س 4: كيف يخاطب الإسلام عقل الكاثوليكي وقلبه؟"
+          "x": "س 4: يقول الكاثوليكي: كيف تخاطبون عقلنا وقلبنا في الدعوة؟"
         },
         {
           "t": "p",
-          "x": "الجواب: بالحجة والبيان ودعوة العقل إلى النظر في الكون والقرآن، وبالعرض الرحيم للعقيدة الصحيحة، وبالحوار بالتي هي أحسن دون إكراه ولا سخرية، والقرآن يأمر بالدعوة بالحكمة والموعظة الحسنة، والكتاب يأمر بالإصغاء والتأني والاستعداد للجواب بوداعة."
-        },
-        {
-          "t": "q",
-          "x": "قُلْ هَٰذِهِۦ سَبِيلِىٓ أَدْعُوٓا۟ إِلَى ٱللَّهِ ۚ عَلَىٰ بَصِيرَةٍ أَنَا۠ وَمَنِ ٱتَّبَعَنِى ۖ وَسُبْحَٰنَ ٱللَّهِ وَمَآ أَنَا۠ مِنَ ٱلْمُشْرِكِينَ",
-          "ref": "يوسف: 108"
+          "x": "الجواب: نرد بأننا نخاطب العقل بالحجة والدليل من القرآن والكتاب، والقلب بالرحمة والموعظة الحسنة والحوار بالتي هي أحسن بلا إكراه، والقرآن أمر بالحكمة والموعظة الحسنة والمجادلة بالأحسن، والكتاب أمر بالوداعة والإصغاء، فالدعوة عقل وقلب معًا."
         },
         {
           "t": "q",
@@ -143,29 +123,24 @@
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «إِذًا يَا إِخْوَتِي ٱلْأَحِبَّاءَ، لِيَكُنْ كُلُّ إِنْسَانٍ مُسْرِعًا فِي ٱلِٱسْتِمَاعِ، مُبْطِئًا فِي ٱلتَّكَلُّمِ، مُبْطِئًا فِي ٱلْغَضَبِ،» (يعقوب 1:19)."
-        },
-        {
-          "t": "p",
           "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
         },
         {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذًا يَا إِخْوَتِي ٱلْأَحِبَّاءَ، لِيَكُنْ كُلُّ إِنْسَانٍ مُسْرِعًا فِي ٱلِٱسْتِمَاعِ، مُبْطِئًا فِي ٱلتَّكَلُّمِ، مُبْطِئًا فِي ٱلْغَضَبِ،» (يعقوب 1:19)."
+        },
+        {
           "t": "h2",
-          "x": "س 5: ما موقف المسلم ممن لم يستجب للدعوة؟"
+          "x": "س 5: يقول الكاثوليكي: ما موقفكم إن لم نستجب لرسالتكم؟"
         },
         {
           "t": "p",
-          "x": "الجواب: يدعو له بالخير ويستمر في المعاملة الحسنة والبر والعدل، ولا يكرهه ولا يعاديه ولا يعتدي عليه، ويترك الحساب لله يوم القيامة، والقرآن يقول لا إكراه في الدين وإنا أو إياكم لعلى هدى أو في ضلال مبين، والكتاب يأمر بمحبة الأعداء وترك الحساب لله."
+          "x": "الجواب: نرد بأن القرآن قال لا إكراه في الدين وترك الحساب لله، والمسلم يستمر في البر والعدل وحسن المعاملة بلا عداوة ولا إكراه، والكتاب يقول أحبوا أعداءكم وأحسنوا إلى من يبغضكم، فالموقف بالحسنى وحساب الآخرة لله وحده."
         },
         {
           "t": "q",
           "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
           "ref": "البقرة: 256"
-        },
-        {
-          "t": "q",
-          "x": "وَلَوْ شَآءَ رَبُّكَ لَءَامَنَ مَن فِى ٱلْأَرْضِ كُلُّهُمْ جَمِيعًا ۚ أَفَأَنتَ تُكْرِهُ ٱلنَّاسَ حَتَّىٰ يَكُونُوا۟ مُؤْمِنِينَ",
-          "ref": "يونس: 99"
         },
         {
           "t": "q",
@@ -182,11 +157,11 @@
         },
         {
           "t": "h2",
-          "x": "س 6: ما الدعاء الذي يختم به المسلم رسالته إلى الكاثوليك؟"
+          "x": "س 6: يقول الكاثوليكي: بم تختمون رسالتكم إلينا؟"
         },
         {
           "t": "p",
-          "x": "الجواب: يقول ربنا لا تزغ قلوبنا بعد إذ هديتنا وهب لنا من لدنك رحمة إنك أنت الوهاب، ربنا آتنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار، ويدعو للكاثوليك بالهداية والرحمة، والقرآن يبين أن الهداية بيد الله وحده وأن الله عليم بذات الصدور، والكتاب يدعو إلى طلب الحكمة."
+          "x": "الجواب: نرد بأننا نختم بالدعاء أن يهدينا الله وإياكم إلى الحق ويهب لنا رحمته، وأن يعيد النظر في عقائد تخالف توحيده، وأن يثبتنا على الحق، والقرآن علمنا ربنا لا تزغ قلوبنا بعد إذ هديتنا، والكتاب يدعو إلى طلب الحكمة، فالختم دعاء ورجاء بلا إكراه."
         },
         {
           "t": "q",
@@ -197,11 +172,6 @@
           "t": "q",
           "x": "وَمِنْهُم مَّن يَقُولُ رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةًۭ وَفِى ٱلْءَاخِرَةِ حَسَنَةًۭ وَقِنَا عَذَابَ ٱلنَّارِ",
           "ref": "البقرة: 201"
-        },
-        {
-          "t": "q",
-          "x": "قَدْ كَانَتْ لَكُمْ أُسْوَةٌ حَسَنَةٌۭ فِىٓ إِبْرَٰهِيمَ وَٱلَّذِينَ مَعَهُۥٓ إِذْ قَالُوا۟ لِقَوْمِهِمْ إِنَّا بُرَءَٰٓؤُا۟ مِنكُمْ وَمِمَّا تَعْبُدُونَ مِن دُونِ ٱللَّهِ كَفَرْنَا بِكُمْ وَبَدَا بَيْنَنَا وَبَيْنَكُمُ ٱلْعَدَٰوَةُ وَٱلْبَغْضَآءُ أَبَدًا حَتَّىٰ تُؤْمِنُوا۟ بِٱللَّهِ وَحْدَهُۥٓ إِلَّا قَوْلَ إِبْرَٰهِيمَ لِأَبِيهِ لَأَسْتَغْفِرَنَّ لَكَ وَمَآ أَمْلِكُ لَكَ مِنَ ٱللَّهِ مِن شَىْءٍۢ ۖ رَّبَّنَا عَلَيْكَ تَوَكَّلْنَا وَإِلَيْكَ أَنَبْنَا وَإِلَيْكَ ٱلْمَصِيرُ",
-          "ref": "الممتحنة: 4"
         },
         {
           "t": "p",
@@ -215,11 +185,11 @@
       "es": [
         {
           "t": "h2",
-          "x": "Pregunta 1: ¿Cuál es el resumen del mensaje del Islam a los católicos?"
+          "x": "Pregunta 1: Dice el católico: ¿cuál es vuestro mensaje final hacia nosotros en una frase?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Su resumen es llamar al Dios uno y único, dejar la asociación, seguir al sello de los profetas Muhammad, creer en todos los profetas y libros, obrar el bien y prepararse para el día del juicio; Dios dijo: di, gente del Libro, venid a una palabra común: no adorar sino a Dios, y la Biblia misma afirma que el Señor nuestro Dios es uno."
+          "x": "Respuesta: Respondemos que nuestro mensaje es que adoréis solo a Dios sin socio, sigáis al sello de los profetas Muhammad, creáis en todos sus profetas y libros y obréis las buenas obras; el Corán llamó a una palabra común: no adorar sino a Dios, y la Biblia misma afirma la unicidad del Señor, así que este es el resumen de toda nuestra llamada."
         },
         {
           "t": "q",
@@ -232,11 +202,6 @@
           "ref": "Corán 33:40"
         },
         {
-          "t": "q",
-          "x": "Y [así, Oh Profeta,] te hemos enviado sólo como [prueba de Nuestra] misericordia para todos los mundos.",
-          "ref": "Corán 21:107"
-        },
-        {
           "t": "p",
           "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
         },
@@ -246,16 +211,11 @@
         },
         {
           "t": "h2",
-          "x": "Pregunta 2: ¿A qué llama el Islam en la creencia?"
+          "x": "Pregunta 2: Dice el católico: ¿cuál es el fundamento de fe al que nos llamáis?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Llama a la unicidad de Dios en Su señorío, divinidad, nombres y atributos, a adorarle solo a Él sin otro, negar socio, hijo y consorte y exaltarle de encarnación y unión, y creer en Sus ángeles, libros, enviados, el más allá y el destino; el Corán lo expone en la sura de la Unicidad y otras, y la Biblia declara que nada se le parece."
-        },
-        {
-          "t": "q",
-          "x": "Y VUESTRO DIOS es el Dios Unico: no hay deidad sino Él, el Más Misericordioso, el Dispensador de Gracia.",
-          "ref": "Corán 2:163"
+          "x": "Respuesta: Respondemos que su fundamento es unificar a Dios en su señorío, divinidad, nombres y atributos, adorarle solo a Él, negar socio, hijo y consorte y exaltarle de encarnación y composición; el Corán lo afirmó en la Unicidad y otras, y la Biblia declara que nada se le parece y que Él solo es Dios."
         },
         {
           "t": "q",
@@ -264,8 +224,8 @@
         },
         {
           "t": "q",
-          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
-          "ref": "Corán 4:171"
+          "x": "El Originador de los cielos y la tierra. Os ha dado cónyuges de entre vosotros mismos --igual que [ha dispuesto que] en el ganado [haya] parejas—para así multiplicaros: [pero] nada hay que se asemeje a Él, y sólo Él todo lo oye, todo lo ve.",
+          "ref": "Corán 42:11"
         },
         {
           "t": "p",
@@ -273,15 +233,15 @@
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.» (Mateo 22:37)."
+          "x": "De la Biblia: «Yo Jehová, y ninguno más hay: no hay Dios fuera de mí. Yo te ceñiré, aunque tú no me conociste;» (Isaías 45:5)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 3: ¿A qué llama el Islam en la moral?"
+          "x": "Pregunta 3: Dice el católico: ¿qué moral a la que nos llamáis?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Llama a la verdad, la lealtad, la justicia y la benevolencia, la piedad con los padres y los lazos familiares, la compasión por pobres y huérfanos, la castidad y el pudor, cumplir el pacto, amar al prójimo y dejar la injusticia, la mentira, la fornicación y la traición; el Corán lo reúne en justicia y bondad, y la Biblia en amar a Dios y al prójimo."
+          "x": "Respuesta: Respondemos que es verdad, lealtad, justicia, benevolencia, piedad con padres, lazos familiares, compasión por pobres, castidad, pudor, cumplir pactos, amar al prójimo y dejar injusticia, mentira, adulterio y traición; el Corán la reunió en justicia y benevolencia, y la Biblia en amar al Señor y al prójimo."
         },
         {
           "t": "q",
@@ -294,30 +254,20 @@
           "ref": "Corán 17:34"
         },
         {
-          "t": "q",
-          "x": "La piedad verdadera no consiste en volver el rostro hacia el este o hacia el oeste --piadoso, en verdad, es quien cree en Dios, en el Último Día, en los ángeles, en la revelación y en los profetas; y gasta de lo que tiene --a pesar de su apego a ello-- en sus parientes, en los huérfanos, los necesitados, los viajeros, los mendigos y en rescatar a otros del sometimiento; es constante en la oración y paga el impuesto de purificación; y [piadosos en verdad son] los que, cuando prometen, cumplen sus promesas, y son pacientes en la desgracia, en la adversidad y en los momentos de peligro: esos son los que han sido fieles a su palabra, y esos son los que han sido conscientes de Dios.",
-          "ref": "Corán 2:177"
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.» (Mateo 22:37)."
         },
         {
           "t": "p",
           "x": "De la Biblia: «Y el segundo es semejante á éste: Amarás á tu prójimo como á ti mismo.» (Mateo 22:39)."
         },
         {
-          "t": "p",
-          "x": "De la Biblia: «Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.» (Mateo 7:12)."
-        },
-        {
           "t": "h2",
-          "x": "Pregunta 4: ¿Cómo se dirige el Islam a la mente y el corazón del católico?"
+          "x": "Pregunta 4: Dice el católico: ¿cómo os dirigís a nuestra mente y corazón en la invitación?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Con la prueba y la claridad, invitando a la mente a mirar el universo y el Corán, presentando con misericordia la creencia correcta y dialogando de la mejor manera sin coacción ni burla; el Corán manda invitar con sabiduría y buena exhortación, y la Biblia manda escuchar, ser calmo y estar dispuesto a responder con mansedumbre."
-        },
-        {
-          "t": "q",
-          "x": "Di [Oh Profeta]: “Este es mi camino: basándome en una intuición consciente accesible a la razón, [os] llamo a Dios --yo y los que me siguen.”Y [di:] “¡Infinito es Dios en Su gloria; y no soy de los que atribuyen divinidad a otros junto con Él!”",
-          "ref": "Corán 12:108"
+          "x": "Respuesta: Respondemos que nos dirigimos a la mente con prueba y evidencia del Corán y la Biblia, y al corazón con misericordia, buena exhortación y disputa de la mejor manera sin coacción; el Corán mandó sabiduría, buena exhortación y disputa de lo mejor, y la Biblia mandó mansedumbre y escuchar, así que invitar es mente y corazón juntos."
         },
         {
           "t": "q",
@@ -331,29 +281,24 @@
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Por esto, mis amados hermanos, todo hombre sea pronto para oir, tardío para hablar, tardío para airarse:» (Santiago 1:19)."
-        },
-        {
-          "t": "p",
           "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
         },
         {
+          "t": "p",
+          "x": "De la Biblia: «Por esto, mis amados hermanos, todo hombre sea pronto para oir, tardío para hablar, tardío para airarse:» (Santiago 1:19)."
+        },
+        {
           "t": "h2",
-          "x": "Pregunta 5: ¿Cuál es la postura del musulmán ante quien no responde a la invitación?"
+          "x": "Pregunta 5: Dice el católico: ¿cuál es vuestra postura si no respondemos a vuestro mensaje?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Pide para él el bien, sigue el buen trato, la bondad y la justicia y no lo fuerza ni lo hostiga ni agrede, y deja el juicio a Dios el día de la resurrección; el Corán dice que no hay coacción en la religión y que nosotros y vosotros estamos en guía o en error manifiesto, y la Biblia manda amar a los enemigos y dejar el juicio a Dios."
+          "x": "Respuesta: Respondemos que el Corán dijo no hay coacción en la religión y dejó el juicio a Dios, y el musulmán continúa en bondad, justicia y buen trato sin enemistad ni coacción; la Biblia dice amad a vuestros enemigos y haced bien a los que os aborrecen, así que la postura es con buenas maneras y el juicio del más allá es solo de Dios."
         },
         {
           "t": "q",
           "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
           "ref": "Corán 2:256"
-        },
-        {
-          "t": "q",
-          "x": "Y [así es:] si tu Sustentador hubiera querido, ciertamente todos los habitantes de la tierra, absolutamente todos, habrían creído: ¿piensas, acaso, que podrías tú obligar a la gente a creer,",
-          "ref": "Corán 10:99"
         },
         {
           "t": "q",
@@ -370,11 +315,11 @@
         },
         {
           "t": "h2",
-          "x": "Pregunta 6: ¿Cuál es la súplica con que el musulmán cierra su mensaje a los católicos?"
+          "x": "Pregunta 6: Dice el católico: ¿con qué cerráis vuestro mensaje hacia nosotros?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Dice: Señor, no desvíes nuestros corazones tras guiarnos y danos Tu misericordia, Tú eres el Dadivoso; Señor, danos bien en el mundo y el más allá y guárdanos del fuego; y pide para los católicos guía y misericordia; el Corán dice que la guía está solo en manos de Dios y Él conoce los pechos, y la Biblia llama a pedir sabiduría."
+          "x": "Respuesta: Respondemos que cerramos suplicando que Dios nos guíe a nosotros y a vosotros a la verdad y nos conceda su misericordia, que reconsideréis creencias contrarias a su unicidad y nos afirme en la verdad; el Corán nos enseñó Señor, no desvíes nuestros corazones tras guiarnos, y la Biblia llama a pedir sabiduría, así que cerrar es súplica y esperanza sin coacción."
         },
         {
           "t": "q",
@@ -385,11 +330,6 @@
           "t": "q",
           "x": "Pero entre ellos hay quienes ruegan: \"¡Oh Sustentador nuestro! ¡Danos lo bueno en esta vida y lo bueno en la Otra Vida, y líbranos del castigo del fuego!\":",
           "ref": "Corán 2:201"
-        },
-        {
-          "t": "q",
-          "x": "Habéis tenido un buen ejemplo en Abraham y en quienes le seguían, cuando dijeron a sus paisanos [idólatras]: “¡Realmente, nos desentendemos de vosotros y de todo lo que adoráis en vez de Dios: negamos que haya verdad en lo que decís; la enemistad y el odio se interpondrán entre nosotros y vosotros, y persistirán hasta que lleguéis a creer en el Dios Único!” Excepto cuando Abraham dijo a su padre: “Ciertamente, pediré perdón [a Dios] por ti, aunque no está en mi poder conseguir de Dios algo para ti.” [Y Abraham y sus seguidores oraban:] “¡Oh Sustentador nuestro! ¡En ti hemos puesto nuestra confianza y a Ti nos volvemos: pues a Ti es el retorno!",
-          "ref": "Corán 60:4"
         },
         {
           "t": "p",
@@ -405,13 +345,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "خلاصة رسالة الإسلام للكاثوليك دعوتهم إلى توحيد الله وحده واتباع خاتم النبيين واتباع الأخلاق التي تجمعها محبة الله ومحبة القريب، ويخاطب الإسلام عقلهم وقلبهم بالحجة والحوار بالتي هي أحسن بلا إكراه، ومن لم يستجب يدعو له المسلم بالهداية ويحسن إليه ويترك حسابه لله، ويختم بالدعاء."
+          "x": "الردود تختم بأن رسالة الإسلام توحيد الله وحده واتباع خاتم النبيين وتصحيح العقائد وحفظ الأخلاق والتعايش بالعدل، وأن مخاطبة العقل والقلب بالحجة والحسنى بلا إكراه، وأن الختم بالدعاء بالهداية وترك الحساب لله."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "El resumen del mensaje del Islam a los católicos es llamarlos a adorar solo a Dios, seguir al sello de los profetas y la moral que reúne el amor a Dios y al prójimo; el Islam habla a su mente y corazón con la prueba y el diálogo de la mejor manera sin coacción, y a quien no responde lo llama el musulmán a la guía, le hace el bien y deja su juicio a Dios, y cierra con súplica."
+          "x": "Las respuestas cierran con que el mensaje del Islam es unificar solo a Dios, seguir al sello de los profetas, corregir creencias, guardar moral y convivir con justicia, y dirigirse a mente y corazón con prueba y buenas maneras sin coacción, y cerrar suplicando guía y dejando el juicio a Dios."
         }
       ]
     }

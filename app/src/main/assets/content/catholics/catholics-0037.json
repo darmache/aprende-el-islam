@@ -13,13 +13,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "تريزا الأفيلية راهبة إسبانية عاشت في القرن السادس عشر (1515–1582م)، أصلحت رهبانية الكرمليين وأسست أديرة، وكتبت في التصوف والسيرة الذاتية، وأعلنها البابا غريغوري الخامس عشر قديسة سنة 1622م، ولقبها البابا بولس السادس معلمة الكنيسة سنة 1970م. والإسلام يجل الصالحين ولا يقر ما في بعض تصوفها من دعاوى الاتحاد بالله."
+          "x": "هنا نواجه تقديس تريزا الأفيلية المشهور: أنها قديسة بالرؤى والاتحاد الصوفي، وأن دعاءها ينفع، ونرد بأن الرؤى الشخصية لا تثبت عقيدة ولا عصمة، والقرآن يقصر الهداية والشفاعة على الله وحده."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "Teresa de Ávila fue una monja española del siglo dieciséis (1515–1582): reformó la orden de las carmelitas, fundó conventos, escribió sobre mística y su propia vida; el papa Gregorio Quince la declaró santa el año 1622 y el papa Pablo Sexto la nombró doctora de la Iglesia el año 1970. El Islam honra a los justos y no aprueba las pretensiones místicas de unión con Dios."
+          "x": "Aquí enfrentamos la santificación conocida de Teresa de Ávila: que es santa por visiones y unión mística y que invocarla aprovecha, y respondemos que las visiones personales no prueban doctrina ni protección, y que el Corán limita guía e intercesión solo a Dios."
         }
       ]
     },
@@ -27,239 +27,317 @@
       "ar": [
         {
           "t": "h2",
-          "x": "س 1: من هي القديسة تريزا الأفيلية؟"
+          "x": "س 1: يقول الكاثوليكي: تريزا الأفيلية قديسة برؤاها واتصالها بالله؟"
         },
         {
           "t": "p",
-          "x": "الجواب: راهبة إسبانية وُلدت سنة 1515م في أفيلا بإسبانيا، دخلت رهبانية الكرمليين، وأصلحت نظامها وأسست أديرة، وكتبت مؤلفات في التصوف، وتوفيت سنة 1582م، وأعلنها البابا غريغوري الخامس عشر قديسة سنة 1622م."
+          "x": "الجواب: نرد بأن الرؤى الشخصية لا تثبت قداسة ولا عقيدة ملزمة للغير، والقرآن يقرر أن الهداية من الله وحده وأن النبوة ختمت، والكتاب يقول إن الشيطان قد يظهر كملاك نور، فلا حجة في رؤية باطنية على عصمة بشر."
         },
         {
           "t": "q",
-          "x": "يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍۢ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًۭا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌۭ",
-          "ref": "الحجرات: 13"
+          "x": "إِنَّكَ لَا تَهْدِى مَنْ أَحْبَبْتَ وَلَٰكِنَّ ٱللَّهَ يَهْدِى مَن يَشَآءُ ۚ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "القصص: 56"
+        },
+        {
+          "t": "q",
+          "x": "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٍۢ مِّن رِّجَالِكُمْ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّۦنَ ۗ وَكَانَ ٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمًۭا",
+          "ref": "الأحزاب: 40"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «فَلْيُضِئْ نُورُكُمْ هَكَذَا قُدَّامَ ٱلنَّاسِ، لِكَيْ يَرَوْا أَعْمَالَكُمُ ٱلْحَسَنَةَ، وَيُمَجِّدُوا أَبَاكُمُ ٱلَّذِي فِي ٱلسَّمَاوَاتِ.» (متى 5:16)."
+          "x": "ومن الكتاب المقدس: «وَلَا عَجَبَ. لِأَنَّ ٱلشَّيْطَانَ نَفْسَهُ يُغَيِّرُ شَكْلَهُ إِلَى شِبْهِ مَلَاكِ نُورٍ!» (2 كورنثوس 11:14)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««وَيَكُونُ مَتَى سَأَلَكَ ٱبْنُكَ غَدًا قَائِلًا: مَا هَذَا؟ تَقُولُ لَهُ: بِيَدٍ قَوِيَّةٍ أَخْرَجَنَا ٱلرَّبُّ مِنْ مِصْرَ مِنْ بَيْتِ ٱلْعُبُودِيَّةِ.» (خروج 13:14)."
         },
         {
           "t": "h2",
-          "x": "س 2: ما أبرز أعمال تريزا الأفيلية؟"
+          "x": "س 2: يقول الكاثوليكي: كتب تريزا عن الصلاة الداخلية تعلمنا الاتحاد بالله؟"
         },
         {
           "t": "p",
-          "x": "الجواب: أصلحت رهبانية الكرمليين ودعت إلى الفقر والعزل والتأمل، وأسست سبعة عشر ديرًا، وكتبت سيرة ذاتية ورسائل ومؤلفات أشهرها طريق الكمال والقلعة الداخلية، ولقبها بولس السادس معلمة الكنيسة سنة 1970م."
+          "x": "الجواب: نرد بأن الصلاة الداخلية في الإسلام دعاء حاضر لله وحده لا اتحاد حلول، والقرآن يقرر قرب الله من عباده بلا امتزاج ذات، والكتاب يقول إن الله قريب من المنكسر القلب، فالاتحاد الصوفي دعوى بلا نص وحي."
         },
         {
           "t": "q",
-          "x": "۞ لَّيْسَ ٱلْبِرَّ أَن تُوَلُّوا۟ وُجُوهَكُمْ قِبَلَ ٱلْمَشْرِقِ وَٱلْمَغْرِبِ وَلَٰكِنَّ ٱلْبِرَّ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَٱلْمَلَٰٓئِكَةِ وَٱلْكِتَٰبِ وَٱلنَّبِيِّۦنَ وَءَاتَى ٱلْمَالَ عَلَىٰ حُبِّهِۦ ذَوِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينَ وَٱبْنَ ٱلسَّبِيلِ وَٱلسَّآئِلِينَ وَفِى ٱلرِّقَابِ وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰةَ وَٱلْمُوفُونَ بِعَهْدِهِمْ إِذَا عَٰهَدُوا۟ ۖ وَٱلصَّٰبِرِينَ فِى ٱلْبَأْسَآءِ وَٱلضَّرَّآءِ وَحِينَ ٱلْبَأْسِ ۗ أُو۟لَٰٓئِكَ ٱلَّذِينَ صَدَقُوا۟ ۖ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُتَّقُونَ",
-          "ref": "البقرة: 177"
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
+        },
+        {
+          "t": "q",
+          "x": "وَلَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ وَنَعْلَمُ مَا تُوَسْوِسُ بِهِۦ نَفْسُهُۥ ۖ وَنَحْنُ أَقْرَبُ إِلَيْهِ مِنْ حَبْلِ ٱلْوَرِيدِ",
+          "ref": "ق: 16"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتَ فَمَتَى صَنَعْتَ صَدَقَةً فَلَا تُعَرِّفْ شِمَالَكَ مَا تَفْعَلُ يَمِينُكَ،» (متى 6:3)."
+          "x": "ومن الكتاب المقدس: «قَرِيبٌ هُوَ ٱلرَّبُّ مِنَ ٱلْمُنْكَسِرِي ٱلْقُلُوبِ، وَيُخَلِّصُ ٱلْمُنْسَحِقِي ٱلرُّوحِ.» (المزامير 34:18)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِيَكُونَ ٱلْجَمِيعُ وَاحِدًا، كَمَا أَنَّكَ أَنْتَ أَيُّهَا ٱلْآبُ فِيَّ وَأَنَا فِيكَ، لِيَكُونُوا هُمْ أَيْضًا وَاحِدًا فِينَا، لِيُؤْمِنَ ٱلْعَالَمُ أَنَّكَ أَرْسَلْتَنِي.» (يوحنا 17:21)."
         },
         {
           "t": "h2",
-          "x": "س 3: ما معنى الاتحاد بالله في تصوف تريزا؟"
+          "x": "س 3: يقول الكاثوليكي: تريزا أصلحت الكنيسة فهي قديسة بالإصلاح؟"
         },
         {
           "t": "p",
-          "x": "الجواب: تصف في مؤلفاتها درجات في الصلاة حتى تصل النفس إلى اتحاد روحي بالله، وترى في ذلك محبة لا يفنى فيها العبد، وهو معنى قريب من الحلول عند غيرها، والقرآن يبين أن الله ليس كمثله شيء وأنه لا يتحد بخلقه، وأن الوحي انقطع بالرسل."
+          "x": "الجواب: نرد بأن إصلاح رهبانية في كنيسة لا يثبت قداسة دينية عند الله، والقرآن يذم رهبانية ابتدعوها ويثني على العمل الصالح المتزوج من المؤمنين، والكتاب يقول إن القديسين هم المؤمنون جميعًا، فالإصلاح البشري لا يمنح عصمة."
         },
         {
           "t": "q",
-          "x": "۞ وَمَا كَانَ لِبَشَرٍ أَن يُكَلِّمَهُ ٱللَّهُ إِلَّا وَحْيًا أَوْ مِن وَرَآئِ حِجَابٍ أَوْ يُرْسِلَ رَسُولًۭا فَيُوحِىَ بِإِذْنِهِۦ مَا يَشَآءُ ۚ إِنَّهُۥ عَلِىٌّ حَكِيمٌۭ",
-          "ref": "الشورى: 51"
+          "x": "ثُمَّ قَفَّيْنَا عَلَىٰٓ ءَاثَٰرِهِم بِرُسُلِنَا وَقَفَّيْنَا بِعِيسَى ٱبْنِ مَرْيَمَ وَءَاتَيْنَٰهُ ٱلْإِنجِيلَ وَجَعَلْنَا فِى قُلُوبِ ٱلَّذِينَ ٱتَّبَعُوهُ رَأْفَةًۭ وَرَحْمَةًۭ وَرَهْبَانِيَّةً ٱبْتَدَعُوهَا مَا كَتَبْنَٰهَا عَلَيْهِمْ إِلَّا ٱبْتِغَآءَ رِضْوَٰنِ ٱللَّهِ فَمَا رَعَوْهَا حَقَّ رِعَايَتِهَا ۖ فَـَٔاتَيْنَا ٱلَّذِينَ ءَامَنُوا۟ مِنْهُمْ أَجْرَهُمْ ۖ وَكَثِيرٌۭ مِّنْهُمْ فَٰسِقُونَ",
+          "ref": "الحديد: 27"
         },
         {
           "t": "q",
-          "x": "وَكَذَٰلِكَ أَوْحَيْنَآ إِلَيْكَ رُوحًۭا مِّنْ أَمْرِنَا ۚ مَا كُنتَ تَدْرِى مَا ٱلْكِتَٰبُ وَلَا ٱلْإِيمَٰنُ وَلَٰكِن جَعَلْنَٰهُ نُورًۭا نَّهْدِى بِهِۦ مَن نَّشَآءُ مِنْ عِبَادِنَا ۚ وَإِنَّكَ لَتَهْدِىٓ إِلَىٰ صِرَٰطٍۢ مُّسْتَقِيمٍۢ",
-          "ref": "الشورى: 52"
+          "x": "وَٱلْمُؤْمِنُونَ وَٱلْمُؤْمِنَٰتُ بَعْضُهُمْ أَوْلِيَآءُ بَعْضٍۢ ۚ يَأْمُرُونَ بِٱلْمَعْرُوفِ وَيَنْهَوْنَ عَنِ ٱلْمُنكَرِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤْتُونَ ٱلزَّكَوٰةَ وَيُطِيعُونَ ٱللَّهَ وَرَسُولَهُۥٓ ۚ أُو۟لَٰٓئِكَ سَيَرْحَمُهُمُ ٱللَّهُ ۗ إِنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌۭ",
+          "ref": "التوبة: 71"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «قَالَ لَهُ يَسُوعُ: «أَنَا هُوَ ٱلطَّرِيقُ وَٱلْحَقُّ وَٱلْحَيَاةُ. لَيْسَ أَحَدٌ يَأْتِي إِلَى ٱلْآبِ إِلَّا بِي.» (يوحنا 14:6)."
+          "x": "ومن الكتاب المقدس: «إِلَى كَنِيسَةِ ٱللهِ ٱلَّتِي فِي كُورِنْثُوسَ، ٱلْمُقَدَّسِينَ فِي ٱلْمَسِيحِ يَسُوعَ، ٱلْمَدْعُوِّينَ قِدِّيسِينَ مَعَ جَمِيعِ ٱلَّذِينَ يَدْعُونَ بِٱسْمِ رَبِّنَا يَسُوعَ ٱلْمَسِيحِ فِي كُلِّ مَكَانٍ، لَهُمْ وَلَنَا:» (1 كورنثوس 1:2)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتُمْ فَجِنْسٌ مُخْتَارٌ، وَكَهَنُوتٌ مُلُوكِيٌّ، أُمَّةٌ مُقَدَّسَةٌ، شَعْبُ ٱقْتِنَاءٍ، لِكَيْ تُخْبِرُوا بِفَضَائِلِ ٱلَّذِي دَعَاكُمْ مِنَ ٱلظُّلْمَةِ إِلَى نُورِهِ ٱلْعَجِيبِ.» (1 بطرس 2:9)."
         },
         {
           "t": "h2",
-          "x": "س 4: ما قول الكاثوليك في كتاباتها؟"
+          "x": "س 4: يقول الكاثوليكي: لماذا لا تعترفون ببركة صلوات تريزا للكنيسة؟"
         },
         {
           "t": "p",
-          "x": "الجواب: يرونها نورًا للكنيسة، ويعتمدونها في تعليم الصلاة والتأمل، ويحتفلون بها في عيد خاص في الخامس عشر من أكتوبر، ويدرس الرهبان مؤلفاتها، وقد جعلها بولس السادس معلمة للكنيسة سنة 1970م تقديرًا لتعليمها."
+          "x": "الجواب: نرد بأن دعاء الصالحين وهم أحياء نافع بالدعاء لهم لا بدعائهم أنفسهم بعد موتهم، والقرآن يقرر أن الأموات لا يسمعون، والكتاب يقول إن الأموات لا يعلمون شيئًا، فبركة التاريخ لا تتحول إلى شفاعة حاضرة بلا إذن الله."
         },
         {
           "t": "q",
-          "x": "مَّنِ ٱهْتَدَىٰ فَإِنَّمَا يَهْتَدِى لِنَفْسِهِۦ ۖ وَمَن ضَلَّ فَإِنَّمَا يَضِلُّ عَلَيْهَا ۚ وَلَا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ ۗ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًۭا",
-          "ref": "الإسراء: 15"
+          "x": "وَمَا يَسْتَوِى ٱلْأَحْيَآءُ وَلَا ٱلْأَمْوَٰتُ ۚ إِنَّ ٱللَّهَ يُسْمِعُ مَن يَشَآءُ ۖ وَمَآ أَنتَ بِمُسْمِعٍۢ مَّن فِى ٱلْقُبُورِ",
+          "ref": "فاطر: 22"
+        },
+        {
+          "t": "q",
+          "x": "وَمَنْ أَضَلُّ مِمَّن يَدْعُوا۟ مِن دُونِ ٱللَّهِ مَن لَّا يَسْتَجِيبُ لَهُۥٓ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ وَهُمْ عَن دُعَآئِهِمْ غَٰفِلُونَ",
+          "ref": "الأحقاف: 5"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «فَأَجَابَ وَقَالَ: «تُحِبُّ ٱلرَّبَّ إِلَهَكَ مِنْ كُلِّ قَلْبِكَ، وَمِنْ كُلِّ نَفْسِكَ، وَمِنْ كُلِّ قُدْرَتِكَ، وَمِنْ كُلِّ فِكْرِكَ، وَقَرِيبَكَ مِثْلَ نَفْسِكَ».» (لوقا 10:27)."
+          "x": "ومن الكتاب المقدس: «لِأَنَّ ٱلْأَحْيَاءَ يَعْلَمُونَ أَنَّهُمْ سَيَمُوتُونَ، أَمَّا ٱلْمَوْتَى فَلَا يَعْلَمُونَ شَيْئًا، وَلَيْسَ لَهُمْ أَجْرٌ بَعْدُ لِأَنَّ ذِكْرَهُمْ نُسِيَ.» (الجامعة 9:5)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَيْسَ ٱلْأَمْوَاتُ يُسَبِّحُونَ ٱلرَّبَّ، وَلَا مَنْ يَنْحَدِرُ إِلَى أَرْضِ ٱلسُّكُوتِ.» (المزامير 115:17)."
         },
         {
           "t": "h2",
-          "x": "س 5: ما موقف الإسلام من تصوفها؟"
+          "x": "س 5: يقول الكاثوليكي: تريزا نموذج للصلاة النسوية المتعمقة الروحية؟"
         },
         {
           "t": "p",
-          "x": "الجواب: يقدر الإسلام زهدها وصدق عبادتها، لكنه يرد دعوى الاتحاد بالله والكشف، فالله لا يوحى إلى أحد بعد خاتم النبيين، ولا يتحد بذي جسد، والعبادة الحق أن يعبد الإنسان ربه كما أمر من غير أحوال مبتدعة."
+          "x": "الجواب: نرد بأن القرآن يكرم المؤمنات العابدات بالتقوى والتوبة والقنوت، ولم يحصر العمق الروحي في راهبة واحدة، والكتاب يقول إن النساء المؤمنات يدعون يصلين بوقار وتقوى، فالنموذج لكل مؤمنة متقية لا لقديسة معلنة وحدها."
         },
         {
           "t": "q",
-          "x": "۞ وَمَا كَانَ لِبَشَرٍ أَن يُكَلِّمَهُ ٱللَّهُ إِلَّا وَحْيًا أَوْ مِن وَرَآئِ حِجَابٍ أَوْ يُرْسِلَ رَسُولًۭا فَيُوحِىَ بِإِذْنِهِۦ مَا يَشَآءُ ۚ إِنَّهُۥ عَلِىٌّ حَكِيمٌۭ",
-          "ref": "الشورى: 51"
+          "x": "إِنَّ ٱلْمُسْلِمِينَ وَٱلْمُسْلِمَٰتِ وَٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ وَٱلْقَٰنِتِينَ وَٱلْقَٰنِتَٰتِ وَٱلصَّٰدِقِينَ وَٱلصَّٰدِقَٰتِ وَٱلصَّٰبِرِينَ وَٱلصَّٰبِرَٰتِ وَٱلْخَٰشِعِينَ وَٱلْخَٰشِعَٰتِ وَٱلْمُتَصَدِّقِينَ وَٱلْمُتَصَدِّقَٰتِ وَٱلصَّٰٓئِمِينَ وَٱلصَّٰٓئِمَٰتِ وَٱلْحَٰفِظِينَ فُرُوجَهُمْ وَٱلْحَٰفِظَٰتِ وَٱلذَّٰكِرِينَ ٱللَّهَ كَثِيرًۭا وَٱلذَّٰكِرَٰتِ أَعَدَّ ٱللَّهُ لَهُم مَّغْفِرَةًۭ وَأَجْرًا عَظِيمًۭا",
+          "ref": "الأحزاب: 35"
         },
         {
           "t": "q",
-          "x": "قُلْ إِنَّمَآ أَنَا۠ بَشَرٌۭ مِّثْلُكُمْ يُوحَىٰٓ إِلَىَّ أَنَّمَآ إِلَٰهُكُمْ إِلَٰهٌۭ وَٰحِدٌۭ ۖ فَمَن كَانَ يَرْجُوا۟ لِقَآءَ رَبِّهِۦ فَلْيَعْمَلْ عَمَلًۭا صَٰلِحًۭا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِۦٓ أَحَدًۢا",
-          "ref": "الكهف: 110"
+          "x": "وَٱلْمُؤْمِنُونَ وَٱلْمُؤْمِنَٰتُ بَعْضُهُمْ أَوْلِيَآءُ بَعْضٍۢ ۚ يَأْمُرُونَ بِٱلْمَعْرُوفِ وَيَنْهَوْنَ عَنِ ٱلْمُنكَرِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤْتُونَ ٱلزَّكَوٰةَ وَيُطِيعُونَ ٱللَّهَ وَرَسُولَهُۥٓ ۚ أُو۟لَٰٓئِكَ سَيَرْحَمُهُمُ ٱللَّهُ ۗ إِنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌۭ",
+          "ref": "التوبة: 71"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: ««أَنَا ٱلرَّبُّ هَذَا ٱسْمِي، وَمَجْدِي لَا أُعْطِيهِ لِآخَرَ، وَلَا تَسْبِيحِي لِلْمَنْحُوتَاتِ.» (إشعياء 42:8)."
+          "x": "ومن الكتاب المقدس: «وَكَذَلِكَ أَنَّ ٱلنِّسَاءَ يُزَيِّنَّ ذَوَاتِهِنَّ بِلِبَاسِ ٱلْحِشْمَةِ، مَعَ وَرَعٍ وَتَعَقُّلٍ، لَا بِضَفَائِرَ أَوْ ذَهَبٍ أَوْ لَآلِئَ أَوْ مَلَابِسَ كَثِيرَةِ ٱلثَّمَنِ،» (1 تيموثاوس 2:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مُلَاحِظِينَ سِيرَتَكُنَّ ٱلطَّاهِرَةَ بِخَوْفٍ.» (1 بطرس 3:2)."
         },
         {
           "t": "h2",
-          "x": "س 6: ماذا نتعلم من اجتهاد تريزا؟"
+          "x": "س 6: يقول الكاثوليكي: إنكار قداسة تريزا ظلم لتاريخ روحي طويل؟"
         },
         {
           "t": "p",
-          "x": "الجواب: نتعلم الجد في العبادة والإخلاص وتركيز القلب على الله، ونترك ما خالف التوحيد من أقوال المتصوفة، والمسلم يقتدي بالنبيين والصالحين في حدود الكتاب والسنة، ويجعل الرسول أسوته الكاملة."
+          "x": "الجواب: نرد بأن التاريخ البشري لا يثبت عصمة ولا يبيح دعاء الأموات، والقرآن يجعل الميزان الوحي والعمل لا طول التقاليد، والكتاب يمدح المؤمنين المتقين جميعًا، فالإنصاف أن نذكر فضلها كراهبة مصلحة دون تقديس معلن ودعاء."
         },
         {
           "t": "q",
-          "x": "وَٱلَّذِينَ جَٰهَدُوا۟ فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا ۚ وَإِنَّ ٱللَّهَ لَمَعَ ٱلْمُحْسِنِينَ",
-          "ref": "العنكبوت: 69"
+          "x": "فَلِذَٰلِكَ فَٱدْعُ ۖ وَٱسْتَقِمْ كَمَآ أُمِرْتَ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ ۖ وَقُلْ ءَامَنتُ بِمَآ أَنزَلَ ٱللَّهُ مِن كِتَٰبٍۢ ۖ وَأُمِرْتُ لِأَعْدِلَ بَيْنَكُمُ ۖ ٱللَّهُ رَبُّنَا وَرَبُّكُمْ ۖ لَنَآ أَعْمَٰلُنَا وَلَكُمْ أَعْمَٰلُكُمْ ۖ لَا حُجَّةَ بَيْنَنَا وَبَيْنَكُمُ ۖ ٱللَّهُ يَجْمَعُ بَيْنَنَا ۖ وَإِلَيْهِ ٱلْمَصِيرُ",
+          "ref": "الشورى: 15"
         },
         {
           "t": "q",
-          "x": "لَّقَدْ كَانَ لَكُمْ فِى رَسُولِ ٱللَّهِ أُسْوَةٌ حَسَنَةٌۭ لِّمَن كَانَ يَرْجُوا۟ ٱللَّهَ وَٱلْيَوْمَ ٱلْءَاخِرَ وَذَكَرَ ٱللَّهَ كَثِيرًۭا",
-          "ref": "الأحزاب: 21"
+          "x": "أَلَآ إِنَّ أَوْلِيَآءَ ٱللَّهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+          "ref": "يونس: 62"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «فَلْيُضِئْ نُورُكُمْ هَكَذَا قُدَّامَ ٱلنَّاسِ، لِكَيْ يَرَوْا أَعْمَالَكُمُ ٱلْحَسَنَةَ، وَيُمَجِّدُوا أَبَاكُمُ ٱلَّذِي فِي ٱلسَّمَاوَاتِ.» (متى 5:16)."
+          "x": "ومن الكتاب المقدس: «اُذْكُرُوا مُرْشِدِيكُمُ ٱلَّذِينَ كَلَّمُوكُمْ بِكَلِمَةِ ٱللهِ. ٱنْظُرُوا إِلَى نِهَايَةِ سِيرَتِهِمْ فَتَمَثَّلُوا بِإِيمَانِهِمْ.» (عبرانيين 13:7)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِلَى كَنِيسَةِ ٱللهِ ٱلَّتِي فِي كُورِنْثُوسَ، ٱلْمُقَدَّسِينَ فِي ٱلْمَسِيحِ يَسُوعَ، ٱلْمَدْعُوِّينَ قِدِّيسِينَ مَعَ جَمِيعِ ٱلَّذِينَ يَدْعُونَ بِٱسْمِ رَبِّنَا يَسُوعَ ٱلْمَسِيحِ فِي كُلِّ مَكَانٍ، لَهُمْ وَلَنَا:» (1 كورنثوس 1:2)."
         }
       ],
       "es": [
         {
           "t": "h2",
-          "x": "Pregunta 1: ¿Quién es santa Teresa de Ávila?"
+          "x": "Pregunta 1: Dice el católico: ¿Teresa de Ávila es santa por sus visiones y comunión con Dios?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Una monja española nacida el año 1515 en Ávila, España; entró en la orden de las carmelitas, reformó su regla y fundó conventos, escribió obras de mística, murió el año 1582 y el papa Gregorio Quince la declaró santa el año 1622."
+          "x": "Respuesta: Respondemos que las visiones personales no prueban santidad ni doctrina obligatoria para otros; el Corán afirma que la guía es solo de Dios y que la profecía está sellada, y la Biblia dice que Satanás se disfraza como ángel de luz, así que no hay argumento en visión interior para protección de un ser humano."
         },
         {
           "t": "q",
-          "x": "¡Oh gentes! Ciertamente, os hemos creado a todos de varón y hembra, y os hemos hecho naciones y tribus, para que os reconozcáis unos a otros. Realmente, el más noble de vosotros ante Dios es aquel que es más profundamente consciente de Él. Ciertamente, Dios es omnisciente, consciente de todo.",
-          "ref": "Corán 49:13"
+          "x": "EN VERDAD, tú no puedes guiar a todos aquellos a los que amas: sino que Dios guía a quien quiere [ser guiado]; y es Él quien mejor sabe quienes se dejan guiar.",
+          "ref": "Corán 28:56"
+        },
+        {
+          "t": "q",
+          "x": "[Y sabed, Oh creyentes, que] Muhámmad no es el padre de ninguno de vuestros hombres, sino el Enviado de Dios y el Sello de todos los Profetas. Y Dios tiene en verdad pleno conocimiento de todo.",
+          "ref": "Corán 33:40"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Así alumbre vuestra luz delante de los hombres, para que vean vuestras obras buenas, y glorifiquen á vuestro Padre que está en los cielos.» (Mateo 5:16)."
+          "x": "De la Biblia: «Y no es maravilla, porque el mismo Satanás se transfigura en ángel de luz.» (2 Corintios 11:14)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y cuando mañana te preguntare tu hijo, diciendo: ¿Qué es esto? decirle has: Jehová nos sacó con mano fuerte de Egipto, de casa de servidumbre;» (Éxodo 13:14)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 2: ¿Cuáles fueron las obras más destacadas de Teresa de Ávila?"
+          "x": "Pregunta 2: Dice el católico: ¿los libros de Teresa sobre la oración interior nos enseñan la unión con Dios?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Reformó la orden de las carmelitas y llamó a la pobreza, el retiro y la meditación; fundó diecisiete conventos, escribió una autobiografía, cartas y obras como Camino de perfección y el Castillo interior, y Pablo Sexto la nombró doctora de la Iglesia el año 1970."
+          "x": "Respuesta: Respondemos que la oración interior en el Islam es súplica presente solo para Dios y no unión de encarnación; el Corán afirma la cercanía de Dios a sus siervos sin mezcla de esencia, y la Biblia dice que Dios está cerca del quebrantado de corazón, así que la unión mística es pretensión sin texto de revelación."
         },
         {
           "t": "q",
-          "x": "La piedad verdadera no consiste en volver el rostro hacia el este o hacia el oeste --piadoso, en verdad, es quien cree en Dios, en el Último Día, en los ángeles, en la revelación y en los profetas; y gasta de lo que tiene --a pesar de su apego a ello-- en sus parientes, en los huérfanos, los necesitados, los viajeros, los mendigos y en rescatar a otros del sometimiento; es constante en la oración y paga el impuesto de purificación; y [piadosos en verdad son] los que, cuando prometen, cumplen sus promesas, y son pacientes en la desgracia, en la adversidad y en los momentos de peligro: esos son los que han sido fieles a su palabra, y esos son los que han sido conscientes de Dios.",
-          "ref": "Corán 2:177"
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
+        },
+        {
+          "t": "q",
+          "x": "SI, EN VERDAD, Nosotros hemos creado al hombre y sabemos lo que su mente le susurra: pues estamos más cerca de él que su vena yugular.",
+          "ref": "Corán 50:16"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Mas cuando tú haces limosna, no sepa tu izquierda lo que hace tu derecha;» (Mateo 6:3)."
+          "x": "De la Biblia: «Cercano está Jehová á los quebrantados de corazón; y salvará á los contritos de espíritu.» (Salmos 34:18)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Para que todos sean una cosa; como tú, oh Padre, en mí, y yo en ti, que también ellos sean en nosotros una cosa: para que el mundo crea que tú me enviaste.» (Juan 17:21)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 3: ¿Qué significa la unión con Dios en la mística de Teresa?"
+          "x": "Pregunta 3: Dice el católico: Teresa reformó la Iglesia, ¿es santa por la reforma?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Describe en sus obras grados de oración hasta llegar a una unión espiritual con Dios, viendo en ello un amor en el que el siervo no se anula; es un sentido cercano a la encarnación divina en otros; el Corán muestra que nada se asemeja a Dios, que no se une a Su creación y que la revelación terminó con los enviados."
+          "x": "Respuesta: Respondemos que reformar un monacato en una iglesia no prueba santidad religiosa ante Dios; el Corán censura un monacato que inventaron y alaba la obra buena de los creyentes casados, y la Biblia dice que los santos son los creyentes todos, así que la reforma humana no concede protección."
         },
         {
           "t": "q",
-          "x": "Y no es dado a ningún mortal que Dios le hable si no es por inspiración súbita, o [como una voz, por así decirlo,] desde detrás de un velo, o mandando a un enviado para que revele, con Su venia, lo que Él quiera [revelar]: pues Él es, ciertamente, excelso, sabio.",
-          "ref": "Corán 42:51"
+          "x": "Y luego hicimos que [otros] enviados Nuestros siguieran sus pasos; y [pasado un tiempo] hicimos que les siguiera Jesús, hijo de María, a quien dimos el Evangelio; y pusimos en los corazones de los que [realmente] le seguían compasión y misericordia. En cuanto al monacato --no se lo ordenamos Nosotros: lo inventaron ellos buscando la complacencia de Dios. Pero no [siempre] lo observaron como debían: recompensamos, entonces, a aquellos que [realmente] habían llegado a creer, pero muchos se volvieron perversos.",
+          "ref": "Corán 57:27"
         },
         {
           "t": "q",
-          "x": "Y así, también, [Oh Muhámmad,] te hemos revelado un mensaje vivificante, [que te llega] por mandato Nuestro.[Antes de que te llegara este mensaje,] tú no sabías qué era la revelación, ni [lo que implica] la fe: pero [ahora] hemos hecho de este [mensaje] una luz con la que guiamos a quien queremos de Nuestros siervos: y, ciertamente, tú has de guiar también [a los hombres por medio de él] al camino recto –",
-          "ref": "Corán 42:52"
+          "x": "Y LOS creyentes y las creyentes están próximos unos de otros: [todos] ellos ordenan la conducta recta y prohiben la conducta inmoral, son constantes en la oración, pagan el impuesto de purificación y obedecen a Dios y a Su Enviado. Sobre esos derramará Dios Su misericordia: en verdad, Dios es todopoderoso, sabio.",
+          "ref": "Corán 9:71"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Jesús le dice: Yo soy el camino, y la verdad, y la vida: nadie viene al Padre, sino por mí.» (Juan 14:6)."
+          "x": "De la Biblia: «A la iglesia de Dios que está en Corinto, santificados en Cristo Jesús, llamados santos, y á todos los que invocan el nombre de nuestro Señor Jesucristo en cualquier lugar, Señor de ellos y nuestro:» (1 Corintios 1:2)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas vosotros sois linaje escogido, real sacerdocio, gente santa, pueblo adquirido, para que anunciéis las virtudes de aquel que os ha llamado de las tinieblas á su luz admirable:» (1 Pedro 2:9)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 4: ¿Qué dicen los católicos de sus escritos?"
+          "x": "Pregunta 4: Dice el católico: ¿por qué no reconocéis la bendición de las oraciones de Teresa para la Iglesia?"
         },
         {
           "t": "p",
-          "x": "Respuesta: La tienen por luz de la Iglesia, se apoyan en ella para enseñar oración y meditación, la celebran con fiesta propia el quince de octubre, los religiosos estudian sus obras, y Pablo Sexto la hizo doctora de la Iglesia el año 1970 por su enseñanza."
+          "x": "Respuesta: Respondemos que la súplica de los virtuosos en vida aprovecha orando por ellos y no invocándolos a ellos mismos tras su muerte; el Corán afirma que los muertos no oyen, y la Biblia dice que los muertos no saben nada, así que la bendición histórica no se convierte en intercesión presente sin permiso de Dios."
         },
         {
           "t": "q",
-          "x": "Quien elija seguir el camino recto, lo sigue sólo en beneficio propio; y quien elija extraviarse, se extravía sólo en detrimento propio; y nadie habrá de soportar la carga de otro.Además, no castigamos [a una comunidad por el mal que hayan hecho] hasta haberles hecho llegar a un enviado.",
-          "ref": "Corán 17:15"
+          "x": "como tampoco lo son los vivos y los muertos [de corazón].Ciertamente, [Oh Muhámmad,] Dios puede hacer oír a quien Él quiera, mientras que tú no puedes hacer que oigan quienes están [muertos de corazón como los muertos] en sus tumbas:",
+          "ref": "Corán 35:22"
+        },
+        {
+          "t": "q",
+          "x": "¿Y quién puede estar más extraviado que el que invoca, en lugar de Dios, a lo que no habrá de responderle, ni ahora ni en el Día de la Resurrección, y que ni siquiera es consciente de estar siendo invocado, –",
+          "ref": "Corán 46:5"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Y él respondiendo, dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de todas tus fuerzas, y de todo tu entendimiento; y á tu prójimo como á ti mismo.» (Lucas 10:27)."
+          "x": "De la Biblia: «Porque los que viven saben que han de morir: mas los muertos nada saben, ni tienen más paga; porque su memoria es puesta en olvido.» (Eclesiastés 9:5)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No alabarán los muertos á JAH, ni cuantos descienden al silencio;» (Salmos 115:17)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 5: ¿Cuál es la postura del Islam ante su mística?"
+          "x": "Pregunta 5: Dice el católico: ¿Teresa es modelo de oración femenina profundamente espiritual?"
         },
         {
           "t": "p",
-          "x": "Respuesta: El Islam aprecia su austeridad y su sinceridad en la adoración, pero rechaza la pretensión de unión con Dios y de descubrimiento: Dios no revela a nadie después del sello de los profetas ni se une a un cuerpo; la adoración verdadera es que el hombre adore a su Señor como mandó, sin estados inventados."
+          "x": "Respuesta: Respondemos que el Corán honra a las creyentes adoradoras con piedad, arrepentimiento y devoción, y no limitó la profundidad espiritual a una sola monja; la Biblia dice que las mujeres creyentes oran con pudor y piedad, así que el modelo es toda creyente piadosa y no solo una santa declarada."
         },
         {
           "t": "q",
-          "x": "Y no es dado a ningún mortal que Dios le hable si no es por inspiración súbita, o [como una voz, por así decirlo,] desde detrás de un velo, o mandando a un enviado para que revele, con Su venia, lo que Él quiera [revelar]: pues Él es, ciertamente, excelso, sabio.",
-          "ref": "Corán 42:51"
+          "x": "EN VERDAD, para [todos] los hombres y mujeres que se han sometido a Dios, los creyentes y las creyentes, los hombres y mujeres realmente devotos, los hombres y mujeres fieles a su palabra, los hombres y mujeres pacientes en la adversidad, los hombres y mujeres humildes [ante Dios], los hombres y mujeres que dan limosna, los abstinentes y las abstinentes, los hombres y mujeres que guardan su castidad, y los hombres y mujeres que recuerdan mucho a Dios: para [todos] ellos ha preparado Dios perdón de los pecados y una magnífica recompensa.",
+          "ref": "Corán 33:35"
         },
         {
           "t": "q",
-          "x": "Di [Oh Profeta]: “¡Soy sólo un mortal como todos vosotros. Me ha sido revelado que vuestro Dios es un Dios Único. Así pues, quien espere [con anhelo y temor] el encuentro con su Sustentador [en el Día del Juicio], que haga buenas obras, y que no atribuya parte en la adoración debida a su Sustentador a nadie ni a nada!”",
-          "ref": "Corán 18:110"
+          "x": "Y LOS creyentes y las creyentes están próximos unos de otros: [todos] ellos ordenan la conducta recta y prohiben la conducta inmoral, son constantes en la oración, pagan el impuesto de purificación y obedecen a Dios y a Su Enviado. Sobre esos derramará Dios Su misericordia: en verdad, Dios es todopoderoso, sabio.",
+          "ref": "Corán 9:71"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Yo Jehová: este es mi nombre; y á otro no daré mi gloria, ni mi alabanza á esculturas.» (Isaías 42:8)."
+          "x": "De la Biblia: «Asimismo también las mujeres, ataviándose en hábito honesto, con vergüenza y modestia; no con cabellos encrespados, ú oro, ó perlas, ó vestidos costosos,» (1 Timoteo 2:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Considerando vuestra casta conversación, que es en temor.» (1 Pedro 3:2)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 6: ¿Qué aprendemos del esfuerzo de Teresa?"
+          "x": "Pregunta 6: Dice el católico: ¿negar la santidad de Teresa es injusticia con una larga historia espiritual?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Aprendemos la seriedad en la adoración, la sinceridad y concentrar el corazón en Dios, y dejamos lo que contradice el monoteísmo en las palabras de los místicos; el musulmán imita a profetas y justos dentro del Corán y la Sunna, y toma al Mensajero por ejemplo completo."
+          "x": "Respuesta: Respondemos que la historia humana no prueba protección ni permite invocar a los muertos; el Corán hace la balanza la revelación y la obra y no la longitud de tradiciones, y la Biblia alaba a los creyentes piadosos todos, así que lo justo es mencionar su mérito como monja reformadora sin santificación declarada ni invocación."
         },
         {
           "t": "q",
-          "x": "Pero a los que luchan esforzadamente por Nuestra causa --sin duda les guiaremos por caminos que conducen a Nosotros: pues, ciertamente, Dios está en verdad con quienes hacen el bien.",
-          "ref": "Corán 29:69"
+          "x": "Por esto, llama, pues, [a toda la humanidad], y persevera en el camino recto, como te ha sido ordenado [por Dios]; y no sigas sus caprichos, sino di:“Creo en toda la revelación que Dios ha hecho descender; y me ha sido ordenado que promueva la equidad en vuestras discrepancias. Dios es nuestro Sustentador y también vuestro Sustentador. Nuestro será el fruto de nuestras acciones y vuestro el fruto de las vuestras. Entre nosotros y vosotros no hay discusión: Dios nos reunirá a todos –pues hacia Él es el retorno.”",
+          "ref": "Corán 42:15"
         },
         {
           "t": "q",
-          "x": "VERDADERAMENTE, en el Enviado de Dios tenéis un buen ejemplo para todo aquel que tiene puesta su esperanza [con anhelo y temor] en Dios y en el Último Día, y que recuerda mucho a Dios.",
-          "ref": "Corán 33:21"
+          "x": "¡Oh, en verdad, quienes están próximos a Dios --nada tienen que temer y no se lamentarán:",
+          "ref": "Corán 10:62"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Así alumbre vuestra luz delante de los hombres, para que vean vuestras obras buenas, y glorifiquen á vuestro Padre que está en los cielos.» (Mateo 5:16)."
+          "x": "De la Biblia: «Acordaos de vuestros pastores, que os hablaron la palabra de Dios; la fe de los cuales imitad, considerando cuál haya sido el éxito de su conducta.» (Hebreos 13:7)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «A la iglesia de Dios que está en Corinto, santificados en Cristo Jesús, llamados santos, y á todos los que invocan el nombre de nuestro Señor Jesucristo en cualquier lugar, Señor de ellos y nuestro:» (1 Corintios 1:2)."
         }
       ]
     },
@@ -267,13 +345,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "تريزا الأفيلية راهبة إسبانية أصلحت رهبانية الكرمليين وكتبت في التصوف، وأُعلنت قديسة سنة 1622 ومعلمة للكنيسة سنة 1970. والإسلام يقدر صدق عبادتها وزهدها ولا يقبل ما خالف التوحيد من دعاوى الاتحاد."
+          "x": "الردود تثبت أن الرؤى والاتحاد الصوفي لا يثبتان قداسة ولا عقيدة، وأن الصلاة دعاء حاضر لله وحده بلا حلول، وأن إصلاح الرهبنة لا عصمة، وأن دعاء الأموات باطل مهما طال تاريخه."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "Teresa de Ávila fue una monja española que reformó las carmelitas y escribió de mística; fue declarada santa en 1622 y doctora de la Iglesia en 1970. El Islam aprecia su piedad y austeridad y no acepta las pretensiones contrarias al monoteísmo."
+          "x": "Las respuestas prueban que visiones y unión mística no prueban santidad ni doctrina, que la oración es súplica presente solo para Dios sin encarnación, que reformar el monacato no es protección, y que invocar a los muertos es vano por larga que sea su historia."
         }
       ]
     }

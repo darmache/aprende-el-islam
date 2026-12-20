@@ -13,13 +13,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "يعرض الدرس انشقاق سنة 1054م بين الكنيستين الرومانية والشرقية وأسبابه من سلطة البابا وإضافة الأقنوم، وآثاره في العلاقة بينهما، ومحاولات الوحدة وصلوات رفع الحروم، وموقف الإسلام من الخلاف والفرقة."
+          "x": "هنا نواجه تبرير الانشقاق المشهور: أن الشرقيين انفصلوا ظلمًا عن روما، ونرد بأن سببه إصرار روما على سلطة البابا وإضافة الأقنوم، وأن القرآن يذم الفرقة ويأمر بالاعتصام بحبل الله."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "La lección presenta el cisma del año 1054 entre las iglesias romana y oriental, sus causas como la autoridad del Papa y la añadidura del Espíritu, sus efectos en la relación entre ambas, los intentos de unidad, el levantamiento de las excomuniones y la postura del Islam ante la división."
+          "x": "Aquí enfrentamos la justificación conocida del cisma: que los orientales se separaron injustamente de Roma, y respondemos que su causa fue la insistencia de Roma en la autoridad papal y la añadidura del Espíritu, y que el Corán censura la división y manda asirse al pacto de Dios."
         }
       ]
     },
@@ -27,52 +27,16 @@
       "ar": [
         {
           "t": "h2",
-          "x": "س 1: ما الانشقاق العظيم بين الكنيستين؟"
+          "x": "س 1: يقول الكاثوليكي: انفصال الشرقيين عن روما كسر وحدة الكنيسة؟"
         },
         {
           "t": "p",
-          "x": "الجواب: هو الانقسام الذي تم سنة 1054م بين كنيسة روما الكاثوليكية وكنيسة القسطنطينية الأرثوذكسية، فتباعدتا في الإدارة والعقيدة والطقس قرونًا، ثم تبادلتا الحرمان، وقد سبقته خلافات حول سلطة البابا وإضافة الروح القدس إلى الآب والابن، والإسلام يذم الفرقة ويأمر بالاعتصام بحبل الله."
+          "x": "الجواب: نرد بأن الانشقاق سنة 1054م سببه إصرار روما على سلطة البابا على الكنيسة كلها وإضافة من الآب إلى قانون الإيمان، والقرآن يذم الفرقة ويأمر بالاعتصام بحبل الله، والكتاب يدعو إلى الوحدة في الحق لا في الخضوع لسلطة بشرية."
         },
         {
           "t": "q",
           "x": "وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًۭا وَلَا تَفَرَّقُوا۟ ۚ وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءًۭ فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِۦٓ إِخْوَٰنًۭا وَكُنتُمْ عَلَىٰ شَفَا حُفْرَةٍۢ مِّنَ ٱلنَّارِ فَأَنقَذَكُم مِّنْهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَهْتَدُونَ",
           "ref": "ال عمران: 103"
-        },
-        {
-          "t": "q",
-          "x": "مِنَ ٱلَّذِينَ فَرَّقُوا۟ دِينَهُمْ وَكَانُوا۟ شِيَعًۭا ۖ كُلُّ حِزْبٍۭ بِمَا لَدَيْهِمْ فَرِحُونَ",
-          "ref": "الروم: 32"
-        },
-        {
-          "t": "q",
-          "x": "۞ شَرَعَ لَكُم مِّنَ ٱلدِّينِ مَا وَصَّىٰ بِهِۦ نُوحًۭا وَٱلَّذِىٓ أَوْحَيْنَآ إِلَيْكَ وَمَا وَصَّيْنَا بِهِۦٓ إِبْرَٰهِيمَ وَمُوسَىٰ وَعِيسَىٰٓ ۖ أَنْ أَقِيمُوا۟ ٱلدِّينَ وَلَا تَتَفَرَّقُوا۟ فِيهِ ۚ كَبُرَ عَلَى ٱلْمُشْرِكِينَ مَا تَدْعُوهُمْ إِلَيْهِ ۚ ٱللَّهُ يَجْتَبِىٓ إِلَيْهِ مَن يَشَآءُ وَيَهْدِىٓ إِلَيْهِ مَن يُنِيبُ",
-          "ref": "الشورى: 13"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «لِيَكُونَ ٱلْجَمِيعُ وَاحِدًا، كَمَا أَنَّكَ أَنْتَ أَيُّهَا ٱلْآبُ فِيَّ وَأَنَا فِيكَ، لِيَكُونُوا هُمْ أَيْضًا وَاحِدًا فِينَا، لِيُؤْمِنَ ٱلْعَالَمُ أَنَّكَ أَرْسَلْتَنِي.» (يوحنا 17:21)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «وَلَكِنَّنِي أَطْلُبُ إِلَيْكُمْ أَيُّهَا ٱلْإِخْوَةُ، بِٱسْمِ رَبِّنَا يَسُوعَ ٱلْمَسِيحِ، أَنْ تَقُولُوا جَمِيعُكُمْ قَوْلًا وَاحِدًا، وَلَا يَكُونَ بَيْنَكُمُ ٱنْشِقَاقَاتٌ، بَلْ كُونُوا كَامِلِينَ فِي فِكْرٍ وَاحِدٍ وَرَأْيٍ وَاحِدٍ،» (1 كورنثوس 1:10)."
-        },
-        {
-          "t": "h2",
-          "x": "س 2: ما أسباب الخلاف بين الكنيستين؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: منها الخلاف في سلطة البابا على الكنيسة كلها، وإضافة عبارة من الآب إلى قانون الإيمان، وتناول الخبز المختمر والفطير، وتزوج الكهنة، وصبغ التثليث، والانقسام اللغوي والثقافي بين اليونان واللاتين، والقرآن يبين أن الله لم يفرض على الناس إلا دينًا واحدًا."
-        },
-        {
-          "t": "q",
-          "x": "۞ شَرَعَ لَكُم مِّنَ ٱلدِّينِ مَا وَصَّىٰ بِهِۦ نُوحًۭا وَٱلَّذِىٓ أَوْحَيْنَآ إِلَيْكَ وَمَا وَصَّيْنَا بِهِۦٓ إِبْرَٰهِيمَ وَمُوسَىٰ وَعِيسَىٰٓ ۖ أَنْ أَقِيمُوا۟ ٱلدِّينَ وَلَا تَتَفَرَّقُوا۟ فِيهِ ۚ كَبُرَ عَلَى ٱلْمُشْرِكِينَ مَا تَدْعُوهُمْ إِلَيْهِ ۚ ٱللَّهُ يَجْتَبِىٓ إِلَيْهِ مَن يَشَآءُ وَيَهْدِىٓ إِلَيْهِ مَن يُنِيبُ",
-          "ref": "الشورى: 13"
-        },
-        {
-          "t": "q",
-          "x": "وَلَا تَكُونُوا۟ كَٱلَّذِينَ تَفَرَّقُوا۟ وَٱخْتَلَفُوا۟ مِنۢ بَعْدِ مَا جَآءَهُمُ ٱلْبَيِّنَٰتُ ۚ وَأُو۟لَٰٓئِكَ لَهُمْ عَذَابٌ عَظِيمٌۭ",
-          "ref": "ال عمران: 105"
         },
         {
           "t": "q",
@@ -85,113 +49,93 @@
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «لِأَنِّي أُخْبِرْتُ عَنْكُمْ يَا إِخْوَتِي مِنْ أَهْلِ خُلُوِي أَنَّ بَيْنَكُمْ خُصُومَاتٍ.» (1 كورنثوس 1:11)."
-        },
-        {
-          "t": "h2",
-          "x": "س 3: ما أثر الانشقاق على العلاقة بين الكنيستين؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: أدى إلى انفصالهما الإداري والعقدي، ثم إلى حملة الصليبيين على القسطنطينية سنة 1204م ونهبها، وبقي كل طرف يدعي أحقيته بالكنيسة الجامعة، ومع ذلك تجددت محاولات الوحدة في مجامع عدة، ورفع البابا بولس السادس والرئيس أثيناغوراس الحروم سنة 1965م."
-        },
-        {
-          "t": "q",
-          "x": "وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًۭا وَلَا تَفَرَّقُوا۟ ۚ وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءًۭ فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِۦٓ إِخْوَٰنًۭا وَكُنتُمْ عَلَىٰ شَفَا حُفْرَةٍۢ مِّنَ ٱلنَّارِ فَأَنقَذَكُم مِّنْهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَهْتَدُونَ",
-          "ref": "ال عمران: 103"
-        },
-        {
-          "t": "q",
-          "x": "يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍۢ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًۭا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌۭ",
-          "ref": "الحجرات: 13"
-        },
-        {
-          "t": "q",
-          "x": "وَمِنَ ٱلَّذِينَ قَالُوٓا۟ إِنَّا نَصَٰرَىٰٓ أَخَذْنَا مِيثَٰقَهُمْ فَنَسُوا۟ حَظًّۭا مِّمَّا ذُكِّرُوا۟ بِهِۦ فَأَغْرَيْنَا بَيْنَهُمُ ٱلْعَدَاوَةَ وَٱلْبَغْضَآءَ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ ۚ وَسَوْفَ يُنَبِّئُهُمُ ٱللَّهُ بِمَا كَانُوا۟ يَصْنَعُونَ",
-          "ref": "المائـدة: 14"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «فَأَنَا أَعْنِي هَذَا: أَنَّ كُلَّ وَاحِدٍ مِنْكُمْ يَقُولُ: «أَنَا لِبُولُسَ»، وَ«أَنَا لِأَبُلُّوسَ»، وَ«أَنَا لِصَفَا»، وَ«أَنَا لِلْمَسِيحِ».» (1 كورنثوس 1:12)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «أَنَا فِيهِمْ وَأَنْتَ فِيَّ لِيَكُونُوا مُكَمَّلِينَ إِلَى وَاحِدٍ، وَلِيَعْلَمَ ٱلْعَالَمُ أَنَّكَ أَرْسَلْتَنِي، وَأَحْبَبْتَهُمْ كَمَا أَحْبَبْتَنِي.» (يوحنا 17:23)."
-        },
-        {
-          "t": "h2",
-          "x": "س 4: ما موقف الإسلام من اختلاف الطوائف المسيحية؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: يرى الإسلام أن اختلافهم نتيجة ترك بعضهم ما ذُكّروا به واتباع أهواء واجتهادات بشرية، ويأمر المسلمين بألا يكونوا مثلهم في التفرق والتنازع، ويقرر أن الله يحكم بينهم يوم القيامة فيما كانوا فيه يختلفون، والقرآن يبين أنه لو شاء الله لجعل الناس أمة واحدة."
-        },
-        {
-          "t": "q",
-          "x": "وَمِنَ ٱلَّذِينَ قَالُوٓا۟ إِنَّا نَصَٰرَىٰٓ أَخَذْنَا مِيثَٰقَهُمْ فَنَسُوا۟ حَظًّۭا مِّمَّا ذُكِّرُوا۟ بِهِۦ فَأَغْرَيْنَا بَيْنَهُمُ ٱلْعَدَاوَةَ وَٱلْبَغْضَآءَ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ ۚ وَسَوْفَ يُنَبِّئُهُمُ ٱللَّهُ بِمَا كَانُوا۟ يَصْنَعُونَ",
-          "ref": "المائـدة: 14"
-        },
-        {
-          "t": "q",
-          "x": "وَلَا تَكُونُوا۟ كَٱلَّذِينَ تَفَرَّقُوا۟ وَٱخْتَلَفُوا۟ مِنۢ بَعْدِ مَا جَآءَهُمُ ٱلْبَيِّنَٰتُ ۚ وَأُو۟لَٰٓئِكَ لَهُمْ عَذَابٌ عَظِيمٌۭ",
-          "ref": "ال عمران: 105"
-        },
-        {
-          "t": "q",
-          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
-          "ref": "المائـدة: 48"
-        },
-        {
-          "t": "p",
           "x": "ومن الكتاب المقدس: «وَلَكِنَّنِي أَطْلُبُ إِلَيْكُمْ أَيُّهَا ٱلْإِخْوَةُ، بِٱسْمِ رَبِّنَا يَسُوعَ ٱلْمَسِيحِ، أَنْ تَقُولُوا جَمِيعُكُمْ قَوْلًا وَاحِدًا، وَلَا يَكُونَ بَيْنَكُمُ ٱنْشِقَاقَاتٌ، بَلْ كُونُوا كَامِلِينَ فِي فِكْرٍ وَاحِدٍ وَرَأْيٍ وَاحِدٍ،» (1 كورنثوس 1:10)."
         },
         {
+          "t": "h2",
+          "x": "س 2: يقول الكاثوليكي: إضافة الأقنوم من الآب والابن عقيدة صحيحة؟"
+        },
+        {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «وَأَطْلُبُ إِلَيْكُمْ أَيُّهَا ٱلْإِخْوَةُ أَنْ تُلَاحِظُوا ٱلَّذِينَ يَصْنَعُونَ ٱلشِّقَاقَاتِ وَٱلْعَثَرَاتِ، خِلَافًا لِلتَّعْلِيمِ ٱلَّذِي تَعَلَّمْتُمُوهُ، وَأَعْرِضُوا عَنْهُمْ.» (رومية 16:17)."
+          "x": "الجواب: نرد بأن القرآن يقرر أن الروح وحي من الله لا إله ثالث، وإضافة لاهوتية لاحقة بقرار غربي لم تقرها المسيحية الأولى، والكتاب نفسه يعلن وحدانية الرب، فالخلاف في أصل الألوهية لا مجرد صيغة."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+          "ref": "النحل: 102"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا ٱلْمُعَزِّي، ٱلرُّوحُ ٱلْقُدُسُ، ٱلَّذِي سَيُرْسِلُهُ ٱلْآبُ بِٱسْمِي، فَهُوَ يُعَلِّمُكُمْ كُلَّ شَيْءٍ، وَيُذَكِّرُكُمْ بِكُلِّ مَا قُلْتُهُ لَكُمْ.» (يوحنا 14:26)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
         },
         {
           "t": "h2",
-          "x": "س 5: كيف ينظر المسلم إلى الانشقاق بين الكنيستين؟"
+          "x": "س 3: يقول الكاثوليكي: سلطة البابا على الشرقيين شرعية تاريخية؟"
         },
         {
           "t": "p",
-          "x": "الجواب: يراه تاريخًا بشريًا ناتجًا عن تحول الدين إلى مؤسسة سلطة، ويستفيد منه دروسًا في وجوب رد الأمر إلى الوحي وعدم الابتداع في الدين، ويحذر المسلمين من تكرار التمزق والتنازع، والقرآن يبين أن الذين تفرقوا في دينهم ليسوا من النبي وأنه بريء مما يعملون."
+          "x": "الجواب: نرد بأن الكتاب لم يقرر بابوية لبطرس ولا توريث سلطته، وتطورت سلطنة روما عبر قرون بالمجامع والسياسة، والقرآن يقرر أن الحكم لله وحده، فالشرعية التاريخية للهيمنة لا تثبت وحيًا."
         },
         {
           "t": "q",
-          "x": "إِنَّ ٱلَّذِينَ فَرَّقُوا۟ دِينَهُمْ وَكَانُوا۟ شِيَعًۭا لَّسْتَ مِنْهُمْ فِى شَىْءٍ ۚ إِنَّمَآ أَمْرُهُمْ إِلَى ٱللَّهِ ثُمَّ يُنَبِّئُهُم بِمَا كَانُوا۟ يَفْعَلُونَ",
-          "ref": "الأنعام: 159"
+          "x": "أَمْ لَهُمْ شُرَكَٰٓؤُا۟ شَرَعُوا۟ لَهُم مِّنَ ٱلدِّينِ مَا لَمْ يَأْذَنۢ بِهِ ٱللَّهُ ۚ وَلَوْلَا كَلِمَةُ ٱلْفَصْلِ لَقُضِىَ بَيْنَهُمْ ۗ وَإِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌۭ",
+          "ref": "الشورى: 21"
         },
         {
           "t": "q",
-          "x": "مِنَ ٱلَّذِينَ فَرَّقُوا۟ دِينَهُمْ وَكَانُوا۟ شِيَعًۭا ۖ كُلُّ حِزْبٍۭ بِمَا لَدَيْهِمْ فَرِحُونَ",
-          "ref": "الروم: 32"
-        },
-        {
-          "t": "q",
-          "x": "وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًۭا وَلَا تَفَرَّقُوا۟ ۚ وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءًۭ فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِۦٓ إِخْوَٰنًۭا وَكُنتُمْ عَلَىٰ شَفَا حُفْرَةٍۢ مِّنَ ٱلنَّارِ فَأَنقَذَكُم مِّنْهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَهْتَدُونَ",
-          "ref": "ال عمران: 103"
+          "x": "قُلِ ٱللَّهُمَّ مَٰلِكَ ٱلْمُلْكِ تُؤْتِى ٱلْمُلْكَ مَن تَشَآءُ وَتَنزِعُ ٱلْمُلْكَ مِمَّن تَشَآءُ وَتُعِزُّ مَن تَشَآءُ وَتُذِلُّ مَن تَشَآءُ ۖ بِيَدِكَ ٱلْخَيْرُ ۖ إِنَّكَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌۭ",
+          "ref": "ال عمران: 26"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «هَلِ ٱنْقَسَمَ ٱلْمَسِيحُ؟ أَلَعَلَّ بُولُسَ صُلِبَ لِأَجْلِكُمْ، أَمْ بِٱسْمِ بُولُسَ ٱعْتَمَدْتُمْ؟» (1 كورنثوس 1:13)."
+          "x": "ومن الكتاب المقدس: «وَأَنَا أَقُولُ لَكَ أَيْضًا: أَنْتَ بُطْرُسُ، وَعَلَى هَذِهِ ٱلصَّخْرَةِ أَبْنِي كَنِيسَتِي، وَأَبْوَابُ ٱلْجَحِيمِ لَنْ تَقْوَى عَلَيْهَا.» (متى 16:18)."
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «وَأَطْلُبُ إِلَيْكُمْ أَيُّهَا ٱلْإِخْوَةُ أَنْ تُلَاحِظُوا ٱلَّذِينَ يَصْنَعُونَ ٱلشِّقَاقَاتِ وَٱلْعَثَرَاتِ، خِلَافًا لِلتَّعْلِيمِ ٱلَّذِي تَعَلَّمْتُمُوهُ، وَأَعْرِضُوا عَنْهُمْ.» (رومية 16:17)."
+          "x": "ومن الكتاب المقدس: «سَمِعْتُمْ أَنِّي قُلْتُ لَكُمْ: أَنَا أَذْهَبُ ثُمَّ آتِي إِلَيْكُمْ. لَوْ كُنْتُمْ تُحِبُّونَنِي لَكُنْتُمْ تَفْرَحُونَ لِأَنِّي قُلْتُ أَمْضِي إِلَى ٱلْآبِ، لِأَنَّ أَبِي أَعْظَمُ مِنِّي.» (يوحنا 14:28)."
         },
         {
           "t": "h2",
-          "x": "س 6: ما ثمار الحوار والحاجة إلى الوحدة بين الأديان؟"
+          "x": "س 4: يقول الكاثوليكي: الحملة الصليبية على القسطنطينية 1204م خطأ فردي؟"
         },
         {
           "t": "p",
-          "x": "الجواب: الحوار يقلل العداء ويحفظ الدماء ويجمع على المشترك في مواجهة الإلحاد والظلم، ويقرب إلى كلمة سواء، مع بقاء الاختلاف العقدي وحسابه لله، والقرآن يأمر بالاعتصام بحبل الله وبالمجادلة بالتي هي أحسن، والكتاب يدعو إلى الوحدة والمحبة والسلام."
+          "x": "الجواب: نرد بأن نهب القسطنطينية بأيدي صليبيين كاثوليك باسم المسيح جريمة مؤسسية لا خطأ فرد، والقرآن حرم العدوان وسفك الدم البريء، والكتاب يقول إن من أخذ السيف بالسيف يهلك، فالإدانة للمؤسسة المعتدية."
         },
         {
           "t": "q",
-          "x": "وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًۭا وَلَا تَفَرَّقُوا۟ ۚ وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءًۭ فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِۦٓ إِخْوَٰنًۭا وَكُنتُمْ عَلَىٰ شَفَا حُفْرَةٍۢ مِّنَ ٱلنَّارِ فَأَنقَذَكُم مِّنْهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَهْتَدُونَ",
-          "ref": "ال عمران: 103"
+          "x": "وَقَٰتِلُوا۟ فِى سَبِيلِ ٱللَّهِ ٱلَّذِينَ يُقَٰتِلُونَكُمْ وَلَا تَعْتَدُوٓا۟ ۚ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْمُعْتَدِينَ",
+          "ref": "البقرة: 190"
+        },
+        {
+          "t": "q",
+          "x": "مِنْ أَجْلِ ذَٰلِكَ كَتَبْنَا عَلَىٰ بَنِىٓ إِسْرَٰٓءِيلَ أَنَّهُۥ مَن قَتَلَ نَفْسًۢا بِغَيْرِ نَفْسٍ أَوْ فَسَادٍۢ فِى ٱلْأَرْضِ فَكَأَنَّمَا قَتَلَ ٱلنَّاسَ جَمِيعًۭا وَمَنْ أَحْيَاهَا فَكَأَنَّمَآ أَحْيَا ٱلنَّاسَ جَمِيعًۭا ۚ وَلَقَدْ جَآءَتْهُمْ رُسُلُنَا بِٱلْبَيِّنَٰتِ ثُمَّ إِنَّ كَثِيرًۭا مِّنْهُم بَعْدَ ذَٰلِكَ فِى ٱلْأَرْضِ لَمُسْرِفُونَ",
+          "ref": "المائـدة: 32"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «رُدَّ سَيْفَكَ إِلَى مَكَانِهِ. لِأَنَّ كُلَّ ٱلَّذِينَ يَأْخُذُونَ ٱلسَّيْفَ بِٱلسَّيْفِ يَهْلِكُونَ!» (متى 26:52)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَرْجُلُهُمْ إِلَى ٱلشَّرِّ تَجْرِي، وَتُسْرِعُ إِلَى سَفْكِ ٱلدَّمِ ٱلزَّكِيِّ. أَفْكَارُهُمْ أَفْكَارُ إِثْمٍ. فِي طُرُقِهِمِ ٱغْتِصَابٌ وَسَحْقٌ.» (إشعياء 59:7)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الكاثوليكي: رفع الحروم سنة 1965م أنهى الخلاف؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن رفع الحروم سنة 1965م خطوة محبة لكنها لم تحل خلاف سلطة البابا والأقنوم والأسرار، والقرآن يدعو إلى كلمة سواء هي التوحيد وحده، والكتاب يقرر وحدانية الرب، فالخلاف العقدي باقٍ رغم رفع الحرم الشكلي."
         },
         {
           "t": "q",
@@ -200,8 +144,34 @@
         },
         {
           "t": "q",
-          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
-          "ref": "النحل: 125"
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِيَكُونَ ٱلْجَمِيعُ وَاحِدًا، كَمَا أَنَّكَ أَنْتَ أَيُّهَا ٱلْآبُ فِيَّ وَأَنَا فِيكَ، لِيَكُونُوا هُمْ أَيْضًا وَاحِدًا فِينَا، لِيُؤْمِنَ ٱلْعَالَمُ أَنَّكَ أَرْسَلْتَنِي.» (يوحنا 17:21)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الكاثوليكي: لماذا تذكرون الانشقاق في مناظراتكم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن ذكره دليل تاريخي على أن سلطة روما المركزية قسمت الكنيسة لا جمعتها، والقرآن يذم الفرقة ويأمر بالاعتصام بحبل الله، والكتاب يدعو إلى الوحدة في الحق، فالنقد للمؤسسة المهيمنة لا لعامة الشرقيين والمغاربة."
+        },
+        {
+          "t": "q",
+          "x": "وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًۭا وَلَا تَفَرَّقُوا۟ ۚ وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءًۭ فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِۦٓ إِخْوَٰنًۭا وَكُنتُمْ عَلَىٰ شَفَا حُفْرَةٍۢ مِّنَ ٱلنَّارِ فَأَنقَذَكُم مِّنْهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَهْتَدُونَ",
+          "ref": "ال عمران: 103"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلَّذِينَ فَرَّقُوا۟ دِينَهُمْ وَكَانُوا۟ شِيَعًۭا لَّسْتَ مِنْهُمْ فِى شَىْءٍ ۚ إِنَّمَآ أَمْرُهُمْ إِلَى ٱللَّهِ ثُمَّ يُنَبِّئُهُم بِمَا كَانُوا۟ يَفْعَلُونَ",
+          "ref": "الأنعام: 159"
         },
         {
           "t": "p",
@@ -209,58 +179,22 @@
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+          "x": "ومن الكتاب المقدس: «وَلَكِنَّنِي أَطْلُبُ إِلَيْكُمْ أَيُّهَا ٱلْإِخْوَةُ، بِٱسْمِ رَبِّنَا يَسُوعَ ٱلْمَسِيحِ، أَنْ تَقُولُوا جَمِيعُكُمْ قَوْلًا وَاحِدًا، وَلَا يَكُونَ بَيْنَكُمُ ٱنْشِقَاقَاتٌ، بَلْ كُونُوا كَامِلِينَ فِي فِكْرٍ وَاحِدٍ وَرَأْيٍ وَاحِدٍ،» (1 كورنثوس 1:10)."
         }
       ],
       "es": [
         {
           "t": "h2",
-          "x": "Pregunta 1: ¿Qué es el Gran Cisma entre las iglesias?"
+          "x": "Pregunta 1: Dice el católico: ¿los orientales se separaron de Roma y rompieron la unidad?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Es la división ocurrida en el año 1054 entre la Iglesia de Roma católica y la de Constantinopla ortodoxa: se separaron en administración, doctrina y rito durante siglos y luego se excomulgaron, tras diferencias sobre la autoridad del Papa y la añadidura del Espíritu Santo al Padre y al Hijo; el Islam censura la división y manda asirse al pacto de Dios."
+          "x": "Respuesta: Respondemos que el cisma de 1054 se debió a la insistencia de Roma en autoridad del Papa sobre toda la Iglesia y la añadidura del Padre al Credo, y el Corán censura la división y manda asirse al pacto de Dios; la Biblia llama a unidad en la verdad y no a someterse a autoridad humana."
         },
         {
           "t": "q",
           "x": "Y aferráos, todos juntos, al pacto con Dios y no os separéis. Y recordad las bendiciones que Dios os ha concedido: y cómo, cuando erais enemigos, unió vuestros corazones, de forma que por Su bendición habéis llegado a ser hermanos; y [cómo, cuando] estabais al borde de un abismo de fuego, os libró de él.Así os explica Dios Sus mensajes, para que podáis hallar la guía,",
           "ref": "Corán 3:103"
-        },
-        {
-          "t": "q",
-          "x": "[ni] de los que han roto la unidad de su religión y se han escindido en sectas, deleitándose cada grupo sólo con las [doctrinas] que le son propias.",
-          "ref": "Corán 30:32"
-        },
-        {
-          "t": "q",
-          "x": "En materia de fe, Él os ha prescrito lo que ya ordenó a Noé –y de lo cual te hemos dado conocimiento [Oh Muhámmad] por medio de la revelación --y también lo que ordenó a Abraham, a Moisés y a Jesús: Estableced firmemente la fe [verdadera], y no rompáis vuestra unidad en ella.[Y aunque] esa [unidad en la fe] a la que llamas les resulte opresiva a los que son dados a atribuir a otros seres o poderes parte en Su divinidad, Dios atrae hacia Sí a todo aquel que lo desea, y guía hacia Él a todo aquel que se vuelve a Él.",
-          "ref": "Corán 42:13"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Para que todos sean una cosa; como tú, oh Padre, en mí, y yo en ti, que también ellos sean en nosotros una cosa: para que el mundo crea que tú me enviaste.» (Juan 17:21)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Os ruego pues, hermanos, por el nombre de nuestro Señor Jesucristo, que habléis todos una misma cosa, y que no haya entre vosotros disensiones, antes seáis perfectamente unidos en una misma mente y en un mismo parecer.» (1 Corintios 1:10)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 2: ¿Cuáles fueron las causas de la discordia entre las dos iglesias?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: Entre ellas la disputa sobre la autoridad del Papa en toda la Iglesia, la añadidura de la cláusula del Padre al Credo, el pan fermentado o ácimo, el matrimonio de los sacerdotes, la forma del bautismo y la división lingüística y cultural entre griegos y latinos; el Corán muestra que Dios no impuso a la gente sino una sola religión."
-        },
-        {
-          "t": "q",
-          "x": "En materia de fe, Él os ha prescrito lo que ya ordenó a Noé –y de lo cual te hemos dado conocimiento [Oh Muhámmad] por medio de la revelación --y también lo que ordenó a Abraham, a Moisés y a Jesús: Estableced firmemente la fe [verdadera], y no rompáis vuestra unidad en ella.[Y aunque] esa [unidad en la fe] a la que llamas les resulte opresiva a los que son dados a atribuir a otros seres o poderes parte en Su divinidad, Dios atrae hacia Sí a todo aquel que lo desea, y guía hacia Él a todo aquel que se vuelve a Él.",
-          "ref": "Corán 42:13"
-        },
-        {
-          "t": "q",
-          "x": "Y no seáis como aquellos que se dividieron y discreparon entre sí, después de haberles llegado todas las pruebas de la verdad: a esos les aguarda un terrible castigo",
-          "ref": "Corán 3:105"
         },
         {
           "t": "q",
@@ -273,113 +207,93 @@
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Porque me ha sido declarado de vosotros, hermanos míos, por los que son de Cloé, que hay entre vosotros contiendas;» (1 Corintios 1:11)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 3: ¿Qué efecto tuvo el cisma en la relación entre ambas iglesias?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: Llevó a su separación administrativa y doctrinal, luego a la campaña cruzada contra Constantinopla en 1204 y su saqueo; cada parte reclamó ser la Iglesia universal y aun así se renovaron intentos de unidad en varios concilios, y el Papa Pablo VI y el patriarca Atenágoras levantaron las excomuniones en 1965."
-        },
-        {
-          "t": "q",
-          "x": "Y aferráos, todos juntos, al pacto con Dios y no os separéis. Y recordad las bendiciones que Dios os ha concedido: y cómo, cuando erais enemigos, unió vuestros corazones, de forma que por Su bendición habéis llegado a ser hermanos; y [cómo, cuando] estabais al borde de un abismo de fuego, os libró de él.Así os explica Dios Sus mensajes, para que podáis hallar la guía,",
-          "ref": "Corán 3:103"
-        },
-        {
-          "t": "q",
-          "x": "¡Oh gentes! Ciertamente, os hemos creado a todos de varón y hembra, y os hemos hecho naciones y tribus, para que os reconozcáis unos a otros. Realmente, el más noble de vosotros ante Dios es aquel que es más profundamente consciente de Él. Ciertamente, Dios es omnisciente, consciente de todo.",
-          "ref": "Corán 49:13"
-        },
-        {
-          "t": "q",
-          "x": "Y [asimismo,] aceptamos un solemne compromiso de quienes dicen: “Ciertamente, somos cristianos”: y ellos, también, han olvidado mucho de lo que se les dijo que tuvieran presente --y, por eso, hicimos que surgieran entre ellos la enemistad y el odio, [que perdurarán] hasta el Día de la Resurrección: y en su momento Dios les expondrá sus manejos.",
-          "ref": "Corán 5:14"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Quiero decir, que cada uno de vosotros dice: Yo cierto soy de Pablo; pues yo de Apolos; y yo de Cefas; y yo de Cristo.» (1 Corintios 1:12)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Yo en ellos, y tú en mí, para que sean consumadamente una cosa; que el mundo conozca que tú me enviaste, y que los has amado, como también á mí me has amado.» (Juan 17:23)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 4: ¿Cuál es la postura del Islam ante las diferencias entre las confesiones cristianas?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: El Islam ve su diferencia resultado de que algunos olvidaron lo que se les recordó y siguieron pasiones y opiniones humanas, manda a los musulmanes no ser como ellos en dividirse y disputar, y afirma que Dios juzgará entre ellos el día de la resurrección sobre lo que discrepaban; el Corán dice que si Dios quisiera haría a la gente una sola nación."
-        },
-        {
-          "t": "q",
-          "x": "Y [asimismo,] aceptamos un solemne compromiso de quienes dicen: “Ciertamente, somos cristianos”: y ellos, también, han olvidado mucho de lo que se les dijo que tuvieran presente --y, por eso, hicimos que surgieran entre ellos la enemistad y el odio, [que perdurarán] hasta el Día de la Resurrección: y en su momento Dios les expondrá sus manejos.",
-          "ref": "Corán 5:14"
-        },
-        {
-          "t": "q",
-          "x": "Y no seáis como aquellos que se dividieron y discreparon entre sí, después de haberles llegado todas las pruebas de la verdad: a esos les aguarda un terrible castigo",
-          "ref": "Corán 3:105"
-        },
-        {
-          "t": "q",
-          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
-          "ref": "Corán 5:48"
-        },
-        {
-          "t": "p",
           "x": "De la Biblia: «Os ruego pues, hermanos, por el nombre de nuestro Señor Jesucristo, que habléis todos una misma cosa, y que no haya entre vosotros disensiones, antes seáis perfectamente unidos en una misma mente y en un mismo parecer.» (1 Corintios 1:10)."
         },
         {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el católico: ¿la añadidura del Espíritu del Padre y del Hijo es fe correcta?"
+        },
+        {
           "t": "p",
-          "x": "De la Biblia: «Y os ruego hermanos, que miréis los que causan disensiones y escándalos contra la doctrina que vosotros habéis aprendido; y apartaos de ellos.» (Romanos 16:17)."
+          "x": "Respuesta: Respondemos que el Corán afirma que el Espíritu es revelación de Dios y no tercer dios, y la añadidura teológica posterior por decisión occidental no la aprobó el primer cristianismo; la Biblia misma proclama la unicidad del Señor, así que la diferencia está en el origen de la divinidad y no en mera fórmula."
+        },
+        {
+          "t": "q",
+          "x": "Di: “La sagrada inspiración lo ha hecho descender gradualmente, como exposición de la verdad, para que dé firmeza a los que han llegado a creer, y para que sirva de guía y buena nueva a todos los que se han sometido a Dios.”",
+          "ref": "Corán 16:102"
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas el Consolador, el Espíritu Santo, al cual el Padre enviará en mi nombre, él os enseñará todas las cosas, y os recordará todas las cosas que os he dicho.» (Juan 14:26)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 5: ¿Cómo ve el musulmán el cisma entre las dos iglesias?"
+          "x": "Pregunta 3: Dice el católico: ¿la autoridad del Papa sobre los orientales es legítima históricamente?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Lo ve historia humana nacida de convertir la religión en institución de poder, saca de él lecciones para devolver el asunto a la revelación y no innovar en la religión, y advierte a los musulmanes contra repetir la división y la discordia; el Corán dice que quienes se dividieron en su religión no son del Profeta y que él está libre de lo que hacen."
+          "x": "Respuesta: Respondemos que la Biblia no afirmó papado para Pedro ni herencia de su autoridad, y la potestad de Roma se desarrolló durante siglos con concilios y política; el Corán afirma que el juicio es solo de Dios, así que la legitimidad histórica de la hegemonía no prueba revelación."
         },
         {
           "t": "q",
-          "x": "CIERTAMENTE, con aquellos que han roto la unidad de su religión convirtiéndose en sectas, tú nada tienes que ver. En verdad, su caso se remite a Dios: y, en su momento, Él les hará entender lo que hacían.",
-          "ref": "Corán 6:159"
+          "x": "¿Es que [esos que desean sólo esta vida] creen en fuerzas que supuestamente tienen parte en la divinidad de Dios, las cuales les imponen como ley moral algo que Dios no ha sancionado?Pero de no ser por el decreto [divino] del juicio final, todo habría sido en verdad decidido entre ellos [en esta vida]: realmente, un castigo doloroso aguarda a los malhechores [en la Otra Vida].",
+          "ref": "Corán 42:21"
         },
         {
           "t": "q",
-          "x": "[ni] de los que han roto la unidad de su religión y se han escindido en sectas, deleitándose cada grupo sólo con las [doctrinas] que le son propias.",
-          "ref": "Corán 30:32"
-        },
-        {
-          "t": "q",
-          "x": "Y aferráos, todos juntos, al pacto con Dios y no os separéis. Y recordad las bendiciones que Dios os ha concedido: y cómo, cuando erais enemigos, unió vuestros corazones, de forma que por Su bendición habéis llegado a ser hermanos; y [cómo, cuando] estabais al borde de un abismo de fuego, os libró de él.Así os explica Dios Sus mensajes, para que podáis hallar la guía,",
-          "ref": "Corán 3:103"
+          "x": "DI: \"¡Oh Dios, Señor de todo el dominio! Tú das el dominio a quien Tú quieres y se lo quitas a quien Tú quieres; Tú exaltas a quien Tú quieres y humillas a quien Tú quieres. En Tu mano está todo el bien. Ciertamente, Tú tienes el poder para disponer cualquier cosa.",
+          "ref": "Corán 3:26"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «¿Está dividido Cristo? ¿Fué crucificado Pablo por vosotros? ¿ó habéis sido bautizados en el nombre de Pablo?» (1 Corintios 1:13)."
+          "x": "De la Biblia: «Mas yo también te digo, que tú eres Pedro, y sobre esta piedra edificaré mi iglesia; y las puertas del infierno no prevalecerán contra ella.» (Mateo 16:18)."
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Y os ruego hermanos, que miréis los que causan disensiones y escándalos contra la doctrina que vosotros habéis aprendido; y apartaos de ellos.» (Romanos 16:17)."
+          "x": "De la Biblia: «Habéis oído cómo yo os he dicho: Voy, y vengo á vosotros. Si me amaseis, ciertamente os gozaríais, porque he dicho que voy al Padre: porque el Padre mayor es que yo.» (Juan 14:28)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 6: ¿Qué frutos da el diálogo y qué necesidad hay de unidad entre las religiones?"
+          "x": "Pregunta 4: Dice el católico: ¿la campaña cruzada contra Constantinopla en 1204 fue error individual?"
         },
         {
           "t": "p",
-          "x": "Respuesta: El diálogo reduce la enemistad, guarda las vidas y une en lo común frente al ateísmo y la injusticia, y acerca a una palabra común, manteniendo la diferencia de fe cuyo juicio es de Dios; el Corán manda asirse al pacto de Dios y disputar de la mejor manera, y la Biblia llama a la unidad, el amor y la paz."
+          "x": "Respuesta: Respondemos que el saqueo de Constantinopla por cruzados católicos en nombre de Cristo es crimen institucional y no error individual, y el Corán prohibió agresión y derramar sangre inocente; la Biblia dice que quien toma espada perece por espada, así que la condena es a la institución agresora."
         },
         {
           "t": "q",
-          "x": "Y aferráos, todos juntos, al pacto con Dios y no os separéis. Y recordad las bendiciones que Dios os ha concedido: y cómo, cuando erais enemigos, unió vuestros corazones, de forma que por Su bendición habéis llegado a ser hermanos; y [cómo, cuando] estabais al borde de un abismo de fuego, os libró de él.Así os explica Dios Sus mensajes, para que podáis hallar la guía,",
-          "ref": "Corán 3:103"
+          "x": "Y COMBATID por la causa de Dios a aquellos que os combatan, pero no cometáis agresión --pues, ciertamente, Dios no ama a los agresores.",
+          "ref": "Corán 2:190"
+        },
+        {
+          "t": "q",
+          "x": "Por esta razón, decretamos para los hijos de Israel que quien matara a un ser humano-- no siendo [como castigo] por asesinato o por sembrar la corrupción en la tierra-- sería como si hubiera matado a toda la humanidad; y, quien salvara una vida, sería como si hubiera salvado las vidas de toda la humanidad.Y, ciertamente, vinieron a ellos Nuestros enviados con todas las pruebas de la verdad: pero, a pesar de esto, muchos de ellos siguen cometiendo todo tipo de excesos en la tierra.",
+          "ref": "Corán 5:32"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vuelve tu espada á su lugar; porque todos los que tomaren espada, á espada perecerán.» (Mateo 26:52)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sus pies corren al mal, y se apresuran para derramar la sangre inocente; sus pensamientos, pensamientos de iniquidad, destrucción y quebrantamiento en sus caminos.» (Isaías 59:7)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el católico: ¿levantar las excomuniones en 1965 acabó la diferencia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que levantar las excomuniones en 1965 es paso de amor, pero no resolvió la diferencia sobre autoridad del Papa, Espíritu y sacramentos, y el Corán llama a una palabra común que es solo el monoteísmo; la Biblia afirma la unicidad del Señor, así que la diferencia doctrinal permanece pese a levantar la excomunión formal."
         },
         {
           "t": "q",
@@ -388,8 +302,34 @@
         },
         {
           "t": "q",
-          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
-          "ref": "Corán 16:125"
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Para que todos sean una cosa; como tú, oh Padre, en mí, y yo en ti, que también ellos sean en nosotros una cosa: para que el mundo crea que tú me enviaste.» (Juan 17:21)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el católico: ¿por qué recordáis el cisma en vuestros debates?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que recordarlo es prueba histórica de que la autoridad central de Roma dividió a la Iglesia y no la unió, y el Corán censura la división y manda asirse al pacto de Dios; la Biblia llama a unidad en la verdad, así que la crítica es a la institución hegemónica y no a orientales y occidentales comunes."
+        },
+        {
+          "t": "q",
+          "x": "Y aferráos, todos juntos, al pacto con Dios y no os separéis. Y recordad las bendiciones que Dios os ha concedido: y cómo, cuando erais enemigos, unió vuestros corazones, de forma que por Su bendición habéis llegado a ser hermanos; y [cómo, cuando] estabais al borde de un abismo de fuego, os libró de él.Así os explica Dios Sus mensajes, para que podáis hallar la guía,",
+          "ref": "Corán 3:103"
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, con aquellos que han roto la unidad de su religión convirtiéndose en sectas, tú nada tienes que ver. En verdad, su caso se remite a Dios: y, en su momento, Él les hará entender lo que hacían.",
+          "ref": "Corán 6:159"
         },
         {
           "t": "p",
@@ -397,7 +337,7 @@
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+          "x": "De la Biblia: «Os ruego pues, hermanos, por el nombre de nuestro Señor Jesucristo, que habléis todos una misma cosa, y que no haya entre vosotros disensiones, antes seáis perfectamente unidos en una misma mente y en un mismo parecer.» (1 Corintios 1:10)."
         }
       ]
     },
@@ -405,13 +345,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "انشقاق سنة 1054م بين الكنيسة الرومانية والشرقية لأسباب منها سلطة البابا وإضافة من الآب إلى قانون الإيمان، وتلاه نهب الصليبيين للقسطنطينية سنة 1204م، ثم رفع الحروم سنة 1965م. والإسلام يرفض الفرقة ويأمر بالاعتصام بحبل الله، ويرى اختلاف الطوائف درسًا في رد الأمر إلى الوحي والحوار."
+          "x": "الردود تثبت أن الانشقاق سببه هيمنة روما وإضافة الأقنوم، وأن نهب 1204م جريمة مؤسسية، وأن رفع الحروم لم يحل الخلاف العقدي في التوحيد والسلطة، وأن القرآن والكتاب يذمان الفرقة ويأمران بالوحدة في الحق."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "El cisma de 1054 entre la Iglesia romana y la oriental por causas como la autoridad del Papa y la añadidura del Padre al Credo, seguido del saqueo cruzado de Constantinopla en 1204 y del levantamiento de las excomuniones en 1965. El Islam rechaza la división, manda asirse al pacto de Dios y ve la diferencia de confesiones lección de volver a la revelación y al diálogo."
+          "x": "Las respuestas prueban que el cisma se debió a hegemonía de Roma y añadidura del Espíritu, que el saqueo de 1204 fue crimen institucional, que levantar excomuniones no resolvió la diferencia doctrinal sobre monoteísmo y autoridad, y que Corán y Biblia censuran la división y mandan unidad en la verdad."
         }
       ]
     }

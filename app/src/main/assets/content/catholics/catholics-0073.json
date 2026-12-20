@@ -13,13 +13,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "يبين الدرس كيف يعلن الكتاب المقدس وحدانية الله، ومعنى اسمه الأعظم، وجمعَهُ بين التوحيد ومحبة الله، وتنزيهه عن الشبيه والصورة، وكيف يوفق الكاثوليك بين التوحيد والثالوث، ثم موقف القرآن من وحدانية الله."
+          "x": "هنا نواجه اعتراض التوحيد المشهور: أن الكتاب يثبت الثالوث ضمنيًا، وأن الوحدانية صيغة قديمة تجاوزها المسيح، ونرد بأن نصوص العهدين تعلن وحدانية الرب صراحة بلا شريك ولا ولد."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "La lección muestra cómo proclama la Biblia la unicidad de Dios, el sentido de su nombre supremo, la unión entre monoteísmo y amor a Dios, su exaltación sobre semejanza e imagen, cómo concilian los católicos unicidad y Trinidad, y la postura del Corán ante la unicidad divina."
+          "x": "Aquí enfrentamos la objeción conocida del monoteísmo: que la Biblia prueba la Trinidad implícitamente y que la unicidad es fórmula antigua superada por Cristo, y respondemos que los textos de ambos pactos proclaman expresamente la unicidad del Señor sin socio ni hijo."
         }
       ]
     },
@@ -27,104 +27,63 @@
       "ar": [
         {
           "t": "h2",
-          "x": "س 1: كيف يعلن الكتاب المقدس وحدانية الله؟"
+          "x": "س 1: يقول الكاثوليكي: الرب إلهنا رب واحد صيغة يهودية تجاوزها المسيح؟"
         },
         {
           "t": "p",
-          "x": "الجواب: يعلنها في أوضح عبارة: اسمع يا إسرائيل الرب إلهنا رب واحد، ويقول الله على لسان أشعياء إني أنا الرب وليس غيري، ولا إله سواي، ولم يتكون إله قبلي ولا إله بعدي، وردد المسيح هذا الأصل فجعله أول الوصايا، والقرآن يقرر أن إلهكم إله واحد لا إله إلا هو الرحمن الرحيم."
-        },
-        {
-          "t": "q",
-          "x": "وَإِلَٰهُكُمْ إِلَٰهٌۭ وَٰحِدٌۭ ۖ لَّآ إِلَٰهَ إِلَّا هُوَ ٱلرَّحْمَٰنُ ٱلرَّحِيمُ",
-          "ref": "البقرة: 163"
-        },
-        {
-          "t": "q",
-          "x": "شَهِدَ ٱللَّهُ أَنَّهُۥ لَآ إِلَٰهَ إِلَّا هُوَ وَٱلْمَلَٰٓئِكَةُ وَأُو۟لُوا۟ ٱلْعِلْمِ قَآئِمًۢا بِٱلْقِسْطِ ۚ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
-          "ref": "ال عمران: 18"
+          "x": "الجواب: نرد بأن المسيح نفسه أجاب سائلًا إن أول كل الوصايا اسمع يا إسرائيل الرب إلهنا رب واحد، فلم يتجاوزها بل أكدها، والقرآن يقرر التوحيد الخالص، فالنص المسيحي ذاته يثبت الوحدانية ضد عقيدة الثالوث اللاحقة."
         },
         {
           "t": "q",
           "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
           "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَهُ يَسُوعُ: «إِنَّ أَوَّلَ كُلِّ ٱلْوَصَايَا هِيَ: ٱسْمَعْ يَا إِسْرَائِيلُ. ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (مرقس 12:29)."
         },
         {
           "t": "p",
           "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
         },
         {
+          "t": "h2",
+          "x": "س 2: يقول الكاثوليكي: أنا الرب وليس غيري نص قديم لا يلزم المسيحيين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن إشعياء يعلن أنا الرب وليس غيري ولا إله سواي في سياق نفي الشريك المطلق، والقرآن يقرر وحدانية الله، والمسيح قال في الأناجيل إن الآب أعظم منه، فلا نسخ للتوحيد في أي عهد."
+        },
+        {
+          "t": "q",
+          "x": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+          "ref": "الإخلاص: 4"
+        },
+        {
+          "t": "q",
+          "x": "لَوْ كَانَ فِيهِمَآ ءَالِهَةٌ إِلَّا ٱللَّهُ لَفَسَدَتَا ۚ فَسُبْحَٰنَ ٱللَّهِ رَبِّ ٱلْعَرْشِ عَمَّا يَصِفُونَ",
+          "ref": "الأنبياء: 22"
+        },
+        {
           "t": "p",
           "x": "ومن الكتاب المقدس: «أَنَا ٱلرَّبُّ وَلَيْسَ آخَرُ. لَا إِلَهَ سِوَايَ. نَطَّقْتُكَ وَأَنْتَ لَمْ تَعْرِفْنِي.» (إشعياء 45:5)."
         },
         {
-          "t": "h2",
-          "x": "س 2: ما معنى اسم الله الأعظم في العهد القديم؟"
-        },
-        {
           "t": "p",
-          "x": "الجواب: في العهد القديم اسم خاص لله يُكتب بأربعة أحرف عبرية، قرأه اليهود لاحقًا أدوناي أي السيد فترجم إلى الرب، وقد عرف الله موسى نفسه بأنه الكائن الذي يكون، فدل على أنه الحي القيوم الذي لا يزول ولا يتبدل، والقرآن يسميه الله ويصفه بالحي القيوم."
-        },
-        {
-          "t": "q",
-          "x": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌۭ وَلَا نَوْمٌۭ ۚ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍۢ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ",
-          "ref": "البقرة: 255"
-        },
-        {
-          "t": "q",
-          "x": "هُوَ ٱلْأَوَّلُ وَٱلْءَاخِرُ وَٱلظَّٰهِرُ وَٱلْبَاطِنُ ۖ وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌ",
-          "ref": "الحديد: 3"
-        },
-        {
-          "t": "q",
-          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
-          "ref": "الإخلاص: 1"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «فَقَالَ ٱللهُ لِمُوسَى: «أَهْيَهِ ٱلَّذِي أَهْيَهْ». وَقَالَ: «هَكَذَا تَقُولُ لِبَنِي إِسْرَائِيلَ: أَهْيَهْ أَرْسَلَنِي إِلَيْكُمْ».» (خروج 3:14)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «وَقَالَ ٱللهُ أَيْضًا لِمُوسَى: «هَكَذَا تَقُولُ لِبَنِي إِسْرَائِيلَ: يَهْوَهْ إِلَهُ آبَائِكُمْ، إِلَهُ إِبْرَاهِيمَ وَإِلَهُ إِسْحَاقَ وَإِلَهُ يَعْقُوبَ أَرْسَلَنِي إِلَيْكُمْ. هَذَا ٱسْمِي إِلَى ٱلْأَبَدِ وَهَذَا ذِكْرِي إِلَى دَوْرٍ فَدَوْرٍ.» (خروج 3:15)."
+          "x": "ومن الكتاب المقدس: «سَمِعْتُمْ أَنِّي قُلْتُ لَكُمْ: أَنَا أَذْهَبُ ثُمَّ آتِي إِلَيْكُمْ. لَوْ كُنْتُمْ تُحِبُّونَنِي لَكُنْتُمْ تَفْرَحُونَ لِأَنِّي قُلْتُ أَمْضِي إِلَى ٱلْآبِ، لِأَنَّ أَبِي أَعْظَمُ مِنِّي.» (يوحنا 14:28)."
         },
         {
           "t": "h2",
-          "x": "س 3: كيف يجمع الكتاب المقدس بين التوحيد ومحبة الله؟"
+          "x": "س 3: يقول الكاثوليكي: الكتاب يذكر الله بصيغة الجمع دليل التعدد؟"
         },
         {
           "t": "p",
-          "x": "الجواب: بعد إعلان الرب إلهنا رب واحد يأتي الأمر فتحب الرب إلهك من كل قلبك ونفسك وقوتك، فالتوحيد في الكتاب ليس نظرية بل عهد محبة وطاعة، وسأل أحد الناموسيين المسيح عن أعظم الوصية فجمع بين محبة الله ومحبة القريب، والقرآن يبين أن المؤمنين أشد حبًا لله وأن محبته تظهر في اتباع رسوله."
-        },
-        {
-          "t": "q",
-          "x": "وَمِنَ ٱلنَّاسِ مَن يَتَّخِذُ مِن دُونِ ٱللَّهِ أَندَادًۭا يُحِبُّونَهُمْ كَحُبِّ ٱللَّهِ ۖ وَٱلَّذِينَ ءَامَنُوٓا۟ أَشَدُّ حُبًّۭا لِّلَّهِ ۗ وَلَوْ يَرَى ٱلَّذِينَ ظَلَمُوٓا۟ إِذْ يَرَوْنَ ٱلْعَذَابَ أَنَّ ٱلْقُوَّةَ لِلَّهِ جَمِيعًۭا وَأَنَّ ٱللَّهَ شَدِيدُ ٱلْعَذَابِ",
-          "ref": "البقرة: 165"
-        },
-        {
-          "t": "q",
-          "x": "قُلْ إِن كُنتُمْ تُحِبُّونَ ٱللَّهَ فَٱتَّبِعُونِى يُحْبِبْكُمُ ٱللَّهُ وَيَغْفِرْ لَكُمْ ذُنُوبَكُمْ ۗ وَٱللَّهُ غَفُورٌۭ رَّحِيمٌۭ",
-          "ref": "ال عمران: 31"
-        },
-        {
-          "t": "q",
-          "x": "قُلْ إِنَّ صَلَاتِى وَنُسُكِى وَمَحْيَاىَ وَمَمَاتِى لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-          "ref": "الأنعام: 162"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «فَتُحِبُّ ٱلرَّبَّ إِلَهَكَ مِنْ كُلِّ قَلْبِكَ وَمِنْ كُلِّ نَفْسِكَ وَمِنْ كُلِّ قُوَّتِكَ.» (تثنية 6:5)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «تُحِبُّ ٱلرَّبَّ إِلَهَكَ مِنْ كُلِّ قَلْبِكَ، وَمِنْ كُلِّ نَفْسِكَ، وَمِنْ كُلِّ فِكْرِكَ.» (متى 22:37)."
-        },
-        {
-          "t": "h2",
-          "x": "س 4: كيف ينزه الكتاب المقدس الله عن الشبيه والصورة؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: يقول الكتاب إن الله ليس إنسانًا فيكذب، ويسأل على لسان أشعياء بمن تشبهون الله وأي شبه تعادلونه، ويذكر أن الله روح وأن الذين يعبدونه يعبدونه بالروح والحق، وينهى عن تمثيله بصورة، والقرآن ينفي أن يشبهه شيء أو تدركه الأبصار."
+          "x": "الجواب: نرد بأن جمع التعظيم في العبرية لا يدل على تعدد آلهة، والقرآن يقرر ليس كمثله شيء، والكتاب نفسه يقول وخلق الله الإنسان على صورته مفردًا، فصيغة الجمع تعظيم وملائكة حاضرون لا ثلاثة آلهة."
         },
         {
           "t": "q",
@@ -133,8 +92,24 @@
         },
         {
           "t": "q",
-          "x": "لَّا تُدْرِكُهُ ٱلْأَبْصَٰرُ وَهُوَ يُدْرِكُ ٱلْأَبْصَٰرَ ۖ وَهُوَ ٱللَّطِيفُ ٱلْخَبِيرُ",
-          "ref": "الأنعام: 103"
+          "x": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+          "ref": "الإخلاص: 4"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَقَالَ ٱللهُ: «نَعْمَلُ ٱلْإِنْسَانَ عَلَى صُورَتِنَا كَشَبَهِنَا، فَيَتَسَلَّطُونَ عَلَى سَمَكِ ٱلْبَحْرِ وَعَلَى طَيْرِ ٱلسَّمَاءِ وَعَلَى ٱلْبَهَائِمِ، وَعَلَى كُلِّ ٱلْأَرْضِ، وَعَلَى جَمِيعِ ٱلدَّبَّابَاتِ ٱلَّتِي تَدِبُّ عَلَى ٱلْأَرْضِ».» (تكوين 1:26)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَخَلَقَ ٱللهُ ٱلْإِنْسَانَ عَلَى صُورَتِهِ. عَلَى صُورَةِ ٱللهِ خَلَقَهُ. ذَكَرًا وَأُنْثَى خَلَقَهُمْ.» (تكوين 1:27)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الكاثوليكي: ليس كمثله شيء لا ينفي ثالوثًا في ذاته؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن نفي المثلية ينفي أن تكون أقانيم ثلاثة مثل بعضها أو شريكة في الذات، والقرآن يقرر أحدية الله، والكتاب يقول إن الله ليس إنسانًا فيكذب، فالتشبيه والتركيب منفيان في الوحيين عن ذات الله الواحد."
         },
         {
           "t": "q",
@@ -142,51 +117,25 @@
           "ref": "الإخلاص: 4"
         },
         {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: ««فَٱحْتَفِظُوا جِدًّا لِأَنْفُسِكُمْ. فَإِنَّكُمْ لَمْ تَرَوْا صُورَةً مَّا يَوْمَ كَلَّمَكُمُ ٱلرَّبُّ فِي حُورِيبَ مِنْ وَسَطِ ٱلنَّارِ.» (تثنية 4:15)."
+          "t": "q",
+          "x": "فَاطِرُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ جَعَلَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًۭا وَمِنَ ٱلْأَنْعَٰمِ أَزْوَٰجًۭا ۖ يَذْرَؤُكُمْ فِيهِ ۚ لَيْسَ كَمِثْلِهِۦ شَىْءٌۭ ۖ وَهُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ",
+          "ref": "الشورى: 11"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «ٱللهُ رُوحٌ. وَٱلَّذِينَ يَسْجُدُونَ لَهُ فَبِالرُّوحِ وَٱلْحَقِّ يَنْبَغِي أَنْ يَسْجُدُوا».» (يوحنا 4:24)."
+          "x": "ومن الكتاب المقدس: «لَيْسَ ٱللهُ إِنْسَانًا فَيَكْذِبَ، وَلَا ٱبْنَ إِنْسَانٍ فَيَنْدَمَ. هَلْ يَقُولُ وَلَا يَفْعَلُ؟ أَوْ يَتَكَلَّمُ وَلَا يَفِي؟» (عدد 23:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
         },
         {
           "t": "h2",
-          "x": "س 5: كيف يوفق الكاثوليك بين التوحيد والثالوث؟"
+          "x": "س 5: يقول الكاثوليكي: المسيح أكد الوصايا كلها فالتوحيد منها؟"
         },
         {
           "t": "p",
-          "x": "الجواب: يقولون إن الثالوث لا يعني ثلاثة آلهة، بل إلهًا واحدًا في ثلاثة أقانيم أو أشخاص، فالآب والابن والروح القدس متساوون في الجوهر ومتمايزون في العلاقة، ويستدلون بآية التعميد وبتحية بولس، ويراه المسلم تفسيرًا فلسفيًا لا يسنده نص صريح، والقرآن يأمر بالتوحيد الخالص وينفي الثلاثة."
-        },
-        {
-          "t": "q",
-          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
-          "ref": "النساء: 171"
-        },
-        {
-          "t": "q",
-          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
-          "ref": "المائـدة: 73"
-        },
-        {
-          "t": "q",
-          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
-          "ref": "الإخلاص: 1"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «فَٱذْهَبُوا وَتَلْمِذُوا جَمِيعَ ٱلْأُمَمِ وَعَمِّدُوهُمْ بِٱسْمِ ٱلْآبِ وَٱلِٱبْنِ وَٱلرُّوحِ ٱلْقُدُسِ.» (متى 28:19)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «يُسَلِّمُ عَلَيْكُمْ جَمِيعُ ٱلْقِدِّيسِينَ.» (2 كورنثوس 13:13)."
-        },
-        {
-          "t": "h2",
-          "x": "س 6: ما موقف القرآن من وحدانية الله؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: يقرر القرآن أن الله واحد أحد لا إله إلا هو الرحمن الرحيم، الحي القيوم لا تأخذه سنة ولا نوم، شهد الله أنه لا إله إلا هو والملائكة وأولو العلم قائمًا بالقسط، ويجعل الشرك ظلمًا عظيمًا، ويحكم بأنه لو كان فيهما آلهة إلا الله لفسدتا، فالإخلاص كله لله."
+          "x": "الجواب: نرد بأن المسيح جعل محبة الرب إلهك أول الوصايا والكبرى، والقرآن يقرر أن التوحيد أصل الدين كله، فليس وصية جانبية بل أصل يُبنى عليه كل شيء، والكتاب يجعلها أولى الوصايا صراحة."
         },
         {
           "t": "q",
@@ -195,124 +144,104 @@
         },
         {
           "t": "q",
-          "x": "لَوْ كَانَ فِيهِمَآ ءَالِهَةٌ إِلَّا ٱللَّهُ لَفَسَدَتَا ۚ فَسُبْحَٰنَ ٱللَّهِ رَبِّ ٱلْعَرْشِ عَمَّا يَصِفُونَ",
-          "ref": "الأنبياء: 22"
-        },
-        {
-          "t": "q",
           "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
           "ref": "الإخلاص: 1"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «فَأَجَابَهُ يَسُوعُ: «إِنَّ أَوَّلَ كُلِّ ٱلْوَصَايَا هِيَ: ٱسْمَعْ يَا إِسْرَائِيلُ. ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (مرقس 12:29)."
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «تُحِبُّ ٱلرَّبَّ إِلَهَكَ مِنْ كُلِّ قَلْبِكَ، وَمِنْ كُلِّ نَفْسِكَ، وَمِنْ كُلِّ فِكْرِكَ.» (متى 22:37)."
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «هَكَذَا يَقُولُ ٱلرَّبُّ مَلِكُ إِسْرَائِيلَ وَفَادِيهِ، رَبُّ ٱلْجُنُودِ: «أَنَا ٱلْأَوَّلُ وَأَنَا ٱلْآخِرُ، وَلَا إِلَهَ غَيْرِي.» (إشعياء 44:6)."
+          "x": "ومن الكتاب المقدس: «هَذِهِ هِيَ ٱلْوَصِيَّةُ ٱلْأُولَى وَٱلْعُظْمَى.» (متى 22:38)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الكاثوليكي: لماذا تستدلون بنصوص عبرية على مسيحيين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسيح وتلاميذه استدلوا بالتوراة والإشعياء في حجاجهم، والقرآن يشهد للتوراة والإنجيل بالهدى والنور، والكتاب نفسه يعلن وحدانية الرب في العهدين ضد الثالوث اللاحق، فالحجة من كتاب الخصم نفسه."
+        },
+        {
+          "t": "q",
+          "x": "نَزَّلَ عَلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ وَأَنزَلَ ٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ",
+          "ref": "ال عمران: 3"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «تُحِبُّ ٱلرَّبَّ إِلَهَكَ مِنْ كُلِّ قَلْبِكَ، وَمِنْ كُلِّ نَفْسِكَ، وَمِنْ كُلِّ فِكْرِكَ.» (متى 22:37)."
         }
       ],
       "es": [
         {
           "t": "h2",
-          "x": "Pregunta 1: ¿Cómo proclama la Biblia la unicidad de Dios?"
+          "x": "Pregunta 1: Dice el católico: el Señor nuestro Dios es uno ¿es fórmula judía superada por Cristo?"
         },
         {
           "t": "p",
-          "x": "Respuesta: La proclama en la frase más clara: Oye Israel, Jehová nuestro Dios, Jehová uno es; y por Isaías dice que Él es el Señor y no hay otro, ni se formó Dios antes ni habrá después; Cristo repitió este fundamento y lo hizo primer mandamiento, y el Corán afirma que vuestro Dios es un Dios único, no hay más dios que Él, el Misericordioso."
-        },
-        {
-          "t": "q",
-          "x": "Y VUESTRO DIOS es el Dios Unico: no hay deidad sino Él, el Más Misericordioso, el Dispensador de Gracia.",
-          "ref": "Corán 2:163"
-        },
-        {
-          "t": "q",
-          "x": "DIOS da testimonio --como [hacen] los ángeles y todos los dotados de conocimiento-- de que no hay deidad sino Él, el Mantenedor de la Equidad: no hay deidad sino Él, el Poderoso, el Realmente Sabio.",
-          "ref": "Corán 3:18"
+          "x": "Respuesta: Respondemos que Cristo mismo respondió a quien preguntó que el primer mandamiento es escucha, Israel, el Señor nuestro Dios es uno, y no la superó, sino que la confirmó; el Corán afirma el monoteísmo puro, así que el propio texto cristiano prueba la unicidad contra la posterior fe en la Trinidad."
         },
         {
           "t": "q",
           "x": "DI: “Él es el Único Dios:",
           "ref": "Corán 112:1"
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús le respondió: El primer mandamiento de todos es: Oye, Israel, el Señor nuestro Dios, el Señor uno es.» (Marcos 12:29)."
         },
         {
           "t": "p",
           "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
         },
         {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el católico: yo el Señor y no hay otro ¿es texto antiguo que no obliga a los cristianos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que Isaías proclama yo el Señor y no hay otro, ni hay Dios fuera de mí, en contexto de negación absoluta de socio, y el Corán afirma la unicidad de Dios; Cristo dijo en los Evangelios que el Padre es mayor que él, así que no hay abrogación del monoteísmo en ningún pacto."
+        },
+        {
+          "t": "q",
+          "x": "“y nada hay que pueda ser comparado con Él.”",
+          "ref": "Corán 112:4"
+        },
+        {
+          "t": "q",
+          "x": "si hubieran existido en el cielo o en la tierra deidades aparte de Dios, sin duda ambos [reinos] habrían caído en el caos.Pero, ¡Dios es infinito en Su gloria, entronizado en Su omnipotencia [muy] por encima de cuanto los hombres puedan concebir por definirle!",
+          "ref": "Corán 21:22"
+        },
+        {
           "t": "p",
           "x": "De la Biblia: «Yo Jehová, y ninguno más hay: no hay Dios fuera de mí. Yo te ceñiré, aunque tú no me conociste;» (Isaías 45:5)."
         },
         {
-          "t": "h2",
-          "x": "Pregunta 2: ¿Qué significa el nombre supremo de Dios en el Antiguo Testamento?"
-        },
-        {
           "t": "p",
-          "x": "Respuesta: En el Antiguo Testamento hay un nombre propio de Dios escrito con cuatro letras hebreas que los judíos leyeron luego como Adonai, es decir Señor, y se tradujo por Jehová o Señor; Dios se dio a conocer a Moisés como el que es, indicando que vive y subsiste sin cambiar; el Corán lo llama Dios y lo describe como el Viviente que subsiste."
-        },
-        {
-          "t": "q",
-          "x": "DIOS --no hay deidad sino Él, el Viviente, la Fuente Autosubsistente de Todo Ser.Ni la somnolencia ni el sueño se apoderan de Él. Suyo es cuanto hay en los cielos y cuanto hay en la tierra. ¿Quien puede interceder ante Él, si no es con Su venia?Conoce lo está manifiesto ante los hombres y lo que les está oculto, mientras que ellos no abarcan de Su conocimiento sino aquello que Él quiere [que abarquen].Su poder eterno se extiende sobre los cielos y sobre la tierra, y el mantenimiento de estos no le fatiga. Y Él es el altísimo, el grandioso.",
-          "ref": "Corán 2:255"
-        },
-        {
-          "t": "q",
-          "x": "Él es el Primero y el Último, el Externo y el Interno: y tiene pleno conocimiento de todo.",
-          "ref": "Corán 57:3"
-        },
-        {
-          "t": "q",
-          "x": "DI: “Él es el Único Dios:",
-          "ref": "Corán 112:1"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Y respondió Dios á Moisés: YO SOY EL QUE SOY. Y dijo: Así dirás á los hijos de Israel: YO SOY me ha enviado á vosotros.» (Éxodo 3:14)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Y dijo más Dios á Moisés: Así dirás á los hijos de Israel: Jehová, el Dios de vuestros padres, el Dios de Abraham, Dios de Isaac y Dios de Jacob, me ha enviado á vosotros. Este es mi nombre para siempre, este es mi memorial por todos los siglos.» (Éxodo 3:15)."
+          "x": "De la Biblia: «Habéis oído cómo yo os he dicho: Voy, y vengo á vosotros. Si me amaseis, ciertamente os gozaríais, porque he dicho que voy al Padre: porque el Padre mayor es que yo.» (Juan 14:28)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 3: ¿Cómo une la Biblia la unicidad de Dios con el amor a Dios?"
+          "x": "Pregunta 3: Dice el católico: ¿la Biblia menciona a Dios en forma plural como prueba de pluralidad?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Tras declarar que el Señor nuestro Dios es uno, viene el mandato de amarle con todo el corazón, el alma y la fuerza: el monoteísmo bíblico es pacto de amor y obediencia; un doctor preguntó a Cristo por el mayor mandamiento y Él unió el amor a Dios y al prójimo; el Corán dice que los creyentes aman más a Dios y que amarle es seguir a Su Mensajero."
-        },
-        {
-          "t": "q",
-          "x": "Y aún así, hay gentes que eligen creer en seres que supuestamente rivalizan con Dios, y les aman como [sólo] Dios debe ser amado: pero los que han llegado a creer aman a Dios por encima de todo. ¡Si quienes están empeñados en hacer el mal pudieran tan sólo ver --como lo verán cuando se les consigne al castigo [en el Día de la Resurrección]-- que todo el poder pertenece sólo a Dios, y que Dios es severo en [imponer] el castigo!",
-          "ref": "Corán 2:165"
-        },
-        {
-          "t": "q",
-          "x": "Di [Oh Profeta]: \"Si amáis a Dios, seguidme, [y] Dios os amará y perdonará vuestras ofensas; pues Dios es indulgente, dispensador de gracia.",
-          "ref": "Corán 3:31"
-        },
-        {
-          "t": "q",
-          "x": "Di: “Ciertamente, mi oración, [todos] mis actos de adoración, mi vida y mi muerte son [sólo] para Dios, el Sustentador de todos los mundos,",
-          "ref": "Corán 6:162"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Y amarás á Jehová tu Dios de todo tu corazón, y de toda tu alma, y con todo tu poder.» (Deuteronomio 6:5)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.» (Mateo 22:37)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 4: ¿Cómo exalta la Biblia a Dios sobre semejanza e imagen?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: La Biblia dice que Dios no es hombre para mentir, pregunta por Isaías a quién compararán a Dios y qué semejanza le igualarán, afirma que Dios es espíritu y que quienes lo adoran lo hacen en espíritu y verdad, y prohíbe representarlo con imagen; el Corán niega que algo se le parezca o que las miradas lo alcancen."
+          "x": "Respuesta: Respondemos que el plural de grandeza en hebreo no indica pluralidad de dioses, y el Corán afirma que nada se le parece; la Biblia misma dice creó Dios al hombre a su imagen en singular, así que la forma plural es grandeza y ángeles presentes, no tres dioses."
         },
         {
           "t": "q",
@@ -321,8 +250,24 @@
         },
         {
           "t": "q",
-          "x": "Ninguna visión humana puede abarcarle, mientras que Él abarca toda visión humana: pues Él es inescrutable, consciente de todo.",
-          "ref": "Corán 6:103"
+          "x": "“y nada hay que pueda ser comparado con Él.”",
+          "ref": "Corán 112:4"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.» (Génesis 1:26)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.» (Génesis 1:27)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el católico: ¿nada es como Él no niega una Trinidad en su esencia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que negar semejanza niega que tres hipóstasis sean iguales entre sí o socias en la esencia, y el Corán afirma la unicidad de Dios; la Biblia dice que Dios no es hombre para mentir, así que semejanza y composición están negadas en ambas revelaciones sobre la esencia del Dios uno."
         },
         {
           "t": "q",
@@ -330,51 +275,25 @@
           "ref": "Corán 112:4"
         },
         {
-          "t": "p",
-          "x": "De la Biblia: «Guardad pues mucho vuestras almas: pues ninguna figura visteis el día que Jehová habló con vosotros de en medio del fuego:» (Deuteronomio 4:15)."
+          "t": "q",
+          "x": "El Originador de los cielos y la tierra. Os ha dado cónyuges de entre vosotros mismos --igual que [ha dispuesto que] en el ganado [haya] parejas—para así multiplicaros: [pero] nada hay que se asemeje a Él, y sólo Él todo lo oye, todo lo ve.",
+          "ref": "Corán 42:11"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Dios es Espíritu; y los que le adoran, en espíritu y en verdad es necesario que adoren.» (Juan 4:24)."
+          "x": "De la Biblia: «Dios no es hombre, para que mienta; ni hijo de hombre para que se arrepienta: el dijo, ¿y no hará?; habló, ¿y no lo ejecutará?» (Números 23:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 5: ¿Cómo concilian los católicos la unicidad de Dios y la Trinidad?"
+          "x": "Pregunta 5: Dice el católico: Cristo confirmó todos los mandamientos, ¿el monoteísmo es uno de ellos?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Dicen que la Trinidad no significa tres dioses, sino un solo Dios en tres personas: Padre, Hijo y Espíritu Santo iguales en esencia y distintos en su relación, y se apoyan en la fórmula del bautismo y en el saludo de Pablo; el musulmán lo ve una interpretación filosófica sin texto explícito que la sostenga, y el Corán manda el monoteísmo puro y niega los tres."
-        },
-        {
-          "t": "q",
-          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
-          "ref": "Corán 4:171"
-        },
-        {
-          "t": "q",
-          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
-          "ref": "Corán 5:73"
-        },
-        {
-          "t": "q",
-          "x": "DI: “Él es el Único Dios:",
-          "ref": "Corán 112:1"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:» (Mateo 28:19)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «La gracia del Señor Jesucristo, y el amor de Dios, y la participación del Espíritu Santo sea con vosotros todos. Amén. La segunda Epístola á los Corintios fué enviada de Filipos de Macedonia con Tito y Lucas.» (2 Corintios 13:13)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 6: ¿Cuál es la postura del Corán ante la unicidad de Dios?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: El Corán afirma que Dios es uno, el Único, no hay más dios que Él, el Misericordioso, el Viviente que subsiste sin somnolencia ni sueño; atestigua que no hay dios sino Él, con los ángeles y los sabios en justicia; considera la asociación injusticia inmensa y dice que si en los cielos y la tierra hubiera dioses fuera de Dios se corromperían, pues la devoción es toda para Él."
+          "x": "Respuesta: Respondemos que Cristo hizo amar al Señor tu Dios el primer mandamiento y el grande, y el Corán afirma que el monoteísmo es origen de toda la religión, así que no es mandamiento lateral, sino fundamento sobre el que se construye todo; la Biblia la hace primer mandamiento expresamente."
         },
         {
           "t": "q",
@@ -383,21 +302,42 @@
         },
         {
           "t": "q",
-          "x": "si hubieran existido en el cielo o en la tierra deidades aparte de Dios, sin duda ambos [reinos] habrían caído en el caos.Pero, ¡Dios es infinito en Su gloria, entronizado en Su omnipotencia [muy] por encima de cuanto los hombres puedan concebir por definirle!",
-          "ref": "Corán 21:22"
-        },
-        {
-          "t": "q",
           "x": "DI: “Él es el Único Dios:",
           "ref": "Corán 112:1"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Y Jesús le respondió: El primer mandamiento de todos es: Oye, Israel, el Señor nuestro Dios, el Señor uno es.» (Marcos 12:29)."
+          "x": "De la Biblia: «Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.» (Mateo 22:37)."
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Así dice Jehová, Rey de Israel, y su Redentor, Jehová de los ejércitos: Yo el primero, y yo el postrero, y fuera de mí no hay Dios.» (Isaías 44:6)."
+          "x": "De la Biblia: «Este es el primero y el grande mandamiento.» (Mateo 22:38)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el católico: ¿por qué os apoyáis en textos hebreos contra los cristianos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que Cristo y sus discípulos se apoyaron en la Torá e Isaías en sus disputas, y el Corán atestigua la Torá y el Evangelio con guía y luz; la Biblia misma proclama la unicidad del Señor en ambos pactos contra la posterior Trinidad, así que el argumento es del propio libro del rival."
+        },
+        {
+          "t": "q",
+          "x": "Él ha hecho descender sobre ti gradualmente esta escritura divina, que expone la verdad en confirmación de lo que aún queda [de anteriores revelaciones]: porque es Él quien hizo descender la Tora y el Evangelio",
+          "ref": "Corán 3:3"
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.» (Mateo 22:37)."
         }
       ]
     },
@@ -405,13 +345,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "يعلن الكتاب المقدس أن الرب إلهنا رب واحد، ويصفه بأنه الحي القيوم الذي لا يشبهه شيء ولا تدركه الأبصار. والكاثوليك يفسرون الثالوث بأنه إله واحد في ثلاثة أقانيم، والقرآن يأمر بالتوحيد الخالص وينفي الشرك والقول بثلاثة."
+          "x": "الردود تثبت أن نصوص العهدين تعلن وحدانية الرب صراحة بلا شريك ولا ولد، وأن المسيح أكدها أول وصية لا تجاوزها، وأن صيغة الجمع تعظيم لا تعدد، وأن الحجة من كتاب الخصم نفسه ضد الثالوث اللاحق."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "La Biblia proclama que el Señor nuestro Dios es uno y lo describe como el Viviente que subsiste, sin semejanza y fuera del alcance de las miradas. Los católicos explican la Trinidad como un solo Dios en tres personas, y el Corán manda el monoteísmo puro y niega la asociación y el decir tres."
+          "x": "Las respuestas prueban que los textos de ambos pactos proclaman expresamente la unicidad del Señor sin socio ni hijo, que Cristo la confirmó como primer mandamiento y no la superó, que la forma plural es grandeza y no pluralidad, y que el argumento es del propio libro del rival contra la posterior Trinidad."
         }
       ]
     }

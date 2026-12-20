@@ -13,13 +13,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "يعرف الدرس بمعنى كلمة إنجيل وكاتبي الأناجيل الأربعة، وسبب تعددها، والأناجيل المنحولة التي رفضتها الكنيسة، والفرق بين الإنجيل الذي ذكره القرآن والأناجيل الأربعة، ثم موقف المسلم منها وكيف يفسر الكاثوليك اختلاف تفاصيلها."
+          "x": "في هذه المناظرة يقول الكاثوليكي إن الأناجيل الأربعة وحي متى ومرقس ولوقا ويوحنا بلا اختلاف مؤثر، ونرد بأنها روايات بشرية متأخرة متفاوتة، والقرآن آمن بالإنجيل أصلًا على عيسى لا بأربعة مؤلفين."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "La lección presenta el sentido de la palabra Evangelio y los autores de los cuatro Evangelios, por qué son cuatro, los evangelios apócrifos rechazados por la Iglesia, la diferencia entre el Evangelio que menciona el Corán y los cuatro evangelios, y la postura del musulmán y la explicación católica de sus diferencias de detalle."
+          "x": "En este debate el católico dice que los cuatro Evangelios son revelación de Mateo, Marcos, Lucas y Juan sin diferencia influyente, y respondemos que son relatos humanos tardíos variables, y que el Corán creyó en el Evangelio original sobre Jesús y no en cuatro autores."
         }
       ]
     },
@@ -27,42 +27,11 @@
       "ar": [
         {
           "t": "h2",
-          "x": "س 1: ما معنى كلمة إنجيل ومن كتب الأناجيل الأربعة؟"
+          "x": "س 1: يقول الكاثوليكي: الأناجيل الأربعة وحي من الله بلا اختلاف؟"
         },
         {
           "t": "p",
-          "x": "الجواب: الإنجيل كلمة يونانية تعني الخبر السار، والأناجيل الأربعة هي متى ومرقس ولوقا ويوحنا، كتبها متى ويوحنا من الرسل، ومرقس تلميذ بطرس، ولوقا رفيق بولس، ويعتقد الكاثوليك أن الله ألهم كاتبيها فكتبوا ببشرية حقيقية رسالة واحدة، والقرآن يذكر الإنجيل كتابًا أوتيه المسيح."
-        },
-        {
-          "t": "q",
-          "x": "وَقَفَّيْنَا عَلَىٰٓ ءَاثَٰرِهِم بِعِيسَى ٱبْنِ مَرْيَمَ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ ۖ وَءَاتَيْنَٰهُ ٱلْإِنجِيلَ فِيهِ هُدًۭى وَنُورٌۭ وَمُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ وَهُدًۭى وَمَوْعِظَةًۭ لِّلْمُتَّقِينَ",
-          "ref": "المائـدة: 46"
-        },
-        {
-          "t": "q",
-          "x": "وَلْيَحْكُمْ أَهْلُ ٱلْإِنجِيلِ بِمَآ أَنزَلَ ٱللَّهُ فِيهِ ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَٰٓئِكَ هُمُ ٱلْفَٰسِقُونَ",
-          "ref": "المائـدة: 47"
-        },
-        {
-          "t": "q",
-          "x": "نَزَّلَ عَلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ وَأَنزَلَ ٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ",
-          "ref": "ال عمران: 3"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «بَدْءُ إِنْجِيلِ يَسُوعَ ٱلْمَسِيحِ ٱبْنِ ٱللهِ،» (مرقس 1:1)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «رَأَيْتُ أَنَا أَيْضًا إِذْ قَدْ تَتَبَّعْتُ كُلَّ شَيْءٍ مِنَ ٱلْأَوَّلِ بِتَدْقِيقٍ، أَنْ أَكْتُبَ عَلَى ٱلتَّوَالِي إِلَيْكَ أَيُّهَا ٱلْعَزِيزُ ثَاوُفِيلُسُ،» (لوقا 1:3)."
-        },
-        {
-          "t": "h2",
-          "x": "س 2: لماذا أربعة أناجيل لا إنجيل واحد؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: لأن كل واحد كتب لجماعة وبيئة مختلفة: متى خاطب اليهود فأبرز تمام النبوات، ومرقس ركز على أعمال المسيح وسرعة السرد، ولوقا خاطب الأمم فأظهر رحمة المسيح وعنايته، ويوحنا تعمق في شخص المسيح ومعنى حياته الأبدية، فهي روايات لإنجيل واحد، والقرآن يصدق أصل الإنجيل."
+          "x": "الجواب: نرد بأن الأناجيل الحالية كتبت بعد المسيح بعقود بأقلام بشرية، وتختلف في تفاصيل الولادة والقيامة والأقوال، والقرآن آمن بإنجيل واحد أنزله الله على عيسى، والكتاب نفسه لا ينص على تأليف ملهم لأربعة كتب بهذه الصورة الكنسية."
         },
         {
           "t": "q",
@@ -76,76 +45,45 @@
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «وَآيَاتٍ أُخَرَ كَثِيرَةً صَنَعَ يَسُوعُ قُدَّامَ تَلَامِيذِهِ لَمْ تُكْتَبْ فِي هَذَا ٱلْكِتَابِ.» (يوحنا 20:30)."
-        },
-        {
-          "t": "p",
           "x": "ومن الكتاب المقدس: «وَأَمَّا هَذِهِ فَقَدْ كُتِبَتْ لِتُؤْمِنُوا أَنَّ يَسُوعَ هُوَ ٱلْمَسِيحُ ٱبْنُ ٱللهِ، وَلِكَيْ تَكُونَ لَكُمْ إِذَا آمَنْتُمْ حَيَاةٌ بِٱسْمِهِ.» (يوحنا 20:31)."
-        },
-        {
-          "t": "h2",
-          "x": "س 3: ما الأناجيل المنحولة ولماذا لم تقبلها الكنيسة؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: هي كتابات مثل إنجيل توما وبطرس ويعقوب وأنجيل الطفولة، ظهرت متأخرة ونسبت إلى رسل أو أشخاص دون دليل، وفي بعضها أفكار غنوصية أو قصص خارقة تخالف الأناجيل، فلم تدخل في القانون لأنها ليست من أصل رسولي ولا استعملتها الكنيسة الجامعة في عبادتها، والإنجيل الذي بشر به المسيح بريء منها."
-        },
-        {
-          "t": "q",
-          "x": "وَمِنَ ٱلَّذِينَ قَالُوٓا۟ إِنَّا نَصَٰرَىٰٓ أَخَذْنَا مِيثَٰقَهُمْ فَنَسُوا۟ حَظًّۭا مِّمَّا ذُكِّرُوا۟ بِهِۦ فَأَغْرَيْنَا بَيْنَهُمُ ٱلْعَدَاوَةَ وَٱلْبَغْضَآءَ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ ۚ وَسَوْفَ يُنَبِّئُهُمُ ٱللَّهُ بِمَا كَانُوا۟ يَصْنَعُونَ",
-          "ref": "المائـدة: 14"
-        },
-        {
-          "t": "q",
-          "x": "وَقَفَّيْنَا عَلَىٰٓ ءَاثَٰرِهِم بِعِيسَى ٱبْنِ مَرْيَمَ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ ۖ وَءَاتَيْنَٰهُ ٱلْإِنجِيلَ فِيهِ هُدًۭى وَنُورٌۭ وَمُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ وَهُدًۭى وَمَوْعِظَةًۭ لِّلْمُتَّقِينَ",
-          "ref": "المائـدة: 46"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «كَمَا سَلَّمَهَا إِلَيْنَا ٱلَّذِينَ كَانُوا مُنْذُ ٱلْبَدْءِ مُعَايِنِينَ وَخُدَّامًا لِلْكَلِمَةِ،» (لوقا 1:2)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «وَأَمَّا هَذِهِ فَقَدْ كُتِبَتْ لِتُؤْمِنُوا أَنَّ يَسُوعَ هُوَ ٱلْمَسِيحُ ٱبْنُ ٱللهِ، وَلِكَيْ تَكُونَ لَكُمْ إِذَا آمَنْتُمْ حَيَاةٌ بِٱسْمِهِ.» (يوحنا 20:31)."
-        },
-        {
-          "t": "h2",
-          "x": "س 4: ما الفرق بين الإنجيل في القرآن والأناجيل الأربعة؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: الإنجيل في القرآن هو ما أوحاه الله إلى عيسى عليه السلام ليكون هدى ونورًا ومصدقًا للتوراة، كتاب نبوة لا مؤلف بشري، أما الأناجيل الأربعة فكتبها المؤمنون بالمسيح بعد رفعه، وفيها كلامه وسيرته وشرح الكنيسة، فلا يطابق الوصف القرآني كل ما فيها، والقرآن يأمر أهل الإنجيل بالحكم بما أنزل الله."
-        },
-        {
-          "t": "q",
-          "x": "وَقَفَّيْنَا عَلَىٰٓ ءَاثَٰرِهِم بِعِيسَى ٱبْنِ مَرْيَمَ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ ۖ وَءَاتَيْنَٰهُ ٱلْإِنجِيلَ فِيهِ هُدًۭى وَنُورٌۭ وَمُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ وَهُدًۭى وَمَوْعِظَةًۭ لِّلْمُتَّقِينَ",
-          "ref": "المائـدة: 46"
-        },
-        {
-          "t": "q",
-          "x": "وَلْيَحْكُمْ أَهْلُ ٱلْإِنجِيلِ بِمَآ أَنزَلَ ٱللَّهُ فِيهِ ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَٰٓئِكَ هُمُ ٱلْفَٰسِقُونَ",
-          "ref": "المائـدة: 47"
-        },
-        {
-          "t": "q",
-          "x": "قُلْ يَٰٓأَهْلَ ٱلْكِتَٰبِ لَسْتُمْ عَلَىٰ شَىْءٍ حَتَّىٰ تُقِيمُوا۟ ٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ وَمَآ أُنزِلَ إِلَيْكُم مِّن رَّبِّكُمْ ۗ وَلَيَزِيدَنَّ كَثِيرًۭا مِّنْهُم مَّآ أُنزِلَ إِلَيْكَ مِن رَّبِّكَ طُغْيَٰنًۭا وَكُفْرًۭا ۖ فَلَا تَأْسَ عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
-          "ref": "المائـدة: 68"
         },
         {
           "t": "p",
           "x": "ومن الكتاب المقدس: «إِذْ كَانَ كَثِيرُونَ قَدْ أَخَذُوا بِتَأْلِيفِ قِصَّةٍ فِي ٱلْأُمُورِ ٱلْمُتَيَقَّنَةِ عِنْدَنَا،» (لوقا 1:1)."
         },
         {
+          "t": "h2",
+          "x": "س 2: يقول الكاثوليكي: اختلاف تفاصيل القيامة لا يمس صدقها؟"
+        },
+        {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «وَأَشْيَاءُ أُخَرُ كَثِيرَةٌ صَنَعَهَا يَسُوعُ، إِنْ كُتِبَتْ وَاحِدَةً وَاحِدَةً، فَلَسْتُ أَظُنُّ أَنَّ ٱلْعَالَمَ نَفْسَهُ يَسَعُ ٱلْكُتُبَ ٱلْمَكْتُوبَةَ. آمِينَ.» (يوحنا 21:25)."
+          "x": "الجواب: نرد بأن اختلاف روايات القيامة في عدد النساء والملائكة والمواضع يدل على رواية بشرية متداخلة، والقرآن ينفي أصل الموت والصلب فلا قيامة بعده، والكتاب نفسه يقدم روايات متفاوتة للقبر الفارغ، فالاختلاف مؤثر في التوثيق."
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "q",
+          "x": "بَل رَّفَعَهُ ٱللَّهُ إِلَيْهِ ۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًۭا",
+          "ref": "النساء: 158"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَتَرَاءَى كَلَامُهُنَّ لَهُمْ كَٱلْهَذَيَانِ وَلَمْ يُصَدِّقُوهُنَّ.» (لوقا 24:11)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَالَ لَهُ يَسُوعُ: «لِأَنَّكَ رَأَيْتَنِي يَا تُومَا آمَنْتَ! طُوبَى لِلَّذِينَ آمَنُوا وَلَمْ يَرَوْا».» (يوحنا 20:29)."
         },
         {
           "t": "h2",
-          "x": "س 5: ما موقف المسلم من الأناجيل الأربعة؟"
+          "x": "س 3: يقول الكاثوليكي: نسب الأناجيل للرسل ثابت تاريخيًا؟"
         },
         {
           "t": "p",
-          "x": "الجواب: يعظم المسلم المسيح عليه السلام ويصدق ما أنزل الله عليه من الإنجيل، ويقرأ الأناجيل ليعرف ما نقل عن المسيح من مواعظ وأخلاق، ويأخذ منها ما وافق القرآن والتوحيد ويترك ما خالفه من الألوهية والصلب والفداء والثالوث، والقرآن مهيمن على الكتب السابقة وشاهد بما فيها من الحق."
+          "x": "الجواب: نرد بأن أسماء متى ومرقس ولوقا ويوحنا ألحقت بالأناجيل في القرن الثاني دون توقيع المؤلفين في النصوص ذاتها، والقرآن لم يذكر أربعة مؤلفين، والكتاب نفسه يذكر رسائل باسم بولس وبطرس لا توقيعات أناجيل مجهولة المؤلف، فالنسبة تقليد كنسي."
         },
         {
           "t": "q",
@@ -158,25 +96,72 @@
           "ref": "المائـدة: 48"
         },
         {
-          "t": "q",
-          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
-          "ref": "النساء: 171"
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَدْءُ إِنْجِيلِ يَسُوعَ ٱلْمَسِيحِ ٱبْنِ ٱللهِ،» (مرقس 1:1)."
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «فَبَادَرَ إِلَيْهِ فِيلُبُّسُ، وَسَمِعَهُ يَقْرَأُ ٱلنَّبِيَّ إِشَعْيَاءَ، فَقَالَ: «أَلَعَلَّكَ تَفْهَمُ مَا أَنْتَ تَقْرَأُ؟».» (أعمال الرسل 8:30)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «فَتِّشُوا ٱلْكُتُبَ لِأَنَّكُمْ تَظُنُّونَ أَنَّ لَكُمْ فِيهَا حَيَاةً أَبَدِيَّةً. وَهِيَ ٱلَّتِي تَشْهَدُ لِي.» (يوحنا 5:39)."
+          "x": "ومن الكتاب المقدس: «حِينَئِذٍ رَأَى ٱلرُّسُلُ وَٱلْمَشَايِخُ مَعَ كُلِّ ٱلْكَنِيسَةِ أَنْ يَخْتَارُوا رَجُلَيْنِ مِنْهُمْ، فَيُرْسِلُوهُمَا إِلَى أَنْطَاكِيَةَ مَعَ بُولُسَ وَبَرْنَابَا: يَهُوذَا ٱلْمُلَقَّبَ بَرْسَابَا، وَسِيلَا، رَجُلَيْنِ مُتَقَدِّمَيْنِ فِي ٱلْإِخْوَةِ.» (أعمال الرسل 15:22)."
         },
         {
           "t": "h2",
-          "x": "س 6: كيف يفسر الكاثوليك اختلاف الأناجيل في بعض التفاصيل؟"
+          "x": "س 4: يقول الكاثوليكي: مرقس ينتهي بالقيامة فالكتاب كامل؟"
         },
         {
           "t": "p",
-          "x": "الجواب: يرون أن الاختلاف في ترتيب الأحداث أو الألفاظ أو تفاصيل القيامة لا يمس جوهر الإيمان، لأن كل كاتب كتب بلغة جماعته وذاكرته وبإلهام الروح القدس، فالتعدد يكمل الصورة ولا ينقضها، وما لم يذكره إنجيل يذكره آخر، ويجيب المسلم بأن اختلاف الرواة لا يعني اختلاف الوحي."
+          "x": "الجواب: نرد بأن نهاية مرقس الطويلة من آية 9 إلى 17 إضافة متأخرة أجمع النقاد على أنها ليست أصلية، والقرآن يشهد بوقوع تبديل في النقل، والكتاب نفسه ينهى عن إضافة كلام البشر، فوجود إضافات مشكوك فيها ينفي سلامة مطلقة."
+        },
+        {
+          "t": "q",
+          "x": "فَوَيْلٌۭ لِّلَّذِينَ يَكْتُبُونَ ٱلْكِتَٰبَ بِأَيْدِيهِمْ ثُمَّ يَقُولُونَ هَٰذَا مِنْ عِندِ ٱللَّهِ لِيَشْتَرُوا۟ بِهِۦ ثَمَنًۭا قَلِيلًۭا ۖ فَوَيْلٌۭ لَّهُم مِّمَّا كَتَبَتْ أَيْدِيهِمْ وَوَيْلٌۭ لَّهُم مِّمَّا يَكْسِبُونَ",
+          "ref": "البقرة: 79"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَبَعْدَمَا قَامَ بَاكِرًا فِي أَوَّلِ ٱلْأُسْبُوعِ ظَهَرَ أَوَّلًا لِمَرْيَمَ ٱلْمَجْدَلِيَّةِ، ٱلَّتِي كَانَ قَدْ أَخْرَجَ مِنْهَا سَبْعَةَ شَيَاطِينَ.» (مرقس 16:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَزِيدُوا عَلَى ٱلْكَلَامِ ٱلَّذِي أَنَا أُوصِيكُمْ بِهِ وَلَا تُنَقِّصُوا مِنْهُ، لِكَيْ تَحْفَظُوا وَصَايَا ٱلرَّبِّ إِلَهِكُمُ ٱلَّتِي أَنَا أُوصِيكُمْ بِهَا.» (تثنية 4:2)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الكاثوليكي: لماذا تقبلون الإنجيل وتنكرون أناجيلكم الأربعة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسلم يؤمن بالإنجيل المنزل على عيسى أصلًا، ولا يلزم قبول روايات بشرية متأخرة نسبت لأربعة مؤلفين، والقرآن جعل نفسه مصدقًا ومهيمنًا على الكتاب، والكتاب نفسه يعلن توحيد الله ضد العقائد المضافة، فالفصل بالميزان القرآني."
+        },
+        {
+          "t": "q",
+          "x": "وَقَفَّيْنَا عَلَىٰٓ ءَاثَٰرِهِم بِعِيسَى ٱبْنِ مَرْيَمَ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ ۖ وَءَاتَيْنَٰهُ ٱلْإِنجِيلَ فِيهِ هُدًۭى وَنُورٌۭ وَمُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ وَهُدًۭى وَمَوْعِظَةًۭ لِّلْمُتَّقِينَ",
+          "ref": "المائـدة: 46"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا هَذِهِ فَقَدْ كُتِبَتْ لِتُؤْمِنُوا أَنَّ يَسُوعَ هُوَ ٱلْمَسِيحُ ٱبْنُ ٱللهِ، وَلِكَيْ تَكُونَ لَكُمْ إِذَا آمَنْتُمْ حَيَاةٌ بِٱسْمِهِ.» (يوحنا 20:31)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الكاثوليكي: أليس اختلاف الأناجيل رحمة في تعدد الشهود؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن تعدد الرواية البشرية لا يثبت وحيًا ولا يلغي التناقضات التفصيلية، والقرآن يقرر أن الوحي من الله واحد لا أربع روايات متنازعة، والكتاب يقول إن الله ليس إله تشويش، فالاختلاف دليل بشرية لا تنوع وحي."
         },
         {
           "t": "q",
@@ -190,52 +175,21 @@
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «وَأَشْيَاءُ أُخَرُ كَثِيرَةٌ صَنَعَهَا يَسُوعُ، إِنْ كُتِبَتْ وَاحِدَةً وَاحِدَةً، فَلَسْتُ أَظُنُّ أَنَّ ٱلْعَالَمَ نَفْسَهُ يَسَعُ ٱلْكُتُبَ ٱلْمَكْتُوبَةَ. آمِينَ.» (يوحنا 21:25)."
+          "x": "ومن الكتاب المقدس: «لِأَنَّ ٱللهَ لَيْسَ إِلَهَ تَشْوِيشٍ بَلْ إِلَهُ سَلَامٍ. كَمَا فِي جَمِيعِ كَنَائِسِ ٱلْقِدِّيسِينَ،» (1 كورنثوس 14:33)."
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «رَأَيْتُ أَنَا أَيْضًا إِذْ قَدْ تَتَبَّعْتُ كُلَّ شَيْءٍ مِنَ ٱلْأَوَّلِ بِتَدْقِيقٍ، أَنْ أَكْتُبَ عَلَى ٱلتَّوَالِي إِلَيْكَ أَيُّهَا ٱلْعَزِيزُ ثَاوُفِيلُسُ،» (لوقا 1:3)."
+          "x": "ومن الكتاب المقدس: «وَإِنِ ٱنْقَسَمَ بَيْتٌ عَلَى ذَاتِهِ لَا يَقْدِرُ ذَلِكَ ٱلْبَيْتُ أَنْ يَثْبُتَ.» (مرقس 3:25)."
         }
       ],
       "es": [
         {
           "t": "h2",
-          "x": "Pregunta 1: ¿Qué significa la palabra Evangelio y quiénes escribieron los cuatro Evangelios?"
+          "x": "Pregunta 1: Dice el católico: ¿los cuatro Evangelios son revelación de Dios sin diferencia?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Evangelio es una palabra griega que significa buena noticia; los cuatro Evangelios son Mateo, Marcos, Lucas y Juan: los escribieron Mateo y Juan, apóstoles, Marcos, discípulo de Pedro, y Lucas, compañero de Pablo; los católicos creen que Dios inspiró a sus autores, que con humanidad real escribieron un solo mensaje, y el Corán menciona el Evangelio como libro dado a Cristo."
-        },
-        {
-          "t": "q",
-          "x": "E hicimos que Jesús, el hijo de María, siguiera los pasos de esos [profetas anteriores] en confirmación de la verdad de lo que aún quedaba de la Tora; y le dimos el Evangelio, en el que había guía y luz, como confirmación de la verdad de lo que aún quedaba de la Tora, y como guía y amonestación para los conscientes de Dios.",
-          "ref": "Corán 5:46"
-        },
-        {
-          "t": "q",
-          "x": "Que los seguidores del Evangelio juzguen de acuerdo con lo que Dios ha revelado en él: pues quienes no juzgan en base a lo que Dios ha hecho descender - ¡esos, precisamente, son los perversos!",
-          "ref": "Corán 5:47"
-        },
-        {
-          "t": "q",
-          "x": "Él ha hecho descender sobre ti gradualmente esta escritura divina, que expone la verdad en confirmación de lo que aún queda [de anteriores revelaciones]: porque es Él quien hizo descender la Tora y el Evangelio",
-          "ref": "Corán 3:3"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «PRINCIPIO del evangelio de Jesucristo, Hijo de Dios.» (Marcos 1:1)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Me ha parecido también á mí, después de haber entendido todas las cosas desde el principio con diligencia, escribírtelas por orden, oh muy buen Teófilo,» (Lucas 1:3)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 2: ¿Por qué hay cuatro Evangelios y no uno solo?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: Porque cada uno escribió para una comunidad distinta: Mateo habló a los judíos y destacó el cumplimiento de las profecías, Marcos se centró en las obras de Cristo y la rapidez del relato, Lucas habló a los gentiles y mostró la misericordia de Cristo, y Juan profundizó en su persona y la vida eterna; son relatos de un solo Evangelio, y el Corán confirma su origen."
+          "x": "Respuesta: Respondemos que los Evangelios actuales se escribieron décadas después de Cristo con plumas humanas, y difieren en detalles de nacimiento, resurrección y dichos; el Corán creyó en un solo Evangelio que Dios reveló a Jesús, y la Biblia misma no declara autoría inspirada de cuatro libros en esta forma eclesiástica."
         },
         {
           "t": "q",
@@ -249,76 +203,45 @@
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Y también hizo Jesús muchas otras señales en presencia de sus discípulos, que no están escritas en este libro.» (Juan 20:30)."
-        },
-        {
-          "t": "p",
           "x": "De la Biblia: «Estas empero son escritas, para que creáis que Jesús es el Cristo, el Hijo de Dios; y para que creyendo, tengáis vida en su nombre.» (Juan 20:31)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 3: ¿Qué son los evangelios apócrifos y por qué no los aceptó la Iglesia?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: Son escritos como los evangelios de Tomás, Pedro, Santiago y de la infancia: aparecieron tarde y se atribuyeron a apóstoles o personas sin prueba, y algunos tienen ideas gnósticas o relatos milagrosos contrarios a los Evangelios; no entraron en el canon por no tener origen apostólico ni uso en la liturgia de la Iglesia universal, y el Evangelio que anunció Cristo está libre de ellos."
-        },
-        {
-          "t": "q",
-          "x": "Y [asimismo,] aceptamos un solemne compromiso de quienes dicen: “Ciertamente, somos cristianos”: y ellos, también, han olvidado mucho de lo que se les dijo que tuvieran presente --y, por eso, hicimos que surgieran entre ellos la enemistad y el odio, [que perdurarán] hasta el Día de la Resurrección: y en su momento Dios les expondrá sus manejos.",
-          "ref": "Corán 5:14"
-        },
-        {
-          "t": "q",
-          "x": "E hicimos que Jesús, el hijo de María, siguiera los pasos de esos [profetas anteriores] en confirmación de la verdad de lo que aún quedaba de la Tora; y le dimos el Evangelio, en el que había guía y luz, como confirmación de la verdad de lo que aún quedaba de la Tora, y como guía y amonestación para los conscientes de Dios.",
-          "ref": "Corán 5:46"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Como nos lo enseñaron los que desde el principio lo vieron por sus ojos, y fueron ministros de la palabra;» (Lucas 1:2)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Estas empero son escritas, para que creáis que Jesús es el Cristo, el Hijo de Dios; y para que creyendo, tengáis vida en su nombre.» (Juan 20:31)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 4: ¿Qué diferencia hay entre el Evangelio del Corán y los cuatro Evangelios?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: El Evangelio en el Corán es lo que Dios reveló a Jesús como guía, luz y confirmación de la Torá, libro de profecía y no de autor humano; los cuatro Evangelios los escribieron creyentes tras su elevación y contienen sus palabras, su vida y la explicación de la Iglesia, así que no todo coincide con la descripción coránica, y manda a la gente del Evangelio juzgar por lo revelado."
-        },
-        {
-          "t": "q",
-          "x": "E hicimos que Jesús, el hijo de María, siguiera los pasos de esos [profetas anteriores] en confirmación de la verdad de lo que aún quedaba de la Tora; y le dimos el Evangelio, en el que había guía y luz, como confirmación de la verdad de lo que aún quedaba de la Tora, y como guía y amonestación para los conscientes de Dios.",
-          "ref": "Corán 5:46"
-        },
-        {
-          "t": "q",
-          "x": "Que los seguidores del Evangelio juzguen de acuerdo con lo que Dios ha revelado en él: pues quienes no juzgan en base a lo que Dios ha hecho descender - ¡esos, precisamente, son los perversos!",
-          "ref": "Corán 5:47"
-        },
-        {
-          "t": "q",
-          "x": "Di: “¡Oh seguidores de la Biblia! ¡Vuestras creencias carecen de base a menos que observéis [realmente] la Tora y el Evangelio, y todo lo que vuestro Sustentador ha hecho descender para vosotros!”Pero todo lo que tu Sustentador ha hecho descender sobre ti [Oh Profeta] hará que muchos de ellos se obstinen aún más en su desmesurada arrogancia y en su negación de la verdad. Pero no te aflijas por la gente que niega la verdad:",
-          "ref": "Corán 5:68"
         },
         {
           "t": "p",
           "x": "De la Biblia: «HABIENDO muchos tentado á poner en orden la historia de las cosas que entre nosotros han sido ciertísimas,» (Lucas 1:1)."
         },
         {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el católico: ¿la diferencia de detalles de la resurrección no toca su veracidad?"
+        },
+        {
           "t": "p",
-          "x": "De la Biblia: «Y hay también otras muchas cosas que hizo Jesús, que si se escribiesen cada una por sí, ni aun en el mundo pienso que cabrían los libros que se habrían de escribir. Amén.» (Juan 21:25)."
+          "x": "Respuesta: Respondemos que la diferencia de relatos de la resurrección en número de mujeres, ángeles y lugares indica relato humano entrelazado, y el Corán niega el origen de muerte y crucifixión, así que no hay resurrección después; la Biblia misma presenta relatos variables de la tumba vacía, así que la diferencia afecta la documentación."
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "q",
+          "x": "sino al contrario, Dios lo exaltó hacia Sí --y Dios es en verdad poderoso, sabio.",
+          "ref": "Corán 4:158"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas á ellos les parecían como locura las palabras de ellas, y no las creyeron.» (Lucas 24:11)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Dícele Jesús: Porque me has visto, Tomás, creiste: bienaventurados los que no vieron y creyeron.» (Juan 20:29)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 5: ¿Cuál es la postura del musulmán ante los cuatro Evangelios?"
+          "x": "Pregunta 3: Dice el católico: ¿la atribución de los Evangelios a los apóstoles es fija históricamente?"
         },
         {
           "t": "p",
-          "x": "Respuesta: El musulmán honra a Jesús y cree en el Evangelio que Dios le reveló; lee los Evangelios para conocer los consejos y la moral que se transmitieron de Cristo, toma lo que concuerda con el Corán y el monoteísmo y deja lo que los contradice, como la divinidad, la crucifixión, la redención y la Trinidad; el Corán domina los libros anteriores y da testimonio de la verdad que contienen."
+          "x": "Respuesta: Respondemos que los nombres Mateo, Marcos, Lucas y Juan se adjuntaron a los Evangelios en el siglo segundo sin firma de autores en los propios textos, y el Corán no mencionó cuatro autores; la Biblia misma menciona cartas en nombre de Pablo y Pedro y no firmas de evangelios de autor anónimo, así que la atribución es tradición eclesiástica."
         },
         {
           "t": "q",
@@ -331,25 +254,72 @@
           "ref": "Corán 5:48"
         },
         {
-          "t": "q",
-          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
-          "ref": "Corán 4:171"
+          "t": "p",
+          "x": "De la Biblia: «PRINCIPIO del evangelio de Jesucristo, Hijo de Dios.» (Marcos 1:1)."
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Y acudiendo Felipe, le oyó que leía el profeta Isaías, y dijo: Mas ¿entiendes lo que lees?» (Hechos 8:30)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Escudriñad las Escrituras, porque á vosotros os parece que en ellas tenéis la vida eterna; y ellas son las que dan testimonio de mí.» (Juan 5:39)."
+          "x": "De la Biblia: «Entonces pareció bien á los apóstoles y á los ancianos, con toda la iglesia, elegir varones de ellos, y enviarlos á Antioquía con Pablo y Bernabé: á Judas que tenía por sobrenombre Barsabas, y á Silas, varones principales entre los hermanos;» (Hechos 15:22)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 6: ¿Cómo explican los católicos las diferencias de detalle entre los Evangelios?"
+          "x": "Pregunta 4: Dice el católico: ¿Marcos termina con la resurrección y el Libro está completo?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Creen que la diferencia en el orden, las palabras o los detalles de la resurrección no toca el núcleo de la fe, porque cada autor escribió en su lengua y memoria con la inspiración del Espíritu Santo: la pluralidad completa el cuadro y no lo anula, y lo que un Evangelio calla otro lo menciona; el musulmán responde que la discrepancia de los transmisores no implica revelación distinta."
+          "x": "Respuesta: Respondemos que el final largo de Marcos del versículo 9 al 17 es añadidura tardía sobre la que los críticos coinciden que no es original, y el Corán atestigua que hubo cambio en la transmisión; la Biblia misma prohíbe añadir palabras humanas, así que la existencia de añadiduras dudosas niega integridad absoluta."
+        },
+        {
+          "t": "q",
+          "x": "¡Ay de aquellos que escriben con sus manos [algo que alegan ser] la escritura divina, y luego dicen: “Esto viene de Dios, ”para obtener con ello un provecho insignificante!; ¡Ay de ellos por lo que han escrito sus manos! ¡Ay de ellos por lo que se han ganado!",
+          "ref": "Corán 2:79"
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas como Jesús resucitó por la mañana, el primer día de la semana, apareció primeramente á María Magdalena, de la cual había echado siete demonios.» (Marcos 16:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No añadiréis á la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordeno.» (Deuteronomio 4:2)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el católico: ¿por qué aceptáis el Evangelio y negáis vuestros cuatro evangelios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el musulmán cree en el Evangelio revelado originalmente a Jesús, y no obliga aceptar relatos humanos tardíos atribuidos a cuatro autores; el Corán se hizo confirmador y dominante sobre el Libro, y la Biblia misma proclama el monoteísmo de Dios contra las creencias añadidas, así que la distinción es con la balanza coránica."
+        },
+        {
+          "t": "q",
+          "x": "E hicimos que Jesús, el hijo de María, siguiera los pasos de esos [profetas anteriores] en confirmación de la verdad de lo que aún quedaba de la Tora; y le dimos el Evangelio, en el que había guía y luz, como confirmación de la verdad de lo que aún quedaba de la Tora, y como guía y amonestación para los conscientes de Dios.",
+          "ref": "Corán 5:46"
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Estas empero son escritas, para que creáis que Jesús es el Cristo, el Hijo de Dios; y para que creyendo, tengáis vida en su nombre.» (Juan 20:31)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el católico: ¿la diferencia de los Evangelios no es misericordia en multiplicidad de testigos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la multiplicidad de relato humano no prueba revelación ni anula las contradicciones detalladas; el Corán afirma que la revelación es de un solo Dios y no cuatro relatos disputados, y la Biblia dice que Dios no es Dios de confusión, así que la diferencia es prueba de humanidad y no variedad de revelación."
         },
         {
           "t": "q",
@@ -363,11 +333,11 @@
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Y hay también otras muchas cosas que hizo Jesús, que si se escribiesen cada una por sí, ni aun en el mundo pienso que cabrían los libros que se habrían de escribir. Amén.» (Juan 21:25)."
+          "x": "De la Biblia: «Porque Dios no es Dios de disensión, sino de paz; como en todas las iglesias de los santos.» (1 Corintios 14:33)."
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Me ha parecido también á mí, después de haber entendido todas las cosas desde el principio con diligencia, escribírtelas por orden, oh muy buen Teófilo,» (Lucas 1:3)."
+          "x": "De la Biblia: «Y si alguna casa fuere dividida contra sí misma, no puede permanecer la tal casa.» (Marcos 3:25)."
         }
       ]
     },
@@ -375,13 +345,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "الأناجيل الأربعة روايات لإنجيل واحد، كتبها متى ومرقس ولوقا ويوحنا لبيئات وأسلوب مختلف، والكنيسة ترفض الأناجيل المنحولة. والمسلم يصدق الإنجيل الذي أوحي إلى عيسى ويتخذ القرآن مهيمنًا على ما بيد أهل الكتاب، والاختلاف في التفاصيل لا يعني وحياً مختلفاً."
+          "x": "الردود تثبت أن الأناجيل الأربعة روايات بشرية متأخرة متفاوتة نسبت تسمياتها لاحقًا، وأن القرآن آمن بإنجيل واحد على عيسى، وأن إضافات كنهاية مرقس تنفي سلامة مطلقة، وأن الاختلاف دليل بشرية لا تنوع وحي."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "Los cuatro Evangelios son relatos de un solo Evangelio, escritos por Mateo, Marcos, Lucas y Juan para ambientes y estilos diversos, y la Iglesia rechaza los apócrifos. El musulmán cree en el Evangelio revelado a Jesús y toma el Corán como dominador de lo que tienen los pueblos del Libro; la diferencia de detalles no implica revelaciones distintas."
+          "x": "Las respuestas prueban que los cuatro Evangelios son relatos humanos tardíos variables cuyos nombres se atribuyeron después, que el Corán creyó en un solo Evangelio sobre Jesús, que añadiduras como el final de Marcos niegan integridad absoluta, y que la diferencia es prueba de humanidad y no variedad de revelación."
         }
       ]
     }

@@ -13,13 +13,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "يعرض الدرس منهج الدعوة إلى الله بالحكمة والموعظة الحسنة والجدال بالأحسن، ومراتبها، وصفات الداعية، وكيفية دعوة الكاثوليكي بمخاطبته بما يعرفه من كتابه، ورد الشبهات، وأثر الدعوة بالحسنى."
+          "x": "في هذه المناظرة يقول الكاثوليكي إن دعوة المسلمين قسرية ومتعصبة، ونرد بأن القرآن حدد منهجها بالحكمة والموعظة الحسنة والجدال بالأحسن، والكتاب أمر بالوداعة في الجواب."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "La lección expone el método de la invitación a Dios con sabiduría, buena exhortación y la disputa de la mejor manera, sus grados, las cualidades del que invita, cómo llamar al católico según lo que conoce de su libro, responder a las dudas y el efecto de la invitación con buenas maneras."
+          "x": "En este debate el católico dice que invitar los musulmanes es coercitivo y fanático, y respondemos que el Corán determinó su método con sabiduría, buena exhortación y disputa de la mejor manera, y que la Biblia mandó mansedumbre al responder."
         }
       ]
     },
@@ -27,11 +27,16 @@
       "ar": [
         {
           "t": "h2",
-          "x": "س 1: ما معنى الدعوة إلى الإسلام بالحكمة؟"
+          "x": "س 1: يقول الكاثوليكي: دعوتكم قسرية بالتهديد والوعيد؟"
         },
         {
           "t": "p",
-          "x": "الجواب: هي الدعوة بعلم وبيان ووضع الحق في موضعه ومراعاة حال المدعو، والبدء بالأصول الكبرى والتدرج، والتوجه بالحجة والرحمة لا بالتعصب، والقرآن يقول ادع إلى سبيل ربك بالحكمة والموعظة الحسنة وجادلهم بالتي هي أحسن، والكتاب يأمر بالتعليم بغير غضب."
+          "x": "الجواب: نرد بأن القرآن قال لا إكراه في الدين وأمر بالدعوة بالحكمة والموعظة الحسنة والمجادلة بالتي هي أحسن، والكتاب يقول كونوا مستعدين للجواب بوداعة، فالمنهج النصي بيان وترغيب لا تهديد وإكراه."
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
         },
         {
           "t": "q",
@@ -39,40 +44,25 @@
           "ref": "النحل: 125"
         },
         {
-          "t": "q",
-          "x": "قُلْ هَٰذِهِۦ سَبِيلِىٓ أَدْعُوٓا۟ إِلَى ٱللَّهِ ۚ عَلَىٰ بَصِيرَةٍ أَنَا۠ وَمَنِ ٱتَّبَعَنِى ۖ وَسُبْحَٰنَ ٱللَّهِ وَمَآ أَنَا۠ مِنَ ٱلْمُشْرِكِينَ",
-          "ref": "يوسف: 108"
-        },
-        {
-          "t": "q",
-          "x": "وَلْتَكُن مِّنكُمْ أُمَّةٌۭ يَدْعُونَ إِلَى ٱلْخَيْرِ وَيَأْمُرُونَ بِٱلْمَعْرُوفِ وَيَنْهَوْنَ عَنِ ٱلْمُنكَرِ ۚ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
-          "ref": "ال عمران: 104"
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «وَأَمَّا ٱلْحِكْمَةُ ٱلَّتِي مِنْ فَوْقُ فَهِيَ أَوَّلًا طَاهِرَةٌ، ثُمَّ مُسَالِمَةٌ، مُتَرَفِّقَةٌ، مُذْعِنَةٌ، مَمْلُوَّةٌ رَحْمَةً وَأَثْمَارًا صَالِحَةً، عَدِيمَةُ ٱلرَّيْبِ وَٱلرِّيَاءِ.» (يعقوب 3:17)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «فَلْيُضِئْ نُورُكُمْ هَكَذَا قُدَّامَ ٱلنَّاسِ، لِكَيْ يَرَوْا أَعْمَالَكُمُ ٱلْحَسَنَةَ، وَيُمَجِّدُوا أَبَاكُمُ ٱلَّذِي فِي ٱلسَّمَاوَاتِ.» (متى 5:16)."
+          "x": "ومن الكتاب المقدس: «إِذًا يَا إِخْوَتِي ٱلْأَحِبَّاءَ، لِيَكُنْ كُلُّ إِنْسَانٍ مُسْرِعًا فِي ٱلِٱسْتِمَاعِ، مُبْطِئًا فِي ٱلتَّكَلُّمِ، مُبْطِئًا فِي ٱلْغَضَبِ،» (يعقوب 1:19)."
         },
         {
           "t": "h2",
-          "x": "س 2: ما مراتب الدعوة التي ذكرها القرآن؟"
+          "x": "س 2: يقول الكاثوليكي: ما مراتب دعوتكم بالحكمة والموعظة والجدال؟"
         },
         {
           "t": "p",
-          "x": "الجواب: الحكمة والموعظة الحسنة والمجادلة بالتي هي أحسن، فيخاطب الداعية كل مدعو بما يناسبه: العالم بالدليل، والعامر بالترغيب والترهيب، والمعاند بالجدال بالأحسن مع حسن الخلق، والقرآن يبين أن الله يحب المحسنين ويكافئ المسلمين، والكتاب يأمر بالرفق والتواضع."
+          "x": "الجواب: نرد بأن القرآن رتبها علمًا بالحكمة ونصحًا بالموعظة الحسنة ثم جدالًا بالأحسن عند الحاجة، مع مراعاة حال المدعو، والكتاب يأمر بالإصغاء والتأني والوداعة، فالمنهج متدرج رحيم لا عدواني."
         },
         {
           "t": "q",
           "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
           "ref": "النحل: 125"
-        },
-        {
-          "t": "q",
-          "x": "۞ وَلَا تُجَٰدِلُوٓا۟ أَهْلَ ٱلْكِتَٰبِ إِلَّا بِٱلَّتِى هِىَ أَحْسَنُ إِلَّا ٱلَّذِينَ ظَلَمُوا۟ مِنْهُمْ ۖ وَقُولُوٓا۟ ءَامَنَّا بِٱلَّذِىٓ أُنزِلَ إِلَيْنَا وَأُنزِلَ إِلَيْكُمْ وَإِلَٰهُنَا وَإِلَٰهُكُمْ وَٰحِدٌۭ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
-          "ref": "العنكبوت: 46"
         },
         {
           "t": "q",
@@ -81,19 +71,19 @@
         },
         {
           "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذًا يَا إِخْوَتِي ٱلْأَحِبَّاءَ، لِيَكُنْ كُلُّ إِنْسَانٍ مُسْرِعًا فِي ٱلِٱسْتِمَاعِ، مُبْطِئًا فِي ٱلتَّكَلُّمِ، مُبْطِئًا فِي ٱلْغَضَبِ،» (يعقوب 1:19)."
+        },
+        {
+          "t": "p",
           "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
         },
         {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «فَلْنَعْكُفْ إِذًا عَلَى مَا هُوَ لِلسَّلَامِ، وَمَا هُوَ لِلْبُنْيَانِ بَعْضُنَا لِبَعْضٍ.» (رومية 14:19)."
-        },
-        {
           "t": "h2",
-          "x": "س 3: كيف ندعو الكاثوليكي إلى الإسلام؟"
+          "x": "س 3: يقول الكاثوليكي: كيف تدعون الكاثوليكي إن كان متمسكًا بكنيسته؟"
         },
         {
           "t": "p",
-          "x": "الجواب: ندعوه بكلمة سواء ألا نعبد إلا الله، ونستدل بنصوص الكتاب في وحدانية الله ونفي الشريك والولد، ونبين له محاسن الإسلام وتوحيده، ونحاوره بالتي هي أحسن، ولا نجبره على شيء، والقرآن يأمر بمجادلة أهل الكتاب بالتي هي أحسن، والكتاب يأمر بمحبة الأعداء."
+          "x": "الجواب: نرد بأن الدعوة تبدأ بالمشترك من توحيد الله وتعظيم المسيح نبيًا ثم بيان الحق بالدليل من كتابه نفسه، والقرآن أمر بمجادلة أهل الكتاب بالتي هي أحسن، والكتاب يقول أحبوا أعداءكم، فالدعوة بالمحبة والحجة لا بالقطيعة."
         },
         {
           "t": "q",
@@ -106,25 +96,20 @@
           "ref": "العنكبوت: 46"
         },
         {
-          "t": "q",
-          "x": "۞ لَتَجِدَنَّ أَشَدَّ ٱلنَّاسِ عَدَٰوَةًۭ لِّلَّذِينَ ءَامَنُوا۟ ٱلْيَهُودَ وَٱلَّذِينَ أَشْرَكُوا۟ ۖ وَلَتَجِدَنَّ أَقْرَبَهُم مَّوَدَّةًۭ لِّلَّذِينَ ءَامَنُوا۟ ٱلَّذِينَ قَالُوٓا۟ إِنَّا نَصَٰرَىٰ ۚ ذَٰلِكَ بِأَنَّ مِنْهُمْ قِسِّيسِينَ وَرُهْبَانًۭا وَأَنَّهُمْ لَا يَسْتَكْبِرُونَ",
-          "ref": "المائـدة: 82"
-        },
-        {
           "t": "p",
           "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «إِذًا يَا إِخْوَتِي ٱلْأَحِبَّاءَ، لِيَكُنْ كُلُّ إِنْسَانٍ مُسْرِعًا فِي ٱلِٱسْتِمَاعِ، مُبْطِئًا فِي ٱلتَّكَلُّمِ، مُبْطِئًا فِي ٱلْغَضَبِ،» (يعقوب 1:19)."
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
         },
         {
           "t": "h2",
-          "x": "س 4: ما شروط الداعية وصفاته؟"
+          "x": "س 4: يقول الكاثوليكي: صفات دعاتكم متعصبة وجاهلة بكتابنا؟"
         },
         {
           "t": "p",
-          "x": "الجواب: العلم بما يدعو إليه، والإخلاص لله، والعمل بما يقول، والرفق والصبر والحلم، وحسن الخلق وسلامة الصدر، والقدوة الحسنة، والقرآن يذم من يأمر الناس بالبر وينسى نفسه، ويأمر المؤمنين أن يكونوا ربانيين، والكتاب يحذر من تعليم الآخرين وإهمال النفس."
+          "x": "الجواب: نرد بأن القرآن اشترط العلم والإخلاص والعمل بما يقول والرفق والصبر، وذم من يأمر الناس بالبر وينسى نفسه، والكتاب يحذر من تعليم الآخرين مع إهمال النفس، فالداعية المأمور به عالم عامل رحيم لا متعصب جاهل."
         },
         {
           "t": "q",
@@ -137,11 +122,6 @@
           "ref": "الصف: 2"
         },
         {
-          "t": "q",
-          "x": "قُلْ هَٰذِهِۦ سَبِيلِىٓ أَدْعُوٓا۟ إِلَى ٱللَّهِ ۚ عَلَىٰ بَصِيرَةٍ أَنَا۠ وَمَنِ ٱتَّبَعَنِى ۖ وَسُبْحَٰنَ ٱللَّهِ وَمَآ أَنَا۠ مِنَ ٱلْمُشْرِكِينَ",
-          "ref": "يوسف: 108"
-        },
-        {
           "t": "p",
           "x": "ومن الكتاب المقدس: «فَأَنْتَ إِذًا ٱلَّذِي تُعَلِّمُ غَيْرَكَ، أَلَسْتَ تُعَلِّمُ نَفْسَكَ؟ ٱلَّذِي تَكْرِزُ: أَنْ لَا يُسْرَقَ، أَتَسْرِقُ؟» (رومية 2:21)."
         },
@@ -151,11 +131,16 @@
         },
         {
           "t": "h2",
-          "x": "س 5: كيف نواجه الشبهات والتشكيك في الدعوة؟"
+          "x": "س 5: يقول الكاثوليكي: لماذا تردون شبهاتنا دائمًا ولا تستمعون؟"
         },
         {
           "t": "p",
-          "x": "الجواب: بالتثبت وطلب الدليل وعدم اتباع الظن، والرد بالحكمة والرفق، وترك الجدال العقيم والسخرية، والاستعانة بأهل العلم، والقرآن يأمر بالرد بالتي هي أحسن وترك الجاهلين، والكتاب يبين أن الجواب اللين يصرف الغضب."
+          "x": "الجواب: نرد بأن القرآن أمر بالإصغاء لسماع القول الأفضل وعدم اتباع الظن، والكتاب يقول كل إنسان سريع للاستماع وبطيء للكلام والغضب، فالمسلم يستمع ويرد بالدليل بلا تعصب، والرد بعد السماع مناصفة حوارية."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ يَسْتَمِعُونَ ٱلْقَوْلَ فَيَتَّبِعُونَ أَحْسَنَهُۥٓ ۚ أُو۟لَٰٓئِكَ ٱلَّذِينَ هَدَىٰهُمُ ٱللَّهُ ۖ وَأُو۟لَٰٓئِكَ هُمْ أُو۟لُوا۟ ٱلْأَلْبَٰبِ",
+          "ref": "الزمر: 18"
         },
         {
           "t": "q",
@@ -163,30 +148,25 @@
           "ref": "الإسراء: 36"
         },
         {
-          "t": "q",
-          "x": "وَلَا تَسُبُّوا۟ ٱلَّذِينَ يَدْعُونَ مِن دُونِ ٱللَّهِ فَيَسُبُّوا۟ ٱللَّهَ عَدْوًۢا بِغَيْرِ عِلْمٍۢ ۗ كَذَٰلِكَ زَيَّنَّا لِكُلِّ أُمَّةٍ عَمَلَهُمْ ثُمَّ إِلَىٰ رَبِّهِم مَّرْجِعُهُمْ فَيُنَبِّئُهُم بِمَا كَانُوا۟ يَعْمَلُونَ",
-          "ref": "الأنعام: 108"
-        },
-        {
-          "t": "q",
-          "x": "ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ ٱلسَّيِّئَةَ ۚ نَحْنُ أَعْلَمُ بِمَا يَصِفُونَ",
-          "ref": "المؤمنون: 96"
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذًا يَا إِخْوَتِي ٱلْأَحِبَّاءَ، لِيَكُنْ كُلُّ إِنْسَانٍ مُسْرِعًا فِي ٱلِٱسْتِمَاعِ، مُبْطِئًا فِي ٱلتَّكَلُّمِ، مُبْطِئًا فِي ٱلْغَضَبِ،» (يعقوب 1:19)."
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «اَلْجَوَابُ ٱللَّيِّنُ يَصْرِفُ ٱلْغَضَبَ، وَٱلْكَلَامُ ٱلْمُوجِعُ يُهَيِّجُ ٱلسَّخَطَ.» (الأمثال 15:1)."
+          "x": "ومن الكتاب المقدس: «لِأَنَّ غَضَبَ ٱلْإِنْسَانِ لَا يَصْنَعُ بِرَّ ٱللهِ.» (يعقوب 1:20)."
         },
         {
           "t": "h2",
-          "x": "س 6: ما ثمار الدعوة بالحكمة؟"
+          "x": "س 6: يقول الكاثوليكي: ما أثر دعوتكم بالحكمة إن لم نستجب؟"
         },
         {
           "t": "p",
-          "x": "الجواب: هداية الناس وشفاء القلوب، وكسب الود والتقدير، وإقامة الحجة بلا عداوة، ودخول الناس في دين الله أفواجًا، ونسأل الله الهداية، والقرآن يبين أن الله يهدي من يشاء وأن الهداية منه وحده، والكتاب يقول إن بالإحسان ينجذب الناس إلى الحق."
+          "x": "الجواب: نرد بأن أثرها بيان الحجة وكسب الود وترك الحساب لله، والمسلم مستمر في المعاملة الحسنة والبر، والقرآن قال إنك لا تهدي من أحببت ولكن الله يهدي من يشاء، والكتاب يدعو إلى محبة المخالفين، فعدم الاستجابة لا يبيح العداوة."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّكَ لَا تَهْدِى مَنْ أَحْبَبْتَ وَلَٰكِنَّ ٱللَّهَ يَهْدِى مَن يَشَآءُ ۚ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "القصص: 56"
         },
         {
           "t": "q",
@@ -194,32 +174,27 @@
           "ref": "فصلت: 34"
         },
         {
-          "t": "q",
-          "x": "فَبِمَا رَحْمَةٍۢ مِّنَ ٱللَّهِ لِنتَ لَهُمْ ۖ وَلَوْ كُنتَ فَظًّا غَلِيظَ ٱلْقَلْبِ لَٱنفَضُّوا۟ مِنْ حَوْلِكَ ۖ فَٱعْفُ عَنْهُمْ وَٱسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِى ٱلْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَوَكِّلِينَ",
-          "ref": "ال عمران: 159"
-        },
-        {
-          "t": "q",
-          "x": "يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍۢ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًۭا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌۭ",
-          "ref": "الحجرات: 13"
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «فَلْنَعْكُفْ إِذًا عَلَى مَا هُوَ لِلسَّلَامِ، وَمَا هُوَ لِلْبُنْيَانِ بَعْضُنَا لِبَعْضٍ.» (رومية 14:19)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
+          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
         }
       ],
       "es": [
         {
           "t": "h2",
-          "x": "Pregunta 1: ¿Qué significa la llamada al Islam con sabiduría?"
+          "x": "Pregunta 1: Dice el católico: ¿vuestra invitación es coercitiva con amenaza y advertencia?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Es invitar con conocimiento, claridad, poniendo la verdad en su lugar y considerando la situación del invitado, empezando por los grandes principios y graduándose, con prueba y misericordia y no con fanatismo; el Corán dice: llama a la senda de tu Señor con sabiduría y buena exhortación y disputa de la mejor manera, y la Biblia manda enseñar sin ira."
+          "x": "Respuesta: Respondemos que el Corán dijo no hay coacción en la religión y mandó invitar con sabiduría, buena exhortación y disputar de la mejor manera; la Biblia dice estad aparejados para responder con mansedumbre, así que el método textual es exponer y animar, no amenazar ni coaccionar."
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
         },
         {
           "t": "q",
@@ -227,40 +202,25 @@
           "ref": "Corán 16:125"
         },
         {
-          "t": "q",
-          "x": "Di [Oh Profeta]: “Este es mi camino: basándome en una intuición consciente accesible a la razón, [os] llamo a Dios --yo y los que me siguen.”Y [di:] “¡Infinito es Dios en Su gloria; y no soy de los que atribuyen divinidad a otros junto con Él!”",
-          "ref": "Corán 12:108"
-        },
-        {
-          "t": "q",
-          "x": "y para que de vosotros pueda salir una comunidad [de gente] que llame al bien, ordenando la conducta recta y prohibiendo la conducta inmoral: ¡y esos, precisamente, serán los que alcanzarán la felicidad!",
-          "ref": "Corán 3:104"
+          "t": "p",
+          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Mas la sabiduría que es de lo alto, primeramente es pura, después pacífica, modesta, benigna, llena de misericordia y de buenos frutos, no juzgadora, no fingida.» (Santiago 3:17)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Así alumbre vuestra luz delante de los hombres, para que vean vuestras obras buenas, y glorifiquen á vuestro Padre que está en los cielos.» (Mateo 5:16)."
+          "x": "De la Biblia: «Por esto, mis amados hermanos, todo hombre sea pronto para oir, tardío para hablar, tardío para airarse:» (Santiago 1:19)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 2: ¿Cuáles son los grados de la invitación mencionados en el Corán?"
+          "x": "Pregunta 2: Dice el católico: ¿cuáles son los grados de vuestra invitación, sabiduría, exhortación y disputa?"
         },
         {
           "t": "p",
-          "x": "Respuesta: La sabiduría, la buena exhortación y la disputa de la mejor manera: el que invita habla a cada uno según su caso: al erudito con la prueba, al común con el deseo y la advertencia, al obstinado con la mejor disputa y buen carácter; el Corán dice que Dios ama a los benevolentes y recompensa a los que hacen el bien, y la Biblia manda mansedumbre y humildad."
+          "x": "Respuesta: Respondemos que el Corán los ordenó conocimiento con sabiduría, consejo con buena exhortación y luego disputa de la mejor manera si hace falta, considerando la situación del invitado; la Biblia manda escuchar, ser lento para hablar y mansedumbre, así que el método es gradual y misericordioso, no agresivo."
         },
         {
           "t": "q",
           "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
           "ref": "Corán 16:125"
-        },
-        {
-          "t": "q",
-          "x": "Y no discutáis con los seguidores de revelaciones anteriores sino de la forma más amable --a no ser que sean de los que están empeñados en hacer el mal --y decid: \"Creemos en lo que se ha hecho descender para nosotros, y también en lo que se ha hecho descender para vosotros: pues nuestro Dios y vuestro Dios es Uno sólo, y a Él nos sometemos.\"",
-          "ref": "Corán 29:46"
         },
         {
           "t": "q",
@@ -269,19 +229,19 @@
         },
         {
           "t": "p",
+          "x": "De la Biblia: «Por esto, mis amados hermanos, todo hombre sea pronto para oir, tardío para hablar, tardío para airarse:» (Santiago 1:19)."
+        },
+        {
+          "t": "p",
           "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
         },
         {
-          "t": "p",
-          "x": "De la Biblia: «Así que, sigamos lo que hace á la paz, y á la edificación de los unos á los otros.» (Romanos 14:19)."
-        },
-        {
           "t": "h2",
-          "x": "Pregunta 3: ¿Cómo invitamos al católico al Islam?"
+          "x": "Pregunta 3: Dice el católico: ¿cómo invitáis al católico si está aferrado a su Iglesia?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Le invitamos a una palabra común: no adorar sino a Dios, nos apoyamos en los textos de la Biblia sobre la unicidad de Dios y la negación de socio e hijo, le mostramos las bellezas del Islam y su monoteísmo y dialogamos de la mejor manera sin obligar; el Corán manda disputar con la gente del Libro de la mejor manera, y la Biblia manda amar a los enemigos."
+          "x": "Respuesta: Respondemos que invitar empieza por lo común del monoteísmo y honrar a Cristo profeta, luego exponer la verdad con prueba del propio libro de él; el Corán mandó disputar con la gente del Libro de la mejor manera, y la Biblia dice amad a vuestros enemigos, así que invitar es con amor y prueba, no con ruptura."
         },
         {
           "t": "q",
@@ -294,25 +254,20 @@
           "ref": "Corán 29:46"
         },
         {
-          "t": "q",
-          "x": "Hallarás sin duda que los mayores adversarios de los que creen [en esta escritura divina] son los judíos y los que se obstinan en atribuir divinidad a algo junto con Dios; y hallarás sin duda que las gentes más próximas en afecto a los que creen [en esta escritura divina] son los que dicen: “En verdad, somos cristianos”: porque entre ellos hay sacerdotes y monjes, y porque no son arrogantes.",
-          "ref": "Corán 5:82"
-        },
-        {
           "t": "p",
           "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Por esto, mis amados hermanos, todo hombre sea pronto para oir, tardío para hablar, tardío para airarse:» (Santiago 1:19)."
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 4: ¿Cuáles son las condiciones y cualidades del que invita?"
+          "x": "Pregunta 4: Dice el católico: ¿las cualidades de vuestros invitadores son fanáticas e ignorantes de nuestro libro?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Conocer aquello a que invita, sinceridad por Dios, obrar según lo que dice, mansedumbre, paciencia y calma, buen carácter, corazón limpio y buen ejemplo; el Corán censura a quien ordena la bondad a la gente y se olvida de sí mismo y manda a los creyentes ser maestros en Dios, y la Biblia advierte de enseñar a otros y descuidarse."
+          "x": "Respuesta: Respondemos que el Corán exigió conocimiento, sinceridad, obrar según lo que dice, mansedumbre y paciencia, y censuró a quien ordena bondad a la gente y se olvida de sí; la Biblia advierte de enseñar a otros descuidándose, así que el que invita mandado es sabio, obrante y misericordioso, no fanático ignorante."
         },
         {
           "t": "q",
@@ -325,11 +280,6 @@
           "ref": "Corán 61:2"
         },
         {
-          "t": "q",
-          "x": "Di [Oh Profeta]: “Este es mi camino: basándome en una intuición consciente accesible a la razón, [os] llamo a Dios --yo y los que me siguen.”Y [di:] “¡Infinito es Dios en Su gloria; y no soy de los que atribuyen divinidad a otros junto con Él!”",
-          "ref": "Corán 12:108"
-        },
-        {
           "t": "p",
           "x": "De la Biblia: «Tú pues, que enseñas á otro, ¿no te enseñas á ti mismo? ¿Tú, que predicas que no se ha de hurtar, hurtas?» (Romanos 2:21)."
         },
@@ -339,11 +289,16 @@
         },
         {
           "t": "h2",
-          "x": "Pregunta 5: ¿Cómo enfrentamos las dudas y el escepticismo en la invitación?"
+          "x": "Pregunta 5: Dice el católico: ¿por qué respondéis siempre nuestras dudas y no escucháis?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Verificando, pidiendo prueba y no siguiendo conjeturas, respondiendo con sabiduría y mansedumbre, dejando la discusión estéril y la burla y apoyándose en la gente de conocimiento; el Corán manda repeler con lo mejor y apartarse de los ignorantes, y la Biblia dice que la respuesta suave calma la ira."
+          "x": "Respuesta: Respondemos que el Corán mandó escuchar para seguir la mejor palabra y no seguir conjeturas, y la Biblia dice todo hombre sea pronto para oír y tardío para hablar y airarse, así que el musulmán escucha y responde con prueba sin fanatismo, y responder tras escuchar es diálogo equilibrado."
+        },
+        {
+          "t": "q",
+          "x": "que escuchan [atentamente] cuanto se dice, y de eso siguen lo mejor: ¡[pues] son ellos a los que Dios ha guiado, y son ellos los [realmente] dotados de perspicacia!",
+          "ref": "Corán 39:18"
         },
         {
           "t": "q",
@@ -351,30 +306,25 @@
           "ref": "Corán 17:36"
         },
         {
-          "t": "q",
-          "x": "Pero no insultéis a aquellos [seres] a los que invocan en lugar de Dios, no sea que por despecho insulten ellos a Dios, sin tener conocimiento: pues hemos hecho aparecer gratas a cada comunidad sus propias obras. En su momento, [sin embargo,] habrán de regresar a su Sustentador: y entonces Él les hará entender [realmente] todo lo que hacían.",
-          "ref": "Corán 6:108"
-        },
-        {
-          "t": "q",
-          "x": "[Pero ante lo que digan o hagan,] repele el mal [que hacen] con algo mejor: Nosotros somos plenamente conscientes de lo que [Nos] atribuyen.",
-          "ref": "Corán 23:96"
+          "t": "p",
+          "x": "De la Biblia: «Por esto, mis amados hermanos, todo hombre sea pronto para oir, tardío para hablar, tardío para airarse:» (Santiago 1:19)."
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «LA blanda respuesta quita la ira: mas la palabra áspera hace subir el furor.» (Proverbios 15:1)."
+          "x": "De la Biblia: «Porque la ira del hombre no obra la justicia de Dios.» (Santiago 1:20)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 6: ¿Qué frutos da la invitación con sabiduría?"
+          "x": "Pregunta 6: Dice el católico: ¿qué efecto tiene vuestra invitación con sabiduría si no respondemos?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Guía de la gente, cura de los corazones, ganar afecto y aprecio, establecer la prueba sin enemistad y que la gente entre en la religión de Dios en multitudes, pidiendo a Dios la guía; el Corán dice que Dios guía a quien quiere y que la guía es solo Suya, y la Biblia dice que con el bien la gente se acerca a la verdad."
+          "x": "Respuesta: Respondemos que su efecto es exponer la prueba, ganar afecto y dejar el juicio a Dios, y el musulmán sigue el buen trato y la bondad; el Corán dijo tú no guías a quien amas, sino que Dios guía a quien quiere, y la Biblia llama a amar a quien discrepa, así que no responder no permite enemistad."
+        },
+        {
+          "t": "q",
+          "x": "EN VERDAD, tú no puedes guiar a todos aquellos a los que amas: sino que Dios guía a quien quiere [ser guiado]; y es Él quien mejor sabe quienes se dejan guiar.",
+          "ref": "Corán 28:56"
         },
         {
           "t": "q",
@@ -382,22 +332,12 @@
           "ref": "Corán 41:34"
         },
         {
-          "t": "q",
-          "x": "Y fue por una misericordia de Dios, que trataste [Oh Profeta] con suavidad a tus seguidores: porque si hubieras sido severo y duro de corazón, ciertamente, se habrían apartado de ti. Así pues, perdónales y pide perdón por ellos.Y consulta con ellos en todos los asuntos de interés público; luego, cuando hayas tomado una decisión, pon tu confianza en Dios: pues, ciertamente, Dios ama a quienes ponen su confianza en Él.",
-          "ref": "Corán 3:159"
-        },
-        {
-          "t": "q",
-          "x": "¡Oh gentes! Ciertamente, os hemos creado a todos de varón y hembra, y os hemos hecho naciones y tribus, para que os reconozcáis unos a otros. Realmente, el más noble de vosotros ante Dios es aquel que es más profundamente consciente de Él. Ciertamente, Dios es omnisciente, consciente de todo.",
-          "ref": "Corán 49:13"
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Así que, sigamos lo que hace á la paz, y á la edificación de los unos á los otros.» (Romanos 14:19)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
+          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
         }
       ]
     },
@@ -405,13 +345,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "الدعوة إلى الله تكون بالحكمة والموعظة الحسنة والجدال بالأحسن، مع مراعاة حال المدعو، وندعو الكاثوليكي إلى كلمة سواء وبما في كتابه من التوحيد، ويشترط في الداعية العلم والإخلاص والقدوة والرفق، ويواجه الشبهات بالدليل والحسنى، وثمرتها هداية الناس وكسب الود."
+          "x": "الردود تثبت أن منهج الدعوة قرآنيًا بالحكمة والموعظة الحسنة والمجادلة بالأحسن بلا إكراه، وأن الداعية عالم عامل رحيم يستمع ويرد بالدليل، وأن عدم الاستجابة لا يبيح العداوة والتهديد."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "La invitación a Dios es con sabiduría, buena exhortación y la disputa de la mejor manera, considerando el caso del invitado; llamamos al católico a una palabra común y a lo que hay en su libro de monoteísmo, y el que invita requiere conocimiento, sinceridad, ejemplo y mansedumbre, enfrenta las dudas con prueba y buenas maneras, y su fruto es la guía y ganar afecto."
+          "x": "Las respuestas prueban que el método de invitación coránico es con sabiduría, buena exhortación y disputa de la mejor manera sin coacción, que quien invita es sabio, obrante y misericordioso que escucha y responde con prueba, y que no responder no permite enemistad ni amenaza."
         }
       ]
     }

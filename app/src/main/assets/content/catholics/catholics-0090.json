@@ -13,13 +13,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "يراجع الدرس محاور النافذة الكبرى: ما يوحد المسلم والكاثوليكي وما يفرق بينهما، وموقف المسلم من الكتاب المقدس، وأبرز العقائد الكاثوليكية ورد الإسلام عليها، وأخلاق الحوار والدعوة التي بنيت عليها الدروس."
+          "x": "في هذه المراجعة نلخص مناظرة الكتاب والعقيدة والرد: يزعم الكاثوليكي أن اختلافنا لفظي، ونرد بأنها أصولية في التوحيد والفداء والوسائط وسلامة النقل وأدب الحوار نفسه."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "La lección repasa los ejes mayores del apartado: lo que une y separa a musulmán y católico, la postura del musulmán ante la Biblia, las creencias católicas principales y la respuesta del Islam, y la ética del diálogo y la invitación sobre la que se construyeron las lecciones."
+          "x": "En este repaso resumimos el debate de Escritura, fe y respuesta: el católico pretende que nuestra diferencia es verbal, y respondemos que es fundamental en monoteísmo, redención, mediadores, integridad de transmisión y la propia ética del diálogo."
         }
       ]
     },
@@ -27,26 +27,26 @@
       "ar": [
         {
           "t": "h2",
-          "x": "س 1: ما أعظم ما يوحد المسلم والكاثوليكي وما أعظم ما يفرق بينهما؟"
+          "x": "س 1: يقول الكاثوليكي: خلافنا في الكتاب والعقيدة لفظي فقط؟"
         },
         {
           "t": "p",
-          "x": "الجواب: أعظم ما يوحدهم الإيمان بالله واحدًا خالقًا وباليوم الآخر وبالقيم الأخلاقية وتعظيم المسيح ومريم، وأعظم ما يفرق بينهما عقيدة الثالوث وألوهية المسيح، فالمسلم يعبد إلهًا واحدًا لا شريك له، والقرآن يقرر أن الله واحد أحد، والكتاب يعلن أن الرب إلهنا رب واحد."
+          "x": "الجواب: نرد بأن الخلاف في وحدانية الله والثالوث والصلب والفداء وسلامة النقل جوهري عقدي وتاريخي، والقرآن يصرح بنفي الشريك والولد والصلب، والكتاب نفسه يعلن وحدانية الرب، فلا يجمعه اختلاف لفظي."
         },
         {
           "t": "q",
-          "x": "قُلْ يَٰٓأَهْلَ ٱلْكِتَٰبِ تَعَالَوْا۟ إِلَىٰ كَلِمَةٍۢ سَوَآءٍۭ بَيْنَنَا وَبَيْنَكُمْ أَلَّا نَعْبُدَ إِلَّا ٱللَّهَ وَلَا نُشْرِكَ بِهِۦ شَيْـًۭٔا وَلَا يَتَّخِذَ بَعْضُنَا بَعْضًا أَرْبَابًۭا مِّن دُونِ ٱللَّهِ ۚ فَإِن تَوَلَّوْا۟ فَقُولُوا۟ ٱشْهَدُوا۟ بِأَنَّا مُسْلِمُونَ",
-          "ref": "ال عمران: 64"
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
         },
         {
           "t": "q",
-          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
-          "ref": "النساء: 171"
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
         },
         {
           "t": "q",
-          "x": "ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيْهِ مِن رَّبِّهِۦ وَٱلْمُؤْمِنُونَ ۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيْنَ أَحَدٍۢ مِّن رُّسُلِهِۦ ۚ وَقَالُوا۟ سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ ٱلْمَصِيرُ",
-          "ref": "البقرة: 285"
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
         },
         {
           "t": "p",
@@ -54,20 +54,15 @@
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «فَٱذْهَبُوا وَتَلْمِذُوا جَمِيعَ ٱلْأُمَمِ وَعَمِّدُوهُمْ بِٱسْمِ ٱلْآبِ وَٱلِٱبْنِ وَٱلرُّوحِ ٱلْقُدُسِ.» (متى 28:19)."
+          "x": "ومن الكتاب المقدس: «سَمِعْتُمْ أَنِّي قُلْتُ لَكُمْ: أَنَا أَذْهَبُ ثُمَّ آتِي إِلَيْكُمْ. لَوْ كُنْتُمْ تُحِبُّونَنِي لَكُنْتُمْ تَفْرَحُونَ لِأَنِّي قُلْتُ أَمْضِي إِلَى ٱلْآبِ، لِأَنَّ أَبِي أَعْظَمُ مِنِّي.» (يوحنا 14:28)."
         },
         {
           "t": "h2",
-          "x": "س 2: ما موقف المسلم من الكتاب المقدس؟"
+          "x": "س 2: يقول الكاثوليكي: موقفكم من كتابنا رفض مطلق له؟"
         },
         {
           "t": "p",
-          "x": "الجواب: يؤمن المسلم بأن الله أنزل التوراة والإنجيل والزبور هدى ونورًا، وأن القرآن مصدق لما فيها من الحق ومهيمن عليه، ويعتقد أن النسخ والترجمة أدخلت اختلافًا وتحريفًا في النصوص الحالية، فيأخذ بما وافق القرآن والتوحيد ويترك ما خالفه، والكتاب يذكر أن الكتبة كتبوا بالباطل."
-        },
-        {
-          "t": "q",
-          "x": "نَزَّلَ عَلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ وَأَنزَلَ ٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ",
-          "ref": "ال عمران: 3"
+          "x": "الجواب: نرد بأن المسلم يؤمن بأصل التوراة والإنجيل والزبور ويقبل ما وافق التوحيد، ويرفض ما دخل النصوص من تحريف وزيادات بشرية، والقرآن جعل نفسه مصدقًا ومهيمنًا على الكتاب، والكتاب نفسه يذكر تبديل الكتبة، فالرفض انتقائي بالدليل لا مطلقًا."
         },
         {
           "t": "q",
@@ -76,70 +71,8 @@
         },
         {
           "t": "q",
-          "x": "قُولُوٓا۟ ءَامَنَّا بِٱللَّهِ وَمَآ أُنزِلَ إِلَيْنَا وَمَآ أُنزِلَ إِلَىٰٓ إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَمَآ أُوتِىَ مُوسَىٰ وَعِيسَىٰ وَمَآ أُوتِىَ ٱلنَّبِيُّونَ مِن رَّبِّهِمْ لَا نُفَرِّقُ بَيْنَ أَحَدٍۢ مِّنْهُمْ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
-          "ref": "البقرة: 136"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «كُلُّ ٱلْكِتَابِ هُوَ مُوحًى بِهِ مِنَ ٱللهِ، وَنَافِعٌ لِلتَّعْلِيمِ وَٱلتَّوْبِيخِ، لِلتَّقْوِيمِ وَٱلتَّأْدِيبِ ٱلَّذِي فِي ٱلْبِرِّ،» (2 تيموثاوس 3:16)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «كَيْفَ تَقُولُونَ: نَحْنُ حُكَمَاءُ وَشَرِيعَةُ ٱلرَّبِّ مَعَنَا؟ حَقًّا إِنَّهُ إِلَى ٱلْكَذِبِ حَوَّلَهَا قَلَمُ ٱلْكَتَبَةِ ٱلْكَاذِبُ.» (إرميا 8:8)."
-        },
-        {
-          "t": "h2",
-          "x": "س 3: ما أبرز العقائد الكاثوليكية التي يخالفها الإسلام؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: الثالوث وألوهية المسيح، والقول بأنه صلب ومات فداءً عن البشر، والخطيئة الأصلية المحمولة على الذرية، وطلب شفاعة القديسين، وسلطة الكاهن في المغفرة، وقد رد القرآن على هذه الأصول، وقرر وحدانية الله ورفعه للمسيح ومسؤولية كل نفس بعملها."
-        },
-        {
-          "t": "q",
-          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
-          "ref": "النساء: 171"
-        },
-        {
-          "t": "q",
-          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
-          "ref": "النساء: 157"
-        },
-        {
-          "t": "q",
-          "x": "أَلَّا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ",
-          "ref": "النجم: 38"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «فَٱذْهَبُوا وَتَلْمِذُوا جَمِيعَ ٱلْأُمَمِ وَعَمِّدُوهُمْ بِٱسْمِ ٱلْآبِ وَٱلِٱبْنِ وَٱلرُّوحِ ٱلْقُدُسِ.» (متى 28:19)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «اَلنَّفْسُ ٱلَّتِي تُخْطِئُ هِيَ تَمُوتُ. اَلِٱبْنُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلْأَبِ، وَٱلْأَبُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلِٱبْنِ. بِرُّ ٱلْبَارِّ عَلَيْهِ يَكُونُ، وَشَرُّ ٱلشِّرِّيرِ عَلَيْهِ يَكُونُ.» (حزقيال 18:20)."
-        },
-        {
-          "t": "h2",
-          "x": "س 4: كيف يرد المسلم على هذه العقائد؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: يرد بالقرآن الكريم، وبنصوص الكتاب الصريحة التي تنفي الشريك والولد، وبدلائل العقل التي ترفض الظلم، وبما جاءت به الأنبياء جميعًا من التوحيد، ويرد بمنهج العدل والاحترام لا بالسخرية، والقرآن يأمر بمجادلة أهل الكتاب بالتي هي أحسن، والكتاب يأمر بمحبة الأعداء."
-        },
-        {
-          "t": "q",
-          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
-          "ref": "النحل: 125"
-        },
-        {
-          "t": "q",
-          "x": "۞ وَلَا تُجَٰدِلُوٓا۟ أَهْلَ ٱلْكِتَٰبِ إِلَّا بِٱلَّتِى هِىَ أَحْسَنُ إِلَّا ٱلَّذِينَ ظَلَمُوا۟ مِنْهُمْ ۖ وَقُولُوٓا۟ ءَامَنَّا بِٱلَّذِىٓ أُنزِلَ إِلَيْنَا وَأُنزِلَ إِلَيْكُمْ وَإِلَٰهُنَا وَإِلَٰهُكُمْ وَٰحِدٌۭ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
-          "ref": "العنكبوت: 46"
-        },
-        {
-          "t": "q",
-          "x": "قُلْ يَٰٓأَهْلَ ٱلْكِتَٰبِ تَعَالَوْا۟ إِلَىٰ كَلِمَةٍۢ سَوَآءٍۭ بَيْنَنَا وَبَيْنَكُمْ أَلَّا نَعْبُدَ إِلَّا ٱللَّهَ وَلَا نُشْرِكَ بِهِۦ شَيْـًۭٔا وَلَا يَتَّخِذَ بَعْضُنَا بَعْضًا أَرْبَابًۭا مِّن دُونِ ٱللَّهِ ۚ فَإِن تَوَلَّوْا۟ فَقُولُوا۟ ٱشْهَدُوا۟ بِأَنَّا مُسْلِمُونَ",
-          "ref": "ال عمران: 64"
+          "x": "نَزَّلَ عَلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ وَأَنزَلَ ٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ",
+          "ref": "ال عمران: 3"
         },
         {
           "t": "p",
@@ -147,94 +80,136 @@
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «فَكُلُّ مَا تُرِيدُونَ أَنْ يَفْعَلَ ٱلنَّاسُ بِكُمُ ٱفْعَلُوا هَكَذَا أَنْتُمْ أَيْضًا بِهِمْ، لِأَنَّ هَذَا هُوَ ٱلنَّامُوسُ وَٱلْأَنْبِيَاءُ.» (متى 7:12)."
+          "x": "ومن الكتاب المقدس: «كُلُّ ٱلْكِتَابِ هُوَ مُوحًى بِهِ مِنَ ٱللهِ، وَنَافِعٌ لِلتَّعْلِيمِ وَٱلتَّوْبِيخِ، لِلتَّقْوِيمِ وَٱلتَّأْدِيبِ ٱلَّذِي فِي ٱلْبِرِّ،» (2 تيموثاوس 3:16)."
         },
         {
           "t": "h2",
-          "x": "س 5: ما أخلاق الرد والدعوة كما تعلمناها في هذه النافذة؟"
+          "x": "س 3: يقول الكاثوليكي: ردكم على عقائدنا محض جدل بلا دليل؟"
         },
         {
           "t": "p",
-          "x": "الجواب: الحكمة والموعظة الحسنة والمجادلة بالتي هي أحسن، والإصغاء واحترام المحاور، وعدم السخرية أو سب المقدسات، والصبر والإحسان، وعدم الإكراه في الدين، والعدل والقسط مع المخالف، وترك الحساب لله، والكتاب يأمر بالوداعة واحترام الجميع."
+          "x": "الجواب: نرد بأن الردود كلها بنصوص القرآن والكتاب نفسه على التوحيد ونفي الشريك والولد والصلب، فالدليل من كتب الخصم ذاتها، والقرآن يأمر بمجادلة أهل الكتاب بالتي هي أحسن، فالمنهج نصي لا جدلي عبثي."
         },
         {
           "t": "q",
-          "x": "وَلَا تَسْتَوِى ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُ ۚ ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ فَإِذَا ٱلَّذِى بَيْنَكَ وَبَيْنَهُۥ عَدَٰوَةٌۭ كَأَنَّهُۥ وَلِىٌّ حَمِيمٌۭ",
-          "ref": "فصلت: 34"
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
         },
         {
           "t": "q",
-          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
-          "ref": "النحل: 125"
-        },
-        {
-          "t": "q",
-          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
-          "ref": "البقرة: 256"
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
         },
         {
           "t": "h2",
-          "x": "س 6: ما أهم ما يتذكره المسلم في حواره مع الكاثوليك؟"
+          "x": "س 4: يقول الكاثوليكي: أخلاق الرد عندكم تسمح بالسب والسخرية؟"
         },
         {
           "t": "p",
-          "x": "الجواب: أن الهدف هداية الناس لا الانتصار للنفس، وأن التمسك بالتوحيد أصل لا تنازل عنه، وأن الكلمة الطيبة والحجة الصادقة أثبت في القلوب، وأن الله يهدي من يشاء، وأن الحساب يوم القيامة لله وحده، والقرآن يعلمنا ربنا لا تزغ قلوبنا بعد إذ هديتنا."
+          "x": "الجواب: نرد بأن القرآن نهى عن سب الذين يدعون من دون الله وعن السخرية واللمز، وأمر بالكلمة الطيبة والحكمة، والكتاب ينهى عن الكلام الشرير ويأمر بالوداعة، فأخلاق الرد محرمة للسب والسخرية في الوحيين."
         },
         {
           "t": "q",
-          "x": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ ٱلْوَهَّابُ",
-          "ref": "ال عمران: 8"
+          "x": "وَلَا تَسُبُّوا۟ ٱلَّذِينَ يَدْعُونَ مِن دُونِ ٱللَّهِ فَيَسُبُّوا۟ ٱللَّهَ عَدْوًۢا بِغَيْرِ عِلْمٍۢ ۗ كَذَٰلِكَ زَيَّنَّا لِكُلِّ أُمَّةٍ عَمَلَهُمْ ثُمَّ إِلَىٰ رَبِّهِم مَّرْجِعُهُمْ فَيُنَبِّئُهُم بِمَا كَانُوا۟ يَعْمَلُونَ",
+          "ref": "الأنعام: 108"
         },
         {
           "t": "q",
-          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
-          "ref": "البقرة: 256"
-        },
-        {
-          "t": "q",
-          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
-          "ref": "النحل: 125"
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا يَسْخَرْ قَوْمٌۭ مِّن قَوْمٍ عَسَىٰٓ أَن يَكُونُوا۟ خَيْرًۭا مِّنْهُمْ وَلَا نِسَآءٌۭ مِّن نِّسَآءٍ عَسَىٰٓ أَن يَكُنَّ خَيْرًۭا مِّنْهُنَّ ۖ وَلَا تَلْمِزُوٓا۟ أَنفُسَكُمْ وَلَا تَنَابَزُوا۟ بِٱلْأَلْقَٰبِ ۖ بِئْسَ ٱلِٱسْمُ ٱلْفُسُوقُ بَعْدَ ٱلْإِيمَٰنِ ۚ وَمَن لَّمْ يَتُبْ فَأُو۟لَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ",
+          "ref": "الحجرات: 11"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «ٱلرَّبُّ قَرِيبٌ لِكُلِّ ٱلَّذِينَ يَدْعُونَهُ، ٱلَّذِينَ يَدْعُونَهُ بِٱلْحَقِّ.» (المزامير 145:18)."
+          "x": "ومن الكتاب المقدس: «لَا تَخْرُجْ كَلِمَةٌ رَدِيَّةٌ مِنْ أَفْوَاهِكُمْ، بَلْ كُلُّ مَا كَانَ صَالِحًا لِلْبُنْيَانِ حَسَبَ ٱلْحَاجَةِ، كَيْ يُعْطِيَ نِعْمَةً لِلسَّامِعِينَ.» (أفسس 4:29)."
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «فَكُلُّ مَا تُرِيدُونَ أَنْ يَفْعَلَ ٱلنَّاسُ بِكُمُ ٱفْعَلُوا هَكَذَا أَنْتُمْ أَيْضًا بِهِمْ، لِأَنَّ هَذَا هُوَ ٱلنَّامُوسُ وَٱلْأَنْبِيَاءُ.» (متى 7:12)."
+          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الكاثوليكي: لماذا لا تجمعنا النتائج الأخلاقية رغم الخلاف؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن النتائج الأخلاقية المشتركة محمودة ولا تلغي الخلاف العقدي في الله والخلاص، والقرآن يجمع العدل والإحسان مع إثبات التوحيد أولًا، والكتاب يجعل محبة الرب أولى الوصايا، فالثمرة الأخلاقية لا تبرر الشرك العقدي."
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّ ٱللَّهَ يَأْمُرُ بِٱلْعَدْلِ وَٱلْإِحْسَٰنِ وَإِيتَآئِ ذِى ٱلْقُرْبَىٰ وَيَنْهَىٰ عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ وَٱلْبَغْىِ ۚ يَعِظُكُمْ لَعَلَّكُمْ تَذَكَّرُونَ",
+          "ref": "النحل: 90"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «تُحِبُّ ٱلرَّبَّ إِلَهَكَ مِنْ كُلِّ قَلْبِكَ، وَمِنْ كُلِّ نَفْسِكَ، وَمِنْ كُلِّ فِكْرِكَ.» (متى 22:37)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَٱلثَّانِيَةُ مِثْلُهَا: تُحِبُّ قَرِيبَكَ كَنَفْسِكَ.» (متى 22:39)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الكاثوليكي: ما خلاصة مناظرتكم في جملة واحدة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن خلاصتها أن الله واحد أحد لا شريك له ولا ولد، والمسيح عبد الله ورسوله لم يصلب، والتوبة والعمل طريق الخلاص، والعبادة لله وحده بلا وسائط، والكتاب والقرآن متفقان على التوحيد ضد عقائد لاحقة بشرية."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «سَمِعْتُمْ أَنِّي قُلْتُ لَكُمْ: أَنَا أَذْهَبُ ثُمَّ آتِي إِلَيْكُمْ. لَوْ كُنْتُمْ تُحِبُّونَنِي لَكُنْتُمْ تَفْرَحُونَ لِأَنِّي قُلْتُ أَمْضِي إِلَى ٱلْآبِ، لِأَنَّ أَبِي أَعْظَمُ مِنِّي.» (يوحنا 14:28)."
         }
       ],
       "es": [
         {
           "t": "h2",
-          "x": "Pregunta 1: ¿Qué es lo que más une y lo que más separa a musulmán y católico?"
+          "x": "Pregunta 1: Dice el católico: ¿nuestra diferencia en Libro y fe es solo verbal?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Lo que más los une es creer en un Dios Creador, en el más allá, en los valores morales y honrar a Cristo y María; lo que más los separa es la Trinidad y la divinidad de Cristo: el musulmán adora a un solo Dios sin socio, el Corán afirma que Dios es uno y único, y la Biblia proclama que el Señor nuestro Dios es uno."
+          "x": "Respuesta: Respondemos que la diferencia sobre unicidad de Dios, Trinidad, crucifixión, redención e integridad de transmisión es sustancial doctrinal e histórica, y el Corán declara negar socio, hijo y crucifixión; la Biblia misma proclama la unicidad del Señor, así que no la une una diferencia verbal."
         },
         {
           "t": "q",
-          "x": "Di: \"¡Oh seguidores de una revelación anterior! Convenid con nosotros un principio aceptable a ambas partes: que no adoraremos sino a Dios y no atribuiremos divinidad a nada junto con Dios y no tomaremos por señores a seres humanos en vez de Dios.\"Y si se apartan, entonces decid: \"Sed testigos de que, ciertamente, nosotros nos sometemos a Él.\"",
-          "ref": "Corán 3:64"
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
         },
         {
           "t": "q",
-          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
-          "ref": "Corán 4:171"
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
         },
         {
           "t": "q",
-          "x": "El ENVIADO cree en lo que se ha hecho descender sobre él procedente de su Sustentador, y [también] los creyentes: todos creen en Dios, en Sus ángeles, en Sus revelaciones y en Sus enviados, sin hacer distinción entre ninguno de Sus enviados; y dicen:\"Oímos y obedecemos. ¡Concédenos Tu perdón, Oh Sustentador nuestro, pues a Ti es el retorno!",
-          "ref": "Corán 2:285"
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
         },
         {
           "t": "p",
@@ -242,20 +217,15 @@
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:» (Mateo 28:19)."
+          "x": "De la Biblia: «Habéis oído cómo yo os he dicho: Voy, y vengo á vosotros. Si me amaseis, ciertamente os gozaríais, porque he dicho que voy al Padre: porque el Padre mayor es que yo.» (Juan 14:28)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 2: ¿Cuál es la postura del musulmán ante la Biblia?"
+          "x": "Pregunta 2: Dice el católico: ¿vuestra postura ante nuestro libro es rechazo absoluto?"
         },
         {
           "t": "p",
-          "x": "Respuesta: El musulmán cree que Dios reveló la Torá, el Evangelio y los Salmos como guía y luz, y que el Corán confirma la verdad que contienen y la domina; cree que la copia y la traducción introdujeron diferencia y alteración en los textos actuales, toma lo que concuerda con el Corán y el monoteísmo y deja lo demás, y la Biblia menciona que los escribas escribieron mentira."
-        },
-        {
-          "t": "q",
-          "x": "Él ha hecho descender sobre ti gradualmente esta escritura divina, que expone la verdad en confirmación de lo que aún queda [de anteriores revelaciones]: porque es Él quien hizo descender la Tora y el Evangelio",
-          "ref": "Corán 3:3"
+          "x": "Respuesta: Respondemos que el musulmán cree en el origen de la Torá, el Evangelio y los Salmos y acepta lo conforme al monoteísmo, y rechaza lo que entró en los textos de alteración y añadiduras humanas; el Corán se hizo confirmador y dominante sobre el Libro, y la Biblia misma menciona el cambio de los escribas, así que el rechazo es selectivo con prueba y no absoluto."
         },
         {
           "t": "q",
@@ -264,70 +234,8 @@
         },
         {
           "t": "q",
-          "x": "Decid: \"Creemos en Dios y en lo que se ha hecho descender sobre nosotros y en lo que descendió sobre Abraham, Ismail, Isaac, Jacob y sus descendientes, y lo que fue entregado a Moisés y a Jesús, y en lo que fue entregado a todos los [demás] profetas por su Sustentador: no hacemos distinciones entre ninguno de ellos. Y es a Él a quien nos sometemos.\"",
-          "ref": "Corán 2:136"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,» (2 Timoteo 3:16)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «¿Cómo decís: Nosotros somos sabios, y la ley de Jehová es con nosotros? Ciertamente, he aquí que en vano se cortó la pluma, por demás fueron los escribas.» (Jeremías 8:8)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 3: ¿Cuáles son las creencias católicas principales que el Islam rechaza?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: La Trinidad y la divinidad de Cristo, que fue crucificado y murió en rescate de los hombres, el pecado original cargado a los hijos, pedir la intercesión de los santos y la autoridad del sacerdote para perdonar; el Corán respondió a estos principios y afirmó la unicidad de Dios, la elevación de Cristo y la responsabilidad de cada alma por su obra."
-        },
-        {
-          "t": "q",
-          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
-          "ref": "Corán 4:171"
-        },
-        {
-          "t": "q",
-          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
-          "ref": "Corán 4:157"
-        },
-        {
-          "t": "q",
-          "x": "que nadie habrá de cargar con la carga de otro;",
-          "ref": "Corán 53:38"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:» (Mateo 28:19)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «El alma que pecare, esa morirá: el hijo no llevará por el pecado del padre, ni el padre llevará por el pecado del hijo: la justicia del justo será sobre él, y la impiedad del impío será sobre él.» (Ezequiel 18:20)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 4: ¿Cómo responde el musulmán a estas creencias?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: Responde con el Corán, con los textos claros de la Biblia que niegan socio e hijo, con pruebas de la razón que rechazan la injusticia y con el monoteísmo con que vinieron todos los profetas, y responde con justicia y respeto, no con burla; el Corán manda disputar con la gente del Libro de la mejor manera, y la Biblia manda amar a los enemigos."
-        },
-        {
-          "t": "q",
-          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
-          "ref": "Corán 16:125"
-        },
-        {
-          "t": "q",
-          "x": "Y no discutáis con los seguidores de revelaciones anteriores sino de la forma más amable --a no ser que sean de los que están empeñados en hacer el mal --y decid: \"Creemos en lo que se ha hecho descender para nosotros, y también en lo que se ha hecho descender para vosotros: pues nuestro Dios y vuestro Dios es Uno sólo, y a Él nos sometemos.\"",
-          "ref": "Corán 29:46"
-        },
-        {
-          "t": "q",
-          "x": "Di: \"¡Oh seguidores de una revelación anterior! Convenid con nosotros un principio aceptable a ambas partes: que no adoraremos sino a Dios y no atribuiremos divinidad a nada junto con Dios y no tomaremos por señores a seres humanos en vez de Dios.\"Y si se apartan, entonces decid: \"Sed testigos de que, ciertamente, nosotros nos sometemos a Él.\"",
-          "ref": "Corán 3:64"
+          "x": "Él ha hecho descender sobre ti gradualmente esta escritura divina, que expone la verdad en confirmación de lo que aún queda [de anteriores revelaciones]: porque es Él quien hizo descender la Tora y el Evangelio",
+          "ref": "Corán 3:3"
         },
         {
           "t": "p",
@@ -335,69 +243,111 @@
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.» (Mateo 7:12)."
+          "x": "De la Biblia: «Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,» (2 Timoteo 3:16)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 5: ¿Cuáles son las normas de respuesta e invitación aprendidas en este apartado?"
+          "x": "Pregunta 3: Dice el católico: ¿vuestra respuesta a nuestras creencias es mera disputa sin prueba?"
         },
         {
           "t": "p",
-          "x": "Respuesta: La sabiduría, la buena exhortación y la disputa de la mejor manera, escuchar y respetar al interlocutor, no burlarse ni insultar los sagrados, la paciencia y el bien, no coaccionar en la religión, la justicia con el que discrepa y dejar el juicio a Dios; la Biblia manda mansedumbre y respeto con todos."
+          "x": "Respuesta: Respondemos que todas las respuestas son con textos del Corán y la propia Biblia sobre monoteísmo y negación de socio, hijo y crucifixión, así que la prueba es de los propios libros del rival; el Corán manda disputar con la gente del Libro de la mejor manera, así que el método es textual y no disputa vana."
         },
         {
           "t": "q",
-          "x": "Pero [como] el bien y el mal no pueden equipararse, repele [el mal] con algo que sea mejor --¡y, he ahí, que aquel entre el cual y tú existía enemistad [se volverá entonces] como si [siempre] hubiera estado cercano [a ti], un verdadero amigo!",
-          "ref": "Corán 41:34"
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
         },
         {
           "t": "q",
-          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
-          "ref": "Corán 16:125"
-        },
-        {
-          "t": "q",
-          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
-          "ref": "Corán 2:256"
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 6: ¿Qué es lo principal que el musulmán recuerda al dialogar con católicos?"
+          "x": "Pregunta 4: Dice el católico: ¿la ética de respuesta entre vosotros permite insulto y burla?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Que el objetivo es guiar a la gente, no vencer al yo, que el monoteísmo es fundamento que no se negocia, que la palabra buena y la prueba sincera se afirman en los corazones, que Dios guía a quien quiere y que el juicio es solo de Dios; el Corán enseña a decir Señor, no desvíes nuestros corazones después de guiarnos."
+          "x": "Respuesta: Respondemos que el Corán prohibió insultar a los que invocan fuera de Dios y burlarse y despreciar, y mandó la palabra buena y sabiduría; la Biblia prohíbe la palabra mala y manda mansedumbre, así que la ética de respuesta prohíbe insulto y burla en ambas revelaciones."
         },
         {
           "t": "q",
-          "x": "\"¡Oh Sustentador nuestro! No hagas que nuestros corazones se desvíen de la verdad después de habernos guiado; y concédenos el regalo de Tu misericordia: en verdad, Tú eres el [verdadero] Dador de Regalos.",
-          "ref": "Corán 3:8"
+          "x": "Pero no insultéis a aquellos [seres] a los que invocan en lugar de Dios, no sea que por despecho insulten ellos a Dios, sin tener conocimiento: pues hemos hecho aparecer gratas a cada comunidad sus propias obras. En su momento, [sin embargo,] habrán de regresar a su Sustentador: y entonces Él les hará entender [realmente] todo lo que hacían.",
+          "ref": "Corán 6:108"
         },
         {
           "t": "q",
-          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
-          "ref": "Corán 2:256"
-        },
-        {
-          "t": "q",
-          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
-          "ref": "Corán 16:125"
+          "x": "¡OH VOSOTROS que habéis llegado a creer! No os burléis unos de otros: puede que esos [de quienes se burlan] sean mejores que ellos; ni las mujeres unas de otras: puede que esas [de quienes se burlan] sean mejores que ellas. Y no os difaméis unos a otros, ni os insultéis con motes [ofensivos]; mala es toda imputación de iniquidad después de [haber alcanzado] la fe; y los que [siendo culpables de ello] no se arrepientan –¡ésos, precisamente, son los malhechores!",
+          "ref": "Corán 49:11"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Cercano está Jehová á todos los que le invocan, á todos los que le invocan de veras.» (Salmos 145:18)."
+          "x": "De la Biblia: «Ninguna palabra torpe salga de vuestra boca, sino la que sea buena para edificación, para que dé gracia á los oyentes.» (Efesios 4:29)."
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.» (Mateo 7:12)."
+          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el católico: ¿por qué no nos unen los resultados morales pese a la diferencia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que los resultados morales comunes son alabados y no anulan la diferencia doctrinal sobre Dios y la salvación, y el Corán reúne justicia y benevolencia afirmando primero el monoteísmo; la Biblia hace amar al Señor el primer mandamiento, así que el fruto moral no justifica la asociación doctrinal."
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, Dios ordena la justicia, hacer el bien, y la generosidad para con el prójimo; y prohibe la indecencia y todo lo que va en contra de la razón, así como la envidia; [y] os exhorta [con insistencia] para que tengáis [todo esto] presente.",
+          "ref": "Corán 16:90"
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.» (Mateo 22:37)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y el segundo es semejante á éste: Amarás á tu prójimo como á ti mismo.» (Mateo 22:39)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el católico: ¿cuál es el resumen de vuestro debate en una frase?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que su resumen es que Dios es uno y único sin socio ni hijo, Cristo es siervo y enviado de Dios y no fue crucificado, arrepentimiento y obra son camino de salvación, y la adoración es solo para Dios sin mediadores, y Biblia y Corán concuerdan en el monoteísmo contra posteriores creencias humanas."
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Habéis oído cómo yo os he dicho: Voy, y vengo á vosotros. Si me amaseis, ciertamente os gozaríais, porque he dicho que voy al Padre: porque el Padre mayor es que yo.» (Juan 14:28)."
         }
       ]
     },
@@ -405,13 +355,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "تراجع هذه الدروس أصول الإيمان المشتركة ومواضع الخلاف، وموقف المسلم من الكتاب المقدس، وردَه على الثالوث وألوهية المسيح والصلب والخطيئة الأصلية والوسائط. وتثبت أن الرد الإسلامي يقوم على التوحيد والدليل والقرآن والكتاب، مع الحكمة والرحمة وترك الحساب لله."
+          "x": "الردود تلخص أن الخلاف جوهري في التوحيد والفداء والوسائط وسلامة النقل، وأن موقف المسلم من الكتاب قبول للأصل ورفض للتحريف، وأن الرد بالدليل من النصين بلا سب ولا سخرية، وأن التوحيد هو الخلاصة الجامعة."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "Estas lecciones repasan los principios de fe comunes y las diferencias, la postura del musulmán ante la Biblia y su respuesta a la Trinidad, la divinidad de Cristo, la cruz, el pecado original y los mediadores. Confirman que la respuesta islámica se basa en el monoteísmo, la prueba, el Corán y la Biblia, con sabiduría, misericordia y dejando el juicio a Dios."
+          "x": "Las respuestas resumen que la diferencia es sustancial en monoteísmo, redención, mediadores e integridad de transmisión, que la postura del musulmán ante el Libro es aceptar el origen y rechazar la alteración, que responder es con prueba de ambos textos sin insulto ni burla, y que el monoteísmo es el resumen común."
         }
       ]
     }

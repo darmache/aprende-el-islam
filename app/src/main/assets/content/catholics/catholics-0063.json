@@ -13,13 +13,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "ارتبطت الترجمة اللاتينية للكتاب المقدس بالقديس جيروم، واعتمدتها الكنيسة الغربية قرونًا طويلة، وبقيت من الكتاب نسخ ومخطوطات كثيرة تدرسها الكنيسة. ويعرض الدرس الفولغات وجيروم وأهم النسخ والنقد النصي، ثم موقف المسلم من النسخ والترجمات."
+          "x": "هنا نواجه اعتراض الترجمة المشهور: أن النسخة اللاتينية محفوظة بلا خطأ، وأن المخطوطات تثبت سلامتها، ونرد بأن النسخ والترجمة تاريخ بشري فيه اختلاف وتصحيح، والقرآن يشهد بوقوع التبديل في النقل."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "La traducción latina de la Biblia está ligada a san Jerónimo, la adoptó la Iglesia occidental durante siglos, y del libro quedan muchas copias y manuscritos que la Iglesia estudia. La lección expone la Vulgata, Jerónimo, las copias principales y la crítica textual, y la postura del musulmán ante copias y traducciones."
+          "x": "Aquí enfrentamos la objeción conocida de la traducción: que la versión latina está guardada sin error y que los manuscritos prueban su integridad, y respondemos que copia y traducción son historia humana con diferencias y correcciones, y que el Corán atestigua que hubo cambio en la transmisión."
         }
       ]
     },
@@ -27,54 +27,115 @@
       "ar": [
         {
           "t": "h2",
-          "x": "س 1: ما هي الترجمة اللاتينية المعروفة بالفولغات؟"
+          "x": "س 1: يقول الكاثوليكي: النسخة اللاتينية محفوظة بلا أي تحريف؟"
         },
         {
           "t": "p",
-          "x": "الجواب: هي ترجمة الكتاب المقدس إلى اللاتينية التي أعدها القديس جيروم في القرن الرابع والخامس الميلاديين، واعتُمدت في الغرب نحو ألف سنة، وأعلن مجمع ترنت سنة 1546م أن الفولغات صحيحة في تعليمها، ثم صدرت طبعة منقحة رسمية سنة 1979م."
+          "x": "الجواب: نرد بأن تاريخ النسخ اللاتيني يعرف اختلافات بين المخطوطات وتصحيحات متتالية للترجمات، والقرآن يقرر أن بعض أهل الكتاب بدلوا وغيروا، والكتاب نفسه يذكر أن كتبة كتبوا بالباطل، فدعوى السلامة المطلقة مخالفة لتاريخ النقل نفسه."
         },
         {
           "t": "q",
-          "x": "وَمَآ أَرْسَلْنَا مِن رَّسُولٍ إِلَّا بِلِسَانِ قَوْمِهِۦ لِيُبَيِّنَ لَهُمْ ۖ فَيُضِلُّ ٱللَّهُ مَن يَشَآءُ وَيَهْدِى مَن يَشَآءُ ۚ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
-          "ref": "إبراهيم: 4"
+          "x": "فَوَيْلٌۭ لِّلَّذِينَ يَكْتُبُونَ ٱلْكِتَٰبَ بِأَيْدِيهِمْ ثُمَّ يَقُولُونَ هَٰذَا مِنْ عِندِ ٱللَّهِ لِيَشْتَرُوا۟ بِهِۦ ثَمَنًۭا قَلِيلًۭا ۖ فَوَيْلٌۭ لَّهُم مِّمَّا كَتَبَتْ أَيْدِيهِمْ وَوَيْلٌۭ لَّهُم مِّمَّا يَكْسِبُونَ",
+          "ref": "البقرة: 79"
+        },
+        {
+          "t": "q",
+          "x": "فَبِمَا نَقْضِهِم مِّيثَٰقَهُمْ لَعَنَّٰهُمْ وَجَعَلْنَا قُلُوبَهُمْ قَٰسِيَةًۭ ۖ يُحَرِّفُونَ ٱلْكَلِمَ عَن مَّوَاضِعِهِۦ ۙ وَنَسُوا۟ حَظًّۭا مِّمَّا ذُكِّرُوا۟ بِهِۦ ۚ وَلَا تَزَالُ تَطَّلِعُ عَلَىٰ خَآئِنَةٍۢ مِّنْهُمْ إِلَّا قَلِيلًۭا مِّنْهُمْ ۖ فَٱعْفُ عَنْهُمْ وَٱصْفَحْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُحْسِنِينَ",
+          "ref": "المائـدة: 13"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «فَكَيْفَ نَسْمَعُ نَحْنُ كُلُّ وَاحِدٍ مِنَّا لُغَتَهُ ٱلَّتِي وُلِدَ فِيهَا؟» (أعمال الرسل 2:8)."
+          "x": "ومن الكتاب المقدس: «كُلُّ ٱلْكِتَابِ هُوَ مُوحًى بِهِ مِنَ ٱللهِ، وَنَافِعٌ لِلتَّعْلِيمِ وَٱلتَّوْبِيخِ، لِلتَّقْوِيمِ وَٱلتَّأْدِيبِ ٱلَّذِي فِي ٱلْبِرِّ،» (2 تيموثاوس 3:16)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كَيْفَ تَقُولُونَ: نَحْنُ حُكَمَاءُ وَشَرِيعَةُ ٱلرَّبِّ مَعَنَا؟ حَقًّا إِنَّهُ إِلَى ٱلْكَذِبِ حَوَّلَهَا قَلَمُ ٱلْكَتَبَةِ ٱلْكَاذِبُ.» (إرميا 8:8)."
         },
         {
           "t": "h2",
-          "x": "س 2: من هو القديس جيروم وما دوره في ترجمة الكتاب؟"
+          "x": "س 2: يقول الكاثوليكي: مخطوطات البحر الميت تثبت سلامة النص كاملًا؟"
         },
         {
           "t": "p",
-          "x": "الجواب: راهب وعالم لاتيني وُلد نحو سنة 342م في دالماسيا، طلب منه البابا داماسوس الأول ترجمة الكتاب إلى اللاتينية، فتعلم العبرية وأقام في بيت لحم وأنجز الترجمة والتفاسير، وتُحتفل بذكره في الثلاثين من سبتمبر، وهو من معلمي الكنيسة."
+          "x": "الجواب: نرد بأن مخطوطات قمران تثبت قدم نصوص عبرية وتكشف اختلافات صياغية بين النسخ أيضًا، والقرآن يقرر وقوع تحريف جزئي لا انعدام أصل، والكتاب يذم من حرك كلام الرب، فالقدم لا يساوي سلامة مطلقة ولا يثبت عقيدة الثالوث."
         },
         {
           "t": "q",
-          "x": "وَمَآ أَرْسَلْنَا مِن رَّسُولٍ إِلَّا بِلِسَانِ قَوْمِهِۦ لِيُبَيِّنَ لَهُمْ ۖ فَيُضِلُّ ٱللَّهُ مَن يَشَآءُ وَيَهْدِى مَن يَشَآءُ ۚ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
-          "ref": "إبراهيم: 4"
+          "x": "فَوَيْلٌۭ لِّلَّذِينَ يَكْتُبُونَ ٱلْكِتَٰبَ بِأَيْدِيهِمْ ثُمَّ يَقُولُونَ هَٰذَا مِنْ عِندِ ٱللَّهِ لِيَشْتَرُوا۟ بِهِۦ ثَمَنًۭا قَلِيلًۭا ۖ فَوَيْلٌۭ لَّهُم مِّمَّا كَتَبَتْ أَيْدِيهِمْ وَوَيْلٌۭ لَّهُم مِّمَّا يَكْسِبُونَ",
+          "ref": "البقرة: 79"
         },
         {
           "t": "q",
-          "x": "وَمَآ أَرْسَلْنَا مِن قَبْلِكَ إِلَّا رِجَالًۭا نُّوحِىٓ إِلَيْهِمْ ۚ فَسْـَٔلُوٓا۟ أَهْلَ ٱلذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
-          "ref": "النحل: 43"
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «فَبَادَرَ إِلَيْهِ فِيلُبُّسُ، وَسَمِعَهُ يَقْرَأُ ٱلنَّبِيَّ إِشَعْيَاءَ، فَقَالَ: «أَلَعَلَّكَ تَفْهَمُ مَا أَنْتَ تَقْرَأُ؟».» (أعمال الرسل 8:30)."
+          "x": "ومن الكتاب المقدس: «كَيْفَ تَقُولُونَ: نَحْنُ حُكَمَاءُ وَشَرِيعَةُ ٱلرَّبِّ مَعَنَا؟ حَقًّا إِنَّهُ إِلَى ٱلْكَذِبِ حَوَّلَهَا قَلَمُ ٱلْكَتَبَةِ ٱلْكَاذِبُ.» (إرميا 8:8)."
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «فَقَالَ: «كَيْفَ يُمْكِنُنِي إِنْ لَمْ يُرْشِدْنِي أَحَدٌ؟». وَطَلَبَ إِلَى فِيلُبُّسَ أَنْ يَصْعَدَ وَيَجْلِسَ مَعَهُ.» (أعمال الرسل 8:31)."
+          "x": "ومن الكتاب المقدس: «لَا تَزِيدُوا عَلَى ٱلْكَلَامِ ٱلَّذِي أَنَا أُوصِيكُمْ بِهِ وَلَا تُنَقِّصُوا مِنْهُ، لِكَيْ تَحْفَظُوا وَصَايَا ٱلرَّبِّ إِلَهِكُمُ ٱلَّتِي أَنَا أُوصِيكُمْ بِهَا.» (تثنية 4:2)."
         },
         {
           "t": "h2",
-          "x": "س 3: ما أهم نسخ الكتاب المقدس القديمة الباقية؟"
+          "x": "س 3: يقول الكاثوليكي: جيروم ترجم بإلهام فاللاتينية معصومة؟"
         },
         {
           "t": "p",
-          "x": "الجواب: منها مخطوطات البحر الميت العبرية، والمخطوطات اليونانية للعهد الجديد مثل السينائية والفاتيكانية والإسكندرانية، وبرديات قديمة، وترجمات سريانية وقبطية ولاتينية، وقد نسخ الرهبان الأسفار آلاف المرات قبل الطباعة."
+          "x": "الجواب: نرد بأن ترجمة جيروم عمل بشري اجتهادي في القرن الرابع واجه اعتراضات معاصريه، والقرآن يجعل الوحي حكمًا على الترجمات لا العكس، والكتاب ينهى عن إضافة كلام مترجم كأنه نص الرب وحده، فالترجمة وسيلة فهم لا وحي جديد."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِۦ عِلْمٌ ۚ إِنَّ ٱلسَّمْعَ وَٱلْبَصَرَ وَٱلْفُؤَادَ كُلُّ أُو۟لَٰٓئِكَ كَانَ عَنْهُ مَسْـُٔولًۭا",
+          "ref": "الإسراء: 36"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَزِيدُوا عَلَى ٱلْكَلَامِ ٱلَّذِي أَنَا أُوصِيكُمْ بِهِ وَلَا تُنَقِّصُوا مِنْهُ، لِكَيْ تَحْفَظُوا وَصَايَا ٱلرَّبِّ إِلَهِكُمُ ٱلَّتِي أَنَا أُوصِيكُمْ بِهَا.» (تثنية 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَبَاطِلًا يَعْبُدُونَنِي وَهُمْ يُعَلِّمُونَ تَعَالِيمَ هِيَ وَصَايَا ٱلنَّاسِ.» (مرقس 7:7)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الكاثوليكي: اختلاف المخطوطات طفيف لا يمس جوهر النص؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن اختلافات النسخ تشمل أحيانًا نصوصًا عقدية كنهاية مرقس الطويلة وآية الأقانيم الثلاثة في رسالة يوحنا الأولى، والقرآن يشهد بوقوع تبديل، والكتاب نفسه يذكر تبديل الكتبة، فالطفيف المدعى لا ينفي المساس بأصول."
+        },
+        {
+          "t": "q",
+          "x": "فَوَيْلٌۭ لِّلَّذِينَ يَكْتُبُونَ ٱلْكِتَٰبَ بِأَيْدِيهِمْ ثُمَّ يَقُولُونَ هَٰذَا مِنْ عِندِ ٱللَّهِ لِيَشْتَرُوا۟ بِهِۦ ثَمَنًۭا قَلِيلًۭا ۖ فَوَيْلٌۭ لَّهُم مِّمَّا كَتَبَتْ أَيْدِيهِمْ وَوَيْلٌۭ لَّهُم مِّمَّا يَكْسِبُونَ",
+          "ref": "البقرة: 79"
+        },
+        {
+          "t": "q",
+          "x": "فَبِمَا نَقْضِهِم مِّيثَٰقَهُمْ لَعَنَّٰهُمْ وَجَعَلْنَا قُلُوبَهُمْ قَٰسِيَةًۭ ۖ يُحَرِّفُونَ ٱلْكَلِمَ عَن مَّوَاضِعِهِۦ ۙ وَنَسُوا۟ حَظًّۭا مِّمَّا ذُكِّرُوا۟ بِهِۦ ۚ وَلَا تَزَالُ تَطَّلِعُ عَلَىٰ خَآئِنَةٍۢ مِّنْهُمْ إِلَّا قَلِيلًۭا مِّنْهُمْ ۖ فَٱعْفُ عَنْهُمْ وَٱصْفَحْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُحْسِنِينَ",
+          "ref": "المائـدة: 13"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كُلُّ ٱلْكِتَابِ هُوَ مُوحًى بِهِ مِنَ ٱللهِ، وَنَافِعٌ لِلتَّعْلِيمِ وَٱلتَّوْبِيخِ، لِلتَّقْوِيمِ وَٱلتَّأْدِيبِ ٱلَّذِي فِي ٱلْبِرِّ،» (2 تيموثاوس 3:16)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَإِنَّ ٱلَّذِينَ يَشْهَدُونَ فِي ٱلسَّمَاءِ هُمْ ثَلَاثَةٌ: ٱلْآبُ، وَٱلْكَلِمَةُ، وَٱلرُّوحُ ٱلْقُدُسُ. وَهَؤُلَاءِ ٱلثَّلَاثَةُ هُمْ وَاحِدٌ.» (1 يوحنا 5:7)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الكاثوليكي: لماذا تتهمون نسخنا بالتحريف والكتاب محفوظ؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأننا لا ندعي انعدام الأصل بل نثبت وقوع تحريف جزئي بنص القرآن والكتاب معًا، والقرآن يقرر أن الله حافظ ذكره المهيمن، والكتاب يذكر أن الكتبة كتبوا بالباطل، فالاتهام موثق بالنصوص لا مجرد دعوى."
         },
         {
           "t": "q",
@@ -82,130 +143,157 @@
           "ref": "الحجر: 9"
         },
         {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «كَلَامُ ٱلرَّبِّ كَلَامٌ نَقِيٌّ، كَفِضَّةٍ مُصَفَّاةٍ فِي بُوطَةٍ فِي ٱلْأَرْضِ، مَمْحُوصَةٍ سَبْعَ مَرَّاتٍ.» (المزامير 12:6)."
+          "x": "ومن الكتاب المقدس: «كُلُّ ٱلْكِتَابِ هُوَ مُوحًى بِهِ مِنَ ٱللهِ، وَنَافِعٌ لِلتَّعْلِيمِ وَٱلتَّوْبِيخِ، لِلتَّقْوِيمِ وَٱلتَّأْدِيبِ ٱلَّذِي فِي ٱلْبِرِّ،» (2 تيموثاوس 3:16)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كَيْفَ تَقُولُونَ: نَحْنُ حُكَمَاءُ وَشَرِيعَةُ ٱلرَّبِّ مَعَنَا؟ حَقًّا إِنَّهُ إِلَى ٱلْكَذِبِ حَوَّلَهَا قَلَمُ ٱلْكَتَبَةِ ٱلْكَاذِبُ.» (إرميا 8:8)."
         },
         {
           "t": "h2",
-          "x": "س 4: ما هو النقد النصي عند الكاثوليك؟"
+          "x": "س 6: يقول الكاثوليكي: الترجمة العربية للكتاب عندكم أخطأتم فيها أيضًا؟"
         },
         {
           "t": "p",
-          "x": "الجواب: علم يدرس النسخ والمخطوطات والترجمات ليقارن اختلافاتها ويقترب من النص الأصلي، وقد تطور في العصر الحديث ودخل في طبعات الكتاب الكاثوليكية، وهو يعترف بوجود آلاف النسخ وآلاف الاختلافات التي لا تمس العقيدة عندهم، والقرآن يقرر أنه محفوظ بلا تبديل، وأن كثرة الاختلاف في كتاب علامة على أنه ليس من عند الله."
+          "x": "الجواب: نرد بأن المسلم يقرأ القرآن بالعربية المنزلة ويستدل بالكتاب من ترجماته المعتمدة بلا دعوى عصمة مترجم، والقرآن يجعل العبرة بالنص العربي للترجمة الشريفة، والكتاب ينهى عن الجزم بما لم يثبت، فالاعتراف بحدود البشر لا يلغي شهادة النصوص."
         },
         {
           "t": "q",
-          "x": "لَّا يَأْتِيهِ ٱلْبَٰطِلُ مِنۢ بَيْنِ يَدَيْهِ وَلَا مِنْ خَلْفِهِۦ ۖ تَنزِيلٌۭ مِّنْ حَكِيمٍ حَمِيدٍۢ",
-          "ref": "فصلت: 42"
+          "x": "إِنَّآ أَنزَلْنَٰهُ قُرْءَٰنًا عَرَبِيًّۭا لَّعَلَّكُمْ تَعْقِلُونَ",
+          "ref": "يوسف: 2"
         },
         {
           "t": "q",
-          "x": "أَفَلَا يَتَدَبَّرُونَ ٱلْقُرْءَانَ ۚ وَلَوْ كَانَ مِنْ عِندِ غَيْرِ ٱللَّهِ لَوَجَدُوا۟ فِيهِ ٱخْتِلَٰفًۭا كَثِيرًۭا",
-          "ref": "النساء: 82"
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «كَلَامُ ٱلرَّبِّ كَلَامٌ نَقِيٌّ، كَفِضَّةٍ مُصَفَّاةٍ فِي بُوطَةٍ فِي ٱلْأَرْضِ، مَمْحُوصَةٍ سَبْعَ مَرَّاتٍ.» (المزامير 12:6)."
+          "x": "ومن الكتاب المقدس: «لَا تَزِيدُوا عَلَى ٱلْكَلَامِ ٱلَّذِي أَنَا أُوصِيكُمْ بِهِ وَلَا تُنَقِّصُوا مِنْهُ، لِكَيْ تَحْفَظُوا وَصَايَا ٱلرَّبِّ إِلَهِكُمُ ٱلَّتِي أَنَا أُوصِيكُمْ بِهَا.» (تثنية 4:2)."
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «فَقَالَ: «كَيْفَ يُمْكِنُنِي إِنْ لَمْ يُرْشِدْنِي أَحَدٌ؟». وَطَلَبَ إِلَى فِيلُبُّسَ أَنْ يَصْعَدَ وَيَجْلِسَ مَعَهُ.» (أعمال الرسل 8:31)."
-        },
-        {
-          "t": "h2",
-          "x": "س 5: كيف تتعامل الكنيسة اليوم مع ترجمات الكتاب؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: بعد أن كانت الفولغات اللاتينية وحدها في الغرب، شجع مجمع الفاتيكاني الثاني ترجمة الكتاب من اللغات الأصلية إلى لغات الشعوب، وصدرت ترجمات كاثوليكية حديثة كثيرة بإشراف الأساقفة، مع الحفاظ على وحدة المعنى والرجوع إلى النص الأصلي عند الاختلاف."
-        },
-        {
-          "t": "q",
-          "x": "وَمَآ أَرْسَلْنَا مِن رَّسُولٍ إِلَّا بِلِسَانِ قَوْمِهِۦ لِيُبَيِّنَ لَهُمْ ۖ فَيُضِلُّ ٱللَّهُ مَن يَشَآءُ وَيَهْدِى مَن يَشَآءُ ۚ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
-          "ref": "إبراهيم: 4"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «فَلَمَّا صَارَ هَذَا ٱلصَّوْتُ، ٱجْتَمَعَ ٱلْجُمْهُورُ وَتَحَيَّرُوا، لِأَنَّ كُلَّ وَاحِدٍ كَانَ يَسْمَعُهُمْ يَتَكَلَّمُونَ بِلُغَتِهِ.» (أعمال الرسل 2:6)."
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «فَكَيْفَ نَسْمَعُ نَحْنُ كُلُّ وَاحِدٍ مِنَّا لُغَتَهُ ٱلَّتِي وُلِدَ فِيهَا؟» (أعمال الرسل 2:8)."
-        },
-        {
-          "t": "h2",
-          "x": "س 6: ما موقف المسلم من النسخ والترجمات اللاتينية؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: يرى المسلم أن أصل التوراة والإنجيل من عند الله، وأن النسخ والترجمات اجتهادات بشرية فيها صواب وخطأ ولا تُعصم، وأن القرآن هو المحفوظ بحفظ الله، وقد تُرجم إلى لغات كثيرة منها اللاتينية ولا حرج في دراستها للدعوة، مع الاعتماد على النص العربي."
-        },
-        {
-          "t": "q",
-          "x": "إِنَّا نَحْنُ نَزَّلْنَا ٱلذِّكْرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ",
-          "ref": "الحجر: 9"
-        },
-        {
-          "t": "q",
-          "x": "لَّا يَأْتِيهِ ٱلْبَٰطِلُ مِنۢ بَيْنِ يَدَيْهِ وَلَا مِنْ خَلْفِهِۦ ۖ تَنزِيلٌۭ مِّنْ حَكِيمٍ حَمِيدٍۢ",
-          "ref": "فصلت: 42"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «لِأَنِّي أَشْهَدُ لِكُلِّ مَنْ يَسْمَعُ أَقْوَالَ نُبُوَّةِ هَذَا ٱلْكِتَابِ: إِنْ كَانَ أَحَدٌ يَزِيدُ عَلَى هَذَا، يَزِيدُ ٱللهُ عَلَيْهِ ٱلضَّرَبَاتِ ٱلْمَكْتُوبَةَ فِي هَذَا ٱلْكِتَابِ.» (الرؤيا 22:18)."
+          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
         }
       ],
       "es": [
         {
           "t": "h2",
-          "x": "Pregunta 1: ¿Qué es la traducción latina conocida como Vulgata?"
+          "x": "Pregunta 1: Dice el católico: ¿la versión latina está guardada sin ninguna alteración?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Es la traducción de la Biblia al latín preparada por san Jerónimo en los siglos cuarto y quinto, adoptada en Occidente durante unos mil años; el concilio de Trento declaró el año 1546 que la Vulgata es auténtica en su enseñanza, y el año 1979 salió una edición oficial revisada."
+          "x": "Respuesta: Respondemos que la historia de la copia latina conoce diferencias entre manuscritos y correcciones sucesivas de traducciones, y el Corán afirma que parte de la gente del Libro cambió y alteró; la Biblia misma menciona que escribas escribieron mentira, así que la pretensión de integridad absoluta contradice la propia historia de la transmisión."
         },
         {
           "t": "q",
-          "x": "Y NUNCA hemos mandado a un enviado sino [con un mensaje] en la lengua de su propio pueblo, para que pudiera exponerles [la verdad] con claridad; pero Dios deja que se extravíe a quien quiere [extraviarse], y guía a quien quiere [ser guiado] --pues sólo Él es todopoderoso, realmente sabio.",
-          "ref": "Corán 14:4"
+          "x": "¡Ay de aquellos que escriben con sus manos [algo que alegan ser] la escritura divina, y luego dicen: “Esto viene de Dios, ”para obtener con ello un provecho insignificante!; ¡Ay de ellos por lo que han escrito sus manos! ¡Ay de ellos por lo que se han ganado!",
+          "ref": "Corán 2:79"
+        },
+        {
+          "t": "q",
+          "x": "Luego, por haber roto su solemne compromiso, les rechazamos y endurecimos sus corazones --[y así ahora] tergiversan el sentido de las palabras [reveladas], sacándolas de su contexto; y han olvidado mucho de lo que se les dijo que tuvieran presente; y, a excepción de unos pocos, no cesarás de descubrir traiciones por su parte. Perdónales, sin embargo, y sé tolerante: ciertamente, Dios ama a quienes hacen el bien.",
+          "ref": "Corán 5:13"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «¿Cómo, pues, les oímos nosotros hablar cada uno en nuestra lengua en que somos nacidos?» (Hechos 2:8)."
+          "x": "De la Biblia: «Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,» (2 Timoteo 3:16)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Cómo decís: Nosotros somos sabios, y la ley de Jehová es con nosotros? Ciertamente, he aquí que en vano se cortó la pluma, por demás fueron los escribas.» (Jeremías 8:8)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 2: ¿Quién es san Jerónimo y qué papel tuvo en la traducción de la Biblia?"
+          "x": "Pregunta 2: Dice el católico: ¿los manuscritos del Mar Muerto prueban la integridad completa del texto?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Fue un monje y sabio latino nacido hacia el año 342 en Dalmacia; el papa Dámaso Primero le pidió traducir la Biblia al latín, aprendió hebreo, se estableció en Belén y realizó la traducción y los comentarios; se le recuerda el treinta de septiembre y es doctor de la Iglesia."
+          "x": "Respuesta: Respondemos que los manuscritos de Qumrán prueban antigüedad de textos hebreos y descubren también diferencias de redacción entre copias, y el Corán afirma alteración parcial y no desaparición del origen; la Biblia censura a quien mueve la palabra del Señor, así que la antigüedad no equivale a integridad absoluta ni prueba la fe en la Trinidad."
         },
         {
           "t": "q",
-          "x": "Y NUNCA hemos mandado a un enviado sino [con un mensaje] en la lengua de su propio pueblo, para que pudiera exponerles [la verdad] con claridad; pero Dios deja que se extravíe a quien quiere [extraviarse], y guía a quien quiere [ser guiado] --pues sólo Él es todopoderoso, realmente sabio.",
-          "ref": "Corán 14:4"
+          "x": "¡Ay de aquellos que escriben con sus manos [algo que alegan ser] la escritura divina, y luego dicen: “Esto viene de Dios, ”para obtener con ello un provecho insignificante!; ¡Ay de ellos por lo que han escrito sus manos! ¡Ay de ellos por lo que se han ganado!",
+          "ref": "Corán 2:79"
         },
         {
           "t": "q",
-          "x": "Y [aun] antes de ti, [Oh Muhammad,] no enviamos [como profetas Nuestros] sino a hombres a los que inspiramos: y si [todavía] no habéis comprendido esto, preguntad a los seguidores de revelaciones [anteriores],",
-          "ref": "Corán 16:43"
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Y acudiendo Felipe, le oyó que leía el profeta Isaías, y dijo: Mas ¿entiendes lo que lees?» (Hechos 8:30)."
+          "x": "De la Biblia: «¿Cómo decís: Nosotros somos sabios, y la ley de Jehová es con nosotros? Ciertamente, he aquí que en vano se cortó la pluma, por demás fueron los escribas.» (Jeremías 8:8)."
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Y él dijo: ¿Y cómo podré, si alguno no me enseñare? Y rogó á Felipe que subiese, y se sentase con él.» (Hechos 8:31)."
+          "x": "De la Biblia: «No añadiréis á la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordeno.» (Deuteronomio 4:2)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 3: ¿Cuáles son las copias antiguas más importantes de la Biblia que se conservan?"
+          "x": "Pregunta 3: Dice el católico: ¿Jerónimo tradujo inspirado, es el latín infalible?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Entre ellas los manuscritos hebreos del mar Muerto, los manuscritos griegos del Nuevo Testamento como el Sinaítico, el Vaticano y el Alejandrino, papiros antiguos y traducciones siríacas, coptas y latinas; los monjes copiaron los libros miles de veces antes de la imprenta."
+          "x": "Respuesta: Respondemos que la traducción de Jerónimo es obra humana diligente del siglo cuarto que enfrentó objeciones de sus contemporáneos, y el Corán hace de la revelación árbitro sobre las traducciones y no al revés; la Biblia prohíbe añadir palabra traducida como si fuera solo texto del Señor, así que la traducción es medio de entendimiento y no nueva revelación."
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "Y no te ocupes de aquello de lo que no tienes conocimiento: ¡en verdad, el oído, la vista y el corazón --todos ellos-- habrán de responder por ello [en el Día del Juicio]!",
+          "ref": "Corán 17:36"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No añadiréis á la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordeno.» (Deuteronomio 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y en vano me honran, enseñando como doctrinas mandamientos de hombres.» (Marcos 7:7)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el católico: ¿la diferencia de manuscritos es leve y no toca el fondo del texto?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que las diferencias de copias incluyen a veces textos doctrinales como el final largo de Marcos y el verso de los tres testigos en la primera carta de Juan, y el Corán atestigua que hubo cambio, y la Biblia misma menciona el cambio de los escribas, así que lo leve pretendido no niega afectar fundamentos."
+        },
+        {
+          "t": "q",
+          "x": "¡Ay de aquellos que escriben con sus manos [algo que alegan ser] la escritura divina, y luego dicen: “Esto viene de Dios, ”para obtener con ello un provecho insignificante!; ¡Ay de ellos por lo que han escrito sus manos! ¡Ay de ellos por lo que se han ganado!",
+          "ref": "Corán 2:79"
+        },
+        {
+          "t": "q",
+          "x": "Luego, por haber roto su solemne compromiso, les rechazamos y endurecimos sus corazones --[y así ahora] tergiversan el sentido de las palabras [reveladas], sacándolas de su contexto; y han olvidado mucho de lo que se les dijo que tuvieran presente; y, a excepción de unos pocos, no cesarás de descubrir traiciones por su parte. Perdónales, sin embargo, y sé tolerante: ciertamente, Dios ama a quienes hacen el bien.",
+          "ref": "Corán 5:13"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,» (2 Timoteo 3:16)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque tres son los que dan testimonio en el cielo, el Padre, el Verbo, y el Espíritu Santo: y estos tres son uno.» (1 Juan 5:7)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el católico: ¿por qué acusáis a nuestras copias de alteración si el Libro está guardado?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que no pretendemos desaparición del origen, sino que probamos alteración parcial con textos del Corán y la Biblia juntos; el Corán afirma que Dios guarda su recuerdo dominante, y la Biblia menciona que los escribas escribieron mentira, así que la acusación está documentada con textos y no es mera pretensión."
         },
         {
           "t": "q",
@@ -213,77 +301,43 @@
           "ref": "Corán 15:9"
         },
         {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
           "t": "p",
-          "x": "De la Biblia: «Las palabras de Jehová, palabras limpias; plata refinada en horno de tierra, purificada siete veces.» (Salmos 12:6)."
+          "x": "De la Biblia: «Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,» (2 Timoteo 3:16)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Cómo decís: Nosotros somos sabios, y la ley de Jehová es con nosotros? Ciertamente, he aquí que en vano se cortó la pluma, por demás fueron los escribas.» (Jeremías 8:8)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 4: ¿Qué es la crítica textual para los católicos?"
+          "x": "Pregunta 6: Dice el católico: ¿vuestra traducción árabe de la Biblia también tiene errores?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Ciencia que estudia las copias, manuscritos y traducciones para comparar sus variantes y acercarse al texto original; se desarrolló en la época moderna y entró en las ediciones católicas, reconoce miles de copias y variantes que según ellos no tocan la doctrina; el Corán afirma que está preservado sin cambio y que la mucha discrepancia en un libro prueba que no es de Dios."
+          "x": "Respuesta: Respondemos que el musulmán lee el Corán en árabe revelado y se apoya en la Biblia de sus traducciones acreditadas sin pretender infalibilidad del traductor; el Corán hace valer el texto árabe de la traducción noble, y la Biblia prohíbe afirmar lo no probado, así que reconocer límites humanos no anula el testimonio de los textos."
         },
         {
           "t": "q",
-          "x": "a la que no alcanza la falsedad, ni abierta ni furtivamente, [por ser] revelación de Uno realmente sabio, digno de toda alabanza.",
-          "ref": "Corán 41:42"
+          "x": "ciertamente, la hemos hecho descender como un discurso en lengua árabe, para que podáis abarcarla con vuestra razón.",
+          "ref": "Corán 12:2"
         },
         {
           "t": "q",
-          "x": "¿Es que no van a reflexionar sobre este Qur’an? Si procediera de alguien distinto de Dios, ciertamente habrían hallado en él muchas contradicciones.",
-          "ref": "Corán 4:82"
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Las palabras de Jehová, palabras limpias; plata refinada en horno de tierra, purificada siete veces.» (Salmos 12:6)."
+          "x": "De la Biblia: «No añadiréis á la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordeno.» (Deuteronomio 4:2)."
         },
         {
           "t": "p",
-          "x": "De la Biblia: «Y él dijo: ¿Y cómo podré, si alguno no me enseñare? Y rogó á Felipe que subiese, y se sentase con él.» (Hechos 8:31)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 5: ¿Cómo trata hoy la Iglesia las traducciones de la Biblia?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: Después de que en Occidente solo se usaba la Vulgata latina, el concilio Vaticano segundo fomentó traducir la Biblia desde las lenguas originales a las lenguas de los pueblos, y salieron muchas traducciones católicas modernas bajo la supervisión de los obispos, conservando la unidad del sentido y volviendo al texto original en las variantes."
-        },
-        {
-          "t": "q",
-          "x": "Y NUNCA hemos mandado a un enviado sino [con un mensaje] en la lengua de su propio pueblo, para que pudiera exponerles [la verdad] con claridad; pero Dios deja que se extravíe a quien quiere [extraviarse], y guía a quien quiere [ser guiado] --pues sólo Él es todopoderoso, realmente sabio.",
-          "ref": "Corán 14:4"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Y hecho este estruendo, juntóse la multitud; y estaban confusos, porque cada uno les oía hablar su propia lengua.» (Hechos 2:6)."
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «¿Cómo, pues, les oímos nosotros hablar cada uno en nuestra lengua en que somos nacidos?» (Hechos 2:8)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 6: ¿Cuál es la postura del musulmán ante las copias y traducciones latinas?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: El musulmán cree que el origen de la Torá y el Evangelio es de Dios, que las copias y traducciones son esfuerzos humanos con acierto y error y no son infalibles, que el Corán es el preservado por la guarda de Dios, y que se tradujo a muchas lenguas, entre ellas el latín, sin impedimento para estudiarlas en la invitación, apoyándose en el texto árabe."
-        },
-        {
-          "t": "q",
-          "x": "Ciertamente, somos Nosotros quienes hemos hecho descender, gradualmente, este recordatorio: y, ciertamente, somos Nosotros quienes en verdad lo protegemos [de toda alteración].",
-          "ref": "Corán 15:9"
-        },
-        {
-          "t": "q",
-          "x": "a la que no alcanza la falsedad, ni abierta ni furtivamente, [por ser] revelación de Uno realmente sabio, digno de toda alabanza.",
-          "ref": "Corán 41:42"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Porque yo protesto á cualquiera que oye las palabras de la profecía de este libro: Si alguno añadiere á estas cosas, Dios pondrá sobre él las plagas que están escritas en este libro.» (Apocalipsis 22:18)."
+          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
         }
       ]
     },
@@ -291,13 +345,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "الفولغات ترجمة لاتينية أعدها جيروم في القرن الرابع، واعتمدها ترنت، ثم شجعت الكنيسة الترجمة من الأصل. وقد بقيت مخطوطات كثيرة ويُدرس اختلافها بالنقد النصي، والمسلم يرد القرآن محفوظًا ويتعامل مع النسخ السابقة بإنصاف."
+          "x": "الردود تثبت أن تاريخ النسخ والترجمة اللاتينية فيه اختلافات وتصحيحات وآيات مشكوك فيها، وأن القرآن يشهد بتحريف جزئي وقع في النقل مع بقاء الأصل، وأن الترجمة فهم بشري لا وحي معصوم."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "La Vulgata es la traducción latina de Jerónimo en el siglo cuarto, adoptada por Trento; luego la Iglesia fomentó traducir del original. Permanecen muchos manuscritos y sus variantes se estudian con la crítica textual; el musulmán tiene el Corán preservado y trata con justicia las copias anteriores."
+          "x": "Las respuestas prueban que la historia de copia y traducción latina tiene diferencias, correcciones y versículos dudosos, que el Corán atestigua alteración parcial ocurrida en la transmisión permaneciendo el origen, y que la traducción es entendimiento humano y no revelación infalible."
         }
       ]
     }

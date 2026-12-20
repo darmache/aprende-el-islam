@@ -13,13 +13,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "يعرض الدرس معنى النبي والرسول وعدد الأنبياء وأولو العزم وختم النبوة بمحمد ﷺ، ونظرة المسلم إلى أنبياء الكتاب، وشهادته أن المسيح نبي عبد لله لا إله، في حوار موضوعي مع الكاثوليك."
+          "x": "في هذه المناظرة يقول الكاثوليكي إن النبوة انتهت بالمسيح والرسل، وأن محمدًا ﷺ مدعٍ بلا دليل، ونرد بأن القرآن يثبت ختم النبوة به وذكر خمسة وعشرين نبيًا وأولي العزم."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "La lección presenta el sentido de profeta y enviado, el número de profetas y los de firmeza, el cierre de la profecía con Muhammad, la visión del musulmán sobre los profetas de la Biblia y su testimonio de que Cristo es profeta y siervo de Dios, no Dios, en diálogo objetivo con los católicos."
+          "x": "En este debate el católico dice que la profecía terminó con Cristo y los apóstoles y que Muhammad pretende sin prueba, y respondemos que el Corán prueba el cierre de la profecía con él y menciona a veinticinco profetas y a los de firmeza."
         }
       ]
     },
@@ -27,21 +27,11 @@
       "ar": [
         {
           "t": "h2",
-          "x": "س 1: ما معنى النبي والرسول في الإسلام؟"
+          "x": "س 1: يقول الكاثوليكي: محمد ﷺ مدعي نبوة فلا دليل على رسالته؟"
         },
         {
           "t": "p",
-          "x": "الجواب: النبي هو من أوحى الله إليه ولم يؤمر بتبليغ قوم، والرسول من أوحى الله إليه وأمره بتبليغ رسالة، وكل رسول نبي وليس كل نبي رسولًا، والإيمان بهم جميعًا لا يفرق بينهم، والقرآن يقول لا نفرق بين أحد من رسله، والكتاب يبين أن الله كلم الأنبياء بطرق متفاوتة."
-        },
-        {
-          "t": "q",
-          "x": "ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيْهِ مِن رَّبِّهِۦ وَٱلْمُؤْمِنُونَ ۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيْنَ أَحَدٍۢ مِّن رُّسُلِهِۦ ۚ وَقَالُوا۟ سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ ٱلْمَصِيرُ",
-          "ref": "البقرة: 285"
-        },
-        {
-          "t": "q",
-          "x": "۞ إِنَّآ أَوْحَيْنَآ إِلَيْكَ كَمَآ أَوْحَيْنَآ إِلَىٰ نُوحٍۢ وَٱلنَّبِيِّۦنَ مِنۢ بَعْدِهِۦ ۚ وَأَوْحَيْنَآ إِلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَٰرُونَ وَسُلَيْمَٰنَ ۚ وَءَاتَيْنَا دَاوُۥدَ زَبُورًۭا",
-          "ref": "النساء: 163"
+          "x": "الجواب: نرد بأن القرآن يقرر أنه خاتم النبيين رحمة للعالمين ودينه عام، وأن معجزته القرآن بشهادة الكتاب على النبي الآتي مثل موسى، والكتاب نفسه يذكر النبي الذي يبعثه الله مثل موسى ويضع كلامه في فيه، فالدليل نصي وتاريخي لا دعوى مجردة."
         },
         {
           "t": "q",
@@ -49,20 +39,47 @@
           "ref": "الأحزاب: 40"
         },
         {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «ٱللهُ، بَعْدَ مَا كَلَّمَ ٱلْآبَاءَ بِٱلْأَنْبِيَاءِ قَدِيمًا، بِأَنْوَاعٍ وَطُرُقٍ كَثِيرَةٍ،» (عبرانيين 1:1)."
+          "t": "q",
+          "x": "وَمَآ أَرْسَلْنَٰكَ إِلَّا رَحْمَةًۭ لِّلْعَٰلَمِينَ",
+          "ref": "الأنبياء: 107"
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «لَا يَكُنْ لَكَ آلِهَةٌ أُخْرَى أَمَامِي.» (خروج 20:3)."
+          "x": "ومن الكتاب المقدس: «أُقِيمُ لَهُمْ نَبِيًّا مِنْ وَسَطِ إِخْوَتِهِمْ مِثْلَكَ، وَأَجْعَلُ كَلَامِي فِي فَمِهِ، فَيُكَلِّمُهُمْ بِكُلِّ مَا أُوصِيهِ بِهِ.» (تثنية 18:18)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««أَيُّهَا ٱلرِّجَالُ ٱلْإِسْرَائِيلِيُّونَ ٱسْمَعُوا هَذِهِ ٱلْأَقْوَالَ: يَسُوعُ ٱلنَّاصِرِيُّ رَجُلٌ قَدْ تَبَرْهَنَ لَكُمْ مِنْ قِبَلِ ٱللهِ بِقُوَّاتٍ وَعَجَائِبَ وَآيَاتٍ صَنَعَهَا ٱللهُ بِيَدِهِ فِي وَسْطِكُمْ، كَمَا أَنْتُمْ أَيْضًا تَعْلَمُونَ.» (أعمال الرسل 2:22)."
         },
         {
           "t": "h2",
-          "x": "س 2: كم عدد الأنبياء وهل نعرف أسماءهم جميعًا؟"
+          "x": "س 2: يقول الكاثوليكي: النبوة انتهت بالمسيح فلا رسول بعده؟"
         },
         {
           "t": "p",
-          "x": "الجواب: ذكر القرآن خمسة وعشرين نبيًا بأسمائهم، وذكرت الأحاديث أن الأنبياء كثيرون لا يحصي عددهم إلا الله، فمنهم من قص الله علينا ومنهم من لم يقصص، وعلى المسلم أن يؤمن بهم جميعًا دون تحديد عدد لا دليل قاطع عليه، والكتاب يذكر أخبار كثير من أنبياء الله الذين اصطفاهم."
+          "x": "الجواب: نرد بأن ختم النبوة في الإسلام بمحمد ﷺ لا بعيسى، وعيسى بشر بنبي يأتي من بعده اسمه أحمد وفق القرآن، والكتاب نفسه يعلن أن الله يقيم نبيًا مثل موسى، فالختم عنده لا قبله."
+        },
+        {
+          "t": "q",
+          "x": "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٍۢ مِّن رِّجَالِكُمْ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّۦنَ ۗ وَكَانَ ٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمًۭا",
+          "ref": "الأحزاب: 40"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَ عِيسَى ٱبْنُ مَرْيَمَ يَٰبَنِىٓ إِسْرَٰٓءِيلَ إِنِّى رَسُولُ ٱللَّهِ إِلَيْكُم مُّصَدِّقًۭا لِّمَا بَيْنَ يَدَىَّ مِنَ ٱلتَّوْرَىٰةِ وَمُبَشِّرًۢا بِرَسُولٍۢ يَأْتِى مِنۢ بَعْدِى ٱسْمُهُۥٓ أَحْمَدُ ۖ فَلَمَّا جَآءَهُم بِٱلْبَيِّنَٰتِ قَالُوا۟ هَٰذَا سِحْرٌۭ مُّبِينٌۭ",
+          "ref": "الصف: 6"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أُقِيمُ لَهُمْ نَبِيًّا مِنْ وَسَطِ إِخْوَتِهِمْ مِثْلَكَ، وَأَجْعَلُ كَلَامِي فِي فَمِهِ، فَيُكَلِّمُهُمْ بِكُلِّ مَا أُوصِيهِ بِهِ.» (تثنية 18:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الكاثوليكي: كم عدد أنبيائكم فهو دليل اختراعكم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن ذكر خمسة وعشرين نبيًا بأسمائهم وذكر أن منهم من قصهم الله ومن لم يقصص، ولم يحدد عددًا جازمًا، والكتاب نفسه يذكر أنبياء كثيرين اصطفاهم الله، فالعدد غير محدد عندنا بلا دليل قاطع عند الطرفين."
         },
         {
           "t": "q",
@@ -76,19 +93,19 @@
         },
         {
           "t": "p",
-          "x": "ومن الكتاب المقدس: «وَأَمَّا ٱلْإِيمَانُ فَهُوَ ٱلثِّقَةُ بِمَا يُرْجَى وَٱلْإِيقَانُ بِأُمُورٍ لَا تُرَى.» (عبرانيين 11:1)."
-        },
-        {
-          "t": "p",
           "x": "ومن الكتاب المقدس: «وَمَاذَا أَقُولُ أَيْضًا؟ لِأَنَّهُ يُعْوِزُنِي ٱلْوَقْتُ إِنْ أَخْبَرْتُ عَنْ جِدْعُونَ، وَبَارَاقَ، وَشَمْشُونَ، وَيَفْتَاحَ، وَدَاوُدَ، وَصَمُوئِيلَ، وَٱلْأَنْبِيَاءِ،» (عبرانيين 11:32)."
         },
         {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱللهُ، بَعْدَ مَا كَلَّمَ ٱلْآبَاءَ بِٱلْأَنْبِيَاءِ قَدِيمًا، بِأَنْوَاعٍ وَطُرُقٍ كَثِيرَةٍ،» (عبرانيين 1:1)."
+        },
+        {
           "t": "h2",
-          "x": "س 3: من هم أولو العزم من الرسل؟"
+          "x": "س 4: يقول الكاثوليكي: من أولو العزم عندكم فعددهم اختراع؟"
         },
         {
           "t": "p",
-          "x": "الجواب: هم نوح وإبراهيم وموسى وعيسى ومحمد ﷺ، ذكرهم الله في سورة الشورى، وقد أخذ الله عليهم ميثاق النبوة، وهم أصحاب الشرائع الكبرى والصبر العظيم، نوح في الصبر على قومه، وإبراهيم في التوحيد، وموسى في مواجهة فرعون، وعيسى في اليقين، ومحمد ﷺ خاتمهم، والكتاب يذكر إيمان نوح وإبراهيم وموسى."
+          "x": "الجواب: نرد بأن القرآن ذكر نوحًا وإبراهيم وموسى وعيسى ومحمدًا ﷺ في سورة الشورى والأحزاب وأخذ عليهم ميثاق النبوة، والكتاب يذكر إيمان نوح وإبراهيم وموسى، فالخمسة مذكورون بنص الوحي لا اختراعًا."
         },
         {
           "t": "q",
@@ -101,11 +118,6 @@
           "ref": "الأحزاب: 7"
         },
         {
-          "t": "q",
-          "x": "فَٱصْبِرْ كَمَا صَبَرَ أُو۟لُوا۟ ٱلْعَزْمِ مِنَ ٱلرُّسُلِ وَلَا تَسْتَعْجِل لَّهُمْ ۚ كَأَنَّهُمْ يَوْمَ يَرَوْنَ مَا يُوعَدُونَ لَمْ يَلْبَثُوٓا۟ إِلَّا سَاعَةًۭ مِّن نَّهَارٍۭ ۚ بَلَٰغٌۭ ۚ فَهَلْ يُهْلَكُ إِلَّا ٱلْقَوْمُ ٱلْفَٰسِقُونَ",
-          "ref": "الأحقاف: 35"
-        },
-        {
           "t": "p",
           "x": "ومن الكتاب المقدس: «بِٱلْإِيمَانِ إِبْرَاهِيمُ لَمَّا دُعِيَ أَطَاعَ أَنْ يَخْرُجَ إِلَى ٱلْمَكَانِ ٱلَّذِي كَانَ عَتِيدًا أَنْ يَأْخُذَهُ مِيرَاثًا، فَخَرَجَ وَهُوَ لَا يَعْلَمُ إِلَى أَيْنَ يَأْتِي.» (عبرانيين 11:8)."
         },
@@ -115,38 +127,11 @@
         },
         {
           "t": "h2",
-          "x": "س 4: لماذا ختمت النبوة بمحمد ﷺ؟"
+          "x": "س 5: يقول الكاثوليكي: لماذا تؤمنون بأنبياء الكتاب وأنتم تنكرون كتابهم؟"
         },
         {
           "t": "p",
-          "x": "الجواب: لأنه خاتم النبيين فلا نبي بعده، وقد أرسله الله رحمة للعالمين، ورسالته عامة لجميع الناس، وقد كمل بها الدين وتمت النعمة، وقد بشر به عيسى وموسى بإذن الله، والكتاب يذكر النبي الذي يبعثه الله مثل موسى ويضع كلامه في فيه."
-        },
-        {
-          "t": "q",
-          "x": "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٍۢ مِّن رِّجَالِكُمْ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّۦنَ ۗ وَكَانَ ٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمًۭا",
-          "ref": "الأحزاب: 40"
-        },
-        {
-          "t": "q",
-          "x": "وَمَآ أَرْسَلْنَٰكَ إِلَّا رَحْمَةًۭ لِّلْعَٰلَمِينَ",
-          "ref": "الأنبياء: 107"
-        },
-        {
-          "t": "q",
-          "x": "وَإِذْ قَالَ عِيسَى ٱبْنُ مَرْيَمَ يَٰبَنِىٓ إِسْرَٰٓءِيلَ إِنِّى رَسُولُ ٱللَّهِ إِلَيْكُم مُّصَدِّقًۭا لِّمَا بَيْنَ يَدَىَّ مِنَ ٱلتَّوْرَىٰةِ وَمُبَشِّرًۢا بِرَسُولٍۢ يَأْتِى مِنۢ بَعْدِى ٱسْمُهُۥٓ أَحْمَدُ ۖ فَلَمَّا جَآءَهُم بِٱلْبَيِّنَٰتِ قَالُوا۟ هَٰذَا سِحْرٌۭ مُّبِينٌۭ",
-          "ref": "الصف: 6"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «أُقِيمُ لَهُمْ نَبِيًّا مِنْ وَسَطِ إِخْوَتِهِمْ مِثْلَكَ، وَأَجْعَلُ كَلَامِي فِي فَمِهِ، فَيُكَلِّمُهُمْ بِكُلِّ مَا أُوصِيهِ بِهِ.» (تثنية 18:18)."
-        },
-        {
-          "t": "h2",
-          "x": "س 5: كيف ينظر المسلم إلى أنبياء الكتاب؟"
-        },
-        {
-          "t": "p",
-          "x": "الجواب: يؤمن بهم جميعًا، منهم من ذكرهم القرآن كإبراهيم وموسى وداود وسليمان ويونس، ومنهم من لم يذكر، ولا يفرق بينهم ولا يسب أحدًا منهم، ويجلهم ويعظمهم، والقرآن يقص قصصهم للاعتبار، والكتاب يذكر أخبار الأنبياء الذين اصطفاهم الله."
+          "x": "الجواب: نرد بأن المسلم يؤمن بالأنبياء جميعًا وبأصل التوراة والإنجيل، وينكر فقط ما دخل النصوص من تحريف ونسخ، والقرآن جعل نفسه مصدقًا ومهيمنًا على الكتاب، والكتاب نفسه يذكر أنبياء الله الذين اصطفاهم، فالإيمان بالأشخاص لا يلغي نقد سلامة النقل."
         },
         {
           "t": "q",
@@ -155,34 +140,24 @@
         },
         {
           "t": "q",
-          "x": "قُولُوٓا۟ ءَامَنَّا بِٱللَّهِ وَمَآ أُنزِلَ إِلَيْنَا وَمَآ أُنزِلَ إِلَىٰٓ إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَمَآ أُوتِىَ مُوسَىٰ وَعِيسَىٰ وَمَآ أُوتِىَ ٱلنَّبِيُّونَ مِن رَّبِّهِمْ لَا نُفَرِّقُ بَيْنَ أَحَدٍۢ مِّنْهُمْ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
-          "ref": "البقرة: 136"
-        },
-        {
-          "t": "q",
-          "x": "۞ إِنَّآ أَوْحَيْنَآ إِلَيْكَ كَمَآ أَوْحَيْنَآ إِلَىٰ نُوحٍۢ وَٱلنَّبِيِّۦنَ مِنۢ بَعْدِهِۦ ۚ وَأَوْحَيْنَآ إِلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَٰرُونَ وَسُلَيْمَٰنَ ۚ وَءَاتَيْنَا دَاوُۥدَ زَبُورًۭا",
-          "ref": "النساء: 163"
-        },
-        {
-          "t": "p",
-          "x": "ومن الكتاب المقدس: «ٱللهُ، بَعْدَ مَا كَلَّمَ ٱلْآبَاءَ بِٱلْأَنْبِيَاءِ قَدِيمًا، بِأَنْوَاعٍ وَطُرُقٍ كَثِيرَةٍ،» (عبرانيين 1:1)."
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
         },
         {
           "t": "p",
           "x": "ومن الكتاب المقدس: «وَمَاذَا أَقُولُ أَيْضًا؟ لِأَنَّهُ يُعْوِزُنِي ٱلْوَقْتُ إِنْ أَخْبَرْتُ عَنْ جِدْعُونَ، وَبَارَاقَ، وَشَمْشُونَ، وَيَفْتَاحَ، وَدَاوُدَ، وَصَمُوئِيلَ، وَٱلْأَنْبِيَاءِ،» (عبرانيين 11:32)."
         },
         {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا هَذِهِ فَقَدْ كُتِبَتْ لِتُؤْمِنُوا أَنَّ يَسُوعَ هُوَ ٱلْمَسِيحُ ٱبْنُ ٱللهِ، وَلِكَيْ تَكُونَ لَكُمْ إِذَا آمَنْتُمْ حَيَاةٌ بِٱسْمِهِ.» (يوحنا 20:31)."
+        },
+        {
           "t": "h2",
-          "x": "س 6: ماذا يقول المسلم عن المسيح نبيًا لا إلهًا؟"
+          "x": "س 6: يقول الكاثوليكي: المسيح عندكم نبي فقط فهو إنقاص منه؟"
         },
         {
           "t": "p",
-          "x": "الجواب: يقول إنه عبد الله ورسوله وكلمته إلى بني إسرائيل، أرسله الله مصدقًا للتوراة ومبشرًا برسول يأتي من بعده اسمه أحمد، وأجرى على يديه المعجزات من إحياء الموتى وإبراء الأكمه، وأيده بروح القدس، ثم رفعه الله إليه، والكتاب يشهد أن الله أيده بالمعجزات."
-        },
-        {
-          "t": "q",
-          "x": "وَرَسُولًا إِلَىٰ بَنِىٓ إِسْرَٰٓءِيلَ أَنِّى قَدْ جِئْتُكُم بِـَٔايَةٍۢ مِّن رَّبِّكُمْ ۖ أَنِّىٓ أَخْلُقُ لَكُم مِّنَ ٱلطِّينِ كَهَيْـَٔةِ ٱلطَّيْرِ فَأَنفُخُ فِيهِ فَيَكُونُ طَيْرًۢا بِإِذْنِ ٱللَّهِ ۖ وَأُبْرِئُ ٱلْأَكْمَهَ وَٱلْأَبْرَصَ وَأُحْىِ ٱلْمَوْتَىٰ بِإِذْنِ ٱللَّهِ ۖ وَأُنَبِّئُكُم بِمَا تَأْكُلُونَ وَمَا تَدَّخِرُونَ فِى بُيُوتِكُمْ ۚ إِنَّ فِى ذَٰلِكَ لَءَايَةًۭ لَّكُمْ إِن كُنتُم مُّؤْمِنِينَ",
-          "ref": "ال عمران: 49"
+          "x": "الجواب: نرد بأن وصف المسيح نبيًا عبدًا لله ورسوله وكلمته في القرآن تعظيم له في مقامه الحقيقي، لا إنقاص بإخراجه من الألوهية الباطلة، والكتاب نفسه يصفه رجلًا مصدقًا من الله بالمعجزات، فالرتبة النبوية كمال لا نقص عند التحليل النصي."
         },
         {
           "t": "q",
@@ -191,8 +166,8 @@
         },
         {
           "t": "q",
-          "x": "وَإِذْ قَالَ عِيسَى ٱبْنُ مَرْيَمَ يَٰبَنِىٓ إِسْرَٰٓءِيلَ إِنِّى رَسُولُ ٱللَّهِ إِلَيْكُم مُّصَدِّقًۭا لِّمَا بَيْنَ يَدَىَّ مِنَ ٱلتَّوْرَىٰةِ وَمُبَشِّرًۢا بِرَسُولٍۢ يَأْتِى مِنۢ بَعْدِى ٱسْمُهُۥٓ أَحْمَدُ ۖ فَلَمَّا جَآءَهُم بِٱلْبَيِّنَٰتِ قَالُوا۟ هَٰذَا سِحْرٌۭ مُّبِينٌۭ",
-          "ref": "الصف: 6"
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
         },
         {
           "t": "p",
@@ -206,21 +181,11 @@
       "es": [
         {
           "t": "h2",
-          "x": "Pregunta 1: ¿Qué significan profeta y enviado en el Islam?"
+          "x": "Pregunta 1: Dice el católico: ¿Muhammad pretende profecía y no hay prueba de su misión?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Profeta es quien recibe revelación de Dios sin ser mandado a transmitir a un pueblo, y enviado es quien recibe revelación y la orden de comunicar un mensaje; todo enviado es profeta, no todo profeta es enviado; se cree en todos sin distinguir, el Corán dice que no separamos a ninguno de Sus enviados, y la Biblia que Dios habló a los profetas de muchas maneras."
-        },
-        {
-          "t": "q",
-          "x": "El ENVIADO cree en lo que se ha hecho descender sobre él procedente de su Sustentador, y [también] los creyentes: todos creen en Dios, en Sus ángeles, en Sus revelaciones y en Sus enviados, sin hacer distinción entre ninguno de Sus enviados; y dicen:\"Oímos y obedecemos. ¡Concédenos Tu perdón, Oh Sustentador nuestro, pues a Ti es el retorno!",
-          "ref": "Corán 2:285"
-        },
-        {
-          "t": "q",
-          "x": "CIERTAMENTE, te hemos inspirado [Oh Profeta] como inspiramos a Noé y a todos los profetas después de él --e inspiramos a Abraham, a Ismail, a Isaac, a Jacob y a sus descendientes, incluyendo a Jesús, Job, Jonás, Aarón y Salomón; y dimos a David un libro de sabiduría divina;",
-          "ref": "Corán 4:163"
+          "x": "Respuesta: Respondemos que el Corán afirma que es sello de los profetas, misericordia para los mundos y su religión es general, y su milagro el Corán con testimonio del Libro sobre el profeta venidero como Moisés; la Biblia misma menciona al profeta que Dios suscitará como Moisés y pondrá sus palabras en su boca, así que la prueba es textual e histórica y no mera pretensión."
         },
         {
           "t": "q",
@@ -228,20 +193,47 @@
           "ref": "Corán 33:40"
         },
         {
-          "t": "p",
-          "x": "De la Biblia: «DIOS, habiendo hablado muchas veces y en muchas maneras en otro tiempo á los padres por los profetas,» (Hebreos 1:1)."
+          "t": "q",
+          "x": "Y [así, Oh Profeta,] te hemos enviado sólo como [prueba de Nuestra] misericordia para todos los mundos.",
+          "ref": "Corán 21:107"
         },
         {
           "t": "p",
-          "x": "De la Biblia: «No tendrás dioses ajenos delante de mí.» (Éxodo 20:3)."
+          "x": "De la Biblia: «Profeta les suscitaré de en medio de sus hermanos, como tú; y pondré mis palabras en su boca, y él les hablará todo lo que yo le mandare.» (Deuteronomio 18:18)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Varones Israelitas, oid estas palabras: Jesús Nazareno, varón aprobado de Dios entre vosotros en maravillas y prodigios y señales, que Dios hizo por él en medio de vosotros, como también vosotros sabéis;» (Hechos 2:22)."
         },
         {
           "t": "h2",
-          "x": "Pregunta 2: ¿Cuántos profetas hay y conocemos todos sus nombres?"
+          "x": "Pregunta 2: Dice el católico: ¿la profecía terminó con Cristo y no hay enviado después?"
         },
         {
           "t": "p",
-          "x": "Respuesta: El Corán menciona por nombre a veinticinco profetas, y los hadices dicen que son muchos y su número solo Dios lo sabe: de ellos Dios nos narró y de otros no; el musulmán debe creer en todos sin fijar un número sin prueba firme, y la Biblia menciona a muchos profetas de Dios escogidos."
+          "x": "Respuesta: Respondemos que el cierre de la profecía en el Islam es con Muhammad y no con Jesús, y Jesús anunció un profeta venidero de nombre Ahmad según el Corán; la Biblia misma declara que Dios levantará un profeta como Moisés, así que el cierre es con él y no antes de él."
+        },
+        {
+          "t": "q",
+          "x": "[Y sabed, Oh creyentes, que] Muhámmad no es el padre de ninguno de vuestros hombres, sino el Enviado de Dios y el Sello de todos los Profetas. Y Dios tiene en verdad pleno conocimiento de todo.",
+          "ref": "Corán 33:40"
+        },
+        {
+          "t": "q",
+          "x": "Y [esto ocurrió, también,] cuando Jesús, hijo de María, dijo: “¡Oh hijos de Israel! ¡Ciertamente, yo soy el enviado de Dios a vosotros, como confirmación de la verdad de lo que aún queda de la Tora, y para daros la buena nueva de un enviado que vendrá después de mí, cuyo nombre será Ahmad.” Pero cuando [aquel cuya venida Jesús había profetizado] vino a ellos con las pruebas claras de la verdad, dijeron: “¡Este [supuesto mensaje suyo no] es [sino] elocuencia fascinante!”",
+          "ref": "Corán 61:6"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Profeta les suscitaré de en medio de sus hermanos, como tú; y pondré mis palabras en su boca, y él les hablará todo lo que yo le mandare.» (Deuteronomio 18:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el católico: ¿cuántos son vuestros profetas, es prueba de vuestra invención?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán mencionó por nombre a veinticinco profetas y dijo que de ellos Dios narró y de otros no narró, y no fijó un número concluyente; la Biblia misma menciona a muchos profetas que Dios escogió, así que el número no está determinado entre nosotros sin prueba concluyente en ninguna parte."
         },
         {
           "t": "q",
@@ -255,19 +247,19 @@
         },
         {
           "t": "p",
-          "x": "De la Biblia: «ES pues la fe la sustancia de las cosas que se esperan, la demostración de las cosas que no se ven.» (Hebreos 11:1)."
-        },
-        {
-          "t": "p",
           "x": "De la Biblia: «¿Y qué más digo? porque el tiempo me faltará contando de Gedeón, de Barac, de Samsón, de Jephté, de David, de Samuel, y de los profetas:» (Hebreos 11:32)."
         },
         {
+          "t": "p",
+          "x": "De la Biblia: «DIOS, habiendo hablado muchas veces y en muchas maneras en otro tiempo á los padres por los profetas,» (Hebreos 1:1)."
+        },
+        {
           "t": "h2",
-          "x": "Pregunta 3: ¿Quiénes son los enviados de firmeza?"
+          "x": "Pregunta 4: Dice el católico: ¿quiénes son los de firmeza entre vosotros, su número es invención?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Son Noé, Abraham, Moisés, Jesús y Muhammad, mencionados en la sura de la Consulta; Dios tomó de ellos el pacto de la profecía, son dueños de las leyes mayores y de gran paciencia: Noé ante su pueblo, Abraham en el monoteísmo, Moisés ante Faraón, Jesús en la certeza y Muhammad su sello; la Biblia menciona la fe de Noé, Abraham y Moisés."
+          "x": "Respuesta: Respondemos que el Corán mencionó a Noé, Abraham, Moisés, Jesús y Muhammad en las suras de la Consulta y de los Coligados y tomó de ellos el pacto de la profecía, y la Biblia menciona la fe de Noé, Abraham y Moisés, así que los cinco están mencionados por texto de revelación y no inventados."
         },
         {
           "t": "q",
@@ -280,11 +272,6 @@
           "ref": "Corán 33:7"
         },
         {
-          "t": "q",
-          "x": "¡SÉ, PUES, paciente en la adversidad, [Oh creyente,] como lo fueron todos los enviados, dotados de un corazón firme. Y no pidas que se adelante la destrucción de esos [que aún rechazan la verdad]: el Día en que vean [cumplido] lo que se les prometió, [les parecerá] como si no hubieran permanecido [en la tierra] más que una hora de un día [terrenal]![Este es Nuestro] comunicado. ¿Quién será, entonces, destruido [realmente] sino la gente malvada?",
-          "ref": "Corán 46:35"
-        },
-        {
           "t": "p",
           "x": "De la Biblia: «Por la fe Abraham, siendo llamado, obedeció para salir al lugar que había de recibir por heredad; y salió sin saber dónde iba.» (Hebreos 11:8)."
         },
@@ -294,38 +281,11 @@
         },
         {
           "t": "h2",
-          "x": "Pregunta 4: ¿Por qué se cerró la profecía con Muhammad?"
+          "x": "Pregunta 5: Dice el católico: ¿por qué creéis en los profetas del Libro y negáis su libro?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Porque es el sello de los profetas y no hay profeta después de él; Dios lo envió como misericordia para los mundos, su mensaje es general para toda la gente, con él se completó la religión y la gracia, y Jesús y Moisés anunciaron su venida; la Biblia menciona al profeta que Dios suscitaría como Moisés y pondría Sus palabras en su boca."
-        },
-        {
-          "t": "q",
-          "x": "[Y sabed, Oh creyentes, que] Muhámmad no es el padre de ninguno de vuestros hombres, sino el Enviado de Dios y el Sello de todos los Profetas. Y Dios tiene en verdad pleno conocimiento de todo.",
-          "ref": "Corán 33:40"
-        },
-        {
-          "t": "q",
-          "x": "Y [así, Oh Profeta,] te hemos enviado sólo como [prueba de Nuestra] misericordia para todos los mundos.",
-          "ref": "Corán 21:107"
-        },
-        {
-          "t": "q",
-          "x": "Y [esto ocurrió, también,] cuando Jesús, hijo de María, dijo: “¡Oh hijos de Israel! ¡Ciertamente, yo soy el enviado de Dios a vosotros, como confirmación de la verdad de lo que aún queda de la Tora, y para daros la buena nueva de un enviado que vendrá después de mí, cuyo nombre será Ahmad.” Pero cuando [aquel cuya venida Jesús había profetizado] vino a ellos con las pruebas claras de la verdad, dijeron: “¡Este [supuesto mensaje suyo no] es [sino] elocuencia fascinante!”",
-          "ref": "Corán 61:6"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «Profeta les suscitaré de en medio de sus hermanos, como tú; y pondré mis palabras en su boca, y él les hablará todo lo que yo le mandare.» (Deuteronomio 18:18)."
-        },
-        {
-          "t": "h2",
-          "x": "Pregunta 5: ¿Cómo ve el musulmán a los profetas de la Biblia?"
-        },
-        {
-          "t": "p",
-          "x": "Respuesta: Cree en todos ellos: entre ellos están los que menciona el Corán como Abraham, Moisés, David, Salomón y Jonás, y otros que no menciona; no distingue entre ellos ni insulta a ninguno, los honra y sigue su ejemplo; el Corán narra sus historias para reflexionar, y la Biblia relata las vidas de los profetas que Dios escogió."
+          "x": "Respuesta: Respondemos que el musulmán cree en todos los profetas y en el origen de la Torá y el Evangelio, y solo niega lo que entró en los textos de alteración y copia; el Corán se hizo confirmador y dominante sobre el Libro, y la Biblia misma menciona a los profetas de Dios que escogió, así que creer en las personas no anula criticar la integridad de la transmisión."
         },
         {
           "t": "q",
@@ -334,34 +294,24 @@
         },
         {
           "t": "q",
-          "x": "Decid: \"Creemos en Dios y en lo que se ha hecho descender sobre nosotros y en lo que descendió sobre Abraham, Ismail, Isaac, Jacob y sus descendientes, y lo que fue entregado a Moisés y a Jesús, y en lo que fue entregado a todos los [demás] profetas por su Sustentador: no hacemos distinciones entre ninguno de ellos. Y es a Él a quien nos sometemos.\"",
-          "ref": "Corán 2:136"
-        },
-        {
-          "t": "q",
-          "x": "CIERTAMENTE, te hemos inspirado [Oh Profeta] como inspiramos a Noé y a todos los profetas después de él --e inspiramos a Abraham, a Ismail, a Isaac, a Jacob y a sus descendientes, incluyendo a Jesús, Job, Jonás, Aarón y Salomón; y dimos a David un libro de sabiduría divina;",
-          "ref": "Corán 4:163"
-        },
-        {
-          "t": "p",
-          "x": "De la Biblia: «DIOS, habiendo hablado muchas veces y en muchas maneras en otro tiempo á los padres por los profetas,» (Hebreos 1:1)."
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
         },
         {
           "t": "p",
           "x": "De la Biblia: «¿Y qué más digo? porque el tiempo me faltará contando de Gedeón, de Barac, de Samsón, de Jephté, de David, de Samuel, y de los profetas:» (Hebreos 11:32)."
         },
         {
+          "t": "p",
+          "x": "De la Biblia: «Estas empero son escritas, para que creáis que Jesús es el Cristo, el Hijo de Dios; y para que creyendo, tengáis vida en su nombre.» (Juan 20:31)."
+        },
+        {
           "t": "h2",
-          "x": "Pregunta 6: ¿Qué dice el musulmán de Cristo como profeta y no como Dios?"
+          "x": "Pregunta 6: Dice el católico: ¿Cristo para vosotros es solo profeta, es disminución suya?"
         },
         {
           "t": "p",
-          "x": "Respuesta: Dice que es siervo de Dios, Su enviado y Su palabra a los hijos de Israel; Dios lo envió confirmando la Torá y anunciando un enviado posterior llamado Ahmad, obró por sus manos milagros como resucitar muertos y curar al ciego, lo apoyó con el Espíritu Santo y luego lo elevó a Sí; la Biblia atestigua que Dios lo apoyó con milagros."
-        },
-        {
-          "t": "q",
-          "x": "y [le hará] un enviado a los hijos de Israel.\"\"OS TRAIGO un mensaje de vuestro Sustentador. Os modelaré con barro la forma de [vuestro] destino y luego soplaré en ella, para que se convierta así en [vuestro] destino con la venia de Dios; y sanaré al ciego y al leproso, y resucitaré a los muertos con la venia de Dios: y os informaré de lo que podéis comer y de lo que debéis almacenar en vuestras casas. En todo esto hay, ciertamente, un mensaje para vosotros, si sois [realmente] creyentes.",
-          "ref": "Corán 3:49"
+          "x": "Respuesta: Respondemos que describir a Cristo profeta, siervo y enviado de Dios y su palabra en el Corán es honrarlo en su rango verdadero, no disminuirlo sacándolo de la falsa divinidad; la Biblia misma lo describe varón aprobado por Dios con milagros, así que el rango profético es perfección y no defecto en el análisis textual."
         },
         {
           "t": "q",
@@ -370,8 +320,8 @@
         },
         {
           "t": "q",
-          "x": "Y [esto ocurrió, también,] cuando Jesús, hijo de María, dijo: “¡Oh hijos de Israel! ¡Ciertamente, yo soy el enviado de Dios a vosotros, como confirmación de la verdad de lo que aún queda de la Tora, y para daros la buena nueva de un enviado que vendrá después de mí, cuyo nombre será Ahmad.” Pero cuando [aquel cuya venida Jesús había profetizado] vino a ellos con las pruebas claras de la verdad, dijeron: “¡Este [supuesto mensaje suyo no] es [sino] elocuencia fascinante!”",
-          "ref": "Corán 61:6"
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
         },
         {
           "t": "p",
@@ -387,13 +337,13 @@
       "ar": [
         {
           "t": "p",
-          "x": "يبين الدرس أن النبي مبلغ عن الله والرسول أعلى منزلة، وأن الأنبياء كثيرون ذكر القرآن خمسة وعشرين منهم، وأولو العزم خمسة، وخاتمهم محمد ﷺ برسالة عامة. والمسلم يؤمن بجميع أنبياء الكتاب ويكرمهم، ويرى المسيح نبيًا وعبدًا لله لا إلهًا."
+          "x": "الردود تثبت ختم النبوة بمحمد ﷺ بنص القرآن وشهادة الكتاب بنبي مثل موسى، وذكر خمسة وعشرين نبيًا وخمسة أولي عزم، والإيمان بجميع أنبياء الكتاب مع نقد سلامة النقل، وتعظيم المسيح نبيًا عبدًا لله لا إلهًا."
         }
       ],
       "es": [
         {
           "t": "p",
-          "x": "La lección muestra que el profeta transmite de Dios y el enviado tiene mayor rango, que los profetas son muchos, el Corán nombra a veinticinco, los de firmeza son cinco y su sello es Muhammad con un mensaje general. El musulmán cree en todos los profetas de la Biblia y los honra, y ve a Cristo profeta y siervo de Dios, no Dios."
+          "x": "Las respuestas prueban el cierre de la profecía con Muhammad por texto del Corán y testimonio de la Biblia sobre un profeta como Moisés, la mención de veinticinco profetas y cinco de firmeza, creer en todos los profetas de la Biblia criticando la integridad de la transmisión, y honrar a Cristo profeta siervo de Dios y no Dios."
         }
       ]
     }
