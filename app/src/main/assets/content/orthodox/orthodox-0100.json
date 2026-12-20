@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "orthodox-0100",
+  "windowId": "orthodox",
+  "number": 100,
+  "status": "published",
+  "titles": {
+    "ar": "القسطنطينية والمشرق في التاريخ",
+    "es": "Constantino y Oriente en la historia"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يقول الأرثوذكسي إن قسطنطينية مسيحية وفتحها ظلم إسلامي، ونرد بأن المسيحية صارت دين دولة بقرار إمبراطوري، ومجامعها قررت الثالوث بالقوة، والمسلمون حفظوا الكنائس الشرقية بالعهد."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el ortodoxo dice que Constantinopla cristiana y su conquista es injusticia islámica, y respondemos que el cristianismo se hizo religión de Estado por decisión imperial, sus concilios decidieron la Trinidad por fuerza, y los musulmanes guardaron las iglesias orientales por pacto."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الأرثوذكسي: قسطنطين جعل المسيحية دين الدولة فهو نعمة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن تحول المسيحية إلى دين دولة بمرسوم ميلانو سنة 313م قرار إمبراطوري سياسي، والقرآن يقرر أن المسيح لم يقل إلا التوحيد، والكتاب ينهى عن تقديم تعاليم الناس، فالنعمة المزعومة بدأت تسييس الدين وفرض عقيدة الثالوث لاحقًا."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «سَمِعْتُمْ أَنِّي قُلْتُ لَكُمْ: أَنَا أَذْهَبُ ثُمَّ آتِي إِلَيْكُمْ. لَوْ كُنْتُمْ تُحِبُّونَنِي لَكُنْتُمْ تَفْرَحُونَ لِأَنِّي قُلْتُ أَمْضِي إِلَى ٱلْآبِ، لِأَنَّ أَبِي أَعْظَمُ مِنِّي.» (يوحنا 14:28)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّكُمْ تَرَكْتُمْ وَصِيَّةَ ٱللهِ وَتَتَمَسَّكُونَ بِتَقْلِيدِ ٱلنَّاسِ: غَسْلَ ٱلْأَبَارِيقِ وَٱلْكُؤُوسِ، وَأُمُورًا أُخَرَ كَثِيرَةً مِثْلَ هَذِهِ تَفْعَلُونَ».» (مرقس 7:8)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الأرثوذكسي: مجمع نيقية أكد الثالوث فهو حق كنسي شرقي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن نيقية سنة 325م قررت مساواة الابن بالآب بقرار بشري بعد المسيح بثلاثة قرون، ولم ينص المسيح عليها، والقرآن يقرر أن الله أحد لم يلد ولم يولد، والكتاب يعلن وحدانية الرب، فقرار المجمع لا يلزم وحي الله."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "q",
+          "x": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "ref": "الإخلاص: 3"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «سَمِعْتُمْ أَنِّي قُلْتُ لَكُمْ: أَنَا أَذْهَبُ ثُمَّ آتِي إِلَيْكُمْ. لَوْ كُنْتُمْ تُحِبُّونَنِي لَكُنْتُمْ تَفْرَحُونَ لِأَنِّي قُلْتُ أَمْضِي إِلَى ٱلْآبِ، لِأَنَّ أَبِي أَعْظَمُ مِنِّي.» (يوحنا 14:28)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الأرثوذكسي: فتح القسطنطينية 1453م ظلم للمسيحيين الأرثوذكس؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن محمد الفاتح أمن أهل المدينة على دمائهم وأموالهم وكنائسهم وحفظ البطريركية اليونانية الأرثوذكسية، والقرآن يأمر بالعدل والإحسان عند التمكين وحفظ دور العبادة، والكتاب يدعو إلى العدل والسلام، فالفتح لم يهدم كنائس ولم يبِد مدينة."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ أُخْرِجُوا۟ مِن دِيَٰرِهِم بِغَيْرِ حَقٍّ إِلَّآ أَن يَقُولُوا۟ رَبُّنَا ٱللَّهُ ۗ وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍۢ لَّهُدِّمَتْ صَوَٰمِعُ وَبِيَعٌۭ وَصَلَوَٰتٌۭ وَمَسَٰجِدُ يُذْكَرُ فِيهَا ٱسْمُ ٱللَّهِ كَثِيرًۭا ۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓ ۗ إِنَّ ٱللَّهَ لَقَوِىٌّ عَزِيزٌ",
+          "ref": "الحج: 40"
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الأرثوذكسي: الكنائس الشرقية اضطهدت تحت العثمانيين الأتراك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن بقاء بطاركة وأديرة الكنيسة الشرقية قرونًا تحت حكم عثماني دليل حفظ العهد لا الاضطهاد المطلق، وقد وقعت تجاوزات من ولاة فلا تلغي أصل الذمة المحفوظ، والقرآن أمر بلا إكراه وبصيانة دور العبادة، والكتاب ألزم بالعدل، فالميزان العهد العام لا حوادث الأفراد."
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ أُخْرِجُوا۟ مِن دِيَٰرِهِم بِغَيْرِ حَقٍّ إِلَّآ أَن يَقُولُوا۟ رَبُّنَا ٱللَّهُ ۗ وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍۢ لَّهُدِّمَتْ صَوَٰمِعُ وَبِيَعٌۭ وَصَلَوَٰتٌۭ وَمَسَٰجِدُ يُذْكَرُ فِيهَا ٱسْمُ ٱللَّهِ كَثِيرًۭا ۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓ ۗ إِنَّ ٱللَّهَ لَقَوِىٌّ عَزِيزٌ",
+          "ref": "الحج: 40"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الأرثوذكسي: لماذا سقطت القسطنطينية المسيحية أصلًا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن تداول المدن والإمبراطوريات سنة الله في خلقه، يؤتي الملك من يشاء بقدرته وينزعه ممن يشاء بعدله كما قرر القرآن، والكتاب شهد بأن العالي يخفضه الله والوضيع يرفعه، فلا يستدل ببقاء سلطان على حق ولا بسقوطه على باطل."
+        },
+        {
+          "t": "q",
+          "x": "قُلِ ٱللَّهُمَّ مَٰلِكَ ٱلْمُلْكِ تُؤْتِى ٱلْمُلْكَ مَن تَشَآءُ وَتَنزِعُ ٱلْمُلْكَ مِمَّن تَشَآءُ وَتُعِزُّ مَن تَشَآءُ وَتُذِلُّ مَن تَشَآءُ ۖ بِيَدِكَ ٱلْخَيْرُ ۖ إِنَّكَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌۭ",
+          "ref": "ال عمران: 26"
+        },
+        {
+          "t": "q",
+          "x": "وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًۭا",
+          "ref": "النصر: 2"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَسَأَلَ خَصِيَّيْ فِرْعَوْنَ ٱللَّذَيْنِ مَعَهُ فِي حَبْسِ بَيْتِ سَيِّدِهِ قَائِلًا: «لِمَاذَا وَجْهَاكُمَا مُكْمَدَّانِ ٱلْيَوْمَ؟»» (تكوين 40:7)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِتَخْضَعْ كُلُّ نَفْسٍ لِلسَّلَاطِينِ ٱلْفَائِقَةِ، لِأَنَّهُ لَيْسَ سُلْطَانٌ إِلَّا مِنَ ٱللهِ، وَٱلسَّلَاطِينُ ٱلْكَائِنَةُ هِيَ مُرَتَّبَةٌ مِنَ ٱللهِ،» (رومية 13:1)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الأرثوذكسي: ما درس المشرق للمناظرة اليوم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن درسه أن العقائد تتغير حين تختلط بالسياسة والإمبراطورية، وأن العيش المشترك يقوم على العهد والعدل لا على الهيمنة، والقرآن يأمر بالعدل والإحسان وعدم الاعتداء، والكتاب يقول إن صانعي السلام أبناء الله، فالحوار بالحق لا بالسلاح."
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّ ٱللَّهَ يَأْمُرُ بِٱلْعَدْلِ وَٱلْإِحْسَٰنِ وَإِيتَآئِ ذِى ٱلْقُرْبَىٰ وَيَنْهَىٰ عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ وَٱلْبَغْىِ ۚ يَعِظُكُمْ لَعَلَّكُمْ تَذَكَّرُونَ",
+          "ref": "النحل: 90"
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ أُخْرِجُوا۟ مِن دِيَٰرِهِم بِغَيْرِ حَقٍّ إِلَّآ أَن يَقُولُوا۟ رَبُّنَا ٱللَّهُ ۗ وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍۢ لَّهُدِّمَتْ صَوَٰمِعُ وَبِيَعٌۭ وَصَلَوَٰتٌۭ وَمَسَٰجِدُ يُذْكَرُ فِيهَا ٱسْمُ ٱللَّهِ كَثِيرًۭا ۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓ ۗ إِنَّ ٱللَّهَ لَقَوِىٌّ عَزِيزٌ",
+          "ref": "الحج: 40"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el ortodoxo: ¿Constantino hizo del cristianismo religión del Estado y es bendición?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que pasar el cristianismo a religión de Estado con el Edicto de Milán en 313 es decisión política imperial, y el Corán afirma que Cristo no dijo sino el monoteísmo; la Biblia prohíbe anteponer enseñanzas humanas, así que la supuesta bendición empezó politizando la religión e imponiendo luego la fe en la Trinidad."
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Habéis oído cómo yo os he dicho: Voy, y vengo á vosotros. Si me amaseis, ciertamente os gozaríais, porque he dicho que voy al Padre: porque el Padre mayor es que yo.» (Juan 14:28)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque dejando el mandamiento de Dios, tenéis la tradición de los hombres; las lavaduras de los jarros y de los vasos de beber: y hacéis otras muchas cosas semejantes.» (Marcos 7:8)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el ortodoxo: ¿Nicea confirmó la Trinidad y es verdad eclesiástica oriental?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que Nicea en 325 decidió la igualdad del Hijo con el Padre por decisión humana tres siglos después de Cristo, y Cristo no la declaró; el Corán afirma que Dios es uno que no engendra ni es engendrado, y la Biblia proclama la unicidad del Señor, así que la decisión conciliar no obliga la revelación de Dios."
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "q",
+          "x": "“No engendra, ni ha sido engendrado;",
+          "ref": "Corán 112:3"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Habéis oído cómo yo os he dicho: Voy, y vengo á vosotros. Si me amaseis, ciertamente os gozaríais, porque he dicho que voy al Padre: porque el Padre mayor es que yo.» (Juan 14:28)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el ortodoxo: ¿la conquista de Constantinopla en 1453 es injusticia a los cristianos ortodoxos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que Mehmed el Conquistador aseguró a la gente de la ciudad en vidas, bienes e iglesias y guardó el patriarcado griego ortodoxo, y el Corán manda justicia y benevolencia al tener poder y guardar lugares de culto; la Biblia llama a justicia y paz, así que la conquista no demolió iglesias ni exterminó una ciudad."
+        },
+        {
+          "t": "q",
+          "x": "aquellos que han sido expulsados de sus hogares, contra todo derecho, sólo por haber dicho: \"¡Nuestro Sustentador es Dios!\"Pues, si Dios no hubiera permitido que la gente se defendiera a sí misma unos contra otros, [todos] los monasterios, iglesias, sinagogas y mezquitas --en [todos] los cuales se menciona el nombre de Dios en abundancia-- habrían sido [ya] destruidos.Y Dios, sin duda, ha de auxiliar a quien auxilia a Su causa: pues, ciertamente, Dios es en verdad fuerte, todopoderoso,",
+          "ref": "Corán 22:40"
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el ortodoxo: ¿las iglesias orientales fueron perseguidas bajo los otomanos turcos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que permanecer patriarcas y monasterios orientales siglos bajo dominio otomano prueba guardar el pacto y no persecución absoluta, y hubo excesos de gobernantes que no anulan el origen de la protección; el Corán mandó sin coacción y guardar lugares de culto, y la Biblia obligó a justicia, así que la balanza es el pacto general y no incidentes individuales."
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "q",
+          "x": "aquellos que han sido expulsados de sus hogares, contra todo derecho, sólo por haber dicho: \"¡Nuestro Sustentador es Dios!\"Pues, si Dios no hubiera permitido que la gente se defendiera a sí misma unos contra otros, [todos] los monasterios, iglesias, sinagogas y mezquitas --en [todos] los cuales se menciona el nombre de Dios en abundancia-- habrían sido [ya] destruidos.Y Dios, sin duda, ha de auxiliar a quien auxilia a Su causa: pues, ciertamente, Dios es en verdad fuerte, todopoderoso,",
+          "ref": "Corán 22:40"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el ortodoxo: ¿por qué cayó en origen la Constantinopla cristiana?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la alternancia de ciudades e imperios es ley de Dios en su creación, da el reino a quien quiere con su poder y lo quita de quien quiere con su justicia como afirmó el Corán, y la Biblia atestiguó que al altivo lo abate Dios y al humilde lo eleva, así que no se deduce verdad de permanecer un poder ni falsedad de caer."
+        },
+        {
+          "t": "q",
+          "x": "DI: \"¡Oh Dios, Señor de todo el dominio! Tú das el dominio a quien Tú quieres y se lo quitas a quien Tú quieres; Tú exaltas a quien Tú quieres y humillas a quien Tú quieres. En Tu mano está todo el bien. Ciertamente, Tú tienes el poder para disponer cualquier cosa.",
+          "ref": "Corán 3:26"
+        },
+        {
+          "t": "q",
+          "x": "y ves que la gente entra en masa en la religión de Dios,",
+          "ref": "Corán 110:2"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y él preguntó á aquellos eunucos de Faraón, que estaban con él en la prisión de la casa de su señor, diciendo: ¿Por qué parecen hoy mal vuestros semblantes?» (Génesis 40:7)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «TODA alma se someta á las potestades superiores; porque no hay potestad sino de Dios; y las que son, de Dios son ordenadas.» (Romanos 13:1)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el ortodoxo: ¿qué lección da Oriente para el debate hoy?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que su moraleja oriental es que la fe se corrompe al casarse con el trono, y que convivir exige pacto justo y no conquista creyente; el Corán prohibió agredir y mandó benevolencia, y la Biblia llamó hijos de Dios a los pacificadores, así que debatir hoy es con evidencia serena y no con espada desenfundada."
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, Dios ordena la justicia, hacer el bien, y la generosidad para con el prójimo; y prohibe la indecencia y todo lo que va en contra de la razón, así como la envidia; [y] os exhorta [con insistencia] para que tengáis [todo esto] presente.",
+          "ref": "Corán 16:90"
+        },
+        {
+          "t": "q",
+          "x": "aquellos que han sido expulsados de sus hogares, contra todo derecho, sólo por haber dicho: \"¡Nuestro Sustentador es Dios!\"Pues, si Dios no hubiera permitido que la gente se defendiera a sí misma unos contra otros, [todos] los monasterios, iglesias, sinagogas y mezquitas --en [todos] los cuales se menciona el nombre de Dios en abundancia-- habrían sido [ya] destruidos.Y Dios, sin duda, ha de auxiliar a quien auxilia a Su causa: pues, ciertamente, Dios es en verdad fuerte, todopoderoso,",
+          "ref": "Corán 22:40"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن المسيحية صارت دين دولة بقرار إمبراطوري، وأن مجمعي نيقية والقسطنطينية قررا الثالوث بالقوة البشرية، وأن فتح القسطنطينية حفظ الكنائس والبطريركية الأرثوذكسية بالعهد، وأن سقوط الدول بتداول الله للملك لا يثبت بطلان دين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que el cristianismo se hizo religión de Estado por decisión imperial, que los concilios de Nicea y Constantinopla decidieron la Trinidad por fuerza humana, que la conquista de Constantinopla guardó iglesias y patriarcado ortodoxo por pacto, y que la caída de Estados por alternancia de Dios del reino no prueba falsedad de religión."
+        }
+      ]
+    }
+  }
+}

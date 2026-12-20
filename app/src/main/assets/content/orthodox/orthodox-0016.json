@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "orthodox-0016",
+  "windowId": "orthodox",
+  "number": 16,
+  "status": "published",
+  "titles": {
+    "ar": "التوبة والاعتراف للكاهن",
+    "es": "La penitencia y la confesión al sacerdote"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يقول الأرثوذكسي إن التوبة لا تتم إلا بالاعتراف للكاهن، وإن الكاهن يغفر ويربط ويحل، ونرد بأن التوبة مباشرة لله الغفور وأن الكاهن لا يملك مغفرة ولا منعًا لرحمة الله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el ortodoxo dice que la penitencia no se completa sino confesando al sacerdote y que el sacerdote perdona, ata y desata, y respondemos que la penitencia es directa para Dios perdonador y que el sacerdote no posee perdón ni puede impedir la misericordia de Dios."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الأرثوذكسي: ما ربطتموه على الأرض فهو مربوط في السماء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن نص الربط قيل للكنيسة في سياق التأديب الجماعي لا لمنح كاهن سلطة التحكم في مغفرة الله، والقرآن يقرر أن الله يقبل التوبة من عباده ويعفو عن السيئات، والكتاب يقول إن الله وحده غفور رحيم يقبل التائب بلا وسيط."
+        },
+        {
+          "t": "q",
+          "x": "وَهُوَ ٱلَّذِى يَقْبَلُ ٱلتَّوْبَةَ عَنْ عِبَادِهِۦ وَيَعْفُوا۟ عَنِ ٱلسَّيِّـَٔاتِ وَيَعْلَمُ مَا تَفْعَلُونَ",
+          "ref": "الشورى: 25"
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَقُولُ لَكُمْ أَيْضًا: إِنِ ٱتَّفَقَ ٱثْنَانِ مِنْكُمْ عَلَى ٱلْأَرْضِ فِي أَيِّ شَيْءٍ يَطْلُبَانِهِ فَإِنَّهُ يَكُونُ لَهُمَا مِنْ قِبَلِ أَبِي ٱلَّذِي فِي ٱلسَّمَاوَاتِ،» (متى 18:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الأرثوذكسي: من غفرتم خطاياه على الأرض غفرت في السماء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسيح لم يجعل بشرًا مالكًا للمغفرة، والقرآن يقرر أن الله يغفر الذنوب جميعًا لمن تاب، والكتاب يقول إن من اعترف بخطاياه لله فهو أمين عادل ليغفر لنا، فالمغفرة مباشرة من الله للتائب ولا تمر بموافقة كاهن."
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "q",
+          "x": "وَمَن يَعْمَلْ سُوٓءًا أَوْ يَظْلِمْ نَفْسَهُۥ ثُمَّ يَسْتَغْفِرِ ٱللَّهَ يَجِدِ ٱللَّهَ غَفُورًۭا رَّحِيمًۭا",
+          "ref": "النساء: 110"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَفِي ٱلْغَدِ نَظَرَ يُوحَنَّا يَسُوعَ مُقْبِلًا إِلَيْهِ، فَقَالَ: «هُوَذَا حَمَلُ ٱللهِ ٱلَّذِي يَرْفَعُ خَطِيَّةَ ٱلْعَالَمِ!» (يوحنا 1:29)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الأرثوذكسي: الاعتراف للكاهن يطهر الضمير ويمنع التكرار؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن التوبة الصادقة هي التي تطهر الضمير وتمنع التكرار، والقرآن يأمر بالتوبة النصوح والاستغفار والعمل الصالح، والكتاب يقول إن من يترك خطيئته ويرجع لله يرحم، فالاعتراف لله وحده هو المنهج لا الاعتراف للكاهن."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ تُوبُوٓا۟ إِلَى ٱللَّهِ تَوْبَةًۭ نَّصُوحًا عَسَىٰ رَبُّكُمْ أَن يُكَفِّرَ عَنكُمْ سَيِّـَٔاتِكُمْ وَيُدْخِلَكُمْ جَنَّٰتٍۢ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ يَوْمَ لَا يُخْزِى ٱللَّهُ ٱلنَّبِىَّ وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ ۖ نُورُهُمْ يَسْعَىٰ بَيْنَ أَيْدِيهِمْ وَبِأَيْمَٰنِهِمْ يَقُولُونَ رَبَّنَآ أَتْمِمْ لَنَا نُورَنَا وَٱغْفِرْ لَنَآ ۖ إِنَّكَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌۭ",
+          "ref": "التحريم: 8"
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مَنْ يَكْتُمُ خَطَايَاهُ لَا يَنْجَحُ، وَمَنْ يُقِرُّ بِهَا وَيَتْرُكُهَا يُرْحَمُ.» (الأمثال 28:13)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الأرثوذكسي: كفارة الاعتراف تعوض الذنب وتسدد دين الخطية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يقرر أن الحسنات يذهبن السيئات وأن التوبة تمحو ما قبلها، والكتاب يقول إن الله محى الصك الذي علينا بدم المسيح لمن تاب وآمن، فلا أعمال كفارية يقدرها كاهن ولا صكوك غفران."
+        },
+        {
+          "t": "q",
+          "x": "وَأَقِمِ ٱلصَّلَوٰةَ طَرَفَىِ ٱلنَّهَارِ وَزُلَفًۭا مِّنَ ٱلَّيْلِ ۚ إِنَّ ٱلْحَسَنَٰتِ يُذْهِبْنَ ٱلسَّيِّـَٔاتِ ۚ ذَٰلِكَ ذِكْرَىٰ لِلذَّٰكِرِينَ",
+          "ref": "هود: 114"
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذْ مَحَا ٱلصَّكَّ ٱلَّذِي عَلَيْنَا فِي ٱلْفَرَائِضِ، ٱلَّذِي كَانَ ضِدًّا لَنَا، وَقَدْ رَفَعَهُ مِنَ ٱلْوَسَطِ مُسَمِّرًا إِيَّاهُ بِٱلصَّلِيبِ،» (كولوسي 2:14)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مُتَبَرِّرِينَ مَجَّانًا بِنِعْمَتِهِ بِٱلْفِدَاءِ ٱلَّذِي بِيَسُوعَ ٱلْمَسِيحِ،» (رومية 3:24)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الأرثوذكسي: سرية الاعتراف تحفظ الستر وتمنع الفضيحة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الستر في الإسلام أن لا يفضح المسلم أخاه، لكنه لا يقوم على اعتراف سري لكاهن يملك المغفرة، والقرآن يأمر بالاستغفار لله وستر المؤمنين، والكتاب يقول إن من ستر خطية يطلب الرحمة ومن أقر بها وتركها يرحم، فالستر بالتوبة لله."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱجْتَنِبُوا۟ كَثِيرًۭا مِّنَ ٱلظَّنِّ إِنَّ بَعْضَ ٱلظَّنِّ إِثْمٌۭ ۖ وَلَا تَجَسَّسُوا۟ وَلَا يَغْتَب بَّعْضُكُم بَعْضًا ۚ أَيُحِبُّ أَحَدُكُمْ أَن يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًۭا فَكَرِهْتُمُوهُ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ تَوَّابٌۭ رَّحِيمٌۭ",
+          "ref": "الحجرات: 12"
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مَنْ يَكْتُمُ خَطَايَاهُ لَا يَنْجَحُ، وَمَنْ يُقِرُّ بِهَا وَيَتْرُكُهَا يُرْحَمُ.» (الأمثال 28:13)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكُمْ ضَمِيرٌ صَالِحٌ، لِكَيْ يَكُونَ ٱلَّذِينَ يَشْتِمُونَ سِيرَتَكُمُ ٱلصَّالِحَةَ فِي ٱلْمَسِيحِ، يُخْزَوْنَ فِي مَا يَفْتَرُونَ عَلَيْكُمْ كَفَاعِلِي شَرٍّ.» (1 بطرس 3:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الأرثوذكسي: بدون كاهن معترف يضيع تأديب الكنيسة للنفوس؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن تأديب المؤمنين في القرآن بالنصح والأمر بالمعروف والتعاون على البر، لا باعتراف سري لكاهن محتكر، والكتاب يقول إن المؤمنين ينصحون بعضهم بالكلمة الطيبة، فالتربية الجماعية بالدعاء والتناصح لا بسر اعتراف مغلق."
+        },
+        {
+          "t": "q",
+          "x": "وَلْتَكُن مِّنكُمْ أُمَّةٌۭ يَدْعُونَ إِلَى ٱلْخَيْرِ وَيَأْمُرُونَ بِٱلْمَعْرُوفِ وَيَنْهَوْنَ عَنِ ٱلْمُنكَرِ ۚ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+          "ref": "ال عمران: 104"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+          "ref": "الحجرات: 10"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَادِّينَ بَعْضُكُمْ بَعْضًا بِٱلْمَحَبَّةِ ٱلْأَخَوِيَّةِ، مُقَدِّمِينَ بَعْضُكُمْ بَعْضًا فِي ٱلْكَرَامَةِ.» (رومية 12:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el ortodoxo: ¿lo que atéis en la tierra será atado en el cielo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el texto de atar se dijo a la Iglesia en contexto de disciplina colectiva, no para dar a un sacerdote poder sobre el perdón de Dios; el Corán afirma que Dios acepta el arrepentimiento de sus siervos y perdona las faltas, y la Biblia dice que solo Dios es perdonador y misericordioso y acepta al arrepentido sin mediador."
+        },
+        {
+          "t": "q",
+          "x": "y Él es quien acepta el arrepentimiento de Sus siervos, y perdona las malas acciones, y sabe todo lo que hacéis,",
+          "ref": "Corán 42:25"
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Otra vez os digo, que si dos de vosotros se convinieren en la tierra, de toda cosa que pidieren, les será hecho por mi Padre que está en los cielos.» (Mateo 18:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el ortodoxo: ¿a quienes perdonéis los pecados en la tierra les serán perdonados en el cielo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que Cristo no hizo a ningún ser humano dueño del perdón; el Corán afirma que Dios perdona todos los pecados a quien se arrepiente, y la Biblia dice que si confesamos nuestros pecados a Dios, Él es fiel y justo para perdonarnos, así que el perdón proviene directamente de Dios al arrepentido y no pasa por la aprobación de un sacerdote."
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "q",
+          "x": "Sin embargo, quien obre mal o sea injusto consigo mismo y luego pida perdón a Dios, hallará que Dios es indulgente, dispensador de gracia:",
+          "ref": "Corán 4:110"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El siguiente día ve Juan á Jesús que venía á él, y dice: He aquí el Cordero de Dios, que quita el pecado del mundo.» (Juan 1:29)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el ortodoxo: ¿confesar al sacerdote purifica la conciencia e impide repetir?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el arrepentimiento sincero es lo que purifica la conciencia e impide la repetición; el Corán manda el arrepentimiento sincero, pedir perdón y obrar bien, y la Biblia dice que quien deja su pecado y vuelve a Dios alcanza misericordia, así que confesar solo a Dios es el método y no confesar al sacerdote."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Volveos a Dios con arrepentimiento sincero: puede que vuestro Sustentador borre vuestras malas acciones, y os haga entrar en jardines por los que corren arroyos, el Día en el que Dios no avergonzará al Profeta ni a los que comparten su fe: su luz se extenderá delante de ellos, y a su derecha; [y] suplicarán: “¡Oh Sustentador nuestro! ¡Completa nuestra luz, y perdona nuestros pecados: ciertamente, Tú tienes poder para disponer cualquier cosa!”",
+          "ref": "Corán 66:8"
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El que encubre sus pecados, no prosperará: mas el que los confiesa y se aparta, alcanzará misericordia.» (Proverbios 28:13)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el ortodoxo: ¿la penitencia de la confesión compensa el pecado y salda la deuda de la culpa?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán afirma que las buenas obras eliminan las malas y que el arrepentimiento borra lo anterior; la Biblia dice que Dios borró la nota de deuda contra nosotros por la sangre de Cristo para quien se arrepiente y cree, así que no hay obras expiatorias tasadas por un sacerdote ni indulgencias."
+        },
+        {
+          "t": "q",
+          "x": "Y sé constante en la oración al comienzo y al final del día, y también durante la primera parte de la noche: pues, en verdad, las buenas acciones borran las malas: esto es un recordatorio para todos los que recuerdan [a Dios].",
+          "ref": "Corán 11:114"
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Rayendo la cédula de los ritos que nos era contraria, que era contra nosotros, quitándola de en medio y enclavándola en la cruz;» (Colosenses 2:14)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Siendo justificados gratuitamente por su gracia, por la redención que es en Cristo Jesús;» (Romanos 3:24)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el ortodoxo: ¿el secreto de la confesión guarda el encubrimiento e impide el escándalo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que encubrir en el Islam es no desenmascarar al hermano, pero no se basa en confesión secreta a un sacerdote dueño del perdón; el Corán manda pedir perdón a Dios y encubrir a los creyentes, y la Biblia dice que quien encubre su pecado no prosperará, pero quien lo confiesa y se aparta alcanzará misericordia, así que el encubrimiento es arrepintiéndose ante Dios, no confesando ante el hombre."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Evitad la mayoría de las conjeturas [sobre otra gente] –pues, ciertamente, una parte de [esas] conjeturas es [en sí] pecado; y no os espiéis unos a otros, ni murmuréis unos de otros. ¿Le gustaría a alguno de vosotros comer la carne de su hermano muerto? ¡Os resultaría repugnante!Y sed conscientes de Dios. ¡Realmente, Dios acepta el arrepentimiento y es dispensador de gracia!",
+          "ref": "Corán 49:12"
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El que encubre sus pecados, no prosperará: mas el que los confiesa y se aparta, alcanzará misericordia.» (Proverbios 28:13)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Teniendo buena conciencia, para que en lo que murmuran de vosotros como de malhechores, sean confundidos los que blasfeman vuestra buena conversación en Cristo.» (1 Pedro 3:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el ortodoxo: ¿sin sacerdote confesante, ¿se pierde la disciplina de la Iglesia sobre las almas?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que disciplinar a los creyentes en el Corán es aconsejando, ordenando el bien y cooperando en la bondad, no con confesión secreta a un sacerdote monopolizador; la Biblia dice que los creyentes se aconsejan con la palabra buena, así que la educación colectiva es con súplica y consejo mutuo y no con sacramento de confesión cerrado."
+        },
+        {
+          "t": "q",
+          "x": "y para que de vosotros pueda salir una comunidad [de gente] que llame al bien, ordenando la conducta recta y prohibiendo la conducta inmoral: ¡y esos, precisamente, serán los que alcanzarán la felicidad!",
+          "ref": "Corán 3:104"
+        },
+        {
+          "t": "q",
+          "x": "Todos los creyentes son hermanos. Por tanto, reconciliad a vuestros hermanos [cuando estén enemistados], y sed conscientes de Dios, para que seáis agraciados con Su misericordia.",
+          "ref": "Corán 49:10"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Amándoos los unos á los otros con caridad fraternal; previniéndoos con honra los unos á los otros;» (Romanos 12:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن التوبة مباشرة لله الغفور الذي يقبل التائب ويعفو عن السيئات، وأن الكاهن لا يملك ربطًا ولا حلًا للمغفرة، وأن الاعتراف والكفارة المقدرة والسرية الكهنوتية لا أصل لها في الوحي."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que la penitencia es directa para Dios perdonador, que acepta al arrepentido y perdona las faltas, que el sacerdote no posee atadura ni desatadura del perdón, y que la confesión, la penitencia tasada y el secreto sacerdotal no tienen origen en la revelación."
+        }
+      ]
+    }
+  }
+}

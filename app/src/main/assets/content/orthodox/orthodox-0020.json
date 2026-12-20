@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "orthodox-0020",
+  "windowId": "orthodox",
+  "number": 20,
+  "status": "published",
+  "titles": {
+    "ar": "الهرم الكنسي والتقليد الشرقي",
+    "es": "La jerarquía eclesial y la tradición oriental"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يدعي الأرثوذكسي أن الهرم الكنسي والتقليد الشرقي وحي ملزم، وأن الشك فيه معصية، ونرد بأن التقليد البشري ظني والتسلسل المؤسسي لا يثبت عقيدة خلاف صريح الوحي."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el ortodoxo pretende que la jerarquía eclesiástica y la tradición oriental son revelación obligatoria y dudar de ellas es desobediencia, y respondemos que la tradición humana es conjetura y la sucesión institucional no prueba una doctrina contraria al texto claro de la revelación."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الأرثوذكسي: التقليد الشرقي وحي مكمل للكتاب فطاعته واجبة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن التقليد ظني متغير عبر الزمان، والكتاب نفسه ينهى عن تقديم تقاليد الناس على وصية الله، والقرآن يقرر أن كتاب الله مهيمن على ما بين يديه من الكتاب، فلا وحي مكملًا يخالف النص الصريح."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِۦ عِلْمٌ ۚ إِنَّ ٱلسَّمْعَ وَٱلْبَصَرَ وَٱلْفُؤَادَ كُلُّ أُو۟لَٰٓئِكَ كَانَ عَنْهُ مَسْـُٔولًۭا",
+          "ref": "الإسراء: 36"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّكُمْ تَرَكْتُمْ وَصِيَّةَ ٱللهِ وَتَتَمَسَّكُونَ بِتَقْلِيدِ ٱلنَّاسِ: غَسْلَ ٱلْأَبَارِيقِ وَٱلْكُؤُوسِ، وَأُمُورًا أُخَرَ كَثِيرَةً مِثْلَ هَذِهِ تَفْعَلُونَ».» (مرقس 7:8)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَبَاطِلًا يَعْبُدُونَنِي وَهُمْ يُعَلِّمُونَ تَعَالِيمَ هِيَ وَصَايَا ٱلنَّاسِ».» (متى 15:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الأرثوذكسي: التسلسل الكنسي من البطريرك إلى الكاهن من الله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسيح لم يرتب أي هرم إداري في الأناجيل، وتشكل التسلسل تدريجيًا بقرارات بشرية ومجامع، والقرآن يبين أنه لا كهنوت وسيطًا محتكرًا، والكتاب يجعل جميع المؤمنين كهنة وقديسين بلا تسلسل مغفرة."
+        },
+        {
+          "t": "q",
+          "x": "أَمْ لَهُمْ شُرَكَٰٓؤُا۟ شَرَعُوا۟ لَهُم مِّنَ ٱلدِّينِ مَا لَمْ يَأْذَنۢ بِهِ ٱللَّهُ ۚ وَلَوْلَا كَلِمَةُ ٱلْفَصْلِ لَقُضِىَ بَيْنَهُمْ ۗ وَإِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌۭ",
+          "ref": "الشورى: 21"
+        },
+        {
+          "t": "q",
+          "x": "قُل لِّلَّهِ ٱلشَّفَٰعَةُ جَمِيعًۭا ۖ لَّهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ ثُمَّ إِلَيْهِ تُرْجَعُونَ",
+          "ref": "الزمر: 44"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كُونُوا أَنْتُمْ أَيْضًا مَبْنِيِّينَ -كَحِجَارَةٍ حَيَّةٍ- بَيْتًا رُوحِيًّا، كَهَنُوتًا مُقَدَّسًا، لِتَقْدِيمِ ذَبَائِحَ رُوحِيَّةٍ مَقْبُولَةٍ عِنْدَ ٱللهِ بِيَسُوعَ ٱلْمَسِيحِ.» (1 بطرس 2:5)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتُمْ فَجِنْسٌ مُخْتَارٌ، وَكَهَنُوتٌ مُلُوكِيٌّ، أُمَّةٌ مُقَدَّسَةٌ، شَعْبُ ٱقْتِنَاءٍ، لِكَيْ تُخْبِرُوا بِفَضَائِلِ ٱلَّذِي دَعَاكُمْ مِنَ ٱلظُّلْمَةِ إِلَى نُورِهِ ٱلْعَجِيبِ.» (1 بطرس 2:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الأرثوذكسي: الشك في تقاليد الكنيسة معصية وخروج من الإيمان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الشك طلبًا للدليل ليس خروجًا من الإيمان، والقرآن يأمر بالنظر والتفكر واتباع أحسن القول، والكتاب يقول اختبروا كل شيء وتمسكوا بالحسن، فالطاعة للوحي لا للتقليد الأعمى."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ يَسْتَمِعُونَ ٱلْقَوْلَ فَيَتَّبِعُونَ أَحْسَنَهُۥٓ ۚ أُو۟لَٰٓئِكَ ٱلَّذِينَ هَدَىٰهُمُ ٱللَّهُ ۖ وَأُو۟لَٰٓئِكَ هُمْ أُو۟لُوا۟ ٱلْأَلْبَٰبِ",
+          "ref": "الزمر: 18"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِۦ عِلْمٌ ۚ إِنَّ ٱلسَّمْعَ وَٱلْبَصَرَ وَٱلْفُؤَادَ كُلُّ أُو۟لَٰٓئِكَ كَانَ عَنْهُ مَسْـُٔولًۭا",
+          "ref": "الإسراء: 36"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱمْتَحِنُوا كُلَّ شَيْءٍ، تَمَسَّكُوا بِٱلْحَسَنِ.» (1 تسالونيكي 5:21)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الأرثوذكسي: الكنيسة وحدها تفسر الكتاب فتفسيرنا ملزم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن احتكار التفسير عند مؤسسة بشرية يورث الخطأ والاختلاف، والقرآن يجعل التعقل للناس جميعًا بلا كاهن مفسر وحيد، والكتاب يقول إن الروح يهدي المؤمنين ويعلمهم كل شيء، فالتعقل الجماعي بالدليل لا بالاحتكار."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ فِى خَلْقِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَٰفِ ٱلَّيْلِ وَٱلنَّهَارِ لَءَايَٰتٍۢ لِّأُو۟لِى ٱلْأَلْبَٰبِ",
+          "ref": "ال عمران: 190"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ فِى خَلْقِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَٰفِ ٱلَّيْلِ وَٱلنَّهَارِ وَٱلْفُلْكِ ٱلَّتِى تَجْرِى فِى ٱلْبَحْرِ بِمَا يَنفَعُ ٱلنَّاسَ وَمَآ أَنزَلَ ٱللَّهُ مِنَ ٱلسَّمَآءِ مِن مَّآءٍۢ فَأَحْيَا بِهِ ٱلْأَرْضَ بَعْدَ مَوْتِهَا وَبَثَّ فِيهَا مِن كُلِّ دَآبَّةٍۢ وَتَصْرِيفِ ٱلرِّيَٰحِ وَٱلسَّحَابِ ٱلْمُسَخَّرِ بَيْنَ ٱلسَّمَآءِ وَٱلْأَرْضِ لَءَايَٰتٍۢ لِّقَوْمٍۢ يَعْقِلُونَ",
+          "ref": "البقرة: 164"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا ٱلْمُعَزِّي، ٱلرُّوحُ ٱلْقُدُسُ، ٱلَّذِي سَيُرْسِلُهُ ٱلْآبُ بِٱسْمِي، فَهُوَ يُعَلِّمُكُمْ كُلَّ شَيْءٍ، وَيُذَكِّرُكُمْ بِكُلِّ مَا قُلْتُهُ لَكُمْ.» (يوحنا 14:26)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الأرثوذكسي: الخضوع للهرم يحفظ وحدة المسيحيين من التفرق؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الوحدة الحقيقية على الحق لا على خضوع مؤسسي، والانقسامات الكبرى وقعت تحت الهرم ذاته شرقيًا وغربيًا، والقرآن يأمر بالاعتصام بحبل الله والكتاب يدعو إلى الوحدة في الإيمان والحق لا في شخص أو طبقة."
+        },
+        {
+          "t": "q",
+          "x": "وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًۭا وَلَا تَفَرَّقُوا۟ ۚ وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءًۭ فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِۦٓ إِخْوَٰنًۭا وَكُنتُمْ عَلَىٰ شَفَا حُفْرَةٍۢ مِّنَ ٱلنَّارِ فَأَنقَذَكُم مِّنْهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَهْتَدُونَ",
+          "ref": "ال عمران: 103"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلَّذِينَ فَرَّقُوا۟ دِينَهُمْ وَكَانُوا۟ شِيَعًۭا لَّسْتَ مِنْهُمْ فِى شَىْءٍ ۚ إِنَّمَآ أَمْرُهُمْ إِلَى ٱللَّهِ ثُمَّ يُنَبِّئُهُم بِمَا كَانُوا۟ يَفْعَلُونَ",
+          "ref": "الأنعام: 159"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِيَكُونَ ٱلْجَمِيعُ وَاحِدًا، كَمَا أَنَّكَ أَنْتَ أَيُّهَا ٱلْآبُ فِيَّ وَأَنَا فِيكَ، لِيَكُونُوا هُمْ أَيْضًا وَاحِدًا فِينَا، لِيُؤْمِنَ ٱلْعَالَمُ أَنَّكَ أَرْسَلْتَنِي.» (يوحنا 17:21)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكِنَّنِي أَطْلُبُ إِلَيْكُمْ أَيُّهَا ٱلْإِخْوَةُ، بِٱسْمِ رَبِّنَا يَسُوعَ ٱلْمَسِيحِ، أَنْ تَقُولُوا جَمِيعُكُمْ قَوْلًا وَاحِدًا، وَلَا يَكُونَ بَيْنَكُمُ ٱنْشِقَاقَاتٌ، بَلْ كُونُوا كَامِلِينَ فِي فِكْرٍ وَاحِدٍ وَرَأْيٍ وَاحِدٍ،» (1 كورنثوس 1:10)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الأرثوذكسي: لماذا تعيبون تقليدًا حفظ الإيمان قرونًا طويلة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن طول عمر عادة بشرية لا يجعلها وحيًا، فقد دامت أخطاء تاريخية قرونًا ثم سقطت بأدلة نصوصها، والقرآن جعل كتاب الله الحافظ المهيمن لا عادات الرجال، والكتاب حذر من زيادة كلام البشر ونقصانه، فالبقاء زمنيًا لا يثبت صدقًا ولا يلغي حكم الوحي."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّا نَحْنُ نَزَّلْنَا ٱلذِّكْرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ",
+          "ref": "الحجر: 9"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَزِيدُوا عَلَى ٱلْكَلَامِ ٱلَّذِي أَنَا أُوصِيكُمْ بِهِ وَلَا تُنَقِّصُوا مِنْهُ، لِكَيْ تَحْفَظُوا وَصَايَا ٱلرَّبِّ إِلَهِكُمُ ٱلَّتِي أَنَا أُوصِيكُمْ بِهَا.» (تثنية 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنِّي أَشْهَدُ لِكُلِّ مَنْ يَسْمَعُ أَقْوَالَ نُبُوَّةِ هَذَا ٱلْكِتَابِ: إِنْ كَانَ أَحَدٌ يَزِيدُ عَلَى هَذَا، يَزِيدُ ٱللهُ عَلَيْهِ ٱلضَّرَبَاتِ ٱلْمَكْتُوبَةَ فِي هَذَا ٱلْكِتَابِ.» (الرؤيا 22:18)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el ortodoxo: ¿la tradición oriental es revelación que completa la Biblia y obedecerla es deber?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la tradición es conjetura cambiante a través del tiempo, y la Biblia misma prohíbe anteponer tradiciones humanas al mandato de Dios; el Corán afirma que el libro de Dios domina lo que tiene entre sus manos del Libro, así que no hay revelación complementaria que contradiga el texto claro."
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "Y no te ocupes de aquello de lo que no tienes conocimiento: ¡en verdad, el oído, la vista y el corazón --todos ellos-- habrán de responder por ello [en el Día del Juicio]!",
+          "ref": "Corán 17:36"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque dejando el mandamiento de Dios, tenéis la tradición de los hombres; las lavaduras de los jarros y de los vasos de beber: y hacéis otras muchas cosas semejantes.» (Marcos 7:8)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas en vano me honran, enseñando doctrinas y mandamientos de hombres.» (Mateo 15:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el ortodoxo: ¿la sucesión eclesiástica del patriarca al sacerdote es de Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que Cristo no ordenó ninguna jerarquía administrativa en los Evangelios, y la sucesión se formó gradualmente por decisiones humanas y concilios; el Corán dice que no hay sacerdocio mediador monopolizador, y la Biblia hace a todos los creyentes sacerdotes y santos sin jerarquía de perdón."
+        },
+        {
+          "t": "q",
+          "x": "¿Es que [esos que desean sólo esta vida] creen en fuerzas que supuestamente tienen parte en la divinidad de Dios, las cuales les imponen como ley moral algo que Dios no ha sancionado?Pero de no ser por el decreto [divino] del juicio final, todo habría sido en verdad decidido entre ellos [en esta vida]: realmente, un castigo doloroso aguarda a los malhechores [en la Otra Vida].",
+          "ref": "Corán 42:21"
+        },
+        {
+          "t": "q",
+          "x": "Di: “La [potestad de dar permiso de] intercesión pertenece por entero a Dios: Suyo [exclusivamente] es el dominio sobre los cielos y la tierra; y, al final, a Él seréis todos devueltos.”",
+          "ref": "Corán 39:44"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Vosotros también, como piedras vivas, sed edificados una casa espiritual, y un sacerdocio santo, para ofrecer sacrificios espirituales, agradables á Dios por Jesucristo.» (1 Pedro 2:5)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas vosotros sois linaje escogido, real sacerdocio, gente santa, pueblo adquirido, para que anunciéis las virtudes de aquel que os ha llamado de las tinieblas á su luz admirable:» (1 Pedro 2:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el ortodoxo: ¿dudar de las tradiciones de la Iglesia es desobediencia y salida de la fe?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que dudar buscando prueba no es salir de la fe; el Corán manda reflexionar y seguir la mejor palabra, y la Biblia dice examinadlo todo y retened lo bueno, así que la obediencia es a la revelación y no a la tradición ciega."
+        },
+        {
+          "t": "q",
+          "x": "que escuchan [atentamente] cuanto se dice, y de eso siguen lo mejor: ¡[pues] son ellos a los que Dios ha guiado, y son ellos los [realmente] dotados de perspicacia!",
+          "ref": "Corán 39:18"
+        },
+        {
+          "t": "q",
+          "x": "Y no te ocupes de aquello de lo que no tienes conocimiento: ¡en verdad, el oído, la vista y el corazón --todos ellos-- habrán de responder por ello [en el Día del Juicio]!",
+          "ref": "Corán 17:36"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Examinadlo todo; retened lo bueno.» (1 Tesalonicenses 5:21)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el ortodoxo: ¿solo la Iglesia interpreta la Biblia, nuestra interpretación es obligatoria?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que monopolizar la interpretación en una institución humana hereda error y discordia; el Corán hace la reflexión para toda la gente sin sacerdote intérprete único, y la Biblia dice que el Espíritu guía a los creyentes y les enseña todo, así que la reflexión colectiva es con prueba y no con monopolio."
+        },
+        {
+          "t": "q",
+          "x": "Verdaderamente, en la creación de los cielos y de la tierra, y en la sucesión de la noche y el día hay, ciertamente, mensajes para todos los dotados de perspicacia,",
+          "ref": "Corán 3:190"
+        },
+        {
+          "t": "q",
+          "x": "Ciertamente, en la creación de los cielos y de la tierra, en la sucesión de la noche y el día: en las naves que surcan el mar con lo que es de provecho para el hombre: y en las aguas que Dios hace descender del cielo, dando vida con ellas a la tierra, antes muerta, y haciendo que se multipliquen en ella toda clase de criaturas: en la variación de los vientos, en las nubes sujetas a su curso entre el cielo y la tierra: [en todo eso] hay mensajes claros para gentes que usan su razón.",
+          "ref": "Corán 2:164"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas el Consolador, el Espíritu Santo, al cual el Padre enviará en mi nombre, él os enseñará todas las cosas, y os recordará todas las cosas que os he dicho.» (Juan 14:26)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el ortodoxo: ¿someterse a la jerarquía guarda la unidad cristiana de la división?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la unidad verdadera es sobre la verdad y no sobre sumisión institucional; las grandes divisiones ocurrieron bajo la propia jerarquía en Oriente y Occidente, el Corán manda asirse al pacto de Dios y la Biblia llama a la unidad en la fe y la verdad, no en una persona ni clase."
+        },
+        {
+          "t": "q",
+          "x": "Y aferráos, todos juntos, al pacto con Dios y no os separéis. Y recordad las bendiciones que Dios os ha concedido: y cómo, cuando erais enemigos, unió vuestros corazones, de forma que por Su bendición habéis llegado a ser hermanos; y [cómo, cuando] estabais al borde de un abismo de fuego, os libró de él.Así os explica Dios Sus mensajes, para que podáis hallar la guía,",
+          "ref": "Corán 3:103"
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, con aquellos que han roto la unidad de su religión convirtiéndose en sectas, tú nada tienes que ver. En verdad, su caso se remite a Dios: y, en su momento, Él les hará entender lo que hacían.",
+          "ref": "Corán 6:159"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Para que todos sean una cosa; como tú, oh Padre, en mí, y yo en ti, que también ellos sean en nosotros una cosa: para que el mundo crea que tú me enviaste.» (Juan 17:21)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Os ruego pues, hermanos, por el nombre de nuestro Señor Jesucristo, que habléis todos una misma cosa, y que no haya entre vosotros disensiones, antes seáis perfectamente unidos en una misma mente y en un mismo parecer.» (1 Corintios 1:10)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el ortodoxo: ¿por qué criticáis una tradición que guardó la fe durante siglos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la larga vida de una costumbre humana no la vuelve revelación, pues errores históricos duraron siglos y cayeron por pruebas de sus textos; el Corán hizo del libro de Dios el guardián dominante y no de las costumbres de los hombres, y la Biblia advirtió de añadir y quitar la palabra humana, así que permanecer en el tiempo no prueba verdad ni anula el juicio de la revelación."
+        },
+        {
+          "t": "q",
+          "x": "Ciertamente, somos Nosotros quienes hemos hecho descender, gradualmente, este recordatorio: y, ciertamente, somos Nosotros quienes en verdad lo protegemos [de toda alteración].",
+          "ref": "Corán 15:9"
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No añadiréis á la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordeno.» (Deuteronomio 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque yo protesto á cualquiera que oye las palabras de la profecía de este libro: Si alguno añadiere á estas cosas, Dios pondrá sobre él las plagas que están escritas en este libro.» (Apocalipsis 22:18)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن الهرم والتقليد الشرقي تطور مؤسسي بشري لا وحي ملزم، وأن الوحدة على الحق لا على الخضوع، وأن تفسير الكتاب بالدليل الجماعي لا باحتكار مؤسسة واحدة على مدى القرون."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que la jerarquía y la tradición oriental son evolución institucional humana y no revelación obligatoria, que la unidad es sobre la verdad y no sobre sumisión, y que interpretar el Libro es con prueba colectiva y no por monopolio de una sola institución durante siglos."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "orthodox-0056",
+  "windowId": "orthodox",
+  "number": 56,
+  "status": "published",
+  "titles": {
+    "ar": "نزول المسيح إلى الجحيم",
+    "es": "La bajada de Cristo a los infiernos"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يقول الأرثوذكسي إن المسيح نزل إلى الجحيم بين موته وقيامته وبشر الأرواح، ونرد بأن القرآن ينفي موته أصلًا، والكتاب لا يذكر نزولًا تعليميًا للمسيح لأرواح الجحيم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el ortodoxo dice que Cristo bajó a los infiernos entre su muerte y resurrección y predicó a los espíritus, y respondemos que el Corán niega de raíz su muerte, y que la Biblia no menciona una bajada docente de Cristo a espíritus del infierno."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الأرثوذكسي: المسيح نزل إلى الجحيم وبشر الأرواح السجينة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن ينفي موت المسيح وصلبه بقوله ما قتلوه وما صلبوه ولكن شبه لهم ورفعه الله إليه، فلا نزول بعد موت لم يقع، والكتاب نفسه يفسر كرازة نوح للمعاصرين لا نزولًا للمسيح بعد الصلب إلى أرواح الأموات."
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "q",
+          "x": "بَل رَّفَعَهُ ٱللَّهُ إِلَيْهِ ۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًۭا",
+          "ref": "النساء: 158"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلَّذِي فِيهِ أَيْضًا ذَهَبَ فَكَرَزَ لِلْأَرْوَاحِ ٱلَّتِي فِي ٱلسِّجْنِ،» (1 بطرس 3:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذْ عَصَتْ قَدِيمًا، حِينَ كَانَتْ أَنَاةُ ٱللهِ تَنْتَظِرُ مَرَّةً فِي أَيَّامِ نُوحٍ، إِذْ كَانَ ٱلْفُلْكُ يُبْنَى، ٱلَّذِي فِيهِ خَلَصَ قَلِيلُونَ، أَيْ ثَمَانِي أَنْفُسٍ بِٱلْمَاءِ.» (1 بطرس 3:20)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الأرثوذكسي: بطرس ذكر أن المسيح أحيا بالروح وكرز للأرواح؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن بطرس في رسالته تكلم عن روح نوح النبي الذي بشر في عصره، لا عن نزول المسيح الجسدي إلى الجحيم، والقرآن يبين أن المسيح رفع حيًا، والكتاب يقول إن المسيح قدم نفسه مرة واحدة لا رحلات بعد موت مزعوم."
+        },
+        {
+          "t": "q",
+          "x": "بَل رَّفَعَهُ ٱللَّهُ إِلَيْهِ ۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًۭا",
+          "ref": "النساء: 158"
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَ ٱللَّهُ يَٰعِيسَىٰٓ إِنِّى مُتَوَفِّيكَ وَرَافِعُكَ إِلَىَّ وَمُطَهِّرُكَ مِنَ ٱلَّذِينَ كَفَرُوا۟ وَجَاعِلُ ٱلَّذِينَ ٱتَّبَعُوكَ فَوْقَ ٱلَّذِينَ كَفَرُوٓا۟ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ ۖ ثُمَّ إِلَىَّ مَرْجِعُكُمْ فَأَحْكُمُ بَيْنَكُمْ فِيمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "ال عمران: 55"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلَّذِي فِيهِ أَيْضًا ذَهَبَ فَكَرَزَ لِلْأَرْوَاحِ ٱلَّتِي فِي ٱلسِّجْنِ،» (1 بطرس 3:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَكَذَا ٱلْمَسِيحُ أَيْضًا، بَعْدَمَا قُدِّمَ مَرَّةً لِكَيْ يَحْمِلَ خَطَايَا كَثِيرِينَ، سَيَظْهَرُ ثَانِيَةً بِلَا خَطِيَّةٍ لِلْخَلَاصِ لِلَّذِينَ يَنْتَظِرُونَهُ.» (عبرانيين 9:28)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الأرثوذكسي: النزول للجحيم جزء من إتمام الفداء عندنا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن ينفي أصل الفداء بالصلب والموت، والكتاب نفسه يقول إن تقديم المسيح مرة واحدة كاف لمن يدعي الفداء لا يتكرر بنزول، فالنزول المزعوم إضافة بشرية للعقيدة لا تتميم لها من وحي."
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَكَذَا ٱلْمَسِيحُ أَيْضًا، بَعْدَمَا قُدِّمَ مَرَّةً لِكَيْ يَحْمِلَ خَطَايَا كَثِيرِينَ، سَيَظْهَرُ ثَانِيَةً بِلَا خَطِيَّةٍ لِلْخَلَاصِ لِلَّذِينَ يَنْتَظِرُونَهُ.» (عبرانيين 9:28)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَبِهَذِهِ ٱلْمَشِيئَةِ نَحْنُ مُقَدَّسُونَ بِتَقْدِيمِ جَسَدِ يَسُوعَ ٱلْمَسِيحِ مَرَّةً وَاحِدَةً.» (عبرانيين 10:10)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الأرثوذكسي: أرواح الجحيم آمنت بكرازة المسيح فخلصت؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يقرر أن باب التوبة يغلق بالموت وأن كل نفس تحاسب بعملها في الدنيا، ولا إيمان بعد الموت ينفع، والكتاب يقول إن الناس يموتون مرة ثم الدينونة، فلا خلاص بعد الموت بكرازة مزعومة."
+        },
+        {
+          "t": "q",
+          "x": "فَلَمْ يَكُ يَنفَعُهُمْ إِيمَٰنُهُمْ لَمَّا رَأَوْا۟ بَأْسَنَا ۖ سُنَّتَ ٱللَّهِ ٱلَّتِى قَدْ خَلَتْ فِى عِبَادِهِۦ ۖ وَخَسِرَ هُنَالِكَ ٱلْكَٰفِرُونَ",
+          "ref": "غافر: 85"
+        },
+        {
+          "t": "q",
+          "x": "أَلَّا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ",
+          "ref": "النجم: 38"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَمَا وُضِعَ لِلنَّاسِ أَنْ يَمُوتُوا مَرَّةً ثُمَّ بَعْدَ ذَلِكَ ٱلدَّيْنُونَةُ،» (عبرانيين 9:27)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذِ ٱلْجَمِيعُ أَخْطَأُوا وَأَعْوَزَهُمْ مَجْدُ ٱللهِ،» (رومية 3:23)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الأرثوذكسي: نزول المسيح دل على سلطانه على الموتى؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يجعل القيامة والحساب بيد الله وحده، وأن المسيح عبد الله لا سلطان له مستقل، والكتاب يقول إن الله هو الذي يقيم الموتى ويحييهم، فلا سلطة ذاتية للمسيح على الأرواح لا في الدنيا ولا بعد الموت."
+        },
+        {
+          "t": "q",
+          "x": "وَلَقَدْ أَرْسَلْنَا رُسُلًۭا مِّن قَبْلِكَ مِنْهُم مَّن قَصَصْنَا عَلَيْكَ وَمِنْهُم مَّن لَّمْ نَقْصُصْ عَلَيْكَ ۗ وَمَا كَانَ لِرَسُولٍ أَن يَأْتِىَ بِـَٔايَةٍ إِلَّا بِإِذْنِ ٱللَّهِ ۚ فَإِذَا جَآءَ أَمْرُ ٱللَّهِ قُضِىَ بِٱلْحَقِّ وَخَسِرَ هُنَالِكَ ٱلْمُبْطِلُونَ",
+          "ref": "غافر: 78"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنَّ ٱلسَّاعَةَ ءَاتِيَةٌۭ لَّا رَيْبَ فِيهَا وَأَنَّ ٱللَّهَ يَبْعَثُ مَن فِى ٱلْقُبُورِ",
+          "ref": "الحج: 7"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ كَمَا أَنَّ ٱلْآبَ يُقِيمُ ٱلْأَمْوَاتَ وَيُحْيِي، كَذَلِكَ ٱلِٱبْنُ أَيْضًا يُحْيِي مَنْ يَشَاءُ.» (يوحنا 5:21)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَخَذَتْ نِسَاءٌ أَمْوَاتَهُنَّ بِقِيَامَةٍ. وَآخَرُونَ عُذِّبُوا وَلَمْ يَقْبَلُوا ٱلنَّجَاةَ لِكَيْ يَنَالُوا قِيَامَةً أَفْضَلَ.» (عبرانيين 11:35)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الأرثوذكسي: لماذا تنكرون حدثًا تذكره رسالة بطرس؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأننا نقرأ الرسالة في سياقها عن روح نوح لا عن نزول جسدي، والقرآن يبين أن المسيح حي مرفوع لم يمت، والكتاب نفسه يخالف تفسير الكنيسة اللاحق لنص بطرس، فالإنكار لتفسير بشري متأخر لا لنص الرسول."
+        },
+        {
+          "t": "q",
+          "x": "بَل رَّفَعَهُ ٱللَّهُ إِلَيْهِ ۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًۭا",
+          "ref": "النساء: 158"
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَ ٱللَّهُ يَٰعِيسَىٰٓ إِنِّى مُتَوَفِّيكَ وَرَافِعُكَ إِلَىَّ وَمُطَهِّرُكَ مِنَ ٱلَّذِينَ كَفَرُوا۟ وَجَاعِلُ ٱلَّذِينَ ٱتَّبَعُوكَ فَوْقَ ٱلَّذِينَ كَفَرُوٓا۟ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ ۖ ثُمَّ إِلَىَّ مَرْجِعُكُمْ فَأَحْكُمُ بَيْنَكُمْ فِيمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "ال عمران: 55"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلَّذِي فِيهِ أَيْضًا ذَهَبَ فَكَرَزَ لِلْأَرْوَاحِ ٱلَّتِي فِي ٱلسِّجْنِ،» (1 بطرس 3:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذْ عَصَتْ قَدِيمًا، حِينَ كَانَتْ أَنَاةُ ٱللهِ تَنْتَظِرُ مَرَّةً فِي أَيَّامِ نُوحٍ، إِذْ كَانَ ٱلْفُلْكُ يُبْنَى، ٱلَّذِي فِيهِ خَلَصَ قَلِيلُونَ، أَيْ ثَمَانِي أَنْفُسٍ بِٱلْمَاءِ.» (1 بطرس 3:20)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el ortodoxo: ¿Cristo bajó a los infiernos y predicó a los espíritus encarcelados?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán niega la muerte y crucifixión de Cristo al decir no lo mataron ni lo crucificaron, sino que se les pareció y Dios lo elevó a Sí, así que no hay bajada tras una muerte que no ocurrió; la Biblia misma explica la predicación de Noé a sus contemporáneos y no una bajada de Cristo tras la cruz a espíritus de muertos."
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "q",
+          "x": "sino al contrario, Dios lo exaltó hacia Sí --y Dios es en verdad poderoso, sabio.",
+          "ref": "Corán 4:158"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «En el cual también fué y predicó á los espíritus encarcelados;» (1 Pedro 3:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Los cuales en otro tiempo fueron desobedientes, cuando una vez esperaba la paciencia de Dios en los días de Noé, cuando se aparejaba el arca; en la cual pocas, es á saber, ocho personas fueron salvas por agua.» (1 Pedro 3:20)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el ortodoxo: ¿Pedro mencionó que Cristo vivificado en espíritu predicó a los espíritus?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que Pedro en su carta habló del espíritu de Noé el profeta que predicó en su tiempo, no de una bajada corporal de Cristo a los infiernos; el Corán dice que Cristo fue elevado vivo, y la Biblia afirma que Cristo se ofreció a sí mismo una vez y no viajes tras muerte supuesta."
+        },
+        {
+          "t": "q",
+          "x": "sino al contrario, Dios lo exaltó hacia Sí --y Dios es en verdad poderoso, sabio.",
+          "ref": "Corán 4:158"
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que Dios dijo: \"¡Oh Jesús! Ciertamente, te haré fallecer y te exaltaré hacia Mí, y te libraré de [la presencia de] los que se empeñan en negar la verdad; y situaré a los que te siguen [muy] por encima de los que se empeñan en negar la verdad, hasta el Día de la Resurrección. Entonces, volveréis todos a Mí y Yo juzgaré entre vosotros sobre aquello en lo que discrepabais.",
+          "ref": "Corán 3:55"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «En el cual también fué y predicó á los espíritus encarcelados;» (1 Pedro 3:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así también Cristo fué ofrecido una vez para agotar los pecados de muchos; y la segunda vez, sin pecado, será visto de los que le esperan para salud.» (Hebreos 9:28)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el ortodoxo: ¿la bajada a los infiernos es parte de completar la redención entre nosotros?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán niega el origen de la redención por crucifixión y muerte, y la Biblia misma dice que la ofrenda de Cristo una vez basta para quien pretenda redención y no se repite con una bajada, así que la supuesta bajada es añadidura humana a la doctrina y no su compleción por revelación."
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así también Cristo fué ofrecido una vez para agotar los pecados de muchos; y la segunda vez, sin pecado, será visto de los que le esperan para salud.» (Hebreos 9:28)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «En la cual voluntad somos santificados por la ofrenda del cuerpo de Jesucristo hecha una sola vez.» (Hebreos 10:10)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el ortodoxo: ¿los espíritus del infierno creyeron en la predicación de Cristo y se salvaron?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán afirma que la puerta del arrepentimiento se cierra con la muerte y que cada alma responde por su obra en este mundo, y no hay fe tras la muerte que aproveche; la Biblia dice que los seres humanos mueren una vez y después el juicio, así que no hay salvación tras la muerte por predicación supuesta."
+        },
+        {
+          "t": "q",
+          "x": "Pero su fe, una vez que vieron Nuestro castigo, no podía servirles de nada --tal es el proceder de Dios que ha regido siempre para Sus criaturas--: y así, se vieron perdidos entonces los que habían negado la verdad.",
+          "ref": "Corán 40:85"
+        },
+        {
+          "t": "q",
+          "x": "que nadie habrá de cargar con la carga de otro;",
+          "ref": "Corán 53:38"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y de la manera que está establecido á los hombres que mueran una vez, y después el juicio;» (Hebreos 9:27)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por cuanto todos pecaron, y están destituídos de la gloria de Dios;» (Romanos 3:23)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el ortodoxo: ¿la bajada de Cristo probó su autoridad sobre los muertos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán hace la resurrección y el juicio solo en manos de Dios, y que Cristo es siervo de Dios sin autoridad independiente; la Biblia dice que Dios es quien resucita a los muertos y les da vida, así que no hay autoridad propia de Cristo sobre los espíritus, ni en este mundo ni tras la muerte."
+        },
+        {
+          "t": "q",
+          "x": "Y, en verdad, [Oh Muhámmad,] mandamos enviados antes de ti; de ellos, algunos te los hemos mencionado, y otros no. Y no fue dado a ningún enviado hacer un milagro sino con la venia de Dios.Pero cuando la voluntad de Dios se haga manifiesta, se habrá juzgado [ya] con total justicia y, entonces, todos los que trataron de reducir a la nada [lo que no podían entender] estarán perdidos.",
+          "ref": "Corán 40:78"
+        },
+        {
+          "t": "q",
+          "x": "Y [has de saber, Oh hombre] que la Última Hora ha de llegar, sin duda, y que Dios [en verdad] resucitará a los que están en las tumbas.",
+          "ref": "Corán 22:7"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque como el Padre levanta los muertos, y les da vida, así también el Hijo á los que quiere da vida.» (Juan 5:21)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Las mujeres recibieron sus muertos por resurrección; unos fueron estirados, no aceptando el rescate, para ganar mejor resurrección;» (Hebreos 11:35)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el ortodoxo: ¿por qué negáis un hecho que menciona la carta de Pedro?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que leemos la carta en su contexto sobre el espíritu de Noé y no sobre una bajada corporal, y el Corán dice que Cristo está vivo y elevado sin morir; la Biblia misma contradice la interpretación eclesiástica posterior del texto de Pedro, así que la negación es a una interpretación humana tardía y no al texto del apóstol."
+        },
+        {
+          "t": "q",
+          "x": "sino al contrario, Dios lo exaltó hacia Sí --y Dios es en verdad poderoso, sabio.",
+          "ref": "Corán 4:158"
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que Dios dijo: \"¡Oh Jesús! Ciertamente, te haré fallecer y te exaltaré hacia Mí, y te libraré de [la presencia de] los que se empeñan en negar la verdad; y situaré a los que te siguen [muy] por encima de los que se empeñan en negar la verdad, hasta el Día de la Resurrección. Entonces, volveréis todos a Mí y Yo juzgaré entre vosotros sobre aquello en lo que discrepabais.",
+          "ref": "Corán 3:55"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «En el cual también fué y predicó á los espíritus encarcelados;» (1 Pedro 3:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Los cuales en otro tiempo fueron desobedientes, cuando una vez esperaba la paciencia de Dios en los días de Noé, cuando se aparejaba el arca; en la cual pocas, es á saber, ocho personas fueron salvas por agua.» (1 Pedro 3:20)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن المسيح لم يمت أصلًا في القرآن فلا نزول للجحيم بعد موت مزعوم، وأن نص بطرس عن روح نوح لا عن كرازة بعد الصلب، وأن باب التوبة يغلق بالموت، وأن القيامة والحساب بيد الله وحده."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que Cristo no murió de raíz en el Corán y no hay bajada a los infiernos tras muerte supuesta, que el texto de Pedro es sobre el espíritu de Noé y no predicación tras la cruz, que la puerta del arrepentimiento se cierra con la muerte, y que resurrección y juicio son solo en manos de Dios."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "orthodox-0114",
+  "windowId": "orthodox",
+  "number": 114,
+  "status": "published",
+  "titles": {
+    "ar": "المسلم في بلد أرثوذكسي",
+    "es": "El musulmán en un país ortodoxo"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يقول الأرثوذكسي إن المسلم في بلده غريب مشاكس لا يحترم القوانين، ونرد بأنه يحفظ دينه بالصلاة والصيام والعلم ويحترم القانون وحقوق الجيران ويربي أبناءه بلا ذوبان."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el ortodoxo dice que el musulmán en su país es extraño conflictivo y no respeta leyes, y respondemos que guarda su religión con oración, ayuno y ciencia, respeta ley y derechos de vecinos y cría a sus hijos sin disolverse."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الأرثوذكسي: المسلم الغريب عندنا لا يحترم قوانيننا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن أمر بالوفاء بالعقود وأداء الأمانات والعدل، والمسلم يحترم قوانين العيش المشترك في السكن والعمل والضرائب، والكتاب يأمر بالخضوع للسلطات وأداء الحقوق، فاحترام القانون جزء من دينه لا عبء عليه."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَوْفُوا۟ بِٱلْعُقُودِ ۚ أُحِلَّتْ لَكُم بَهِيمَةُ ٱلْأَنْعَٰمِ إِلَّا مَا يُتْلَىٰ عَلَيْكُمْ غَيْرَ مُحِلِّى ٱلصَّيْدِ وَأَنتُمْ حُرُمٌ ۗ إِنَّ ٱللَّهَ يَحْكُمُ مَا يُرِيدُ",
+          "ref": "المائـدة: 1"
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّ ٱللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا۟ ٱلْأَمَٰنَٰتِ إِلَىٰٓ أَهْلِهَا وَإِذَا حَكَمْتُم بَيْنَ ٱلنَّاسِ أَن تَحْكُمُوا۟ بِٱلْعَدْلِ ۚ إِنَّ ٱللَّهَ نِعِمَّا يَعِظُكُم بِهِۦٓ ۗ إِنَّ ٱللَّهَ كَانَ سَمِيعًۢا بَصِيرًۭا",
+          "ref": "النساء: 58"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِتَخْضَعْ كُلُّ نَفْسٍ لِلسَّلَاطِينِ ٱلْفَائِقَةِ، لِأَنَّهُ لَيْسَ سُلْطَانٌ إِلَّا مِنَ ٱللهِ، وَٱلسَّلَاطِينُ ٱلْكَائِنَةُ هِيَ مُرَتَّبَةٌ مِنَ ٱللهِ،» (رومية 13:1)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَالُوا لَهُ: «لِقَيْصَرَ». فَقَالَ لَهُمْ: «أَعْطُوا إِذًا مَا لِقَيْصَرَ لِقَيْصَرَ وَمَا لِلهِ لِلهِ».» (متى 22:21)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الأرثوذكسي: كيف تحفظون دينكم في بلد أرثوذكسي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسلم يحافظ على الصلوات الخمس والصيام والزكاة والعلم والجماعة والمسجد، والقرآن يقرر أن المؤمنين أولياء بعضهم، والكتاب يقول صلوا بلا انقطاع، فالحفاظ بالعبادة والجماعة لا بالانعزال العدواني."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+          "ref": "الحجرات: 10"
+        },
+        {
+          "t": "q",
+          "x": "وَلْتَكُن مِّنكُمْ أُمَّةٌۭ يَدْعُونَ إِلَى ٱلْخَيْرِ وَيَأْمُرُونَ بِٱلْمَعْرُوفِ وَيَنْهَوْنَ عَنِ ٱلْمُنكَرِ ۚ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+          "ref": "ال عمران: 104"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «صَلُّوا بِلَا ٱنْقِطَاعٍ.» (1 تسالونيكي 5:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَادِّينَ بَعْضُكُمْ بَعْضًا بِٱلْمَحَبَّةِ ٱلْأَخَوِيَّةِ، مُقَدِّمِينَ بَعْضُكُمْ بَعْضًا فِي ٱلْكَرَامَةِ.» (رومية 12:10)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الأرثوذكسي: ما آداب جواركم مع جيرانكم الأرثوذكس؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن أوصى بالجار ذي القربى والجار الجنب والصاحب بالجنب إحسانًا، والنبي ﷺ أوصى بالجار حتى ظن أنه سيورث، والكتاب يأمر بمحبة القريب وإكرام الغريب، فالجوار بالحسنى واجب بلا تمييز."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَٱعْبُدُوا۟ ٱللَّهَ وَلَا تُشْرِكُوا۟ بِهِۦ شَيْـًۭٔا ۖ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًۭا وَبِذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَٱلْجَارِ ذِى ٱلْقُرْبَىٰ وَٱلْجَارِ ٱلْجُنُبِ وَٱلصَّاحِبِ بِٱلْجَنۢبِ وَٱبْنِ ٱلسَّبِيلِ وَمَا مَلَكَتْ أَيْمَٰنُكُمْ ۗ إِنَّ ٱللَّهَ لَا يُحِبُّ مَن كَانَ مُخْتَالًۭا فَخُورًا",
+          "ref": "النساء: 36"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ أَخَذْنَا مِيثَٰقَ بَنِىٓ إِسْرَٰٓءِيلَ لَا تَعْبُدُونَ إِلَّا ٱللَّهَ وَبِٱلْوَٰلِدَيْنِ إِحْسَانًۭا وَذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَقُولُوا۟ لِلنَّاسِ حُسْنًۭا وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ ثُمَّ تَوَلَّيْتُمْ إِلَّا قَلِيلًۭا مِّنكُمْ وَأَنتُم مُّعْرِضُونَ",
+          "ref": "البقرة: 83"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَحِبُّوا ٱلْغَرِيبَ لِأَنَّكُمْ كُنْتُمْ غُرَبَاءَ فِي أَرْضِ مِصْرَ.» (تثنية 10:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَكُلُّ مَا تُرِيدُونَ أَنْ يَفْعَلَ ٱلنَّاسُ بِكُمُ ٱفْعَلُوا هَكَذَا أَنْتُمْ أَيْضًا بِهِمْ، لِأَنَّ هَذَا هُوَ ٱلنَّامُوسُ وَٱلْأَنْبِيَاءُ.» (متى 7:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الأرثوذكسي: كيف تربون أبناءكم بلا ذوبان في مجتمعنا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن أمر بوقاية الأهل من النار بتعليم الصلاة والأخلاق، والكتاب يقول علموا أبناءكم كلمات الرب في البيت، والمسلم يختار المدارس والصحبة الصالحة ويشارك في الأنشطة بلا تنازل عقدي، فالحفاظ بالتربية لا بالانعزال."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ قُوٓا۟ أَنفُسَكُمْ وَأَهْلِيكُمْ نَارًۭا وَقُودُهَا ٱلنَّاسُ وَٱلْحِجَارَةُ عَلَيْهَا مَلَٰٓئِكَةٌ غِلَاظٌۭ شِدَادٌۭ لَّا يَعْصُونَ ٱللَّهَ مَآ أَمَرَهُمْ وَيَفْعَلُونَ مَا يُؤْمَرُونَ",
+          "ref": "التحريم: 6"
+        },
+        {
+          "t": "q",
+          "x": "وَأْمُرْ أَهْلَكَ بِٱلصَّلَوٰةِ وَٱصْطَبِرْ عَلَيْهَا ۖ لَا نَسْـَٔلُكَ رِزْقًۭا ۖ نَّحْنُ نَرْزُقُكَ ۗ وَٱلْعَٰقِبَةُ لِلتَّقْوَىٰ",
+          "ref": "طه: 132"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَقُصَّهَا عَلَى أَوْلَادِكَ، وَتَكَلَّمْ بِهَا حِينَ تَجْلِسُ فِي بَيْتِكَ، وَحِينَ تَمْشِي فِي ٱلطَّرِيقِ، وَحِينَ تَنَامُ وَحِينَ تَقُومُ،» (تثنية 6:7)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «رَبِّ ٱلْوَلَدَ فِي طَرِيقِهِ، فَمَتَى شَاخَ أَيْضًا لَا يَحِيدُ عَنْهُ.» (الأمثال 22:6)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الأرثوذكسي: دعوتكم في بلادنا إزعاج وتطرف؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن أمر بالدعوة بالحكمة والموعظة الحسنة والمجادلة بالتي هي أحسن بلا إكراه، والمسلم يدعو بسلوكه وصدقه وحسن جواره، والكتاب يقول كونوا مستعدين للجواب بوداعة، فالدعوة قدوة وحوار لا إزعاج."
+        },
+        {
+          "t": "q",
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَلَا تُجَٰدِلُوٓا۟ أَهْلَ ٱلْكِتَٰبِ إِلَّا بِٱلَّتِى هِىَ أَحْسَنُ إِلَّا ٱلَّذِينَ ظَلَمُوا۟ مِنْهُمْ ۖ وَقُولُوٓا۟ ءَامَنَّا بِٱلَّذِىٓ أُنزِلَ إِلَيْنَا وَأُنزِلَ إِلَيْكُمْ وَإِلَٰهُنَا وَإِلَٰهُكُمْ وَٰحِدٌۭ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
+          "ref": "العنكبوت: 46"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذًا يَا إِخْوَتِي ٱلْأَحِبَّاءَ، لِيَكُنْ كُلُّ إِنْسَانٍ مُسْرِعًا فِي ٱلِٱسْتِمَاعِ، مُبْطِئًا فِي ٱلتَّكَلُّمِ، مُبْطِئًا فِي ٱلْغَضَبِ،» (يعقوب 1:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الأرثوذكسي: الغربة والوحدة تضعفان إيمانكم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن قرر أن الله مع الصابرين وأنه يجعل بعد عسر يسرًا، والمسلم يتغلب عليها بالجماعة والعلم والدعاء، والكتاب يقول إن محبة الله لا تفصلنا عن شيء، فالثبات بالصبر والصحبة لا باليأس."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ ۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ",
+          "ref": "البقرة: 153"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًۭا",
+          "ref": "الشرح: 6"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَإِنِّي مُتَيَقِّنٌ أَنَّهُ لَا مَوْتَ وَلَا حَيَاةَ، وَلَا مَلَائِكَةَ وَلَا رُؤَسَاءَ وَلَا قُوَّاتِ، وَلَا أُمُورَ حَاضِرَةً وَلَا مُسْتَقْبَلَةً،» (رومية 8:38)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكِنَّنَا فِي هَذِهِ جَمِيعِهَا يَعْظُمُ ٱنْتِصَارُنَا بِٱلَّذِي أَحَبَّنَا.» (رومية 8:37)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el ortodoxo: ¿el musulmán extraño entre nosotros no respeta nuestras leyes?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán mandó cumplir pactos, devolver depósitos y justicia, y el musulmán respeta las leyes de convivencia en vivienda, trabajo e impuestos; la Biblia manda someterse a las autoridades y cumplir derechos, así que respetar la ley es parte de su religión y no carga sobre él."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! ¡Sed fieles a vuestros compromisos!Os está permitida la [carne de toda] bestia que se alimente de plantas, a excepción de lo que se os menciona [más adelante] pero no se os permite cazar cuando estéis en estado de peregrinación. Ciertamente, Dios ordena según Su voluntad.",
+          "ref": "Corán 5:1"
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, Dios os ordena restituir a sus dueños todo lo que os fue encomendado y que cuando juzguéis entre la gente lo hagáis con equidad. En verdad, Dios os exhorta a algo excelente: ciertamente, Dios en verdad todo lo oye, todo lo ve.",
+          "ref": "Corán 4:58"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «TODA alma se someta á las potestades superiores; porque no hay potestad sino de Dios; y las que son, de Dios son ordenadas.» (Romanos 13:1)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Dícenle: De César. Y díceles: Pagad pues á César lo que es de César, y á Dios lo que es de Dios.» (Mateo 22:21)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el ortodoxo: ¿cómo guardáis vuestra religión en un país ortodoxo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el musulmán cuida las cinco oraciones, ayuno, limosna, conocimiento, comunidad y mezquita, y el Corán afirma que los creyentes son protectores unos de otros; la Biblia dice orad sin cesar, así que guardar es con adoración y comunidad y no con aislamiento agresivo."
+        },
+        {
+          "t": "q",
+          "x": "Todos los creyentes son hermanos. Por tanto, reconciliad a vuestros hermanos [cuando estén enemistados], y sed conscientes de Dios, para que seáis agraciados con Su misericordia.",
+          "ref": "Corán 49:10"
+        },
+        {
+          "t": "q",
+          "x": "y para que de vosotros pueda salir una comunidad [de gente] que llame al bien, ordenando la conducta recta y prohibiendo la conducta inmoral: ¡y esos, precisamente, serán los que alcanzarán la felicidad!",
+          "ref": "Corán 3:104"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Orad sin cesar.» (1 Tesalonicenses 5:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Amándoos los unos á los otros con caridad fraternal; previniéndoos con honra los unos á los otros;» (Romanos 12:10)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el ortodoxo: ¿cuáles son las normas de vecindad con vuestros vecinos ortodoxos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán recomendó hacer el bien al pariente vecino, al vecino lejano y al compañero cercano, y el Profeta recomendó al vecino hasta que pensaron que heredaría; la Biblia manda amar al prójimo y honrar al extranjero, así que la vecindad con buenas maneras es deber sin distinción."
+        },
+        {
+          "t": "q",
+          "x": "Y ADORAD [sólo] a Dios y no atribuyáis divinidad, en modo alguno, a nada junto con Él.Y haced el bien a vuestros padres, a los parientes, a los huérfanos, a los pobres, al vecino que es de vuestra gente y al vecino que es un extraño, al compañero que tenéis al lado, al viajero y a aquellos que vuestras diestras poseen.En verdad, Dios no ama a quienes, llenos de engreimiento, actúan de forma jactanciosa;",
+          "ref": "Corán 4:36"
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que aceptamos este solemne compromiso de [vosotros,] los hijos de Israel: “No adoraréis sino a Dios; haréis el bien a vuestros padres y parientes, a los huérfanos y a los pobres; hablaréis a la gente de buena manera; seréis constantes en la oración; y gastaréis en limosnas.” Y sin embargo, a excepción de unos pocos, os apartasteis: pues sois gente obstinada.",
+          "ref": "Corán 2:83"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Amaréis pues al extranjero: porque extranjeros fuisteis vosotros en tierra de Egipto.» (Deuteronomio 10:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.» (Mateo 7:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el ortodoxo: ¿cómo criáis a vuestros hijos sin disolveros en nuestra sociedad?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán mandó guardar a la familia del fuego enseñando oración y moral, y la Biblia dice enseñad a vuestros hijos las palabras del Señor en casa, y el musulmán elige escuelas y buena compañía y participa en actividades sin ceder en la fe, así que guardar es con educación y no con aislamiento."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Guardaos vosotros y a aquellos próximos a vosotros de ese fuego [del más allá] cuyo combustible son los seres humanos y las piedras: [velando] sobre él hay poderes angélicos, duros [y] severos, que no desobedecen a Dios en lo que les ordena, sino que ejecutan [siempre] lo que se les ordena hacer.",
+          "ref": "Corán 66:6"
+        },
+        {
+          "t": "q",
+          "x": "Y ordena a tu gente la oración, y persevera en ella. [Pero recuerda:] no te pedimos que [Nos] proveas de sustento: somos Nosotros quienes te proveemos. Y el futuro es de los conscientes de Dios.",
+          "ref": "Corán 20:132"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y las repetirás á tus hijos, y hablarás de ellas estando en tu casa, y andando por el camino, y al acostarte, y cuando te levantes:» (Deuteronomio 6:7)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Instruye al niño en su carrera: aun cuando fuere viejo no se apartará de ella.» (Proverbios 22:6)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el ortodoxo: ¿vuestra invitación en nuestros países es molestia y extremismo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán mandó invitar con sabiduría, buena exhortación y disputa de la mejor manera sin coacción, y el musulmán invita con su conducta, verdad y buen vecindario; la Biblia dice estad aparejados para responder con mansedumbre, así que invitar es ejemplo y diálogo, no molestia."
+        },
+        {
+          "t": "q",
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
+        },
+        {
+          "t": "q",
+          "x": "Y no discutáis con los seguidores de revelaciones anteriores sino de la forma más amable --a no ser que sean de los que están empeñados en hacer el mal --y decid: \"Creemos en lo que se ha hecho descender para nosotros, y también en lo que se ha hecho descender para vosotros: pues nuestro Dios y vuestro Dios es Uno sólo, y a Él nos sometemos.\"",
+          "ref": "Corán 29:46"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por esto, mis amados hermanos, todo hombre sea pronto para oir, tardío para hablar, tardío para airarse:» (Santiago 1:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el ortodoxo: ¿la nostalgia y la soledad debilitan vuestra fe?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán afirmó que Dios está con los pacientes y que pone tras dificultad facilidad, y el musulmán las vence con comunidad, conocimiento y súplica; la Biblia dice que nada nos separa del amor de Dios, así que permanecer firme es con paciencia y compañía y no con desesperación."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Buscad ayuda en la paciencia y en la oración: pues, ciertamente, Dios está con los que son pacientes en la adversidad.",
+          "ref": "Corán 2:153"
+        },
+        {
+          "t": "q",
+          "x": "¡realmente, con cada dificultad viene la facilidad!",
+          "ref": "Corán 94:6"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por lo cual estoy cierto que ni la muerte, ni la vida, ni ángeles, ni principados, ni potestades, ni lo presente, ni lo por venir,» (Romanos 8:38)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Antes, en todas estas cosas hacemos más que vencer por medio de aquel que nos amó.» (Romanos 8:37)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن المسلم في بلد أرثوذكسي يحفظ دينه بالعبادة والجماعة ويحترم القانون وحقوق الجيران بالقرآن والكتاب، ويربي أبناءه بلا ذوبان، ويدعو بالقدوة والحكمة، ويغلب الغربة بالصبر والصحبة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que el musulmán en país ortodoxo guarda su religión con adoración y comunidad, respeta ley y derechos de vecinos por Corán y Biblia, cría a sus hijos sin disolverse, invita con ejemplo y sabiduría, y vence la nostalgia con paciencia y compañía."
+        }
+      ]
+    }
+  }
+}

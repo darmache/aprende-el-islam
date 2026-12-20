@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "orthodox-0022",
+  "windowId": "orthodox",
+  "number": 22,
+  "status": "published",
+  "titles": {
+    "ar": "القانون الكنسي وأثره",
+    "es": "El derecho canónico y su influencia"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يقول الأرثوذكسي إن القانون الكنسي منظم من الله وملزم للمؤمنين، ونرد بأن الشريعة لله وحده، وأن القوانين البشرية تقاليد مؤسسية لا تلزم ضمير المؤمن أمام الوحي."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el ortodoxo dice que el derecho canónico está organizado por Dios y obliga a los creyentes, y respondemos que la ley es solo de Dios, y que las leyes humanas son tradiciones institucionales que no obligan la conciencia del creyente ante la revelación."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الأرثوذكسي: القانون الكنسي من الله فمخالفته معصية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يقرر أن أم لهم شركاء شرعوا لهم من الدين ما لم يأذن به الله، والكتاب ينهى عن إضافة كلام البشر إلى كلام الرب، فقوانين الكنيسة اجتهادات بشرية تنظيمية لا وحي ملزم، ومخالفتها في غير المعصية ليست كفرًا."
+        },
+        {
+          "t": "q",
+          "x": "أَمْ لَهُمْ شُرَكَٰٓؤُا۟ شَرَعُوا۟ لَهُم مِّنَ ٱلدِّينِ مَا لَمْ يَأْذَنۢ بِهِ ٱللَّهُ ۚ وَلَوْلَا كَلِمَةُ ٱلْفَصْلِ لَقُضِىَ بَيْنَهُمْ ۗ وَإِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌۭ",
+          "ref": "الشورى: 21"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّآ أَنزَلْنَا ٱلتَّوْرَىٰةَ فِيهَا هُدًۭى وَنُورٌۭ ۚ يَحْكُمُ بِهَا ٱلنَّبِيُّونَ ٱلَّذِينَ أَسْلَمُوا۟ لِلَّذِينَ هَادُوا۟ وَٱلرَّبَّٰنِيُّونَ وَٱلْأَحْبَارُ بِمَا ٱسْتُحْفِظُوا۟ مِن كِتَٰبِ ٱللَّهِ وَكَانُوا۟ عَلَيْهِ شُهَدَآءَ ۚ فَلَا تَخْشَوُا۟ ٱلنَّاسَ وَٱخْشَوْنِ وَلَا تَشْتَرُوا۟ بِـَٔايَٰتِى ثَمَنًۭا قَلِيلًۭا ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَٰٓئِكَ هُمُ ٱلْكَٰفِرُونَ",
+          "ref": "المائـدة: 44"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَزِيدُوا عَلَى ٱلْكَلَامِ ٱلَّذِي أَنَا أُوصِيكُمْ بِهِ وَلَا تُنَقِّصُوا مِنْهُ، لِكَيْ تَحْفَظُوا وَصَايَا ٱلرَّبِّ إِلَهِكُمُ ٱلَّتِي أَنَا أُوصِيكُمْ بِهَا.» (تثنية 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّكُمْ تَرَكْتُمْ وَصِيَّةَ ٱللهِ وَتَتَمَسَّكُونَ بِتَقْلِيدِ ٱلنَّاسِ: غَسْلَ ٱلْأَبَارِيقِ وَٱلْكُؤُوسِ، وَأُمُورًا أُخَرَ كَثِيرَةً مِثْلَ هَذِهِ تَفْعَلُونَ».» (مرقس 7:8)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الأرثوذكسي: بدون قانون كنسي تفوض أمور الكنيسة وتنهار؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن النظام الإداري نافع لكنه لا يقدس أحكامه، والقرآن يقرر أن الدين لله وأن المؤمنين أولياء بعضهم بالدعاء والشورى، والكتاب يقول إن الذين يؤمنون يأخذون العهد على أنفسهم أمام الله، فالنظام البشري وسيلة لا عقيدة."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+          "ref": "الحجرات: 10"
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ ٱسْتَجَابُوا۟ لِرَبِّهِمْ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ",
+          "ref": "الشورى: 38"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِتَخْضَعْ كُلُّ نَفْسٍ لِلسَّلَاطِينِ ٱلْفَائِقَةِ، لِأَنَّهُ لَيْسَ سُلْطَانٌ إِلَّا مِنَ ٱللهِ، وَٱلسَّلَاطِينُ ٱلْكَائِنَةُ هِيَ مُرَتَّبَةٌ مِنَ ٱللهِ،» (رومية 13:1)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَخِيرًا أَيُّهَا ٱلْإِخْوَةُ ٱفْرَحُوا. اِكْمَلُوا. تَعَزَّوْا. اِهْتَمُّوا ٱهْتِمَامًا وَاحِدًا. عِيشُوا بِٱلسَّلَامِ، وَإِلَهُ ٱلْمَحَبَّةِ وَٱلسَّلَامِ سَيَكُونُ مَعَكُمْ.» (2 كورنثوس 13:11)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الأرثوذكسي: سلطة الكنيسة في التشريع امتداد لسلطة الرسل؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الرسل بلغوا الوحي ولم يشرعوا من بعده قوانين ملزمة للأبد، والقرآن يقرر أن التنزيل من عند الله وأن الحكم له وحده، والكتاب يقول إن الشريعة لله وحده لا للكنيسة، فامتداد السلطة دعوى بلا نص."
+        },
+        {
+          "t": "q",
+          "x": "أَمْ لَهُمْ شُرَكَٰٓؤُا۟ شَرَعُوا۟ لَهُم مِّنَ ٱلدِّينِ مَا لَمْ يَأْذَنۢ بِهِ ٱللَّهُ ۚ وَلَوْلَا كَلِمَةُ ٱلْفَصْلِ لَقُضِىَ بَيْنَهُمْ ۗ وَإِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌۭ",
+          "ref": "الشورى: 21"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَزِيدُوا عَلَى ٱلْكَلَامِ ٱلَّذِي أَنَا أُوصِيكُمْ بِهِ وَلَا تُنَقِّصُوا مِنْهُ، لِكَيْ تَحْفَظُوا وَصَايَا ٱلرَّبِّ إِلَهِكُمُ ٱلَّتِي أَنَا أُوصِيكُمْ بِهَا.» (تثنية 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ بُطْرُسُ وَٱلرُّسُلُ وَقَالُوا: «يَنْبَغِي أَنْ يُطَاعَ ٱللهُ أَكْثَرَ مِنَ ٱلنَّاسِ.» (أعمال الرسل 5:29)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الأرثوذكسي: قانون الكنيسة يحمي الأسرار ويمنع انتهاكها؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن حماية الشعائر تكون بالوحي والأمانة لا بتهديدات قانونية بشرية، والقرآن يقرر حرمة الصلاة والعبادة لله وحده، والكتاب ينهى عن عبادة باطلة بالخوف البشري، فالقانون وسيلة تنظيم لا حارس لقداسة العبادة."
+        },
+        {
+          "t": "q",
+          "x": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ وَٱرْكَعُوا۟ مَعَ ٱلرَّٰكِعِينَ",
+          "ref": "البقرة: 43"
+        },
+        {
+          "t": "q",
+          "x": "فَاطِرُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ جَعَلَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًۭا وَمِنَ ٱلْأَنْعَٰمِ أَزْوَٰجًۭا ۖ يَذْرَؤُكُمْ فِيهِ ۚ لَيْسَ كَمِثْلِهِۦ شَىْءٌۭ ۖ وَهُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ",
+          "ref": "الشورى: 11"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَبَاطِلًا يَعْبُدُونَنِي وَهُمْ يُعَلِّمُونَ تَعَالِيمَ هِيَ وَصَايَا ٱلنَّاسِ.» (مرقس 7:7)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَبَاطِلًا يَعْبُدُونَنِي وَهُمْ يُعَلِّمُونَ تَعَالِيمَ هِيَ وَصَايَا ٱلنَّاسِ».» (متى 15:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الأرثوذكسي: لماذا ترفضون أي نظام قانوني للدين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الإسلام له شريعة من الله في العبادات والمعاملات، ونرفض فقط قوانين بشرية تدعي القداسة وتحكم ضمائر الناس، والقرآن يقرر لكل أمة شرعة ومنهاجًا من الله، والكتاب ينهى عن زيادة كلام البشر على كلام الرب."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "أَمْ لَهُمْ شُرَكَٰٓؤُا۟ شَرَعُوا۟ لَهُم مِّنَ ٱلدِّينِ مَا لَمْ يَأْذَنۢ بِهِ ٱللَّهُ ۚ وَلَوْلَا كَلِمَةُ ٱلْفَصْلِ لَقُضِىَ بَيْنَهُمْ ۗ وَإِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌۭ",
+          "ref": "الشورى: 21"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَزِيدُوا عَلَى ٱلْكَلَامِ ٱلَّذِي أَنَا أُوصِيكُمْ بِهِ وَلَا تُنَقِّصُوا مِنْهُ، لِكَيْ تَحْفَظُوا وَصَايَا ٱلرَّبِّ إِلَهِكُمُ ٱلَّتِي أَنَا أُوصِيكُمْ بِهَا.» (تثنية 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّكُمْ تَرَكْتُمْ وَصِيَّةَ ٱللهِ وَتَتَمَسَّكُونَ بِتَقْلِيدِ ٱلنَّاسِ: غَسْلَ ٱلْأَبَارِيقِ وَٱلْكُؤُوسِ، وَأُمُورًا أُخَرَ كَثِيرَةً مِثْلَ هَذِهِ تَفْعَلُونَ».» (مرقس 7:8)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الأرثوذكسي: العقوبات الكنسية تحفظ الانضباط والأخلاق في الكنيسة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن العقوبات البشرية قد تظلم وتستغل، والقرآن يقرر العدل حتى مع المخالف ويحرم الظلم، والكتاب يقول إن الله لا يحابي الوجوه ويأمر بالعدل التام، فالانضباط بالتقوى والعدل لا بعقوبات مؤسسية متسلطة."
+        },
+        {
+          "t": "q",
+          "x": "۞ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ بِٱلْقِسْطِ شُهَدَآءَ لِلَّهِ وَلَوْ عَلَىٰٓ أَنفُسِكُمْ أَوِ ٱلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ ۚ إِن يَكُنْ غَنِيًّا أَوْ فَقِيرًۭا فَٱللَّهُ أَوْلَىٰ بِهِمَا ۖ فَلَا تَتَّبِعُوا۟ ٱلْهَوَىٰٓ أَن تَعْدِلُوا۟ ۚ وَإِن تَلْوُۥٓا۟ أَوْ تُعْرِضُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًۭا",
+          "ref": "النساء: 135"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ لِلَّهِ شُهَدَآءَ بِٱلْقِسْطِ ۖ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ عَلَىٰٓ أَلَّا تَعْدِلُوا۟ ۚ ٱعْدِلُوا۟ هُوَ أَقْرَبُ لِلتَّقْوَىٰ ۖ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ خَبِيرٌۢ بِمَا تَعْمَلُونَ",
+          "ref": "المائـدة: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلْعَدْلَ ٱلْعَدْلَ تَتَّبِعُ، لِكَيْ تَحْيَا وَتَمْتَلِكَ ٱلْأَرْضَ ٱلَّتِي يُعْطِيكَ ٱلرَّبُّ إِلَهُكَ.» (تثنية 16:20)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اِقْضُوا لِلذَّلِيلِ وَلِلْيَتِيمِ. أَنْصِفُوا ٱلْمِسْكِينَ وَٱلْبَائِسَ.» (المزامير 82:3)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el ortodoxo: ¿el derecho canónico es de Dios y violarlo es desobediencia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán afirma que tienen asociados que les han legislado en religión lo que Dios no permitió, y la Biblia prohíbe añadir palabras humanas a la palabra del Señor; las leyes de la Iglesia son opiniones humanas organizativas y no revelación obligatoria, y violarlas fuera de la desobediencia no es incredulidad."
+        },
+        {
+          "t": "q",
+          "x": "¿Es que [esos que desean sólo esta vida] creen en fuerzas que supuestamente tienen parte en la divinidad de Dios, las cuales les imponen como ley moral algo que Dios no ha sancionado?Pero de no ser por el decreto [divino] del juicio final, todo habría sido en verdad decidido entre ellos [en esta vida]: realmente, un castigo doloroso aguarda a los malhechores [en la Otra Vida].",
+          "ref": "Corán 42:21"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, hicimos descender la Tora, en la que había guía y luz. En base a ella los profetas, que se habían sometido a Dios, administraron justicia a los seguidores del judaísmo; como hicieron los [primeros] hombres de Dios y los rabinos, ya que parte de la escritura de Dios había sido confiada a su custodia; y [todos] ellos dieron testimonio de su verdad.Así pues, [Oh hijos de Israel,] no temáis a los hombres, sino temedme a Mí; y no malvendáis Mis mensajes por un provecho insignificante: pues quienes no juzgan de acuerdo con lo que Dios ha hecho descender, esos, precisamente, son los que niegan la verdad.",
+          "ref": "Corán 5:44"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No añadiréis á la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordeno.» (Deuteronomio 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque dejando el mandamiento de Dios, tenéis la tradición de los hombres; las lavaduras de los jarros y de los vasos de beber: y hacéis otras muchas cosas semejantes.» (Marcos 7:8)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el ortodoxo: ¿sin derecho canónico, se desordenan los asuntos de la Iglesia y colapsan?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el orden administrativo es útil pero no santifica sus normas; el Corán afirma que la religión es de Dios y que los creyentes son protectores unos de otros con súplica y consulta, y la Biblia dice que los que creen se comprometen ante Dios, así que el sistema humano es medio y no creencia."
+        },
+        {
+          "t": "q",
+          "x": "Todos los creyentes son hermanos. Por tanto, reconciliad a vuestros hermanos [cuando estén enemistados], y sed conscientes de Dios, para que seáis agraciados con Su misericordia.",
+          "ref": "Corán 49:10"
+        },
+        {
+          "t": "q",
+          "x": "y que responden a [la llamada de] su Sustentador y son constantes en la oración; y que tienen por norma consultarse entre sí [en todos los asuntos de interés común]; y que gastan en los demás de lo que les damos como sustento;",
+          "ref": "Corán 42:38"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «TODA alma se someta á las potestades superiores; porque no hay potestad sino de Dios; y las que son, de Dios son ordenadas.» (Romanos 13:1)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Resta, hermanos, que tengáis gozo, seáis perfectos, tengáis consolación, sintáis una misma cosa, tengáis paz; y el Dios de paz y de caridad será con vosotros.» (2 Corintios 13:11)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el ortodoxo: ¿la autoridad legislativa de la Iglesia extiende la de los apóstoles?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que los apóstoles transmitieron la revelación y no legislaron después de ella leyes eternas obligatorias; el Corán afirma que la revelación es de Dios y el juicio es solo suyo, y la Biblia dice que la ley es solo de Dios y no de la Iglesia, así que extender la autoridad es pretensión sin texto."
+        },
+        {
+          "t": "q",
+          "x": "¿Es que [esos que desean sólo esta vida] creen en fuerzas que supuestamente tienen parte en la divinidad de Dios, las cuales les imponen como ley moral algo que Dios no ha sancionado?Pero de no ser por el decreto [divino] del juicio final, todo habría sido en verdad decidido entre ellos [en esta vida]: realmente, un castigo doloroso aguarda a los malhechores [en la Otra Vida].",
+          "ref": "Corán 42:21"
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No añadiréis á la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordeno.» (Deuteronomio 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo Pedro y los apóstoles, dijeron: Es menester obedecer á Dios antes que á los hombres.» (Hechos 5:29)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el ortodoxo: ¿el derecho de la Iglesia protege los sacramentos e impide su violación?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que proteger los ritos es por la revelación y la lealtad, no por amenazas legales humanas; el Corán afirma la santidad de la oración y la adoración solo para Dios, y la Biblia prohíbe el culto vano por temor humano, así que la ley es medio de orden y no guardián de la santidad del culto."
+        },
+        {
+          "t": "q",
+          "x": "y sed constantes en la oración, y gastad en limosnas, e inclinaos en oración con los que se inclinan.",
+          "ref": "Corán 2:43"
+        },
+        {
+          "t": "q",
+          "x": "El Originador de los cielos y la tierra. Os ha dado cónyuges de entre vosotros mismos --igual que [ha dispuesto que] en el ganado [haya] parejas—para así multiplicaros: [pero] nada hay que se asemeje a Él, y sólo Él todo lo oye, todo lo ve.",
+          "ref": "Corán 42:11"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y en vano me honran, enseñando como doctrinas mandamientos de hombres.» (Marcos 7:7)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas en vano me honran, enseñando doctrinas y mandamientos de hombres.» (Mateo 15:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el ortodoxo: ¿por qué rechazáis cualquier sistema legal para la religión?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Islam tiene ley de Dios en culto y transacciones, y solo rechazamos leyes humanas que pretenden santidad y juzgan las conciencias de la gente; el Corán afirma que a cada comunidad le dio Dios ley y camino, y la Biblia prohíbe añadir palabras humanas a la palabra del Señor."
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "¿Es que [esos que desean sólo esta vida] creen en fuerzas que supuestamente tienen parte en la divinidad de Dios, las cuales les imponen como ley moral algo que Dios no ha sancionado?Pero de no ser por el decreto [divino] del juicio final, todo habría sido en verdad decidido entre ellos [en esta vida]: realmente, un castigo doloroso aguarda a los malhechores [en la Otra Vida].",
+          "ref": "Corán 42:21"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No añadiréis á la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordeno.» (Deuteronomio 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque dejando el mandamiento de Dios, tenéis la tradición de los hombres; las lavaduras de los jarros y de los vasos de beber: y hacéis otras muchas cosas semejantes.» (Marcos 7:8)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el ortodoxo: ¿las penas eclesiásticas guardan la disciplina y la moral en la Iglesia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que las penas humanas pueden oprimir y explotar; el Corán afirma justicia incluso con quien discrepa y prohíbe la injusticia, y la Biblia dice que Dios no hace acepción de personas y manda justicia plena, así que la disciplina es por piedad y justicia, no por penas institucionales autoritarias."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Sed firmes en establecer la justicia, dando testimonio de la verdad por Dios, aunque sea en contra vuestra o de vuestros padres y parientes. Tanto si la persona es rica o pobre, el derecho de Dios está por encima de los [derechos] de ambos. No sigáis, pues, vuestros propios deseos, no sea que os apartéis de la justicia: porque si alteráis [la verdad], u os evadís, ¡ciertamente, Dios está bien informado de todo cuanto hacéis!",
+          "ref": "Corán 4:135"
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Sed firmes en vuestra lealtad a Dios, dando testimonio de la verdad con toda equidad; y que el odio hacia otros no os haga desviaros de la justicia. Sed justos: esto es lo más afín a la consciencia de Dios. Y manteneos conscientes de Dios: en verdad, Dios está bien informado de todo cuanto hacéis.",
+          "ref": "Corán 5:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «La justicia, la justicia seguirás, porque vivas y heredes la tierra que Jehová tu Dios te da.» (Deuteronomio 16:20)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Defended al pobre y al huérfano: haced justicia al afligido y al menesteroso.» (Salmos 82:3)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن التشريع لله وحده، وأن القانون الكنسي اجتهاد بشري تنظيمي لا وحي ملزم، وأن النظام وسيلة لا عقيدة، وأن الانضباط بالتقوى والعدل لا بالعقوبات المؤسسية المتسلطة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que legislar es solo de Dios, que el derecho canónico es opinión humana organizativa y no revelación obligatoria, que el sistema es medio y no creencia, y que la disciplina es por piedad y justicia, no por penas institucionales autoritarias."
+        }
+      ]
+    }
+  }
+}

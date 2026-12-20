@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "orthodox-0032",
+  "windowId": "orthodox",
+  "number": 32,
+  "status": "published",
+  "titles": {
+    "ar": "صلوات الأرثوذكس إلى مريم",
+    "es": "Las oraciones ortodoxas a María"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يقول الأرثوذكسي إن صلوات السلام عليك يا مريم وحبل الصلاة تقربهم منها ومن الله، ونرد بأن الصلاة والدعاء عبادة لله وحده، وأن تكرار اسم مريم في طقس لا يجعلها شفيعة بإذن الله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el ortodoxo dice que las oraciones del Ave María y la cuerda de oración los acercan a ella y a Dios, y respondemos que la oración y la invocación son adoración solo para Dios, y que repetir el nombre de María en rito no la hace intercesora con permiso de Dios."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الأرثوذكسي: السلام عليك يا مريم صلاة كتابية من كلام الملاك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن تحية الملاك في لوقا كانت مرة واحدة لا تكرارًا طقسيًا، والكتاب ينهى عن الفراغ في الصلاة كالأمم، والقرآن يجعل الدعاء لله وحده، فأخذ كلام التحية وتكراره صلاة لمريم تحريف للسياق إلى عبادة."
+        },
+        {
+          "t": "q",
+          "x": "قُل لِّلَّهِ ٱلشَّفَٰعَةُ جَمِيعًۭا ۖ لَّهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ ثُمَّ إِلَيْهِ تُرْجَعُونَ",
+          "ref": "الزمر: 44"
+        },
+        {
+          "t": "q",
+          "x": "وَقَالَ رَبُّكُمُ ٱدْعُونِىٓ أَسْتَجِبْ لَكُمْ ۚ إِنَّ ٱلَّذِينَ يَسْتَكْبِرُونَ عَنْ عِبَادَتِى سَيَدْخُلُونَ جَهَنَّمَ دَاخِرِينَ",
+          "ref": "غافر: 60"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَدَخَلَ إِلَيْهَا ٱلْمَلَاكُ وَقَالَ: «سَلَامٌ لَكِ أَيَّتُهَا ٱلْمُنْعَمُ عَلَيْهَا! اَلرَّبُّ مَعَكِ. مُبَارَكَةٌ أَنْتِ فِي ٱلنِّسَاءِ».» (لوقا 1:28)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَحِينَمَا تُصَلُّونَ لَا تُكَرِّرُوا ٱلْكَلَامَ بَاطِلًا كَٱلْأُمَمِ، فَإِنَّهُمْ يَظُنُّونَ أَنَّهُ بِكَثْرَةِ كَلَامِهِمْ يُسْتَجَابُ لَهُمْ.» (متى 6:7)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الأرثوذكسي: حبل الصلاة يصلنا بمريم فننال شفاعتها عند يسوع؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن مطابقة الحبات في العقد لا تصنع إذنًا إلهيًا بالشفاعة، والقرآن قصر الشفاعة على الله وحده بإذنه لمن ارتضى، ومنع دعاء من دون الله، والكتاب نسب التخليص لله وحده لا لشفيعة مزعومة، فالعدد المتكرر لا يمنح قربًا ولا حق وساطة."
+        },
+        {
+          "t": "q",
+          "x": "قُل لِّلَّهِ ٱلشَّفَٰعَةُ جَمِيعًۭا ۖ لَّهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ ثُمَّ إِلَيْهِ تُرْجَعُونَ",
+          "ref": "الزمر: 44"
+        },
+        {
+          "t": "q",
+          "x": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌۭ وَلَا نَوْمٌۭ ۚ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍۢ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ",
+          "ref": "البقرة: 255"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا أَنَا ٱلرَّبُّ، وَلَيْسَ غَيْرِي مُخَلِّصٌ.» (إشعياء 43:11)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مَنْ هُوَ ٱلَّذِي يَدِينُ؟ اَلْمَسِيحُ هُوَ ٱلَّذِي مَاتَ، بَلْ بِٱلْحَرِيِّ قَامَ أَيْضًا، ٱلَّذِي هُوَ أَيْضًا عَنْ يَمِينِ ٱللهِ، ٱلَّذِي أَيْضًا يَشْفَعُ فِينَا.» (رومية 8:34)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الأرثوذكسي: نحن لا ندعو مريم بل نطلب صلاتها فقط؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن طلب الصلاة من الأحياء جائز، أما طلبها من ميتة غائبة فهو دعاء لها لا يجوز، والقرآن يقرر أن الأموات لا يسمعون، والكتاب يقول إن الأموات لا يعلمون شيئًا، فالتفرقة لفظية لا تغير حكم الدعاء لغير الله."
+        },
+        {
+          "t": "q",
+          "x": "وَمَا يَسْتَوِى ٱلْأَحْيَآءُ وَلَا ٱلْأَمْوَٰتُ ۚ إِنَّ ٱللَّهَ يُسْمِعُ مَن يَشَآءُ ۖ وَمَآ أَنتَ بِمُسْمِعٍۢ مَّن فِى ٱلْقُبُورِ",
+          "ref": "فاطر: 22"
+        },
+        {
+          "t": "q",
+          "x": "وَمَنْ أَضَلُّ مِمَّن يَدْعُوا۟ مِن دُونِ ٱللَّهِ مَن لَّا يَسْتَجِيبُ لَهُۥٓ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ وَهُمْ عَن دُعَآئِهِمْ غَٰفِلُونَ",
+          "ref": "الأحقاف: 5"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ ٱلْأَحْيَاءَ يَعْلَمُونَ أَنَّهُمْ سَيَمُوتُونَ، أَمَّا ٱلْمَوْتَى فَلَا يَعْلَمُونَ شَيْئًا، وَلَيْسَ لَهُمْ أَجْرٌ بَعْدُ لِأَنَّ ذِكْرَهُمْ نُسِيَ.» (الجامعة 9:5)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَيْسَ ٱلْأَمْوَاتُ يُسَبِّحُونَ ٱلرَّبَّ، وَلَا مَنْ يَنْحَدِرُ إِلَى أَرْضِ ٱلسُّكُوتِ.» (المزامير 115:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الأرثوذكسي: مريم سمعتنا في قانا فهي تسمع صلواتنا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسيح في قانا قال ما لي ولك يا امرأة لم تأت ساعتي، فلم يجب بدعاء أمه بل بسلطانه، والقرآن يبين أن المسيح عبد الله لا يملك لنفسه ولا لأمه نفعًا، فالسماع الحاضر لأم حيّة لا يثبت سماع الأموات لدعاء الأحياء."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ إِنِّى لَآ أَمْلِكُ لَكُمْ ضَرًّۭا وَلَا رَشَدًۭا",
+          "ref": "الجن: 21"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَ ٱللَّهُ يَٰعِيسَى ٱبْنَ مَرْيَمَ ءَأَنتَ قُلْتَ لِلنَّاسِ ٱتَّخِذُونِى وَأُمِّىَ إِلَٰهَيْنِ مِن دُونِ ٱللَّهِ ۖ قَالَ سُبْحَٰنَكَ مَا يَكُونُ لِىٓ أَنْ أَقُولَ مَا لَيْسَ لِى بِحَقٍّ ۚ إِن كُنتُ قُلْتُهُۥ فَقَدْ عَلِمْتَهُۥ ۚ تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ ۚ إِنَّكَ أَنتَ عَلَّٰمُ ٱلْغُيُوبِ",
+          "ref": "المائـدة: 116"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَالَ لَهَا يَسُوعُ: «مَا لِي وَلَكِ يَا ٱمْرَأَةُ؟ لَمْ تَأْتِ سَاعَتِي بَعْدُ».» (يوحنا 2:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَالَتْ أُمُّهُ لِلْخُدَّامِ: «مَهْمَا قَالَ لَكُمْ فَٱفْعَلُوهُ».» (يوحنا 2:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الأرثوذكسي: صلواتنا لمريم تعبر عن محبتنا لها وبرها؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن محبة مريم وبرها في القرآن بالاقتداء بطهرها وإيمانها لا بدعائها، والكتاب يقول إنها أمة الرب التي قالت ليكن لي بحسب قولك، فالمحبة المشروعة اتباع هديها لا تحويل اسمها إلى صلاة متكررة."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 42"
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَانَ لَكُمْ فِى رَسُولِ ٱللَّهِ أُسْوَةٌ حَسَنَةٌۭ لِّمَن كَانَ يَرْجُوا۟ ٱللَّهَ وَٱلْيَوْمَ ٱلْءَاخِرَ وَذَكَرَ ٱللَّهَ كَثِيرًۭا",
+          "ref": "الأحزاب: 21"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَتْ مَرْيَمُ: «هُوَذَا أَنَا أَمَةُ ٱلرَّبِّ. لِيَكُنْ لِي كَقَوْلِكَ». فَمَضَى مِنْ عِنْدِهَا ٱلْمَلَاكُ.» (لوقا 1:38)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكُونُوا لُطَفَاءَ بَعْضُكُمْ نَحْوَ بَعْضٍ، شَفُوقِينَ، مُتَسَامِحِينَ كَمَا سَامَحَكُمُ ٱللهُ أَيْضًا فِي ٱلْمَسِيحِ.» (أفسس 4:32)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الأرثوذكسي: لماذا تحرمون ما يريح قلوبنا في الصلاة لمريم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن راحة القلب في القرآن بذكر الله وحده لا بدعاء الأموات، والكتاب يقول إن الصلاة لله في الخفاء تحفظ القلب، فالطمأنينة الحقيقية بالدعاء لله الحي السميع لا بتكرار اسم بشرية ماتت منذ قرون."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ ۗ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ",
+          "ref": "الرعد: 28"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتَ فَمَتَى صَلَّيْتَ فَٱدْخُلْ إِلَى مِخْدَعِكَ وَأَغْلِقْ بَابَكَ، وَصَلِّ إِلَى أَبِيكَ ٱلَّذِي فِي ٱلْخَفَاءِ. فَأَبُوكَ ٱلَّذِي يَرَى فِي ٱلْخَفَاءِ يُجَازِيكَ عَلَانِيَةً.» (متى 6:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَحِينَمَا تُصَلُّونَ لَا تُكَرِّرُوا ٱلْكَلَامَ بَاطِلًا كَٱلْأُمَمِ، فَإِنَّهُمْ يَظُنُّونَ أَنَّهُ بِكَثْرَةِ كَلَامِهِمْ يُسْتَجَابُ لَهُمْ.» (متى 6:7)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el ortodoxo: ¿el Ave María es oración bíblica de las palabras del ángel?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el saludo del ángel en Lucas fue una vez y no repetición ritual; la Biblia prohíbe la vana repetición en oración como las naciones, y el Corán hace la invocación solo para Dios, así que tomar las palabras del saludo y repetirlas como oración a María es desviar el contexto a adoración."
+        },
+        {
+          "t": "q",
+          "x": "Di: “La [potestad de dar permiso de] intercesión pertenece por entero a Dios: Suyo [exclusivamente] es el dominio sobre los cielos y la tierra; y, al final, a Él seréis todos devueltos.”",
+          "ref": "Corán 39:44"
+        },
+        {
+          "t": "q",
+          "x": "Sin embargo, vuestro Sustentador dice: “¡Invocadme, [y] os responderé! ¡Ciertamente, los que sean demasiado orgullosos como para adorarme entrarán, humillados, en el infierno!”",
+          "ref": "Corán 40:60"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y entrando el ángel á donde estaba, dijo, ¡Salve, muy favorecida! el Señor es contigo: bendita tú entre las mujeres.» (Lucas 1:28)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y orando, no seáis prolijos, como los Gentiles; que piensan que por su parlería serán oídos.» (Mateo 6:7)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el ortodoxo: ¿la cuerda de oración nos conecta con María y obtenemos su intercesión ante Jesús?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que contar cuentas en una cuerda no crea permiso divino de intercesión, y el Corán limitó la intercesión solo para Dios con su permiso para quien acepta, y prohibió invocar a otro que Dios; la Biblia atribuyó la salvación solo a Dios y no a una supuesta intercesora, así que el número repetido no concede cercanía ni derecho de mediación."
+        },
+        {
+          "t": "q",
+          "x": "Di: “La [potestad de dar permiso de] intercesión pertenece por entero a Dios: Suyo [exclusivamente] es el dominio sobre los cielos y la tierra; y, al final, a Él seréis todos devueltos.”",
+          "ref": "Corán 39:44"
+        },
+        {
+          "t": "q",
+          "x": "DIOS --no hay deidad sino Él, el Viviente, la Fuente Autosubsistente de Todo Ser.Ni la somnolencia ni el sueño se apoderan de Él. Suyo es cuanto hay en los cielos y cuanto hay en la tierra. ¿Quien puede interceder ante Él, si no es con Su venia?Conoce lo está manifiesto ante los hombres y lo que les está oculto, mientras que ellos no abarcan de Su conocimiento sino aquello que Él quiere [que abarquen].Su poder eterno se extiende sobre los cielos y sobre la tierra, y el mantenimiento de estos no le fatiga. Y Él es el altísimo, el grandioso.",
+          "ref": "Corán 2:255"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Yo, yo Jehová; y fuera de mí no hay quien salve.» (Isaías 43:11)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Quién es el que condenará? Cristo es el que murió; más aún, el que también resucitó, quien además está á la diestra de Dios, el que también intercede por nosotros.» (Romanos 8:34)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el ortodoxo: ¿no invocamos a María, solo pedimos su oración?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que pedir la oración de los vivos es lícito, pero pedirla a una muerta ausente es invocarla y no se permite; el Corán afirma que los muertos no oyen, y la Biblia dice que los muertos no saben nada, así que la distinción verbal no cambia la sentencia de invocar a otro que Dios."
+        },
+        {
+          "t": "q",
+          "x": "como tampoco lo son los vivos y los muertos [de corazón].Ciertamente, [Oh Muhámmad,] Dios puede hacer oír a quien Él quiera, mientras que tú no puedes hacer que oigan quienes están [muertos de corazón como los muertos] en sus tumbas:",
+          "ref": "Corán 35:22"
+        },
+        {
+          "t": "q",
+          "x": "¿Y quién puede estar más extraviado que el que invoca, en lugar de Dios, a lo que no habrá de responderle, ni ahora ni en el Día de la Resurrección, y que ni siquiera es consciente de estar siendo invocado, –",
+          "ref": "Corán 46:5"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque los que viven saben que han de morir: mas los muertos nada saben, ni tienen más paga; porque su memoria es puesta en olvido.» (Eclesiastés 9:5)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No alabarán los muertos á JAH, ni cuantos descienden al silencio;» (Salmos 115:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el ortodoxo: ¿María nos oyó en Caná y oye nuestras oraciones?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que Cristo en Caná dijo qué tengo yo contigo, mujer, no ha venido mi hora, y no respondió por invocación de su madre sino con su autoridad; el Corán dice que Cristo es siervo de Dios y no posee para sí ni para su madre beneficio, y la Biblia muestra que el milagro se hizo por orden suya a sus discípulos."
+        },
+        {
+          "t": "q",
+          "x": "Di: “Realmente, no tengo poder para causaros daño ni para dotaros de rectitud.”",
+          "ref": "Corán 72:21"
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que Dios dijo: “¡Oh Jesús, hijo de María! ¿Dijiste acaso a la gente: ‘Adoradme a mí y a mi madre como divinidades junto con Dios’?”[Jesús] respondió: “¡Gloria a Ti! ¿Cómo habría de decir algo que no tengo derecho [a decir]? ¡Si lo hubiera dicho, ciertamente, Tú lo habrías sabido! Tú conoces todo lo que hay en mí, mientras que yo no conozco lo que hay en Ti. En verdad, sólo Tú conoces todo lo que está fuera del alcance de la percepción del ser humano.",
+          "ref": "Corán 5:116"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y dícele Jesús: ¿Qué tengo yo contigo, mujer? aun no ha venido mi hora.» (Juan 2:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Su madre dice á los que servían: Haced todo lo que os dijere.» (Juan 2:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el ortodoxo: ¿nuestras oraciones a María expresan nuestro amor y piedad hacia ella?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que amar a María y honrarla en el Corán es seguir su pureza y su fe y no invocarla; la Biblia dice que ella es sierva del Señor que dijo hágase en mí según tu palabra, así que el amor lícito es seguir su guía y no convertir su nombre en oración repetida."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
+          "ref": "Corán 3:42"
+        },
+        {
+          "t": "q",
+          "x": "VERDADERAMENTE, en el Enviado de Dios tenéis un buen ejemplo para todo aquel que tiene puesta su esperanza [con anhelo y temor] en Dios y en el Último Día, y que recuerda mucho a Dios.",
+          "ref": "Corán 33:21"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces María dijo: He aquí la sierva del Señor; hágase á mí conforme á tu palabra. Y el ángel partió de ella.» (Lucas 1:38)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Antes sed los unos con los otros benignos, misericordiosos, perdonándoos los unos á los otros, como también Dios os perdonó en Cristo.» (Efesios 4:32)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el ortodoxo: ¿por qué prohibís lo que consuela nuestros corazones al orar a María?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la calma del corazón en el Corán es recordando solo a Dios y no invocando a los muertos; la Biblia dice que la oración solo para Dios en secreto guarda el corazón, así que la verdadera tranquilidad es invocando al Dios vivo y oyente y no repitiendo el nombre de una humana muerta hace siglos."
+        },
+        {
+          "t": "q",
+          "x": "aquellos que creen, y cuyos corazones encuentran sosiego en el recuerdo de Dios-- pues, en verdad, en el recuerdo de Dios encuentran los corazones [de los hombres] su sosiego --:",
+          "ref": "Corán 13:28"
+        },
+        {
+          "t": "q",
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas tú, cuando oras, éntrate en tu cámara, y cerrada tu puerta, ora á tu Padre que está en secreto; y tu Padre que ve en secreto, te recompensará en público.» (Mateo 6:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y orando, no seáis prolijos, como los Gentiles; que piensan que por su parlería serán oídos.» (Mateo 6:7)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن الصلاة والدعاء عبادة لله وحده، وأن تحية الملاك مرة لا تكرار طقسي، وأن طلب الصلاة من الأموات دعاء باطل، وأن محبة مريم بالاقتداء بطهرها لا بدعائها من دون الله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que la oración y la invocación son adoración solo para Dios, que el saludo del ángel fue una vez y no repetición ritual, que pedir oración a los muertos es invocación vana, y que amar a María es seguir su pureza y no invocarla fuera de Dios."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "orthodox-0017",
+  "windowId": "orthodox",
+  "number": 17,
+  "status": "published",
+  "titles": {
+    "ar": "مسح المرضى عند الأرثوذكس",
+    "es": "La unción de los enfermos"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هنا نواجه اعتراض مسح المرضى المشهور عند الأرثوذكس: أنه سر يغفر الذنوب ويشفي الجسد، وأن الكاهن وحده يمسح بالزيت، ونرد بأن الشفاء والمغفرة من الله وحده وأن الصلاة والدعاء مباشرة له."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aquí enfrentamos la objeción conocida de la unción de enfermos entre los ortodoxos: que es sacramento que perdona pecados y cura el cuerpo y que solo el sacerdote unge con aceite, y respondemos que la curación y el perdón son solo de Dios y que la oración y la súplica son directas para Él."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الأرثوذكسي: مسح المريض بالزيت يغفر ذنوبه كسر مقدس؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يقرر أن الله يغفر الذنوب جميعًا لمن تاب، والدعاء والاستغفار المباشر كافيان، والكتاب يقول إن من اعترف بخطاياه لله غفر له، ولم يجعل الزيت آلة مغفرة ولا الكاهن مالكًا لها، فالمغفرة لله وحده."
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "q",
+          "x": "وَمَن يَعْمَلْ سُوٓءًا أَوْ يَظْلِمْ نَفْسَهُۥ ثُمَّ يَسْتَغْفِرِ ٱللَّهَ يَجِدِ ٱللَّهَ غَفُورًۭا رَّحِيمًۭا",
+          "ref": "النساء: 110"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَمَرِيضٌ أَحَدٌ بَيْنَكُمْ؟ فَلْيَدْعُ شُيُوخَ ٱلْكَنِيسَةِ فَيُصَلُّوا عَلَيْهِ وَيَدْهُنُوهُ بِزَيْتٍ بِٱسْمِ ٱلرَّبِّ،» (يعقوب 5:14)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الأرثوذكسي: صلاة الكاهن بالزيت تشفي المريض يقينًا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الشفاء بيد الله وحده، والقرآن يقول وإذا مرضت فهو يشفين، والكتاب يقول إن صلاة الإيمان تخلص المريض والرب يقيمه، لكنها صلاة المؤمنين لله لا طقس كاهن يضمن الشفاء، فلا يقين إلا بيد الله."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ",
+          "ref": "الشعراء: 80"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَصَلَاةُ ٱلْإِيمَانِ تَشْفِي ٱلْمَرِيضَ، وَٱلرَّبُّ يُقِيمُهُ، وَإِنْ كَانَ قَدْ فَعَلَ خَطِيَّةً تُغْفَرُ لَهُ.» (يعقوب 5:15)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَمَرِيضٌ أَحَدٌ بَيْنَكُمْ؟ فَلْيَدْعُ شُيُوخَ ٱلْكَنِيسَةِ فَيُصَلُّوا عَلَيْهِ وَيَدْهُنُوهُ بِزَيْتٍ بِٱسْمِ ٱلرَّبِّ،» (يعقوب 5:14)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الأرثوذكسي: يعقوب أمر بدهن المرضى بالزيت والصلاة عليهم كسرًا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن النص في يعقوب ذكر الدهن والصلاة الجماعية للمؤمنين لا سرًا كهنوتيًا مغلقًا، والقرآن يأمر بالدعاء والتداوي، والكتاب يقول إن كان أحد مريضًا فليدع شيوخ الكنيسة فيصلوا عليه أي جماعة المؤمنين، فلا احتكار لطائفة."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ",
+          "ref": "الشعراء: 80"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَمَرِيضٌ أَحَدٌ بَيْنَكُمْ؟ فَلْيَدْعُ شُيُوخَ ٱلْكَنِيسَةِ فَيُصَلُّوا عَلَيْهِ وَيَدْهُنُوهُ بِزَيْتٍ بِٱسْمِ ٱلرَّبِّ،» (يعقوب 5:14)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَصَلَاةُ ٱلْإِيمَانِ تَشْفِي ٱلْمَرِيضَ، وَٱلرَّبُّ يُقِيمُهُ، وَإِنْ كَانَ قَدْ فَعَلَ خَطِيَّةً تُغْفَرُ لَهُ.» (يعقوب 5:15)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الأرثوذكسي: مسح المرضى يجهز النفس للموت والرحيل؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الاستعداد للموت بالتوبة والوصية والذكر لا بطقس زيت أخير، والقرآن يأمر بالتوبة قبل الموت والعمل الصالح، والكتاب يقول إن الله قريب من المنكسر القلب ويخلص المنسحق الروح، فالقلب التائب مستعد لا الجسد المدهون."
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "q",
+          "x": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ ٱلْوَهَّابُ",
+          "ref": "ال عمران: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَرِيبٌ هُوَ ٱلرَّبُّ مِنَ ٱلْمُنْكَسِرِي ٱلْقُلُوبِ، وَيُخَلِّصُ ٱلْمُنْسَحِقِي ٱلرُّوحِ.» (المزامير 34:18)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَأَنَذَا بِٱلْإِثْمِ صُوِّرْتُ، وَبِٱلْخَطِيَّةِ حَبِلَتْ بِي أُمِّي.» (المزامير 51:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الأرثوذكسي: لماذا تنكرون بركة الزيت المقدس في الشفاء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأننا لا ننكر أن يدعو المؤمن بالدواء والدعاء، لكننا ننكر جعل الزيت سرًا يغفر ويشفي بذاته، والقرآن يقرر أن النفع والضر بيد الله وحده، والكتاب يقول إن الله هو الشافي لا الزيت، فالبركة من الله لا من المادة."
+        },
+        {
+          "t": "q",
+          "x": "قُل لَّآ أَمْلِكُ لِنَفْسِى نَفْعًۭا وَلَا ضَرًّا إِلَّا مَا شَآءَ ٱللَّهُ ۚ وَلَوْ كُنتُ أَعْلَمُ ٱلْغَيْبَ لَٱسْتَكْثَرْتُ مِنَ ٱلْخَيْرِ وَمَا مَسَّنِىَ ٱلسُّوٓءُ ۚ إِنْ أَنَا۠ إِلَّا نَذِيرٌۭ وَبَشِيرٌۭ لِّقَوْمٍۢ يُؤْمِنُونَ",
+          "ref": "الأعراف: 188"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ",
+          "ref": "الشعراء: 80"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ: «إِنْ كُنْتَ تَسْمَعُ لِصَوْتِ ٱلرَّبِّ إِلَهِكَ، وَتَصْنَعُ ٱلْحَقَّ فِي عَيْنَيْهِ، وَتَصْغَى إِلَى وَصَايَاهُ وَتَحْفَظُ جَمِيعَ فَرَائِضِهِ، فَمَرَضًا مَا مِمَّا وَضَعْتُهُ عَلَى ٱلْمِصْرِيِّينَ لَا أَضَعُ عَلَيْكَ. فَإِنِّي أَنَا ٱلرَّبُّ شَافِيكَ».» (خروج 15:26)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلَّذِي يَفْدِي مِنَ ٱلْحُفْرَةِ حَيَاتَكِ. ٱلَّذِي يُكَلِّلُكِ بِٱلرَّحْمَةِ وَٱلرَّأْفَةِ.» (المزامير 103:4)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الأرثوذكسي: أليس من الرحمة أن يزور الكاهن المريض ويمسحه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن زيارة المريض والدعاء له رحمة عظيمة في الإسلام، لكنها بالدعاء المباشر لله وخدمة المريض لا بسر كهنوتي مدعى، والقرآن يأمر بالرحمة والبر، والكتاب يقول إن من زار مريضًا فقد زار المسيح، فالزيارة عبادة دون ادعاء سر."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تُحِلُّوا۟ شَعَٰٓئِرَ ٱللَّهِ وَلَا ٱلشَّهْرَ ٱلْحَرَامَ وَلَا ٱلْهَدْىَ وَلَا ٱلْقَلَٰٓئِدَ وَلَآ ءَآمِّينَ ٱلْبَيْتَ ٱلْحَرَامَ يَبْتَغُونَ فَضْلًۭا مِّن رَّبِّهِمْ وَرِضْوَٰنًۭا ۚ وَإِذَا حَلَلْتُمْ فَٱصْطَادُوا۟ ۚ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ أَن صَدُّوكُمْ عَنِ ٱلْمَسْجِدِ ٱلْحَرَامِ أَن تَعْتَدُوا۟ ۘ وَتَعَاوَنُوا۟ عَلَى ٱلْبِرِّ وَٱلتَّقْوَىٰ ۖ وَلَا تَعَاوَنُوا۟ عَلَى ٱلْإِثْمِ وَٱلْعُدْوَٰنِ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۖ إِنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+          "ref": "المائـدة: 2"
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّمَا ٱلصَّدَقَٰتُ لِلْفُقَرَآءِ وَٱلْمَسَٰكِينِ وَٱلْعَٰمِلِينَ عَلَيْهَا وَٱلْمُؤَلَّفَةِ قُلُوبُهُمْ وَفِى ٱلرِّقَابِ وَٱلْغَٰرِمِينَ وَفِى سَبِيلِ ٱللَّهِ وَٱبْنِ ٱلسَّبِيلِ ۖ فَرِيضَةًۭ مِّنَ ٱللَّهِ ۗ وَٱللَّهُ عَلِيمٌ حَكِيمٌۭ",
+          "ref": "التوبة: 60"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنِّي جُعْتُ فَأَطْعَمْتُمُونِي. عَطِشْتُ فَسَقَيْتُمُونِي. كُنْتُ غَرِيبًا فَآوَيْتُمُونِي.» (متى 25:35)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَٱلثَّانِيَةُ مِثْلُهَا: تُحِبُّ قَرِيبَكَ كَنَفْسِكَ.» (متى 22:39)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el ortodoxo: ¿ungir al enfermo con aceite perdona sus pecados como sacramento sagrado?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán afirma que Dios perdona todos los pecados a quien se arrepiente, y la súplica y el pedir perdón directos bastan; la Biblia dice que quien confiesa sus pecados a Dios es perdonado, y no hizo del aceite máquina de perdón ni del sacerdote su dueño, así que el perdón es solo de Dios."
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "q",
+          "x": "Sin embargo, quien obre mal o sea injusto consigo mismo y luego pida perdón a Dios, hallará que Dios es indulgente, dispensador de gracia:",
+          "ref": "Corán 4:110"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Está alguno enfermo entre vosotros? llame á los ancianos de la iglesia, y oren por él, ungiéndole con aceite en el nombre del Señor.» (Santiago 5:14)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el ortodoxo: ¿la oración del sacerdote con aceite cura al enfermo con certeza?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la curación está solo en manos de Dios; el Corán dice y si enfermo, Él es quien me cura, y la Biblia dice que la oración de fe salvará al enfermo y el Señor lo levantará, pero es oración de los creyentes para Dios, no rito de sacerdote que garantice la curación, así que no hay certeza sino en manos de Dios."
+        },
+        {
+          "t": "q",
+          "x": "y cuando caigo enfermo, es Él quien me devuelve la salud,",
+          "ref": "Corán 26:80"
+        },
+        {
+          "t": "q",
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y la oración de fe salvará al enfermo, y el Señor lo levantará; y si estuviere en pecados, le serán perdonados.» (Santiago 5:15)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Está alguno enfermo entre vosotros? llame á los ancianos de la iglesia, y oren por él, ungiéndole con aceite en el nombre del Señor.» (Santiago 5:14)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el ortodoxo: ¿Santiago mandó ungir a los enfermos con aceite y orar por ellos como sacramento?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el texto de Santiago menciona la unción y la oración comunitaria de los creyentes, no un sacramento sacerdotal cerrado; el Corán manda la súplica y buscar tratamiento, y la Biblia dice si alguno está enfermo, llame a los ancianos de la Iglesia y oren por él, es decir a la comunidad de creyentes, así que no hay monopolio de una clase."
+        },
+        {
+          "t": "q",
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
+        },
+        {
+          "t": "q",
+          "x": "y cuando caigo enfermo, es Él quien me devuelve la salud,",
+          "ref": "Corán 26:80"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Está alguno enfermo entre vosotros? llame á los ancianos de la iglesia, y oren por él, ungiéndole con aceite en el nombre del Señor.» (Santiago 5:14)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y la oración de fe salvará al enfermo, y el Señor lo levantará; y si estuviere en pecados, le serán perdonados.» (Santiago 5:15)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el ortodoxo: ¿la unción de enfermos prepara el alma para la muerte y la partida?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que prepararse para la muerte es con arrepentimiento, testamento y recuerdo de Dios, no con rito final de aceite; el Corán manda el arrepentimiento antes de la muerte y la obra buena, y la Biblia dice que Dios está cerca del quebrantado de corazón y salva al de espíritu abatido, así que está preparado el corazón arrepentido, no el cuerpo ungido."
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "q",
+          "x": "\"¡Oh Sustentador nuestro! No hagas que nuestros corazones se desvíen de la verdad después de habernos guiado; y concédenos el regalo de Tu misericordia: en verdad, Tú eres el [verdadero] Dador de Regalos.",
+          "ref": "Corán 3:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Cercano está Jehová á los quebrantados de corazón; y salvará á los contritos de espíritu.» (Salmos 34:18)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «He aquí, en maldad he sido formado, y en pecado me concibió mi madre.» (Salmos 51:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el ortodoxo: ¿por qué negáis la bendición del aceite sagrado en la curación?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que no negamos que el creyente súplique con medicina y oración, pero negamos hacer del aceite un sacramento que perdona y cura por sí mismo; el Corán afirma que el beneficio y el daño están solo en manos de Dios, y la Biblia dice que Dios es quien sana, no el aceite, así que la bendición viene de Dios y no de la materia."
+        },
+        {
+          "t": "q",
+          "x": "Di [Oh Profeta]: “No está en mi poder atraer hacia mí beneficios ni evitarme los daños, salvo en lo que Dios quiera. Y si conociera lo que está fuera del alcance de la percepción humana, ciertamente abundaría en bienes y el mal no me habría tocado. No soy sino un advertidor y un portador de buenas nuevas para gentes dispuestas a creer.”",
+          "ref": "Corán 7:188"
+        },
+        {
+          "t": "q",
+          "x": "y cuando caigo enfermo, es Él quien me devuelve la salud,",
+          "ref": "Corán 26:80"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y dijo: Si oyeres atentamente la voz de Jehová tu Dios, é hicieres lo recto delante de sus ojos, y dieres oído á sus mandamientos, y guardares todos sus estatutos, ninguna enfermedad de las que envié á los Egipcios te enviaré á ti; porque yo soy Jehová tu Sanador.» (Éxodo 15:26)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El que rescata del hoyo tu vida, el que te corona de favores y misericordias;» (Salmos 103:4)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el ortodoxo: ¿no es misericordia que el sacerdote visite al enfermo y le unge?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que visitar al enfermo y orar por él es gran misericordia en el Islam, pero es con súplica directa a Dios y servicio al enfermo, no con supuesto sacramento sacerdotal; el Corán manda misericordia y bondad, y la Biblia dice que quien visitó a un enfermo visitó a Cristo, así que la visita es adoración sin pretender sacramento."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! No profanéis los símbolos que Dios ha establecido, ni el mes sagrado [de la Peregrinación], ni las ofrendas engalanadas, ni a quienes acuden al Templo Inviolable buscando el favor de su Sustentador y Su complacencia; y [sólo] una vez finalizada vuestra peregrinación podréis cazar.Y no dejéis que vuestro odio hacia aquellos que os impiden el acceso a la Casa Inviolable de Adoración os lleve a transgredir: sino al contrario, colaborad en fomentar la virtud y la consciencia de Dios, y no colaboréis en fomentar la maldad y la enemistad; y manteneos conscientes de Dios: ¡pues, ciertamente, Dios es severo castigando!",
+          "ref": "Corán 5:2"
+        },
+        {
+          "t": "q",
+          "x": "Las ofrendas dadas por Dios son sólo para los pobres, los necesitados, los que se ocupan de ellas, aquellos cuyos corazones deben ser reconciliados, para la liberación de seres humanos de la esclavitud, [para] aquellos que están agobiados por deudas, [para toda lucha] por la causa de Dios y [para] el viajero: [esta es] una prescripción de Dios --y Dios es omnisciente, sabio.",
+          "ref": "Corán 9:60"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque tuve hambre, y me disteis de comer; tuve sed, y me disteis de beber; fuí huésped, y me recogisteis;» (Mateo 25:35)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y el segundo es semejante á éste: Amarás á tu prójimo como á ti mismo.» (Mateo 22:39)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن المغفرة والشفاء من الله وحده، وأن الدعاء والزيارة والتداوي مشروع بلا سر كهنوتي محتكر، وأن نص يعقوب في الصلاة الجماعية لا في احتكار طقس المغفرة والشفاء للمريض."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que el perdón y la curación son solo de Dios, que la súplica, la visita y el tratamiento son lícitos sin sacramento sacerdotal monopolizador, y que el texto de Santiago trata de la oración comunitaria, no del monopolio del rito de perdón y curación del enfermo."
+        }
+      ]
+    }
+  }
+}

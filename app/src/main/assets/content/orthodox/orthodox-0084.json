@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "id": "orthodox-0084",
+  "windowId": "orthodox",
+  "number": 84,
+  "status": "published",
+  "titles": {
+    "ar": "لا إكراه في الدين",
+    "es": "No hay coacción en la religión"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يقول الأرثوذكسي إن التاريخ يثبت أن الإسلام فرض دينه بالسيف، ونرد بأن القرآن نص صراحة على نفي الإكراه، والكتاب يبين أن المسيح نهى عن السيف في نشر رسالته، وأن القتال المشروع لدفع العدوان لا لفرض الإيمان."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el ortodoxo dice que la historia prueba que el Islam impuso su religión con la espada, y respondemos que el Corán declaró expresamente la negación de coacción, y que la Biblia muestra que Cristo prohibió la espada para difundir su mensaje, y que el combate lícito es para repeler la agresión y no para imponer la fe."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الأرثوذكسي: الإسلام انتشر بالسيف فهو دين إكراه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن نص صراحة لا إكراه في الدين قد تبين الرشد من الغي، وقال أفأنت تكره الناس حتى يكونوا مؤمنين، والإسلام انتشر بالدعوة والتجارة والأخلاق في آسيا وإفريقيا بلا جيوش إكراه، فالدعوى تناقض النص والتاريخ معًا."
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "q",
+          "x": "وَلَوْ شَآءَ رَبُّكَ لَءَامَنَ مَن فِى ٱلْأَرْضِ كُلُّهُمْ جَمِيعًا ۚ أَفَأَنتَ تُكْرِهُ ٱلنَّاسَ حَتَّىٰ يَكُونُوا۟ مُؤْمِنِينَ",
+          "ref": "يونس: 99"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «رُدَّ سَيْفَكَ إِلَى مَكَانِهِ. لِأَنَّ كُلَّ ٱلَّذِينَ يَأْخُذُونَ ٱلسَّيْفَ بِٱلسَّيْفِ يَهْلِكُونَ!» (متى 26:52)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَجَابَ يَسُوعُ: «مَمْلَكَتِي لَيْسَتْ مِنْ هَذَا ٱلْعَالَمِ. لَوْ كَانَتْ مَمْلَكَتِي مِنْ هَذَا ٱلْعَالَمِ، لَكَانَ خُدَّامِي يُجَاهِدُونَ لِكَيْ لَا أُسَلَّمَ إِلَى ٱلْيَهُودِ. وَلَكِنِ ٱلْآنَ لَيْسَتْ مَمْلَكَتِي مِنْ هُنَا».» (يوحنا 18:36)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الأرثوذكسي: آية السيف تأمر بقتال الناس حتى يسلموا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن سياق آيات القتال في القرآن قتال من يقاتلنا ويعتدي علينا في سياق الدفاع، ولا إكراه في الدين حاكم عليها، والكتاب يقول إن من أخذ السيف بالسيف يهلك، فالقتال المشروع رد العدوان لا فرض العقيدة."
+        },
+        {
+          "t": "q",
+          "x": "وَقَٰتِلُوا۟ فِى سَبِيلِ ٱللَّهِ ٱلَّذِينَ يُقَٰتِلُونَكُمْ وَلَا تَعْتَدُوٓا۟ ۚ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْمُعْتَدِينَ",
+          "ref": "البقرة: 190"
+        },
+        {
+          "t": "q",
+          "x": "وَقَٰتِلُوهُمْ حَتَّىٰ لَا تَكُونَ فِتْنَةٌۭ وَيَكُونَ ٱلدِّينُ لِلَّهِ ۖ فَإِنِ ٱنتَهَوْا۟ فَلَا عُدْوَٰنَ إِلَّا عَلَى ٱلظَّٰلِمِينَ",
+          "ref": "البقرة: 193"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَإِن جَنَحُوا۟ لِلسَّلْمِ فَٱجْنَحْ لَهَا وَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+          "ref": "الأنفال: 61"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «رُدَّ سَيْفَكَ إِلَى مَكَانِهِ. لِأَنَّ كُلَّ ٱلَّذِينَ يَأْخُذُونَ ٱلسَّيْفَ بِٱلسَّيْفِ يَهْلِكُونَ!» (متى 26:52)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَجَابَ يَسُوعُ: «مَمْلَكَتِي لَيْسَتْ مِنْ هَذَا ٱلْعَالَمِ. لَوْ كَانَتْ مَمْلَكَتِي مِنْ هَذَا ٱلْعَالَمِ، لَكَانَ خُدَّامِي يُجَاهِدُونَ لِكَيْ لَا أُسَلَّمَ إِلَى ٱلْيَهُودِ. وَلَكِنِ ٱلْآنَ لَيْسَتْ مَمْلَكَتِي مِنْ هُنَا».» (يوحنا 18:36)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الأرثوذكسي: الحملات الصليبية رد فعل للجهاد الإسلامي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يأذن بالقتال لدفع الظلم والاعتداء ويحرم البغي، والحملات الصليبية حروب أطلقها بابوات روما بدعوى تحرير القبر مع دوافع استعمار، والكتاب ينهى عن سفك الدم البريء، فالقياس معكوس تاريخيًا ونصيًا."
+        },
+        {
+          "t": "q",
+          "x": "أُذِنَ لِلَّذِينَ يُقَٰتَلُونَ بِأَنَّهُمْ ظُلِمُوا۟ ۚ وَإِنَّ ٱللَّهَ عَلَىٰ نَصْرِهِمْ لَقَدِيرٌ",
+          "ref": "الحج: 39"
+        },
+        {
+          "t": "q",
+          "x": "وَقَٰتِلُوا۟ فِى سَبِيلِ ٱللَّهِ ٱلَّذِينَ يُقَٰتِلُونَكُمْ وَلَا تَعْتَدُوٓا۟ ۚ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْمُعْتَدِينَ",
+          "ref": "البقرة: 190"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَجَابَ يَسُوعُ: «مَمْلَكَتِي لَيْسَتْ مِنْ هَذَا ٱلْعَالَمِ. لَوْ كَانَتْ مَمْلَكَتِي مِنْ هَذَا ٱلْعَالَمِ، لَكَانَ خُدَّامِي يُجَاهِدُونَ لِكَيْ لَا أُسَلَّمَ إِلَى ٱلْيَهُودِ. وَلَكِنِ ٱلْآنَ لَيْسَتْ مَمْلَكَتِي مِنْ هُنَا».» (يوحنا 18:36)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَرْجُلُهُمْ إِلَى ٱلشَّرِّ تَجْرِي، وَتُسْرِعُ إِلَى سَفْكِ ٱلدَّمِ ٱلزَّكِيِّ. أَفْكَارُهُمْ أَفْكَارُ إِثْمٍ. فِي طُرُقِهِمِ ٱغْتِصَابٌ وَسَحْقٌ.» (إشعياء 59:7)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الأرثوذكسي: لماذا لا تقبلون النصارى في دار الإسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن أمر بحفظ كنائسهم وأديرتهم وصلواتهم في بلاد المسلمين بالعهد والذمة، وأن يدافع عن دور العبادة كلها، والكتاب يدعو إلى العدل والسلام مع الجميع، فالقبول بالعيش المشترك ثابت نصيًا وتاريخيًا."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ أُخْرِجُوا۟ مِن دِيَٰرِهِم بِغَيْرِ حَقٍّ إِلَّآ أَن يَقُولُوا۟ رَبُّنَا ٱللَّهُ ۗ وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍۢ لَّهُدِّمَتْ صَوَٰمِعُ وَبِيَعٌۭ وَصَلَوَٰتٌۭ وَمَسَٰجِدُ يُذْكَرُ فِيهَا ٱسْمُ ٱللَّهِ كَثِيرًۭا ۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓ ۗ إِنَّ ٱللَّهَ لَقَوِىٌّ عَزِيزٌ",
+          "ref": "الحج: 40"
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الأرثوذكسي: المسيح أمر بالسيف فانتشار المسيحية سلمي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسيح في الكتاب نهى بطرس من أخذ السيف وقال مملكتي ليست من هذا العالم، فانتشار المسيحية لاحقًا ارتبط بإمبراطوريات وحروب دينية كالاستعمار، والقرآن يقرر لا إكراه في الدين، فالمقارنة التاريخية تنقلب على مدعيها."
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "q",
+          "x": "وَلَوْ شَآءَ رَبُّكَ لَءَامَنَ مَن فِى ٱلْأَرْضِ كُلُّهُمْ جَمِيعًا ۚ أَفَأَنتَ تُكْرِهُ ٱلنَّاسَ حَتَّىٰ يَكُونُوا۟ مُؤْمِنِينَ",
+          "ref": "يونس: 99"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «رُدَّ سَيْفَكَ إِلَى مَكَانِهِ. لِأَنَّ كُلَّ ٱلَّذِينَ يَأْخُذُونَ ٱلسَّيْفَ بِٱلسَّيْفِ يَهْلِكُونَ!» (متى 26:52)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَجَابَ يَسُوعُ: «مَمْلَكَتِي لَيْسَتْ مِنْ هَذَا ٱلْعَالَمِ. لَوْ كَانَتْ مَمْلَكَتِي مِنْ هَذَا ٱلْعَالَمِ، لَكَانَ خُدَّامِي يُجَاهِدُونَ لِكَيْ لَا أُسَلَّمَ إِلَى ٱلْيَهُودِ. وَلَكِنِ ٱلْآنَ لَيْسَتْ مَمْلَكَتِي مِنْ هُنَا».» (يوحنا 18:36)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الأرثوذكسي: أليس لا إكراه مجرد شعار بلا تطبيق؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن دستور المدينة وعهود الخلفاء مع أهل الذمة حفظت الكنائس والأموال والنفوس قرونًا، والقرآن يأمر بالبر والقسط مع من لم يقاتلنا، والكتاب يدعو إلى العدل، فالتطبيق التاريخي موثق في العهود والوقائع معًا."
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ أُخْرِجُوا۟ مِن دِيَٰرِهِم بِغَيْرِ حَقٍّ إِلَّآ أَن يَقُولُوا۟ رَبُّنَا ٱللَّهُ ۗ وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍۢ لَّهُدِّمَتْ صَوَٰمِعُ وَبِيَعٌۭ وَصَلَوَٰتٌۭ وَمَسَٰجِدُ يُذْكَرُ فِيهَا ٱسْمُ ٱللَّهِ كَثِيرًۭا ۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓ ۗ إِنَّ ٱللَّهَ لَقَوِىٌّ عَزِيزٌ",
+          "ref": "الحج: 40"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَكُلُّ مَا تُرِيدُونَ أَنْ يَفْعَلَ ٱلنَّاسُ بِكُمُ ٱفْعَلُوا هَكَذَا أَنْتُمْ أَيْضًا بِهِمْ، لِأَنَّ هَذَا هُوَ ٱلنَّامُوسُ وَٱلْأَنْبِيَاءُ.» (متى 7:12)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el ortodoxo: ¿el Islam se extendió con la espada y es religión de coacción?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán declaró expresamente no hay coacción en la religión, pues se distinguió el camino recto del extravío, y dijo ¿acaso fuerzas a la gente a ser creyente?; el Islam se extendió con la llamada, el comercio y la moral en Asia y África sin ejércitos de coacción, así que la pretensión contradice texto e historia juntos."
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "q",
+          "x": "Y [así es:] si tu Sustentador hubiera querido, ciertamente todos los habitantes de la tierra, absolutamente todos, habrían creído: ¿piensas, acaso, que podrías tú obligar a la gente a creer,",
+          "ref": "Corán 10:99"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vuelve tu espada á su lugar; porque todos los que tomaren espada, á espada perecerán.» (Mateo 26:52)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Respondió Jesús: Mi reino no es de este mundo: si de este mundo fuera mi reino, mis servidores pelearían para que yo no fuera entregado á los Judíos: ahora, pues, mi reino no es de aquí.» (Juan 18:36)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el ortodoxo: ¿el versículo de la espada manda combatir a la gente hasta que se hagan musulmanes?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el contexto de los versículos de combate en el Corán es combatir a quien nos combate y nos agrede en contexto defensivo, y no hay coacción en la religión lo gobierna, y la Biblia dice que quien toma espada perece por espada, así que el combate lícito es repeler la agresión y no imponer la creencia."
+        },
+        {
+          "t": "q",
+          "x": "Y COMBATID por la causa de Dios a aquellos que os combatan, pero no cometáis agresión --pues, ciertamente, Dios no ama a los agresores.",
+          "ref": "Corán 2:190"
+        },
+        {
+          "t": "q",
+          "x": "Por tanto, combatidles hasta que cese la opresión y la adoración esté consagrada por entero a Dios; pero si cesan, deben acabar todas las hostilidades, salvo contra aquellos que [deliberadamente] hacen el mal.",
+          "ref": "Corán 2:193"
+        },
+        {
+          "t": "q",
+          "x": "Pero si se inclinan a la paz, inclínate tú también, y confía en Dios: ¡en verdad, sólo Él todo lo oye, todo lo sabe!",
+          "ref": "Corán 8:61"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vuelve tu espada á su lugar; porque todos los que tomaren espada, á espada perecerán.» (Mateo 26:52)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Respondió Jesús: Mi reino no es de este mundo: si de este mundo fuera mi reino, mis servidores pelearían para que yo no fuera entregado á los Judíos: ahora, pues, mi reino no es de aquí.» (Juan 18:36)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el ortodoxo: ¿las cruzadas fueron reacción a la yihad islámica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán permite combatir para repeler injusticia y agresión y prohíbe el abuso, y las cruzadas fueron guerras lanzadas por papas de Roma con pretexto de liberar el sepulcro y motivos coloniales; la Biblia prohíbe derramar sangre inocente, así que la analogía es inversa histórica y textualmente."
+        },
+        {
+          "t": "q",
+          "x": "LES ESTÁ PERMITIDO [combatir] a aquellos que son víctimas de una agresión injusta --y, ciertamente, Dios tiene en verdad poder para auxiliarles-- :",
+          "ref": "Corán 22:39"
+        },
+        {
+          "t": "q",
+          "x": "Y COMBATID por la causa de Dios a aquellos que os combatan, pero no cometáis agresión --pues, ciertamente, Dios no ama a los agresores.",
+          "ref": "Corán 2:190"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Respondió Jesús: Mi reino no es de este mundo: si de este mundo fuera mi reino, mis servidores pelearían para que yo no fuera entregado á los Judíos: ahora, pues, mi reino no es de aquí.» (Juan 18:36)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sus pies corren al mal, y se apresuran para derramar la sangre inocente; sus pensamientos, pensamientos de iniquidad, destrucción y quebrantamiento en sus caminos.» (Isaías 59:7)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el ortodoxo: ¿por qué no aceptáis a los cristianos en la casa del Islam?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán mandó guardar sus iglesias, monasterios y oraciones en países musulmanes por pacto y protección, y defender todos los lugares de culto, y la Biblia llama a justicia y paz con todos, así que la aceptación de la convivencia está probada textual e históricamente."
+        },
+        {
+          "t": "q",
+          "x": "aquellos que han sido expulsados de sus hogares, contra todo derecho, sólo por haber dicho: \"¡Nuestro Sustentador es Dios!\"Pues, si Dios no hubiera permitido que la gente se defendiera a sí misma unos contra otros, [todos] los monasterios, iglesias, sinagogas y mezquitas --en [todos] los cuales se menciona el nombre de Dios en abundancia-- habrían sido [ya] destruidos.Y Dios, sin duda, ha de auxiliar a quien auxilia a Su causa: pues, ciertamente, Dios es en verdad fuerte, todopoderoso,",
+          "ref": "Corán 22:40"
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el ortodoxo: ¿Cristo mandó la espada y la expansión del cristianismo es pacífica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que Cristo en la Biblia prohibió a Pedro tomar la espada y dijo mi reino no es de este mundo, así que la expansión posterior del cristianismo se ligó a imperios y guerras religiosas como el colonialismo, y el Corán afirma que no hay coacción en la religión, así que la comparación histórica se vuelve contra quien la pretende."
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "q",
+          "x": "Y [así es:] si tu Sustentador hubiera querido, ciertamente todos los habitantes de la tierra, absolutamente todos, habrían creído: ¿piensas, acaso, que podrías tú obligar a la gente a creer,",
+          "ref": "Corán 10:99"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vuelve tu espada á su lugar; porque todos los que tomaren espada, á espada perecerán.» (Mateo 26:52)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Respondió Jesús: Mi reino no es de este mundo: si de este mundo fuera mi reino, mis servidores pelearían para que yo no fuera entregado á los Judíos: ahora, pues, mi reino no es de aquí.» (Juan 18:36)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el ortodoxo: ¿no hay coacción no es mera consigna sin aplicación?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la constitución de Medina y los pactos de los califas con la gente protegida guardaron iglesias, bienes y vidas durante siglos, y el Corán manda bondad y justicia con quien no nos combate; la Biblia llama a la justicia, así que la aplicación histórica está documentada en pactos y hechos juntos."
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "q",
+          "x": "aquellos que han sido expulsados de sus hogares, contra todo derecho, sólo por haber dicho: \"¡Nuestro Sustentador es Dios!\"Pues, si Dios no hubiera permitido que la gente se defendiera a sí misma unos contra otros, [todos] los monasterios, iglesias, sinagogas y mezquitas --en [todos] los cuales se menciona el nombre de Dios en abundancia-- habrían sido [ya] destruidos.Y Dios, sin duda, ha de auxiliar a quien auxilia a Su causa: pues, ciertamente, Dios es en verdad fuerte, todopoderoso,",
+          "ref": "Corán 22:40"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.» (Mateo 7:12)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت نفي الإكراه صراحة في القرآن، وأن قتاله دفاعي ضد العدوان لا فرض عقيدة، وأن الحملات الصليبية حروب بابوية بدوافع سياسية، وأن عهود الذمة حفظت الكنائس والنفوس، وأن المسيح نهى عن السيف في رسالته."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban la negación expresa de coacción en el Corán, que su combate es defensivo contra agresión y no imposición de creencia, que las cruzadas fueron guerras papales con motivos políticos, que los pactos de protección guardaron iglesias y vidas, y que Cristo prohibió la espada en su mensaje."
+        }
+      ]
+    }
+  }
+}

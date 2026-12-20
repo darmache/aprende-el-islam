@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "orthodox-0055",
+  "windowId": "orthodox",
+  "number": 55,
+  "status": "published",
+  "titles": {
+    "ar": "النار والجنة والتطهير",
+    "es": "El infierno, el cielo y el purgatorio"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هنا نواجه اعتراض التطهير الوسيط المشهور عند الأرثوذكس: أن النفوس تتطهر وتقف أمام محاكم روحية تنفعها صلوات الأحياء، وأن الجنة والنار بيد الكنيسة تعينهما، ونرد بأن القرآن يجعل المصير لله وحده بالحساب، والكتاب لا يذكر مطهرًا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aquí enfrentamos la objeción conocida de la purificación intermedia entre los ortodoxos: que las almas se purifican y pasan ante tribunales espirituales a los que aprovechan oraciones de vivos y que Paraíso e Infierno están en manos de la Iglesia que los asigna, y respondemos que el Corán hace el destino solo para Dios por el juicio, y que la Biblia no menciona purgatorio."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الأرثوذكسي: هناك تطهير وسيط للنفوس قبل الحساب النهائي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن لا يذكر بين الدنيا والجنة محطة تطهير وسيطة، بل حسابًا واحدًا ثم جنة أو نارًا أبديتين، والكتاب نفسه لا يذكر مطهرًا ولا محاكم أرواح وسيطة تنفعها صلوات الأحياء، فالعقيدة تطور كنسي بعد قرون بلا نص وحي."
+        },
+        {
+          "t": "q",
+          "x": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًۭا يَرَهُۥ",
+          "ref": "الزلزلة: 7"
+        },
+        {
+          "t": "q",
+          "x": "وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍۢ شَرًّۭا يَرَهُۥ",
+          "ref": "الزلزلة: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَمَا وُضِعَ لِلنَّاسِ أَنْ يَمُوتُوا مَرَّةً ثُمَّ بَعْدَ ذَلِكَ ٱلدَّيْنُونَةُ،» (عبرانيين 9:27)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الأرثوذكسي: صلواتنا عن الموتى تنقص مدة عذابهم الوسيط؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يقرر أن كل نفس تجزى بما عملت ولا ينفع ميتًا قداس حي، وأن الدعاء للميت بالرحمة بإذن الله لا شراء تخفيف عذاب، والكتاب يقول إن الإنسان يحصد ما زرع، فلا تخفيف لعقاب بصلاوات عن الغير."
+        },
+        {
+          "t": "q",
+          "x": "أَلَّا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ",
+          "ref": "النجم: 38"
+        },
+        {
+          "t": "q",
+          "x": "وَأَن لَّيْسَ لِلْإِنسَٰنِ إِلَّا مَا سَعَىٰ",
+          "ref": "النجم: 39"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَضِلُّوا! ٱللهُ لَا يُشْمَخُ عَلَيْهِ. فَإِنَّ ٱلَّذِي يَزْرَعُهُ ٱلْإِنْسَانُ إِيَّاهُ يَحْصُدُ أَيْضًا.» (غلاطية 6:7)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مَا ٱلْمَنْفَعَةُ يَا إِخْوَتِي إِنْ قَالَ أَحَدٌ إِنَّ لَهُ إِيمَانًا وَلَكِنْ لَيْسَ لَهُ أَعْمَالٌ، هَلْ يَقْدِرُ ٱلْإِيمَانُ أَنْ يُخَلِّصَهُ؟» (يعقوب 2:14)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الأرثوذكسي: الكنيسة تعين مصائر النفوس بالحروم والغفران؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يجعل الحساب لله وحده وكل نفس بما كسبت رهينة، والكتاب يقول إن الله ديان كل الناس، فلا تعيين كنسي لمصير ولا صكوك غفران تشتري الجنة، والمصير بالعمل والتوبة وفضل الله وحده."
+        },
+        {
+          "t": "q",
+          "x": "كُلُّ نَفْسٍۭ بِمَا كَسَبَتْ رَهِينَةٌ",
+          "ref": "المدثر: 38"
+        },
+        {
+          "t": "q",
+          "x": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًۭا يَرَهُۥ",
+          "ref": "الزلزلة: 7"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَمَا وُضِعَ لِلنَّاسِ أَنْ يَمُوتُوا مَرَّةً ثُمَّ بَعْدَ ذَلِكَ ٱلدَّيْنُونَةُ،» (عبرانيين 9:27)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ ٱلْآبَ لَا يَدِينُ أَحَدًا، بَلْ قَدْ أَعْطَى كُلَّ ٱلدَّيْنُونَةِ لِلِٱبْنِ،» (يوحنا 5:22)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الأرثوذكسي: النار الأبدية ظلم فلا بد من تطهير مؤقت؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يقرر عدل الله وكرمه ورحمته، وأن النار جزاء من أصر على الكفر والظلم بلا توبة، والكتاب يقول إن الله لا يريد هلاك أحد، فالأبدية للمعاند المصر لا للعاصي التائب الذي يغفر الله له."
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱللَّهَ لَا يَغْفِرُ أَن يُشْرَكَ بِهِۦ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَن يَشَآءُ ۚ وَمَن يُشْرِكْ بِٱللَّهِ فَقَدِ ٱفْتَرَىٰٓ إِثْمًا عَظِيمًا",
+          "ref": "النساء: 48"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قُلْ لَهُمْ: حَيٌّ أَنَا، يَقُولُ ٱلسَّيِّدُ ٱلرَّبُّ، إِنِّي لَا أُسَرُّ بِمَوْتِ ٱلشِّرِّيرِ، بَلْ بِأَنْ يَرْجِعَ ٱلشِّرِّيرُ عَنْ طَرِيقِهِ وَيَحْيَا. اِرْجِعُوا، ٱرْجِعُوا عَنْ طُرُقِكُمُ ٱلرَّدِيئَةِ! فَلِمَاذَا تَمُوتُونَ يَابَيْتَ إِسْرَائِيلَ؟» (حزقيال 33:11)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الأرثوذكسي: الجنة لا يدخلها من لم يتطهر كاملًا في الوسيط؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يبين أن الله يغفر الذنوب جميعًا لمن تاب ويدخل الجنة بفضله، ولا يحتاج طهارة نار مؤقتة بعد التوبة الصادقة، والكتاب يقول إن دم المسيح يطهر من كل خطية لمن آمن، مع أننا ننكر الصلب، فالطهارة بالتوبة والإيمان."
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَسَارِعُوٓا۟ إِلَىٰ مَغْفِرَةٍۢ مِّن رَّبِّكُمْ وَجَنَّةٍ عَرْضُهَا ٱلسَّمَٰوَٰتُ وَٱلْأَرْضُ أُعِدَّتْ لِلْمُتَّقِينَ",
+          "ref": "ال عمران: 133"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكِنْ إِنْ سَلَكْنَا فِي ٱلنُّورِ كَمَا هُوَ فِي ٱلنُّورِ، فَلَنَا شَرِكَةٌ بَعْضِنَا مَعَ بَعْضٍ، وَدَمُ يَسُوعَ ٱلْمَسِيحِ ٱبْنِهِ يُطَهِّرُنَا مِنْ كُلِّ خَطِيَّةٍ.» (1 يوحنا 1:7)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الأرثوذكسي: لماذا تنكرون ما تفعله الصلوات للأموات؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسلم يدعو للميت بالرحمة والمغفرة بإذن الله، ولا يدعي أن صلاته تشتري تخفيف نار أو تنقل المصير، والقرآن يقرر أن كل نفس بما كسبت رهينة، والكتاب يقول إن الإنسان يحصد ما زرع، فالدعاء بالرحمة مشروع وشراء التخفيف باطل."
+        },
+        {
+          "t": "q",
+          "x": "كُلُّ نَفْسٍۭ بِمَا كَسَبَتْ رَهِينَةٌ",
+          "ref": "المدثر: 38"
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ جَآءُو مِنۢ بَعْدِهِمْ يَقُولُونَ رَبَّنَا ٱغْفِرْ لَنَا وَلِإِخْوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلْإِيمَٰنِ وَلَا تَجْعَلْ فِى قُلُوبِنَا غِلًّۭا لِّلَّذِينَ ءَامَنُوا۟ رَبَّنَآ إِنَّكَ رَءُوفٌۭ رَّحِيمٌ",
+          "ref": "الحشر: 10"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَضِلُّوا! ٱللهُ لَا يُشْمَخُ عَلَيْهِ. فَإِنَّ ٱلَّذِي يَزْرَعُهُ ٱلْإِنْسَانُ إِيَّاهُ يَحْصُدُ أَيْضًا.» (غلاطية 6:7)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مَا ٱلْمَنْفَعَةُ يَا إِخْوَتِي إِنْ قَالَ أَحَدٌ إِنَّ لَهُ إِيمَانًا وَلَكِنْ لَيْسَ لَهُ أَعْمَالٌ، هَلْ يَقْدِرُ ٱلْإِيمَانُ أَنْ يُخَلِّصَهُ؟» (يعقوب 2:14)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el ortodoxo: ¿hay purificación intermedia de las almas antes del juicio final?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán no menciona entre este mundo y el Paraíso una estación intermedia de purificación, sino un único juicio y luego Paraíso o fuego eterno; la Biblia misma no menciona purgatorio ni tribunales intermedios de almas a los que aprovechen oraciones de vivos, así que la creencia es evolución eclesiástica tras siglos sin texto de revelación."
+        },
+        {
+          "t": "q",
+          "x": "Y, entonces, quien haya hecho el peso de un átomo de bien, lo verá;",
+          "ref": "Corán 99:7"
+        },
+        {
+          "t": "q",
+          "x": "y quien haya hecho el peso de un átomo de mal, lo verá.",
+          "ref": "Corán 99:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y de la manera que está establecido á los hombres que mueran una vez, y después el juicio;» (Hebreos 9:27)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el ortodoxo: ¿nuestras oraciones por los muertos disminuyen su castigo intermedio?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán afirma que cada alma será recompensada por lo que hizo y a un muerto no le aprovecha una liturgia de un vivo, y suplicar por el muerto con misericordia es con permiso de Dios y no compra de alivio de castigo; la Biblia dice que el ser humano cosecha lo que siembra, así que no hay alivio de castigo con oraciones por otro."
+        },
+        {
+          "t": "q",
+          "x": "que nadie habrá de cargar con la carga de otro;",
+          "ref": "Corán 53:38"
+        },
+        {
+          "t": "q",
+          "x": "que no contará para el hombre sino aquello por lo que se esfuerza;",
+          "ref": "Corán 53:39"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No os engañéis: Dios no puede ser burlado: que todo lo que el hombre sembrare, eso también segará.» (Gálatas 6:7)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Hermanos míos, ¿qué aprovechará si alguno dice que tiene fe, y no tiene obras? ¿Podrá la fe salvarle?» (Santiago 2:14)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el ortodoxo: ¿la Iglesia asigna los destinos de las almas con excomuniones e indulgencias?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán hace el juicio solo para Dios y cada alma está empeñada por lo que ganó, y la Biblia dice que Dios es juzgador de todos; así que no hay asignación eclesiástica de destino ni indulgencias que compren el Paraíso, y el destino es por obra, arrepentimiento y favor solo de Dios."
+        },
+        {
+          "t": "q",
+          "x": "[En el Día del Juicio,] cada ser humano será rehén del [mal] que haya hecho –",
+          "ref": "Corán 74:38"
+        },
+        {
+          "t": "q",
+          "x": "Y, entonces, quien haya hecho el peso de un átomo de bien, lo verá;",
+          "ref": "Corán 99:7"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y de la manera que está establecido á los hombres que mueran una vez, y después el juicio;» (Hebreos 9:27)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque el Padre á nadie juzga, mas todo el juicio dió al Hijo;» (Juan 5:22)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el ortodoxo: ¿el fuego eterno es injusticia y debe haber purificación temporal?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán afirma la justicia, generosidad y misericordia de Dios, y que el fuego es castigo de quien insiste en incredulidad e injusticia sin arrepentimiento; la Biblia dice que Dios no quiere que nadie perezca, así que la eternidad es para el obstinado que insiste y no para el pecador arrepentido a quien Dios perdona."
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "q",
+          "x": "EN VERDAD, Dios no perdona que se atribuya divinidad a nada excepto a Él, pero perdona lo que es más leve a quien Él quiere: pues quien atribuye divinidad a algo junto con Dios ha urdido en verdad un enorme delito.",
+          "ref": "Corán 4:48"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Diles: Vivo yo, dice el Señor Jehová, que no quiero la muerte del impío, sino que se torne el impío de su camino, y que viva. Volveos, volveos de vuestros malos caminos: ¿y por qué moriréis, oh casa de Israel?» (Ezequiel 33:11)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el ortodoxo: ¿quien no se purificó por completo en el intermedio no entra al Paraíso?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán dice que Dios perdona todos los pecados a quien se arrepiente y entra al Paraíso con su favor, y no necesita purificación de fuego temporal tras el arrepentimiento sincero; la Biblia dice que la sangre de Cristo limpia de todo pecado a quien cree, aunque negamos la crucifixión, así que la purificación es por arrepentimiento y fe."
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "q",
+          "x": "Y competid entre vosotros por conseguir el perdón de vuestro Sustentador y un jardín tan vasto como los cielos y la tierra, que ha sido preparado para los conscientes de Dios;",
+          "ref": "Corán 3:133"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas si andamos en luz, como él está en luz, tenemos comunión entre nosotros, y la sangre de Jesucristo su Hijo nos limpia de todo pecado.» (1 Juan 1:7)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el ortodoxo: ¿por qué negáis lo que hacen las oraciones por los muertos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el musulmán suplica por el muerto con misericordia y perdón con permiso de Dios, y no pretende que su oración compre alivio de fuego o traslade el destino; el Corán afirma que cada alma está empeñada por lo que ganó, y la Biblia dice que el ser humano cosecha lo que siembra, así que suplicar misericordia es lícito y comprar alivio es vano."
+        },
+        {
+          "t": "q",
+          "x": "[En el Día del Juicio,] cada ser humano será rehén del [mal] que haya hecho –",
+          "ref": "Corán 74:38"
+        },
+        {
+          "t": "q",
+          "x": "Y los que vienen después de ellos imploran: “¡Oh Sustentador nuestro! Perdónanos nuestros pecados, y también a esos hermanos nuestros que nos precedieron en la fe, y no permitas que nuestros corazones abriguen pensamientos o sentimientos impropios hacia [ninguno de] los que han llegado a creer. ¡Oh Sustentador nuestro! ¡Realmente, Tú eres compasivo, dispensador de gracia!”",
+          "ref": "Corán 59:10"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No os engañéis: Dios no puede ser burlado: que todo lo que el hombre sembrare, eso también segará.» (Gálatas 6:7)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Hermanos míos, ¿qué aprovechará si alguno dice que tiene fe, y no tiene obras? ¿Podrá la fe salvarle?» (Santiago 2:14)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن القرآن لا يذكر مطهرًا وسيطًا، وأن الحساب والجنة والنار لله وحده بإذنه وفضله، وأن الصلوات والغفرانات الكنسية لا تخفف عقابًا ولا تشتري جنة، وأن التائب يدخل الجنة بفضل الله بالتوبة والإيمان."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que el Corán no menciona purgatorio intermedio, que juicio, Paraíso e Infierno son solo de Dios con su permiso y favor, que oraciones e indulgencias eclesiásticas no alivian castigo ni compran Paraíso, y que el arrepentido entra al Paraíso por favor de Dios con arrepentimiento y fe."
+        }
+      ]
+    }
+  }
+}

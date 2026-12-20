@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "orthodox-0021",
+  "windowId": "orthodox",
+  "number": 21,
+  "status": "published",
+  "titles": {
+    "ar": "المجامع المسكونية والبطريركية",
+    "es": "Los concilios ecuménicos y el patriarcado"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هنا نواجه اعتراض المجامع المشهور عند الأرثوذكس: أنها ملهمة ومعصومة، وأن البطريركية تحفظها، ونرد بأن المجامع قرارات بشرية تاريخية متنازع عليها، وأن سلطة روما والقسطنطينية المركزية لا أصل لها في وحي المسيح."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aquí enfrentamos la objeción conocida de los concilios entre los ortodoxos: que son inspirados e infalibles y que el patriarcado los guarda, y respondemos que los concilios son decisiones humanas históricas disputadas, y que la autoridad central de Roma y Constantinopla no tiene origen en la revelación de Cristo."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الأرثوذكسي: مجامع الكنيسة ملهمة من الروح القدس فقراراتها حق؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن مجمع أورشليم في أعمال الرسل قرر بأنه حسن عند الروح القدس ونحن، لكن مجامع لاحقة كنيقية قررت ألوهية الابن ومساواته بالآب بقرار بشري بعد ثلاثة قرون، والقرآن يقرر أن الله أحد، فلا عصمة لمجامع تخالف صريح الوحي."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ قَدْ رَأَى ٱلرُّوحُ ٱلْقُدُسُ وَنَحْنُ، أَنْ لَا نَضَعَ عَلَيْكُمْ ثِقْلًا أَكْثَرَ، غَيْرَ هَذِهِ ٱلْأَشْيَاءِ ٱلْوَاجِبَةِ:» (أعمال الرسل 15:28)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الأرثوذكسي: البطريركية المسكونية مركز الأرثوذكس فطاعتها واجبة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن نهى عن اتخاذ الأحبار والرهبان أربابًا من دون الله، والبطريركية مؤسسة بشرية مركزية تطورت تاريخيًا، والكتاب يقول يجب أن يطاع الله أكثر من الناس، فلا طاعة مطلقة لبطريرك في مخالفة الوحي."
+        },
+        {
+          "t": "q",
+          "x": "ٱتَّخَذُوٓا۟ أَحْبَارَهُمْ وَرُهْبَٰنَهُمْ أَرْبَابًۭا مِّن دُونِ ٱللَّهِ وَٱلْمَسِيحَ ٱبْنَ مَرْيَمَ وَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوٓا۟ إِلَٰهًۭا وَٰحِدًۭا ۖ لَّآ إِلَٰهَ إِلَّا هُوَ ۚ سُبْحَٰنَهُۥ عَمَّا يُشْرِكُونَ",
+          "ref": "التوبة: 31"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ بُطْرُسُ وَٱلرُّسُلُ وَقَالُوا: «يَنْبَغِي أَنْ يُطَاعَ ٱللهُ أَكْثَرَ مِنَ ٱلنَّاسِ.» (أعمال الرسل 5:29)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الأرثوذكسي: المجامع حفظت العقيدة من الهرطقات عبر القرون؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المجامع نفسها قسمت الكنيسة في الانشقاق الشرقي الغربي، وحفظت بعض الحقوق وفرضت عقائد بشرية كالثالوث، والقرآن يقرر أن الله حافظ دينه ومهيمن على الكتاب، والكتاب يدعو إلى الوحدة في الحق لا في قرارات المجامع المتنازع عليها."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًۭا وَلَا تَفَرَّقُوا۟ ۚ وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءًۭ فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِۦٓ إِخْوَٰنًۭا وَكُنتُمْ عَلَىٰ شَفَا حُفْرَةٍۢ مِّنَ ٱلنَّارِ فَأَنقَذَكُم مِّنْهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَهْتَدُونَ",
+          "ref": "ال عمران: 103"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِيَكُونَ ٱلْجَمِيعُ وَاحِدًا، كَمَا أَنَّكَ أَنْتَ أَيُّهَا ٱلْآبُ فِيَّ وَأَنَا فِيكَ، لِيَكُونُوا هُمْ أَيْضًا وَاحِدًا فِينَا، لِيُؤْمِنَ ٱلْعَالَمُ أَنَّكَ أَرْسَلْتَنِي.» (يوحنا 17:21)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكِنَّنِي أَطْلُبُ إِلَيْكُمْ أَيُّهَا ٱلْإِخْوَةُ، بِٱسْمِ رَبِّنَا يَسُوعَ ٱلْمَسِيحِ، أَنْ تَقُولُوا جَمِيعُكُمْ قَوْلًا وَاحِدًا، وَلَا يَكُونَ بَيْنَكُمُ ٱنْشِقَاقَاتٌ، بَلْ كُونُوا كَامِلِينَ فِي فِكْرٍ وَاحِدٍ وَرَأْيٍ وَاحِدٍ،» (1 كورنثوس 1:10)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الأرثوذكسي: لماذا لا تقبلون قرارات مجمع نيقية وأنتم تؤمنون بالمسيح؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الإيمان بالمسيح لا يلزم قبول قرار بشري بعده بثلاثة قرون جعله إلهًا مساويًا للآب، والقرآن يقرر أن المسيح عبد الله ورسوله وكلمته، والكتاب يقول إن الآب أعظم من الابن، فالرد بنص المسيح لا بقرار المجمع."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "q",
+          "x": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+          "ref": "الإخلاص: 4"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «سَمِعْتُمْ أَنِّي قُلْتُ لَكُمْ: أَنَا أَذْهَبُ ثُمَّ آتِي إِلَيْكُمْ. لَوْ كُنْتُمْ تُحِبُّونَنِي لَكُنْتُمْ تَفْرَحُونَ لِأَنِّي قُلْتُ أَمْضِي إِلَى ٱلْآبِ، لِأَنَّ أَبِي أَعْظَمُ مِنِّي.» (يوحنا 14:28)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الأرثوذكسي: اجتماع الأساقفة في المجمع يمثل روح الله بيننا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن حضور الأساقفة لا يعصم من الخطأ، وقد تناقضت المجامع وتصارعت على السلطة والسياسة والقومية، والقرآن يقرر أن الحق من الله وأن النزاع يرد إليه، والكتاب يقول اختبروا كل شيء وتمسكوا بالحسن، فلا عصمة لحضور بشري."
+        },
+        {
+          "t": "q",
+          "x": "فَلِذَٰلِكَ فَٱدْعُ ۖ وَٱسْتَقِمْ كَمَآ أُمِرْتَ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ ۖ وَقُلْ ءَامَنتُ بِمَآ أَنزَلَ ٱللَّهُ مِن كِتَٰبٍۢ ۖ وَأُمِرْتُ لِأَعْدِلَ بَيْنَكُمُ ۖ ٱللَّهُ رَبُّنَا وَرَبُّكُمْ ۖ لَنَآ أَعْمَٰلُنَا وَلَكُمْ أَعْمَٰلُكُمْ ۖ لَا حُجَّةَ بَيْنَنَا وَبَيْنَكُمُ ۖ ٱللَّهُ يَجْمَعُ بَيْنَنَا ۖ وَإِلَيْهِ ٱلْمَصِيرُ",
+          "ref": "الشورى: 15"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِۦ عِلْمٌ ۚ إِنَّ ٱلسَّمْعَ وَٱلْبَصَرَ وَٱلْفُؤَادَ كُلُّ أُو۟لَٰٓئِكَ كَانَ عَنْهُ مَسْـُٔولًۭا",
+          "ref": "الإسراء: 36"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱمْتَحِنُوا كُلَّ شَيْءٍ، تَمَسَّكُوا بِٱلْحَسَنِ.» (1 تسالونيكي 5:21)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الأرثوذكسي: بدون مجامع وبطريركية تتشتت الأرثوذكسية وتضيع؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن التشتت وقع مع وجود المجامع والبطريركية نفسها قوميًا وسياسيًا، والوحدة الحقيقية بالعودة إلى توحيد الله واتباع رسله، والقرآن يأمر بالاعتصام بحبل الله جميعًا ولا تفرقوا، والكتاب يدعو إلى الوحدة في الإيمان والحق، فالحفظ بالوحي لا بالمؤسسة."
+        },
+        {
+          "t": "q",
+          "x": "وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًۭا وَلَا تَفَرَّقُوا۟ ۚ وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءًۭ فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِۦٓ إِخْوَٰنًۭا وَكُنتُمْ عَلَىٰ شَفَا حُفْرَةٍۢ مِّنَ ٱلنَّارِ فَأَنقَذَكُم مِّنْهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَهْتَدُونَ",
+          "ref": "ال عمران: 103"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلَّذِينَ فَرَّقُوا۟ دِينَهُمْ وَكَانُوا۟ شِيَعًۭا لَّسْتَ مِنْهُمْ فِى شَىْءٍ ۚ إِنَّمَآ أَمْرُهُمْ إِلَى ٱللَّهِ ثُمَّ يُنَبِّئُهُم بِمَا كَانُوا۟ يَفْعَلُونَ",
+          "ref": "الأنعام: 159"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِيَكُونَ ٱلْجَمِيعُ وَاحِدًا، كَمَا أَنَّكَ أَنْتَ أَيُّهَا ٱلْآبُ فِيَّ وَأَنَا فِيكَ، لِيَكُونُوا هُمْ أَيْضًا وَاحِدًا فِينَا، لِيُؤْمِنَ ٱلْعَالَمُ أَنَّكَ أَرْسَلْتَنِي.» (يوحنا 17:21)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكِنَّنِي أَطْلُبُ إِلَيْكُمْ أَيُّهَا ٱلْإِخْوَةُ، بِٱسْمِ رَبِّنَا يَسُوعَ ٱلْمَسِيحِ، أَنْ تَقُولُوا جَمِيعُكُمْ قَوْلًا وَاحِدًا، وَلَا يَكُونَ بَيْنَكُمُ ٱنْشِقَاقَاتٌ، بَلْ كُونُوا كَامِلِينَ فِي فِكْرٍ وَاحِدٍ وَرَأْيٍ وَاحِدٍ،» (1 كورنثوس 1:10)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el ortodoxo: ¿los concilios de la Iglesia son inspirados por el Espíritu Santo y sus decisiones son verdad?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el concilio de Jerusalén en Hechos decidió que pareció bien al Espíritu Santo y a nosotros, pero concilios posteriores como Nicea decidieron la divinidad del Hijo y su igualdad con el Padre por decisión humana tres siglos después; el Corán afirma que Dios es uno, así que no hay infalibilidad para concilios que contradicen el texto claro de la revelación."
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Que ha parecido bien al Espíritu Santo, y á nosotros, no imponeros ninguna carga más que estas cosas necesarias:» (Hechos 15:28)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el ortodoxo: ¿el patriarcado ecuménico es centro de los ortodoxos y obedecerle es deber?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán prohibió tomar a rabinos y monjes por señores fuera de Dios, y el patriarcado es institución humana central desarrollada históricamente; la Biblia dice que es necesario obedecer a Dios antes que a los hombres, así que no hay obediencia absoluta a un patriarca contra la revelación."
+        },
+        {
+          "t": "q",
+          "x": "Han tomado a sus rabinos y a sus monjes --y también al Ungido, hijo de María-- por señores suyos junto con Dios,cuando se les ordenó que no adorasen sino al Dios Único --no hay deidad sino Él: ¡absolutamente distante está Él, en Su infinita gloria, de todo a lo que hacen partícipe en Su divinidad!",
+          "ref": "Corán 9:31"
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo Pedro y los apóstoles, dijeron: Es menester obedecer á Dios antes que á los hombres.» (Hechos 5:29)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el ortodoxo: ¿los concilios guardaron la doctrina de las herejías por los siglos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que los propios concilios dividieron a la Iglesia en el cisma oriental-occidental, guardaron algunas verdades e impusieron doctrinas humanas como la Trinidad; el Corán afirma que Dios guarda su religión y domina el Libro, y la Biblia llama a la unidad en la verdad, no en decisiones conciliares disputadas."
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "Y aferráos, todos juntos, al pacto con Dios y no os separéis. Y recordad las bendiciones que Dios os ha concedido: y cómo, cuando erais enemigos, unió vuestros corazones, de forma que por Su bendición habéis llegado a ser hermanos; y [cómo, cuando] estabais al borde de un abismo de fuego, os libró de él.Así os explica Dios Sus mensajes, para que podáis hallar la guía,",
+          "ref": "Corán 3:103"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Para que todos sean una cosa; como tú, oh Padre, en mí, y yo en ti, que también ellos sean en nosotros una cosa: para que el mundo crea que tú me enviaste.» (Juan 17:21)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Os ruego pues, hermanos, por el nombre de nuestro Señor Jesucristo, que habléis todos una misma cosa, y que no haya entre vosotros disensiones, antes seáis perfectamente unidos en una misma mente y en un mismo parecer.» (1 Corintios 1:10)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el ortodoxo: ¿por qué no aceptáis las decisiones de Nicea si creéis en Cristo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que creer en Cristo no obliga a aceptar una decisión humana tres siglos después que lo hizo Dios igual al Padre; el Corán afirma que Cristo es siervo de Dios, su enviado y su palabra, y la Biblia dice que el Padre es mayor que el Hijo, así que la respuesta es con el texto de Cristo y no con la decisión conciliar."
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "q",
+          "x": "“y nada hay que pueda ser comparado con Él.”",
+          "ref": "Corán 112:4"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Habéis oído cómo yo os he dicho: Voy, y vengo á vosotros. Si me amaseis, ciertamente os gozaríais, porque he dicho que voy al Padre: porque el Padre mayor es que yo.» (Juan 14:28)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el ortodoxo: ¿la reunión de obispos en concilio representa al Espíritu de Dios entre nosotros?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la presencia de obispos no protege del error, y los concilios se contradijeron y disputaron por poder, política y nacionalismo; el Corán afirma que la verdad es de Dios y la disputa se le devuelve, y la Biblia dice examinadlo todo y retened lo bueno, así que la presencia humana no es infalible."
+        },
+        {
+          "t": "q",
+          "x": "Por esto, llama, pues, [a toda la humanidad], y persevera en el camino recto, como te ha sido ordenado [por Dios]; y no sigas sus caprichos, sino di:“Creo en toda la revelación que Dios ha hecho descender; y me ha sido ordenado que promueva la equidad en vuestras discrepancias. Dios es nuestro Sustentador y también vuestro Sustentador. Nuestro será el fruto de nuestras acciones y vuestro el fruto de las vuestras. Entre nosotros y vosotros no hay discusión: Dios nos reunirá a todos –pues hacia Él es el retorno.”",
+          "ref": "Corán 42:15"
+        },
+        {
+          "t": "q",
+          "x": "Y no te ocupes de aquello de lo que no tienes conocimiento: ¡en verdad, el oído, la vista y el corazón --todos ellos-- habrán de responder por ello [en el Día del Juicio]!",
+          "ref": "Corán 17:36"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Examinadlo todo; retened lo bueno.» (1 Tesalonicenses 5:21)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el ortodoxo: ¿sin concilios ni patriarcado se dispersa la ortodoxia y se pierde?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la dispersión ocurrió con los propios concilios y el patriarcado presentes nacional y políticamente, y la unidad verdadera es volver al monoteísmo de Dios y seguir a sus enviados; el Corán manda asirse todos al pacto de Dios y no dividirse, y la Biblia llama a la unidad en la fe y la verdad, así que la guarda es por la revelación y no por la institución."
+        },
+        {
+          "t": "q",
+          "x": "Y aferráos, todos juntos, al pacto con Dios y no os separéis. Y recordad las bendiciones que Dios os ha concedido: y cómo, cuando erais enemigos, unió vuestros corazones, de forma que por Su bendición habéis llegado a ser hermanos; y [cómo, cuando] estabais al borde de un abismo de fuego, os libró de él.Así os explica Dios Sus mensajes, para que podáis hallar la guía,",
+          "ref": "Corán 3:103"
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, con aquellos que han roto la unidad de su religión convirtiéndose en sectas, tú nada tienes que ver. En verdad, su caso se remite a Dios: y, en su momento, Él les hará entender lo que hacían.",
+          "ref": "Corán 6:159"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Para que todos sean una cosa; como tú, oh Padre, en mí, y yo en ti, que también ellos sean en nosotros una cosa: para que el mundo crea que tú me enviaste.» (Juan 17:21)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Os ruego pues, hermanos, por el nombre de nuestro Señor Jesucristo, que habléis todos una misma cosa, y que no haya entre vosotros disensiones, antes seáis perfectamente unidos en una misma mente y en un mismo parecer.» (1 Corintios 1:10)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن المجامع قرارات بشرية تاريخية متنازع عليها، وأن نيقية قررت عقيدة بشرية مخالفة للتوحيد، وأن البطريركية مؤسسة مركزية لا طاعة مطلقة لها، وأن الوحدة بالوحي والحق لا بالمؤسسة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que los concilios son decisiones humanas históricas disputadas, que Nicea decidió una doctrina humana contraria al monoteísmo, que el patriarcado es institución central sin obediencia absoluta, y que la unidad es por la revelación y la verdad, no por la institución."
+        }
+      ]
+    }
+  }
+}

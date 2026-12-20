@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "orthodox-0071",
+  "windowId": "orthodox",
+  "number": 71,
+  "status": "published",
+  "titles": {
+    "ar": "القديس بولس وأسفاره",
+    "es": "San Pablo y sus cartas"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هنا نواجه تقديس بولس المشهور عند الأرثوذكس: أنه رسول المسيح وملهم في أسفاره، وأن تعاليمه كتعليم المسيح، ونرد بأنه بشر مجتهد اختلف مع الأناجيل في مواضع الناموس والخلاص، والقرآن لا يذكره رسولًا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aquí enfrentamos la santificación conocida de Pablo entre los ortodoxos: que es apóstol de Cristo e inspirado en sus cartas y que sus enseñanzas son como las de Cristo, y respondemos que fue un ser humano diligente que difirió de los Evangelios en pasajes de ley y salvación, y que el Corán no lo menciona como enviado."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الأرثوذكسي: بولس رسول المسيح وملهم في رسائله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الكتاب يصور بولس بشرًا مجتهدًا اختلف مع بطرس وبشّر في الأمم، ولم يثبت وحيًا خاصًا له في الأناجيل، والقرآن لم يذكره في قائمة الرسل، فدعوى الإلهام لرسائله تقليد كنسي لا نص من المسيح."
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّآ أَوْحَيْنَآ إِلَيْكَ كَمَآ أَوْحَيْنَآ إِلَىٰ نُوحٍۢ وَٱلنَّبِيِّۦنَ مِنۢ بَعْدِهِۦ ۚ وَأَوْحَيْنَآ إِلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَٰرُونَ وَسُلَيْمَٰنَ ۚ وَءَاتَيْنَا دَاوُۥدَ زَبُورًۭا",
+          "ref": "النساء: 163"
+        },
+        {
+          "t": "q",
+          "x": "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٍۢ مِّن رِّجَالِكُمْ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّۦنَ ۗ وَكَانَ ٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمًۭا",
+          "ref": "الأحزاب: 40"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بُولُسُ، رَسُولٌ لَا مِنَ ٱلنَّاسِ وَلَا بِإِنْسَانٍ، بَلْ بِيَسُوعَ ٱلْمَسِيحِ وَٱللهِ ٱلْآبِ ٱلَّذِي أَقَامَهُ مِنَ ٱلْأَمْوَاتِ،» (غلاطية 1:1)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَلَمَّا حَصَلَ لِبُولُسَ وَبَرْنَابَا مُنَازَعَةٌ وَمُبَاحَثَةٌ لَيْسَتْ بِقَلِيلَةٍ مَعَهُمْ، رَتَّبُوا أَنْ يَصْعَدَ بُولُسُ وَبَرْنَابَا وَأُنَاسٌ آخَرُونَ مِنْهُمْ إِلَى ٱلرُّسُلِ وَٱلْمَشَايِخِ إِلَى أُورُشَلِيمَ مِنْ أَجْلِ هَذِهِ ٱلْمَسْأَلَةِ.» (أعمال الرسل 15:2)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الأرثوذكسي: تعاليم بولس عن النعمة كتعليم المسيح؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسيح في الأناجيل ركز على التوبة والعمل وحفظ الوصايا، وبولس ركز على التبرير بالإيمان وحده في رومية، والقرآن يقرن الإيمان بالعمل دائمًا، والكتاب يقول إن الإيمان بلا أعمال ميت، فالاختلاف تعليمي جوهري لا مجرد شرح."
+        },
+        {
+          "t": "q",
+          "x": "۞ قَالَتِ ٱلْأَعْرَابُ ءَامَنَّا ۖ قُل لَّمْ تُؤْمِنُوا۟ وَلَٰكِن قُولُوٓا۟ أَسْلَمْنَا وَلَمَّا يَدْخُلِ ٱلْإِيمَٰنُ فِى قُلُوبِكُمْ ۖ وَإِن تُطِيعُوا۟ ٱللَّهَ وَرَسُولَهُۥ لَا يَلِتْكُم مِّنْ أَعْمَٰلِكُمْ شَيْـًٔا ۚ إِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌ",
+          "ref": "الحجرات: 14"
+        },
+        {
+          "t": "q",
+          "x": "وَبَشِّرِ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ أَنَّ لَهُمْ جَنَّٰتٍۢ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ ۖ كُلَّمَا رُزِقُوا۟ مِنْهَا مِن ثَمَرَةٍۢ رِّزْقًۭا ۙ قَالُوا۟ هَٰذَا ٱلَّذِى رُزِقْنَا مِن قَبْلُ ۖ وَأُتُوا۟ بِهِۦ مُتَشَٰبِهًۭا ۖ وَلَهُمْ فِيهَآ أَزْوَٰجٌۭ مُّطَهَّرَةٌۭ ۖ وَهُمْ فِيهَا خَٰلِدُونَ",
+          "ref": "البقرة: 25"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذًا نَحْسِبُ أَنَّ ٱلْإِنْسَانَ يَتَبَرَّرُ بِٱلْإِيمَانِ بِدُونِ أَعْمَالِ ٱلنَّامُوسِ.» (رومية 3:28)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَكَذَا ٱلْإِيمَانُ أَيْضًا، إِنْ لَمْ يَكُنْ لَهُ أَعْمَالٌ، مَيِّتٌ فِي ذَاتِهِ.» (يعقوب 2:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الأرثوذكسي: بولس قال إن الناموس لعنة حرره المسيح منها؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يقرر أن التوراة هدى ونور وأن من حكم بغير ما أنزل الله فأولئك هم الظالمون، ولم يجعل التحرر من الناموس إلغاء للوصايا الأخلاقية، والكتاب نفسه يقول إن المسيح لم يأت لينقض بل ليكمل، فتعاليم بولس عن اللعنة تفسيره لا تعليم المسيح."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّآ أَنزَلْنَا ٱلتَّوْرَىٰةَ فِيهَا هُدًۭى وَنُورٌۭ ۚ يَحْكُمُ بِهَا ٱلنَّبِيُّونَ ٱلَّذِينَ أَسْلَمُوا۟ لِلَّذِينَ هَادُوا۟ وَٱلرَّبَّٰنِيُّونَ وَٱلْأَحْبَارُ بِمَا ٱسْتُحْفِظُوا۟ مِن كِتَٰبِ ٱللَّهِ وَكَانُوا۟ عَلَيْهِ شُهَدَآءَ ۚ فَلَا تَخْشَوُا۟ ٱلنَّاسَ وَٱخْشَوْنِ وَلَا تَشْتَرُوا۟ بِـَٔايَٰتِى ثَمَنًۭا قَلِيلًۭا ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَٰٓئِكَ هُمُ ٱلْكَٰفِرُونَ",
+          "ref": "المائـدة: 44"
+        },
+        {
+          "t": "q",
+          "x": "وَلْيَحْكُمْ أَهْلُ ٱلْإِنجِيلِ بِمَآ أَنزَلَ ٱللَّهُ فِيهِ ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَٰٓئِكَ هُمُ ٱلْفَٰسِقُونَ",
+          "ref": "المائـدة: 47"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««لَا تَظُنُّوا أَنِّي جِئْتُ لِأَنْقُضَ ٱلنَّامُوسَ أَوِ ٱلْأَنْبِيَاءَ. مَا جِئْتُ لِأَنْقُضَ بَلْ لِأُكَمِّلَ.» (متى 5:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلْمَسِيحُ ٱفْتَدَانَا مِنْ لَعْنَةِ ٱلنَّامُوسِ، إِذْ صَارَ لَعْنَةً لِأَجْلِنَا، لِأَنَّهُ مَكْتُوبٌ: «مَلْعُونٌ كُلُّ مَنْ عُلِّقَ عَلَى خَشَبَةٍ».» (غلاطية 3:13)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الأرثوذكسي: بولس أسس المسيحية العالمية فهو رسول الأمم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسيح أرسل إلى بني إسرائيل ولم يأمر بتبشير الأمم بتعليم جديد، وبولس نشر في الإمبراطورية الرومانية بعد قرون، والقرآن يبين أن عيسى رسول إلى قومه، والكتاب يذكر بولس مبشرًا في آسيا وأوروبا باجتهاده لا بمأمورية من المسيح الحية."
+        },
+        {
+          "t": "q",
+          "x": "وَرَسُولًا إِلَىٰ بَنِىٓ إِسْرَٰٓءِيلَ أَنِّى قَدْ جِئْتُكُم بِـَٔايَةٍۢ مِّن رَّبِّكُمْ ۖ أَنِّىٓ أَخْلُقُ لَكُم مِّنَ ٱلطِّينِ كَهَيْـَٔةِ ٱلطَّيْرِ فَأَنفُخُ فِيهِ فَيَكُونُ طَيْرًۢا بِإِذْنِ ٱللَّهِ ۖ وَأُبْرِئُ ٱلْأَكْمَهَ وَٱلْأَبْرَصَ وَأُحْىِ ٱلْمَوْتَىٰ بِإِذْنِ ٱللَّهِ ۖ وَأُنَبِّئُكُم بِمَا تَأْكُلُونَ وَمَا تَدَّخِرُونَ فِى بُيُوتِكُمْ ۚ إِنَّ فِى ذَٰلِكَ لَءَايَةًۭ لَّكُمْ إِن كُنتُم مُّؤْمِنِينَ",
+          "ref": "ال عمران: 49"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَ عِيسَى ٱبْنُ مَرْيَمَ يَٰبَنِىٓ إِسْرَٰٓءِيلَ إِنِّى رَسُولُ ٱللَّهِ إِلَيْكُم مُّصَدِّقًۭا لِّمَا بَيْنَ يَدَىَّ مِنَ ٱلتَّوْرَىٰةِ وَمُبَشِّرًۢا بِرَسُولٍۢ يَأْتِى مِنۢ بَعْدِى ٱسْمُهُۥٓ أَحْمَدُ ۖ فَلَمَّا جَآءَهُم بِٱلْبَيِّنَٰتِ قَالُوا۟ هَٰذَا سِحْرٌۭ مُّبِينٌۭ",
+          "ref": "الصف: 6"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَبَعْدَ مَا ٱجْتَازُوا فِي فِرِيجِيَّةَ وَكُورَةِ غَلَاطِيَّةَ، مَنَعَهُمُ ٱلرُّوحُ ٱلْقُدُسُ أَنْ يَتَكَلَّمُوا بِٱلْكَلِمَةِ فِي أَسِيَّا.» (أعمال الرسل 16:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلَّذِي بِهِ، لِأَجْلِ ٱسْمِهِ، قَبِلْنَا نِعْمَةً وَرِسَالَةً، لِإِطَاعَةِ ٱلْإِيمَانِ فِي جَمِيعِ ٱلْأُمَمِ،» (رومية 1:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الأرثوذكسي: لماذا ترفضون رسائل بولس وهي في كتابكم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسلم يأخذ من الكتاب ما وافق التوحيد وترك ما خالف القرآن من تعاليم بولس عن التبرير والناموس، والقرآن جعل نفسه مهيمنًا على الكتاب، والكتاب نفسه يقرر أن الإيمان بلا أعمال ميت، فالرفض انتقائي بالميزان القرآني لا رفضًا مطلقًا للنصوص."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "۞ قَالَتِ ٱلْأَعْرَابُ ءَامَنَّا ۖ قُل لَّمْ تُؤْمِنُوا۟ وَلَٰكِن قُولُوٓا۟ أَسْلَمْنَا وَلَمَّا يَدْخُلِ ٱلْإِيمَٰنُ فِى قُلُوبِكُمْ ۖ وَإِن تُطِيعُوا۟ ٱللَّهَ وَرَسُولَهُۥ لَا يَلِتْكُم مِّنْ أَعْمَٰلِكُمْ شَيْـًٔا ۚ إِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌ",
+          "ref": "الحجرات: 14"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَكَذَا ٱلْإِيمَانُ أَيْضًا، إِنْ لَمْ يَكُنْ لَهُ أَعْمَالٌ، مَيِّتٌ فِي ذَاتِهِ.» (يعقوب 2:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذًا نَحْسِبُ أَنَّ ٱلْإِنْسَانَ يَتَبَرَّرُ بِٱلْإِيمَانِ بِدُونِ أَعْمَالِ ٱلنَّامُوسِ.» (رومية 3:28)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الأرثوذكسي: أليس بولس شهيد الإيمان فهو قديس معصوم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الشهادة التاريخية لا تثبت عصمة تعليمية ولا إلهامًا، والقرآن لا يذكر بولس في الرسل ويجعل العصمة للأنبياء في التبليغ، والكتاب يصور بولس مدافعًا عن نفسه ومجادلًا بطرس، فالاحترام للتاريخ لا عصمة للأسفار."
+        },
+        {
+          "t": "q",
+          "x": "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٍۢ مِّن رِّجَالِكُمْ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّۦنَ ۗ وَكَانَ ٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمًۭا",
+          "ref": "الأحزاب: 40"
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّآ أَوْحَيْنَآ إِلَيْكَ كَمَآ أَوْحَيْنَآ إِلَىٰ نُوحٍۢ وَٱلنَّبِيِّۦنَ مِنۢ بَعْدِهِۦ ۚ وَأَوْحَيْنَآ إِلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَٰرُونَ وَسُلَيْمَٰنَ ۚ وَءَاتَيْنَا دَاوُۥدَ زَبُورًۭا",
+          "ref": "النساء: 163"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكِنْ لَمَّا أَتَى بُطْرُسُ إِلَى أَنْطَاكِيَةَ قَاوَمْتُهُ مُواجَهَةً، لِأَنَّهُ كَانَ مَلُومًا.» (غلاطية 2:11)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَحَدَثَ لِي وَأَنَا ذَاهِبٌ وَمُتَقَرِّبٌ إِلَى دِمَشْقَ أَنَّهُ نَحْوَ نِصْفِ ٱلنَّهَارِ، بَغْتَةً أَبْرَقَ حَوْلِي مِنَ ٱلسَّمَاءِ نُورٌ عَظِيمٌ.» (أعمال الرسل 22:6)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el ortodoxo: ¿Pablo es apóstol de Cristo e inspirado en sus cartas?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la Biblia presenta a Pablo como ser humano diligente que discrepó con Pedro y predicó entre las naciones, y no probó revelación especial para él en los Evangelios; el Corán no lo mencionó en la lista de enviados, así que la pretensión de inspiración para sus cartas es tradición eclesiástica y no texto de Cristo."
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, te hemos inspirado [Oh Profeta] como inspiramos a Noé y a todos los profetas después de él --e inspiramos a Abraham, a Ismail, a Isaac, a Jacob y a sus descendientes, incluyendo a Jesús, Job, Jonás, Aarón y Salomón; y dimos a David un libro de sabiduría divina;",
+          "ref": "Corán 4:163"
+        },
+        {
+          "t": "q",
+          "x": "[Y sabed, Oh creyentes, que] Muhámmad no es el padre de ninguno de vuestros hombres, sino el Enviado de Dios y el Sello de todos los Profetas. Y Dios tiene en verdad pleno conocimiento de todo.",
+          "ref": "Corán 33:40"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «PABLO, apóstol, (no de los hombres, ni por hombre, mas por Jesucristo y por Dios el Padre, que lo resucitó de los muertos),» (Gálatas 1:1)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, suscitada una disensión y contienda no pequeña á Pablo y á Bernabé contra ellos, determinaron que subiesen Pablo y Bernabé á Jerusalem, y algunos otros de ellos, á los apóstoles y á los ancianos, sobre esta cuestión.» (Hechos 15:2)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el ortodoxo: ¿las enseñanzas de Pablo sobre la gracia son como las de Cristo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que Cristo en los Evangelios insistió en arrepentimiento, obra y guardar mandamientos, y Pablo insistió en justificación solo por fe en Romanos; el Corán une siempre la fe a la obra, y la Biblia dice que la fe sin obras está muerta, así que la diferencia es doctrinal sustancial y no mera explicación."
+        },
+        {
+          "t": "q",
+          "x": "LOS BEDUINOS dicen: “Hemos llegado a creer.”Di[-les, Oh Muhámmad]: “No habéis llegado [aún] a creer; decid, más bien: ‘Nos hemos sometido [externamente]’ –pues la [verdadera] fe no ha entrado aún en vuestros corazones. Pero si obedecéis [realmente] a Dios y a Su Enviado, Él no dejará que se pierda nada de vuestras obras: pues, ciertamente, Dios es indulgente, dispensador de gracia.”",
+          "ref": "Corán 49:14"
+        },
+        {
+          "t": "q",
+          "x": "Pero a aquellos que han llegado a creer y hacen buenas obras dales buenas nuevas de que tendrán jardines por los que corren arroyos. Siempre que se les den, como sustento, frutos de ellos, dirán: “¡Esto es lo que antes recibíamos como sustento!” --porque se les dará algo que les evocara aquel [pasado]. Tendrán esposas puras y allí permanecerán.",
+          "ref": "Corán 2:25"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, concluímos ser el hombre justificado por fe sin las obras de la ley.» (Romanos 3:28)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así también la fe, si no tuviere obras, es muerta en sí misma.» (Santiago 2:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el ortodoxo: ¿Pablo dijo que la ley es maldición de la que Cristo nos liberó?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán afirma que la Torá es guía y luz y que quien no juzga según lo revelado por Dios es de los injustos, y no hizo de liberarse de la ley abolición de los mandamientos morales; la Biblia misma dice que Cristo no vino a abrogar sino a cumplir, así que la enseñanza de Pablo sobre maldición es su interpretación y no enseñanza de Cristo."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, hicimos descender la Tora, en la que había guía y luz. En base a ella los profetas, que se habían sometido a Dios, administraron justicia a los seguidores del judaísmo; como hicieron los [primeros] hombres de Dios y los rabinos, ya que parte de la escritura de Dios había sido confiada a su custodia; y [todos] ellos dieron testimonio de su verdad.Así pues, [Oh hijos de Israel,] no temáis a los hombres, sino temedme a Mí; y no malvendáis Mis mensajes por un provecho insignificante: pues quienes no juzgan de acuerdo con lo que Dios ha hecho descender, esos, precisamente, son los que niegan la verdad.",
+          "ref": "Corán 5:44"
+        },
+        {
+          "t": "q",
+          "x": "Que los seguidores del Evangelio juzguen de acuerdo con lo que Dios ha revelado en él: pues quienes no juzgan en base a lo que Dios ha hecho descender - ¡esos, precisamente, son los perversos!",
+          "ref": "Corán 5:47"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No penséis que he venido para abrogar la ley ó los profetas: no he venido para abrogar, sino á cumplir.» (Mateo 5:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Cristo nos redimió de la maldición de la ley, hecho por nosotros maldición; (porque está escrito: Maldito cualquiera que es colgado en madero:)» (Gálatas 3:13)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el ortodoxo: ¿Pablo fundó el cristianismo universal y es apóstol de las naciones?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que Cristo fue enviado a los hijos de Israel y no mandó evangelizar a las naciones con nueva enseñanza, y Pablo difundió en el Imperio romano siglos después; el Corán dice que Jesús es enviado a su pueblo, y la Biblia menciona a Pablo predicando en Asia y Europa por su diligencia y no por mandato del Cristo vivo."
+        },
+        {
+          "t": "q",
+          "x": "y [le hará] un enviado a los hijos de Israel.\"\"OS TRAIGO un mensaje de vuestro Sustentador. Os modelaré con barro la forma de [vuestro] destino y luego soplaré en ella, para que se convierta así en [vuestro] destino con la venia de Dios; y sanaré al ciego y al leproso, y resucitaré a los muertos con la venia de Dios: y os informaré de lo que podéis comer y de lo que debéis almacenar en vuestras casas. En todo esto hay, ciertamente, un mensaje para vosotros, si sois [realmente] creyentes.",
+          "ref": "Corán 3:49"
+        },
+        {
+          "t": "q",
+          "x": "Y [esto ocurrió, también,] cuando Jesús, hijo de María, dijo: “¡Oh hijos de Israel! ¡Ciertamente, yo soy el enviado de Dios a vosotros, como confirmación de la verdad de lo que aún queda de la Tora, y para daros la buena nueva de un enviado que vendrá después de mí, cuyo nombre será Ahmad.” Pero cuando [aquel cuya venida Jesús había profetizado] vino a ellos con las pruebas claras de la verdad, dijeron: “¡Este [supuesto mensaje suyo no] es [sino] elocuencia fascinante!”",
+          "ref": "Corán 61:6"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y pasando á Phrygia y la provincia de Galacia, les fué prohibido por el Espíritu Santo hablar la palabra en Asia.» (Hechos 16:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por el cual recibimos la gracia y el apostolado, para la obediencia de la fe en todas las naciones en su nombre,» (Romanos 1:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el ortodoxo: ¿por qué rechazáis las cartas de Pablo si están en vuestro libro?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el musulmán toma de la Biblia lo conforme al monoteísmo y deja lo contrario al Corán de enseñanzas de Pablo sobre justificación y ley; el Corán se hizo dominante sobre el Libro, y la Biblia misma afirma que la fe sin obras está muerta, así que el rechazo es selectivo con la balanza coránica y no rechazo absoluto de los textos."
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "LOS BEDUINOS dicen: “Hemos llegado a creer.”Di[-les, Oh Muhámmad]: “No habéis llegado [aún] a creer; decid, más bien: ‘Nos hemos sometido [externamente]’ –pues la [verdadera] fe no ha entrado aún en vuestros corazones. Pero si obedecéis [realmente] a Dios y a Su Enviado, Él no dejará que se pierda nada de vuestras obras: pues, ciertamente, Dios es indulgente, dispensador de gracia.”",
+          "ref": "Corán 49:14"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así también la fe, si no tuviere obras, es muerta en sí misma.» (Santiago 2:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, concluímos ser el hombre justificado por fe sin las obras de la ley.» (Romanos 3:28)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el ortodoxo: ¿Pablo no es mártir de la fe y santo protegido?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el martirio histórico no prueba protección doctrinal ni inspiración, y el Corán no menciona a Pablo entre los enviados y hace la protección para los profetas en la transmisión; la Biblia presenta a Pablo defendiéndose y disputando con Pedro, así que respetar la historia no es infalibilidad de las cartas."
+        },
+        {
+          "t": "q",
+          "x": "[Y sabed, Oh creyentes, que] Muhámmad no es el padre de ninguno de vuestros hombres, sino el Enviado de Dios y el Sello de todos los Profetas. Y Dios tiene en verdad pleno conocimiento de todo.",
+          "ref": "Corán 33:40"
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, te hemos inspirado [Oh Profeta] como inspiramos a Noé y a todos los profetas después de él --e inspiramos a Abraham, a Ismail, a Isaac, a Jacob y a sus descendientes, incluyendo a Jesús, Job, Jonás, Aarón y Salomón; y dimos a David un libro de sabiduría divina;",
+          "ref": "Corán 4:163"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Empero viniendo Pedro á Antioquía, le resistí en la cara, porque era de condenar.» (Gálatas 2:11)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas aconteció que yendo yo, y llegando cerca de Damasco, como á medio día, de repente me rodeó mucha luz del cielo:» (Hechos 22:6)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن بولس بشر مجتهد لا يذكره القرآن رسولًا، وأن تعليمه عن التبرير والناموس يخالف تعليم المسيح في الأناجيل والقرآن، وأن رسائله تفسيرات بشرية لا وحي ملزم، وأن الشهادة لا تثبت عصمة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que Pablo fue ser humano diligente que el Corán no menciona como enviado, que su enseñanza sobre justificación y ley contradice la de Cristo en Evangelios y Corán, que sus cartas son interpretaciones humanas y no revelación obligatoria, y que el martirio no prueba protección."
+        }
+      ]
+    }
+  }
+}

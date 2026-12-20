@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "orthodox-0113",
+  "windowId": "orthodox",
+  "number": 113,
+  "status": "published",
+  "titles": {
+    "ar": "تجارب دخول الأرثوذكس في الإسلام",
+    "es": "Experiencias de conversión al Islam"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هنا نواجه اعتراض التحول المشهور عند الأرثوذكسي: أن دخول الأرثوذكس في الإسلام هروب ومصلحة، ونرد بأن دوافعه قناعة بالتوحيد وطمأنينة بالقرآن، وأن المسلمين يستقبلونه بالإخوة والتعليم ويعينونه على الثبات بلا إكراه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aquí enfrentamos la objeción conocida de la conversión entre los ortodoxos: que entrar ortodoxos en el Islam es huida e interés, y respondemos que sus motivos son convicción en el monoteísmo y calma con el Corán, y que los musulmanes lo reciben con hermandad y enseñanza y lo ayudan a permanecer firme sin coacción."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الأرثوذكسي: من يدخل الإسلام يفعلها مصلحة أو هروبًا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن دوافع كثيرين قناعة بتوحيد الله ورفض الثالوث واطمئنان بالقرآن، لا مصلحة مادية تغري خارج بلادهم، والقرآن يقرر أن الهداية بفضل الله لمن صدق، والكتاب يقول إن الله يهدي من أقبل إليه بقلب صادق، فالنية الصادقة هي الميزان."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ يَسْتَمِعُونَ ٱلْقَوْلَ فَيَتَّبِعُونَ أَحْسَنَهُۥٓ ۚ أُو۟لَٰٓئِكَ ٱلَّذِينَ هَدَىٰهُمُ ٱللَّهُ ۖ وَأُو۟لَٰٓئِكَ هُمْ أُو۟لُوا۟ ٱلْأَلْبَٰبِ",
+          "ref": "الزمر: 18"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّكَ لَا تَهْدِى مَنْ أَحْبَبْتَ وَلَٰكِنَّ ٱللَّهَ يَهْدِى مَن يَشَآءُ ۚ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "القصص: 56"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَمَّا هُوَ فَقَالَ: «بَلْ طُوبَى لِلَّذِينَ يَسْمَعُونَ كَلَامَ ٱللهِ وَيَحْفَظُونَهُ».» (لوقا 11:28)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الأرثوذكسي: لماذا يواجه الداخل غضب أهله ومجتمعه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن بين أن الناس فتنة وأن الله مع الصابرين، وأن الإيمان ابتلاء لا راحة مجتمعية، والكتاب يقول إن المؤمنين أعداء الإنسان في بيته، فالغضب الأهلي ثمن صدق الإيمان لا دليل بطلانه."
+        },
+        {
+          "t": "q",
+          "x": "وَمِنَ ٱلنَّاسِ مَن يَقُولُ ءَامَنَّا بِٱللَّهِ فَإِذَآ أُوذِىَ فِى ٱللَّهِ جَعَلَ فِتْنَةَ ٱلنَّاسِ كَعَذَابِ ٱللَّهِ وَلَئِن جَآءَ نَصْرٌۭ مِّن رَّبِّكَ لَيَقُولُنَّ إِنَّا كُنَّا مَعَكُمْ ۚ أَوَلَيْسَ ٱللَّهُ بِأَعْلَمَ بِمَا فِى صُدُورِ ٱلْعَٰلَمِينَ",
+          "ref": "العنكبوت: 10"
+        },
+        {
+          "t": "q",
+          "x": "وَلَنَبْلُوَنَّكُم بِشَىْءٍۢ مِّنَ ٱلْخَوْفِ وَٱلْجُوعِ وَنَقْصٍۢ مِّنَ ٱلْأَمْوَٰلِ وَٱلْأَنفُسِ وَٱلثَّمَرَٰتِ ۗ وَبَشِّرِ ٱلصَّٰبِرِينَ",
+          "ref": "البقرة: 155"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَعْدَاءُ ٱلْإِنْسَانِ أَهْلُ بَيْتِهِ.» (متى 10:36)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مَنْ سَيَفْصِلُنَا عَنْ مَحَبَّةِ ٱلْمَسِيحِ؟ أَشِدَّةٌ أَمْ ضِيْقٌ أَمِ ٱضْطِهَادٌ أَمْ جُوعٌ أَمْ عُرْيٌ أَمْ خَطَرٌ أَمْ سَيْفٌ؟» (رومية 8:35)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الأرثوذكسي: كيف تستقبلون من يدخل في الإسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسلمين يرحبون به ويهنئونه ويعلمونه الصلاة والطهارة بالرفق ويدخلونه جماعة المؤمنين إخوة، والقرآن جعل المؤمنين إخوة وأمر بالاعتصام بحبل الله، والكتاب يمدح الجماعة التي كانت قلبًا واحدًا، فالاستقبال إخوة وتعليم لا استغلال."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+          "ref": "الحجرات: 10"
+        },
+        {
+          "t": "q",
+          "x": "وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًۭا وَلَا تَفَرَّقُوا۟ ۚ وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءًۭ فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِۦٓ إِخْوَٰنًۭا وَكُنتُمْ عَلَىٰ شَفَا حُفْرَةٍۢ مِّنَ ٱلنَّارِ فَأَنقَذَكُم مِّنْهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَهْتَدُونَ",
+          "ref": "ال عمران: 103"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَانَ لِجُمْهُورِ ٱلَّذِينَ آمَنُوا قَلْبٌ وَاحِدٌ وَنَفْسٌ وَاحِدَةٌ، وَلَمْ يَكُنْ أَحَدٌ يَقُولُ إِنَّ شَيْئًا مِنْ أَمْوَالِهِ لَهُ، بَلْ كَانَ عِنْدَهُمْ كُلُّ شَيْءٍ مُشْتَرَكًا.» (أعمال الرسل 4:32)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَادِّينَ بَعْضُكُمْ بَعْضًا بِٱلْمَحَبَّةِ ٱلْأَخَوِيَّةِ، مُقَدِّمِينَ بَعْضُكُمْ بَعْضًا فِي ٱلْكَرَامَةِ.» (رومية 12:10)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الأرثوذكسي: ماذا يعين المسلم الجديد على الثبات؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن يعينه علم القرآن والصلاة والدعاء والصبر وصحبة الصالحين، والقرآن يقرر أن بذكر الله تطمئن القلوب وأنه يثبت المؤمنين، والكتاب يقول صلوا بلا انقطاع واشكروا في كل شيء، فالثبات بالذكر والجماعة لا بالعزلة."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ ۗ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ",
+          "ref": "الرعد: 28"
+        },
+        {
+          "t": "q",
+          "x": "يُثَبِّتُ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ بِٱلْقَوْلِ ٱلثَّابِتِ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا وَفِى ٱلْءَاخِرَةِ ۖ وَيُضِلُّ ٱللَّهُ ٱلظَّٰلِمِينَ ۚ وَيَفْعَلُ ٱللَّهُ مَا يَشَآءُ",
+          "ref": "إبراهيم: 27"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «صَلُّوا بِلَا ٱنْقِطَاعٍ.» (1 تسالونيكي 5:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱشْكُرُوا فِي كُلِّ شَيْءٍ، لِأَنَّ هَذِهِ هِيَ مَشِيئَةُ ٱللهِ فِي ٱلْمَسِيحِ يَسُوعَ مِنْ جِهَتِكُمْ.» (1 تسالونيكي 5:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الأرثوذكسي: كيف يعامل المسلم الجديد أهله غير المسلمين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن أمر ببر الوالدين وصاحبهما في الدنيا بالمعروف حتى مع الشرك إلا الطاعة في المعصية، وأن يحسن إليهم بلا قطيعة، والكتاب يقول أحبوا أعداءكم وأحسنوا، فالإسلام لا يقطع أهلًا بل يبرهم بالحسنى."
+        },
+        {
+          "t": "q",
+          "x": "وَوَصَّيْنَا ٱلْإِنسَٰنَ بِوَٰلِدَيْهِ حُسْنًۭا ۖ وَإِن جَٰهَدَاكَ لِتُشْرِكَ بِى مَا لَيْسَ لَكَ بِهِۦ عِلْمٌۭ فَلَا تُطِعْهُمَآ ۚ إِلَىَّ مَرْجِعُكُمْ فَأُنَبِّئُكُم بِمَا كُنتُمْ تَعْمَلُونَ",
+          "ref": "العنكبوت: 8"
+        },
+        {
+          "t": "q",
+          "x": "وَإِن جَٰهَدَاكَ عَلَىٰٓ أَن تُشْرِكَ بِى مَا لَيْسَ لَكَ بِهِۦ عِلْمٌۭ فَلَا تُطِعْهُمَا ۖ وَصَاحِبْهُمَا فِى ٱلدُّنْيَا مَعْرُوفًۭا ۖ وَٱتَّبِعْ سَبِيلَ مَنْ أَنَابَ إِلَىَّ ۚ ثُمَّ إِلَىَّ مَرْجِعُكُمْ فَأُنَبِّئُكُم بِمَا كُنتُمْ تَعْمَلُونَ",
+          "ref": "لقمان: 15"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الأرثوذكسي: لماذا يصير الداخل جسرًا بين الأديان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الداخل يعرف لغة مجتمعه الأصلية وعقائده فيحاور قومه بالحسنى وبميزان القرآن، والقرآن يأمر بالمجادلة بالتي هي أحسن، والكتاب يقول إن الجواب الوديع يصرف الغضب، فالخبرة المزدوجة خدمة للحوار لا للخصومة."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَلَا تُجَٰدِلُوٓا۟ أَهْلَ ٱلْكِتَٰبِ إِلَّا بِٱلَّتِى هِىَ أَحْسَنُ إِلَّا ٱلَّذِينَ ظَلَمُوا۟ مِنْهُمْ ۖ وَقُولُوٓا۟ ءَامَنَّا بِٱلَّذِىٓ أُنزِلَ إِلَيْنَا وَأُنزِلَ إِلَيْكُمْ وَإِلَٰهُنَا وَإِلَٰهُكُمْ وَٰحِدٌۭ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
+          "ref": "العنكبوت: 46"
+        },
+        {
+          "t": "q",
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلْجَوَابُ ٱللَّيِّنُ يَصْرِفُ ٱلْغَضَبَ، وَٱلْكَلَامُ ٱلْمُوجِعُ يُهَيِّجُ ٱلسَّخَطَ.» (الأمثال 15:1)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el ortodoxo: ¿quien entra en el Islam lo hace por interés o huida?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que los motivos de muchos son convicción en la unicidad de Dios, rechazo de la Trinidad y calma con el Corán, no interés material que tiente fuera de sus países; el Corán afirma que la guía es por favor de Dios para quien es sincero, y la Biblia dice que Dios guía a quien viene a Él con corazón sincero, así que la intención sincera es la balanza."
+        },
+        {
+          "t": "q",
+          "x": "que escuchan [atentamente] cuanto se dice, y de eso siguen lo mejor: ¡[pues] son ellos a los que Dios ha guiado, y son ellos los [realmente] dotados de perspicacia!",
+          "ref": "Corán 39:18"
+        },
+        {
+          "t": "q",
+          "x": "EN VERDAD, tú no puedes guiar a todos aquellos a los que amas: sino que Dios guía a quien quiere [ser guiado]; y es Él quien mejor sabe quienes se dejan guiar.",
+          "ref": "Corán 28:56"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y él dijo: Antes bienaventurados los que oyen la palabra de Dios, y la guardan.» (Lucas 11:28)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el ortodoxo: ¿por qué quien entra enfrenta enojo de su familia y sociedad?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán dijo que la gente es prueba y que Dios está con los pacientes, y que la fe es prueba y no comodidad social; la Biblia dice que los enemigos del hombre serán los de su casa, así que el enojo familiar es precio de sinceridad de fe y no prueba de su falsedad."
+        },
+        {
+          "t": "q",
+          "x": "HAY ENTRE los hombres muchos que dicen [de sí mismos y de otros como ellos]: \"Creemos en Dios\" --pero cuando les llega algún sufrimiento por la causa de Dios, piensan que la persecución a manos de los hombres es [tanto, o más, de temer] como el castigo de Dios; pero, si llega el auxilio de Dios [a los que de verdad creen], seguro que dirán: \"¡Ciertamente, siempre hemos estado con vosotros!\"¿Acaso no es Dios plenamente consciente de lo que hay en los corazones de todas las criaturas?",
+          "ref": "Corán 29:10"
+        },
+        {
+          "t": "q",
+          "x": "Y ciertamente os pondremos a prueba por medio del peligro, del hambre, de la perdida de bienes, de vidas y de frutos [del trabajo]. Pero da buenas nuevas a los que son pacientes en la adversidad --",
+          "ref": "Corán 2:155"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y los enemigos del hombre serán los de su casa.» (Mateo 10:36)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Quién nos apartará del amor de Cristo? tribulación? ó angustia? ó persecución? ó hambre? ó desnudez? ó peligro? ó cuchillo?» (Romanos 8:35)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el ortodoxo: ¿cómo recibís a quien entra en el Islam?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que los musulmanes lo dan la bienvenida, lo felicitan, le enseñan oración y purificación con mansedumbre y lo integran en la comunidad de creyentes como hermanos; el Corán hizo a los creyentes hermanos y mandó asirse al pacto de Dios, y la Biblia alaba a la comunidad que era un solo corazón, así que recibir es hermandad y enseñanza y no explotación."
+        },
+        {
+          "t": "q",
+          "x": "Todos los creyentes son hermanos. Por tanto, reconciliad a vuestros hermanos [cuando estén enemistados], y sed conscientes de Dios, para que seáis agraciados con Su misericordia.",
+          "ref": "Corán 49:10"
+        },
+        {
+          "t": "q",
+          "x": "Y aferráos, todos juntos, al pacto con Dios y no os separéis. Y recordad las bendiciones que Dios os ha concedido: y cómo, cuando erais enemigos, unió vuestros corazones, de forma que por Su bendición habéis llegado a ser hermanos; y [cómo, cuando] estabais al borde de un abismo de fuego, os libró de él.Así os explica Dios Sus mensajes, para que podáis hallar la guía,",
+          "ref": "Corán 3:103"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y la multitud de los que habían creído era de un corazón y un alma: y ninguno decía ser suyo algo de lo que poseía; mas todas las cosas les eran comunes.» (Hechos 4:32)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Amándoos los unos á los otros con caridad fraternal; previniéndoos con honra los unos á los otros;» (Romanos 12:10)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el ortodoxo: ¿qué ayuda al nuevo musulmán a permanecer firme?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que le ayudan el conocimiento del Corán, oración, súplica, paciencia y buena compañía; el Corán afirma que con el recuerdo de Dios se calman los corazones y que Él afirma a los creyentes, y la Biblia dice orad sin cesar y dad gracias en todo, así que permanecer firme es con recuerdo y comunidad y no con aislamiento."
+        },
+        {
+          "t": "q",
+          "x": "aquellos que creen, y cuyos corazones encuentran sosiego en el recuerdo de Dios-- pues, en verdad, en el recuerdo de Dios encuentran los corazones [de los hombres] su sosiego --:",
+          "ref": "Corán 13:28"
+        },
+        {
+          "t": "q",
+          "x": "[Así,] Dios da firmeza a quienes han llegado a creer por medio de la palabra de firmeza inquebrantable en esta vida y en la Otra; pero deja que se extravíen los malhechores: pues Dios hace lo que quiere.",
+          "ref": "Corán 14:27"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Orad sin cesar.» (1 Tesalonicenses 5:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Dad gracias en todo; porque esta es la voluntad de Dios para con vosotros en Cristo Jesús.» (1 Tesalonicenses 5:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el ortodoxo: ¿cómo trata el nuevo musulmán a su familia no musulmana?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán mandó honrar a los padres y acompañarlos en este mundo con lo reconocido incluso con la asociación, salvo obedecerles en desobediencia, y hacerles el bien sin romper lazos; la Biblia dice amad a vuestros enemigos y haced bien, así que el Islam no corta a la familia, sino que la honra con buenas maneras."
+        },
+        {
+          "t": "q",
+          "x": "[Entre lo mejor de las acciones rectas que] hemos ordenado al hombre [está] el trato bondadoso a sus padres; pero [aun así,] si se empeñan en hacer que atribuyas divinidad, junto conmigo, a algo que tu mente no puede aceptar [como divino], no les obedezcas: [pues] a Mí habréis de retornar todos, y entonces Yo os haré entender [realmente el bien y el mal de] todo lo que hacíais [en vida].",
+          "ref": "Corán 29:8"
+        },
+        {
+          "t": "q",
+          "x": "\"'[Venera a tus padres;] pero si se empeñan en hacer que atribuyas divinidad, junto conmigo, a algo que tu mente no puede aceptar [como divino], no les obedezcas; pero [aún así] acompáñales de forma honorable en esta vida, y sigue el camino de los que se vuelven a Mí. Al final, a Mí habréis de retornar todos; y entonces Yo os haré entender [realmente] todo lo que hacíais [en vida].'",
+          "ref": "Corán 31:15"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el ortodoxo: ¿por qué quien entra se vuelve puente entre religiones?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que quien entra conoce la lengua y creencias de su sociedad original y dialoga con su gente con buenas maneras y con la balanza del Corán; el Corán manda disputar de la mejor manera, y la Biblia dice que la respuesta suave aparta la ira, así que la doble experiencia sirve al diálogo y no a la enemistad."
+        },
+        {
+          "t": "q",
+          "x": "Y no discutáis con los seguidores de revelaciones anteriores sino de la forma más amable --a no ser que sean de los que están empeñados en hacer el mal --y decid: \"Creemos en lo que se ha hecho descender para nosotros, y también en lo que se ha hecho descender para vosotros: pues nuestro Dios y vuestro Dios es Uno sólo, y a Él nos sometemos.\"",
+          "ref": "Corán 29:46"
+        },
+        {
+          "t": "q",
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «LA blanda respuesta quita la ira: mas la palabra áspera hace subir el furor.» (Proverbios 15:1)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن دوافع الدخول قناعة بالتوحيد وطمأنينة بالقرآن لا مصلحة، وأن غضب الأهل ابتلاء صدق، وأن المسلمين يستقبلون بالإخوة والتعليم، وأن الثبات بالذكر والجماعة، وأن بر الأهل غير المسلمين واجب بالمعروف."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que los motivos de entrar son convicción en monoteísmo y calma con el Corán y no interés, que el enojo familiar es prueba de sinceridad, que los musulmanes reciben con hermandad y enseñanza, que permanecer firme es con recuerdo y comunidad, y que honrar a la familia no musulmana con lo reconocido es deber."
+        }
+      ]
+    }
+  }
+}

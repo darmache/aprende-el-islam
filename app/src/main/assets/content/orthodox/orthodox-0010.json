@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "id": "orthodox-0010",
+  "windowId": "orthodox",
+  "number": 10,
+  "status": "published",
+  "titles": {
+    "ar": "الشفاعة والوساطة في الأرثوذكسية",
+    "es": "La intercesión en la ortodoxia"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يزعم الأرثوذكسي أن الوساطة ضرورية بين الله والناس، وأن المسيح والقديسين وسطاء دائمون، ونرد بأن الوساطة في الإسلام بإذن الله وحده وبلا احتكار طبقة بشرية لها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el ortodoxo pretende que la mediación es necesaria entre Dios y la gente, y que Cristo y los santos son mediadores permanentes, y respondemos que la mediación en el Islam es solo con permiso de Dios y sin monopolio de una clase humana."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الأرثوذكسي: لا بد من وسيط بيننا وبين الله العظيم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الله قريب من عباده يسمع دعاءهم ويجيبهم بلا وسيط بشري، والقرآن يقول وإذا سألك عبادي عني فإني قريب أجيب دعوة الداع، والكتاب يقول إن المسيح وسيط واحد بين الله والناس كرسول لا ككاهن يحتكر الوصول إليه."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
+        },
+        {
+          "t": "q",
+          "x": "قَالُوا۟ سُبْحَٰنَكَ أَنتَ وَلِيُّنَا مِن دُونِهِم ۖ بَلْ كَانُوا۟ يَعْبُدُونَ ٱلْجِنَّ ۖ أَكْثَرُهُم بِهِم مُّؤْمِنُونَ",
+          "ref": "سبإ: 41"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ يُوجَدُ إِلَهٌ وَاحِدٌ وَوَسِيطٌ وَاحِدٌ بَيْنَ ٱللهِ وَٱلنَّاسِ: ٱلْإِنْسَانُ يَسُوعُ ٱلْمَسِيحُ،» (1 تيموثاوس 2:5)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَعَرَّفْتُهُمُ ٱسْمَكَ وَسَأُعَرِّفُهُمْ، لِيَكُونَ فِيهِمُ ٱلْحُبُّ ٱلَّذِي أَحْبَبْتَنِي بِهِ، وَأَكُونَ أَنَا فِيهِمْ».» (يوحنا 17:26)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الأرثوذكسي: المسيح وسيط وحيد فلا خلاص بدونه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يؤمن بالمسيح وسيطًا مرسلًا بإذن الله لا شريكًا في الألوهية، والخلاص بالتوبة والإيمان والعمل وفضل الله، والكتاب يقول إن الله وحده هو المخلص، فالوساطة رسالية بإذنه لا ذاتية مستقلة."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ يُوجَدُ إِلَهٌ وَاحِدٌ وَوَسِيطٌ وَاحِدٌ بَيْنَ ٱللهِ وَٱلنَّاسِ: ٱلْإِنْسَانُ يَسُوعُ ٱلْمَسِيحُ،» (1 تيموثاوس 2:5)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا أَنَا ٱلرَّبُّ، وَلَيْسَ غَيْرِي مُخَلِّصٌ.» (إشعياء 43:11)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الأرثوذكسي: الكاهن وسيط يغفر الخطايا فلا توبة بدونه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يقرر أن الله يغفر الذنوب جميعًا لمن تاب بلا وسيط كاهن، وأمر بالاستغفار والدعاء المباشر، والكتاب يقول إن من اعترف بخطاياه لله غفر له، ولم يجعل كاهنًا محتكرًا للمغفرة، فالمغفرة لله وحده."
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "q",
+          "x": "وَهُوَ ٱلَّذِى يَقْبَلُ ٱلتَّوْبَةَ عَنْ عِبَادِهِۦ وَيَعْفُوا۟ عَنِ ٱلسَّيِّـَٔاتِ وَيَعْلَمُ مَا تَفْعَلُونَ",
+          "ref": "الشورى: 25"
+        },
+        {
+          "t": "q",
+          "x": "غَافِرِ ٱلذَّنۢبِ وَقَابِلِ ٱلتَّوْبِ شَدِيدِ ٱلْعِقَابِ ذِى ٱلطَّوْلِ ۖ لَآ إِلَٰهَ إِلَّا هُوَ ۖ إِلَيْهِ ٱلْمَصِيرُ",
+          "ref": "غافر: 3"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَفِي ٱلْغَدِ نَظَرَ يُوحَنَّا يَسُوعَ مُقْبِلًا إِلَيْهِ، فَقَالَ: «هُوَذَا حَمَلُ ٱللهِ ٱلَّذِي يَرْفَعُ خَطِيَّةَ ٱلْعَالَمِ!» (يوحنا 1:29)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الأرثوذكسي: الشفاعة حق للقديسين لأنهم أولياء الله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الولاية لا تعطي حق الشفاعة المستقلة، والقرآن يقول إن الشفاعة كلها لله ولا يشفع أحد إلا بإذنه، وإنما ترجى شفاعة الله لعباده المؤمنين، والكتاب يقول إن الله وحده يشفع ويخلص، فلا حق ذاتي لقديس على الله."
+        },
+        {
+          "t": "q",
+          "x": "قُل لِّلَّهِ ٱلشَّفَٰعَةُ جَمِيعًۭا ۖ لَّهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ ثُمَّ إِلَيْهِ تُرْجَعُونَ",
+          "ref": "الزمر: 44"
+        },
+        {
+          "t": "q",
+          "x": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌۭ وَلَا نَوْمٌۭ ۚ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍۢ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ",
+          "ref": "البقرة: 255"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَكَم مِّن مَّلَكٍۢ فِى ٱلسَّمَٰوَٰتِ لَا تُغْنِى شَفَٰعَتُهُمْ شَيْـًٔا إِلَّا مِنۢ بَعْدِ أَن يَأْذَنَ ٱللَّهُ لِمَن يَشَآءُ وَيَرْضَىٰٓ",
+          "ref": "النجم: 26"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مَنْ هُوَ ٱلَّذِي يَدِينُ؟ اَلْمَسِيحُ هُوَ ٱلَّذِي مَاتَ، بَلْ بِٱلْحَرِيِّ قَامَ أَيْضًا، ٱلَّذِي هُوَ أَيْضًا عَنْ يَمِينِ ٱللهِ، ٱلَّذِي أَيْضًا يَشْفَعُ فِينَا.» (رومية 8:34)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا أَنَا ٱلرَّبُّ، وَلَيْسَ غَيْرِي مُخَلِّصٌ.» (إشعياء 43:11)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الأرثوذكسي: بدون وسطاء بشر لا يستقيم نظام الكنيسة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن نظام الكنيسة البشري لا يثبت حكمًا دينيًا، والإسلام يستقيم بلا طبقة وسطاء مغفرة، بعلماء يفتون ولا يغفرون وصلاة مباشرة، والقرآن يقرر أن المؤمنين أولياء بعضهم بالدعاء والتناصح، والكتاب يجعل جميع المؤمنين كهنة وقديسين بلا احتكار."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+          "ref": "الحجرات: 10"
+        },
+        {
+          "t": "q",
+          "x": "وَلْتَكُن مِّنكُمْ أُمَّةٌۭ يَدْعُونَ إِلَى ٱلْخَيْرِ وَيَأْمُرُونَ بِٱلْمَعْرُوفِ وَيَنْهَوْنَ عَنِ ٱلْمُنكَرِ ۚ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+          "ref": "ال عمران: 104"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كُونُوا أَنْتُمْ أَيْضًا مَبْنِيِّينَ -كَحِجَارَةٍ حَيَّةٍ- بَيْتًا رُوحِيًّا، كَهَنُوتًا مُقَدَّسًا، لِتَقْدِيمِ ذَبَائِحَ رُوحِيَّةٍ مَقْبُولَةٍ عِنْدَ ٱللهِ بِيَسُوعَ ٱلْمَسِيحِ.» (1 بطرس 2:5)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتُمْ فَجِنْسٌ مُخْتَارٌ، وَكَهَنُوتٌ مُلُوكِيٌّ، أُمَّةٌ مُقَدَّسَةٌ، شَعْبُ ٱقْتِنَاءٍ، لِكَيْ تُخْبِرُوا بِفَضَائِلِ ٱلَّذِي دَعَاكُمْ مِنَ ٱلظُّلْمَةِ إِلَى نُورِهِ ٱلْعَجِيبِ.» (1 بطرس 2:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الأرثوذكسي: لماذا تنكرون شفاعة المسيح لأمته يوم القيامة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسلم يؤمن بشفاعة النبي ﷺ بإذن الله وبشفاعة الأنبياء والصالحين بإذنه، لكنه ينكر الشفاعة المستقلة والدعاء للأموات طلبًا لها، والقرآن يقرر أن الشفاعة كلها لله بإذنه، والكتاب يقول إن شفاعة المسيح حية بإذن الله لا بذات مستقلة."
+        },
+        {
+          "t": "q",
+          "x": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌۭ وَلَا نَوْمٌۭ ۚ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍۢ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ",
+          "ref": "البقرة: 255"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَكَم مِّن مَّلَكٍۢ فِى ٱلسَّمَٰوَٰتِ لَا تُغْنِى شَفَٰعَتُهُمْ شَيْـًٔا إِلَّا مِنۢ بَعْدِ أَن يَأْذَنَ ٱللَّهُ لِمَن يَشَآءُ وَيَرْضَىٰٓ",
+          "ref": "النجم: 26"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مَنْ هُوَ ٱلَّذِي يَدِينُ؟ اَلْمَسِيحُ هُوَ ٱلَّذِي مَاتَ، بَلْ بِٱلْحَرِيِّ قَامَ أَيْضًا، ٱلَّذِي هُوَ أَيْضًا عَنْ يَمِينِ ٱللهِ، ٱلَّذِي أَيْضًا يَشْفَعُ فِينَا.» (رومية 8:34)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَمِنْ ثَمَّ يَقْدِرُ أَنْ يُخَلِّصَ أَيْضًا إِلَى ٱلتَّمَامِ ٱلَّذِينَ يَتَقَدَّمُونَ بِهِ إِلَى ٱللهِ، إِذْ هُوَ حَيٌّ فِي كُلِّ حِينٍ لِيَشْفَعَ فِيهِمْ.» (عبرانيين 7:25)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el ortodoxo: ¿es necesario un mediador entre nosotros y Dios el Grande?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que Dios está cerca de Sus siervos, escucha su súplica y les responde sin mediador humano; el Corán dice: si mis siervos te preguntan por Mí, yo estoy cerca, respondo la súplica del que invoca, y la Biblia dice que Cristo es mediador único entre Dios y los hombres como enviado, no como sacerdote que monopoliza el acceso a Él."
+        },
+        {
+          "t": "q",
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
+        },
+        {
+          "t": "q",
+          "x": "Responderán: \"¡Infinita es Tu gloria! ¡[Sólo] Tú estás próximo a nosotros, no ellos! ¡No! [Cuando creían adorarnos a nosotros,] en realidad adoraban [ciegamente] a fuerzas ocultas a sus sentidos; la mayoría de ellos creían en ellas.\"",
+          "ref": "Corán 34:41"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque hay un Dios, asimismo un mediador entre Dios y los hombres, Jesucristo hombre;» (1 Timoteo 2:5)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y yo les he manifestado tu nombre, y manifestarélo aún; para que el amor con que me has amado, esté en ellos, y yo en ellos.» (Juan 17:26)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el ortodoxo: Cristo es mediador único, ¿no hay salvación sin él?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán cree en Cristo como mediador enviado con permiso de Dios, no como socio en la divinidad; la salvación es por arrepentimiento, fe, obra y favor de Dios, y la Biblia dice que solo Dios es el Salvador, así que la mediación es de misión con su permiso, no independiente en esencia."
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque hay un Dios, asimismo un mediador entre Dios y los hombres, Jesucristo hombre;» (1 Timoteo 2:5)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Yo, yo Jehová; y fuera de mí no hay quien salve.» (Isaías 43:11)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el ortodoxo: el sacerdote medía y perdona los pecados, ¿no hay penitencia sin él?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán afirma que Dios perdona todos los pecados a quien se arrepiente sin sacerdote mediador, y manda pedir perdón e invocar directamente; la Biblia dice que quien confiesa sus pecados a Dios es perdonado, y no hizo a un sacerdote monopolizador del perdón, así que el perdón es solo de Dios."
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "q",
+          "x": "y Él es quien acepta el arrepentimiento de Sus siervos, y perdona las malas acciones, y sabe todo lo que hacéis,",
+          "ref": "Corán 42:25"
+        },
+        {
+          "t": "q",
+          "x": "que perdona los pecados, y acepta el arrepentimiento, es severo en dar escarmiento, y posee una generosidad inmensa.No hay más deidad que Él: Él es la meta de todo.",
+          "ref": "Corán 40:3"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El siguiente día ve Juan á Jesús que venía á él, y dice: He aquí el Cordero de Dios, que quita el pecado del mundo.» (Juan 1:29)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el ortodoxo: ¿la intercesión es derecho de los santos porque son amigos de Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la amistad con Dios no da derecho a intercesión independiente; el Corán dice que toda intercesión es de Dios y nadie intercede sino con su permiso, y que se espera la intercesión de Dios para sus siervos creyentes, y la Biblia dice que solo Dios intercede y salva, así que ningún santo tiene derecho propio sobre Dios."
+        },
+        {
+          "t": "q",
+          "x": "Di: “La [potestad de dar permiso de] intercesión pertenece por entero a Dios: Suyo [exclusivamente] es el dominio sobre los cielos y la tierra; y, al final, a Él seréis todos devueltos.”",
+          "ref": "Corán 39:44"
+        },
+        {
+          "t": "q",
+          "x": "DIOS --no hay deidad sino Él, el Viviente, la Fuente Autosubsistente de Todo Ser.Ni la somnolencia ni el sueño se apoderan de Él. Suyo es cuanto hay en los cielos y cuanto hay en la tierra. ¿Quien puede interceder ante Él, si no es con Su venia?Conoce lo está manifiesto ante los hombres y lo que les está oculto, mientras que ellos no abarcan de Su conocimiento sino aquello que Él quiere [que abarquen].Su poder eterno se extiende sobre los cielos y sobre la tierra, y el mantenimiento de estos no le fatiga. Y Él es el altísimo, el grandioso.",
+          "ref": "Corán 2:255"
+        },
+        {
+          "t": "q",
+          "x": "Pues, por muchos ángeles que haya en los cielos, de nada sirve su intercesión [por nadie] –a menos que Dios dé permiso [para interceder] por quien Él quiera y con quien Él esté complacido.",
+          "ref": "Corán 53:26"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Quién es el que condenará? Cristo es el que murió; más aún, el que también resucitó, quien además está á la diestra de Dios, el que también intercede por nosotros.» (Romanos 8:34)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Yo, yo Jehová; y fuera de mí no hay quien salve.» (Isaías 43:11)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el ortodoxo: sin mediadores humanos, ¿no se sostiene el orden de la Iglesia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el orden humano de la Iglesia no prueba una norma religiosa; el Islam se sostiene sin clase de mediadores del perdón, con sabios que dan fatwa sin perdonar y oración directa; el Corán afirma que los creyentes son protectores unos de otros con súplica y consejo, y la Biblia hace a todos los creyentes sacerdotes y santos sin monopolio."
+        },
+        {
+          "t": "q",
+          "x": "Todos los creyentes son hermanos. Por tanto, reconciliad a vuestros hermanos [cuando estén enemistados], y sed conscientes de Dios, para que seáis agraciados con Su misericordia.",
+          "ref": "Corán 49:10"
+        },
+        {
+          "t": "q",
+          "x": "y para que de vosotros pueda salir una comunidad [de gente] que llame al bien, ordenando la conducta recta y prohibiendo la conducta inmoral: ¡y esos, precisamente, serán los que alcanzarán la felicidad!",
+          "ref": "Corán 3:104"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Vosotros también, como piedras vivas, sed edificados una casa espiritual, y un sacerdocio santo, para ofrecer sacrificios espirituales, agradables á Dios por Jesucristo.» (1 Pedro 2:5)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas vosotros sois linaje escogido, real sacerdocio, gente santa, pueblo adquirido, para que anunciéis las virtudes de aquel que os ha llamado de las tinieblas á su luz admirable:» (1 Pedro 2:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el ortodoxo: ¿por qué negáis la intercesión de Cristo por su nación el día del juicio?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el musulmán cree en la intercesión del Profeta con permiso de Dios y en la de los profetas y virtuosos con su permiso, pero niega la intercesión independiente e invocar a los muertos pidiéndola; el Corán afirma que toda intercesión es de Dios con su permiso, y la Biblia dice que la intercesión de Cristo vive con permiso de Dios, no independiente en esencia."
+        },
+        {
+          "t": "q",
+          "x": "DIOS --no hay deidad sino Él, el Viviente, la Fuente Autosubsistente de Todo Ser.Ni la somnolencia ni el sueño se apoderan de Él. Suyo es cuanto hay en los cielos y cuanto hay en la tierra. ¿Quien puede interceder ante Él, si no es con Su venia?Conoce lo está manifiesto ante los hombres y lo que les está oculto, mientras que ellos no abarcan de Su conocimiento sino aquello que Él quiere [que abarquen].Su poder eterno se extiende sobre los cielos y sobre la tierra, y el mantenimiento de estos no le fatiga. Y Él es el altísimo, el grandioso.",
+          "ref": "Corán 2:255"
+        },
+        {
+          "t": "q",
+          "x": "Pues, por muchos ángeles que haya en los cielos, de nada sirve su intercesión [por nadie] –a menos que Dios dé permiso [para interceder] por quien Él quiera y con quien Él esté complacido.",
+          "ref": "Corán 53:26"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Quién es el que condenará? Cristo es el que murió; más aún, el que también resucitó, quien además está á la diestra de Dios, el que también intercede por nosotros.» (Romanos 8:34)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por lo cual puede también salvar eternamente á los que por él se allegan á Dios, viviendo siempre para interceder por ellos.» (Hebreos 7:25)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت قرب الله من عباده بلا وسيط بشري محتكر، وأن الشفاعة كلها لله بإذنه، وأن المغفرة بالتوبة للإله وحده، وأن وساطة المسيح رسالية بإذن الله، مع إيمان المسلم بشفاعة الأنبياء بإذنه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban la cercanía de Dios a Sus siervos sin mediador humano monopolizador, que toda intercesión es de Dios con su permiso, que el perdón es por el arrepentimiento solo para Él, que la mediación de Cristo es de misión con permiso de Dios, creyendo el musulmán en la intercesión de los profetas con su permiso."
+        }
+      ]
+    }
+  }
+}

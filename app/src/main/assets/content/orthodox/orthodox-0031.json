@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "id": "orthodox-0031",
+  "windowId": "orthodox",
+  "number": 31,
+  "status": "published",
+  "titles": {
+    "ar": "مريم أم الله؟",
+    "es": "¿María madre de Dios?"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هنا نواجه اعتراض أم الله المشهور عند الأرثوذكس: أن من ولدته مريم إله فهي أم الله، وأن المجمع أقرها، ونرد بأن الله لا أم له ولا ولد، وأن مريم أمة الله التي حملت عبده ورسوله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aquí enfrentamos la objeción conocida de Madre de Dios entre los ortodoxos: que quien nació de María es Dios, luego ella es madre de Dios, y que el concilio la aprobó, y respondemos que Dios no tiene madre ni hijo, y que María es sierva de Dios que llevó a su siervo y enviado."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الأرثوذكسي: مريم والدة الإله لأن يسوع الذي ولدته هو الله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الله لا يولد ولا يلد، والقرآن يقرر لم يلد ولم يولد ولم يكن له كفوًا أحد، وأن المسيح عبد الله ورسوله مخلوق كآدم من تراب، والكتاب يقول إن مريم أمة الرب لا أم إله، فاللقب مخالف لنص التوحيد نفسه."
+        },
+        {
+          "t": "q",
+          "x": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "ref": "الإخلاص: 3"
+        },
+        {
+          "t": "q",
+          "x": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+          "ref": "الإخلاص: 4"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ مَثَلَ عِيسَىٰ عِندَ ٱللَّهِ كَمَثَلِ ءَادَمَ ۖ خَلَقَهُۥ مِن تُرَابٍۢ ثُمَّ قَالَ لَهُۥ كُن فَيَكُونُ",
+          "ref": "ال عمران: 59"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَتْ مَرْيَمُ: «هُوَذَا أَنَا أَمَةُ ٱلرَّبِّ. لِيَكُنْ لِي كَقَوْلِكَ». فَمَضَى مِنْ عِنْدِهَا ٱلْمَلَاكُ.» (لوقا 1:38)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الأرثوذكسي: مجمع أفسس أعلن مريم والدة الإله سنة 431م؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن قرار مجمع بشري بعد المسيح بأربعة قرون لا يلزم وحيًا ولا يحل تناقض الولادة مع التوحيد، والقرآن يقرر أن الله أحد لا ولد له، والكتاب يعلن أن الرب إلهنا رب واحد، فلا حجة في قرار مؤسسة ضد صريح الوحي."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَٱذْهَبُوا وَتَلْمِذُوا جَمِيعَ ٱلْأُمَمِ وَعَمِّدُوهُمْ بِٱسْمِ ٱلْآبِ وَٱلِٱبْنِ وَٱلرُّوحِ ٱلْقُدُسِ.» (متى 28:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الأرثوذكسي: الكتاب يسمي يسوع ابن الله فمريم أم الله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن ابن الله في الكتاب بمعنى الرسول الممسوح والخادم لا البنوة الحقيقية، والقرآن يقرر أن المسيح كلمة الله ألقاها إلى مريم وعبده ورسوله، والكتاب يقول إن مريم باركها الرب وحملت طفلًا مقدسًا يدعى ابن العلي بمعنى التخصيص لا الولادة الإلهية."
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ يُبَشِّرُكِ بِكَلِمَةٍۢ مِّنْهُ ٱسْمُهُ ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ وَجِيهًۭا فِى ٱلدُّنْيَا وَٱلْءَاخِرَةِ وَمِنَ ٱلْمُقَرَّبِينَ",
+          "ref": "ال عمران: 45"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ ٱلْمَلَاكُ وَقَالَ لَها: «اَلرُّوحُ ٱلْقُدُسُ يَحِلُّ عَلَيْكِ، وَقُوَّةُ ٱلْعَلِيِّ تُظَلِّلُكِ، فَلِذَلِكَ أَيْضًا ٱلْقُدُّوسُ ٱلْمَوْلُودُ مِنْكِ يُدْعَى ٱبْنَ ٱللهِ.» (لوقا 1:35)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا هَذِهِ فَقَدْ كُتِبَتْ لِتُؤْمِنُوا أَنَّ يَسُوعَ هُوَ ٱلْمَسِيحُ ٱبْنُ ٱللهِ، وَلِكَيْ تَكُونَ لَكُمْ إِذَا آمَنْتُمْ حَيَاةٌ بِٱسْمِهِ.» (يوحنا 20:31)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الأرثوذكسي: أليس من المنطق أن أم الإله تكون والدة الإله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المنطق هنا مبني على مقدمة باطلة هي ألوهية المسيح، فإذا كان عبد الله ورسولًا لم تكن أمه أم إله، والقرآن يقرر أن الله لا يلد ولا يولد، والكتاب يقول إن الله وحده لا شريك له، فالنتيجة الباطلة من مقدمة باطلة."
+        },
+        {
+          "t": "q",
+          "x": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "ref": "الإخلاص: 3"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا ٱلرَّبُّ وَلَيْسَ آخَرُ. لَا إِلَهَ سِوَايَ. نَطَّقْتُكَ وَأَنْتَ لَمْ تَعْرِفْنِي.» (إشعياء 45:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الأرثوذكسي: لماذا ترفضون لقبًا يعظم مريم ويشرفها؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن تعظيم مريم في القرآن بالطهر والاصطفاء لا بلقب والدة الإله المخالف للتوحيد، والكتاب يقول إنها مباركة لأنها آمنت بكلام الرب، فالرفض للعقيدة المخالفة لا لشرف مريم التي نكرمها أمة لله مصطفاة مطهرة."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 42"
+        },
+        {
+          "t": "q",
+          "x": "قَالَ كَذَٰلِكِ قَالَ رَبُّكِ هُوَ عَلَىَّ هَيِّنٌۭ ۖ وَلِنَجْعَلَهُۥٓ ءَايَةًۭ لِّلنَّاسِ وَرَحْمَةًۭ مِّنَّا ۚ وَكَانَ أَمْرًۭا مَّقْضِيًّۭا",
+          "ref": "مريم: 21"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَطُوبَى لِلَّتِي آمَنَتْ أَنْ يَتِمَّ مَا قِيلَ لَهَا مِنْ قِبَلِ ٱلرَّبِّ».» (لوقا 1:45)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَتْ مَرْيَمُ: «هُوَذَا أَنَا أَمَةُ ٱلرَّبِّ. لِيَكُنْ لِي كَقَوْلِكَ». فَمَضَى مِنْ عِنْدِهَا ٱلْمَلَاكُ.» (لوقا 1:38)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الأرثوذكسي: والدة الإله تعني أنها فوق جميع القديسين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن رفعة مريم في القرآن اصطفاؤها على نساء العالمين وطهرها، لا ألوهية ولا أمومة إلهية، والكتاب يقول إنها أمة مؤمنة مباركة، فالمكانة بالاصطفاء والإيمان لا بالبنوة المدعاة لله ولا بلقب مجمعي."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 42"
+        },
+        {
+          "t": "q",
+          "x": "يَٰمَرْيَمُ ٱقْنُتِى لِرَبِّكِ وَٱسْجُدِى وَٱرْكَعِى مَعَ ٱلرَّٰكِعِينَ",
+          "ref": "ال عمران: 43"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَطُوبَى لِلَّتِي آمَنَتْ أَنْ يَتِمَّ مَا قِيلَ لَهَا مِنْ قِبَلِ ٱلرَّبِّ».» (لوقا 1:45)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَدَخَلَ إِلَيْهَا ٱلْمَلَاكُ وَقَالَ: «سَلَامٌ لَكِ أَيَّتُهَا ٱلْمُنْعَمُ عَلَيْهَا! اَلرَّبُّ مَعَكِ. مُبَارَكَةٌ أَنْتِ فِي ٱلنِّسَاءِ».» (لوقا 1:28)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el ortodoxo: ¿María es Madre de Dios porque Jesús a quien parió es Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que Dios no engendra ni es engendrado; el Corán afirma que no engendra ni es engendrado y nadie es igual a Él, y que Cristo es siervo y enviado de Dios, criado como Adán de tierra; la Biblia dice que María es sierva del Señor y no madre de un dios, así que el título contradice el propio texto del monoteísmo."
+        },
+        {
+          "t": "q",
+          "x": "“No engendra, ni ha sido engendrado;",
+          "ref": "Corán 112:3"
+        },
+        {
+          "t": "q",
+          "x": "“y nada hay que pueda ser comparado con Él.”",
+          "ref": "Corán 112:4"
+        },
+        {
+          "t": "q",
+          "x": "Ciertamente, para Dios, la naturaleza de Jesús es como la naturaleza de Adán, a quien Él creó de tierra y luego le dijo: \"Sé\" --y es.",
+          "ref": "Corán 3:59"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces María dijo: He aquí la sierva del Señor; hágase á mí conforme á tu palabra. Y el ángel partió de ella.» (Lucas 1:38)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el ortodoxo: ¿el concilio de Éfeso declaró a María Madre de Dios en 431?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la decisión de un concilio humano cuatro siglos después de Cristo no obliga como revelación ni resuelve la contradicción del nacimiento con el monoteísmo; el Corán afirma que Dios es uno y no tiene hijo, y la Biblia proclama que el Señor nuestro Dios es uno, así que no hay argumento en decisión de institución contra el texto claro de la revelación."
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:» (Mateo 28:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el ortodoxo: ¿la Biblia llama a Jesús Hijo de Dios y María es madre de Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que Hijo de Dios en la Biblia es en sentido de enviado ungido y siervo, no de filiación real; el Corán afirma que Cristo es palabra de Dios enviada a María, su siervo y enviado, y la Biblia dice que María fue bendecida por el Señor y llevó un niño santo llamado Hijo del Altísimo en sentido de consagración y no de nacimiento divino."
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que los ángeles dijeron: \"¡Oh María! En verdad, Dios te anuncia la buena nueva, mediante una palabra procedente de Él, [de un hijo] que será conocido como el Ungido Jesús, hijo de María; de gran eminencia en este mundo y en la Otra Vida, y [será] de los allegados a Dios.",
+          "ref": "Corán 3:45"
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo el ángel le dijo: El Espíritu Santo vendrá sobre ti, y la virtud del Altísimo te hará sombra; por lo cual también lo Santo que nacerá, será llamado Hijo de Dios.» (Lucas 1:35)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Estas empero son escritas, para que creáis que Jesús es el Cristo, el Hijo de Dios; y para que creyendo, tengáis vida en su nombre.» (Juan 20:31)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el ortodoxo: ¿no es lógico que la madre del Dios sea Madre de Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la lógica aquí se basa en una premisa falsa, la divinidad de Cristo; si es siervo y enviado de Dios, su madre no es madre de un dios. El Corán afirma que Dios no engendra ni es engendrado, y la Biblia dice que Dios solo no tiene socio, así que la conclusión falsa procede de premisa falsa."
+        },
+        {
+          "t": "q",
+          "x": "“No engendra, ni ha sido engendrado;",
+          "ref": "Corán 112:3"
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Yo Jehová, y ninguno más hay: no hay Dios fuera de mí. Yo te ceñiré, aunque tú no me conociste;» (Isaías 45:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el ortodoxo: ¿por qué rechazáis un título que engrandece y honra a María?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que engrandecer a María en el Corán es con pureza y elección, no con el título de Madre de Dios contrario al monoteísmo; la Biblia dice que es bienaventurada porque creyó en la palabra del Señor, así que el rechazo es a la creencia contraria y no al honor de María, a quien honramos como sierva elegida y purificada de Dios."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
+          "ref": "Corán 3:42"
+        },
+        {
+          "t": "q",
+          "x": "[El ángel] dijo: “Así ha de ser; [pues] tu Sustentador dice, ‘Eso es fácil para Mí; y [tendrás un hijo,] para que hagamos de él un signo para la humanidad y una gracia venida de Nosotros.’”Y era un asunto ya decretado [por Dios]:",
+          "ref": "Corán 19:21"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y bienaventurada la que creyó, porque se cumplirán las cosas que le fueron dichas de parte del Señor.» (Lucas 1:45)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces María dijo: He aquí la sierva del Señor; hágase á mí conforme á tu palabra. Y el ángel partió de ella.» (Lucas 1:38)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el ortodoxo: ¿Madre de Dios significa que está sobre todos los santos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la elevación de María en el Corán es su elección sobre las mujeres del mundo y su pureza, no divinidad ni maternidad divina; la Biblia dice que es sierva creyente y bendita, así que el rango es por elección y fe, no por filiación pretendida a Dios ni por título conciliar."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
+          "ref": "Corán 3:42"
+        },
+        {
+          "t": "q",
+          "x": "¡Oh María! Conságrate por entero a tu Sustentador y póstrate en adoración, e inclínate con los que se inclinan [ante Él].\"",
+          "ref": "Corán 3:43"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y bienaventurada la que creyó, porque se cumplirán las cosas que le fueron dichas de parte del Señor.» (Lucas 1:45)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y entrando el ángel á donde estaba, dijo, ¡Salve, muy favorecida! el Señor es contigo: bendita tú entre las mujeres.» (Lucas 1:28)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن الله لا أم له ولا ولد، وأن مريم أمة مصطفاة مطهرة حملت عبد الله ورسوله، وأن لقب والدة الإله قرار مجمعي بشري مخالف لصريح التوحيد في القرآن والكتاب لا يضيف شرفًا حقيقيًا لمريم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que Dios no tiene madre ni hijo, que María es sierva escogida y purificada que llevó al siervo y enviado de Dios, y que el título de Madre de Dios es decisión conciliar humana contraria al texto claro del monoteísmo y no añade verdadero honor a María."
+        }
+      ]
+    }
+  }
+}

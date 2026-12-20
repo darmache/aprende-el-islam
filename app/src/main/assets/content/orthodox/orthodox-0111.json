@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "orthodox-0111",
+  "windowId": "orthodox",
+  "number": 111,
+  "status": "published",
+  "titles": {
+    "ar": "أدب الحوار مع الأرثوذكس",
+    "es": "El respeto en el diálogo con los ortodoxos"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هنا نواجه اتهام قلة الأدب المشهور عند الأرثوذكسي: أن المسلمين يسخرون ويسبون في الحوار، ونرد بأن أدبه مأمور بالإصغاء واحترام المحاور وتجنب السخرية وسب المقدسات والاعتراف بالخطأ وحفظ الود."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aquí enfrentamos la acusación conocida de mala educación entre los ortodoxos: que los musulmanes se burlan e insultan en el diálogo, y respondemos que su educación está mandada a escuchar, respetar al interlocutor, evitar burla e insulto a sagrados, reconocer error y guardar afecto."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الأرثوذكسي: أدبكم في الحوار سب وسخرية من عقيدتنا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن نهى عن سب ما يدعون من دون الله ونهى عن السخرية واللمز، وأمر بالكلمة الطيبة والحكمة، والكتاب ينهى عن الكلام الشرير ويأمر بالوداعة، فالسب والسخرية محرمان في منهج الحوار الإسلامي."
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَسُبُّوا۟ ٱلَّذِينَ يَدْعُونَ مِن دُونِ ٱللَّهِ فَيَسُبُّوا۟ ٱللَّهَ عَدْوًۢا بِغَيْرِ عِلْمٍۢ ۗ كَذَٰلِكَ زَيَّنَّا لِكُلِّ أُمَّةٍ عَمَلَهُمْ ثُمَّ إِلَىٰ رَبِّهِم مَّرْجِعُهُمْ فَيُنَبِّئُهُم بِمَا كَانُوا۟ يَعْمَلُونَ",
+          "ref": "الأنعام: 108"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا يَسْخَرْ قَوْمٌۭ مِّن قَوْمٍ عَسَىٰٓ أَن يَكُونُوا۟ خَيْرًۭا مِّنْهُمْ وَلَا نِسَآءٌۭ مِّن نِّسَآءٍ عَسَىٰٓ أَن يَكُنَّ خَيْرًۭا مِّنْهُنَّ ۖ وَلَا تَلْمِزُوٓا۟ أَنفُسَكُمْ وَلَا تَنَابَزُوا۟ بِٱلْأَلْقَٰبِ ۖ بِئْسَ ٱلِٱسْمُ ٱلْفُسُوقُ بَعْدَ ٱلْإِيمَٰنِ ۚ وَمَن لَّمْ يَتُبْ فَأُو۟لَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ",
+          "ref": "الحجرات: 11"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَخْرُجْ كَلِمَةٌ رَدِيَّةٌ مِنْ أَفْوَاهِكُمْ، بَلْ كُلُّ مَا كَانَ صَالِحًا لِلْبُنْيَانِ حَسَبَ ٱلْحَاجَةِ، كَيْ يُعْطِيَ نِعْمَةً لِلسَّامِعِينَ.» (أفسس 4:29)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الأرثوذكسي: كيف تستمعون إلينا إن كنتم مصممين على الرد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن مدح الذين يستمعون القول فيتبعون أحسنه، والكتاب قال كونوا سريعين للاستماع بطيئين للكلام والغضب، فالإصغاء الكامل قبل الرد واجب منهجي للحوار العادل لا مجرد تمهيد للهجوم."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ يَسْتَمِعُونَ ٱلْقَوْلَ فَيَتَّبِعُونَ أَحْسَنَهُۥٓ ۚ أُو۟لَٰٓئِكَ ٱلَّذِينَ هَدَىٰهُمُ ٱللَّهُ ۖ وَأُو۟لَٰٓئِكَ هُمْ أُو۟لُوا۟ ٱلْأَلْبَٰبِ",
+          "ref": "الزمر: 18"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِۦ عِلْمٌ ۚ إِنَّ ٱلسَّمْعَ وَٱلْبَصَرَ وَٱلْفُؤَادَ كُلُّ أُو۟لَٰٓئِكَ كَانَ عَنْهُ مَسْـُٔولًۭا",
+          "ref": "الإسراء: 36"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذًا يَا إِخْوَتِي ٱلْأَحِبَّاءَ، لِيَكُنْ كُلُّ إِنْسَانٍ مُسْرِعًا فِي ٱلِٱسْتِمَاعِ، مُبْطِئًا فِي ٱلتَّكَلُّمِ، مُبْطِئًا فِي ٱلْغَضَبِ،» (يعقوب 1:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الأرثوذكسي: تختلفون في العقيدة فتتحولون أعداء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن فرق بين الاختلاف العقدي والعداوة، فأمر بالبر والقسط مع المخالف المسالم وبالحوار بالتي هي أحسن، والكتاب يقول أحبوا أعداءكم وأحسنوا، فالاختلاف بيان حق لا عداوة أشخاص."
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَلَا تُجَٰدِلُوٓا۟ أَهْلَ ٱلْكِتَٰبِ إِلَّا بِٱلَّتِى هِىَ أَحْسَنُ إِلَّا ٱلَّذِينَ ظَلَمُوا۟ مِنْهُمْ ۖ وَقُولُوٓا۟ ءَامَنَّا بِٱلَّذِىٓ أُنزِلَ إِلَيْنَا وَأُنزِلَ إِلَيْكُمْ وَإِلَٰهُنَا وَإِلَٰهُكُمْ وَٰحِدٌۭ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
+          "ref": "العنكبوت: 46"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الأرثوذكسي: في الأسرة والعمل تفرضون آراءكم بالقوة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن حرم الإكراه في الدين وأمر بالحكمة وحسن المعاملة، والمسلم يحترم حرية أهله وزملائه ويحفظ العشرة والوالدية، والكتاب يقول عاملوا الناس كما تحبون، فالحوار المنزلي والعملي بالرفق لا بالفرض."
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًا ۚ إِمَّا يَبْلُغَنَّ عِندَكَ ٱلْكِبَرَ أَحَدُهُمَآ أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفٍّۢ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًۭا كَرِيمًۭا",
+          "ref": "الإسراء: 23"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَكُلُّ مَا تُرِيدُونَ أَنْ يَفْعَلَ ٱلنَّاسُ بِكُمُ ٱفْعَلُوا هَكَذَا أَنْتُمْ أَيْضًا بِهِمْ، لِأَنَّ هَذَا هُوَ ٱلنَّامُوسُ وَٱلْأَنْبِيَاءُ.» (متى 7:12)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَادِّينَ بَعْضُكُمْ بَعْضًا بِٱلْمَحَبَّةِ ٱلْأَخَوِيَّةِ، مُقَدِّمِينَ بَعْضُكُمْ بَعْضًا فِي ٱلْكَرَامَةِ.» (رومية 12:10)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الأرثوذكسي: لا تعترفون بأخطائكم في الحوار أبدًا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن مدح كاظمي الغيظ والعافين عن الناس وأمر بدفع السيئة بالتي هي أحسن، والكتاب يقول إن من يعترف بخطيئته ويتركها يرحم، فالمسلم يعترف بالخطأ ويعتذر ويحفظ الود بلا كبر."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ يُنفِقُونَ فِى ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلْكَٰظِمِينَ ٱلْغَيْظَ وَٱلْعَافِينَ عَنِ ٱلنَّاسِ ۗ وَٱللَّهُ يُحِبُّ ٱلْمُحْسِنِينَ",
+          "ref": "ال عمران: 134"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَسْتَوِى ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُ ۚ ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ فَإِذَا ٱلَّذِى بَيْنَكَ وَبَيْنَهُۥ عَدَٰوَةٌۭ كَأَنَّهُۥ وَلِىٌّ حَمِيمٌۭ",
+          "ref": "فصلت: 34"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مَنْ يَكْتُمُ خَطَايَاهُ لَا يَنْجَحُ، وَمَنْ يُقِرُّ بِهَا وَيَتْرُكُهَا يُرْحَمُ.» (الأمثال 28:13)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكُونُوا لُطَفَاءَ بَعْضُكُمْ نَحْوَ بَعْضٍ، شَفُوقِينَ، مُتَسَامِحِينَ كَمَا سَامَحَكُمُ ٱللهُ أَيْضًا فِي ٱلْمَسِيحِ.» (أفسس 4:32)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الأرثوذكسي: كيف تختمون حوارًا لم يقنع طرفاه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن علمنا أن نختم بالدعاء للطرفين بالهداية وترك الحساب لله، والكتاب يدعو إلى محبة المخالفين وصنع السلام، فالختم بسلام ودعاء ورجاء هداية لا بقطيعة وعداوة."
+        },
+        {
+          "t": "q",
+          "x": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ ٱلْوَهَّابُ",
+          "ref": "ال عمران: 8"
+        },
+        {
+          "t": "q",
+          "x": "فَلِذَٰلِكَ فَٱدْعُ ۖ وَٱسْتَقِمْ كَمَآ أُمِرْتَ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ ۖ وَقُلْ ءَامَنتُ بِمَآ أَنزَلَ ٱللَّهُ مِن كِتَٰبٍۢ ۖ وَأُمِرْتُ لِأَعْدِلَ بَيْنَكُمُ ۖ ٱللَّهُ رَبُّنَا وَرَبُّكُمْ ۖ لَنَآ أَعْمَٰلُنَا وَلَكُمْ أَعْمَٰلُكُمْ ۖ لَا حُجَّةَ بَيْنَنَا وَبَيْنَكُمُ ۖ ٱللَّهُ يَجْمَعُ بَيْنَنَا ۖ وَإِلَيْهِ ٱلْمَصِيرُ",
+          "ref": "الشورى: 15"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el ortodoxo: ¿vuestra educación en el diálogo es insulto y burla de nuestra fe?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán prohibió insultar a los que invocan fuera de Dios y prohibió burla y desprecio, y mandó palabra buena y sabiduría; la Biblia prohíbe la palabra mala y manda mansedumbre, así que insulto y burla están prohibidos en el método islámico de diálogo."
+        },
+        {
+          "t": "q",
+          "x": "Pero no insultéis a aquellos [seres] a los que invocan en lugar de Dios, no sea que por despecho insulten ellos a Dios, sin tener conocimiento: pues hemos hecho aparecer gratas a cada comunidad sus propias obras. En su momento, [sin embargo,] habrán de regresar a su Sustentador: y entonces Él les hará entender [realmente] todo lo que hacían.",
+          "ref": "Corán 6:108"
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! No os burléis unos de otros: puede que esos [de quienes se burlan] sean mejores que ellos; ni las mujeres unas de otras: puede que esas [de quienes se burlan] sean mejores que ellas. Y no os difaméis unos a otros, ni os insultéis con motes [ofensivos]; mala es toda imputación de iniquidad después de [haber alcanzado] la fe; y los que [siendo culpables de ello] no se arrepientan –¡ésos, precisamente, son los malhechores!",
+          "ref": "Corán 49:11"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Ninguna palabra torpe salga de vuestra boca, sino la que sea buena para edificación, para que dé gracia á los oyentes.» (Efesios 4:29)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el ortodoxo: ¿cómo nos escucháis si estáis decididos a responder?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán alabó a quienes escuchan la palabra y siguen la mejor, y la Biblia dijo sed prontos para oír y tardíos para hablar y airarse, así que escuchar por completo antes de responder es deber metodológico del diálogo justo y no mero preámbulo de ataque."
+        },
+        {
+          "t": "q",
+          "x": "que escuchan [atentamente] cuanto se dice, y de eso siguen lo mejor: ¡[pues] son ellos a los que Dios ha guiado, y son ellos los [realmente] dotados de perspicacia!",
+          "ref": "Corán 39:18"
+        },
+        {
+          "t": "q",
+          "x": "Y no te ocupes de aquello de lo que no tienes conocimiento: ¡en verdad, el oído, la vista y el corazón --todos ellos-- habrán de responder por ello [en el Día del Juicio]!",
+          "ref": "Corán 17:36"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por esto, mis amados hermanos, todo hombre sea pronto para oir, tardío para hablar, tardío para airarse:» (Santiago 1:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el ortodoxo: ¿discrepáis en la creencia y os convertís en enemigos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán distinguió entre diferencia doctrinal y enemistad, pues mandó bondad y justicia con quien discrepa pacíficamente y dialogar de la mejor manera; la Biblia dice amad a vuestros enemigos y haced bien, así que discrepar es exponer verdad y no enemistad de personas."
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "q",
+          "x": "Y no discutáis con los seguidores de revelaciones anteriores sino de la forma más amable --a no ser que sean de los que están empeñados en hacer el mal --y decid: \"Creemos en lo que se ha hecho descender para nosotros, y también en lo que se ha hecho descender para vosotros: pues nuestro Dios y vuestro Dios es Uno sólo, y a Él nos sometemos.\"",
+          "ref": "Corán 29:46"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el ortodoxo: ¿en familia y trabajo imponéis vuestras opiniones con fuerza?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán prohibió coacción en religión y mandó sabiduría y buen trato, y el musulmán respeta libertad de su familia y colegas y guarda convivencia y piedad con padres; la Biblia dice tratad a los demás como queréis ser tratados, así que dialogar en casa y trabajo es con mansedumbre y no por imposición."
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "q",
+          "x": "pues tu Sustentador ha ordenado que no adoréis a nada excepto a Él.Y haced el bien a [vuestros] padres. Si a uno de ellos, o a ambos, les llega la vejez estando contigo, jamás les digas “¡Uf!” ni les riñas, sino háblales [siempre] con respeto,",
+          "ref": "Corán 17:23"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.» (Mateo 7:12)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Amándoos los unos á los otros con caridad fraternal; previniéndoos con honra los unos á los otros;» (Romanos 12:10)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el ortodoxo: ¿nunca reconocéis vuestros errores en el diálogo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán alabó a quienes contienen la ira y perdonan a la gente y mandó repeler el mal con lo mejor, y la Biblia dice que quien confiesa su pecado y se aparta alcanza misericordia, así que el musulmán reconoce el error, se disculpa y guarda afecto sin soberbia."
+        },
+        {
+          "t": "q",
+          "x": "aquellos que gastan [en Su causa] en tiempos de prosperidad y en tiempos de estrechez y refrenan su ira, y perdonan al prójimo porque Dios ama a quienes hacen el bien;",
+          "ref": "Corán 3:134"
+        },
+        {
+          "t": "q",
+          "x": "Pero [como] el bien y el mal no pueden equipararse, repele [el mal] con algo que sea mejor --¡y, he ahí, que aquel entre el cual y tú existía enemistad [se volverá entonces] como si [siempre] hubiera estado cercano [a ti], un verdadero amigo!",
+          "ref": "Corán 41:34"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El que encubre sus pecados, no prosperará: mas el que los confiesa y se aparta, alcanzará misericordia.» (Proverbios 28:13)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Antes sed los unos con los otros benignos, misericordiosos, perdonándoos los unos á los otros, como también Dios os perdonó en Cristo.» (Efesios 4:32)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el ortodoxo: ¿cómo cerráis un diálogo que no convenció a ninguna parte?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán nos enseñó cerrar suplicando por la guía de ambas partes y dejando el juicio a Dios, y la Biblia llama a amar a quien discrepa y hacer la paz, así que cerrar es con paz, súplica y esperanza de guía, no con ruptura y enemistad."
+        },
+        {
+          "t": "q",
+          "x": "\"¡Oh Sustentador nuestro! No hagas que nuestros corazones se desvíen de la verdad después de habernos guiado; y concédenos el regalo de Tu misericordia: en verdad, Tú eres el [verdadero] Dador de Regalos.",
+          "ref": "Corán 3:8"
+        },
+        {
+          "t": "q",
+          "x": "Por esto, llama, pues, [a toda la humanidad], y persevera en el camino recto, como te ha sido ordenado [por Dios]; y no sigas sus caprichos, sino di:“Creo en toda la revelación que Dios ha hecho descender; y me ha sido ordenado que promueva la equidad en vuestras discrepancias. Dios es nuestro Sustentador y también vuestro Sustentador. Nuestro será el fruto de nuestras acciones y vuestro el fruto de las vuestras. Entre nosotros y vosotros no hay discusión: Dios nos reunirá a todos –pues hacia Él es el retorno.”",
+          "ref": "Corán 42:15"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن أدب الحوار الإسلامي إصغاء واحترام وتجنب سب وسخرية واعتراف بالخطأ وحفظ ود وختم بالدعاء، وأن الاختلاف العقدي بيان حق لا عداوة أشخاص، وأن المعاملة بالحسنى في البيت والعمل واجبة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que la educación islámica del diálogo es escuchar, respetar, evitar insulto y burla, reconocer error, guardar afecto y cerrar con súplica, que discrepar doctrinalmente es exponer verdad y no enemistad de personas, y que tratar con buenas maneras en casa y trabajo es deber."
+        }
+      ]
+    }
+  }
+}

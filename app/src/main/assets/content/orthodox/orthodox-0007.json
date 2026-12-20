@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "id": "orthodox-0007",
+  "windowId": "orthodox",
+  "number": 7,
+  "status": "published",
+  "titles": {
+    "ar": "مريم العذراء في العقيدة الأرثوذكسية",
+    "es": "La Virgen María en la fe ortodoxa"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هنا نواجه اعتراضات تمجيد مريم الأرثوذكسية المشهورة: أنها والدة الإله، وأنها ممتلئة نعمة فتستحق الدعاء، وأنها شفيعة بلا إذن، ونرد بأنها مصطفاة مطهرة تكرَّم ولا تُعبَد ولا يُدعى لها من دون الله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aquí enfrentamos las objeciones conocidas de exaltar a María ortodoxa: que es Madre de Dios, que está llena de gracia y merece invocación y que intercede sin permiso, y respondemos que es escogida y purificada, se honra sin adorarla ni invocarla fuera de Dios."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الأرثوذكسي: مريم والدة الإله لأن الله حل في بطنها؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الله لا أم له ولم يولد ولم يلد، وحملت مريم عيسى عبد الله ورسولًا لا إلهًا، والقرآن يقرر أن عيسى كلمة الله خلقه من تراب كما خلق آدم، والكتاب يقول إن مريم أمة الله وستكون أمًا لطفل مقدس يدعى ابن الله بمعنى الرسول الممسوح لا بالبنوة الحقيقية."
+        },
+        {
+          "t": "q",
+          "x": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "ref": "الإخلاص: 3"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ مَثَلَ عِيسَىٰ عِندَ ٱللَّهِ كَمَثَلِ ءَادَمَ ۖ خَلَقَهُۥ مِن تُرَابٍۢ ثُمَّ قَالَ لَهُۥ كُن فَيَكُونُ",
+          "ref": "ال عمران: 59"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَتْ مَرْيَمُ: «هُوَذَا أَنَا أَمَةُ ٱلرَّبِّ. لِيَكُنْ لِي كَقَوْلِكَ». فَمَضَى مِنْ عِنْدِهَا ٱلْمَلَاكُ.» (لوقا 1:38)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَسَتَلِدُ ٱبْنًا وَتَدْعُو ٱسْمَهُ يَسُوعَ. لِأَنَّهُ يُخَلِّصُ شَعْبَهُ مِنْ خَطَايَاهُمْ».» (متى 1:21)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الأرثوذكسي: ممتلئة نعمة تستحق أن ندعوها من دون الله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن ملء النعمة اصطفاء وطهر من الله لا يستوجب العبادة، والقرآن يقول إن الله اصطفاك وطهرك واصطفاك على نساء العالمين، والكتاب يقول إنها مباركة ومؤمنة بما قيل لها من الرب، فالفضل لها لا الدعاء لها، والدعاء عبادة لله وحده."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 42"
+        },
+        {
+          "t": "q",
+          "x": "قُل لِّلَّهِ ٱلشَّفَٰعَةُ جَمِيعًۭا ۖ لَّهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ ثُمَّ إِلَيْهِ تُرْجَعُونَ",
+          "ref": "الزمر: 44"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَدَخَلَ إِلَيْهَا ٱلْمَلَاكُ وَقَالَ: «سَلَامٌ لَكِ أَيَّتُهَا ٱلْمُنْعَمُ عَلَيْهَا! اَلرَّبُّ مَعَكِ. مُبَارَكَةٌ أَنْتِ فِي ٱلنِّسَاءِ».» (لوقا 1:28)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَطُوبَى لِلَّتِي آمَنَتْ أَنْ يَتِمَّ مَا قِيلَ لَهَا مِنْ قِبَلِ ٱلرَّبِّ».» (لوقا 1:45)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الأرثوذكسي: مريم تشفع لنا عند يسوع فلا بد من دعائها؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الشفاعة كلها لله ولا تكون إلا بإذنه، والقرآن يبين أن دعاء من دون الله لا يغني شيئًا، وأن الله لم يجعل لمريم سلطان شفاعة مستقلة، والكتاب يقول إن الخلاص من الله وحده، فدعاء مريم دعاء لغير الله ممنوع."
+        },
+        {
+          "t": "q",
+          "x": "قُل لِّلَّهِ ٱلشَّفَٰعَةُ جَمِيعًۭا ۖ لَّهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ ثُمَّ إِلَيْهِ تُرْجَعُونَ",
+          "ref": "الزمر: 44"
+        },
+        {
+          "t": "q",
+          "x": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌۭ وَلَا نَوْمٌۭ ۚ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍۢ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ",
+          "ref": "البقرة: 255"
+        },
+        {
+          "t": "q",
+          "x": "وَمَنْ أَضَلُّ مِمَّن يَدْعُوا۟ مِن دُونِ ٱللَّهِ مَن لَّا يَسْتَجِيبُ لَهُۥٓ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ وَهُمْ عَن دُعَآئِهِمْ غَٰفِلُونَ",
+          "ref": "الأحقاف: 5"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا أَنَا ٱلرَّبُّ، وَلَيْسَ غَيْرِي مُخَلِّصٌ.» (إشعياء 43:11)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَيْسَ ٱلْأَمْوَاتُ يُسَبِّحُونَ ٱلرَّبَّ، وَلَا مَنْ يَنْحَدِرُ إِلَى أَرْضِ ٱلسُّكُوتِ.» (المزامير 115:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الأرثوذكسي: وقوف مريم عند الصليب يجعلها أعظم القديسين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن وقوف مريم عند الصليب تعظيم لها كأم مؤمنة صابرة لا يجعلها إلهة ولا يعطيها حق الدعاء والشفاعة المطلقة، والقرآن يذكر مريم بالطهر والاصطفاء والعزلة للعبادة، والكتاب يذكرها في سياق الحزن والرعاية لا العبادة."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 42"
+        },
+        {
+          "t": "q",
+          "x": "وَٱذْكُرْ فِى ٱلْكِتَٰبِ مَرْيَمَ إِذِ ٱنتَبَذَتْ مِنْ أَهْلِهَا مَكَانًۭا شَرْقِيًّۭا",
+          "ref": "مريم: 16"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَانَتْ وَاقِفَاتٍ عِنْدَ صَلِيبِ يَسُوعَ، أُمُّهُ، وَأُخْتُ أُمِّهِ، مَرْيَمُ زَوْجَةُ كِلُوبَا، وَمَرْيَمُ ٱلْمَجْدَلِيَّةُ.» (يوحنا 19:25)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَلَمَّا رَأَى يَسُوعُ أُمَّهُ، وَٱلتِّلْمِيذَ ٱلَّذِي كَانَ يُحِبُّهُ وَاقِفًا، قَالَ لِأُمِّهِ: «يَا ٱمْرَأَةُ، هُوَذَا ٱبْنُكِ».» (يوحنا 19:26)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الأرثوذكسي: لقاء المسيح بأمه في قانا يثبت سلطانها الشفاعي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسيح في قانا قال ما لي ولك يا امرأة لم تأت ساعتي، فأعطى الخمر بسلطانه هو لا بدعائها، والقرآن يبين أن المسيح عبد الله لا يملك لنفسه ولا لأمه نفعًا، والكتاب يبين أن المعجزة تمت بأمره هو لتلاميذه."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَ ٱللَّهُ يَٰعِيسَى ٱبْنَ مَرْيَمَ ءَأَنتَ قُلْتَ لِلنَّاسِ ٱتَّخِذُونِى وَأُمِّىَ إِلَٰهَيْنِ مِن دُونِ ٱللَّهِ ۖ قَالَ سُبْحَٰنَكَ مَا يَكُونُ لِىٓ أَنْ أَقُولَ مَا لَيْسَ لِى بِحَقٍّ ۚ إِن كُنتُ قُلْتُهُۥ فَقَدْ عَلِمْتَهُۥ ۚ تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ ۚ إِنَّكَ أَنتَ عَلَّٰمُ ٱلْغُيُوبِ",
+          "ref": "المائـدة: 116"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ إِنِّى لَآ أَمْلِكُ لَكُمْ ضَرًّۭا وَلَا رَشَدًۭا",
+          "ref": "الجن: 21"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَالَ لَهَا يَسُوعُ: «مَا لِي وَلَكِ يَا ٱمْرَأَةُ؟ لَمْ تَأْتِ سَاعَتِي بَعْدُ».» (يوحنا 2:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَالَتْ أُمُّهُ لِلْخُدَّامِ: «مَهْمَا قَالَ لَكُمْ فَٱفْعَلُوهُ».» (يوحنا 2:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الأرثوذكسي: مجمع أفسس أعلن مريم والدة الإله فهو حق؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن قرار مجمع بشري سنة 431م لا يلزم وحيًا ولا يحل تناقض الولادة مع التوحيد، والقرآن يقرر أن الله لا ولد له وأن المسيح عبد الله كلمته، والكتاب يعلن أن الرب إلهنا رب واحد، فلا حجة في قرار مجمع على مخالفة الوحي الصريح."
+        },
+        {
+          "t": "q",
+          "x": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "ref": "الإخلاص: 3"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَٱذْهَبُوا وَتَلْمِذُوا جَمِيعَ ٱلْأُمَمِ وَعَمِّدُوهُمْ بِٱسْمِ ٱلْآبِ وَٱلِٱبْنِ وَٱلرُّوحِ ٱلْقُدُسِ.» (متى 28:19)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el ortodoxo: ¿María es Madre de Dios porque Dios habitó en su seno?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que Dios no tiene madre, no engendra ni es engendrado; María llevó a Jesús, siervo y enviado de Dios, no a un dios; el Corán afirma que Jesús es palabra de Dios y lo creó de tierra como a Adán, y la Biblia dice que María es sierva de Dios y madre de un niño santo llamado Hijo de Dios en sentido de enviado ungido, no de filiación real."
+        },
+        {
+          "t": "q",
+          "x": "“No engendra, ni ha sido engendrado;",
+          "ref": "Corán 112:3"
+        },
+        {
+          "t": "q",
+          "x": "Ciertamente, para Dios, la naturaleza de Jesús es como la naturaleza de Adán, a quien Él creó de tierra y luego le dijo: \"Sé\" --y es.",
+          "ref": "Corán 3:59"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces María dijo: He aquí la sierva del Señor; hágase á mí conforme á tu palabra. Y el ángel partió de ella.» (Lucas 1:38)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y parirá un hijo, y llamarás su nombre JESUS, porque él salvará á su pueblo de sus pecados.» (Mateo 1:21)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el ortodoxo: ¿llena de gracia merece que la invoquemos fuera de Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que estar llena de gracia es elección y pureza de Dios y no exige adoración; el Corán dice que Dios te escogió, te purificó y te prefirió sobre las mujeres del mundo, y la Biblia dice que es bienaventurada y creyente en lo dicho por el Señor, así que el favor es para ella, no la invocación a ella, pues la invocación es adoración solo para Dios."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
+          "ref": "Corán 3:42"
+        },
+        {
+          "t": "q",
+          "x": "Di: “La [potestad de dar permiso de] intercesión pertenece por entero a Dios: Suyo [exclusivamente] es el dominio sobre los cielos y la tierra; y, al final, a Él seréis todos devueltos.”",
+          "ref": "Corán 39:44"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y entrando el ángel á donde estaba, dijo, ¡Salve, muy favorecida! el Señor es contigo: bendita tú entre las mujeres.» (Lucas 1:28)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y bienaventurada la que creyó, porque se cumplirán las cosas que le fueron dichas de parte del Señor.» (Lucas 1:45)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el ortodoxo: ¿María intercede por nosotros ante Jesús, hay que invocarla?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que toda intercesión es de Dios y no es sino con su permiso; el Corán dice que invocar fuera de Dios no aprovecha nada y que Dios no dio a María autoridad de intercesión independiente, y la Biblia dice que la salvación es solo de Dios, así que invocar a María es invocar a otro que Dios y está prohibido."
+        },
+        {
+          "t": "q",
+          "x": "Di: “La [potestad de dar permiso de] intercesión pertenece por entero a Dios: Suyo [exclusivamente] es el dominio sobre los cielos y la tierra; y, al final, a Él seréis todos devueltos.”",
+          "ref": "Corán 39:44"
+        },
+        {
+          "t": "q",
+          "x": "DIOS --no hay deidad sino Él, el Viviente, la Fuente Autosubsistente de Todo Ser.Ni la somnolencia ni el sueño se apoderan de Él. Suyo es cuanto hay en los cielos y cuanto hay en la tierra. ¿Quien puede interceder ante Él, si no es con Su venia?Conoce lo está manifiesto ante los hombres y lo que les está oculto, mientras que ellos no abarcan de Su conocimiento sino aquello que Él quiere [que abarquen].Su poder eterno se extiende sobre los cielos y sobre la tierra, y el mantenimiento de estos no le fatiga. Y Él es el altísimo, el grandioso.",
+          "ref": "Corán 2:255"
+        },
+        {
+          "t": "q",
+          "x": "¿Y quién puede estar más extraviado que el que invoca, en lugar de Dios, a lo que no habrá de responderle, ni ahora ni en el Día de la Resurrección, y que ni siquiera es consciente de estar siendo invocado, –",
+          "ref": "Corán 46:5"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Yo, yo Jehová; y fuera de mí no hay quien salve.» (Isaías 43:11)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No alabarán los muertos á JAH, ni cuantos descienden al silencio;» (Salmos 115:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el ortodoxo: ¿estar María junto a la cruz la hace la mayor santa?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que estar María junto a la cruz la honra como madre creyente y paciente, pero no la hace diosa ni le da derecho de invocación e intercesión absoluta; el Corán recuerda a María con pureza, elección y retiro para adorar, y la Biblia la menciona en contexto de dolor y cuidado, no de adoración."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
+          "ref": "Corán 3:42"
+        },
+        {
+          "t": "q",
+          "x": "Y RECUERDA, por medio de esta escritura divina, a María. He ahí que se retiró de su familia a un lugar en el este",
+          "ref": "Corán 19:16"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y estaban junto á la cruz de Jesús su madre, y la hermana de su madre, María mujer de Cleofas, y María Magdalena.» (Juan 19:25)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y como vió Jesús á la madre, y al discípulo que él amaba, que estaba presente, dice á su madre: Mujer, he ahí tu hijo.» (Juan 19:26)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el ortodoxo: ¿el encuentro de Cristo con su madre en Caná prueba su autoridad intercesora?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que Cristo en Caná dijo qué tengo yo contigo, mujer, no ha venido mi hora, e hizo el vino con su autoridad, no por invocación de ella; el Corán dice que Cristo es siervo de Dios y no posee para sí ni para su madre beneficio, y la Biblia muestra que el milagro se hizo por orden suya a sus discípulos."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que Dios dijo: “¡Oh Jesús, hijo de María! ¿Dijiste acaso a la gente: ‘Adoradme a mí y a mi madre como divinidades junto con Dios’?”[Jesús] respondió: “¡Gloria a Ti! ¿Cómo habría de decir algo que no tengo derecho [a decir]? ¡Si lo hubiera dicho, ciertamente, Tú lo habrías sabido! Tú conoces todo lo que hay en mí, mientras que yo no conozco lo que hay en Ti. En verdad, sólo Tú conoces todo lo que está fuera del alcance de la percepción del ser humano.",
+          "ref": "Corán 5:116"
+        },
+        {
+          "t": "q",
+          "x": "Di: “Realmente, no tengo poder para causaros daño ni para dotaros de rectitud.”",
+          "ref": "Corán 72:21"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y dícele Jesús: ¿Qué tengo yo contigo, mujer? aun no ha venido mi hora.» (Juan 2:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Su madre dice á los que servían: Haced todo lo que os dijere.» (Juan 2:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el ortodoxo: ¿el concilio de Éfeso declaró a María Madre de Dios y es verdad?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la decisión de un concilio humano en el año 431 no obliga como revelación ni resuelve la contradicción del nacimiento con el monoteísmo; el Corán afirma que Dios no tiene hijo y que Cristo es siervo de Dios y su palabra, y la Biblia proclama que el Señor nuestro Dios es uno, así que no hay argumento en una decisión conciliar contra el texto claro de la revelación."
+        },
+        {
+          "t": "q",
+          "x": "“No engendra, ni ha sido engendrado;",
+          "ref": "Corán 112:3"
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:» (Mateo 28:19)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن مريم مصطفاة مطهرة مؤمنة صابرة، وأن الله لا أم له، وأن الدعاء والشفاعة لله وحده بإذنه، وأن قرارات المجامع لا تخالف وحدانية الله، فتكريم مريم لا يبيح عبادتها أو دعاءها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que María es escogida, purificada, creyente y paciente, que Dios no tiene madre, que la invocación y la intercesión son solo de Dios con su permiso y que las decisiones conciliares no contradicen la unicidad de Dios, así que honrar a María no permite adorarla ni invocarla."
+        }
+      ]
+    }
+  }
+}

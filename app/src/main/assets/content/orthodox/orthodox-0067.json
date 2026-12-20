@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "orthodox-0067",
+  "windowId": "orthodox",
+  "number": 67,
+  "status": "published",
+  "titles": {
+    "ar": "قراءة الكتاب المقدس في البيت",
+    "es": "La lectura de la Biblia en el hogar"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هنا نواجه اعتراض قراءة الكتاب في البيت المشهور عند الأرثوذكسي: أنها بلا هداية كنيسة وتقليد تضل القراء، ونرد بأن القرآن يأمر بتدبر الكتاب في البيوت، والكتاب نفسه يمدح البحث اليومي في النصوص."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aquí enfrentamos la objeción conocida de leer la Biblia en casa entre los ortodoxos: que sin guía de Iglesia y tradición extravía a lectores, y respondemos que el Corán manda reflexionar sobre el Libro en los hogares, y que la Biblia misma alaba buscar diariamente en los textos."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الأرثوذكسي: قراءة الكتاب في البيت بلا تقليد تضل الناس؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يأمر بتلاوة الكتاب وتدبره في البيوت والمساجد، والكتاب نفسه يمدح أهل بيرية الذين بحثوا الكتب كل يوم، فالقراءة المنزلية بالتدبر والاستماع للعلماء طريق فهم لا ضلال محتم."
+        },
+        {
+          "t": "q",
+          "x": "أَمْ حَسِبَ ٱلَّذِينَ فِى قُلُوبِهِم مَّرَضٌ أَن لَّن يُخْرِجَ ٱللَّهُ أَضْغَٰنَهُمْ",
+          "ref": "محمد: 29"
+        },
+        {
+          "t": "q",
+          "x": "أَفَلَا يَتَدَبَّرُونَ ٱلْقُرْءَانَ ۚ وَلَوْ كَانَ مِنْ عِندِ غَيْرِ ٱللَّهِ لَوَجَدُوا۟ فِيهِ ٱخْتِلَٰفًۭا كَثِيرًۭا",
+          "ref": "النساء: 82"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَانَ هَؤُلَاءِ أَشْرَفَ مِنَ ٱلَّذِينَ فِي تَسَالُونِيكِي، فَقَبِلُوا ٱلْكَلِمَةَ بِكُلِّ نَشَاطٍ فَاحِصِينَ ٱلْكُتُبَ كُلَّ يَوْمٍ: هَلْ هَذِهِ ٱلْأُمُورُ هَكَذَا؟» (أعمال الرسل 17:11)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَتِّشُوا ٱلْكُتُبَ لِأَنَّكُمْ تَظُنُّونَ أَنَّ لَكُمْ فِيهَا حَيَاةً أَبَدِيَّةً. وَهِيَ ٱلَّتِي تَشْهَدُ لِي.» (يوحنا 5:39)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الأرثوذكسي: الإنسان العادي لا يفهم النصوص المقدسة وحده؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يسر الذكر للمتذكرين ودعا إلى التدبر لكل عاقل، والكتاب يقول إن كلام الرب مصباح للقدمين ونور للطريق، فالقراءة اليومية للمؤمن العادي عبادة مأمور بها لا امتياز كهنوتي."
+        },
+        {
+          "t": "q",
+          "x": "وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍۢ",
+          "ref": "القمر: 17"
+        },
+        {
+          "t": "q",
+          "x": "أَفَلَا يَتَدَبَّرُونَ ٱلْقُرْءَانَ ۚ وَلَوْ كَانَ مِنْ عِندِ غَيْرِ ٱللَّهِ لَوَجَدُوا۟ فِيهِ ٱخْتِلَٰفًۭا كَثِيرًۭا",
+          "ref": "النساء: 82"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «سِرَاجٌ لِرِجْلِي كَلَامُكَ وَنُورٌ لِسَبِيلِي.» (المزامير 119:105)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتَ فَمَتَى صَلَّيْتَ فَٱدْخُلْ إِلَى مِخْدَعِكَ وَأَغْلِقْ بَابَكَ، وَصَلِّ إِلَى أَبِيكَ ٱلَّذِي فِي ٱلْخَفَاءِ. فَأَبُوكَ ٱلَّذِي يَرَى فِي ٱلْخَفَاءِ يُجَازِيكَ عَلَانِيَةً.» (متى 6:6)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الأرثوذكسي: قراءة الكتاب في البيت تنشر الهرطقات؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الهرطقات تاريخيًا نبتت داخل مؤسسات مفسرة محتكرًا أيضًا، والقرآن يأمر برد النزاع إلى الكتاب بالدليل لا إلى مؤسسة، والكتاب يمدح البحث في النصوص للتمييز بين الحق والباطل، فالعلاج قراءة مسؤولة لا حظر قراءة."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَطِيعُوا۟ ٱللَّهَ وَأَطِيعُوا۟ ٱلرَّسُولَ وَأُو۟لِى ٱلْأَمْرِ مِنكُمْ ۖ فَإِن تَنَٰزَعْتُمْ فِى شَىْءٍۢ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ إِن كُنتُمْ تُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ ۚ ذَٰلِكَ خَيْرٌۭ وَأَحْسَنُ تَأْوِيلًا",
+          "ref": "النساء: 59"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِۦ عِلْمٌ ۚ إِنَّ ٱلسَّمْعَ وَٱلْبَصَرَ وَٱلْفُؤَادَ كُلُّ أُو۟لَٰٓئِكَ كَانَ عَنْهُ مَسْـُٔولًۭا",
+          "ref": "الإسراء: 36"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَانَ هَؤُلَاءِ أَشْرَفَ مِنَ ٱلَّذِينَ فِي تَسَالُونِيكِي، فَقَبِلُوا ٱلْكَلِمَةَ بِكُلِّ نَشَاطٍ فَاحِصِينَ ٱلْكُتُبَ كُلَّ يَوْمٍ: هَلْ هَذِهِ ٱلْأُمُورُ هَكَذَا؟» (أعمال الرسل 17:11)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱمْتَحِنُوا كُلَّ شَيْءٍ، تَمَسَّكُوا بِٱلْحَسَنِ.» (1 تسالونيكي 5:21)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الأرثوذكسي: الأولاد يحتاجون تعليم الكاهن لا قراءة البيت؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يأمر الأهل بتعليم أولادهم الصلاة والكتاب في البيت، والكتاب يقول علموا أولادكم كلمات الرب وهم في البيوت وعلى الطريق، فالتربية البيتية أصل لا تلغي دور المعلم بل تقدمه."
+        },
+        {
+          "t": "q",
+          "x": "وَأْمُرْ أَهْلَكَ بِٱلصَّلَوٰةِ وَٱصْطَبِرْ عَلَيْهَا ۖ لَا نَسْـَٔلُكَ رِزْقًۭا ۖ نَّحْنُ نَرْزُقُكَ ۗ وَٱلْعَٰقِبَةُ لِلتَّقْوَىٰ",
+          "ref": "طه: 132"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ قُوٓا۟ أَنفُسَكُمْ وَأَهْلِيكُمْ نَارًۭا وَقُودُهَا ٱلنَّاسُ وَٱلْحِجَارَةُ عَلَيْهَا مَلَٰٓئِكَةٌ غِلَاظٌۭ شِدَادٌۭ لَّا يَعْصُونَ ٱللَّهَ مَآ أَمَرَهُمْ وَيَفْعَلُونَ مَا يُؤْمَرُونَ",
+          "ref": "التحريم: 6"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَقُصَّهَا عَلَى أَوْلَادِكَ، وَتَكَلَّمْ بِهَا حِينَ تَجْلِسُ فِي بَيْتِكَ، وَحِينَ تَمْشِي فِي ٱلطَّرِيقِ، وَحِينَ تَنَامُ وَحِينَ تَقُومُ،» (تثنية 6:7)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «رَبِّ ٱلْوَلَدَ فِي طَرِيقِهِ، فَمَتَى شَاخَ أَيْضًا لَا يَحِيدُ عَنْهُ.» (الأمثال 22:6)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الأرثوذكسي: لماذا تمنعون أتباعكم قراءة كتبنا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسلم يقرأ الكتاب المقارن للفهم والمقارنة بالقرآن، ولا يحرم القراءة بل يحذر من تقليد عقائد مخالفة للتوحيد، والقرآن يأمر بالتدبر والمقارنة، والكتاب يقول اختبروا كل شيء، فالقراءة النقدية مشروعة لا محظورة."
+        },
+        {
+          "t": "q",
+          "x": "أَفَلَا يَتَدَبَّرُونَ ٱلْقُرْءَانَ ۚ وَلَوْ كَانَ مِنْ عِندِ غَيْرِ ٱللَّهِ لَوَجَدُوا۟ فِيهِ ٱخْتِلَٰفًۭا كَثِيرًۭا",
+          "ref": "النساء: 82"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱمْتَحِنُوا كُلَّ شَيْءٍ، تَمَسَّكُوا بِٱلْحَسَنِ.» (1 تسالونيكي 5:21)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الأرثوذكسي: أليست قراءة البيت فرصة لتفسيرات ضالة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن كل قراءة تحتاج ضابط الوحي والعلم الصحيح لا إلغاء القراءة، والقرآن يجعل كتابه حكمًا يصحح الفهم، والكتاب يمدح من يبحث الكتب ويميز الحق من الباطل، فالضابط منهجي لا حظري."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِۦ عِلْمٌ ۚ إِنَّ ٱلسَّمْعَ وَٱلْبَصَرَ وَٱلْفُؤَادَ كُلُّ أُو۟لَٰٓئِكَ كَانَ عَنْهُ مَسْـُٔولًۭا",
+          "ref": "الإسراء: 36"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَانَ هَؤُلَاءِ أَشْرَفَ مِنَ ٱلَّذِينَ فِي تَسَالُونِيكِي، فَقَبِلُوا ٱلْكَلِمَةَ بِكُلِّ نَشَاطٍ فَاحِصِينَ ٱلْكُتُبَ كُلَّ يَوْمٍ: هَلْ هَذِهِ ٱلْأُمُورُ هَكَذَا؟» (أعمال الرسل 17:11)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱمْتَحِنُوا كُلَّ شَيْءٍ، تَمَسَّكُوا بِٱلْحَسَنِ.» (1 تسالونيكي 5:21)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el ortodoxo: ¿leer la Biblia en casa sin tradición extravía a la gente?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán manda recitar el Libro y reflexionar en él en hogares y mezquitas, y la Biblia misma alaba a los de Berea que escudriñaban las Escrituras cada día, así que leer en casa con reflexión y escuchar a sabios es camino de entendimiento y no extravío inevitable."
+        },
+        {
+          "t": "q",
+          "x": "¿O es que esos en cuyos corazones hay enfermedad piensan, acaso, que Dios no sacará a la luz sus flaquezas morales?",
+          "ref": "Corán 47:29"
+        },
+        {
+          "t": "q",
+          "x": "¿Es que no van a reflexionar sobre este Qur’an? Si procediera de alguien distinto de Dios, ciertamente habrían hallado en él muchas contradicciones.",
+          "ref": "Corán 4:82"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y fueron éstos más nobles que los que estaban en Tesalónica, pues recibieron la palabra con toda solicitud, escudriñando cada día las Escrituras, si estas cosas eran así.» (Hechos 17:11)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Escudriñad las Escrituras, porque á vosotros os parece que en ellas tenéis la vida eterna; y ellas son las que dan testimonio de mí.» (Juan 5:39)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el ortodoxo: ¿el ser humano común no entiende solo los textos sagrados?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán facilitó el recuerdo para quien reflexiona y llamó a reflexionar a todo sensato, y la Biblia dice que la palabra del Señor es lámpara a los pies y lumbrera al camino, así que leer diariamente para el creyente común es adoración mandada y no privilegio sacerdotal."
+        },
+        {
+          "t": "q",
+          "x": "Por eso, hemos hecho en verdad este Qur’án fácil de tener presente: ¿quién, pues, está dispuesto a dejarse amonestar?",
+          "ref": "Corán 54:17"
+        },
+        {
+          "t": "q",
+          "x": "¿Es que no van a reflexionar sobre este Qur’an? Si procediera de alguien distinto de Dios, ciertamente habrían hallado en él muchas contradicciones.",
+          "ref": "Corán 4:82"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «NUN. Lámpara es á mis pies tu palabra, y lumbrera á mi camino.» (Salmos 119:105)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas tú, cuando oras, éntrate en tu cámara, y cerrada tu puerta, ora á tu Padre que está en secreto; y tu Padre que ve en secreto, te recompensará en público.» (Mateo 6:6)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el ortodoxo: ¿leer la Biblia en casa difunde las herejías?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que las herejías históricamente brotaron también dentro de instituciones interpretadoras monopolizadoras, y el Corán manda devolver la disputa al Libro con prueba y no a una institución; la Biblia alaba buscar en los textos para distinguir verdad y error, así que el remedio es leer responsablemente y no prohibir leer."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Obedeced a Dios, obedeced al Enviado y a aquellos de vosotros a quienes se ha dado autoridad; y si discrepáis en algo, referidlo a Dios y al Enviado, si [en verdad] creéis en Dios y en el Último Día. Esto es lo mejor [para vosotros], y lo mejor en definitiva.",
+          "ref": "Corán 4:59"
+        },
+        {
+          "t": "q",
+          "x": "Y no te ocupes de aquello de lo que no tienes conocimiento: ¡en verdad, el oído, la vista y el corazón --todos ellos-- habrán de responder por ello [en el Día del Juicio]!",
+          "ref": "Corán 17:36"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y fueron éstos más nobles que los que estaban en Tesalónica, pues recibieron la palabra con toda solicitud, escudriñando cada día las Escrituras, si estas cosas eran así.» (Hechos 17:11)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Examinadlo todo; retened lo bueno.» (1 Tesalonicenses 5:21)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el ortodoxo: ¿los niños necesitan enseñanza del sacerdote y no leer en casa?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán manda a la familia enseñar a sus hijos la oración y el Libro en casa, y la Biblia dice enseñad a vuestros hijos las palabras del Señor estando en casa y andando por el camino, así que la educación en casa es origen y no anula el papel del maestro, sino que lo precede."
+        },
+        {
+          "t": "q",
+          "x": "Y ordena a tu gente la oración, y persevera en ella. [Pero recuerda:] no te pedimos que [Nos] proveas de sustento: somos Nosotros quienes te proveemos. Y el futuro es de los conscientes de Dios.",
+          "ref": "Corán 20:132"
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Guardaos vosotros y a aquellos próximos a vosotros de ese fuego [del más allá] cuyo combustible son los seres humanos y las piedras: [velando] sobre él hay poderes angélicos, duros [y] severos, que no desobedecen a Dios en lo que les ordena, sino que ejecutan [siempre] lo que se les ordena hacer.",
+          "ref": "Corán 66:6"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y las repetirás á tus hijos, y hablarás de ellas estando en tu casa, y andando por el camino, y al acostarte, y cuando te levantes:» (Deuteronomio 6:7)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Instruye al niño en su carrera: aun cuando fuere viejo no se apartará de ella.» (Proverbios 22:6)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el ortodoxo: ¿por qué prohibís a vuestros seguidores leer nuestros libros?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el musulmán lee el Libro comparado para entender y comparar con el Corán, y no prohíbe leer, sino que advierte de imitar creencias contrarias al monoteísmo; el Corán manda reflexionar y comparar, y la Biblia dice examinadlo todo, así que leer críticamente es lícito y no prohibido."
+        },
+        {
+          "t": "q",
+          "x": "¿Es que no van a reflexionar sobre este Qur’an? Si procediera de alguien distinto de Dios, ciertamente habrían hallado en él muchas contradicciones.",
+          "ref": "Corán 4:82"
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Examinadlo todo; retened lo bueno.» (1 Tesalonicenses 5:21)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el ortodoxo: ¿leer en casa no es oportunidad de interpretaciones extraviadas?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que toda lectura necesita el criterio de la revelación y la ciencia correcta, no anular la lectura; el Corán hace de su libro árbitro que corrige el entendimiento, y la Biblia alaba a quien escudriña las Escrituras y distingue verdad de error, así que el criterio es metodológico y no prohibitivo."
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "Y no te ocupes de aquello de lo que no tienes conocimiento: ¡en verdad, el oído, la vista y el corazón --todos ellos-- habrán de responder por ello [en el Día del Juicio]!",
+          "ref": "Corán 17:36"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y fueron éstos más nobles que los que estaban en Tesalónica, pues recibieron la palabra con toda solicitud, escudriñando cada día las Escrituras, si estas cosas eran así.» (Hechos 17:11)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Examinadlo todo; retened lo bueno.» (1 Tesalonicenses 5:21)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن قراءة الكتاب في البيت بالتدبر مأمور بها في القرآن والكتاب، وأن فهم المؤمن العادي للنصوص عبادة مشروعة، وأن علاج التفسيرات الضالة بالمنهج والدليل لا بحظر القراءة المنزلية."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que leer el Libro en casa reflexionando está mandado en Corán y Biblia, que entender los textos para el creyente común es adoración lícita, y que remediar interpretaciones extraviadas es con método y prueba y no prohibiendo la lectura en casa."
+        }
+      ]
+    }
+  }
+}
