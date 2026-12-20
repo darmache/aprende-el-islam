@@ -24,6 +24,7 @@ import androidx.compose.ui.graphics.Color as ComposeColor
 import com.islam.paratodos.auth.AccountSync
 import com.islam.paratodos.auth.AuthStore
 import com.islam.paratodos.content.ContentProgressStore
+import com.islam.paratodos.supabase.SupabaseSync
 import com.islam.paratodos.ui.AppNav
 import com.islam.paratodos.ui.screens.LoginScreen
 import com.islam.paratodos.ui.LessonStore
@@ -109,6 +110,12 @@ class MainActivity : ComponentActivity() {
 
             var sessionEmail by remember {
                 mutableStateOf(AuthStore.currentEmail(this@MainActivity))
+            }
+
+            LaunchedEffect(sessionEmail) {
+                if (sessionEmail != null) {
+                    SupabaseSync.syncNow(this@MainActivity)
+                }
             }
 
             fun storedColor(key: String): ComposeColor? {

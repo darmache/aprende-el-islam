@@ -245,6 +245,9 @@
     <string name="auth_err_email_exists">هذا البريد لديه حساب بالفعل. سجّل الدخول.</string>
     <string name="auth_err_no_account">لا يوجد حساب بهذا البريد. أنشئ حسابًا.</string>
     <string name="auth_err_wrong_password">كلمة المرور غير صحيحة.</string>
+    <string name="auth_err_network">لا يوجد اتصال. تحقق من الإنترنت وحاول مجددًا.</string>
+    <string name="auth_err_supabase">لم يستجب الخادم. حاول مجددًا.</string>
+    <string name="auth_supabase_confirm">تم إنشاء الحساب. راجع بريدك وأكّد قبل الدخول.</string>
     <string name="auth_account">الحساب</string>
     <string name="auth_logout">تسجيل الخروج</string>
 </resources>

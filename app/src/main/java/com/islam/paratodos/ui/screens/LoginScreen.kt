@@ -16,6 +16,7 @@ import androidx.compose.material.icons.rounded.Mail
 import androidx.compose.material.icons.rounded.Visibility
 import androidx.compose.material.icons.rounded.VisibilityOff
 import androidx.compose.material3.Button
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -26,6 +27,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -43,6 +45,13 @@ import com.islam.paratodos.auth.AccountSync
 import com.islam.paratodos.auth.AuthCrypto
 import com.islam.paratodos.auth.AuthResult
 import com.islam.paratodos.auth.AuthStore
+import com.islam.paratodos.supabase.SupabaseClient
+import com.islam.paratodos.supabase.SupabaseConfig
+import com.islam.paratodos.supabase.SupabaseOutcome
+import com.islam.paratodos.supabase.SupabaseSync
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 @StringRes
 private fun AuthResult.errorRes(): Int = when (this) {
@@ -51,24 +60,84 @@ private fun AuthResult.errorRes(): Int = when (this) {
     AuthResult.EMAIL_EXISTS -> R.string.auth_err_email_exists
     AuthResult.NO_ACCOUNT -> R.string.auth_err_no_account
     AuthResult.WRONG_PASSWORD -> R.string.auth_err_wrong_password
+    AuthResult.NETWORK_ERROR -> R.string.auth_err_network
+    AuthResult.SUPABASE_ERROR -> R.string.auth_err_supabase
+    AuthResult.EMAIL_CONFIRM_REQUIRED -> R.string.auth_supabase_confirm
     AuthResult.SUCCESS -> R.string.auth_title
 }
 
 /**
  * Pantalla obligatoria de acceso por correo y contraseña.
  *
- * No hay modo invitado: sin cuenta válida no se muestra el contenido.
- * Al autenticarse se restaura el progreso guardado de esa cuenta.
+ * Con Supabase configurado autentica contra Supabase Auth y sincroniza
+ * el progreso con Postgres; sin configuración usa la cuenta local del
+ * dispositivo. No hay modo invitado.
  */
 @Composable
 fun LoginScreen(onAuthenticated: (String) -> Unit) {
     val context = LocalContext.current
     val scheme = MaterialTheme.colorScheme
+    val scope = rememberCoroutineScope()
     var email by remember { mutableStateOf("") }
     var password by remember { mutableStateOf("") }
     var registerMode by remember { mutableStateOf(true) }
     var showPassword by remember { mutableStateOf(false) }
+    var busy by remember { mutableStateOf(false) }
     var error by remember { mutableStateOf<AuthResult?>(null) }
+
+    fun finishSuccess(normalizedEmail: String) {
+        onAuthenticated(normalizedEmail)
+    }
+
+    fun submitLocal() {
+        val previousEmail = AuthStore.currentEmail(context)
+        val result = if (registerMode) {
+            AuthStore.register(context, email, password)
+        } else {
+            AuthStore.login(context, email, password)
+        }
+        error = result
+        if (result == AuthResult.SUCCESS) {
+            val normalized = AuthCrypto.normalizeEmail(email)
+            AccountSync.switchTo(context, previousEmail, normalized)
+            finishSuccess(normalized)
+        }
+    }
+
+    fun submitSupabase() {
+        busy = true
+        scope.launch {
+            val outcome = withContext(Dispatchers.IO) {
+                val client = SupabaseClient()
+                val normalized = AuthCrypto.normalizeEmail(email)
+                if (registerMode) client.signUp(normalized, password) else client.signIn(normalized, password)
+            }
+            busy = false
+            when (outcome) {
+                is SupabaseOutcome.Ok -> {
+                    val previousEmail = AuthStore.currentEmail(context)
+                    // Crea también la cuenta local espejo para que el
+                    // progreso por cuenta siga funcionando sin red.
+                    if (registerMode) {
+                        AuthStore.register(context, email, password)
+                    } else {
+                        AuthStore.login(context, email, password)
+                    }
+                    val normalized = AuthCrypto.normalizeEmail(email)
+                    AuthStore.saveSupabaseSession(
+                        context,
+                        outcome.session.accessToken,
+                        outcome.session.refreshToken,
+                        outcome.session.userId,
+                    )
+                    AccountSync.switchTo(context, previousEmail, normalized)
+                    SupabaseSync.syncNow(context)
+                    finishSuccess(normalized)
+                }
+                is SupabaseOutcome.Fail -> error = outcome.result
+            }
+        }
+    }
 
     Column(
         modifier = Modifier
@@ -104,6 +173,7 @@ fun LoginScreen(onAuthenticated: (String) -> Unit) {
             label = { Text(stringResource(R.string.auth_email)) },
             leadingIcon = { Icon(Icons.Rounded.Mail, contentDescription = null) },
             singleLine = true,
+            enabled = !busy,
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Email),
             modifier = Modifier.fillMaxWidth(),
         )
@@ -124,6 +194,7 @@ fun LoginScreen(onAuthenticated: (String) -> Unit) {
                 }
             },
             singleLine = true,
+            enabled = !busy,
             visualTransformation = if (showPassword) VisualTransformation.None else PasswordVisualTransformation(),
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password),
             modifier = Modifier.fillMaxWidth(),
@@ -139,21 +210,13 @@ fun LoginScreen(onAuthenticated: (String) -> Unit) {
             }
         }
 
+        if (busy) {
+            CircularProgressIndicator()
+        }
+
         Button(
-            onClick = {
-                val previousEmail = AuthStore.currentEmail(context)
-                val result = if (registerMode) {
-                    AuthStore.register(context, email, password)
-                } else {
-                    AuthStore.login(context, email, password)
-                }
-                error = result
-                if (result == AuthResult.SUCCESS) {
-                    val normalized = AuthCrypto.normalizeEmail(email)
-                    AccountSync.switchTo(context, previousEmail, normalized)
-                    onAuthenticated(normalized)
-                }
-            },
+            onClick = { if (SupabaseConfig.isConfigured) submitSupabase() else submitLocal() },
+            enabled = !busy,
             modifier = Modifier.fillMaxWidth(),
         ) {
             Text(stringResource(if (registerMode) R.string.auth_register else R.string.auth_login))
@@ -164,6 +227,7 @@ fun LoginScreen(onAuthenticated: (String) -> Unit) {
                 registerMode = !registerMode
                 error = null
             },
+            enabled = !busy,
         ) {
             Text(
                 stringResource(

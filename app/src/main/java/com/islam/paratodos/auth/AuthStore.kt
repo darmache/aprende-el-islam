@@ -10,6 +10,9 @@ enum class AuthResult {
     EMAIL_EXISTS,
     NO_ACCOUNT,
     WRONG_PASSWORD,
+    NETWORK_ERROR,
+    EMAIL_CONFIRM_REQUIRED,
+    SUPABASE_ERROR,
 }
 
 /**
@@ -35,6 +38,22 @@ object AuthStore {
 
     fun currentEmail(context: Context): String? =
         session(context).getString(KEY_SESSION_EMAIL, null)
+
+    // Sesión de Supabase (token de acceso): se guarda junto a la sesión
+    // local para poder sincronizar con PostgREST sin volver a pedir clave.
+    fun saveSupabaseSession(context: Context, accessToken: String, refreshToken: String, userId: String) {
+        session(context).edit()
+            .putString("supabase_access", accessToken)
+            .putString("supabase_refresh", refreshToken)
+            .putString("supabase_user_id", userId)
+            .apply()
+    }
+
+    fun supabaseAccessToken(context: Context): String? =
+        session(context).getString("supabase_access", null)
+
+    fun supabaseUserId(context: Context): String? =
+        session(context).getString("supabase_user_id", null)
 
     fun logout(context: Context) {
         session(context).edit().clear().apply()

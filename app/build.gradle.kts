@@ -4,6 +4,20 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
+val localProps = mutableMapOf<String, String>()
+val localPropsFile = rootProject.file("local.properties")
+if (localPropsFile.exists()) {
+    localPropsFile.readLines().forEach { raw ->
+        val line = raw.trim()
+        if (line.isNotBlank() && !line.startsWith("#") && line.contains("=")) {
+            val parts = line.split("=", limit = 2)
+            localProps[parts[0].trim()] = parts[1].trim()
+        }
+    }
+}
+val supabaseUrl = localProps["supabaseUrl"] ?: ""
+val supabaseAnonKey = localProps["supabaseAnonKey"] ?: ""
+
 android {
     namespace = "com.islam.paratodos"
     compileSdk = 35
@@ -15,6 +29,8 @@ android {
         targetSdk = 35
         versionCode = 1
         versionName = "1.0"
+        buildConfigField("String", "SUPABASE_URL", "\"$supabaseUrl\"")
+        buildConfigField("String", "SUPABASE_ANON_KEY", "\"$supabaseAnonKey\"")
     }
 
     signingConfigs {
@@ -42,6 +58,7 @@ android {
     }
     buildFeatures {
         compose = true
+        buildConfig = true
     }
     lint {
         // لا نوقف البناء لإصدار release بسبب فحص lint.

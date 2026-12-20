@@ -245,6 +245,9 @@
     <string name="auth_err_email_exists">Este correo ya tiene una cuenta. Inicia sesión.</string>
     <string name="auth_err_no_account">No hay cuenta con este correo. Regístrate.</string>
     <string name="auth_err_wrong_password">La contraseña es incorrecta.</string>
+    <string name="auth_err_network">Sin conexión. Comprueba tu internet e inténtalo de nuevo.</string>
+    <string name="auth_err_supabase">El servidor no respondió. Inténtalo de nuevo.</string>
+    <string name="auth_supabase_confirm">Cuenta creada. Revisa tu correo y confirma antes de entrar.</string>
     <string name="auth_account">Cuenta</string>
     <string name="auth_logout">Cerrar sesión</string>
 </resources>
