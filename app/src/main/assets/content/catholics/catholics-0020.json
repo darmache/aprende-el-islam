@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0020",
+  "windowId": "catholics",
+  "number": 20,
+  "status": "published",
+  "titles": {
+    "ar": "الهرم الكنسي والسنة الرومانية",
+    "es": "La jerarquía eclesial y la tradición romana"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تقوم الكنيسة الكاثوليكية على هرم متدرج من البابا فالكرادلة فالأساقفة فالكهنة فالشمامسة، وللكنيسة تقليدها الذي تعتبره مكمّلًا للكتاب المقدس، وقد أقرت المجالس الكنسية هذا التقليد. ويعرض الدرس بنية الكنيسة ومكانة التقليد، ثم يقارنه بميزان القرآن والإسلام."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La Iglesia católica se organiza en una jerarquía escalonada: papa, cardenales, obispos, sacerdotes y diáconos; tiene una tradición que considera complemento de la Biblia, y los concilios la confirmaron. La lección expone la estructura de la Iglesia y el lugar de la tradición, y las compara con el criterio del Corán y del Islam."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما هو الهرم الكنسي الكاثوليكي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يتدرج في الكنيسة الكاثوليكية البابا ثم الكرادلة ثم الأساقفة ثم الكهنة ثم الشمامسة، وأسفل ذلك الرهبان وخدام الكنيسة، ولكل درجة سلطة خاصة في التعليم والأسرار والإدارة، ويُنتخب البابا من مجمع الكرادلة."
+        },
+        {
+          "t": "q",
+          "x": "أَمْ لَهُمْ شُرَكَٰٓؤُا۟ شَرَعُوا۟ لَهُم مِّنَ ٱلدِّينِ مَا لَمْ يَأْذَنۢ بِهِ ٱللَّهُ ۚ وَلَوْلَا كَلِمَةُ ٱلْفَصْلِ لَقُضِىَ بَيْنَهُمْ ۗ وَإِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌۭ",
+          "ref": "الشورى: 21"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَا تَدْعُوا لَكُمْ أَبًا عَلَى ٱلْأَرْضِ، لِأَنَّ أَبَاكُمْ وَاحِدٌ ٱلَّذِي فِي ٱلسَّمَاوَاتِ.» (متى 23:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَكْبَرُكُمْ يَكُونُ خَادِمًا لَكُمْ.» (متى 23:11)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما معنى التقليد الكنسي ومكانته؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: التقليد عندهم هو ما تسلمته الكنيسة من تعاليم المسيح والرسل حفظتها وصاغتها في المجالس، ويقولون إن الكتاب وحده لا يكفي، فيرجعون إلى قول المسيح لبطرس: سأعطيك مفاتيح الملكوت، وإلى قول بولس: تمسكوا بالتقليدات."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "بِٱلْبَيِّنَٰتِ وَٱلزُّبُرِ ۗ وَأَنزَلْنَآ إِلَيْكَ ٱلذِّكْرَ لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ وَلَعَلَّهُمْ يَتَفَكَّرُونَ",
+          "ref": "النحل: 44"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَٱثْبُتُوا إِذًا أَيُّهَا ٱلْإِخْوَةُ وَتَمَسَّكُوا بِٱلتَّعَالِيمِ ٱلَّتِي تَعَلَّمْتُمُوهَا، سَوَاءٌ كَانَ بِٱلْكَلَامِ أَمْ بِرِسَالَتِنَا.» (2 تسالونيكي 2:15)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كُلُّ ٱلْكِتَابِ هُوَ مُوحًى بِهِ مِنَ ٱللهِ، وَنَافِعٌ لِلتَّعْلِيمِ وَٱلتَّوْبِيخِ، لِلتَّقْوِيمِ وَٱلتَّأْدِيبِ ٱلَّذِي فِي ٱلْبِرِّ،» (2 تيموثاوس 3:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما موقف القرآن من التقليد الموروث؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: القرآن يذم التقليد الأعمى: بل قالوا إنا وجدنا آباءنا على أمة وإنا على آثارهم مهتدون، ويدعو إلى اتباع الوحي وحده ورد الأمر إلى الله ورسوله، ويقول: اتبعوا ما أنزل إليكم من ربكم ولا تتبعوا من دونه أولياء."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا قِيلَ لَهُمُ ٱتَّبِعُوا۟ مَآ أَنزَلَ ٱللَّهُ قَالُوا۟ بَلْ نَتَّبِعُ مَآ أَلْفَيْنَا عَلَيْهِ ءَابَآءَنَآ ۗ أَوَلَوْ كَانَ ءَابَآؤُهُمْ لَا يَعْقِلُونَ شَيْـًۭٔا وَلَا يَهْتَدُونَ",
+          "ref": "البقرة: 170"
+        },
+        {
+          "t": "q",
+          "x": "ٱتَّبِعُوا۟ مَآ أُنزِلَ إِلَيْكُم مِّن رَّبِّكُمْ وَلَا تَتَّبِعُوا۟ مِن دُونِهِۦٓ أَوْلِيَآءَ ۗ قَلِيلًۭا مَّا تَذَكَّرُونَ",
+          "ref": "الأعراف: 3"
+        },
+        {
+          "t": "q",
+          "x": "بَلْ قَالُوٓا۟ إِنَّا وَجَدْنَآ ءَابَآءَنَا عَلَىٰٓ أُمَّةٍۢ وَإِنَّا عَلَىٰٓ ءَاثَٰرِهِم مُّهْتَدُونَ",
+          "ref": "الزخرف: 22"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَبَاطِلًا يَعْبُدُونَنِي وَهُمْ يُعَلِّمُونَ تَعَالِيمَ هِيَ وَصَايَا ٱلنَّاسِ.» (مرقس 7:7)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: هل السنة النبوية مثل التقليد الكنسي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: السنة النبوية عند المسلمين وحي محفوظ عن رسول الله نقلت بأسانيد دقيقة، وليست ابتداعًا ولا سهوًا، أما التقليد الكنسي فنقل بشري دخلته الزيادة والنقصان وتقرر بيد المجالس، وسنة النبي توافق الكتاب وتفسره."
+        },
+        {
+          "t": "q",
+          "x": "وَمَا يَنطِقُ عَنِ ٱلْهَوَىٰٓ",
+          "ref": "النجم: 3"
+        },
+        {
+          "t": "q",
+          "x": "إِنْ هُوَ إِلَّا وَحْىٌۭ يُوحَىٰ",
+          "ref": "النجم: 4"
+        },
+        {
+          "t": "q",
+          "x": "مَّآ أَفَآءَ ٱللَّهُ عَلَىٰ رَسُولِهِۦ مِنْ أَهْلِ ٱلْقُرَىٰ فَلِلَّهِ وَلِلرَّسُولِ وَلِذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَٱبْنِ ٱلسَّبِيلِ كَىْ لَا يَكُونَ دُولَةًۢ بَيْنَ ٱلْأَغْنِيَآءِ مِنكُمْ ۚ وَمَآ ءَاتَىٰكُمُ ٱلرَّسُولُ فَخُذُوهُ وَمَا نَهَىٰكُمْ عَنْهُ فَٱنتَهُوا۟ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۖ إِنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+          "ref": "الحشر: 7"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كُلُّ ٱلْكِتَابِ هُوَ مُوحًى بِهِ مِنَ ٱللهِ، وَنَافِعٌ لِلتَّعْلِيمِ وَٱلتَّوْبِيخِ، لِلتَّقْوِيمِ وَٱلتَّأْدِيبِ ٱلَّذِي فِي ٱلْبِرِّ،» (2 تيموثاوس 3:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: كيف كانت المجالس الكنسية تشريعًا للعقيدة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: اجتمعت المجالس من أساقفة مختلفين، فأقرت قوانين الإيمان وحرمت المخالفين، من مثل مجمع نيقية سنة 325م ومجمع أفسس سنة 431م، وصار ما تقرره المجالس ملزمًا، مع أنه اجتهاد بشري ما كان للمسيح فيه نص قاطع."
+        },
+        {
+          "t": "q",
+          "x": "أَمْ لَهُمْ شُرَكَٰٓؤُا۟ شَرَعُوا۟ لَهُم مِّنَ ٱلدِّينِ مَا لَمْ يَأْذَنۢ بِهِ ٱللَّهُ ۚ وَلَوْلَا كَلِمَةُ ٱلْفَصْلِ لَقُضِىَ بَيْنَهُمْ ۗ وَإِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌۭ",
+          "ref": "الشورى: 21"
+        },
+        {
+          "t": "q",
+          "x": "أَفَغَيْرَ ٱللَّهِ أَبْتَغِى حَكَمًۭا وَهُوَ ٱلَّذِىٓ أَنزَلَ إِلَيْكُمُ ٱلْكِتَٰبَ مُفَصَّلًۭا ۚ وَٱلَّذِينَ ءَاتَيْنَٰهُمُ ٱلْكِتَٰبَ يَعْلَمُونَ أَنَّهُۥ مُنَزَّلٌۭ مِّن رَّبِّكَ بِٱلْحَقِّ ۖ فَلَا تَكُونَنَّ مِنَ ٱلْمُمْتَرِينَ",
+          "ref": "الأنعام: 114"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَدَعَاهُمْ يَسُوعُ وَقَالَ: «أَنْتُمْ تَعْلَمُونَ أَنَّ رُؤَسَاءَ ٱلْأُمَمِ يَسُودُونَهُمْ، وَٱلْعُظَمَاءَ يَتَسَلَّطُونَ عَلَيْهِمْ.» (متى 20:25)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَلَا يَكُونُ هَكَذَا فِيكُمْ. بَلْ مَنْ أَرَادَ أَنْ يَكُونَ فِيكُمْ عَظِيمًا فَلْيَكُنْ لَكُمْ خَادِمًا،» (متى 20:26)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف يبني الإسلام سلطة العلم والفقه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يأمر الإسلام بالرجوع إلى الكتاب والسنة وإلى أهل العلم الموثوقين في المسائل الاجتهادية، من غير قداسة لأحد ولا عصمة لغير الوحي، ويقول القرآن: فاسألوا أهل الذكر إن كنتم لا تعلمون، فلا سلطة تشريعية إلا لله."
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ أَرْسَلْنَا مِن قَبْلِكَ إِلَّا رِجَالًۭا نُّوحِىٓ إِلَيْهِمْ ۚ فَسْـَٔلُوٓا۟ أَهْلَ ٱلذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
+          "ref": "النحل: 43"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَطِيعُوا۟ ٱللَّهَ وَأَطِيعُوا۟ ٱلرَّسُولَ وَأُو۟لِى ٱلْأَمْرِ مِنكُمْ ۖ فَإِن تَنَٰزَعْتُمْ فِى شَىْءٍۢ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ إِن كُنتُمْ تُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ ۚ ذَٰلِكَ خَيْرٌۭ وَأَحْسَنُ تَأْوِيلًا",
+          "ref": "النساء: 59"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Cuál es la jerarquía eclesiástica católica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: En la Iglesia católica se escalonan el papa, los cardenales, los obispos, los sacerdotes y los diáconos, y por debajo los religiosos y servidores de la Iglesia; cada grado tiene autoridad propia en enseñanza, sacramentos y administración, y el papa lo elige el colegio de cardenales."
+        },
+        {
+          "t": "q",
+          "x": "¿Es que [esos que desean sólo esta vida] creen en fuerzas que supuestamente tienen parte en la divinidad de Dios, las cuales les imponen como ley moral algo que Dios no ha sancionado?Pero de no ser por el decreto [divino] del juicio final, todo habría sido en verdad decidido entre ellos [en esta vida]: realmente, un castigo doloroso aguarda a los malhechores [en la Otra Vida].",
+          "ref": "Corán 42:21"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y vuestro padre no llaméis á nadie en la tierra; porque uno es vuestro Padre, el cual está en los cielos.» (Mateo 23:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El que es el mayor de vosotros, sea vuestro siervo.» (Mateo 23:11)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Qué significa la tradición eclesiástica y cuál es su lugar?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La tradición es lo que la Iglesia recibió de las enseñanzas de Cristo y de los apóstoles, conservado y formulado en los concilios; dicen que la Biblia sola no basta y se apoyan en el dicho de Cristo a Pedro: te daré las llaves del reino, y en Pablo: mantened las tradiciones."
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "[y ellos os dirán que sus profetas, también, eran hombres mortales a los que dimos] todas las pruebas de la verdad y libros de sabiduría divina.Y sobre ti [también] hemos hecho descender este recordatorio, para que expongas a la humanidad todo lo que se ha hecho descender para ellos, y para que reflexionen.",
+          "ref": "Corán 16:44"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, hermanos, estad firmes, y retened la doctrina que habéis aprendido, sea por palabra, ó por carta nuestra.» (2 Tesalonicenses 2:15)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,» (2 Timoteo 3:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cuál es la postura del Corán ante la tradición heredada?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán critica la imitación ciega: dicen hallamos a nuestros padres en una comunidad y seguimos sus huellas; llama a seguir solo la revelación y a remitir el asunto a Dios y a Su enviado, y dice: seguid lo que se os ha revelado de vuestro Señor y no sigáis protectores fuera de Él."
+        },
+        {
+          "t": "q",
+          "x": "Pero cuando se les dice: \"Seguid lo que Dios ha revelado,\" algunos responden: \"¡No!, seguiremos [sólo] lo que hemos hallado que creían y hacían nuestros antepasados.\" ¡Pero! ¿Aun si sus antepasados no usaban la razón y carecían de toda guía?",
+          "ref": "Corán 2:170"
+        },
+        {
+          "t": "q",
+          "x": "“Seguid lo que se ha hecho descender para vosotros por vuestro Sustentador y no sigáis a otros señores distintos de Él.”¡Que raras veces tenéis esto presente!",
+          "ref": "Corán 7:3"
+        },
+        {
+          "t": "q",
+          "x": "No, sino que dicen: “¡Ciertamente, hallamos a nuestros antepasados de acuerdo en lo que creer –y, realmente, nos guiamos siguiendo sus pasos!”",
+          "ref": "Corán 43:22"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y en vano me honran, enseñando como doctrinas mandamientos de hombres.» (Marcos 7:7)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Es la Sunna profética como la tradición eclesiástica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La Sunna profética es revelación conservada del Mensajero de Dios transmitida con cadenas precisas, no innovación ni descuido; la tradición eclesiástica es transmisión humana alcanzada por añadidos y omisiones y fijada por los concilios; la Sunna coincide con el Libro y lo explica."
+        },
+        {
+          "t": "q",
+          "x": "ni habla por capricho:",
+          "ref": "Corán 53:3"
+        },
+        {
+          "t": "q",
+          "x": "eso [que os transmite] no es sino una inspiración [divina] con la que está siendo inspirado –",
+          "ref": "Corán 53:4"
+        },
+        {
+          "t": "q",
+          "x": "Todo lo que Dios entregue a Su Enviado de [el botín capturado a] la gente de las ciudades pertenece a Dios y al Enviado, y a los parientes [de creyentes fallecidos], a los huérfanos, a los necesitados, y al viajero, para que no [sea un beneficio que] circule entre aquellos de vosotros que sean [ya] ricos. Así pues, aceptad [complacidos] lo que el Enviado os dé [de ello], y absteneos de [exigir] lo que os niegue; y sed conscientes de Dios: pues, ciertamente, Dios es severo dando escarmiento.",
+          "ref": "Corán 59:7"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,» (2 Timoteo 3:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cómo legislaron los concilios eclesiásticos la doctrina?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Se reunieron concilios de obispos distintos y aprobaron credos y excluyeron a los discrepantes, como Nicea el año 325 y Éfeso el año 431; lo que deciden los concilios obliga, aunque es un esfuerzo humano sin texto decisivo de Cristo al respecto."
+        },
+        {
+          "t": "q",
+          "x": "¿Es que [esos que desean sólo esta vida] creen en fuerzas que supuestamente tienen parte en la divinidad de Dios, las cuales les imponen como ley moral algo que Dios no ha sancionado?Pero de no ser por el decreto [divino] del juicio final, todo habría sido en verdad decidido entre ellos [en esta vida]: realmente, un castigo doloroso aguarda a los malhechores [en la Otra Vida].",
+          "ref": "Corán 42:21"
+        },
+        {
+          "t": "q",
+          "x": "[Di:] “¿Voy acaso a buscar un juicio distinto del de Dios [sobre lo que es correcto o incorrecto], cuando es Él quien ha hecho descender para vosotros esta escritura divina, que expone claramente la verdad?”Y aquellos a quienes dimos la revelación con anterioridad saben que esta, también, ha sido hecha descender, gradualmente, por tu Sustentador con la verdad. No seas, pues, de los que dudan --",
+          "ref": "Corán 6:114"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús llamándolos, dijo: Sabéis que los príncipes de los Gentiles se enseñorean sobre ellos, y los que son grandes ejercen sobre ellos potestad.» (Mateo 20:25)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas entre vosotros no será así; sino el que quisiere entre vosotros hacerse grande, será vuestro servidor;» (Mateo 20:26)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo construye el Islam la autoridad del saber y el derecho?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Islam manda remitir al Corán y a la Sunna y a los sabios fiables en las cuestiones de esfuerzo interpretativo, sin santidad para nadie ni infalibilidad fuera de la revelación; el Corán dice: preguntad a la gente del recuerdo si no sabéis, y no hay autoridad legislativa sino de Dios."
+        },
+        {
+          "t": "q",
+          "x": "Y [aun] antes de ti, [Oh Muhammad,] no enviamos [como profetas Nuestros] sino a hombres a los que inspiramos: y si [todavía] no habéis comprendido esto, preguntad a los seguidores de revelaciones [anteriores],",
+          "ref": "Corán 16:43"
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Obedeced a Dios, obedeced al Enviado y a aquellos de vosotros a quienes se ha dado autoridad; y si discrepáis en algo, referidlo a Dios y al Enviado, si [en verdad] creéis en Dios y en el Último Día. Esto es lo mejor [para vosotros], y lo mejor en definitiva.",
+          "ref": "Corán 4:59"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الكنيسة الكاثوليكية هرم متدرج يرأسه البابا، وتعتبر تقليدها مكمّلًا للكتاب. والإسلام يرد التشريع إلى الله ورسوله، ويأمر بالرجوع إلى الكتاب والسنة وأهل العلم بلا قداسة ولا عصمة لغير الوحي."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La Iglesia católica es una jerarquía presidida por el papa y considera su tradición complemento de la Biblia. El Islam remite la legislación a Dios y a Su enviado y manda volver al Corán, la Sunna y los sabios, sin santidad ni infalibilidad fuera de la revelación."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0068",
+  "windowId": "catholics",
+  "number": 68,
+  "status": "published",
+  "titles": {
+    "ar": "المزامير في الصلاة الكاثوليكية",
+    "es": "Los salmos en la oración católica"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يعرض الدرس سفر المزامير ومكانته في الصلاة الكاثوليكية: استعماله في صلاة الساعات والقداس، وكيف توزع مزاميره على أوقات اليوم، وأشهر المزامير عند المسيحيين، ثم موقف المسلم من الزبور الذي أوتيه داود."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección expone el libro de los Salmos y su lugar en la oración católica: su uso en la liturgia de las horas y en la misa, cómo se reparten sus salmos en las horas del día, los salmos más apreciados por los cristianos y la postura del musulmán ante el Salterio dado a David."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما هو سفر المزامير وكم عدد مزاميره؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هو سفر من أسفار الحكمة والتسبيح في الكتاب المقدس، عدد مزاميره مئة وخمسون مزمورًا، نُسب أكثرها إلى داود وكتب فيها آخرون من أنبياء بني إسرائيل، وتسميته العبرية تعني التسبيح، والقرآن يذكر أن الله آتى داود الزبور وأنزل عليه الوحي."
+        },
+        {
+          "t": "q",
+          "x": "وَرَبُّكَ أَعْلَمُ بِمَن فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۗ وَلَقَدْ فَضَّلْنَا بَعْضَ ٱلنَّبِيِّۦنَ عَلَىٰ بَعْضٍۢ ۖ وَءَاتَيْنَا دَاوُۥدَ زَبُورًۭا",
+          "ref": "الإسراء: 55"
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّآ أَوْحَيْنَآ إِلَيْكَ كَمَآ أَوْحَيْنَآ إِلَىٰ نُوحٍۢ وَٱلنَّبِيِّۦنَ مِنۢ بَعْدِهِۦ ۚ وَأَوْحَيْنَآ إِلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَٰرُونَ وَسُلَيْمَٰنَ ۚ وَءَاتَيْنَا دَاوُۥدَ زَبُورًۭا",
+          "ref": "النساء: 163"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كُلُّ نَسَمَةٍ فَلْتُسَبِّحِ ٱلرَّبَّ. هَلِّلُويَا.» (المزامير 150:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِلرَّجُلِ ٱلَّذِي لَمْ يَسْلُكْ فِي مَشُورَةِ ٱلْأَشْرَارِ، وَفِي طَرِيقِ ٱلْخُطَاةِ لَمْ يَقِفْ، وَفِي مَجْلِسِ ٱلْمُسْتَهْزِئِينَ لَمْ يَجْلِسْ.» (المزامير 1:1)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما هي صلاة الساعات عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هي صلاة الكنيسة اليومية المعروفة بالقداس الإكليسي، تتلى في أوقات من النهار والليل: صلاة الصباح، والقراءات، وصلوات النهار، وصلاة المساء، وصلاة النوم، وهي واجبة على الكهنة والرهبان وموصى بها للعلمانيين، وجوهرها تلاوة المزامير."
+        },
+        {
+          "t": "q",
+          "x": "أَقِمِ ٱلصَّلَوٰةَ لِدُلُوكِ ٱلشَّمْسِ إِلَىٰ غَسَقِ ٱلَّيْلِ وَقُرْءَانَ ٱلْفَجْرِ ۖ إِنَّ قُرْءَانَ ٱلْفَجْرِ كَانَ مَشْهُودًۭا",
+          "ref": "الإسراء: 78"
+        },
+        {
+          "t": "q",
+          "x": "فَٱصْبِرْ عَلَىٰ مَا يَقُولُونَ وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ ٱلشَّمْسِ وَقَبْلَ غُرُوبِهَا ۖ وَمِنْ ءَانَآئِ ٱلَّيْلِ فَسَبِّحْ وَأَطْرَافَ ٱلنَّهَارِ لَعَلَّكَ تَرْضَىٰ",
+          "ref": "طه: 130"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَصَعِدَ بُطْرُسُ وَيُوحَنَّا مَعًا إِلَى ٱلْهَيْكَلِ فِي سَاعَةِ ٱلصَّلَاةِ ٱلتَّاسِعَةِ.» (أعمال الرسل 3:1)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «سَبْعَ مَرَّاتٍ فِي ٱلنَّهَارِ سَبَّحْتُكَ عَلَى أَحْكَامِ عَدْلِكَ.» (المزامير 119:164)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: كيف توزع المزامير على أوقات الصلاة في الكنيسة الكاثوليكية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: تُقرأ المزامير في صلاة الساعات على مدى أربعة أسابيع، فتغلب التسبيح في صلاة الصباح، والشكر في صلاة المساء، والثقة في صلاة النوم، مع مزامير تناسب كل ساعة، ويُقرأ في القداس مزمور بين القراءتين، ويُشترط في التسبيح الجماعي الخشوع والترتيل."
+        },
+        {
+          "t": "q",
+          "x": "تُسَبِّحُ لَهُ ٱلسَّمَٰوَٰتُ ٱلسَّبْعُ وَٱلْأَرْضُ وَمَن فِيهِنَّ ۚ وَإِن مِّن شَىْءٍ إِلَّا يُسَبِّحُ بِحَمْدِهِۦ وَلَٰكِن لَّا تَفْقَهُونَ تَسْبِيحَهُمْ ۗ إِنَّهُۥ كَانَ حَلِيمًا غَفُورًۭا",
+          "ref": "الإسراء: 44"
+        },
+        {
+          "t": "q",
+          "x": "فَٱصْبِرْ عَلَىٰ مَا يَقُولُونَ وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ ٱلشَّمْسِ وَقَبْلَ غُرُوبِهَا ۖ وَمِنْ ءَانَآئِ ٱلَّيْلِ فَسَبِّحْ وَأَطْرَافَ ٱلنَّهَارِ لَعَلَّكَ تَرْضَىٰ",
+          "ref": "طه: 130"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «حَسَنٌ هُوَ ٱلْحَمْدُ لِلرَّبِّ وَٱلتَّرَنُّمُ لِٱسْمِكَ أَيُّهَا ٱلْعَلِيُّ.» (المزامير 92:1)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنْ يُخْبَرَ بِرَحْمَتِكَ فِي ٱلْغَدَاةِ، وَأَمَانَتِكَ كُلَّ لَيْلَةٍ،» (المزامير 92:2)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: كيف تدخل المزامير في الصلاة الشخصية عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يقرأ الكاثوليكي المزامير في صلاته اليومية من صلاة الساعات، وفي القداس الإلهي، وفي تأملاته الخاصة، ويستعملها في الشكر والتوبة والضيق والرجاء، ويصلي كثيرون مزامير مثل مزمور الراعي ومزمور الندم، وقد أوصى الكتاب بترتيل المزامير في الاجتماعات."
+        },
+        {
+          "t": "q",
+          "x": "وَٱذْكُرِ ٱسْمَ رَبِّكَ وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًۭا",
+          "ref": "المزمل: 8"
+        },
+        {
+          "t": "q",
+          "x": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَكُن مِّنَ ٱلسَّٰجِدِينَ",
+          "ref": "الحجر: 98"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِتَسْكُنْ فِيكُمْ كَلِمَةُ ٱلْمَسِيحِ بِغِنًى، وَأَنْتُمْ بِكُلِّ حِكْمَةٍ مُعَلِّمُونَ وَمُنْذِرُونَ بَعْضُكُمْ بَعْضًا، بِمَزَامِيرَ وَتَسَابِيحَ وَأَغَانِيَّ رُوحِيَّةٍ، بِنِعْمَةٍ، مُتَرَنِّمِينَ فِي قُلُوبِكُمْ لِلرَّبِّ.» (كولوسي 3:16)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مُكَلِّمِينَ بَعْضُكُمْ بَعْضًا بِمَزَامِيرَ وَتَسَابِيحَ وَأَغَانِيَّ رُوحِيَّةٍ، مُتَرَنِّمِينَ وَمُرَتِّلِينَ فِي قُلُوبِكُمْ لِلرَّبِّ.» (أفسس 5:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما أشهر المزامير التي يقبل عليها المسيحيون؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: من أشهرها مزمور الراعي، ومزمور الندم ارحمني يا الله، ومزمور الحماية الساكن في ستر العلي، ومزمور التوبة من الأعماق صرخت إليك، ومزمور الصليب إلهي إلهي لماذا تركتني، ومزمور الثقة الرب نوري وخلاصي، ومزمور رفع العيون إلى الجبال."
+        },
+        {
+          "t": "q",
+          "x": "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَٰضِبًۭا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِى ٱلظُّلُمَٰتِ أَن لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبْحَٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّٰلِمِينَ",
+          "ref": "الأنبياء: 87"
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلرَّبُّ رَاعِيَّ فَلَا يُعْوِزُنِي شَيْءٌ.» (المزامير 23:1)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اِرْحَمْنِي يَا ٱللهُ حَسَبَ رَحْمَتِكَ. حَسَبَ كَثْرَةِ رَأْفَتِكَ ٱمْحُ مَعَاصِيَّ.» (المزامير 51:1)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ما موقف المسلم من مزامير داود؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يؤمن المسلم أن الله أوحى إلى داود الزبور وأنه من كتب الله، لكن ما بيد الناس اليوم من المزامير وصل بعد ترجمات ونسخ، فلا يُجزم بأنه كله كلام الوحي، ولا يُتلى في صلاة المسلم، بل يقرؤه للاعتبار ومقارنة المعاني بالقرآن المهيمن على الكتب السابقة."
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّآ أَوْحَيْنَآ إِلَيْكَ كَمَآ أَوْحَيْنَآ إِلَىٰ نُوحٍۢ وَٱلنَّبِيِّۦنَ مِنۢ بَعْدِهِۦ ۚ وَأَوْحَيْنَآ إِلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَٰرُونَ وَسُلَيْمَٰنَ ۚ وَءَاتَيْنَا دَاوُۥدَ زَبُورًۭا",
+          "ref": "النساء: 163"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "وَرَبُّكَ أَعْلَمُ بِمَن فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۗ وَلَقَدْ فَضَّلْنَا بَعْضَ ٱلنَّبِيِّۦنَ عَلَىٰ بَعْضٍۢ ۖ وَءَاتَيْنَا دَاوُۥدَ زَبُورًۭا",
+          "ref": "الإسراء: 55"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَبَادَرَ إِلَيْهِ فِيلُبُّسُ، وَسَمِعَهُ يَقْرَأُ ٱلنَّبِيَّ إِشَعْيَاءَ، فَقَالَ: «أَلَعَلَّكَ تَفْهَمُ مَا أَنْتَ تَقْرَأُ؟».» (أعمال الرسل 8:30)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَتِّشُوا ٱلْكُتُبَ لِأَنَّكُمْ تَظُنُّونَ أَنَّ لَكُمْ فِيهَا حَيَاةً أَبَدِيَّةً. وَهِيَ ٱلَّتِي تَشْهَدُ لِي.» (يوحنا 5:39)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué es el libro de los Salmos y cuántos salmos tiene?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es un libro sapiencial y de alabanza en la Biblia, tiene ciento cincuenta salmos, la mayoría atribuidos a David y otros escritos por profetas de Israel; su nombre hebreo significa alabanza, y el Corán menciona que Dios dio a David el Salterio y le reveló."
+        },
+        {
+          "t": "q",
+          "x": "pues tu Sustentador es plenamente consciente de [lo que hay en las mentes de] todos los seres que hay en los cielos y en la tierra. Pero, en verdad, hemos favorecido a algunos profetas más a otros --tal como concedimos a David un libro de sabiduría divina [en prueba de Nuestra gracia].",
+          "ref": "Corán 17:55"
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, te hemos inspirado [Oh Profeta] como inspiramos a Noé y a todos los profetas después de él --e inspiramos a Abraham, a Ismail, a Isaac, a Jacob y a sus descendientes, incluyendo a Jesús, Job, Jonás, Aarón y Salomón; y dimos a David un libro de sabiduría divina;",
+          "ref": "Corán 4:163"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Todo lo que respira alabe á JAH. Aleluya.» (Salmos 150:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «BIENAVENTURADO el varón que no anduvo en consejo de malos, ni estuvo en camino de pecadores, ni en silla de escarnecedores se ha sentado;» (Salmos 1:1)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Qué es la liturgia de las horas para los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es la oración diaria oficial de la Iglesia, llamada oficio divino, que se reza en horas del día y de la noche: oración de la mañana, lecturas, oración del día, oración de la tarde y oración de la noche; obliga a sacerdotes y religiosos y se recomienda a los laicos, y su núcleo es la recitación de los salmos."
+        },
+        {
+          "t": "q",
+          "x": "SÉ CONSTANTE en [tu] oración desde que el sol rebasa su cenit hasta la caída de la noche, y [presta especial atención a su] recitación al alba: pues, ciertamente, la recitación [de la oración] al alba es en verdad presenciada [por cuanto es sagrado].",
+          "ref": "Corán 17:78"
+        },
+        {
+          "t": "q",
+          "x": "Así pues, soporta con paciencia lo que digan [quienes niegan la verdad], y proclama la infinita gloria de tu Sustentador y alábale antes de la salida del sol y antes de su puesta; y proclama Su gloria, también, en el transcurso de la noche así como durante las horas del día, para que obtengas satisfacción.",
+          "ref": "Corán 20:130"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «PEDRO y Juan subían juntos al templo á la hora de oración, la de nona.» (Hechos 3:1)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Siete veces al día te alabo sobre los juicios de tu justicia.» (Salmos 119:164)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cómo se reparten los salmos en las distintas horas de oración católicas?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Los salmos se leen en la liturgia de las horas a lo largo de cuatro semanas: predomina la alabanza en la oración de la mañana, la acción de gracias en la de la tarde y la confianza en la de la noche, con salmos adecuados a cada hora; en la misa se lee un salmo entre las lecturas, y en la alabanza comunitaria se pide recogimiento y buen canto."
+        },
+        {
+          "t": "q",
+          "x": "¡Los siete cielos ensalzan Su gloria infinita, y la tierra, y todo cuanto hay en ellos; pues no existe nada que no ensalce Su gloria y alabanza infinitas: pero vosotros [Oh hombres] no entendéis la forma en que Le glorifican!¡Ciertamente, Él es benigno, indulgente!",
+          "ref": "Corán 17:44"
+        },
+        {
+          "t": "q",
+          "x": "Así pues, soporta con paciencia lo que digan [quienes niegan la verdad], y proclama la infinita gloria de tu Sustentador y alábale antes de la salida del sol y antes de su puesta; y proclama Su gloria, también, en el transcurso de la noche así como durante las horas del día, para que obtengas satisfacción.",
+          "ref": "Corán 20:130"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «BUENO es alabar á Jehová, y cantar salmos á tu nombre, oh Altísimo;» (Salmos 92:1)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Anunciar por la mañana tu misericordia, y tu verdad en las noches,» (Salmos 92:2)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cómo entran los salmos en la oración personal de los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El católico lee los salmos en su oración diaria de la liturgia de las horas, en la misa y en sus meditaciones privadas, y los usa para agradecer, arrepentirse, en la angustia y la esperanza; muchos rezan salmos como el del pastor y el de la penitencia, y la Biblia recomienda cantar salmos en las reuniones."
+        },
+        {
+          "t": "q",
+          "x": "Pero [tanto de noche como de día,] recuerda el nombre de tu Sustentador, y conságrate a Él con total devoción.",
+          "ref": "Corán 73:8"
+        },
+        {
+          "t": "q",
+          "x": "pero proclama la gloria infinita de tu Sustentador y alábale, y sé de los que se postran [ante Él],",
+          "ref": "Corán 15:98"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «La palabra de Cristo habite en vosotros en abundancia en toda sabiduría, enseñándoos y exhortándoos los unos á los otros con salmos é himnos y canciones espirituales, con gracia cantando en vuestros corazones al Señor.» (Colosenses 3:16)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Hablando entre vosotros con salmos, y con himnos, y canciones espirituales, cantando y alabando al Señor en vuestros corazones;» (Efesios 5:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cuáles son los salmos más apreciados por los cristianos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Entre los más apreciados están el salmo del pastor, el de la penitencia ten piedad de mí, el de la protección el que habita al abrigo del Altísimo, el de la súplica desde lo profundo, el de la cruz Dios mío por qué me has desamparado, el de la confianza el Señor es mi luz y mi salvación, y el de alzar los ojos a los montes."
+        },
+        {
+          "t": "q",
+          "x": "Y [recuerda a] el del gran pez --cuando se marchó airado, pensando que no teníamos poder sobre él. Pero luego clamó desde las profundas tinieblas [de su aflicción]: “¡No hay deidad sino Tú! ¡Infinita es Tu gloria! ¡Ciertamente, he obrado mal!”",
+          "ref": "Corán 21:87"
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «JEHOVÁ es mi pastor; nada me faltará.» (Salmos 23:1)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «TEN piedad de mí, oh Dios, conforme á tu misericordia: conforme á la multitud de tus piedades borra mis rebeliones.» (Salmos 51:1)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cuál es la postura del musulmán ante los Salmos de David?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El musulmán cree que Dios reveló a David el Salterio y que es uno de los libros de Dios, pero los salmos que hoy tienen las personas llegaron tras traducciones y copias, así que no afirma que todo sea palabra revelada ni los recita en su oración, sino que los lee para reflexionar y comparar sus sentidos con el Corán, que domina los libros anteriores."
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, te hemos inspirado [Oh Profeta] como inspiramos a Noé y a todos los profetas después de él --e inspiramos a Abraham, a Ismail, a Isaac, a Jacob y a sus descendientes, incluyendo a Jesús, Job, Jonás, Aarón y Salomón; y dimos a David un libro de sabiduría divina;",
+          "ref": "Corán 4:163"
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "pues tu Sustentador es plenamente consciente de [lo que hay en las mentes de] todos los seres que hay en los cielos y en la tierra. Pero, en verdad, hemos favorecido a algunos profetas más a otros --tal como concedimos a David un libro de sabiduría divina [en prueba de Nuestra gracia].",
+          "ref": "Corán 17:55"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y acudiendo Felipe, le oyó que leía el profeta Isaías, y dijo: Mas ¿entiendes lo que lees?» (Hechos 8:30)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Escudriñad las Escrituras, porque á vosotros os parece que en ellas tenéis la vida eterna; y ellas son las que dan testimonio de mí.» (Juan 5:39)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "سفر المزامير مئة وخمسون مزمورًا، يحتل مكانة كبرى في صلاة الساعات والقداس والصلاة الشخصية، ويوزع على أسابيع وأوقات. والمسلم يؤمن أن الزبور أوحي إلى داود، لكنه يتلو القرآن المهيمن ويقرأ ما بيد أهل الكتاب بتدبر وتمييز."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El libro de los Salmos tiene ciento cincuenta salmos y ocupa un gran lugar en la liturgia de las horas, la misa y la oración personal, repartidos en semanas y horas. El musulmán cree que el Salterio fue revelado a David, pero recita el Corán que domina los libros anteriores y lee lo que tienen los pueblos del Libro con meditación y discernimiento."
+        }
+      ]
+    }
+  }
+}

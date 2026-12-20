@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0066",
+  "windowId": "catholics",
+  "number": 66,
+  "status": "published",
+  "titles": {
+    "ar": "القديس جيروم وترجمة الكتاب",
+    "es": "San Jerónimo y la traducción bíblica"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول الدرس حياة القديس جيروم اللاتيني قبل خدمته للكتاب وبعدها: نشأته ورهبته، ومنهجه في الترجمة من العبرية، والاعتراضات التي واجهته، ومؤلفاته وزخده، ثم نظر المسلم إلى جهود علماء الكتاب المقدس."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección trata la vida de san Jerónimo antes y después de su servicio a la Biblia: su formación y vida monástica, su método de traducción desde el hebreo, las objeciones que enfrentó, sus obras y su ascetismo, y luego la mirada del musulmán a los esfuerzos de los estudiosos de la Biblia."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: كيف كانت حياة جيروم قبل بلوغه خدمة الكتاب؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: وُلد نحو سنة 342م في دالماسيا، ودرس البلاغة في رومية حيث اعتنق المسيحية، ثم عاش ناسكًا في صحراء الشام وشغف بتعلم العبرية، وسيم قسًا، ثم أقام في بيت لحم مع البتول بولا وأسس ديرين، وكان يحث على طلب العلم والجد في النسك."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا قِيلَ لَكُمْ تَفَسَّحُوا۟ فِى ٱلْمَجَٰلِسِ فَٱفْسَحُوا۟ يَفْسَحِ ٱللَّهُ لَكُمْ ۖ وَإِذَا قِيلَ ٱنشُزُوا۟ فَٱنشُزُوا۟ يَرْفَعِ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ مِنكُمْ وَٱلَّذِينَ أُوتُوا۟ ٱلْعِلْمَ دَرَجَٰتٍۢ ۚ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌۭ",
+          "ref": "المجادلة: 11"
+        },
+        {
+          "t": "q",
+          "x": "فَتَعَٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًۭا",
+          "ref": "طه: 114"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِلَى أَنْ أَجِيءَ ٱعْكُفْ عَلَى ٱلْقِرَاءَةِ وَٱلْوَعْظِ وَٱلتَّعْلِيمِ.» (1 تيموثاوس 4:13)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَبَادَرَ إِلَيْهِ فِيلُبُّسُ، وَسَمِعَهُ يَقْرَأُ ٱلنَّبِيَّ إِشَعْيَاءَ، فَقَالَ: «أَلَعَلَّكَ تَفْهَمُ مَا أَنْتَ تَقْرَأُ؟».» (أعمال الرسل 8:30)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: لماذا انتقد بعض المعاصرين جيروم لترجمته من العبرية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لأن كنيسة الغرب تعودت الترجمة اللاتينية القديمة المنقولة عن اليونانية، فخاف النقاد أن يحدث تجديده لبسًا بين المؤمنين، فأكد جيروم أن الرجوع إلى العبرية يوضح النص، وأن الحق العبري أولى بالاتباع، فدافع عن منهجه بالرسائل والأدلة."
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ أَرْسَلْنَا مِن قَبْلِكَ إِلَّا رِجَالًۭا نُّوحِىٓ إِلَيْهِمْ ۚ فَسْـَٔلُوٓا۟ أَهْلَ ٱلذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
+          "ref": "النحل: 43"
+        },
+        {
+          "t": "q",
+          "x": "فَإِن كُنتَ فِى شَكٍّۢ مِّمَّآ أَنزَلْنَآ إِلَيْكَ فَسْـَٔلِ ٱلَّذِينَ يَقْرَءُونَ ٱلْكِتَٰبَ مِن قَبْلِكَ ۚ لَقَدْ جَآءَكَ ٱلْحَقُّ مِن رَّبِّكَ فَلَا تَكُونَنَّ مِنَ ٱلْمُمْتَرِينَ",
+          "ref": "يونس: 94"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَيْسَ هُوَ آخَرَ، غَيْرَ أَنَّهُ يُوجَدُ قَوْمٌ يُزْعِجُونَكُمْ وَيُرِيدُونَ أَنْ يُحَوِّلُوا إِنْجِيلَ ٱلْمَسِيحِ.» (غلاطية 1:7)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَبَادَرَ إِلَيْهِ فِيلُبُّسُ، وَسَمِعَهُ يَقْرَأُ ٱلنَّبِيَّ إِشَعْيَاءَ، فَقَالَ: «أَلَعَلَّكَ تَفْهَمُ مَا أَنْتَ تَقْرَأُ؟».» (أعمال الرسل 8:30)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما منهج جيروم في ترجمة العهد القديم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: اعتمد على النص العبري لا على اليونانية وحدها، واستعان بالترجمات القديمة وبعلم أهل اللغة في تفسير الألفاظ، ودرس العهد الجديد من اليونانية وراجع الأناجيل على النسخ القديمة، فجاءت ترجمته اللاتينية واضحة ملتزمة بالمعنى في الجملة."
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ أَرْسَلْنَا مِن قَبْلِكَ إِلَّا رِجَالًۭا نُّوحِىٓ إِلَيْهِمْ ۚ فَسْـَٔلُوٓا۟ أَهْلَ ٱلذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
+          "ref": "النحل: 43"
+        },
+        {
+          "t": "q",
+          "x": "لَقَدْ كَانَ فِى قَصَصِهِمْ عِبْرَةٌۭ لِّأُو۟لِى ٱلْأَلْبَٰبِ ۗ مَا كَانَ حَدِيثًۭا يُفْتَرَىٰ وَلَٰكِن تَصْدِيقَ ٱلَّذِى بَيْنَ يَدَيْهِ وَتَفْصِيلَ كُلِّ شَىْءٍۢ وَهُدًۭى وَرَحْمَةًۭ لِّقَوْمٍۢ يُؤْمِنُونَ",
+          "ref": "يوسف: 111"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كُلُّ ٱلْكِتَابِ هُوَ مُوحًى بِهِ مِنَ ٱللهِ، وَنَافِعٌ لِلتَّعْلِيمِ وَٱلتَّوْبِيخِ، لِلتَّقْوِيمِ وَٱلتَّأْدِيبِ ٱلَّذِي فِي ٱلْبِرِّ،» (2 تيموثاوس 3:16)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ: «كَيْفَ يُمْكِنُنِي إِنْ لَمْ يُرْشِدْنِي أَحَدٌ؟». وَطَلَبَ إِلَى فِيلُبُّسَ أَنْ يَصْعَدَ وَيَجْلِسَ مَعَهُ.» (أعمال الرسل 8:31)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما أهم مؤلفات جيروم غير ترجمة الكتاب؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: له تفاسير كثيرة على الأنبياء والمزامير والأناجيل، ورسائل في النسك والتربية ومعاني الأسماء العبرية، وكتاب في مشاهير الكتبة المسيحيين، وترجمات لعظات آباء اليونان، ورسائل في الدفاع عن دوام بتولية مريم، وهو من معلمي الكنيسة الغربية."
+        },
+        {
+          "t": "q",
+          "x": "أَمَّنْ هُوَ قَٰنِتٌ ءَانَآءَ ٱلَّيْلِ سَاجِدًۭا وَقَآئِمًۭا يَحْذَرُ ٱلْءَاخِرَةَ وَيَرْجُوا۟ رَحْمَةَ رَبِّهِۦ ۗ قُلْ هَلْ يَسْتَوِى ٱلَّذِينَ يَعْلَمُونَ وَٱلَّذِينَ لَا يَعْلَمُونَ ۗ إِنَّمَا يَتَذَكَّرُ أُو۟لُوا۟ ٱلْأَلْبَٰبِ",
+          "ref": "الزمر: 9"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا قِيلَ لَكُمْ تَفَسَّحُوا۟ فِى ٱلْمَجَٰلِسِ فَٱفْسَحُوا۟ يَفْسَحِ ٱللَّهُ لَكُمْ ۖ وَإِذَا قِيلَ ٱنشُزُوا۟ فَٱنشُزُوا۟ يَرْفَعِ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ مِنكُمْ وَٱلَّذِينَ أُوتُوا۟ ٱلْعِلْمَ دَرَجَٰتٍۢ ۚ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌۭ",
+          "ref": "المجادلة: 11"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كُلُّ ٱلْكِتَابِ هُوَ مُوحًى بِهِ مِنَ ٱللهِ، وَنَافِعٌ لِلتَّعْلِيمِ وَٱلتَّوْبِيخِ، لِلتَّقْوِيمِ وَٱلتَّأْدِيبِ ٱلَّذِي فِي ٱلْبِرِّ،» (2 تيموثاوس 3:16)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِكَيْ يَكُونَ إِنْسَانُ ٱللهِ كَامِلًا، مُتَأَهِّبًا لِكُلِّ عَمَلٍ صَالِحٍ.» (2 تيموثاوس 3:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما موقف جيروم من الزهد والرهبنة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: كان راهبًا يدعو إلى الزهد والبكاء على الخطايا وترك ملاذ الدنيا، وكتب رسائل في مدح البتولية وحياة الوحدة والنسك، وعاش بنفسه في الصحراء ثم في دير بيت لحم، وكان شديد المحاسبة لنفسه، واستفاد من المدرسة الروحية لأوريجانوس في تفسير الكتاب."
+        },
+        {
+          "t": "q",
+          "x": "ثُمَّ قَفَّيْنَا عَلَىٰٓ ءَاثَٰرِهِم بِرُسُلِنَا وَقَفَّيْنَا بِعِيسَى ٱبْنِ مَرْيَمَ وَءَاتَيْنَٰهُ ٱلْإِنجِيلَ وَجَعَلْنَا فِى قُلُوبِ ٱلَّذِينَ ٱتَّبَعُوهُ رَأْفَةًۭ وَرَحْمَةًۭ وَرَهْبَانِيَّةً ٱبْتَدَعُوهَا مَا كَتَبْنَٰهَا عَلَيْهِمْ إِلَّا ٱبْتِغَآءَ رِضْوَٰنِ ٱللَّهِ فَمَا رَعَوْهَا حَقَّ رِعَايَتِهَا ۖ فَـَٔاتَيْنَا ٱلَّذِينَ ءَامَنُوا۟ مِنْهُمْ أَجْرَهُمْ ۖ وَكَثِيرٌۭ مِّنْهُمْ فَٰسِقُونَ",
+          "ref": "الحديد: 27"
+        },
+        {
+          "t": "q",
+          "x": "ٱلْمَالُ وَٱلْبَنُونَ زِينَةُ ٱلْحَيَوٰةِ ٱلدُّنْيَا ۖ وَٱلْبَٰقِيَٰتُ ٱلصَّٰلِحَٰتُ خَيْرٌ عِندَ رَبِّكَ ثَوَابًۭا وَخَيْرٌ أَمَلًۭا",
+          "ref": "الكهف: 46"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَالَ لَهُ يَسُوعُ: «إِنْ أَرَدْتَ أَنْ تَكُونَ كَامِلًا فَٱذْهَبْ وَبِعْ أَمْلَاكَكَ وَأَعْطِ ٱلْفُقَرَاءَ، فَيَكُونَ لَكَ كَنْزٌ فِي ٱلسَّمَاءِ، وَتَعَالَ ٱتْبَعْنِي».» (متى 19:21)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ ٱلرِّيَاضَةَ ٱلْجَسَدِيَّةَ نَافِعَةٌ لِقَلِيلٍ، وَلَكِنَّ ٱلتَّقْوَى نَافِعَةٌ لِكُلِّ شَيْءٍ، إِذْ لَهَا مَوْعِدُ ٱلْحَيَاةِ ٱلْحَاضِرَةِ وَٱلْعَتِيدَةِ،» (1 تيموثاوس 4:8)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ما موقف المسلم من علماء الكتاب المقدس وترجماتهم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يعترف المسلم بجهدهم في حفظ النصوص وترجمتها وتفسيرها، ويستفيد من دراساتهم في فهم ما بأيدي أهل الكتاب، ولا يقدس أقوالهم ولا يعتقد عصمتهم، بل يزنها بالقرآن والسنة، لأن البشر يخطئون ويصيبون، والوحي المعصوم هو كتاب الله وكلام نبيه."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَطِيعُوا۟ ٱللَّهَ وَأَطِيعُوا۟ ٱلرَّسُولَ وَأُو۟لِى ٱلْأَمْرِ مِنكُمْ ۖ فَإِن تَنَٰزَعْتُمْ فِى شَىْءٍۢ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ إِن كُنتُمْ تُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ ۚ ذَٰلِكَ خَيْرٌۭ وَأَحْسَنُ تَأْوِيلًا",
+          "ref": "النساء: 59"
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ يَسْتَمِعُونَ ٱلْقَوْلَ فَيَتَّبِعُونَ أَحْسَنَهُۥٓ ۚ أُو۟لَٰٓئِكَ ٱلَّذِينَ هَدَىٰهُمُ ٱللَّهُ ۖ وَأُو۟لَٰٓئِكَ هُمْ أُو۟لُوا۟ ٱلْأَلْبَٰبِ",
+          "ref": "الزمر: 18"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَتِّشُوا ٱلْكُتُبَ لِأَنَّكُمْ تَظُنُّونَ أَنَّ لَكُمْ فِيهَا حَيَاةً أَبَدِيَّةً. وَهِيَ ٱلَّتِي تَشْهَدُ لِي.» (يوحنا 5:39)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَانَ هَؤُلَاءِ أَشْرَفَ مِنَ ٱلَّذِينَ فِي تَسَالُونِيكِي، فَقَبِلُوا ٱلْكَلِمَةَ بِكُلِّ نَشَاطٍ فَاحِصِينَ ٱلْكُتُبَ كُلَّ يَوْمٍ: هَلْ هَذِهِ ٱلْأُمُورُ هَكَذَا؟» (أعمال الرسل 17:11)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Cómo fue la vida de Jerónimo antes de dedicarse a la Biblia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Nació hacia el año 342 en Dalmacia, estudió retórica en Roma, donde abrazó el cristianismo, luego vivió como asceta en el desierto de Siria y se apasionó por aprender hebreo; fue ordenado sacerdote, se estableció en Belén con la virgen Paula y fundó dos monasterios, animando al estudio y al esfuerzo en la ascesis."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Cuando se os diga: “Haceos sitio unos a otros en vuestra vida colectiva”, haceos sitio: [y a cambio,] Dios os hará sitio [en Su misericordia]. Y cuando se os diga: “Levantaos [para una buena acción]”, levantaos; [y] Dios elevará en [muchos] grados a quienes de vosotros hayan llegado a creer y, [sobre todo,] a quienes se haya dado [verdadero] conocimiento: pues Dios es plenamente consciente de lo que hacéis.",
+          "ref": "Corán 58:11"
+        },
+        {
+          "t": "q",
+          "x": "[Sabe,] pues, [que] Dios está sublimemente exaltado, [es] el Supremo Rey, la Suprema Verdad: y [sabiendo esto,] no te precipites con el Qur’án, antes de que te sea revelado por entero, sino di [siempre]: “¡Oh Sustentador mío, auméntame en conocimiento!”",
+          "ref": "Corán 20:114"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entre tanto que voy, ocúpate en leer, en exhortar, en enseñar.» (1 Timoteo 4:13)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y acudiendo Felipe, le oyó que leía el profeta Isaías, y dijo: Mas ¿entiendes lo que lees?» (Hechos 8:30)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Por qué criticaron algunos contemporáneos a Jerónimo por traducir del hebreo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Porque la Iglesia de Occidente estaba acostumbrada a la vieja traducción latina hecha del griego y los críticos temieron que su novedad confundiera a los fieles; Jerónimo afirmó que volver al hebreo aclara el texto y que la verdad hebrea merece seguirse, y defendió su método con cartas y pruebas."
+        },
+        {
+          "t": "q",
+          "x": "Y [aun] antes de ti, [Oh Muhammad,] no enviamos [como profetas Nuestros] sino a hombres a los que inspiramos: y si [todavía] no habéis comprendido esto, preguntad a los seguidores de revelaciones [anteriores],",
+          "ref": "Corán 16:43"
+        },
+        {
+          "t": "q",
+          "x": "Y ASÍ PUES, [Oh hombre,] si estás en duda acerca de [la verdad de] lo que hemos hecho descender [ahora] para ti, pregunta a los que leen la escritura divina [revelada] con anterioridad a ti: [y hallarás que,] sin lugar a duda, te ha llegado la verdad venida de tu Sustentador. No seas, pues, de los que dudan --",
+          "ref": "Corán 10:94"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No que hay otro, sino que hay algunos que os inquietan, y quieren pervertir el evangelio de Cristo.» (Gálatas 1:7)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y acudiendo Felipe, le oyó que leía el profeta Isaías, y dijo: Mas ¿entiendes lo que lees?» (Hechos 8:30)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cuál fue el método de Jerónimo al traducir el Antiguo Testamento?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Se apoyó en el texto hebreo y no solo en el griego, ayudándose de versiones antiguas y del saber de los entendidos en la lengua para explicar las palabras; estudió el Nuevo Testamento desde el griego y revisó los Evangelios con copias antiguas, y su traducción latina resultó clara y atenta al sentido de la frase."
+        },
+        {
+          "t": "q",
+          "x": "Y [aun] antes de ti, [Oh Muhammad,] no enviamos [como profetas Nuestros] sino a hombres a los que inspiramos: y si [todavía] no habéis comprendido esto, preguntad a los seguidores de revelaciones [anteriores],",
+          "ref": "Corán 16:43"
+        },
+        {
+          "t": "q",
+          "x": "Sin duda, en las historias de estos hombres hay una lección para los dotados de perspicacia.[En cuanto a esta revelación,] no podría ser un discurso inventado [por el hombre]: bien al contrario, [es una escritura divina que] confirma la verdad de lo que aún queda [de revelaciones anteriores], exponiendo con claridad todas las cosas, y [ofreciendo] guía y misericordia para una gente dispuesta a creer.",
+          "ref": "Corán 12:111"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,» (2 Timoteo 3:16)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y él dijo: ¿Y cómo podré, si alguno no me enseñare? Y rogó á Felipe que subiese, y se sentase con él.» (Hechos 8:31)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cuáles son las obras principales de Jerónimo además de la traducción bíblica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Tiene muchos comentarios sobre los profetas, los salmos y los Evangelios, cartas sobre ascesis, educación y el sentido de los nombres hebreos, un libro sobre los escritores cristianos ilustres, traducciones de homilías de los Padres griegos y escritos en defensa de la virginidad perpetua de María; es doctor de la Iglesia latina."
+        },
+        {
+          "t": "q",
+          "x": "O [¿es que te consideras igual a] aquel que adora [a Dios] con devoción durante la noche, postrado o de pie [en oración], temiendo la Otra Vida, y anhelando la gracia de su Sustentador?”Di: “¿Pueden ser considerados iguales los que saben y los que no saben?”¡[Pero] sólo tienen presente esto los dotados de perspicacia!",
+          "ref": "Corán 39:9"
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Cuando se os diga: “Haceos sitio unos a otros en vuestra vida colectiva”, haceos sitio: [y a cambio,] Dios os hará sitio [en Su misericordia]. Y cuando se os diga: “Levantaos [para una buena acción]”, levantaos; [y] Dios elevará en [muchos] grados a quienes de vosotros hayan llegado a creer y, [sobre todo,] a quienes se haya dado [verdadero] conocimiento: pues Dios es plenamente consciente de lo que hacéis.",
+          "ref": "Corán 58:11"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,» (2 Timoteo 3:16)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Para que el hombre de Dios sea perfecto, enteramente instruído para toda buena obra.» (2 Timoteo 3:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cuál fue la postura de Jerónimo ante la ascesis y la vida monástica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Fue monje y llamaba a la austeridad, al llanto por los pecados y a dejar los apegos del mundo; escribió cartas en alabanza de la virginidad, la soledad y la ascesis, vivió él mismo en el desierto y luego en el monasterio de Belén, fue muy severo consigo mismo y aprovechó la escuela espiritual de Orígenes para interpretar la Biblia."
+        },
+        {
+          "t": "q",
+          "x": "Y luego hicimos que [otros] enviados Nuestros siguieran sus pasos; y [pasado un tiempo] hicimos que les siguiera Jesús, hijo de María, a quien dimos el Evangelio; y pusimos en los corazones de los que [realmente] le seguían compasión y misericordia. En cuanto al monacato --no se lo ordenamos Nosotros: lo inventaron ellos buscando la complacencia de Dios. Pero no [siempre] lo observaron como debían: recompensamos, entonces, a aquellos que [realmente] habían llegado a creer, pero muchos se volvieron perversos.",
+          "ref": "Corán 57:27"
+        },
+        {
+          "t": "q",
+          "x": "Los bienes y los hijos son un adorno de esta vida: pero las buenas obras, cuyo fruto perdura siempre, tienen mucho mayor mérito a los ojos de tu Sustentador, y son una fuente mucho mejor de esperanza.",
+          "ref": "Corán 18:46"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Dícele Jesús: Si quieres ser perfecto, anda, vende lo que tienes, y dalo á los pobres, y tendrás tesoro en el cielo; y ven, sígueme.» (Mateo 19:21)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque el ejercicio corporal para poco es provechoso; mas la piedad para todo aprovecha, pues tiene promesa de esta vida presente, y de la venidera.» (1 Timoteo 4:8)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cuál es la postura del musulmán ante los estudiosos de la Biblia y sus traducciones?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El musulmán reconoce su esfuerzo por conservar, traducir e interpretar los textos y aprovecha sus estudios para entender lo que está en manos de la gente del Libro; no santifica sus dichos ni los cree infalibles, sino que los pesa con el Corán y la Sunna, porque el ser humano acierta y yerra, y la revelación infalible es el Libro de Dios y la palabra de Su Profeta."
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Obedeced a Dios, obedeced al Enviado y a aquellos de vosotros a quienes se ha dado autoridad; y si discrepáis en algo, referidlo a Dios y al Enviado, si [en verdad] creéis en Dios y en el Último Día. Esto es lo mejor [para vosotros], y lo mejor en definitiva.",
+          "ref": "Corán 4:59"
+        },
+        {
+          "t": "q",
+          "x": "que escuchan [atentamente] cuanto se dice, y de eso siguen lo mejor: ¡[pues] son ellos a los que Dios ha guiado, y son ellos los [realmente] dotados de perspicacia!",
+          "ref": "Corán 39:18"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Escudriñad las Escrituras, porque á vosotros os parece que en ellas tenéis la vida eterna; y ellas son las que dan testimonio de mí.» (Juan 5:39)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y fueron éstos más nobles que los que estaban en Tesalónica, pues recibieron la palabra con toda solicitud, escudriñando cada día las Escrituras, si estas cosas eran así.» (Hechos 17:11)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "جيروم راهب وعالم لاتيني عاش في القرن الرابع، تعلم العبرية وترجم الكتاب إلى اللاتينية في بيت لحم، ودافع عن الرجوع إلى الأصل العبري، وترك تفاسير ورسائل وزهدًا. والمسلم يقدر جهد العلماء في خدمة النصوص ولا يقدس أحدًا دون الوحي."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Jerónimo fue monje y sabio latino del siglo cuarto, aprendió hebreo y tradujo la Biblia al latín en Belén, defendió volver al original hebreo y dejó comentarios, cartas y ascesis. El musulmán aprecia el esfuerzo de los estudiosos con los textos y no santifica a nadie fuera de la revelación."
+        }
+      ]
+    }
+  }
+}

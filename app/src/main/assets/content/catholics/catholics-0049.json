@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0049",
+  "windowId": "catholics",
+  "number": 49,
+  "status": "published",
+  "titles": {
+    "ar": "الكنائس والكاتدرائيات",
+    "es": "Las iglesias y las catedrales"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الكنيسة في الكاثوليكية بيت الصلاة ومقر الأسقف، والكاتدرائية هي الكنيسة التي فيها كرسي الأسقف. ويتناول الدرس معنى الكنيسة وأجزاءها وكيف بُنيت الكاتدرائيات وأشكالها، ثم موقف الإسلام من دور عبادة الآخرين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La iglesia católica es casa de oración y sede del obispo, y la catedral es la iglesia que posee la cátedra del obispo. La lección trata el sentido de la iglesia, sus partes, cómo se construyeron las catedrales y sus formas, y la postura del Islam ante los templos de otros."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما أصل كلمة كنيسة ومعناها عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أصلها من اليونانية إكليسيا أي المدعوون، وتعني عندهم جماعة المؤمنين، ثم صار الاسم يطلق على بيت الصلاة ومقر الأسقف، ويرونها جسد المسيح السري الذي يجمع المؤمنين برئاسة البابا."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ أُخْرِجُوا۟ مِن دِيَٰرِهِم بِغَيْرِ حَقٍّ إِلَّآ أَن يَقُولُوا۟ رَبُّنَا ٱللَّهُ ۗ وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍۢ لَّهُدِّمَتْ صَوَٰمِعُ وَبِيَعٌۭ وَصَلَوَٰتٌۭ وَمَسَٰجِدُ يُذْكَرُ فِيهَا ٱسْمُ ٱللَّهِ كَثِيرًۭا ۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓ ۗ إِنَّ ٱللَّهَ لَقَوِىٌّ عَزِيزٌ",
+          "ref": "الحج: 40"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَرِحْتُ بِٱلْقَائِلِينَ لِي: «إِلَى بَيْتِ ٱلرَّبِّ نَذْهَبُ».» (المزامير 122:1)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: كيف بُنيت الكاتدرائيات في العصور الوسطى؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الكاتدرائية مقر الأسقف وفيها كرسيه، فبُنيت في العصور الوسطى بأسلوب روماني ثم قوطي بأقبية عالية وأبراج وزجاج معشق، وساهم في بنائها الأساقفة والمدن والحرفيون، واستمر بناء بعضها قرونًا."
+        },
+        {
+          "t": "q",
+          "x": "يَعْمَلُونَ لَهُۥ مَا يَشَآءُ مِن مَّحَٰرِيبَ وَتَمَٰثِيلَ وَجِفَانٍۢ كَٱلْجَوَابِ وَقُدُورٍۢ رَّاسِيَٰتٍ ۚ ٱعْمَلُوٓا۟ ءَالَ دَاوُۥدَ شُكْرًۭا ۚ وَقَلِيلٌۭ مِّنْ عِبَادِىَ ٱلشَّكُورُ",
+          "ref": "سبإ: 13"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ لَمْ يَبْنِ ٱلرَّبُّ ٱلْبَيْتَ، فَبَاطِلًا يَتْعَبُ ٱلْبَنَّاؤُونَ. إِنْ لَمْ يَحْفَظِ ٱلرَّبُّ ٱلْمَدِينَةَ، فَبَاطِلًا يَسْهَرُ ٱلْحَارِسُ.» (المزامير 127:1)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما أهم أجزاء الكنيسة الكاثوليكية من الداخل؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: فيها الصحن للمصلين، والهيكل حيث المذبح، والمنبر لقراءة الكتاب، وجرن المعمودية، وبيت القربان، وكرسي الاعتراف، ومقاعد، وصور القديسين، والجرس في البرج يدعو الناس إلى الصلاة."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ بَوَّأْنَا لِإِبْرَٰهِيمَ مَكَانَ ٱلْبَيْتِ أَن لَّا تُشْرِكْ بِى شَيْـًۭٔا وَطَهِّرْ بَيْتِىَ لِلطَّآئِفِينَ وَٱلْقَآئِمِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ",
+          "ref": "الحج: 26"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَصَعِدَ بُطْرُسُ وَيُوحَنَّا مَعًا إِلَى ٱلْهَيْكَلِ فِي سَاعَةِ ٱلصَّلَاةِ ٱلتَّاسِعَةِ.» (أعمال الرسل 3:1)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: هل يجوز للمسلم دخول الكنائس؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يجوز له دخولها لحاجة أو لبيان الحق أو لمحادثة أهلها، من غير مشاركة في شعائرهم ولا صلاة فيها، مع حفظ حرمتها، لأن الله أمر بالعدل والإحسان وحرم الاعتداء، وقد حفظت العهود الإسلامية حرمة دور عبادتهم."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ أُخْرِجُوا۟ مِن دِيَٰرِهِم بِغَيْرِ حَقٍّ إِلَّآ أَن يَقُولُوا۟ رَبُّنَا ٱللَّهُ ۗ وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍۢ لَّهُدِّمَتْ صَوَٰمِعُ وَبِيَعٌۭ وَصَلَوَٰتٌۭ وَمَسَٰجِدُ يُذْكَرُ فِيهَا ٱسْمُ ٱللَّهِ كَثِيرًۭا ۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓ ۗ إِنَّ ٱللَّهَ لَقَوِىٌّ عَزِيزٌ",
+          "ref": "الحج: 40"
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَكِنَّ ٱلْعَلِيَّ لَا يَسْكُنُ فِي هَيَاكِلَ مَصْنُوعَاتِ ٱلْأَيَادِي، كَمَا يَقُولُ ٱلنَّبِيُّ:» (أعمال الرسل 7:48)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: لماذا تختلف أشكال الكنائس بين بلد وآخر؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لاختلاف العمارة المحلية والمواد والتقاليد عبر العصور، فمن البازيليكا الرومانية إلى القوطية والباروك والكنائس الحديثة، مع محافظتها على المذبح والمعمودية ومكان لكرسي الأسقف، وقد أبدع الفنانون في زخرفتها."
+        },
+        {
+          "t": "q",
+          "x": "وَمِنْ ءَايَٰتِهِۦ خَلْقُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَٰفُ أَلْسِنَتِكُمْ وَأَلْوَٰنِكُمْ ۚ إِنَّ فِى ذَٰلِكَ لَءَايَٰتٍۢ لِّلْعَٰلِمِينَ",
+          "ref": "الروم: 22"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مَا أَعْظَمَ أَعْمَالَكَ يَارَبُّ! كُلَّهَا بِحِكْمَةٍ صَنَعْتَ. مَلْآنةٌ ٱلْأَرْضُ مِنْ غِنَاكَ.» (المزامير 104:24)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ما نظرة الإسلام إلى دور عبادة غير المسلمين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يحفظ الإسلام حرمتها ولا يعتدي عليها، والقرآن يقر حماية الصوامع والبيع والصلوات والمساجد، وقد عامل النبي أهل الكتاب بالعهود، والفقهاء يفرقون بين القائم منها في بلاد الإسلام وما يُستحدث، ويلزم المسلم العدل وترك الظلم."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ أُخْرِجُوا۟ مِن دِيَٰرِهِم بِغَيْرِ حَقٍّ إِلَّآ أَن يَقُولُوا۟ رَبُّنَا ٱللَّهُ ۗ وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍۢ لَّهُدِّمَتْ صَوَٰمِعُ وَبِيَعٌۭ وَصَلَوَٰتٌۭ وَمَسَٰجِدُ يُذْكَرُ فِيهَا ٱسْمُ ٱللَّهِ كَثِيرًۭا ۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓ ۗ إِنَّ ٱللَّهَ لَقَوِىٌّ عَزِيزٌ",
+          "ref": "الحج: 40"
+        },
+        {
+          "t": "q",
+          "x": "وَمَنْ أَظْلَمُ مِمَّن مَّنَعَ مَسَٰجِدَ ٱللَّهِ أَن يُذْكَرَ فِيهَا ٱسْمُهُۥ وَسَعَىٰ فِى خَرَابِهَآ ۚ أُو۟لَٰٓئِكَ مَا كَانَ لَهُمْ أَن يَدْخُلُوهَآ إِلَّا خَآئِفِينَ ۚ لَهُمْ فِى ٱلدُّنْيَا خِزْىٌۭ وَلَهُمْ فِى ٱلْءَاخِرَةِ عَذَابٌ عَظِيمٌۭ",
+          "ref": "البقرة: 114"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَكُلُّ مَا تُرِيدُونَ أَنْ يَفْعَلَ ٱلنَّاسُ بِكُمُ ٱفْعَلُوا هَكَذَا أَنْتُمْ أَيْضًا بِهِمْ، لِأَنَّ هَذَا هُوَ ٱلنَّامُوسُ وَٱلْأَنْبِيَاءُ.» (متى 7:12)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Cuál es el origen y el sentido de la palabra iglesia para los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Su origen es el griego ekklesía, es decir, los convocados; para ellos significa la comunidad de los fieles, y luego pasó a designar la casa de oración y la sede del obispo; la ven como el cuerpo místico de Cristo que reúne a los fieles bajo el papa."
+        },
+        {
+          "t": "q",
+          "x": "aquellos que han sido expulsados de sus hogares, contra todo derecho, sólo por haber dicho: \"¡Nuestro Sustentador es Dios!\"Pues, si Dios no hubiera permitido que la gente se defendiera a sí misma unos contra otros, [todos] los monasterios, iglesias, sinagogas y mezquitas --en [todos] los cuales se menciona el nombre de Dios en abundancia-- habrían sido [ya] destruidos.Y Dios, sin duda, ha de auxiliar a quien auxilia a Su causa: pues, ciertamente, Dios es en verdad fuerte, todopoderoso,",
+          "ref": "Corán 22:40"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «YO me alegré con los que me decían: A la casa de Jehová iremos.» (Salmos 122:1)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cómo se construyeron las catedrales en la Edad Media?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La catedral es la sede del obispo y contiene su cátedra; se construyeron en la Edad Media en estilo románico y luego gótico, con bóvedas altas, torres y vidrieras; obispos, ciudades y artesanos contribuyeron a levantarlas y algunas tardaron siglos."
+        },
+        {
+          "t": "q",
+          "x": "Y [SOMETIMOS] el viento a Salomón: su recorrido matinal [cubría la distancia de] un mes de camino, y su recorrido vespertino, un mes de camino.E hicimos que manara para él una fuente de cobre fundido; y [así mismo] entre los seres invisibles algunos habían [sido forzados a] trabajar para él con la venia de su Sustentador --y aquel de ellos que se apartara de Nuestra orden, a ese le haríamos saborear el castigo de un fuego abrasador --:",
+          "ref": "Corán 34:13"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «SI Jehová no edificare la casa, en vano trabajan los que la edifican: si Jehová no guardare la ciudad, en vano vela la guarda.» (Salmos 127:1)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cuáles son las partes principales del interior de una iglesia católica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Tiene la nave para los fieles, el presbiterio con el altar, el ambón para leer la Biblia, la pila bautismal, el sagrario, el confesionario, bancos, imágenes de los santos y la campana en la torre que llama a la oración."
+        },
+        {
+          "t": "q",
+          "x": "Pues, cuando señalamos a Abraham el emplazamiento de este Templo, [le dijimos:] \"¡No atribuyas divinidad a nada junto a Mí!\" --y: \"¡Purifica Mi Templo para los que han de dar vueltas en torno a él, los que permanecerán en retiro junto a él, y los que se inclinarán y se postrarán [en oración].\"",
+          "ref": "Corán 22:26"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «PEDRO y Juan subían juntos al templo á la hora de oración, la de nona.» (Hechos 3:1)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Puede el musulmán entrar en las iglesias?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Puede entrar por necesidad, para explicar la verdad o dialogar con su gente, sin participar en sus ritos ni orar allí, respetando su carácter sagrado, porque Dios ordenó justicia y bondad y prohibió la agresión; los pactos islámicos protegieron sus lugares de culto."
+        },
+        {
+          "t": "q",
+          "x": "aquellos que han sido expulsados de sus hogares, contra todo derecho, sólo por haber dicho: \"¡Nuestro Sustentador es Dios!\"Pues, si Dios no hubiera permitido que la gente se defendiera a sí misma unos contra otros, [todos] los monasterios, iglesias, sinagogas y mezquitas --en [todos] los cuales se menciona el nombre de Dios en abundancia-- habrían sido [ya] destruidos.Y Dios, sin duda, ha de auxiliar a quien auxilia a Su causa: pues, ciertamente, Dios es en verdad fuerte, todopoderoso,",
+          "ref": "Corán 22:40"
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si bien el Altísimo no habita en templos hechos de mano; como el profeta dice:» (Hechos 7:48)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Por qué varía la forma de las iglesias de un país a otro?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Por la diferencia de arquitectura local, materiales y tradiciones a lo largo de los siglos: de la basílica románica al gótico, el barroco y las iglesias modernas, conservando el altar, la pila bautismal y el lugar de la cátedra, y los artistas destacaron en su adorno."
+        },
+        {
+          "t": "q",
+          "x": "Y entre Sus portentos está la creación de los cielos y la tierra, y la diversidad de vuestras lenguas y colores: pues, ¡ciertamente, en esto hay en verdad mensajes para quienes poseen conocimiento [innato]!",
+          "ref": "Corán 30:22"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¡Cuán muchas son tus obras, oh Jehová! Hiciste todas ellas con sabiduría: la tierra está llena de tus beneficios.» (Salmos 104:24)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo ve el Islam los lugares de culto de quienes no son musulmanes?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Islam respeta su carácter sagrado y no agrede contra ellos; el Corán reconoce la protección de sinagogas, iglesias, oratorios y mezquitas; el Profeta pactó con la gente del Libro; los juristas distinguen los existentes en tierras islámicas de los nuevos, y el musulmán debe justicia y evitar la injusticia."
+        },
+        {
+          "t": "q",
+          "x": "aquellos que han sido expulsados de sus hogares, contra todo derecho, sólo por haber dicho: \"¡Nuestro Sustentador es Dios!\"Pues, si Dios no hubiera permitido que la gente se defendiera a sí misma unos contra otros, [todos] los monasterios, iglesias, sinagogas y mezquitas --en [todos] los cuales se menciona el nombre de Dios en abundancia-- habrían sido [ya] destruidos.Y Dios, sin duda, ha de auxiliar a quien auxilia a Su causa: pues, ciertamente, Dios es en verdad fuerte, todopoderoso,",
+          "ref": "Corán 22:40"
+        },
+        {
+          "t": "q",
+          "x": "¿Y quien es más malvado que aquel que impide que se mencione el nombre de Dios en [cualquiera de] Sus casas de adoración y se esfuerza por arruinarlas? Esos no deberán entrar en ellas sino con temor. Sufrirán humillación en esta vida; y en la Otra Vida un terrible castigo.",
+          "ref": "Corán 2:114"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.» (Mateo 7:12)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الكنيسة بيت الصلاة ومقر الأسقف، والكاتدرائية كنيسة كرسي الأسقف، بُنيت بأشكال مختلفة عبر العصور. والإسلام يحفظ حرمة دور العبادة ولا يعتدي عليها، ولا يشارك المسلم في شعائرها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La iglesia es casa de oración y sede del obispo, y la catedral la iglesia de su cátedra, construida en formas diversas a lo largo del tiempo. El Islam respeta los lugares de culto ajenos y no agrede contra ellos; el musulmán no participa en sus ritos."
+        }
+      ]
+    }
+  }
+}

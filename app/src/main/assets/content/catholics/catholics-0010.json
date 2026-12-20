@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0010",
+  "windowId": "catholics",
+  "number": 10,
+  "status": "published",
+  "titles": {
+    "ar": "الشفاعة والوساطة في الكاثوليكية",
+    "es": "La intercesión en el catolicismo"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "توسعت الكاثوليكية في موضوع الشفاعة حتى جعلت للكنيسة سلطة الوساطة بين الله والناس، وفي يدها مفاتيح المغفرة كما يعتقدون، ويُلغى انقطاعها عن الكنيسة من المبرة. ومن هنا جاءت عقائد خزانة الفضل والوسائط. ويبين القرآن أن الله هو الغفور الرحيم وأن الشفاعة له جميعًا لا يملكها أحد إلا بإذنه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El catolicismo amplió el tema de la intercesión hasta dar a la Iglesia el papel de mediadora entre Dios y los hombres, con las llaves del perdón en su mano, y la separación de la Iglesia priva de sus beneficios. De ahí doctrinas como el tesoro de los méritos y las mediaciones. El Corán muestra que Dios es el Perdonador Misericordioso y que toda intercesión es Suya y nadie la posee sino con Su permiso."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما معنى الشفاعة في الاعتقاد الكاثوليكي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هي توسط القديسين ومريم لدى الله لتنال الرحمة، وقد وسعوا فيها حتى قالوا إن الكنيسة توزع من خزائن فضل المسيح والقديسين على المؤمنين، وإن الكاهن يغفر الخطايا باسم الله."
+        },
+        {
+          "t": "q",
+          "x": "قُل لِّلَّهِ ٱلشَّفَٰعَةُ جَمِيعًۭا ۖ لَّهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ ثُمَّ إِلَيْهِ تُرْجَعُونَ",
+          "ref": "الزمر: 44"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ رَبَّكُمُ ٱللَّهُ ٱلَّذِى خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ فِى سِتَّةِ أَيَّامٍۢ ثُمَّ ٱسْتَوَىٰ عَلَى ٱلْعَرْشِ ۖ يُدَبِّرُ ٱلْأَمْرَ ۖ مَا مِن شَفِيعٍ إِلَّا مِنۢ بَعْدِ إِذْنِهِۦ ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ فَٱعْبُدُوهُ ۚ أَفَلَا تَذَكَّرُونَ",
+          "ref": "يونس: 3"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ يُوجَدُ إِلَهٌ وَاحِدٌ وَوَسِيطٌ وَاحِدٌ بَيْنَ ٱللهِ وَٱلنَّاسِ: ٱلْإِنْسَانُ يَسُوعُ ٱلْمَسِيحُ،» (1 تيموثاوس 2:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما هي الوساطة التي تنسب للكنيسة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: تعلم الكنيسة أن الناس لا يخلصون إلا بالانضمام إليها والالتزام بأسرارها، فأسرارها وسائط النعمة، ويقولون: لا خلاص خارج الكنيسة، ويعدون المسيح رأسها والبابا نائبًا عنه، وهذا جعلها واسطة بين العبد وربه."
+        },
+        {
+          "t": "q",
+          "x": "غَافِرِ ٱلذَّنۢبِ وَقَابِلِ ٱلتَّوْبِ شَدِيدِ ٱلْعِقَابِ ذِى ٱلطَّوْلِ ۖ لَآ إِلَٰهَ إِلَّا هُوَ ۖ إِلَيْهِ ٱلْمَصِيرُ",
+          "ref": "غافر: 3"
+        },
+        {
+          "t": "q",
+          "x": "مَا تَعْبُدُونَ مِن دُونِهِۦٓ إِلَّآ أَسْمَآءًۭ سَمَّيْتُمُوهَآ أَنتُمْ وَءَابَآؤُكُم مَّآ أَنزَلَ ٱللَّهُ بِهَا مِن سُلْطَٰنٍ ۚ إِنِ ٱلْحُكْمُ إِلَّا لِلَّهِ ۚ أَمَرَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ ۚ ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+          "ref": "يوسف: 40"
+        },
+        {
+          "t": "q",
+          "x": "أَلَا لِلَّهِ ٱلدِّينُ ٱلْخَالِصُ ۚ وَٱلَّذِينَ ٱتَّخَذُوا۟ مِن دُونِهِۦٓ أَوْلِيَآءَ مَا نَعْبُدُهُمْ إِلَّا لِيُقَرِّبُونَآ إِلَى ٱللَّهِ زُلْفَىٰٓ إِنَّ ٱللَّهَ يَحْكُمُ بَيْنَهُمْ فِى مَا هُمْ فِيهِ يَخْتَلِفُونَ ۗ إِنَّ ٱللَّهَ لَا يَهْدِى مَنْ هُوَ كَٰذِبٌۭ كَفَّارٌۭ",
+          "ref": "الزمر: 3"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَيْسَ بِأَحَدٍ غَيْرِهِ ٱلْخَلَاصُ. لِأَنْ لَيْسَ ٱسْمٌ آخَرُ تَحْتَ ٱلسَّمَاءِ، قَدْ أُعْطِيَ بَيْنَ ٱلنَّاسِ، بِهِ يَنْبَغِي أَنْ نَخْلُصَ».» (أعمال الرسل 4:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما هو الخلاص في المسيحية الكاثوليكية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: قيل: الخلاص نعمة من الله بذل بها المسيح دمه، لكن الكاثوليك اشترطوا للانتفاع بها الانتماء للكنيسة والخضوع لأسرارها، فيدخل الإنسان الوليد معمودًا مطهرًا من الخطيئة الأصلية، ثم ينال المغفرة من الكاهن."
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "q",
+          "x": "وَمَن يَبْتَغِ غَيْرَ ٱلْإِسْلَٰمِ دِينًۭا فَلَن يُقْبَلَ مِنْهُ وَهُوَ فِى ٱلْءَاخِرَةِ مِنَ ٱلْخَٰسِرِينَ",
+          "ref": "ال عمران: 85"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««لَيْسَ كُلُّ مَنْ يَقُولُ لِي: يَارَبُّ، يَارَبُّ! يَدْخُلُ مَلَكُوتَ ٱلسَّمَاوَاتِ. بَلِ ٱلَّذِي يَفْعَلُ إِرَادَةَ أَبِي ٱلَّذِي فِي ٱلسَّمَاوَاتِ.» (متى 7:21)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما موقف القرآن من الشفاعة والوساطة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يقرر القرآن أن الشفاعة كلها لله، وأنه لا شفيع إلا من بعد أن يأذن له، وأن الملائكة والأنبياء لا يشفعون إلا لمن ارتضى، وأن من اتخذ من دون الله أولياء يزعم أنهم يقربونه إلى الله زلفى فقد ضل."
+        },
+        {
+          "t": "q",
+          "x": "أَمِ ٱتَّخَذُوا۟ مِن دُونِ ٱللَّهِ شُفَعَآءَ ۚ قُلْ أَوَلَوْ كَانُوا۟ لَا يَمْلِكُونَ شَيْـًۭٔا وَلَا يَعْقِلُونَ",
+          "ref": "الزمر: 43"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ رَبَّكُمُ ٱللَّهُ ٱلَّذِى خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ فِى سِتَّةِ أَيَّامٍۢ ثُمَّ ٱسْتَوَىٰ عَلَى ٱلْعَرْشِ ۖ يُدَبِّرُ ٱلْأَمْرَ ۖ مَا مِن شَفِيعٍ إِلَّا مِنۢ بَعْدِ إِذْنِهِۦ ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ فَٱعْبُدُوهُ ۚ أَفَلَا تَذَكَّرُونَ",
+          "ref": "يونس: 3"
+        },
+        {
+          "t": "q",
+          "x": "أَلَا لِلَّهِ ٱلدِّينُ ٱلْخَالِصُ ۚ وَٱلَّذِينَ ٱتَّخَذُوا۟ مِن دُونِهِۦٓ أَوْلِيَآءَ مَا نَعْبُدُهُمْ إِلَّا لِيُقَرِّبُونَآ إِلَى ٱللَّهِ زُلْفَىٰٓ إِنَّ ٱللَّهَ يَحْكُمُ بَيْنَهُمْ فِى مَا هُمْ فِيهِ يَخْتَلِفُونَ ۗ إِنَّ ٱللَّهَ لَا يَهْدِى مَنْ هُوَ كَٰذِبٌۭ كَفَّارٌۭ",
+          "ref": "الزمر: 3"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ يُوجَدُ إِلَهٌ وَاحِدٌ وَوَسِيطٌ وَاحِدٌ بَيْنَ ٱللهِ وَٱلنَّاسِ: ٱلْإِنْسَانُ يَسُوعُ ٱلْمَسِيحُ،» (1 تيموثاوس 2:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: هل في الكتاب المقدس ما يرد الوساطة الكنسية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نعم، فالكتاب يقول: ليس لأحد أن يضع أساسًا غير الذي وُضع، وهو يسوع المسيح، ويقول: لا تحتاجون إلى أن يعلمكم أحد، ويبين أن المسيح شفيع واحد بين الله والناس، وأن وساطة الكنيسة المطلقة ليست من تعاليمه."
+        },
+        {
+          "t": "q",
+          "x": "أَمْ لَهُمْ شُرَكَٰٓؤُا۟ شَرَعُوا۟ لَهُم مِّنَ ٱلدِّينِ مَا لَمْ يَأْذَنۢ بِهِ ٱللَّهُ ۚ وَلَوْلَا كَلِمَةُ ٱلْفَصْلِ لَقُضِىَ بَيْنَهُمْ ۗ وَإِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌۭ",
+          "ref": "الشورى: 21"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَطِيعُوا۟ ٱللَّهَ وَأَطِيعُوا۟ ٱلرَّسُولَ وَأُو۟لِى ٱلْأَمْرِ مِنكُمْ ۖ فَإِن تَنَٰزَعْتُمْ فِى شَىْءٍۢ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ إِن كُنتُمْ تُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ ۚ ذَٰلِكَ خَيْرٌۭ وَأَحْسَنُ تَأْوِيلًا",
+          "ref": "النساء: 59"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَبَاطِلًا يَعْبُدُونَنِي وَهُمْ يُعَلِّمُونَ تَعَالِيمَ هِيَ وَصَايَا ٱلنَّاسِ.» (مرقس 7:7)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف يمكن تصحيح فهم الشفاعة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: بأن يطلب العبد من الله وحده، ويحب الصالحين ولا يرفعهم عن حدود العبودية، ويجعل وسيلته إلى الله الإيمان والعمل الصالح، ويعتقد أن الشفاعة لله جميعًا، وأن أرحم الراحمين لا يحتاج إلى وسيط يخبره."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ رَبَّكُمُ ٱللَّهُ ٱلَّذِى خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ فِى سِتَّةِ أَيَّامٍۢ ثُمَّ ٱسْتَوَىٰ عَلَى ٱلْعَرْشِ ۖ يُدَبِّرُ ٱلْأَمْرَ ۖ مَا مِن شَفِيعٍ إِلَّا مِنۢ بَعْدِ إِذْنِهِۦ ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ فَٱعْبُدُوهُ ۚ أَفَلَا تَذَكَّرُونَ",
+          "ref": "يونس: 3"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««فَصَلُّوا أَنْتُمْ هَكَذَا: أَبَانَا ٱلَّذِي فِي ٱلسَّمَاوَاتِ، لِيَتَقَدَّسِ ٱسْمُكَ.» (متى 6:9)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué significa la intercesión en la fe católica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es la mediación de los santos y de María ante Dios para obtener misericordia; la ampliaron hasta decir que la Iglesia distribuye a los fieles del tesoro de los méritos de Cristo y de los santos, y que el sacerdote perdona los pecados en nombre de Dios."
+        },
+        {
+          "t": "q",
+          "x": "Di: “La [potestad de dar permiso de] intercesión pertenece por entero a Dios: Suyo [exclusivamente] es el dominio sobre los cielos y la tierra; y, al final, a Él seréis todos devueltos.”",
+          "ref": "Corán 39:44"
+        },
+        {
+          "t": "q",
+          "x": "EN VERDAD, vuestro Sustentador es Dios, que ha creado los cielos y la tierra en seis eras, y está asentado sobre el trono de Su omnipotencia, gobernando todo cuanto existe. Nadie puede interceder ante Él a menos que Él otorgue Su venia.Ese es Dios, vuestro Sustentador: adoradle, pues, [sólo] a Él: ¿es que no vais a tener esto presente?",
+          "ref": "Corán 10:3"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque hay un Dios, asimismo un mediador entre Dios y los hombres, Jesucristo hombre;» (1 Timoteo 2:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cuál es la mediación que se atribuye a la Iglesia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La Iglesia enseña que nadie se salva sino incorporándose a ella y cumpliendo sus sacramentos, que son medios de gracia; dicen que no hay salvación fuera de la Iglesia, consideran a Cristo su cabeza y al papa su vicario, y así la hacen mediadora entre el siervo y su Señor."
+        },
+        {
+          "t": "q",
+          "x": "que perdona los pecados, y acepta el arrepentimiento, es severo en dar escarmiento, y posee una generosidad inmensa.No hay más deidad que Él: Él es la meta de todo.",
+          "ref": "Corán 40:3"
+        },
+        {
+          "t": "q",
+          "x": "“Todo lo que adoráis en vez de Dios no son sino nombres [vacíos] que habéis inventado --vosotros y vuestros antepasados-- [y] para los cuales Dios no ha hecho descender autorización alguna. El dictamen [de qué es cierto y qué falso] pertenece sólo a Dios --[y] Él ha ordenado que no adoréis a nada excepto a Él; esta es la [única] fe verdadera; pero la mayoría de la gente no lo sabe.",
+          "ref": "Corán 12:40"
+        },
+        {
+          "t": "q",
+          "x": "¿No es a Dios, solo, a quien es debida la fe sincera?Y, no obstante, quienes toman a otros por protectores en vez de a Dios [suelen decir]: “No los adoramos sino para que nos acerquen a Dios.”Ciertamente, Dios juzgará entre ellos [el Día de la Resurrección] sobre todo aquello en lo que discrepan [de la verdad]: ¡pues, realmente, Dios no guía a quien se empeña en mentir[-se a sí mismo ] y es tercamente ingrato!",
+          "ref": "Corán 39:3"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y en ningún otro hay salud; porque no hay otro nombre debajo del cielo, dado á los hombres, en que podamos ser salvos.» (Hechos 4:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Qué es la salvación en el cristianismo católico?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Se dice que la salvación es gracia de Dios por la que Cristo derramó su sangre, pero los católicos exigen para aprovecharla pertenecer a la Iglesia y someterse a sus sacramentos: el niño entra bautizado y limpio del pecado original, y luego recibe el perdón del sacerdote."
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "q",
+          "x": "Pues quien busque una religión que no sea la sumisión a Dios, no le será aceptada y en la Otra Vida será de los perdedores.",
+          "ref": "Corán 3:85"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No todo el que me dice: Señor, Señor, entrará en el reino de los cielos: mas el que hiciere la voluntad de mi Padre que está en los cielos.» (Mateo 7:21)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cuál es la posición del Corán ante la intercesión y la mediación?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán afirma que toda intercesión pertenece a Dios, que no hay intercesor sino después de que Él lo autorice, que ángeles y profetas no interceden sino por quien Él acepta, y que quien toma protectores fuera de Dios creyendo que lo acercan a Él se extravía."
+        },
+        {
+          "t": "q",
+          "x": "¡Y no obstante, eligen [dar culto], junto con Dios, a intercesores [imaginarios]!Di: “¡Cómo! --¿aunque no tengan poder alguno, ni entendimiento?”",
+          "ref": "Corán 39:43"
+        },
+        {
+          "t": "q",
+          "x": "EN VERDAD, vuestro Sustentador es Dios, que ha creado los cielos y la tierra en seis eras, y está asentado sobre el trono de Su omnipotencia, gobernando todo cuanto existe. Nadie puede interceder ante Él a menos que Él otorgue Su venia.Ese es Dios, vuestro Sustentador: adoradle, pues, [sólo] a Él: ¿es que no vais a tener esto presente?",
+          "ref": "Corán 10:3"
+        },
+        {
+          "t": "q",
+          "x": "¿No es a Dios, solo, a quien es debida la fe sincera?Y, no obstante, quienes toman a otros por protectores en vez de a Dios [suelen decir]: “No los adoramos sino para que nos acerquen a Dios.”Ciertamente, Dios juzgará entre ellos [el Día de la Resurrección] sobre todo aquello en lo que discrepan [de la verdad]: ¡pues, realmente, Dios no guía a quien se empeña en mentir[-se a sí mismo ] y es tercamente ingrato!",
+          "ref": "Corán 39:3"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque hay un Dios, asimismo un mediador entre Dios y los hombres, Jesucristo hombre;» (1 Timoteo 2:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Hay en la Biblia algo que rechace la mediación eclesiástica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Sí: la Biblia dice que nadie puede poner otro fundamento que el ya puesto, Jesucristo, y que no tenéis necesidad de que nadie os enseñe; muestra que Cristo es el único mediador entre Dios y los hombres, y que la mediación absoluta de la Iglesia no viene de sus enseñanzas."
+        },
+        {
+          "t": "q",
+          "x": "¿Es que [esos que desean sólo esta vida] creen en fuerzas que supuestamente tienen parte en la divinidad de Dios, las cuales les imponen como ley moral algo que Dios no ha sancionado?Pero de no ser por el decreto [divino] del juicio final, todo habría sido en verdad decidido entre ellos [en esta vida]: realmente, un castigo doloroso aguarda a los malhechores [en la Otra Vida].",
+          "ref": "Corán 42:21"
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Obedeced a Dios, obedeced al Enviado y a aquellos de vosotros a quienes se ha dado autoridad; y si discrepáis en algo, referidlo a Dios y al Enviado, si [en verdad] creéis en Dios y en el Último Día. Esto es lo mejor [para vosotros], y lo mejor en definitiva.",
+          "ref": "Corán 4:59"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y en vano me honran, enseñando como doctrinas mandamientos de hombres.» (Marcos 7:7)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo se puede corregir el entendimiento de la intercesión?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Que el siervo pida solo a Dios, ame a los justos sin elevarlos sobre la servidumbre, haga de la fe y la obra buena su medio ante Dios, y crea que la intercesión es toda de Dios y que el Más Misericordioso no necesita intermediario que le informe."
+        },
+        {
+          "t": "q",
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
+        },
+        {
+          "t": "q",
+          "x": "EN VERDAD, vuestro Sustentador es Dios, que ha creado los cielos y la tierra en seis eras, y está asentado sobre el trono de Su omnipotencia, gobernando todo cuanto existe. Nadie puede interceder ante Él a menos que Él otorgue Su venia.Ese es Dios, vuestro Sustentador: adoradle, pues, [sólo] a Él: ¿es que no vais a tener esto presente?",
+          "ref": "Corán 10:3"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Vosotros pues, oraréis así: Padre nuestro que estás en los cielos, santificado sea tu nombre.» (Mateo 6:9)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "وسعت الكاثوليكية الشفاعة حتى جعلت الكنيسة وسيطة ومتصرفة في الخلاص. والقرآن يقرر أن الدعاء لله وحده وأن الشفاعة ملكه يؤتيها من يشاء."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El catolicismo amplió la intercesión hasta hacer de la Iglesia mediadora y administradora de la salvación. El Corán afirma que la invocación es solo de Dios y que la intercesión es Suya y la concede a quien quiere."
+        }
+      ]
+    }
+  }
+}

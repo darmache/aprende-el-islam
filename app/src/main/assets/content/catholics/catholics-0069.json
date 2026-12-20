@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0069",
+  "windowId": "catholics",
+  "number": 69,
+  "status": "published",
+  "titles": {
+    "ar": "العهد القديم والعهد الجديد",
+    "es": "El Antiguo y el Nuevo Testamento"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يوضح الدرس معنى تسمية العهدين وأقسام أسفار العهد القديم، والفرق بين العهدين عند الكاثوليك، ولماذا يقرأون القديم في صلاتهم، ومتى استقرت قائمة أسفار العهد الجديد، ثم موقف الإسلام من الكتابين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección explica el sentido de los nombres de los dos Testamentos, las partes de los libros del Antiguo, la diferencia entre ambos según los católicos, por qué leen el Antiguo en su oración, cuándo quedó fijada la lista de libros del Nuevo Testamento y la postura del Islam ante ambos."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما معنى تسمية العهد القديم والعهد الجديد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: العهد في الأصل ميثاق بين الله وشعبه، فالعهد القديم ما أوحاه الله قبل المسيح من التوراة والمزامير وكتب الأنبياء، والعهد الجديد ما تم بمجيء المسيح من بشارة وميثاق بدمه، والقرآن يذكر ميثاق الله مع بني إسرائيل وميثاق النبيين، ويقرر أن المسيح مصدق لما قبله."
+        },
+        {
+          "t": "q",
+          "x": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ ٱذْكُرُوا۟ نِعْمَتِىَ ٱلَّتِىٓ أَنْعَمْتُ عَلَيْكُمْ وَأَوْفُوا۟ بِعَهْدِىٓ أُوفِ بِعَهْدِكُمْ وَإِيَّٰىَ فَٱرْهَبُونِ",
+          "ref": "البقرة: 40"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ أَخَذَ ٱللَّهُ مِيثَٰقَ ٱلنَّبِيِّۦنَ لَمَآ ءَاتَيْتُكُم مِّن كِتَٰبٍۢ وَحِكْمَةٍۢ ثُمَّ جَآءَكُمْ رَسُولٌۭ مُّصَدِّقٌۭ لِّمَا مَعَكُمْ لَتُؤْمِنُنَّ بِهِۦ وَلَتَنصُرُنَّهُۥ ۚ قَالَ ءَأَقْرَرْتُمْ وَأَخَذْتُمْ عَلَىٰ ذَٰلِكُمْ إِصْرِى ۖ قَالُوٓا۟ أَقْرَرْنَا ۚ قَالَ فَٱشْهَدُوا۟ وَأَنَا۠ مَعَكُم مِّنَ ٱلشَّٰهِدِينَ",
+          "ref": "ال عمران: 81"
+        },
+        {
+          "t": "q",
+          "x": "وَٱذْكُرُوا۟ نِعْمَةَ ٱللَّهِ عَلَيْكُمْ وَمِيثَٰقَهُ ٱلَّذِى وَاثَقَكُم بِهِۦٓ إِذْ قُلْتُمْ سَمِعْنَا وَأَطَعْنَا ۖ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ عَلِيمٌۢ بِذَاتِ ٱلصُّدُورِ",
+          "ref": "المائـدة: 7"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكِنَّهُ ٱلْآنَ قَدْ حَصَلَ عَلَى خِدْمَةٍ أَفْضَلَ بِمِقْدَارِ مَا هُوَ وَسِيطٌ أَيْضًا لِعَهْدٍ أَعْظَمَ، قَدْ تَثَبَّتَ عَلَى مَوَاعِيدَ أَفْضَلَ.» (عبرانيين 8:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كَذَلِكَ ٱلْكَأْسَ أَيْضًا بَعْدَمَا تَعَشَّوْا، قَائِلًا: «هَذِهِ ٱلْكَأْسُ هِيَ ٱلْعَهْدُ ٱلْجَدِيدُ بِدَمِي. ٱصْنَعُوا هَذَا كُلَّمَا شَرِبْتُمْ لِذِكْرِي».» (1 كورنثوس 11:25)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما أقسام أسفار العهد القديم عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أسفاره ستة وأربعون سفرًا موزعة على أربعة أقسام: خمسة أسفار للتوراة، وستة عشر سفرًا تاريخيًا، وسبعة أسفار حكمة، وثمانية عشر سفرًا نبويًا، ويعتقد الكاثوليك أن الله أوحاها لتهيئ الناس للعهد الجديد، والقرآن يصدق ما فيها من الحق ويبين أن التوراة فيها هدى ونور."
+        },
+        {
+          "t": "q",
+          "x": "نَزَّلَ عَلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ وَأَنزَلَ ٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ",
+          "ref": "ال عمران: 3"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّآ أَنزَلْنَا ٱلتَّوْرَىٰةَ فِيهَا هُدًۭى وَنُورٌۭ ۚ يَحْكُمُ بِهَا ٱلنَّبِيُّونَ ٱلَّذِينَ أَسْلَمُوا۟ لِلَّذِينَ هَادُوا۟ وَٱلرَّبَّٰنِيُّونَ وَٱلْأَحْبَارُ بِمَا ٱسْتُحْفِظُوا۟ مِن كِتَٰبِ ٱللَّهِ وَكَانُوا۟ عَلَيْهِ شُهَدَآءَ ۚ فَلَا تَخْشَوُا۟ ٱلنَّاسَ وَٱخْشَوْنِ وَلَا تَشْتَرُوا۟ بِـَٔايَٰتِى ثَمَنًۭا قَلِيلًۭا ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَٰٓئِكَ هُمُ ٱلْكَٰفِرُونَ",
+          "ref": "المائـدة: 44"
+        },
+        {
+          "t": "q",
+          "x": "قُولُوٓا۟ ءَامَنَّا بِٱللَّهِ وَمَآ أُنزِلَ إِلَيْنَا وَمَآ أُنزِلَ إِلَىٰٓ إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَمَآ أُوتِىَ مُوسَىٰ وَعِيسَىٰ وَمَآ أُوتِىَ ٱلنَّبِيُّونَ مِن رَّبِّهِمْ لَا نُفَرِّقُ بَيْنَ أَحَدٍۢ مِّنْهُمْ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
+          "ref": "البقرة: 136"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱللهُ، بَعْدَ مَا كَلَّمَ ٱلْآبَاءَ بِٱلْأَنْبِيَاءِ قَدِيمًا، بِأَنْوَاعٍ وَطُرُقٍ كَثِيرَةٍ،» (عبرانيين 1:1)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««لَا تَظُنُّوا أَنِّي جِئْتُ لِأَنْقُضَ ٱلنَّامُوسَ أَوِ ٱلْأَنْبِيَاءَ. مَا جِئْتُ لِأَنْقُضَ بَلْ لِأُكَمِّلَ.» (متى 5:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما الفرق بين العهدين في نظر الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يرون أن العهد القديم إعداد ووعد يهيئ لقدوم المسيح وفيه شريعة وأخلاق ونبوات، وأن العهد الجديد تمام الوعد وظهور النعمة في المسيح، فيقرأون القديم على ضوء الجديد، ولا يرون في شريعته الطقسية إلزامًا بعد المسيح، والقرآن يقرر أن المسيح جاء مصدقًا للتوراة وأن القرآن مهيمن على ما سبقه."
+        },
+        {
+          "t": "q",
+          "x": "وَقَفَّيْنَا عَلَىٰٓ ءَاثَٰرِهِم بِعِيسَى ٱبْنِ مَرْيَمَ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ ۖ وَءَاتَيْنَٰهُ ٱلْإِنجِيلَ فِيهِ هُدًۭى وَنُورٌۭ وَمُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ وَهُدًۭى وَمَوْعِظَةًۭ لِّلْمُتَّقِينَ",
+          "ref": "المائـدة: 46"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "وَمُصَدِّقًۭا لِّمَا بَيْنَ يَدَىَّ مِنَ ٱلتَّوْرَىٰةِ وَلِأُحِلَّ لَكُم بَعْضَ ٱلَّذِى حُرِّمَ عَلَيْكُمْ ۚ وَجِئْتُكُم بِـَٔايَةٍۢ مِّن رَّبِّكُمْ فَٱتَّقُوا۟ ٱللَّهَ وَأَطِيعُونِ",
+          "ref": "ال عمران: 50"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱللهُ، بَعْدَ مَا كَلَّمَ ٱلْآبَاءَ بِٱلْأَنْبِيَاءِ قَدِيمًا، بِأَنْوَاعٍ وَطُرُقٍ كَثِيرَةٍ،» (عبرانيين 1:1)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كَلَّمَنَا فِي هَذِهِ ٱلْأَيَّامِ ٱلْأَخِيرَةِ فِي ٱبْنِهِ، ٱلَّذِي جَعَلَهُ وَارِثًا لِكُلِّ شَيْءٍ، ٱلَّذِي بِهِ أَيْضًا عَمِلَ ٱلْعَالَمِينَ،» (عبرانيين 1:2)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: لماذا يقرأ الكاثوليك العهد القديم في الصلاة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لأنهم يرون فيه كلام الله الذي يعد للمسيح، وفيه المزامير التي تصلى، وقصص الإيمان التي تقوي الرجاء، والأخلاق التي تهذب النفس، وتقرأ الكنيسة منه قبل الإنجيل في القداس، وقد بقي مرجعًا روحيًا للكنيسة، والقرآن يبين أن التوراة هدى ونور وأن المسيح مصدق لها."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّآ أَنزَلْنَا ٱلتَّوْرَىٰةَ فِيهَا هُدًۭى وَنُورٌۭ ۚ يَحْكُمُ بِهَا ٱلنَّبِيُّونَ ٱلَّذِينَ أَسْلَمُوا۟ لِلَّذِينَ هَادُوا۟ وَٱلرَّبَّٰنِيُّونَ وَٱلْأَحْبَارُ بِمَا ٱسْتُحْفِظُوا۟ مِن كِتَٰبِ ٱللَّهِ وَكَانُوا۟ عَلَيْهِ شُهَدَآءَ ۚ فَلَا تَخْشَوُا۟ ٱلنَّاسَ وَٱخْشَوْنِ وَلَا تَشْتَرُوا۟ بِـَٔايَٰتِى ثَمَنًۭا قَلِيلًۭا ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَٰٓئِكَ هُمُ ٱلْكَٰفِرُونَ",
+          "ref": "المائـدة: 44"
+        },
+        {
+          "t": "q",
+          "x": "نَزَّلَ عَلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ وَأَنزَلَ ٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ",
+          "ref": "ال عمران: 3"
+        },
+        {
+          "t": "q",
+          "x": "وَقَفَّيْنَا عَلَىٰٓ ءَاثَٰرِهِم بِعِيسَى ٱبْنِ مَرْيَمَ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ ۖ وَءَاتَيْنَٰهُ ٱلْإِنجِيلَ فِيهِ هُدًۭى وَنُورٌۭ وَمُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ وَهُدًۭى وَمَوْعِظَةًۭ لِّلْمُتَّقِينَ",
+          "ref": "المائـدة: 46"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَعَيَّنُوا لَهُ يَوْمًا، فَجَاءَ إِلَيْهِ كَثِيرُونَ إِلَى ٱلْمَنْزِلِ، فَطَفِقَ يَشْرَحُ لَهُمْ شَاهِدًا بِمَلَكُوتِ ٱللهِ، وَمُقْنِعًا إِيَّاهُمْ مِنْ نَامُوسِ مُوسَى وَٱلْأَنْبِيَاءِ بِأَمْرِ يَسُوعَ، مِنَ ٱلصَّبَاحِ إِلَى ٱلْمَسَاءِ.» (أعمال الرسل 28:23)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««لَا تَظُنُّوا أَنِّي جِئْتُ لِأَنْقُضَ ٱلنَّامُوسَ أَوِ ٱلْأَنْبِيَاءَ. مَا جِئْتُ لِأَنْقُضَ بَلْ لِأُكَمِّلَ.» (متى 5:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: متى استقرت قائمة أسفار العهد الجديد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: استقرت قائمته سبعة وعشرين سفرًا بعد جمع الأناجيل والرسائل تدريجيًا، فقد ذكرها أثناسيوس في القرن الرابع، وأقرتها مجامع محلية مثل قرطاجنة سنة 397م، وأعاد مجمع ترنت إعلانها سنة 1546م، وهي الأناجيل الأربعة وأعمال الرسل وإحدى وعشرون رسالة وسفر الرؤيا."
+        },
+        {
+          "t": "q",
+          "x": "ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيْهِ مِن رَّبِّهِۦ وَٱلْمُؤْمِنُونَ ۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيْنَ أَحَدٍۢ مِّن رُّسُلِهِۦ ۚ وَقَالُوا۟ سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ ٱلْمَصِيرُ",
+          "ref": "البقرة: 285"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كُلُّ ٱلْكِتَابِ هُوَ مُوحًى بِهِ مِنَ ٱللهِ، وَنَافِعٌ لِلتَّعْلِيمِ وَٱلتَّوْبِيخِ، لِلتَّقْوِيمِ وَٱلتَّأْدِيبِ ٱلَّذِي فِي ٱلْبِرِّ،» (2 تيموثاوس 3:16)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنِّي أَشْهَدُ لِكُلِّ مَنْ يَسْمَعُ أَقْوَالَ نُبُوَّةِ هَذَا ٱلْكِتَابِ: إِنْ كَانَ أَحَدٌ يَزِيدُ عَلَى هَذَا، يَزِيدُ ٱللهُ عَلَيْهِ ٱلضَّرَبَاتِ ٱلْمَكْتُوبَةَ فِي هَذَا ٱلْكِتَابِ.» (الرؤيا 22:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ما موقف الإسلام من العهدين القديم والجديد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يؤمن المسلم بأن الله أنزل التوراة والإنجيل والزبور وصحف الأنبياء وأنها كانت هدى للناس، وأن القرآن مصدق لما فيها من الحق ومهيمن عليه، لكن ما بأيدي الناس اليوم من العهدين وصل بالنسخ والترجمة ودخله التبديل، فيأخذ المسلم بما يوافق القرآن ولا يعتمد على ما خالفه."
+        },
+        {
+          "t": "q",
+          "x": "قُولُوٓا۟ ءَامَنَّا بِٱللَّهِ وَمَآ أُنزِلَ إِلَيْنَا وَمَآ أُنزِلَ إِلَىٰٓ إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَمَآ أُوتِىَ مُوسَىٰ وَعِيسَىٰ وَمَآ أُوتِىَ ٱلنَّبِيُّونَ مِن رَّبِّهِمْ لَا نُفَرِّقُ بَيْنَ أَحَدٍۢ مِّنْهُمْ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
+          "ref": "البقرة: 136"
+        },
+        {
+          "t": "q",
+          "x": "نَزَّلَ عَلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ وَأَنزَلَ ٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ",
+          "ref": "ال عمران: 3"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَدِّسْهُمْ فِي حَقِّكَ. كَلَامُكَ هُوَ حَقٌّ.» (يوحنا 17:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «رَأْسُ كَلَامِكَ حَقٌّ، وَإِلَى ٱلدَّهْرِ كُلُّ أَحْكَامِ عَدْلِكَ.» (المزامير 119:160)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué significan los nombres Antiguo y Nuevo Testamento?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El testamento es un pacto entre Dios y su pueblo: el Antiguo es lo que reveló antes de Cristo en la Torá, los Salmos y los profetas, y el Nuevo lo cumplido con la venida de Cristo, buen anuncio y pacto en su sangre; el Corán menciona el pacto de Dios con Israel y el pacto de los profetas, y tiene por cierto que Cristo confirma lo anterior."
+        },
+        {
+          "t": "q",
+          "x": "¡OH HIJOS de Israel! Recordad las bendiciones que os dispensé y cumplid vuestro pacto conmigo, [entonces] Yo cumpliré Mi pacto con vosotros; ¡y temedme a Mí, solo a Mí!",
+          "ref": "Corán 2:40"
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que Dios concertó, a través de los profetas, este compromiso solemne [con los seguidores de revelaciones anteriores]: \"Si, después de la revelación y de la sabiduría que os hemos concedido, viene a vosotros un enviado que confirma lo que ya tenéis, habréis de creer en él y auxiliarle. ¿Estáis resueltos\" --dijo Él-- \"a aceptar Mi pacto en estos términos y a perseverar en él?\" Contestaron: \"Estamos resueltos\".Dijo: \"Entonces, ¡dad testimonio de ello! y Yo seré vuestro testigo.",
+          "ref": "Corán 3:81"
+        },
+        {
+          "t": "q",
+          "x": "Y recordad [siempre] las bendiciones que Dios os ha concedido y el solemne compromiso por el que os vinculó a Sí cuando dijisteis: “Oímos y obedecemos”. Manteneos, pues, conscientes de Dios: en verdad, Dios conoce bien lo que hay en los corazones [de los hombres].",
+          "ref": "Corán 5:7"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas ahora tanto mejor ministerio es el suyo, cuanto es mediador de un mejor pacto, el cual ha sido formado sobre mejores promesas.» (Hebreos 8:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Asimismo tomó también la copa, después de haber cenado, diciendo: Esta copa es el nuevo pacto en mi sangre: haced esto todas las veces que bebiereis, en memoria de mí.» (1 Corintios 11:25)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cómo se dividen los libros del Antiguo Testamento para los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Son cuarenta y seis libros repartidos en cuatro secciones: cinco de la Torá, dieciséis históricos, siete sapienciales y dieciocho proféticos; los católicos creen que Dios los inspiró para preparar al pueblo al Nuevo Testamento, y el Corán confirma la verdad que contienen y dice que en la Torá hay guía y luz."
+        },
+        {
+          "t": "q",
+          "x": "Él ha hecho descender sobre ti gradualmente esta escritura divina, que expone la verdad en confirmación de lo que aún queda [de anteriores revelaciones]: porque es Él quien hizo descender la Tora y el Evangelio",
+          "ref": "Corán 3:3"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, hicimos descender la Tora, en la que había guía y luz. En base a ella los profetas, que se habían sometido a Dios, administraron justicia a los seguidores del judaísmo; como hicieron los [primeros] hombres de Dios y los rabinos, ya que parte de la escritura de Dios había sido confiada a su custodia; y [todos] ellos dieron testimonio de su verdad.Así pues, [Oh hijos de Israel,] no temáis a los hombres, sino temedme a Mí; y no malvendáis Mis mensajes por un provecho insignificante: pues quienes no juzgan de acuerdo con lo que Dios ha hecho descender, esos, precisamente, son los que niegan la verdad.",
+          "ref": "Corán 5:44"
+        },
+        {
+          "t": "q",
+          "x": "Decid: \"Creemos en Dios y en lo que se ha hecho descender sobre nosotros y en lo que descendió sobre Abraham, Ismail, Isaac, Jacob y sus descendientes, y lo que fue entregado a Moisés y a Jesús, y en lo que fue entregado a todos los [demás] profetas por su Sustentador: no hacemos distinciones entre ninguno de ellos. Y es a Él a quien nos sometemos.\"",
+          "ref": "Corán 2:136"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «DIOS, habiendo hablado muchas veces y en muchas maneras en otro tiempo á los padres por los profetas,» (Hebreos 1:1)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No penséis que he venido para abrogar la ley ó los profetas: no he venido para abrogar, sino á cumplir.» (Mateo 5:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cuál es la diferencia entre los dos Testamentos según los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Ven el Antiguo Testamento como preparación y promesa que dispone a la venida de Cristo, con ley, moral y profecías, y el Nuevo como cumplimiento de la promesa y manifestación de la gracia en Cristo; leen el Antiguo a la luz del Nuevo y no consideran obligatoria su ley ceremonial tras Cristo; el Corán afirma que Cristo confirmó la Torá y que él domina sobre los libros anteriores."
+        },
+        {
+          "t": "q",
+          "x": "E hicimos que Jesús, el hijo de María, siguiera los pasos de esos [profetas anteriores] en confirmación de la verdad de lo que aún quedaba de la Tora; y le dimos el Evangelio, en el que había guía y luz, como confirmación de la verdad de lo que aún quedaba de la Tora, y como guía y amonestación para los conscientes de Dios.",
+          "ref": "Corán 5:46"
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "\"Y [he venido] a confirmar la verdad de lo que aún queda de la Tora y a haceros lícitas algunas de las cosas que [antes] os estaban prohibidas. Y he venido a traeros un mensaje de vuestro Sustentador; sed, pues, conscientes de Dios y obedecedme.",
+          "ref": "Corán 3:50"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «DIOS, habiendo hablado muchas veces y en muchas maneras en otro tiempo á los padres por los profetas,» (Hebreos 1:1)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «En estos postreros días nos ha hablado por el Hijo, al cual constituyó heredero de todo, por el cual asimismo hizo el universo:» (Hebreos 1:2)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Por qué leen los católicos el Antiguo Testamento en la oración?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Porque ven en él palabra de Dios que prepara a Cristo, los salmos que se rezan, las historias de fe que fortalecen la esperanza y la moral que educa el alma; la Iglesia lo lee antes del Evangelio en la misa y sigue siendo referencia espiritual, y el Corán muestra que la Torá es guía y luz y que Cristo la confirma."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, hicimos descender la Tora, en la que había guía y luz. En base a ella los profetas, que se habían sometido a Dios, administraron justicia a los seguidores del judaísmo; como hicieron los [primeros] hombres de Dios y los rabinos, ya que parte de la escritura de Dios había sido confiada a su custodia; y [todos] ellos dieron testimonio de su verdad.Así pues, [Oh hijos de Israel,] no temáis a los hombres, sino temedme a Mí; y no malvendáis Mis mensajes por un provecho insignificante: pues quienes no juzgan de acuerdo con lo que Dios ha hecho descender, esos, precisamente, son los que niegan la verdad.",
+          "ref": "Corán 5:44"
+        },
+        {
+          "t": "q",
+          "x": "Él ha hecho descender sobre ti gradualmente esta escritura divina, que expone la verdad en confirmación de lo que aún queda [de anteriores revelaciones]: porque es Él quien hizo descender la Tora y el Evangelio",
+          "ref": "Corán 3:3"
+        },
+        {
+          "t": "q",
+          "x": "E hicimos que Jesús, el hijo de María, siguiera los pasos de esos [profetas anteriores] en confirmación de la verdad de lo que aún quedaba de la Tora; y le dimos el Evangelio, en el que había guía y luz, como confirmación de la verdad de lo que aún quedaba de la Tora, y como guía y amonestación para los conscientes de Dios.",
+          "ref": "Corán 5:46"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y habiéndole señalado un día, vinieron á él muchos á la posada, á los cuales declaraba y testificaba el reino de Dios, persuadiéndoles lo concerniente á Jesús, por la ley de Moisés y por los profetas, desde la mañana hasta la tarde.» (Hechos 28:23)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No penséis que he venido para abrogar la ley ó los profetas: no he venido para abrogar, sino á cumplir.» (Mateo 5:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cuándo quedó fijada la lista de libros del Nuevo Testamento?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Su lista quedó fijada en veintisiete libros tras reunir gradualmente Evangelios y cartas: la enumeró Atanasio en el siglo cuarto, la aprobaron concilios locales como el de Cartago el año 397 y la volvió a declarar Trento el año 1546; son los cuatro Evangelios, Hechos, veintiuna cartas y el Apocalipsis."
+        },
+        {
+          "t": "q",
+          "x": "El ENVIADO cree en lo que se ha hecho descender sobre él procedente de su Sustentador, y [también] los creyentes: todos creen en Dios, en Sus ángeles, en Sus revelaciones y en Sus enviados, sin hacer distinción entre ninguno de Sus enviados; y dicen:\"Oímos y obedecemos. ¡Concédenos Tu perdón, Oh Sustentador nuestro, pues a Ti es el retorno!",
+          "ref": "Corán 2:285"
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,» (2 Timoteo 3:16)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque yo protesto á cualquiera que oye las palabras de la profecía de este libro: Si alguno añadiere á estas cosas, Dios pondrá sobre él las plagas que están escritas en este libro.» (Apocalipsis 22:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cuál es la postura del Islam ante el Antiguo y el Nuevo Testamento?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El musulmán cree que Dios reveló la Torá, el Evangelio, los Salmos y las hojas de los profetas como guía para la gente, y que el Corán confirma la verdad que contienen y domina sobre ellos; pero lo que hoy tienen las personas llegó por copias y traducciones con alteración, así que toma lo que concuerda con el Corán y no se apoya en lo que lo contradice."
+        },
+        {
+          "t": "q",
+          "x": "Decid: \"Creemos en Dios y en lo que se ha hecho descender sobre nosotros y en lo que descendió sobre Abraham, Ismail, Isaac, Jacob y sus descendientes, y lo que fue entregado a Moisés y a Jesús, y en lo que fue entregado a todos los [demás] profetas por su Sustentador: no hacemos distinciones entre ninguno de ellos. Y es a Él a quien nos sometemos.\"",
+          "ref": "Corán 2:136"
+        },
+        {
+          "t": "q",
+          "x": "Él ha hecho descender sobre ti gradualmente esta escritura divina, que expone la verdad en confirmación de lo que aún queda [de anteriores revelaciones]: porque es Él quien hizo descender la Tora y el Evangelio",
+          "ref": "Corán 3:3"
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Santifícalos en tu verdad: tu palabra es verdad.» (Juan 17:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El principio de tu palabra es verdad; y eterno es todo juicio de tu justicia.» (Salmos 119:160)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "العهد القديم إعداد وموعد بمجيء المسيح وفيه التوراة والأنبياء، والعهد الجديد تمام الوعد في المسيح. والكاثوليك يقرؤون القديم على ضوء الجديد، ويثبتون سبعة وعشرين سفرًا للجديد. والمسلم يؤمن بأصل الكتابين ويجعل القرآن مهيمنًا عليهما."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Antiguo Testamento es preparación y promesa de la venida de Cristo con la Torá y los profetas, y el Nuevo es el cumplimiento de la promesa en Cristo. Los católicos leen el Antiguo a la luz del Nuevo y fijan veintisiete libros para el Nuevo. El musulmán cree en el origen de ambos y hace del Corán su dominador."
+        }
+      ]
+    }
+  }
+}

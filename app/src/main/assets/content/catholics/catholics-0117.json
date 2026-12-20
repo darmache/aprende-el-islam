@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0117",
+  "windowId": "catholics",
+  "number": 117,
+  "status": "published",
+  "titles": {
+    "ar": "الأربعون يومًا من الصوم الكبير",
+    "es": "Los cuarenta días de la Cuaresma"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يعرض الدرس الصوم الكبير عند الكاثوليك ومدته ومعانيه، والصوم عند المسلمين في رمضان وغيره، والفرق بين الصومين في الزمن وال كيفية والحكم، وحكمة الصوم وآدابه، وأثره في تهذيب النفس والرحمة بالفقراء."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección expone la Cuaresma católica, su duración y sentidos, el ayuno de los musulmanes en ramadán y fuera de él, la diferencia entre ambos ayunos en tiempo, modo y norma, la sabiduría y normas del ayuno y su efecto en purificar el alma y compadecer a los pobres."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما الصوم الكبير عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هي أربعون يومًا من الصوم والزهد قبل عيد الفصح، تبدأ بأربعاء الرماد، يلتزم فيها الكاثوليك بالصلاة والصدقة والامتناع عن اللحوم أيامًا، ويصومون بعض الأيام صومًا كاملًا، اقتداءً بصوم المسيح أربعين يومًا في البرية، والقرآن يقرر أن الصيام عبادة قديمة في الأمم."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 183"
+        },
+        {
+          "t": "q",
+          "x": "فَكُلِى وَٱشْرَبِى وَقَرِّى عَيْنًۭا ۖ فَإِمَّا تَرَيِنَّ مِنَ ٱلْبَشَرِ أَحَدًۭا فَقُولِىٓ إِنِّى نَذَرْتُ لِلرَّحْمَٰنِ صَوْمًۭا فَلَنْ أُكَلِّمَ ٱلْيَوْمَ إِنسِيًّۭا",
+          "ref": "مريم: 26"
+        },
+        {
+          "t": "q",
+          "x": "فِيهِ ءَايَٰتٌۢ بَيِّنَٰتٌۭ مَّقَامُ إِبْرَٰهِيمَ ۖ وَمَن دَخَلَهُۥ كَانَ ءَامِنًۭا ۗ وَلِلَّهِ عَلَى ٱلنَّاسِ حِجُّ ٱلْبَيْتِ مَنِ ٱسْتَطَاعَ إِلَيْهِ سَبِيلًۭا ۚ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ عَنِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 97"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَبَعْدَ مَا صَامَ أَرْبَعِينَ نَهَارًا وَأَرْبَعِينَ لَيْلَةً، جَاعَ أَخِيرًا.» (متى 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَرْبَعِينَ يَوْمًا يُجَرَّبُ مِنْ إِبْلِيسَ. وَلَمْ يَأْكُلْ شَيْئًا فِي تِلْكَ ٱلْأَيَّامِ. وَلَمَّا تَمَّتْ جَاعَ أَخِيرًا.» (لوقا 4:2)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: كيف يصوم المسلمون في رمضان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يصوم المسلم شهر رمضان من الفجر إلى غروب الشمس بنية الإمساك عن الطعام والشراب والجماع، ويستحب له السحور وتعجيل الفطر، ويجب عليه اجتناب الكذب والغيبة والرفث، والقرآن يبين أن الصيام كتب على المسلمين كما كتب على من قبلهم، ويأمر بحفظ الحدود."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 183"
+        },
+        {
+          "t": "q",
+          "x": "أُحِلَّ لَكُمْ لَيْلَةَ ٱلصِّيَامِ ٱلرَّفَثُ إِلَىٰ نِسَآئِكُمْ ۚ هُنَّ لِبَاسٌۭ لَّكُمْ وَأَنتُمْ لِبَاسٌۭ لَّهُنَّ ۗ عَلِمَ ٱللَّهُ أَنَّكُمْ كُنتُمْ تَخْتَانُونَ أَنفُسَكُمْ فَتَابَ عَلَيْكُمْ وَعَفَا عَنكُمْ ۖ فَٱلْـَٰٔنَ بَٰشِرُوهُنَّ وَٱبْتَغُوا۟ مَا كَتَبَ ٱللَّهُ لَكُمْ ۚ وَكُلُوا۟ وَٱشْرَبُوا۟ حَتَّىٰ يَتَبَيَّنَ لَكُمُ ٱلْخَيْطُ ٱلْأَبْيَضُ مِنَ ٱلْخَيْطِ ٱلْأَسْوَدِ مِنَ ٱلْفَجْرِ ۖ ثُمَّ أَتِمُّوا۟ ٱلصِّيَامَ إِلَى ٱلَّيْلِ ۚ وَلَا تُبَٰشِرُوهُنَّ وَأَنتُمْ عَٰكِفُونَ فِى ٱلْمَسَٰجِدِ ۗ تِلْكَ حُدُودُ ٱللَّهِ فَلَا تَقْرَبُوهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ ءَايَٰتِهِۦ لِلنَّاسِ لَعَلَّهُمْ يَتَّقُونَ",
+          "ref": "البقرة: 187"
+        },
+        {
+          "t": "q",
+          "x": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًۭى لِّلنَّاسِ وَبَيِّنَٰتٍۢ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "البقرة: 185"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««وَمَتَى صُمْتُمْ فَلَا تَكُونُوا عَابِسِينَ كَٱلْمُرَائِينَ، فَإِنَّهُمْ يُغَيِّرُونَ وُجُوهَهُمْ لِكَيْ يَظْهَرُوا لِلنَّاسِ صَائِمِينَ. اَلْحَقَّ أَقُولُ لَكُمْ: إِنَّهُمْ قَدِ ٱسْتَوْفَوْا أَجْرَهُمْ.» (متى 6:16)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتَ فَمَتَى صُمْتَ فَٱدْهُنْ رَأْسَكَ وَٱغْسِلْ وَجْهَكَ،» (متى 6:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما الفرق بين الصوم الكبير وصوم رمضان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: صوم رمضان فريضة شرعية على كل مسلم بالغ من الفجر إلى الغروب شهرًا كاملًا، أما الصوم الكبير فطقس كنسي مدته أربعون يومًا بقيود خاصة يضعها رجال الدين ويختلفون فيها، والإسلام لا يقبل الابتداع في العبادة، والكتاب يبين أن الصوم الحقيقي إخلاص لله ورحمة بالمحتاج."
+        },
+        {
+          "t": "q",
+          "x": "أَيَّامًۭا مَّعْدُودَٰتٍۢ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌۭ طَعَامُ مِسْكِينٍۢ ۖ فَمَن تَطَوَّعَ خَيْرًۭا فَهُوَ خَيْرٌۭ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌۭ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 184"
+        },
+        {
+          "t": "q",
+          "x": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًۭى لِّلنَّاسِ وَبَيِّنَٰتٍۢ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "البقرة: 185"
+        },
+        {
+          "t": "q",
+          "x": "ثُمَّ قَفَّيْنَا عَلَىٰٓ ءَاثَٰرِهِم بِرُسُلِنَا وَقَفَّيْنَا بِعِيسَى ٱبْنِ مَرْيَمَ وَءَاتَيْنَٰهُ ٱلْإِنجِيلَ وَجَعَلْنَا فِى قُلُوبِ ٱلَّذِينَ ٱتَّبَعُوهُ رَأْفَةًۭ وَرَحْمَةًۭ وَرَهْبَانِيَّةً ٱبْتَدَعُوهَا مَا كَتَبْنَٰهَا عَلَيْهِمْ إِلَّا ٱبْتِغَآءَ رِضْوَٰنِ ٱللَّهِ فَمَا رَعَوْهَا حَقَّ رِعَايَتِهَا ۖ فَـَٔاتَيْنَا ٱلَّذِينَ ءَامَنُوا۟ مِنْهُمْ أَجْرَهُمْ ۖ وَكَثِيرٌۭ مِّنْهُمْ فَٰسِقُونَ",
+          "ref": "الحديد: 27"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَلَيْسَ هَذَا صَوْمًا أَخْتَارُهُ: حَلَّ قُيُودِ ٱلشَّرِّ. فَكَّ عُقَدِ ٱلنِّيرِ، وَإِطْلَاقَ ٱلْمَسْحُوقِينَ أَحْرَارًا، وَقَطْعَ كُلِّ نِيرٍ.» (إشعياء 58:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَلَيْسَ أَنْ تَكْسِرَ لِلْجَائِعِ خُبْزَكَ، وَأَنْ تُدْخِلَ ٱلْمَسَاكِينَ ٱلتَّائِهِينَ إِلَى بَيْتِكَ؟ إِذَا رَأَيْتَ عُرْيَانًا أَنْ تَكْسُوهُ، وَأَنْ لَا تَتَغَاضَى عَنْ لَحْمِكَ.» (إشعياء 58:7)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: لماذا كان الصوم عبادة قديمة في الأمم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لأنه رياضة للنفس وكسر للشهوات وتذلل لله، وقد صام موسى أربعين يومًا، وصام المسيح أربعين يومًا، وصام داود ويونس، وأمر النبي ﷺ بصوم عاشوراء، والقرآن يبين أنه كتب على الأمم قبلنا، والكتاب يذكر صوم موسى وأهل نينوى وتوبتهم."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 183"
+        },
+        {
+          "t": "q",
+          "x": "فَكُلِى وَٱشْرَبِى وَقَرِّى عَيْنًۭا ۖ فَإِمَّا تَرَيِنَّ مِنَ ٱلْبَشَرِ أَحَدًۭا فَقُولِىٓ إِنِّى نَذَرْتُ لِلرَّحْمَٰنِ صَوْمًۭا فَلَنْ أُكَلِّمَ ٱلْيَوْمَ إِنسِيًّۭا",
+          "ref": "مريم: 26"
+        },
+        {
+          "t": "q",
+          "x": "أَيَّامًۭا مَّعْدُودَٰتٍۢ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌۭ طَعَامُ مِسْكِينٍۢ ۖ فَمَن تَطَوَّعَ خَيْرًۭا فَهُوَ خَيْرٌۭ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌۭ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 184"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَانَ هُنَاكَ عِنْدَ ٱلرَّبِّ أَرْبَعِينَ نَهَارًا وَأَرْبَعِينَ لَيْلَةً، لَمْ يَأْكُلْ خُبْزًا وَلَمْ يَشْرَبْ مَاءً. فَكَتَبَ عَلَى ٱللَّوْحَيْنِ كَلِمَاتِ ٱلْعَهْدِ، ٱلْكَلِمَاتِ ٱلْعَشَرَ.» (خروج 34:28)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««وَلَكِنِ ٱلْآنَ، يَقُولُ ٱلرَّبُّ، ٱرْجِعُوا إِلَيَّ بِكُلِّ قُلُوبِكُمْ، وَبِٱلصَّوْمِ وَٱلْبُكَاءِ وَٱلنَّوْحِ.» (يوئيل 2:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما آداب الصوم في الإسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: النية والإمساك عن المفطرات من الفجر للغروب، وترك المحرمات قولًا وفعلًا كالغيبة والنميمة والكذب، والإكثار من الصلاة والذكر والقرآن والصدقة، وعدم إظهار الصوم رياء، والقرآن يبين أن الصوم يربي التقوى، والكتاب يحذر من الصوم رياء ويأمر بإخفائه لله."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 183"
+        },
+        {
+          "t": "q",
+          "x": "أُحِلَّ لَكُمْ لَيْلَةَ ٱلصِّيَامِ ٱلرَّفَثُ إِلَىٰ نِسَآئِكُمْ ۚ هُنَّ لِبَاسٌۭ لَّكُمْ وَأَنتُمْ لِبَاسٌۭ لَّهُنَّ ۗ عَلِمَ ٱللَّهُ أَنَّكُمْ كُنتُمْ تَخْتَانُونَ أَنفُسَكُمْ فَتَابَ عَلَيْكُمْ وَعَفَا عَنكُمْ ۖ فَٱلْـَٰٔنَ بَٰشِرُوهُنَّ وَٱبْتَغُوا۟ مَا كَتَبَ ٱللَّهُ لَكُمْ ۚ وَكُلُوا۟ وَٱشْرَبُوا۟ حَتَّىٰ يَتَبَيَّنَ لَكُمُ ٱلْخَيْطُ ٱلْأَبْيَضُ مِنَ ٱلْخَيْطِ ٱلْأَسْوَدِ مِنَ ٱلْفَجْرِ ۖ ثُمَّ أَتِمُّوا۟ ٱلصِّيَامَ إِلَى ٱلَّيْلِ ۚ وَلَا تُبَٰشِرُوهُنَّ وَأَنتُمْ عَٰكِفُونَ فِى ٱلْمَسَٰجِدِ ۗ تِلْكَ حُدُودُ ٱللَّهِ فَلَا تَقْرَبُوهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ ءَايَٰتِهِۦ لِلنَّاسِ لَعَلَّهُمْ يَتَّقُونَ",
+          "ref": "البقرة: 187"
+        },
+        {
+          "t": "q",
+          "x": "ٱلْحَجُّ أَشْهُرٌۭ مَّعْلُومَٰتٌۭ ۚ فَمَن فَرَضَ فِيهِنَّ ٱلْحَجَّ فَلَا رَفَثَ وَلَا فُسُوقَ وَلَا جِدَالَ فِى ٱلْحَجِّ ۗ وَمَا تَفْعَلُوا۟ مِنْ خَيْرٍۢ يَعْلَمْهُ ٱللَّهُ ۗ وَتَزَوَّدُوا۟ فَإِنَّ خَيْرَ ٱلزَّادِ ٱلتَّقْوَىٰ ۚ وَٱتَّقُونِ يَٰٓأُو۟لِى ٱلْأَلْبَٰبِ",
+          "ref": "البقرة: 197"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتَ فَمَتَى صُمْتَ فَٱدْهُنْ رَأْسَكَ وَٱغْسِلْ وَجْهَكَ،» (متى 6:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِكَيْ لَا تَظْهَرَ لِلنَّاسِ صَائِمًا، بَلْ لِأَبِيكَ ٱلَّذِي فِي ٱلْخَفَاءِ. فَأَبُوكَ ٱلَّذِي يَرَى فِي ٱلْخَفَاءِ يُجَازِيكَ عَلَانِيَةً.» (متى 6:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ما حكمة الصوم وأثره في النفس والمجتمع؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يحقق التقوى ويمنح الصحة ويطهر النفس من الشهوات، ويذكر الغني بحال الفقير فيرحمه ويتصدق عليه، ويقلل الجرائم وينشر الأمن، ويعلم الصبر والانضباط والإخلاص، والقرآن يجعل الصوم سببًا للتقوى والشكر، والكتاب يبين أن الصوم المقبول إخلاص وعدل ورحمة."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 183"
+        },
+        {
+          "t": "q",
+          "x": "أَيَّامًۭا مَّعْدُودَٰتٍۢ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌۭ طَعَامُ مِسْكِينٍۢ ۖ فَمَن تَطَوَّعَ خَيْرًۭا فَهُوَ خَيْرٌۭ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌۭ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 184"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَمَزِّقُوا قُلُوبَكُمْ لَا ثِيَابَكُمْ». وَٱرْجِعُوا إِلَى ٱلرَّبِّ إِلَهِكُمْ لِأَنَّهُ رَؤُوفٌ رَحِيمٌ، بَطِيءُ ٱلْغَضَبِ وَكَثِيرُ ٱلرَّأْفَةِ وَيَنْدَمُ عَلَى ٱلشَّرِّ.» (يوئيل 2:13)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَلَيْسَ أَنْ تَكْسِرَ لِلْجَائِعِ خُبْزَكَ، وَأَنْ تُدْخِلَ ٱلْمَسَاكِينَ ٱلتَّائِهِينَ إِلَى بَيْتِكَ؟ إِذَا رَأَيْتَ عُرْيَانًا أَنْ تَكْسُوهُ، وَأَنْ لَا تَتَغَاضَى عَنْ لَحْمِكَ.» (إشعياء 58:7)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué es la Cuaresma católica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Son cuarenta días de ayuno y austeridad antes de la Pascua, que empiezan el miércoles de ceniza; los católicos se comprometen con la oración y la limosna, se abstienen de carne algunos días y ayunan completamente otros, imitando el ayuno de Cristo cuarenta días en el desierto; el Corán dice que el ayuno es adoración antigua en los pueblos."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito el ayuno como se les prescribió a los que os precedieron, para que os mantengáis conscientes de Dios:",
+          "ref": "Corán 2:183"
+        },
+        {
+          "t": "q",
+          "x": "¡Come, pues, y bebe, y que se alegren tus ojos! Y si ves a algún ser humano, hazle saber: ‘He hecho voto de silencio al Más Misericordioso y no puedo, por ello, hablar hoy con nadie.’”",
+          "ref": "Corán 19:26"
+        },
+        {
+          "t": "q",
+          "x": "en donde hay mensajes claros. [Es] el lugar en el que Abraham se situaba; quien entra en él encuentra paz interior. Así, la peregrinación al Templo es un deber impuesto por Dios a todos aquellos que puedan realizarla. Y en cuanto a aquellos que niegan la verdad --ciertamente, Dios puede prescindir de todos los mundos.",
+          "ref": "Corán 3:97"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y habiendo ayunado cuarenta días y cuarenta noches, después tuvo hambre.» (Mateo 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por cuarenta días, y era tentado del diablo. Y no comió cosa en aquellos días: los cuales pasados, tuvo hambre.» (Lucas 4:2)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cómo ayunan los musulmanes en ramadán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El musulmán ayuna el mes de ramadán desde el alba hasta la puesta del sol con intención de abstenerse de comida, bebida y relaciones, recomienda el suhur y adelantar el desayuno, y debe evitar mentira, maledicencia y palabras obscenas; el Corán dice que el ayuno fue prescrito a los musulmanes como a los anteriores y manda guardar los límites."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito el ayuno como se les prescribió a los que os precedieron, para que os mantengáis conscientes de Dios:",
+          "ref": "Corán 2:183"
+        },
+        {
+          "t": "q",
+          "x": "OS ESTÁ permitido uniros con vuestras mujeres la noche del [día del] ayuno: ellas son una vestimenta para vosotros y vosotros sois una vestimenta para ellas. Dios sabe que os habríais privado de este derecho y se ha vuelto a vosotros en Su misericordia y os ha suprimido esa dificultad. Así pues, yaced con ellas y aprovechad lo que Dios os ha prescrito, y comed y bebed hasta que distingáis la raya del alba contra la oscuridad de la noche, y entonces seguid ayunando hasta la caída de la noche; pero absteneos de yacer con ellas si estáis de retiro en casas de adoración.Estos son los límites fijados por Dios: no os acerquéis a ellos --[pues] así aclara Dios Sus mensajes a la humanidad, para que se mantengan conscientes de Él.",
+          "ref": "Corán 2:187"
+        },
+        {
+          "t": "q",
+          "x": "El mes de Ramadán, en el que se hizo descender [por vez primera] el Qur’an como guía para la humanidad y una prueba evidente de esa guía, y el criterio por el que discernir lo verdadero de lo falso. Así pues, quien de vosotros presencie la llegada de este mes, deberá ayunarlo todo; pero el que esté enfermo o de viaje, [ayunará igual] número de otros días. Dios quiere para vosotros la facilidad y no quiere la dificultad; pero [quiere] que completéis el número [requerido de días] y que ensalcéis a Dios por haberos guiado rectamente, y que [Le] deis gracias.",
+          "ref": "Corán 2:185"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y cuando ayunáis, no seáis como los hipócritas, austeros; porque ellos demudan sus rostros para parecer á los hombres que ayunan: de cierto os digo, que ya tienen su pago.» (Mateo 6:16)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas tú, cuando ayunas, unge tu cabeza y lava tu rostro;» (Mateo 6:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cuál es la diferencia entre la Cuaresma y el ayuno de ramadán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El ayuno de ramadán es deber legal de todo musulmán adulto del alba al ocaso durante un mes completo; la Cuaresma es un rito eclesiástico de cuarenta días con normas propias puestas por los clérigos en las que difieren, y el Islam no acepta innovar en el culto; la Biblia dice que el ayuno verdadero es sinceridad con Dios y misericordia con el necesitado."
+        },
+        {
+          "t": "q",
+          "x": "[habréis de ayunar] durante un número determinado de días. Pero, si alguno de vosotros está enfermo o de viaje, [ayunará igual] número de otros días; y [en tales casos] aquellos que se lo puedan permitir, que alimenten a un pobre como rescate. Y quien hace un bien mayor del que debe a sí mismo se lo hace; porque ayunar es bueno para vosotros --si supierais.",
+          "ref": "Corán 2:184"
+        },
+        {
+          "t": "q",
+          "x": "El mes de Ramadán, en el que se hizo descender [por vez primera] el Qur’an como guía para la humanidad y una prueba evidente de esa guía, y el criterio por el que discernir lo verdadero de lo falso. Así pues, quien de vosotros presencie la llegada de este mes, deberá ayunarlo todo; pero el que esté enfermo o de viaje, [ayunará igual] número de otros días. Dios quiere para vosotros la facilidad y no quiere la dificultad; pero [quiere] que completéis el número [requerido de días] y que ensalcéis a Dios por haberos guiado rectamente, y que [Le] deis gracias.",
+          "ref": "Corán 2:185"
+        },
+        {
+          "t": "q",
+          "x": "Y luego hicimos que [otros] enviados Nuestros siguieran sus pasos; y [pasado un tiempo] hicimos que les siguiera Jesús, hijo de María, a quien dimos el Evangelio; y pusimos en los corazones de los que [realmente] le seguían compasión y misericordia. En cuanto al monacato --no se lo ordenamos Nosotros: lo inventaron ellos buscando la complacencia de Dios. Pero no [siempre] lo observaron como debían: recompensamos, entonces, a aquellos que [realmente] habían llegado a creer, pero muchos se volvieron perversos.",
+          "ref": "Corán 57:27"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿No es antes el ayuno que yo escogí, desatar las ligaduras de impiedad, deshacer los haces de opresión, y dejar ir libres á los quebrantados, y que rompáis todo yugo?» (Isaías 58:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿No es que partas tu pan con el hambriento, y á los pobres errantes metas en casa; que cuando vieres al desnudo, lo cubras, y no te escondas de tu carne?» (Isaías 58:7)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Por qué fue el ayuno adoración antigua en los pueblos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Porque es ejercicio del alma, quiebre de los deseos y humildad ante Dios: Moisés ayunó cuarenta días, Cristo cuarenta días y ayunaron David y Jonás, y el Profeta mandó ayunar Ashura; el Corán dice que fue prescrito a los pueblos anteriores, y la Biblia menciona el ayuno de Moisés y de Nínive y su arrepentimiento."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito el ayuno como se les prescribió a los que os precedieron, para que os mantengáis conscientes de Dios:",
+          "ref": "Corán 2:183"
+        },
+        {
+          "t": "q",
+          "x": "¡Come, pues, y bebe, y que se alegren tus ojos! Y si ves a algún ser humano, hazle saber: ‘He hecho voto de silencio al Más Misericordioso y no puedo, por ello, hablar hoy con nadie.’”",
+          "ref": "Corán 19:26"
+        },
+        {
+          "t": "q",
+          "x": "[habréis de ayunar] durante un número determinado de días. Pero, si alguno de vosotros está enfermo o de viaje, [ayunará igual] número de otros días; y [en tales casos] aquellos que se lo puedan permitir, que alimenten a un pobre como rescate. Y quien hace un bien mayor del que debe a sí mismo se lo hace; porque ayunar es bueno para vosotros --si supierais.",
+          "ref": "Corán 2:184"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y él estuvo allí con Jehová cuarenta días y cuarenta noches: no comió pan, ni bebió agua; y escribió en tablas las palabras de la alianza, las diez palabras.» (Éxodo 34:28)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por eso pues ahora, dice Jehová, convertíos á mí con todo vuestro corazón, con ayuno y lloro y llanto.» (Joel 2:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cuáles son las normas del ayuno en el Islam?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La intención y abstenerse de lo que rompe el ayuno desde el alba al ocaso, dejar lo prohibido de palabra y obra como la maledicencia, la calumnia y la mentira, multiplicar oración, recuerdo, Corán y limosna y no mostrar el ayuno por ostentación; el Corán dice que el ayuno cría la piedad, y la Biblia prohíbe ayunar por ostentación y manda hacerlo en secreto para Dios."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito el ayuno como se les prescribió a los que os precedieron, para que os mantengáis conscientes de Dios:",
+          "ref": "Corán 2:183"
+        },
+        {
+          "t": "q",
+          "x": "OS ESTÁ permitido uniros con vuestras mujeres la noche del [día del] ayuno: ellas son una vestimenta para vosotros y vosotros sois una vestimenta para ellas. Dios sabe que os habríais privado de este derecho y se ha vuelto a vosotros en Su misericordia y os ha suprimido esa dificultad. Así pues, yaced con ellas y aprovechad lo que Dios os ha prescrito, y comed y bebed hasta que distingáis la raya del alba contra la oscuridad de la noche, y entonces seguid ayunando hasta la caída de la noche; pero absteneos de yacer con ellas si estáis de retiro en casas de adoración.Estos son los límites fijados por Dios: no os acerquéis a ellos --[pues] así aclara Dios Sus mensajes a la humanidad, para que se mantengan conscientes de Él.",
+          "ref": "Corán 2:187"
+        },
+        {
+          "t": "q",
+          "x": "La peregrinación deberá realizarse en los meses señalados. Quien emprenda la peregrinación en esos [meses] deberá abstenerse, mientras dure la peregrinación, del lenguaje obsceno, de toda conducta reprobable y de disputar; y todo el bien que hagáis, Dios lo conoce.Y llevad provisiones --aunque, ciertamente, la mejor de las provisiones es la consciencia de Dios: ¡manteneos, pues, conscientes de Mí, Oh vosotros dotados de perspicacia!",
+          "ref": "Corán 2:197"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas tú, cuando ayunas, unge tu cabeza y lava tu rostro;» (Mateo 6:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Para no parecer á los hombres que ayunas, sino á tu Padre que está en secreto: y tu Padre que ve en secreto, te recompensará en público.» (Mateo 6:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cuál es la sabiduría del ayuno y su efecto en el alma y la sociedad?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Realiza la piedad, da salud, purifica el alma de los deseos, recuerda al rico la situación del pobre para compadecerlo y darle limosna, reduce el crimen, difunde la seguridad y enseña paciencia, disciplina y sinceridad; el Corán hace del ayuno causa de piedad y gratitud, y la Biblia dice que el ayuno acepto es sinceridad, justicia y misericordia."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito el ayuno como se les prescribió a los que os precedieron, para que os mantengáis conscientes de Dios:",
+          "ref": "Corán 2:183"
+        },
+        {
+          "t": "q",
+          "x": "[habréis de ayunar] durante un número determinado de días. Pero, si alguno de vosotros está enfermo o de viaje, [ayunará igual] número de otros días; y [en tales casos] aquellos que se lo puedan permitir, que alimenten a un pobre como rescate. Y quien hace un bien mayor del que debe a sí mismo se lo hace; porque ayunar es bueno para vosotros --si supierais.",
+          "ref": "Corán 2:184"
+        },
+        {
+          "t": "q",
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y lacerad vuestro corazón, y no vuestros vestidos; y convertíos á Jehová vuestro Dios; porque misericordioso es y clemente, tardo para la ira, y grande en misericordia, y que se arrepiente del castigo.» (Joel 2:13)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿No es que partas tu pan con el hambriento, y á los pobres errantes metas en casa; que cuando vieres al desnudo, lo cubras, y no te escondas de tu carne?» (Isaías 58:7)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الصوم الكبير عند الكاثوليك أربعون يومًا من الصوم والزهد قبل الفصح تقليدًا لصوم المسيح، وصوم رمضان فريضة شرعية شهرًا كاملًا من الفجر إلى الغروب. يشتركان في الصدق لله وترك الشهوات والرحمة بالفقراء، ويفترقان في المصدر والزمن والأحكام، وحكمة الصوم التقوى والرحمة والانضباط."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La Cuaresma católica son cuarenta días de ayuno y austeridad antes de la Pascua, imitando el ayuno de Cristo, y el ayuno de ramadán es deber legal un mes completo del alba al ocaso. Coinciden en la sinceridad con Dios, dejar los deseos y compadecer a los pobres, y difieren en origen, tiempo y normas; la sabiduría del ayuno es piedad, misericordia y disciplina."
+        }
+      ]
+    }
+  }
+}

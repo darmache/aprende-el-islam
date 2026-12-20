@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0024",
+  "windowId": "catholics",
+  "number": 24,
+  "status": "published",
+  "titles": {
+    "ar": "الصلاة المقدسة والمزابح",
+    "es": "La liturgia y la misa"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الليتورجيا عند الكاثوليك نظام العبادة الجماعية، وأشهرها القداس الإلهي الذي يرأسه الكاهن وتُقرأ فيه نصوص من الكتاب المقدس وتقام فيه المناولة. وقد تطورت الطقوس عبر القرون، واعتمدت اللاتينية طويلًا ثم أجاز المجمع الفاتيكاني الثاني لغات الشعوب. ويعرض الدرس ذلك ويقارنه بصلاة المسلم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La liturgia católica es el sistema de culto comunitario, y la más conocida es la misa, presidida por el sacerdote, con lecturas de la Biblia y la comunión. Los ritos se desarrollaron con los siglos, se usó el latín largo tiempo y el concilio Vaticano segundo permitió las lenguas de los pueblos. La lección lo expone y lo compara con la oración del musulmán."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما هي الليتورجيا في الكنيسة الكاثوليكية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هي مجموع الطقوس الجماعية التي تقام في الكنيسة من قداس وطواف وأعياد وصلوات، يرتبها الكتاب الكنسي للطقوس، وتُقام تحت رئاسة الكاهن أو الأسقف، وترتبط بالأسرار السبعة وبأوقات السنة الكنسية."
+        },
+        {
+          "t": "q",
+          "x": "أَمْ لَهُمْ شُرَكَٰٓؤُا۟ شَرَعُوا۟ لَهُم مِّنَ ٱلدِّينِ مَا لَمْ يَأْذَنۢ بِهِ ٱللَّهُ ۚ وَلَوْلَا كَلِمَةُ ٱلْفَصْلِ لَقُضِىَ بَيْنَهُمْ ۗ وَإِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌۭ",
+          "ref": "الشورى: 21"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَانُوا يُواظِبُونَ عَلَى تَعْلِيمِ ٱلرُّسُلِ، وَٱلشَّرِكَةِ، وَكَسْرِ ٱلْخُبْزِ، وَٱلصَّلَوَاتِ.» (أعمال الرسل 2:42)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما هو القداس الإلهي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هو أهم شعائر الكاثوليك، يُقام يوم الأحد وغيره، وفيه قراءات من الكتاب المقدس وعظة وتقديم الخبز والخمر وتقديسهما ثم المناولة، ويعتقدون في كل قداس تكرار ما فعله المسيح في العشاء الأخير."
+        },
+        {
+          "t": "q",
+          "x": "مَّا ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ إِلَّا رَسُولٌۭ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٌۭ ۖ كَانَا يَأْكُلَانِ ٱلطَّعَامَ ۗ ٱنظُرْ كَيْفَ نُبَيِّنُ لَهُمُ ٱلْءَايَٰتِ ثُمَّ ٱنظُرْ أَنَّىٰ يُؤْفَكُونَ",
+          "ref": "المائـدة: 75"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَخَذَ ٱلْكَأْسَ وَشَكَرَ وَأَعْطَاهُمْ قَائِلًا: «ٱشْرَبُوا مِنْهَا كُلُّكُمْ،» (متى 26:27)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: بأي لغة تقام الصلاة عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ظلت اللاتينية لغة الطقس في الكنيسة الغربية قرونًا طويلة، وأجاز المجمع الفاتيكاني الثاني سنة 1965م استعمال لغات الشعوب في القراءات والصلوات، فتعربت الطقوس في كثير من البلاد الإسلامية والأفريقية."
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ أَرْسَلْنَا مِن رَّسُولٍ إِلَّا بِلِسَانِ قَوْمِهِۦ لِيُبَيِّنَ لَهُمْ ۖ فَيُضِلُّ ٱللَّهُ مَن يَشَآءُ وَيَهْدِى مَن يَشَآءُ ۚ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+          "ref": "إبراهيم: 4"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَلَمَّا صَارَ هَذَا ٱلصَّوْتُ، ٱجْتَمَعَ ٱلْجُمْهُورُ وَتَحَيَّرُوا، لِأَنَّ كُلَّ وَاحِدٍ كَانَ يَسْمَعُهُمْ يَتَكَلَّمُونَ بِلُغَتِهِ.» (أعمال الرسل 2:6)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما موقف الإسلام من الطقوس الدينية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الإسلام لا يعرف الطقوس المغلقة ولا الكهنوت، بل صلاته صلة مباشرة بين العبد وربه، وتُقام جماعة في المسجد بصوت الإمام، ولها أركان وأقوال ثابتة بالنص، والأعياد عند المسلمين عبادة وفرح مباح."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ إِنَّ صَلَاتِى وَنُسُكِى وَمَحْيَاىَ وَمَمَاتِى لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "ref": "الأنعام: 162"
+        },
+        {
+          "t": "q",
+          "x": "وَٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ ۚ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلْخَٰشِعِينَ",
+          "ref": "البقرة: 45"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱللهُ رُوحٌ. وَٱلَّذِينَ يَسْجُدُونَ لَهُ فَبِالرُّوحِ وَٱلْحَقِّ يَنْبَغِي أَنْ يَسْجُدُوا».» (يوحنا 4:24)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما هي السنة الكنسية عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هي تنظيم السنة في مواسم دينية: زمن المجيء والميلاد والصوم الكبير والفصح والعنصرة، وفيه صيام وامتناع وأعياد إلزامية، وقد استقر هذا الترتيب عبر قرون، وخالفته بعض الطوائف البروتستانتية."
+        },
+        {
+          "t": "q",
+          "x": "حُرِّمَتْ عَلَيْكُمُ ٱلْمَيْتَةُ وَٱلدَّمُ وَلَحْمُ ٱلْخِنزِيرِ وَمَآ أُهِلَّ لِغَيْرِ ٱللَّهِ بِهِۦ وَٱلْمُنْخَنِقَةُ وَٱلْمَوْقُوذَةُ وَٱلْمُتَرَدِّيَةُ وَٱلنَّطِيحَةُ وَمَآ أَكَلَ ٱلسَّبُعُ إِلَّا مَا ذَكَّيْتُمْ وَمَا ذُبِحَ عَلَى ٱلنُّصُبِ وَأَن تَسْتَقْسِمُوا۟ بِٱلْأَزْلَٰمِ ۚ ذَٰلِكُمْ فِسْقٌ ۗ ٱلْيَوْمَ يَئِسَ ٱلَّذِينَ كَفَرُوا۟ مِن دِينِكُمْ فَلَا تَخْشَوْهُمْ وَٱخْشَوْنِ ۚ ٱلْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِى وَرَضِيتُ لَكُمُ ٱلْإِسْلَٰمَ دِينًۭا ۚ فَمَنِ ٱضْطُرَّ فِى مَخْمَصَةٍ غَيْرَ مُتَجَانِفٍۢ لِّإِثْمٍۢ ۙ فَإِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌۭ",
+          "ref": "المائـدة: 3"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ وَقَالَ لَهُمْ: «وَأَنْتُمْ أَيْضًا، لِمَاذَا تَتَعَدَّوْنَ وَصِيَّةَ ٱللهِ بِسَبَبِ تَقْلِيدِكُمْ؟» (متى 15:3)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف يقارن المسلم بين صلاته وقداس الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: صلاة المسلم طاعة خالصة لله، في المسجد جماعة أو منفردًا، من غير كاهن ولا صورة ولا حلول، قائمًا وقاعدًا وعلى جنبه، خاشعًا ومتواضعًا، والقداس عندهم طقس يقدم فيه المسيح قربانًا، وهذا هو الفرق الكبير بينهما."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ إِنَّ صَلَاتِى وَنُسُكِى وَمَحْيَاىَ وَمَمَاتِى لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "ref": "الأنعام: 162"
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ هُمْ فِى صَلَاتِهِمْ خَٰشِعُونَ",
+          "ref": "المؤمنون: 2"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱللهُ رُوحٌ. وَٱلَّذِينَ يَسْجُدُونَ لَهُ فَبِالرُّوحِ وَٱلْحَقِّ يَنْبَغِي أَنْ يَسْجُدُوا».» (يوحنا 4:24)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué es la liturgia en la Iglesia católica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es el conjunto de ritos comunitarios que se celebran en la Iglesia: misa, procesiones, fiestas y oraciones; los ordena el libro litúrgico y se celebran bajo la presidencia del sacerdote u obispo, ligados a los siete sacramentos y a los tiempos del año eclesiástico."
+        },
+        {
+          "t": "q",
+          "x": "¿Es que [esos que desean sólo esta vida] creen en fuerzas que supuestamente tienen parte en la divinidad de Dios, las cuales les imponen como ley moral algo que Dios no ha sancionado?Pero de no ser por el decreto [divino] del juicio final, todo habría sido en verdad decidido entre ellos [en esta vida]: realmente, un castigo doloroso aguarda a los malhechores [en la Otra Vida].",
+          "ref": "Corán 42:21"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y perseveraban en la doctrina de los apóstoles, y en la comunión, y en el partimiento del pan, y en las oraciones.» (Hechos 2:42)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Qué es la misa?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es el rito principal de los católicos: se celebra el domingo y otros días, con lecturas de la Biblia, homilía, presentación y consagración del pan y el vino y luego la comunión; creen que en cada misa se repite lo que Cristo hizo en la última cena."
+        },
+        {
+          "t": "q",
+          "x": "El Ungido, hijo de María, fue sólo un enviado; todos los [otros] enviados anteriores a él habían fallecido; su madre nunca se desvió de la verdad; y ambos tomaban alimentos [como los demás mortales]. ¡Ved cuan claros les hacemos estos mensajes: y ved luego la deformación de sus mentes!",
+          "ref": "Corán 5:75"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y tomando el vaso, y hechas gracias, les dió, diciendo: Bebed de él todos;» (Mateo 26:27)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿En qué lengua se reza entre los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El latín fue la lengua del rito en la Iglesia occidental durante siglos, y el concilio Vaticano segundo el año 1965 permitió usar las lenguas de los pueblos en lecturas y oraciones; así los ritos se arabizaron en muchos países islámicos y africanos."
+        },
+        {
+          "t": "q",
+          "x": "Y NUNCA hemos mandado a un enviado sino [con un mensaje] en la lengua de su propio pueblo, para que pudiera exponerles [la verdad] con claridad; pero Dios deja que se extravíe a quien quiere [extraviarse], y guía a quien quiere [ser guiado] --pues sólo Él es todopoderoso, realmente sabio.",
+          "ref": "Corán 14:4"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y hecho este estruendo, juntóse la multitud; y estaban confusos, porque cada uno les oía hablar su propia lengua.» (Hechos 2:6)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cuál es la postura del Islam ante los ritos religiosos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Islam no conoce ritos cerrados ni sacerdocio: su oración es vínculo directo entre el siervo y su Señor, se celebra en comunidad en la mezquita con la voz del imán, tiene pilares y palabras fijados por el texto, y sus fiestas son adoración y alegría lícita."
+        },
+        {
+          "t": "q",
+          "x": "Di: “Ciertamente, mi oración, [todos] mis actos de adoración, mi vida y mi muerte son [sólo] para Dios, el Sustentador de todos los mundos,",
+          "ref": "Corán 6:162"
+        },
+        {
+          "t": "q",
+          "x": "Buscad ayuda en la firme paciencia y en la oración: esto es ciertamente difícil, excepto para los humildes de espíritu,",
+          "ref": "Corán 2:45"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Dios es Espíritu; y los que le adoran, en espíritu y en verdad es necesario que adoren.» (Juan 4:24)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Qué es el año eclesiástico católico?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es la organización del año en tiempos religiosos: Adviento, Navidad, Cuaresma, Pascua y Pentecostés, con ayunos, abstinencias y fiestas obligatorias; este orden se estableció con los siglos y algunas confesiones protestantes lo rechazaron."
+        },
+        {
+          "t": "q",
+          "x": "OS ESTÁ prohibido todo animal hallado muerto, la sangre, la carne de cerdo y aquello sobre lo que se ha invocado un nombre distinto del de Dios, y el animal muerto por asfixia, o apaleado, o de una caída, o de una cornada o devorado por una fiera, salvo si estando aún vivo lo sacrificáis [vosotros]; y [os está prohibido] todo aquello que haya sido sacrificado en altares idólatras.Y [os está prohibido] que intentéis saber por medio de la adivinación lo que el futuro os depara: esto es una abominación.Hoy quienes se empeñan en negar la verdad han perdido toda esperanza de [que abandonéis] vuestra religión: ¡no les temáis, pues, a ellos, sino temedme a Mí!Hoy he perfeccionado para vosotros vuestra ley religiosa y os he otorgado la medida completa de Mis bendiciones, y he dispuesto que el autosometimiento a Mí sea vuestra religión.Pero quien se vea empujado [a usar lo prohibido] por necesidad extrema y no con ánimo de transgredir --ciertamente, Dios es indulgente, dispensador de gracia.",
+          "ref": "Corán 5:3"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y él respondiendo, les dijo: ¿Por qué también vosotros traspasáis el mandamiento de Dios por vuestra tradición?» (Mateo 15:3)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo compara el musulmán su oración con la misa católica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La oración del musulmán es obediencia pura a Dios, en la mezquita en comunidad o solo, sin sacerdote ni imagen ni encarnación, de pie, sentado o acostado, con humildad y recogimiento; la misa es para ellos un rito en que Cristo se ofrece en sacrificio: esa es la gran diferencia."
+        },
+        {
+          "t": "q",
+          "x": "Di: “Ciertamente, mi oración, [todos] mis actos de adoración, mi vida y mi muerte son [sólo] para Dios, el Sustentador de todos los mundos,",
+          "ref": "Corán 6:162"
+        },
+        {
+          "t": "q",
+          "x": "los que hacen su oración con humildad,",
+          "ref": "Corán 23:2"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Dios es Espíritu; y los que le adoran, en espíritu y en verdad es necesario que adoren.» (Juan 4:24)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الليتورجيا الكاثوليكية نظام طقوس جماعية يتصدرها القداس الإلهي، وقد تطورت عبر التاريخ وأجاز مجمع الفاتيكاني الثاني لغات الشعوب. وصلاة المسلم صلة مباشرة بينه وبين الله بلا كاهن ولا طقوس مبتدعة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La liturgia católica es un sistema de ritos comunitarios presidido por la misa, desarrollado en la historia, y el concilio Vaticano segundo permitió las lenguas de los pueblos. La oración del musulmán es vínculo directo entre él y Dios, sin sacerdote ni ritos inventados."
+        }
+      ]
+    }
+  }
+}

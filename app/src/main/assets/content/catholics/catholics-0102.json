@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0102",
+  "windowId": "catholics",
+  "number": 102,
+  "status": "published",
+  "titles": {
+    "ar": "الإصلاح البروتستانتي والكاثوليكية",
+    "es": "La Reforma protestante y el catolicismo"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يعرض الدرس نشأة الإصلاح البروتستانتي في القرن السادس عشر وأسبابه ومبادئه، وكيف ردت الكنيسة الكاثوليكية عليه في مجمع ترنت، ونقاط الاتفاق والاختلاف بينهما، وموقف الإسلام من النزاع والابتداع."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección presenta el nacimiento de la Reforma protestante en el siglo dieciséis, sus causas y principios, cómo respondió la Iglesia católica en el concilio de Trento, los puntos de acuerdo y diferencia entre ambas, y la postura del Islam ante la disputa y la innovación."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما الإصلاح البروتستانتي وما أسبابه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هي حركة إصلاح دينية انطلقت في أوروبا سنة 1517م على يد مارتن لوثر وغيره، احتجاجًا على بيع صكوك الغفران وفساد رجال الدين، وانتشرت بفضل المطبعة، فانقسمت أوروبا الدينية بين كاثوليك وبروتستانت، والإسلام يدعو إلى إصلاح الدين بالرجوع إلى الوحي لا بالابتداع."
+        },
+        {
+          "t": "q",
+          "x": "فَخَلَفَ مِنۢ بَعْدِهِمْ خَلْفٌۭ وَرِثُوا۟ ٱلْكِتَٰبَ يَأْخُذُونَ عَرَضَ هَٰذَا ٱلْأَدْنَىٰ وَيَقُولُونَ سَيُغْفَرُ لَنَا وَإِن يَأْتِهِمْ عَرَضٌۭ مِّثْلُهُۥ يَأْخُذُوهُ ۚ أَلَمْ يُؤْخَذْ عَلَيْهِم مِّيثَٰقُ ٱلْكِتَٰبِ أَن لَّا يَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ وَدَرَسُوا۟ مَا فِيهِ ۗ وَٱلدَّارُ ٱلْءَاخِرَةُ خَيْرٌۭ لِّلَّذِينَ يَتَّقُونَ ۗ أَفَلَا تَعْقِلُونَ",
+          "ref": "الأعراف: 169"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّآ أَنزَلْنَا ٱلتَّوْرَىٰةَ فِيهَا هُدًۭى وَنُورٌۭ ۚ يَحْكُمُ بِهَا ٱلنَّبِيُّونَ ٱلَّذِينَ أَسْلَمُوا۟ لِلَّذِينَ هَادُوا۟ وَٱلرَّبَّٰنِيُّونَ وَٱلْأَحْبَارُ بِمَا ٱسْتُحْفِظُوا۟ مِن كِتَٰبِ ٱللَّهِ وَكَانُوا۟ عَلَيْهِ شُهَدَآءَ ۚ فَلَا تَخْشَوُا۟ ٱلنَّاسَ وَٱخْشَوْنِ وَلَا تَشْتَرُوا۟ بِـَٔايَٰتِى ثَمَنًۭا قَلِيلًۭا ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَٰٓئِكَ هُمُ ٱلْكَٰفِرُونَ",
+          "ref": "المائـدة: 44"
+        },
+        {
+          "t": "q",
+          "x": "أَمْ لَهُمْ شُرَكَٰٓؤُا۟ شَرَعُوا۟ لَهُم مِّنَ ٱلدِّينِ مَا لَمْ يَأْذَنۢ بِهِ ٱللَّهُ ۚ وَلَوْلَا كَلِمَةُ ٱلْفَصْلِ لَقُضِىَ بَيْنَهُمْ ۗ وَإِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌۭ",
+          "ref": "الشورى: 21"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّكُمْ تَرَكْتُمْ وَصِيَّةَ ٱللهِ وَتَتَمَسَّكُونَ بِتَقْلِيدِ ٱلنَّاسِ: غَسْلَ ٱلْأَبَارِيقِ وَٱلْكُؤُوسِ، وَأُمُورًا أُخَرَ كَثِيرَةً مِثْلَ هَذِهِ تَفْعَلُونَ».» (مرقس 7:8)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما مبادئ البروتستانت الأساسية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: من مبادئهم الاعتماد على الكتاب المقدس وحده، والتبرير بالإيمان وحده دون الأعمال، والنعمة الإلهية المجانية، وكهنوت جميع المؤمنين، ورفض سلطة البابا والتقاليد، والاكتفاء بسرين، والإسلام يدعو إلى اتباع الوحي والعمل الصالح معًا."
+        },
+        {
+          "t": "q",
+          "x": "أَمْ لَهُمْ شُرَكَٰٓؤُا۟ شَرَعُوا۟ لَهُم مِّنَ ٱلدِّينِ مَا لَمْ يَأْذَنۢ بِهِ ٱللَّهُ ۚ وَلَوْلَا كَلِمَةُ ٱلْفَصْلِ لَقُضِىَ بَيْنَهُمْ ۗ وَإِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌۭ",
+          "ref": "الشورى: 21"
+        },
+        {
+          "t": "q",
+          "x": "ثُمَّ قَفَّيْنَا عَلَىٰٓ ءَاثَٰرِهِم بِرُسُلِنَا وَقَفَّيْنَا بِعِيسَى ٱبْنِ مَرْيَمَ وَءَاتَيْنَٰهُ ٱلْإِنجِيلَ وَجَعَلْنَا فِى قُلُوبِ ٱلَّذِينَ ٱتَّبَعُوهُ رَأْفَةًۭ وَرَحْمَةًۭ وَرَهْبَانِيَّةً ٱبْتَدَعُوهَا مَا كَتَبْنَٰهَا عَلَيْهِمْ إِلَّا ٱبْتِغَآءَ رِضْوَٰنِ ٱللَّهِ فَمَا رَعَوْهَا حَقَّ رِعَايَتِهَا ۖ فَـَٔاتَيْنَا ٱلَّذِينَ ءَامَنُوا۟ مِنْهُمْ أَجْرَهُمْ ۖ وَكَثِيرٌۭ مِّنْهُمْ فَٰسِقُونَ",
+          "ref": "الحديد: 27"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّآ أَنزَلْنَا ٱلتَّوْرَىٰةَ فِيهَا هُدًۭى وَنُورٌۭ ۚ يَحْكُمُ بِهَا ٱلنَّبِيُّونَ ٱلَّذِينَ أَسْلَمُوا۟ لِلَّذِينَ هَادُوا۟ وَٱلرَّبَّٰنِيُّونَ وَٱلْأَحْبَارُ بِمَا ٱسْتُحْفِظُوا۟ مِن كِتَٰبِ ٱللَّهِ وَكَانُوا۟ عَلَيْهِ شُهَدَآءَ ۚ فَلَا تَخْشَوُا۟ ٱلنَّاسَ وَٱخْشَوْنِ وَلَا تَشْتَرُوا۟ بِـَٔايَٰتِى ثَمَنًۭا قَلِيلًۭا ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَٰٓئِكَ هُمُ ٱلْكَٰفِرُونَ",
+          "ref": "المائـدة: 44"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَزِيدُوا عَلَى ٱلْكَلَامِ ٱلَّذِي أَنَا أُوصِيكُمْ بِهِ وَلَا تُنَقِّصُوا مِنْهُ، لِكَيْ تَحْفَظُوا وَصَايَا ٱلرَّبِّ إِلَهِكُمُ ٱلَّتِي أَنَا أُوصِيكُمْ بِهَا.» (تثنية 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَبَاطِلًا يَعْبُدُونَنِي وَهُمْ يُعَلِّمُونَ تَعَالِيمَ هِيَ وَصَايَا ٱلنَّاسِ».» (متى 15:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: كيف ردت الكنيسة الكاثوليكية على الإصلاح البروتستانتي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ردت بمجمع ترنت في القرن السادس عشر الذي أكد سلطة البابا والتقليد والأسرار السبعة والاستحقاق بالأعمال، ثم بالإصلاح الداخلي وتأسيس مدارس، ونتج عن ذلك حروب دينية طويلة، والقرآن يذم الابتداء في الدين ويدعو إلى الرجوع إلى كتاب الله."
+        },
+        {
+          "t": "q",
+          "x": "أَمْ لَهُمْ شُرَكَٰٓؤُا۟ شَرَعُوا۟ لَهُم مِّنَ ٱلدِّينِ مَا لَمْ يَأْذَنۢ بِهِ ٱللَّهُ ۚ وَلَوْلَا كَلِمَةُ ٱلْفَصْلِ لَقُضِىَ بَيْنَهُمْ ۗ وَإِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌۭ",
+          "ref": "الشورى: 21"
+        },
+        {
+          "t": "q",
+          "x": "ثُمَّ قَفَّيْنَا عَلَىٰٓ ءَاثَٰرِهِم بِرُسُلِنَا وَقَفَّيْنَا بِعِيسَى ٱبْنِ مَرْيَمَ وَءَاتَيْنَٰهُ ٱلْإِنجِيلَ وَجَعَلْنَا فِى قُلُوبِ ٱلَّذِينَ ٱتَّبَعُوهُ رَأْفَةًۭ وَرَحْمَةًۭ وَرَهْبَانِيَّةً ٱبْتَدَعُوهَا مَا كَتَبْنَٰهَا عَلَيْهِمْ إِلَّا ٱبْتِغَآءَ رِضْوَٰنِ ٱللَّهِ فَمَا رَعَوْهَا حَقَّ رِعَايَتِهَا ۖ فَـَٔاتَيْنَا ٱلَّذِينَ ءَامَنُوا۟ مِنْهُمْ أَجْرَهُمْ ۖ وَكَثِيرٌۭ مِّنْهُمْ فَٰسِقُونَ",
+          "ref": "الحديد: 27"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّآ أَنزَلْنَا ٱلتَّوْرَىٰةَ فِيهَا هُدًۭى وَنُورٌۭ ۚ يَحْكُمُ بِهَا ٱلنَّبِيُّونَ ٱلَّذِينَ أَسْلَمُوا۟ لِلَّذِينَ هَادُوا۟ وَٱلرَّبَّٰنِيُّونَ وَٱلْأَحْبَارُ بِمَا ٱسْتُحْفِظُوا۟ مِن كِتَٰبِ ٱللَّهِ وَكَانُوا۟ عَلَيْهِ شُهَدَآءَ ۚ فَلَا تَخْشَوُا۟ ٱلنَّاسَ وَٱخْشَوْنِ وَلَا تَشْتَرُوا۟ بِـَٔايَٰتِى ثَمَنًۭا قَلِيلًۭا ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَٰٓئِكَ هُمُ ٱلْكَٰفِرُونَ",
+          "ref": "المائـدة: 44"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ وَقَالَ لَهُمْ: «وَأَنْتُمْ أَيْضًا، لِمَاذَا تَتَعَدَّوْنَ وَصِيَّةَ ٱللهِ بِسَبَبِ تَقْلِيدِكُمْ؟» (متى 15:3)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَزِيدُوا عَلَى ٱلْكَلَامِ ٱلَّذِي أَنَا أُوصِيكُمْ بِهِ وَلَا تُنَقِّصُوا مِنْهُ، لِكَيْ تَحْفَظُوا وَصَايَا ٱلرَّبِّ إِلَهِكُمُ ٱلَّتِي أَنَا أُوصِيكُمْ بِهَا.» (تثنية 4:2)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما نقاط الاتفاق والاختلاف بين الكاثوليك والبروتستانت؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يتفقون في الإيمان بالمسيح والصلب والقيامة والثالوث والكتاب المقدس والخلاص بالإيمان، ويختلفون في سلطة البابا والتقليد والأسرار وشفاعة القديسين والتبرير، والإسلام يبين أن اختلافهم ليس من الله وأن الحكم يوم القيامة لله."
+        },
+        {
+          "t": "q",
+          "x": "وَمِنَ ٱلَّذِينَ قَالُوٓا۟ إِنَّا نَصَٰرَىٰٓ أَخَذْنَا مِيثَٰقَهُمْ فَنَسُوا۟ حَظًّۭا مِّمَّا ذُكِّرُوا۟ بِهِۦ فَأَغْرَيْنَا بَيْنَهُمُ ٱلْعَدَاوَةَ وَٱلْبَغْضَآءَ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ ۚ وَسَوْفَ يُنَبِّئُهُمُ ٱللَّهُ بِمَا كَانُوا۟ يَصْنَعُونَ",
+          "ref": "المائـدة: 14"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلَّذِينَ فَرَّقُوا۟ دِينَهُمْ وَكَانُوا۟ شِيَعًۭا لَّسْتَ مِنْهُمْ فِى شَىْءٍ ۚ إِنَّمَآ أَمْرُهُمْ إِلَى ٱللَّهِ ثُمَّ يُنَبِّئُهُم بِمَا كَانُوا۟ يَفْعَلُونَ",
+          "ref": "الأنعام: 159"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَٱلَّذِينَ هَادُوا۟ وَٱلصَّٰبِـِٔينَ وَٱلنَّصَٰرَىٰ وَٱلْمَجُوسَ وَٱلَّذِينَ أَشْرَكُوٓا۟ إِنَّ ٱللَّهَ يَفْصِلُ بَيْنَهُمْ يَوْمَ ٱلْقِيَٰمَةِ ۚ إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍۢ شَهِيدٌ",
+          "ref": "الحج: 17"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكِنَّنِي أَطْلُبُ إِلَيْكُمْ أَيُّهَا ٱلْإِخْوَةُ، بِٱسْمِ رَبِّنَا يَسُوعَ ٱلْمَسِيحِ، أَنْ تَقُولُوا جَمِيعُكُمْ قَوْلًا وَاحِدًا، وَلَا يَكُونَ بَيْنَكُمُ ٱنْشِقَاقَاتٌ، بَلْ كُونُوا كَامِلِينَ فِي فِكْرٍ وَاحِدٍ وَرَأْيٍ وَاحِدٍ،» (1 كورنثوس 1:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِيَكُونَ ٱلْجَمِيعُ وَاحِدًا، كَمَا أَنَّكَ أَنْتَ أَيُّهَا ٱلْآبُ فِيَّ وَأَنَا فِيكَ، لِيَكُونُوا هُمْ أَيْضًا وَاحِدًا فِينَا، لِيُؤْمِنَ ٱلْعَالَمُ أَنَّكَ أَرْسَلْتَنِي.» (يوحنا 17:21)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما موقف الإسلام من النزاع بين الكنيستين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يرى الإسلام أن النزاع في العقيدة ناتج عن تحكيم الأهواء والسلطة في الدين، وأنه لا يجوز إكراه أحد على دين، وأن الناس مختلفون فمنهم المؤمن ومنهم الكافر، والله يحكم بينهم يوم القيامة، والقرآن يدعو إلى التعايش بالعدل والإحسان لا إلى الحروب."
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "q",
+          "x": "وَلَوْ شَآءَ رَبُّكَ لَءَامَنَ مَن فِى ٱلْأَرْضِ كُلُّهُمْ جَمِيعًا ۚ أَفَأَنتَ تُكْرِهُ ٱلنَّاسَ حَتَّىٰ يَكُونُوا۟ مُؤْمِنِينَ",
+          "ref": "يونس: 99"
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ما الدرس الذي يقدمه الإصلاح البروتستانتي للمسلم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أن ترك الكتاب والاقتصار على أقوال الرجال يورث التبديل والاختلاف، وأن الإصلاح الحق بالرجوع إلى النص والتمسك بالوحدة وعدم التفرق، وأن الاختلاف لا يحل بالسيف، والقرآن يأمر بالاعتصام بحبل الله جميعًا ولا تفرقوا، والكتاب يدعو إلى الوحدة."
+        },
+        {
+          "t": "q",
+          "x": "وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًۭا وَلَا تَفَرَّقُوا۟ ۚ وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءًۭ فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِۦٓ إِخْوَٰنًۭا وَكُنتُمْ عَلَىٰ شَفَا حُفْرَةٍۢ مِّنَ ٱلنَّارِ فَأَنقَذَكُم مِّنْهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَهْتَدُونَ",
+          "ref": "ال عمران: 103"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلَّذِينَ فَرَّقُوا۟ دِينَهُمْ وَكَانُوا۟ شِيَعًۭا لَّسْتَ مِنْهُمْ فِى شَىْءٍ ۚ إِنَّمَآ أَمْرُهُمْ إِلَى ٱللَّهِ ثُمَّ يُنَبِّئُهُم بِمَا كَانُوا۟ يَفْعَلُونَ",
+          "ref": "الأنعام: 159"
+        },
+        {
+          "t": "q",
+          "x": "مِنَ ٱلَّذِينَ فَرَّقُوا۟ دِينَهُمْ وَكَانُوا۟ شِيَعًۭا ۖ كُلُّ حِزْبٍۭ بِمَا لَدَيْهِمْ فَرِحُونَ",
+          "ref": "الروم: 32"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكِنَّنِي أَطْلُبُ إِلَيْكُمْ أَيُّهَا ٱلْإِخْوَةُ، بِٱسْمِ رَبِّنَا يَسُوعَ ٱلْمَسِيحِ، أَنْ تَقُولُوا جَمِيعُكُمْ قَوْلًا وَاحِدًا، وَلَا يَكُونَ بَيْنَكُمُ ٱنْشِقَاقَاتٌ، بَلْ كُونُوا كَامِلِينَ فِي فِكْرٍ وَاحِدٍ وَرَأْيٍ وَاحِدٍ،» (1 كورنثوس 1:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِيَكُونَ ٱلْجَمِيعُ وَاحِدًا، كَمَا أَنَّكَ أَنْتَ أَيُّهَا ٱلْآبُ فِيَّ وَأَنَا فِيكَ، لِيَكُونُوا هُمْ أَيْضًا وَاحِدًا فِينَا، لِيُؤْمِنَ ٱلْعَالَمُ أَنَّكَ أَرْسَلْتَنِي.» (يوحنا 17:21)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué fue la Reforma protestante y cuáles fueron sus causas?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Fue un movimiento de reforma religiosa iniciado en Europa en 1517 por Martín Lutero y otros, en protesta por la venta de indulgencias y la corrupción del clero, difundido gracias a la imprenta, que dividió la Europa religiosa entre católicos y protestantes; el Islam llama a reformar la religión volviendo a la revelación y no innovando."
+        },
+        {
+          "t": "q",
+          "x": "Y han sido sucedidos por [nuevas] generaciones que --[a pesar de] haber heredado la escritura divina-- se agarran sólo a los bienes pasajeros que este mundo les brinda y dicen: “Seremos perdonados,” mientras que están prestos, si otro de tales bienes se les brinda, a agarrarlo [y pecar de nuevo]. ¿No se les tomó acaso el compromiso solemne, por medio de la escritura divina, de que no atribuirían a Dios nada excepto la verdad, y [no han] leído una y otra vez todo lo que contiene?Y la Otra Vida es la mejor [de las dos] para todos los que son conscientes de Dios --¿es que no vais a usar vuestra razón?",
+          "ref": "Corán 7:169"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, hicimos descender la Tora, en la que había guía y luz. En base a ella los profetas, que se habían sometido a Dios, administraron justicia a los seguidores del judaísmo; como hicieron los [primeros] hombres de Dios y los rabinos, ya que parte de la escritura de Dios había sido confiada a su custodia; y [todos] ellos dieron testimonio de su verdad.Así pues, [Oh hijos de Israel,] no temáis a los hombres, sino temedme a Mí; y no malvendáis Mis mensajes por un provecho insignificante: pues quienes no juzgan de acuerdo con lo que Dios ha hecho descender, esos, precisamente, son los que niegan la verdad.",
+          "ref": "Corán 5:44"
+        },
+        {
+          "t": "q",
+          "x": "¿Es que [esos que desean sólo esta vida] creen en fuerzas que supuestamente tienen parte en la divinidad de Dios, las cuales les imponen como ley moral algo que Dios no ha sancionado?Pero de no ser por el decreto [divino] del juicio final, todo habría sido en verdad decidido entre ellos [en esta vida]: realmente, un castigo doloroso aguarda a los malhechores [en la Otra Vida].",
+          "ref": "Corán 42:21"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque dejando el mandamiento de Dios, tenéis la tradición de los hombres; las lavaduras de los jarros y de los vasos de beber: y hacéis otras muchas cosas semejantes.» (Marcos 7:8)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cuáles son los principios básicos del protestantismo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Entre sus principios: apoyarse solo en la Biblia, la justificación por la fe sola sin las obras, la gracia gratuita, el sacerdocio de todos los creyentes, el rechazo de la autoridad del Papa y la tradición y limitarse a dos sacramentos; el Islam llama a seguir la revelación y la obra buena juntas."
+        },
+        {
+          "t": "q",
+          "x": "¿Es que [esos que desean sólo esta vida] creen en fuerzas que supuestamente tienen parte en la divinidad de Dios, las cuales les imponen como ley moral algo que Dios no ha sancionado?Pero de no ser por el decreto [divino] del juicio final, todo habría sido en verdad decidido entre ellos [en esta vida]: realmente, un castigo doloroso aguarda a los malhechores [en la Otra Vida].",
+          "ref": "Corán 42:21"
+        },
+        {
+          "t": "q",
+          "x": "Y luego hicimos que [otros] enviados Nuestros siguieran sus pasos; y [pasado un tiempo] hicimos que les siguiera Jesús, hijo de María, a quien dimos el Evangelio; y pusimos en los corazones de los que [realmente] le seguían compasión y misericordia. En cuanto al monacato --no se lo ordenamos Nosotros: lo inventaron ellos buscando la complacencia de Dios. Pero no [siempre] lo observaron como debían: recompensamos, entonces, a aquellos que [realmente] habían llegado a creer, pero muchos se volvieron perversos.",
+          "ref": "Corán 57:27"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, hicimos descender la Tora, en la que había guía y luz. En base a ella los profetas, que se habían sometido a Dios, administraron justicia a los seguidores del judaísmo; como hicieron los [primeros] hombres de Dios y los rabinos, ya que parte de la escritura de Dios había sido confiada a su custodia; y [todos] ellos dieron testimonio de su verdad.Así pues, [Oh hijos de Israel,] no temáis a los hombres, sino temedme a Mí; y no malvendáis Mis mensajes por un provecho insignificante: pues quienes no juzgan de acuerdo con lo que Dios ha hecho descender, esos, precisamente, son los que niegan la verdad.",
+          "ref": "Corán 5:44"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No añadiréis á la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordeno.» (Deuteronomio 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas en vano me honran, enseñando doctrinas y mandamientos de hombres.» (Mateo 15:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cómo respondió la Iglesia católica a la Reforma protestante?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondió con el concilio de Trento en el siglo dieciséis, que afirmó la autoridad del Papa, la tradición, los siete sacramentos y el mérito por las obras, luego con reforma interna y escuelas, y de ello siguieron largas guerras religiosas; el Corán censura inventar en la religión y llama a volver al libro de Dios."
+        },
+        {
+          "t": "q",
+          "x": "¿Es que [esos que desean sólo esta vida] creen en fuerzas que supuestamente tienen parte en la divinidad de Dios, las cuales les imponen como ley moral algo que Dios no ha sancionado?Pero de no ser por el decreto [divino] del juicio final, todo habría sido en verdad decidido entre ellos [en esta vida]: realmente, un castigo doloroso aguarda a los malhechores [en la Otra Vida].",
+          "ref": "Corán 42:21"
+        },
+        {
+          "t": "q",
+          "x": "Y luego hicimos que [otros] enviados Nuestros siguieran sus pasos; y [pasado un tiempo] hicimos que les siguiera Jesús, hijo de María, a quien dimos el Evangelio; y pusimos en los corazones de los que [realmente] le seguían compasión y misericordia. En cuanto al monacato --no se lo ordenamos Nosotros: lo inventaron ellos buscando la complacencia de Dios. Pero no [siempre] lo observaron como debían: recompensamos, entonces, a aquellos que [realmente] habían llegado a creer, pero muchos se volvieron perversos.",
+          "ref": "Corán 57:27"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, hicimos descender la Tora, en la que había guía y luz. En base a ella los profetas, que se habían sometido a Dios, administraron justicia a los seguidores del judaísmo; como hicieron los [primeros] hombres de Dios y los rabinos, ya que parte de la escritura de Dios había sido confiada a su custodia; y [todos] ellos dieron testimonio de su verdad.Así pues, [Oh hijos de Israel,] no temáis a los hombres, sino temedme a Mí; y no malvendáis Mis mensajes por un provecho insignificante: pues quienes no juzgan de acuerdo con lo que Dios ha hecho descender, esos, precisamente, son los que niegan la verdad.",
+          "ref": "Corán 5:44"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y él respondiendo, les dijo: ¿Por qué también vosotros traspasáis el mandamiento de Dios por vuestra tradición?» (Mateo 15:3)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No añadiréis á la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordeno.» (Deuteronomio 4:2)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Qué puntos de acuerdo y diferencia hay entre católicos y protestantes?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Coinciden en creer en Cristo, la crucifixión, la resurrección, la Trinidad, la Biblia y la salvación por la fe, y difieren en la autoridad del Papa, la tradición, los sacramentos, la intercesión de los santos y la justificación; el Islam muestra que su diferencia no es de Dios y que el juicio es de Dios."
+        },
+        {
+          "t": "q",
+          "x": "Y [asimismo,] aceptamos un solemne compromiso de quienes dicen: “Ciertamente, somos cristianos”: y ellos, también, han olvidado mucho de lo que se les dijo que tuvieran presente --y, por eso, hicimos que surgieran entre ellos la enemistad y el odio, [que perdurarán] hasta el Día de la Resurrección: y en su momento Dios les expondrá sus manejos.",
+          "ref": "Corán 5:14"
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, con aquellos que han roto la unidad de su religión convirtiéndose en sectas, tú nada tienes que ver. En verdad, su caso se remite a Dios: y, en su momento, Él les hará entender lo que hacían.",
+          "ref": "Corán 6:159"
+        },
+        {
+          "t": "q",
+          "x": "Ciertamente, los que han llegado a creer [en esta escritura divina], los que siguen el judaísmo, los sabeos, los cristianos y los zoroastrianos, [por un lado,] y los que están empeñados en atribuir divinidad a algo distinto de Dios, [por el otro,] --ciertamente, Dios decidirá entre ellos el Día de la Resurrección: pues, en verdad, Dios es testigo de todas las cosas.",
+          "ref": "Corán 22:17"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Os ruego pues, hermanos, por el nombre de nuestro Señor Jesucristo, que habléis todos una misma cosa, y que no haya entre vosotros disensiones, antes seáis perfectamente unidos en una misma mente y en un mismo parecer.» (1 Corintios 1:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Para que todos sean una cosa; como tú, oh Padre, en mí, y yo en ti, que también ellos sean en nosotros una cosa: para que el mundo crea que tú me enviaste.» (Juan 17:21)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cuál es la postura del Islam ante la disputa entre las dos iglesias?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Islam ve la disputa doctrinal resultado de someter la religión a las pasiones y al poder, dice que nadie puede ser forzado en religión y que la gente difiere: unos creyentes y otros no, y Dios juzgará entre ellos el día de la resurrección; el Corán llama a convivir con justicia y benevolencia, no a las guerras."
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "q",
+          "x": "Y [así es:] si tu Sustentador hubiera querido, ciertamente todos los habitantes de la tierra, absolutamente todos, habrían creído: ¿piensas, acaso, que podrías tú obligar a la gente a creer,",
+          "ref": "Corán 10:99"
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Qué lección ofrece la Reforma protestante al musulmán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Que abandonar el Libro y quedarse con dichos de hombres hereda cambio y discordia, que la reforma verdadera es volver al texto, mantener la unidad y no dividirse, y que la diferencia no se resuelve con la espada; el Corán manda asirse todos al pacto de Dios y no dividirse, y la Biblia llama a la unidad."
+        },
+        {
+          "t": "q",
+          "x": "Y aferráos, todos juntos, al pacto con Dios y no os separéis. Y recordad las bendiciones que Dios os ha concedido: y cómo, cuando erais enemigos, unió vuestros corazones, de forma que por Su bendición habéis llegado a ser hermanos; y [cómo, cuando] estabais al borde de un abismo de fuego, os libró de él.Así os explica Dios Sus mensajes, para que podáis hallar la guía,",
+          "ref": "Corán 3:103"
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, con aquellos que han roto la unidad de su religión convirtiéndose en sectas, tú nada tienes que ver. En verdad, su caso se remite a Dios: y, en su momento, Él les hará entender lo que hacían.",
+          "ref": "Corán 6:159"
+        },
+        {
+          "t": "q",
+          "x": "[ni] de los que han roto la unidad de su religión y se han escindido en sectas, deleitándose cada grupo sólo con las [doctrinas] que le son propias.",
+          "ref": "Corán 30:32"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Os ruego pues, hermanos, por el nombre de nuestro Señor Jesucristo, que habléis todos una misma cosa, y que no haya entre vosotros disensiones, antes seáis perfectamente unidos en una misma mente y en un mismo parecer.» (1 Corintios 1:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Para que todos sean una cosa; como tú, oh Padre, en mí, y yo en ti, que también ellos sean en nosotros una cosa: para que el mundo crea que tú me enviaste.» (Juan 17:21)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "انطلق الإصلاح البروتستانتي سنة 1517م على يد لوثر احتجاجًا على صكوك الغفران وفساد الكنيسة، ومبادئه الكتاب وحده والإيمان وحده وكهنوت المؤمنين، فردت الكنيسة الكاثوليكية بمجمع ترنت. والإسلام يرفض الابتداع والتفرق، ويدعو إلى الرجوع إلى الوحي والعمل الصالح والتعايش بالعدل."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La Reforma protestante comenzó en 1517 con Lutero contra las indulgencias y la corrupción de la Iglesia, con principios como solo la Biblia, solo la fe y el sacerdocio de los creyentes, y la Iglesia católica respondió en el concilio de Trento. El Islam rechaza la innovación y la división y llama a volver a la revelación, a la obra buena y a convivir con justicia."
+        }
+      ]
+    }
+  }
+}

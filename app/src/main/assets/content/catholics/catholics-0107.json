@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0107",
+  "windowId": "catholics",
+  "number": 107,
+  "status": "published",
+  "titles": {
+    "ar": "السلام والتسامح",
+    "es": "La paz y la tolerancia"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يعرض الدرس مكانة السلام في الإسلام والكتاب، ومعنى التسامح وحدوده، وسيرة النبي ﷺ في العفو، والفرق بين التسامح والتنازل عن الحق، ومواجهة الإساءة بالحسنى، ودور المجتمع في نشر ثقافة السلام."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección expone el lugar de la paz en el Islam y la Biblia, el sentido y los límites de la tolerancia, la conducta del Profeta en el perdón, la diferencia entre tolerancia y ceder en el derecho, enfrentar la ofensa con el bien y el papel de la sociedad en difundir la cultura de paz."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما مكانة السلام في الإسلام والكتاب؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: جعل الله السلام اسمًا من أسمائه، وحيّا به عباده وجعل التحية في الإسلام سلامًا، وأمر بالصلح مع من جنح إليه، وحرم الاعتداء والبغي، والكتاب يمدح صانعي السلام ويسميهم أبناء الله ويأمر بطلب السلام مع الناس، وقد قال النبي ﷺ إن المسلم من سلم الناس من لسانه ويده."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَإِن جَنَحُوا۟ لِلسَّلْمِ فَٱجْنَحْ لَهَا وَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+          "ref": "الأنفال: 61"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+          "ref": "الحجرات: 10"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا ضَرَبْتُمْ فِى سَبِيلِ ٱللَّهِ فَتَبَيَّنُوا۟ وَلَا تَقُولُوا۟ لِمَنْ أَلْقَىٰٓ إِلَيْكُمُ ٱلسَّلَٰمَ لَسْتَ مُؤْمِنًۭا تَبْتَغُونَ عَرَضَ ٱلْحَيَوٰةِ ٱلدُّنْيَا فَعِندَ ٱللَّهِ مَغَانِمُ كَثِيرَةٌۭ ۚ كَذَٰلِكَ كُنتُم مِّن قَبْلُ فَمَنَّ ٱللَّهُ عَلَيْكُمْ فَتَبَيَّنُوٓا۟ ۚ إِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًۭا",
+          "ref": "النساء: 94"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اِتْبَعُوا ٱلسَّلَامَ مَعَ ٱلْجَمِيعِ، وَٱلْقَدَاسَةَ ٱلَّتِي بِدُونِهَا لَنْ يَرَى أَحَدٌ ٱلرَّبَّ،» (عبرانيين 12:14)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما معنى التسامح في الإسلام وما حدوده؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هو السعة والصفح واحتمال المخالف وإحسان العشرة، مع الثبات على المعتقد وعدم التنازل عن الحقوق، وقد قال القرآن لا إكراه في الدين، وترك الحساب لله، ويظهر التسامح في المعاملة لا في خلط العقائد، والكتاب يأمر بإبعاد المرارة والغضب والمغفرة."
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "q",
+          "x": "فَلِذَٰلِكَ فَٱدْعُ ۖ وَٱسْتَقِمْ كَمَآ أُمِرْتَ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ ۖ وَقُلْ ءَامَنتُ بِمَآ أَنزَلَ ٱللَّهُ مِن كِتَٰبٍۢ ۖ وَأُمِرْتُ لِأَعْدِلَ بَيْنَكُمُ ۖ ٱللَّهُ رَبُّنَا وَرَبُّكُمْ ۖ لَنَآ أَعْمَٰلُنَا وَلَكُمْ أَعْمَٰلُكُمْ ۖ لَا حُجَّةَ بَيْنَنَا وَبَيْنَكُمُ ۖ ٱللَّهُ يَجْمَعُ بَيْنَنَا ۖ وَإِلَيْهِ ٱلْمَصِيرُ",
+          "ref": "الشورى: 15"
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِيُرْفَعْ مِنْ بَيْنِكُمْ كُلُّ مَرَارَةٍ وَسَخَطٍ وَغَضَبٍ وَصِيَاحٍ وَتَجْدِيفٍ مَعَ كُلِّ خُبْثٍ.» (أفسس 4:31)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: كيف كان النبي ﷺ يتعامل مع مخالفيه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: كان يدعوهم بالحكمة والموعظة الحسنة، ويصبر على أذاهم، ويعفو عمن ظلمه وعلى من قتل حمزة، ويرحم الضعفاء، ويرد الإساءة بالإحسان، والقرآن يشهد له بأنه رحمة للعالمين وأنه على خلق عظيم، والكتاب يبين أن يوسف عفا عن إخوته."
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ أَرْسَلْنَٰكَ إِلَّا رَحْمَةًۭ لِّلْعَٰلَمِينَ",
+          "ref": "الأنبياء: 107"
+        },
+        {
+          "t": "q",
+          "x": "فَبِمَا رَحْمَةٍۢ مِّنَ ٱللَّهِ لِنتَ لَهُمْ ۖ وَلَوْ كُنتَ فَظًّا غَلِيظَ ٱلْقَلْبِ لَٱنفَضُّوا۟ مِنْ حَوْلِكَ ۖ فَٱعْفُ عَنْهُمْ وَٱسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِى ٱلْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَوَكِّلِينَ",
+          "ref": "ال عمران: 159"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَسْتَوِى ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُ ۚ ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ فَإِذَا ٱلَّذِى بَيْنَكَ وَبَيْنَهُۥ عَدَٰوَةٌۭ كَأَنَّهُۥ وَلِىٌّ حَمِيمٌۭ",
+          "ref": "فصلت: 34"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَارِكُوا لَاعِنِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ.» (لوقا 6:28)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما الفرق بين التسامح والتنازل عن الحق؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: التسامح أن تصفح عن نفسك وتترك الانتقام، أما التنازل فهو ترك ما أوجبه الله من بيان العقيدة وحفظ الحقوق، فالمسلم يعفو عن حقه الخاص ولا يساوم في دينه ولا يقر الباطل، والقرآن يبين أن العفو عن حقوق النفس عبادة، والكتاب يدعو إلى الرحمة مع الثبات على الحق."
+        },
+        {
+          "t": "q",
+          "x": "وَجَزَٰٓؤُا۟ سَيِّئَةٍۢ سَيِّئَةٌۭ مِّثْلُهَا ۖ فَمَنْ عَفَا وَأَصْلَحَ فَأَجْرُهُۥ عَلَى ٱللَّهِ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلظَّٰلِمِينَ",
+          "ref": "الشورى: 40"
+        },
+        {
+          "t": "q",
+          "x": "وَلَمَن صَبَرَ وَغَفَرَ إِنَّ ذَٰلِكَ لَمِنْ عَزْمِ ٱلْأُمُورِ",
+          "ref": "الشورى: 43"
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَخْرُجْ كَلِمَةٌ رَدِيَّةٌ مِنْ أَفْوَاهِكُمْ، بَلْ كُلُّ مَا كَانَ صَالِحًا لِلْبُنْيَانِ حَسَبَ ٱلْحَاجَةِ، كَيْ يُعْطِيَ نِعْمَةً لِلسَّامِعِينَ.» (أفسس 4:29)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَكُلُّ مَا تُرِيدُونَ أَنْ يَفْعَلَ ٱلنَّاسُ بِكُمُ ٱفْعَلُوا هَكَذَا أَنْتُمْ أَيْضًا بِهِمْ، لِأَنَّ هَذَا هُوَ ٱلنَّامُوسُ وَٱلْأَنْبِيَاءُ.» (متى 7:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: كيف يواجه المسلم الإساءة والكراهية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يدفع السيئة بالتي هي أحسن، ويكظم الغيظ ويعفو عن الناس، ولا يسب ولا يقابل السباب بمثله، ويصبر على الأذى ويحسن لمن أساء إليه، والقرآن يقول ادفع بالتي هي أحسن فإذا الذي بينك وبينه عداوة كأنه ولي حميم، والكتاب يقول بالرد اللين ينصرف الغضب، والرسول ﷺ كان يزيد العفو عند المقدرة."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ صَبَرُوا۟ ٱبْتِغَآءَ وَجْهِ رَبِّهِمْ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَأَنفَقُوا۟ مِمَّا رَزَقْنَٰهُمْ سِرًّۭا وَعَلَانِيَةًۭ وَيَدْرَءُونَ بِٱلْحَسَنَةِ ٱلسَّيِّئَةَ أُو۟لَٰٓئِكَ لَهُمْ عُقْبَى ٱلدَّارِ",
+          "ref": "الرعد: 22"
+        },
+        {
+          "t": "q",
+          "x": "وَعِبَادُ ٱلرَّحْمَٰنِ ٱلَّذِينَ يَمْشُونَ عَلَى ٱلْأَرْضِ هَوْنًۭا وَإِذَا خَاطَبَهُمُ ٱلْجَٰهِلُونَ قَالُوا۟ سَلَٰمًۭا",
+          "ref": "الفرقان: 63"
+        },
+        {
+          "t": "q",
+          "x": "ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ ٱلسَّيِّئَةَ ۚ نَحْنُ أَعْلَمُ بِمَا يَصِفُونَ",
+          "ref": "المؤمنون: 96"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلْجَوَابُ ٱللَّيِّنُ يَصْرِفُ ٱلْغَضَبَ، وَٱلْكَلَامُ ٱلْمُوجِعُ يُهَيِّجُ ٱلسَّخَطَ.» (الأمثال 15:1)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تُجَازُوا أَحَدًا عَنْ شَرٍّ بِشَرٍّ. مُعْتَنِينَ بِأُمُورٍ حَسَنَةٍ قُدَّامَ جَمِيعِ ٱلنَّاسِ.» (رومية 12:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ما دور التربية والإعلام في نشر ثقافة السلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: التربية تغرس الرحمة واحترام الآخر وحل الخلاف بالحوار، والإعلام ينشر الصورة الصادقة ويبث المحبة ويمنع التحريض والكراهية، والقرآن يأمر بالقول الحسن وبالتثبت من الأخبار، والكتاب يبين أن ثمر البر يزرع في السلام لصانعي السلام."
+        },
+        {
+          "t": "q",
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا يَسْخَرْ قَوْمٌۭ مِّن قَوْمٍ عَسَىٰٓ أَن يَكُونُوا۟ خَيْرًۭا مِّنْهُمْ وَلَا نِسَآءٌۭ مِّن نِّسَآءٍ عَسَىٰٓ أَن يَكُنَّ خَيْرًۭا مِّنْهُنَّ ۖ وَلَا تَلْمِزُوٓا۟ أَنفُسَكُمْ وَلَا تَنَابَزُوا۟ بِٱلْأَلْقَٰبِ ۖ بِئْسَ ٱلِٱسْمُ ٱلْفُسُوقُ بَعْدَ ٱلْإِيمَٰنِ ۚ وَمَن لَّمْ يَتُبْ فَأُو۟لَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ",
+          "ref": "الحجرات: 11"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَسْتَوِى ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُ ۚ ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ فَإِذَا ٱلَّذِى بَيْنَكَ وَبَيْنَهُۥ عَدَٰوَةٌۭ كَأَنَّهُۥ وَلِىٌّ حَمِيمٌۭ",
+          "ref": "فصلت: 34"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا ٱلْحِكْمَةُ ٱلَّتِي مِنْ فَوْقُ فَهِيَ أَوَّلًا طَاهِرَةٌ، ثُمَّ مُسَالِمَةٌ، مُتَرَفِّقَةٌ، مُذْعِنَةٌ، مَمْلُوَّةٌ رَحْمَةً وَأَثْمَارًا صَالِحَةً، عَدِيمَةُ ٱلرَّيْبِ وَٱلرِّيَاءِ.» (يعقوب 3:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَثَمَرُ ٱلْبِرِّ يُزْرَعُ فِي ٱلسَّلَامِ مِنَ ٱلَّذِينَ يَفْعَلُونَ ٱلسَّلَامَ.» (يعقوب 3:18)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué lugar tiene la paz en el Islam y la Biblia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Dios hizo de la paz uno de Sus nombres e hizo del saludo en el Islam paz, manda reconciliar con quien incline a ella y prohíbe la agresión; la Biblia alaba a los que hacen la paz, los llama hijos de Dios y manda buscarla con todos, y el Profeta dijo que el musulmán es quien deja a salvo a la gente con lengua y mano."
+        },
+        {
+          "t": "q",
+          "x": "Pero si se inclinan a la paz, inclínate tú también, y confía en Dios: ¡en verdad, sólo Él todo lo oye, todo lo sabe!",
+          "ref": "Corán 8:61"
+        },
+        {
+          "t": "q",
+          "x": "Todos los creyentes son hermanos. Por tanto, reconciliad a vuestros hermanos [cuando estén enemistados], y sed conscientes de Dios, para que seáis agraciados con Su misericordia.",
+          "ref": "Corán 49:10"
+        },
+        {
+          "t": "q",
+          "x": "[Así pues,] Oh vosotros que habéis llegado a creer, cuando salgáis [a combatir] por la causa de Dios, usad vuestro discernimiento y no digáis a quien os ofrece el saludo de paz: “Tú no eres creyente”, --movidos por el deseo de los beneficios de esta vida: pues junto a Dios hay grandes botines. También vosotros erais antes de su condición --pero Dios os ha favorecido. Usad, pues, vuestro discernimiento: ciertamente, Dios está siempre bien informado de lo que hacéis.",
+          "ref": "Corán 4:94"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Seguid la paz con todos, y la santidad, sin la cual nadie verá al Señor:» (Hebreos 12:14)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Qué significa la tolerancia en el Islam y cuáles son sus límites?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es amplitud, perdón, paciencia con el que discrepa y buen trato, firme en la creencia y sin ceder en los derechos; el Corán dice que no hay coacción en la religión y deja el juicio a Dios, y la tolerancia se muestra en el trato, no en mezclar creencias; la Biblia manda quitar la amargura, el enojo y perdonar."
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "q",
+          "x": "Por esto, llama, pues, [a toda la humanidad], y persevera en el camino recto, como te ha sido ordenado [por Dios]; y no sigas sus caprichos, sino di:“Creo en toda la revelación que Dios ha hecho descender; y me ha sido ordenado que promueva la equidad en vuestras discrepancias. Dios es nuestro Sustentador y también vuestro Sustentador. Nuestro será el fruto de nuestras acciones y vuestro el fruto de las vuestras. Entre nosotros y vosotros no hay discusión: Dios nos reunirá a todos –pues hacia Él es el retorno.”",
+          "ref": "Corán 42:15"
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Toda amargura, y enojo, é ira, y voces, y maledicencia sea quitada de vosotros, y toda malicia:» (Efesios 4:31)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cómo trataba el Profeta a quienes le contradecían?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Los llamaba con sabiduría y buena exhortación, tenía paciencia ante su daño, perdonaba a quien lo agravió y a los asesinos de Hamza, se compadecía de los débiles y respondía al mal con bien; el Corán atestigua que es misericordia para los mundos y de gran carácter, y la Biblia dice que José perdonó a sus hermanos."
+        },
+        {
+          "t": "q",
+          "x": "Y [así, Oh Profeta,] te hemos enviado sólo como [prueba de Nuestra] misericordia para todos los mundos.",
+          "ref": "Corán 21:107"
+        },
+        {
+          "t": "q",
+          "x": "Y fue por una misericordia de Dios, que trataste [Oh Profeta] con suavidad a tus seguidores: porque si hubieras sido severo y duro de corazón, ciertamente, se habrían apartado de ti. Así pues, perdónales y pide perdón por ellos.Y consulta con ellos en todos los asuntos de interés público; luego, cuando hayas tomado una decisión, pon tu confianza en Dios: pues, ciertamente, Dios ama a quienes ponen su confianza en Él.",
+          "ref": "Corán 3:159"
+        },
+        {
+          "t": "q",
+          "x": "Pero [como] el bien y el mal no pueden equipararse, repele [el mal] con algo que sea mejor --¡y, he ahí, que aquel entre el cual y tú existía enemistad [se volverá entonces] como si [siempre] hubiera estado cercano [a ti], un verdadero amigo!",
+          "ref": "Corán 41:34"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bendecid á los que os maldicen, y orad por los que os calumnian.» (Lucas 6:28)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cuál es la diferencia entre tolerar y ceder en el derecho?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Tolerar es perdonar por ti mismo y dejar la venganza; ceder es abandonar lo que Dios ordenó de exponer la creencia y guardar los derechos: el musulmán perdona su derecho privado, pero no negocia su religión ni aprueba lo falso; el Corán muestra que perdonar los derechos propios es adoración, y la Biblia llama a la misericordia firme en la verdad."
+        },
+        {
+          "t": "q",
+          "x": "Pero [recordad que un intento de] resarcirse de un mal puede convertirse, a su vez, en un mal: así pues, quien perdone [a su enemigo] y haga las paces, su recompensa es asunto de Dios –pues, ciertamente, Él no ama a los malhechores.",
+          "ref": "Corán 42:40"
+        },
+        {
+          "t": "q",
+          "x": "Pero, aun así, si uno es paciente en la adversidad y perdona --¡ciertamente, he aquí algo que requiere en verdad de la mayor determinación!",
+          "ref": "Corán 42:43"
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Ninguna palabra torpe salga de vuestra boca, sino la que sea buena para edificación, para que dé gracia á los oyentes.» (Efesios 4:29)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.» (Mateo 7:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cómo enfrenta el musulmán la ofensa y el odio?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Repele el mal con lo mejor, contiene la ira, perdona a la gente y no insulta ni responde al insulto con su igual, tiene paciencia ante el daño y hace el bien a quien le ofende; el Corán manda repeler con lo mejor y el enemigo se vuelve amigo íntimo, la Biblia dice que la respuesta suave calma la ira, y el Mensajero perdonaba más cuando tenía poder."
+        },
+        {
+          "t": "q",
+          "x": "y los que son pacientes en la adversidad por anhelo de la faz de su Sustentador, y son constantes en la oración, y gastan en los demás, en secreto y públicamente, de lo que les proveemos como sustento, y [los que] repelen el mal con bien.Estos son los que encontrarán su culminación en el más allá:",
+          "ref": "Corán 13:22"
+        },
+        {
+          "t": "q",
+          "x": "Pues, los [verdaderos] siervos del Más Misericordioso son [sólo] aquellos que caminan por la tierra con modestia, y que cuando los ignorantes se dirigen a ellos, responden con [palabras de] paz;",
+          "ref": "Corán 25:63"
+        },
+        {
+          "t": "q",
+          "x": "[Pero ante lo que digan o hagan,] repele el mal [que hacen] con algo mejor: Nosotros somos plenamente conscientes de lo que [Nos] atribuyen.",
+          "ref": "Corán 23:96"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «LA blanda respuesta quita la ira: mas la palabra áspera hace subir el furor.» (Proverbios 15:1)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No paguéis á nadie mal por mal; procurad lo bueno delante de todos los hombres.» (Romanos 12:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cuál es el papel de la educación y los medios en difundir la paz?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La educación siembra la misericordia, el respeto al otro y resolver la diferencia con diálogo; los medios difunden la imagen sincera, siembran amor y frenan la incitación y el odio; el Corán manda la palabra buena y verificar las noticias, y la Biblia dice que el fruto de la justicia se siembra en paz para los que hacen la paz."
+        },
+        {
+          "t": "q",
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! No os burléis unos de otros: puede que esos [de quienes se burlan] sean mejores que ellos; ni las mujeres unas de otras: puede que esas [de quienes se burlan] sean mejores que ellas. Y no os difaméis unos a otros, ni os insultéis con motes [ofensivos]; mala es toda imputación de iniquidad después de [haber alcanzado] la fe; y los que [siendo culpables de ello] no se arrepientan –¡ésos, precisamente, son los malhechores!",
+          "ref": "Corán 49:11"
+        },
+        {
+          "t": "q",
+          "x": "Pero [como] el bien y el mal no pueden equipararse, repele [el mal] con algo que sea mejor --¡y, he ahí, que aquel entre el cual y tú existía enemistad [se volverá entonces] como si [siempre] hubiera estado cercano [a ti], un verdadero amigo!",
+          "ref": "Corán 41:34"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas la sabiduría que es de lo alto, primeramente es pura, después pacífica, modesta, benigna, llena de misericordia y de buenos frutos, no juzgadora, no fingida.» (Santiago 3:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y el fruto de justicia se siembra en paz para aquellos que hacen paz.» (Santiago 3:18)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "السلام اسم من أسماء الله وتحية المسلمين، والتسامح سعة وصفح مع الثبات على العقيدة وعدم التنازل عن الحق. وسيرة النبي ﷺ مثال في العفو والإحسان، والمسلم يدفع السيئة بالتي هي أحسن، ويحمي حقوقه. والتربية والإعلام يغرسان الرحمة والحوار ويبنيان ثقافة السلام."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La paz es nombre de Dios y saludo de los musulmanes, y la tolerancia es amplitud y perdón con firmeza en la creencia y sin ceder en el derecho. La conducta del Profeta es ejemplo de perdón y bien; el musulmán repele el mal con lo mejor y guarda sus derechos. La educación y los medios siembran la misericordia y el diálogo y construyen la cultura de paz."
+        }
+      ]
+    }
+  }
+}

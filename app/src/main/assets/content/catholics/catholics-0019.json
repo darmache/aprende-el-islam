@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0019",
+  "windowId": "catholics",
+  "number": 19,
+  "status": "published",
+  "titles": {
+    "ar": "الكهنوت والرهبنة",
+    "es": "El sacerdocio y la vida consagrada"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الكهنوت في الكاثوليكية سر يمنح صاحبه سلطة إقامة الأسرار وتعليم المؤمنين، وغالبًا بشرط العزوبة، والرهبنة نمط حياة من التفرغ والطاعة والفقر يعيشه رهبان وراهبات بنذر دائم. وقد عرف التاريخ المسيحي الرهبنة والأديرة منذ القرون الأولى. ويعرض الدرس ذلك ويقابله بموقف الإسلام من العلم والعبادة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El sacerdocio católico es el sacramento que da a su titular autoridad para celebrar los sacramentos y enseñar a los fieles, con la condición habitual de celibato; la vida religiosa es un modo de vida de dedicación, obediencia y pobreza que viven monjes y monjas con voto perpetuo. La historia cristiana conoce la vida monástica y los monasterios desde los primeros siglos. La lección lo expone y lo compara con la postura islámica sobre el saber y la adoración."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما الكهنوت عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هو سر يمنح المتقدم صفة الكاهن بقدرة أسقف يضع يده عليه، فيقدر على إقامة القربان وإعلان المغفرة للناس وتعليمهم، ويشترط فيه غالبًا الحياة بلا زواج، ويتفرع إلى شماس وكاهن وأسقف."
+        },
+        {
+          "t": "q",
+          "x": "ٱتَّخَذُوٓا۟ أَحْبَارَهُمْ وَرُهْبَٰنَهُمْ أَرْبَابًۭا مِّن دُونِ ٱللَّهِ وَٱلْمَسِيحَ ٱبْنَ مَرْيَمَ وَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوٓا۟ إِلَٰهًۭا وَٰحِدًۭا ۖ لَّآ إِلَٰهَ إِلَّا هُوَ ۚ سُبْحَٰنَهُۥ عَمَّا يُشْرِكُونَ",
+          "ref": "التوبة: 31"
+        },
+        {
+          "t": "q",
+          "x": "مَا كَانَ لِبَشَرٍ أَن يُؤْتِيَهُ ٱللَّهُ ٱلْكِتَٰبَ وَٱلْحُكْمَ وَٱلنُّبُوَّةَ ثُمَّ يَقُولَ لِلنَّاسِ كُونُوا۟ عِبَادًۭا لِّى مِن دُونِ ٱللَّهِ وَلَٰكِن كُونُوا۟ رَبَّٰنِيِّۦنَ بِمَا كُنتُمْ تُعَلِّمُونَ ٱلْكِتَٰبَ وَبِمَا كُنتُمْ تَدْرُسُونَ",
+          "ref": "ال عمران: 79"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَا يَأْخُذُ أَحَدٌ هَذِهِ ٱلْوَظِيفَةَ بِنَفْسِهِ، بَلِ ٱلْمَدْعُوُّ مِنَ ٱللهِ، كَمَا هَارُونُ أَيْضًا.» (عبرانيين 5:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَجَعَلَنَا مُلُوكًا وَكَهَنَةً لِلهِ أَبِيهِ، لَهُ ٱلْمَجْدُ وَٱلسُّلْطَانُ إِلَى أَبَدِ ٱلْآبِدِينَ. آمِينَ.» (الرؤيا 1:6)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما الرهبنة الكاثوليكية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هي نمط حياة من التفرغ والعبادة والطاعة والفقر، يعيشه رهبان وراهبات بعد نذر يعلنونه مدى الحياة، وظهر في التاريخ المسيحي المبكر ثم نشطت به الأديرة في القرون الوسطى، وكانت لها خدمة في التعليم والطب."
+        },
+        {
+          "t": "q",
+          "x": "ثُمَّ قَفَّيْنَا عَلَىٰٓ ءَاثَٰرِهِم بِرُسُلِنَا وَقَفَّيْنَا بِعِيسَى ٱبْنِ مَرْيَمَ وَءَاتَيْنَٰهُ ٱلْإِنجِيلَ وَجَعَلْنَا فِى قُلُوبِ ٱلَّذِينَ ٱتَّبَعُوهُ رَأْفَةًۭ وَرَحْمَةًۭ وَرَهْبَانِيَّةً ٱبْتَدَعُوهَا مَا كَتَبْنَٰهَا عَلَيْهِمْ إِلَّا ٱبْتِغَآءَ رِضْوَٰنِ ٱللَّهِ فَمَا رَعَوْهَا حَقَّ رِعَايَتِهَا ۖ فَـَٔاتَيْنَا ٱلَّذِينَ ءَامَنُوا۟ مِنْهُمْ أَجْرَهُمْ ۖ وَكَثِيرٌۭ مِّنْهُمْ فَٰسِقُونَ",
+          "ref": "الحديد: 27"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ يُوجَدُ خِصْيَانٌ وُلِدُوا هَكَذَا مِنْ بُطُونِ أُمَّهَاتِهِمْ، وَيُوجَدُ خِصْيَانٌ خَصَاهُمُ ٱلنَّاسُ، وَيُوجَدُ خِصْيَانٌ خَصَوْا أَنْفُسَهُمْ لِأَجْلِ مَلَكُوتِ ٱلسَّمَاوَاتِ. مَنِ ٱسْتَطَاعَ أَنْ يَقْبَلَ فَلْيَقْبَلْ».» (متى 19:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما موقف القرآن من الرهبنة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ذم القرآن الابتداع في الدين فقال: ورهبانية ابتدعوها ما كتبناها عليهم إلا ابتغاء رضوان الله فما رعوها حق رعايتها، فدل على أنها ليست شرعًا من عند الله وإن قصد أهلها الخير، ووازن الإسلام بين العبادة والعمل والحياة."
+        },
+        {
+          "t": "q",
+          "x": "ثُمَّ قَفَّيْنَا عَلَىٰٓ ءَاثَٰرِهِم بِرُسُلِنَا وَقَفَّيْنَا بِعِيسَى ٱبْنِ مَرْيَمَ وَءَاتَيْنَٰهُ ٱلْإِنجِيلَ وَجَعَلْنَا فِى قُلُوبِ ٱلَّذِينَ ٱتَّبَعُوهُ رَأْفَةًۭ وَرَحْمَةًۭ وَرَهْبَانِيَّةً ٱبْتَدَعُوهَا مَا كَتَبْنَٰهَا عَلَيْهِمْ إِلَّا ٱبْتِغَآءَ رِضْوَٰنِ ٱللَّهِ فَمَا رَعَوْهَا حَقَّ رِعَايَتِهَا ۖ فَـَٔاتَيْنَا ٱلَّذِينَ ءَامَنُوا۟ مِنْهُمْ أَجْرَهُمْ ۖ وَكَثِيرٌۭ مِّنْهُمْ فَٰسِقُونَ",
+          "ref": "الحديد: 27"
+        },
+        {
+          "t": "q",
+          "x": "ٱتَّخَذُوٓا۟ أَحْبَارَهُمْ وَرُهْبَٰنَهُمْ أَرْبَابًۭا مِّن دُونِ ٱللَّهِ وَٱلْمَسِيحَ ٱبْنَ مَرْيَمَ وَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوٓا۟ إِلَٰهًۭا وَٰحِدًۭا ۖ لَّآ إِلَٰهَ إِلَّا هُوَ ۚ سُبْحَٰنَهُۥ عَمَّا يُشْرِكُونَ",
+          "ref": "التوبة: 31"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَبَاطِلًا يَعْبُدُونَنِي وَهُمْ يُعَلِّمُونَ تَعَالِيمَ هِيَ وَصَايَا ٱلنَّاسِ.» (مرقس 7:7)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: لماذا جعل الكاثوليك الكهنوت بلا زواج؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ألزم الكاثوليك الكهنة بالعزوبة منذ القرون الوسطى لاعتبارات العفة والتفرغ، وقد أُقر ذلك في مجمع لاتران الأول سنة 1123م، مع أن الكتاب لا ينهى عن زواج الكهنة بل يذكر تلاميذ متزوجين."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنكِحُوا۟ ٱلْأَيَٰمَىٰ مِنكُمْ وَٱلصَّٰلِحِينَ مِنْ عِبَادِكُمْ وَإِمَآئِكُمْ ۚ إِن يَكُونُوا۟ فُقَرَآءَ يُغْنِهِمُ ٱللَّهُ مِن فَضْلِهِۦ ۗ وَٱللَّهُ وَٰسِعٌ عَلِيمٌۭ",
+          "ref": "النور: 32"
+        },
+        {
+          "t": "q",
+          "x": "وَمِنْ ءَايَٰتِهِۦٓ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًۭا لِّتَسْكُنُوٓا۟ إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةًۭ وَرَحْمَةً ۚ إِنَّ فِى ذَٰلِكَ لَءَايَٰتٍۢ لِّقَوْمٍۢ يَتَفَكَّرُونَ",
+          "ref": "الروم: 21"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَيَجِبُ أَنْ يَكُونَ ٱلْأُسْقُفُ: بِلَا لَوْمٍ، بَعْلَ ٱمْرَأَةٍ وَاحِدَةٍ، صَاحِيًا، عَاقِلًا، مُحْتَشِمًا، مُضِيفًا لِلْغُرَبَاءِ، صَالِحًا لِلتَّعْلِيمِ،» (1 تيموثاوس 3:2)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما الفرق بين الكاهن والإمام في الإسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الإمام في الإسلام مقدم يصلي بالناس ويعلمهم وليس بينه وبين الله واسطة، ولا يملك مغفرة ولا إعلان حل للخطايا، ولا قداسة تورث، بل هو مسلم يأمر بالمعروف وينهى عن المنكر وقد يخطئ."
+        },
+        {
+          "t": "q",
+          "x": "مَا كَانَ لِبَشَرٍ أَن يُؤْتِيَهُ ٱللَّهُ ٱلْكِتَٰبَ وَٱلْحُكْمَ وَٱلنُّبُوَّةَ ثُمَّ يَقُولَ لِلنَّاسِ كُونُوا۟ عِبَادًۭا لِّى مِن دُونِ ٱللَّهِ وَلَٰكِن كُونُوا۟ رَبَّٰنِيِّۦنَ بِمَا كُنتُمْ تُعَلِّمُونَ ٱلْكِتَٰبَ وَبِمَا كُنتُمْ تَدْرُسُونَ",
+          "ref": "ال عمران: 79"
+        },
+        {
+          "t": "q",
+          "x": "مَا تَعْبُدُونَ مِن دُونِهِۦٓ إِلَّآ أَسْمَآءًۭ سَمَّيْتُمُوهَآ أَنتُمْ وَءَابَآؤُكُم مَّآ أَنزَلَ ٱللَّهُ بِهَا مِن سُلْطَٰنٍ ۚ إِنِ ٱلْحُكْمُ إِلَّا لِلَّهِ ۚ أَمَرَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ ۚ ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+          "ref": "يوسف: 40"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ يُوجَدُ إِلَهٌ وَاحِدٌ وَوَسِيطٌ وَاحِدٌ بَيْنَ ٱللهِ وَٱلنَّاسِ: ٱلْإِنْسَانُ يَسُوعُ ٱلْمَسِيحُ،» (1 تيموثاوس 2:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف ننظر إلى من يتعبد من النصارى؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: من عبد الله وحده على ما جاء به المسيح كان على الفطرة، ومن غلا فالإسلام يحسن إليه ويدعوه بالحكمة، ولا يؤخذ المسلم بجريرة أحد، فكل امرئ بما كسب رهين، والله يحكم بينهم يوم القيامة."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَٱلَّذِينَ هَادُوا۟ وَٱلنَّصَٰرَىٰ وَٱلصَّٰبِـِٔينَ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَعَمِلَ صَٰلِحًۭا فَلَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+          "ref": "البقرة: 62"
+        },
+        {
+          "t": "q",
+          "x": "مَّنِ ٱهْتَدَىٰ فَإِنَّمَا يَهْتَدِى لِنَفْسِهِۦ ۖ وَمَن ضَلَّ فَإِنَّمَا يَضِلُّ عَلَيْهَا ۚ وَلَا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ ۗ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًۭا",
+          "ref": "الإسراء: 15"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ فِي كُلِّ أُمَّةٍ، ٱلَّذِي يَتَّقِيهِ وَيَصْنَعُ ٱلْبِرَّ مَقْبُولٌ عِنْدَهُ.» (أعمال الرسل 10:35)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué es el sacerdocio para los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es el sacramento que otorga la condición de sacerdote por la imposición de manos del obispo: queda capacitado para celebrar la Eucaristía, absolver y enseñar; se exige habitualmente el celibato y se divide en diácono, presbítero y obispo."
+        },
+        {
+          "t": "q",
+          "x": "Han tomado a sus rabinos y a sus monjes --y también al Ungido, hijo de María-- por señores suyos junto con Dios,cuando se les ordenó que no adorasen sino al Dios Único --no hay deidad sino Él: ¡absolutamente distante está Él, en Su infinita gloria, de todo a lo que hacen partícipe en Su divinidad!",
+          "ref": "Corán 9:31"
+        },
+        {
+          "t": "q",
+          "x": "Es inconcebible que un ser humano a quien Dios ha dado la revelación, un criterio justo y la Profecía, diga luego a la gente: \"Adoradme a mí en vez de Dios\"; sino más bien [les exhortó]: \"Hacéos hombres de Dios divulgando el conocimiento de la escritura divina y profundizando en su estudio.\"",
+          "ref": "Corán 3:79"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Ni nadie toma para sí la honra, sino el que es llamado de Dios, como Aarón.» (Hebreos 5:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y nos ha hecho reyes y sacerdotes para Dios y su Padre; á él sea gloria é imperio para siempre jamás. Amén.» (Apocalipsis 1:6)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Qué es la vida religiosa católica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es un modo de vida de dedicación, adoración, obediencia y pobreza que viven monjes y monjas con voto perpetuo; apareció en el cristianismo antiguo y floreció en los monasterios de la Edad Media, con servicio en la enseñanza y la medicina."
+        },
+        {
+          "t": "q",
+          "x": "Y luego hicimos que [otros] enviados Nuestros siguieran sus pasos; y [pasado un tiempo] hicimos que les siguiera Jesús, hijo de María, a quien dimos el Evangelio; y pusimos en los corazones de los que [realmente] le seguían compasión y misericordia. En cuanto al monacato --no se lo ordenamos Nosotros: lo inventaron ellos buscando la complacencia de Dios. Pero no [siempre] lo observaron como debían: recompensamos, entonces, a aquellos que [realmente] habían llegado a creer, pero muchos se volvieron perversos.",
+          "ref": "Corán 57:27"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque hay eunucos que nacieron así del vientre de su madre; y hay eunucos, que son hechos eunucos por los hombres; y hay eunucos que se hicieron á sí mismos eunucos por causa del reino de los cielos; el que pueda ser capaz de eso, séalo.» (Mateo 19:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cuál es la postura del Corán ante la vida monástica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán critica la innovación religiosa: la vida monástica que inventaron no se la prescribimos, sino que buscaron con ella el agrado de Dios, pero no la cumplieron como era debido; así muestra que no es ley de Dios aunque sus gentes buscaran el bien, y el Islam equilibra adoración, trabajo y vida."
+        },
+        {
+          "t": "q",
+          "x": "Y luego hicimos que [otros] enviados Nuestros siguieran sus pasos; y [pasado un tiempo] hicimos que les siguiera Jesús, hijo de María, a quien dimos el Evangelio; y pusimos en los corazones de los que [realmente] le seguían compasión y misericordia. En cuanto al monacato --no se lo ordenamos Nosotros: lo inventaron ellos buscando la complacencia de Dios. Pero no [siempre] lo observaron como debían: recompensamos, entonces, a aquellos que [realmente] habían llegado a creer, pero muchos se volvieron perversos.",
+          "ref": "Corán 57:27"
+        },
+        {
+          "t": "q",
+          "x": "Han tomado a sus rabinos y a sus monjes --y también al Ungido, hijo de María-- por señores suyos junto con Dios,cuando se les ordenó que no adorasen sino al Dios Único --no hay deidad sino Él: ¡absolutamente distante está Él, en Su infinita gloria, de todo a lo que hacen partícipe en Su divinidad!",
+          "ref": "Corán 9:31"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y en vano me honran, enseñando como doctrinas mandamientos de hombres.» (Marcos 7:7)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Por qué impusieron los católicos el celibato sacerdotal?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Obligaron al clero al celibato desde la Edad Media por razones de pureza y dedicación; se aprobó en el primer concilio de Letrán el año 1123, aunque la Biblia no prohíbe el matrimonio de los ministros y menciona discípulos casados."
+        },
+        {
+          "t": "q",
+          "x": "Y [deberíais] casar a los solteros de entre vosotros y también a aquellos esclavos y esclavas que estén preparados [para el matrimonio].Si [esos a los que queréis casar] son pobres, Dios les dará de Su favor lo que necesiten --pues Dios es infinito [en Su misericordia], omnisciente.",
+          "ref": "Corán 24:32"
+        },
+        {
+          "t": "q",
+          "x": "Y entre Sus portentos está el haber creado para vosotros parejas de vuestra misma especie, para que os inclinéis hacia ellas, y haber engendrado amor y ternura entre vosotros: ¡ciertamente, en esto hay en verdad mensajes para una gente que reflexiona!",
+          "ref": "Corán 30:21"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Conviene, pues, que el obispo sea irreprensible, marido de una mujer, solícito, templado, compuesto, hospedador, apto para enseñar;» (1 Timoteo 3:2)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Qué diferencia hay entre el sacerdote y el imán en el Islam?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El imán en el Islam es quien dirige la oración y enseña a la gente: no hay intermediario entre él y Dios, no posee el perdón ni la declaración de absolución de pecados ni una santidad heredada; es un musulmán que ordena el bien y prohíbe el mal y puede equivocarse."
+        },
+        {
+          "t": "q",
+          "x": "Es inconcebible que un ser humano a quien Dios ha dado la revelación, un criterio justo y la Profecía, diga luego a la gente: \"Adoradme a mí en vez de Dios\"; sino más bien [les exhortó]: \"Hacéos hombres de Dios divulgando el conocimiento de la escritura divina y profundizando en su estudio.\"",
+          "ref": "Corán 3:79"
+        },
+        {
+          "t": "q",
+          "x": "“Todo lo que adoráis en vez de Dios no son sino nombres [vacíos] que habéis inventado --vosotros y vuestros antepasados-- [y] para los cuales Dios no ha hecho descender autorización alguna. El dictamen [de qué es cierto y qué falso] pertenece sólo a Dios --[y] Él ha ordenado que no adoréis a nada excepto a Él; esta es la [única] fe verdadera; pero la mayoría de la gente no lo sabe.",
+          "ref": "Corán 12:40"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque hay un Dios, asimismo un mediador entre Dios y los hombres, Jesucristo hombre;» (1 Timoteo 2:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo miramos a los cristianos que adoran?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Quien adora solo a Dios según lo que trajo Cristo está en la disposición natural; al que se excede, el Islam le trata con bondad y le invita con sabiduría, y nadie responde por la culpa de otro: cada cual queda prendido de lo que ganó, y Dios juzgará entre ellos el Día Final."
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, los que creen [en esta escritura divina], los que profesan el judaísmo, los cristianos y los sabeos --todos los que creen en Dios y en el Último Día y obran con rectitud-- tendrán su recompensa junto a su Sustentador; y nada tienen que temer ni se lamentarán.",
+          "ref": "Corán 2:62"
+        },
+        {
+          "t": "q",
+          "x": "Quien elija seguir el camino recto, lo sigue sólo en beneficio propio; y quien elija extraviarse, se extravía sólo en detrimento propio; y nadie habrá de soportar la carga de otro.Además, no castigamos [a una comunidad por el mal que hayan hecho] hasta haberles hecho llegar a un enviado.",
+          "ref": "Corán 17:15"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sino que de cualquiera nación que le teme y obra justicia, se agrada.» (Hechos 10:35)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الكهنوت الكاثوليكي سر يمنح سلطة الأسرار غالبًا مع العزوبة، والرهبنة نذر تفرغ وطاعة وفقر. والإسلام يجعل العلم والعبادة بلا وسيط بشري ولا رهبانية مبتدعة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El sacerdocio católico es un sacramento que confiere el poder de los sacramentos, a menudo con celibato; la vida religiosa es voto de dedicación, obediencia y pobreza. El Islam concibe saber y adoración sin mediador humano ni monasticismo inventado."
+        }
+      ]
+    }
+  }
+}

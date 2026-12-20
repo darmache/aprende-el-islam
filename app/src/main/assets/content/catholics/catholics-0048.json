@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0048",
+  "windowId": "catholics",
+  "number": 48,
+  "status": "published",
+  "titles": {
+    "ar": "الموسيقى الكنسية",
+    "es": "La música sacra"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الموسيقى الكنسية عند الكاثوليك جزء من الليتورجيا، تطورت من الترتيل الأحادي إلى الألحان المتعددة والجوقات والأرغن، وظهر فيها الترتيل الغريغوري ومدارس وطنية للموسيقى الكنسية. والإسلام يعرف ترتيل القرآن والإنشاد بلا آلات، ويحذر من اللهو والغناء الصارف عن الله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La música sacra católica es parte de la liturgia: se desarrolló del canto llano a la polifonía, los coros y el órgano, con el canto gregoriano y escuelas nacionales de música sacra. El Islam conoce la recitación del Corán y el canto sin instrumentos, y advierte de la distracción y del canto que aparta de Dios."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما هي الموسيقى الكنسية عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هي الألحان والتراتيل التي تصاحب القداسات والصلوات في الكنيسة، من الترتيل الجماعي والأناشيد الروحية إلى الجوقات والأرغن، وقد ربطوا بينها وبين كلام الكتاب المقدس في القداس، ويسمونها الموسيقى المقدسة."
+        },
+        {
+          "t": "q",
+          "x": "أَوْ زِدْ عَلَيْهِ وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا",
+          "ref": "المزمل: 4"
+        },
+        {
+          "t": "q",
+          "x": "ٱللَّهُ نَزَّلَ أَحْسَنَ ٱلْحَدِيثِ كِتَٰبًۭا مُّتَشَٰبِهًۭا مَّثَانِىَ تَقْشَعِرُّ مِنْهُ جُلُودُ ٱلَّذِينَ يَخْشَوْنَ رَبَّهُمْ ثُمَّ تَلِينُ جُلُودُهُمْ وَقُلُوبُهُمْ إِلَىٰ ذِكْرِ ٱللَّهِ ۚ ذَٰلِكَ هُدَى ٱللَّهِ يَهْدِى بِهِۦ مَن يَشَآءُ ۚ وَمَن يُضْلِلِ ٱللَّهُ فَمَا لَهُۥ مِنْ هَادٍ",
+          "ref": "الزمر: 23"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مُكَلِّمِينَ بَعْضُكُمْ بَعْضًا بِمَزَامِيرَ وَتَسَابِيحَ وَأَغَانِيَّ رُوحِيَّةٍ، مُتَرَنِّمِينَ وَمُرَتِّلِينَ فِي قُلُوبِكُمْ لِلرَّبِّ.» (أفسس 5:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كُلُّ نَسَمَةٍ فَلْتُسَبِّحِ ٱلرَّبَّ. هَلِّلُويَا.» (المزامير 150:6)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما أشهر قوالب الموسيقى الكنسية الكاثوليكية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الترتيل الغريغوري وهو الأنشودة اللاتينية الأحادية، والقداس الموسيقي بأجزائه، والمزامير المرنمة، وتراتيل مريم، والمقطوعات القصيرة، والألحان المتعددة للجوقة في عصر النهضة والباروك، ثم الأناشيد الشعبية."
+        },
+        {
+          "t": "q",
+          "x": "ٱللَّهُ نَزَّلَ أَحْسَنَ ٱلْحَدِيثِ كِتَٰبًۭا مُّتَشَٰبِهًۭا مَّثَانِىَ تَقْشَعِرُّ مِنْهُ جُلُودُ ٱلَّذِينَ يَخْشَوْنَ رَبَّهُمْ ثُمَّ تَلِينُ جُلُودُهُمْ وَقُلُوبُهُمْ إِلَىٰ ذِكْرِ ٱللَّهِ ۚ ذَٰلِكَ هُدَى ٱللَّهِ يَهْدِى بِهِۦ مَن يَشَآءُ ۚ وَمَن يُضْلِلِ ٱللَّهُ فَمَا لَهُۥ مِنْ هَادٍ",
+          "ref": "الزمر: 23"
+        },
+        {
+          "t": "q",
+          "x": "قُلِ ٱدْعُوا۟ ٱللَّهَ أَوِ ٱدْعُوا۟ ٱلرَّحْمَٰنَ ۖ أَيًّۭا مَّا تَدْعُوا۟ فَلَهُ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ ۚ وَلَا تَجْهَرْ بِصَلَاتِكَ وَلَا تُخَافِتْ بِهَا وَٱبْتَغِ بَيْنَ ذَٰلِكَ سَبِيلًۭا",
+          "ref": "الإسراء: 110"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «سَبِّحُوهُ بِصَوْتِ ٱلصُّورِ. سَبِّحُوهُ بِرَبَابٍ وَعُودٍ.» (المزامير 150:3)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «سَبِّحُوهُ بِدُفٍّ وَرَقْصٍ. سَبِّحُوهُ بِأَوْتَارٍ وَمِزْمَارٍ.» (المزامير 150:4)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما دور جوقة الترتيل والأناشيد في القداس؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ترتل الجوقة والشمامسة نصوص القداس والأناشيد، ويشترك الشعب في بعضها، ويعزف الأرغن أو الآلات، فيتحول القداس إلى احتفال صوتي، وقد أُصلح الغناء الكنسي بعد المجمع الفاتيكاني الثاني فأجيزت لغات الشعوب."
+        },
+        {
+          "t": "q",
+          "x": "قُلِ ٱدْعُوا۟ ٱللَّهَ أَوِ ٱدْعُوا۟ ٱلرَّحْمَٰنَ ۖ أَيًّۭا مَّا تَدْعُوا۟ فَلَهُ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ ۚ وَلَا تَجْهَرْ بِصَلَاتِكَ وَلَا تُخَافِتْ بِهَا وَٱبْتَغِ بَيْنَ ذَٰلِكَ سَبِيلًۭا",
+          "ref": "الإسراء: 110"
+        },
+        {
+          "t": "q",
+          "x": "وَٱذْكُر رَّبَّكَ فِى نَفْسِكَ تَضَرُّعًۭا وَخِيفَةًۭ وَدُونَ ٱلْجَهْرِ مِنَ ٱلْقَوْلِ بِٱلْغُدُوِّ وَٱلْءَاصَالِ وَلَا تَكُن مِّنَ ٱلْغَٰفِلِينَ",
+          "ref": "الأعراف: 205"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مُكَلِّمِينَ بَعْضُكُمْ بَعْضًا بِمَزَامِيرَ وَتَسَابِيحَ وَأَغَانِيَّ رُوحِيَّةٍ، مُتَرَنِّمِينَ وَمُرَتِّلِينَ فِي قُلُوبِكُمْ لِلرَّبِّ.» (أفسس 5:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ثُمَّ سَبَّحُوا وَخَرَجُوا إِلَى جَبَلِ ٱلزَّيْتُونِ.» (متى 26:30)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما موقف الإسلام من سماع الموسيقى والغناء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يحرم الإسلام الغناء الذي يصحبه فحش أو فتنة، واختلف الفقهاء في آلات اللهو وما يصاحب الغناء من موسيقى، والورع تركه، ويجمع المسلمون على أن كل ما صرف عن ذكر الله وصد عن الصلاة فهو مذموم، والمباح ما كان في الأعراس والأعياد بلا محرم."
+        },
+        {
+          "t": "q",
+          "x": "وَمِنَ ٱلنَّاسِ مَن يَشْتَرِى لَهْوَ ٱلْحَدِيثِ لِيُضِلَّ عَن سَبِيلِ ٱللَّهِ بِغَيْرِ عِلْمٍۢ وَيَتَّخِذَهَا هُزُوًا ۚ أُو۟لَٰٓئِكَ لَهُمْ عَذَابٌۭ مُّهِينٌۭ",
+          "ref": "لقمان: 6"
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ لَا يَشْهَدُونَ ٱلزُّورَ وَإِذَا مَرُّوا۟ بِٱللَّغْوِ مَرُّوا۟ كِرَامًۭا",
+          "ref": "الفرقان: 72"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكِنْ تَأْتِي سَاعَةٌ، وَهِيَ ٱلْآنَ، حِينَ ٱلسَّاجِدُونَ ٱلْحَقِيقِيُّونَ يَسْجُدُونَ لِلْآبِ بِٱلرُّوحِ وَٱلْحَقِّ، لِأَنَّ ٱلْآبَ طَالِبٌ مِثْلَ هَؤُلَاءِ ٱلسَّاجِدِينَ لَهُ.» (يوحنا 4:23)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: هل في الإسلام إنشاد ديني بغير آلات؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نعم، في الإسلام ترتيل القرآن وتجويده، والإنشاد والأذكار والأدعية المأثورة، ويستحب تحسين الصوت بالقرآن من غير تمطيط ولا تكلف، وقد كان الصحابة ينشدون الشعر الطيب والأذكار، والمسلم يحرص أن يكون إنشاده لله خالصًا."
+        },
+        {
+          "t": "q",
+          "x": "ٱللَّهُ نَزَّلَ أَحْسَنَ ٱلْحَدِيثِ كِتَٰبًۭا مُّتَشَٰبِهًۭا مَّثَانِىَ تَقْشَعِرُّ مِنْهُ جُلُودُ ٱلَّذِينَ يَخْشَوْنَ رَبَّهُمْ ثُمَّ تَلِينُ جُلُودُهُمْ وَقُلُوبُهُمْ إِلَىٰ ذِكْرِ ٱللَّهِ ۚ ذَٰلِكَ هُدَى ٱللَّهِ يَهْدِى بِهِۦ مَن يَشَآءُ ۚ وَمَن يُضْلِلِ ٱللَّهُ فَمَا لَهُۥ مِنْ هَادٍ",
+          "ref": "الزمر: 23"
+        },
+        {
+          "t": "q",
+          "x": "أَوْ زِدْ عَلَيْهِ وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا",
+          "ref": "المزمل: 4"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ثُمَّ سَبَّحُوا وَخَرَجُوا إِلَى جَبَلِ ٱلزَّيْتُونِ.» (متى 26:30)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مُكَلِّمِينَ بَعْضُكُمْ بَعْضًا بِمَزَامِيرَ وَتَسَابِيحَ وَأَغَانِيَّ رُوحِيَّةٍ، مُتَرَنِّمِينَ وَمُرَتِّلِينَ فِي قُلُوبِكُمْ لِلرَّبِّ.» (أفسس 5:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف نحافظ على صفاء القرآن من الألحان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: بتعلم أحكام التلاوة والالتزام برواياته، وترك الألحان المطربة والأوزان الموسيقية التي تخرج الحروف عن مواضعها، والتأمل في المعاني والخشوع، فالمطلوب حسن الصوت مع صحة الأداء، والقرآن كتاب هداية لا كتاب أغان."
+        },
+        {
+          "t": "q",
+          "x": "أَوْ زِدْ عَلَيْهِ وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا",
+          "ref": "المزمل: 4"
+        },
+        {
+          "t": "q",
+          "x": "قُلِ ٱدْعُوا۟ ٱللَّهَ أَوِ ٱدْعُوا۟ ٱلرَّحْمَٰنَ ۖ أَيًّۭا مَّا تَدْعُوا۟ فَلَهُ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ ۚ وَلَا تَجْهَرْ بِصَلَاتِكَ وَلَا تُخَافِتْ بِهَا وَٱبْتَغِ بَيْنَ ذَٰلِكَ سَبِيلًۭا",
+          "ref": "الإسراء: 110"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱللهُ رُوحٌ. وَٱلَّذِينَ يَسْجُدُونَ لَهُ فَبِالرُّوحِ وَٱلْحَقِّ يَنْبَغِي أَنْ يَسْجُدُوا».» (يوحنا 4:24)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué es la música sacra para los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Son las melodías y cánticos que acompañan las misas y oraciones en la iglesia, desde el canto comunitario y los himnos espirituales hasta los coros y el órgano; los unieron a la palabra de la Biblia en la misa y los llaman música sagrada."
+        },
+        {
+          "t": "q",
+          "x": "o añade algo más [a voluntad]; y [durante ese tiempo] recita el Qur’án pausada y claramente, con tu mente atenta a su significado.",
+          "ref": "Corán 73:4"
+        },
+        {
+          "t": "q",
+          "x": "Dios hace descender la mejor de las enseñanzas en forma de una escritura divina con total coherencia interna, que repite cada formulación [de la verdad] de diversas formas --[una escritura divina] ante la cual se estremece la piel de los que temen a su Sustentador: [pero] después su piel y sus corazones se distienden con el recuerdo de [la gracia de] Dios....Así es la guía de Dios: con ella guía Él a quien quiere [ser guiado] –pero aquel a quien Dios deja que se extravíe jamás podrá hallar quien le guíe.",
+          "ref": "Corán 39:23"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Hablando entre vosotros con salmos, y con himnos, y canciones espirituales, cantando y alabando al Señor en vuestros corazones;» (Efesios 5:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Todo lo que respira alabe á JAH. Aleluya.» (Salmos 150:6)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cuáles son las formas más conocidas de la música sacra católica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El canto gregoriano, que es el canto latino monódico; la misa musical con sus partes; los salmos cantados; los cánticos de María; las piezas breves; la polifonía de coro en el Renacimiento y el Barroco; y luego los himnos populares."
+        },
+        {
+          "t": "q",
+          "x": "Dios hace descender la mejor de las enseñanzas en forma de una escritura divina con total coherencia interna, que repite cada formulación [de la verdad] de diversas formas --[una escritura divina] ante la cual se estremece la piel de los que temen a su Sustentador: [pero] después su piel y sus corazones se distienden con el recuerdo de [la gracia de] Dios....Así es la guía de Dios: con ella guía Él a quien quiere [ser guiado] –pero aquel a quien Dios deja que se extravíe jamás podrá hallar quien le guíe.",
+          "ref": "Corán 39:23"
+        },
+        {
+          "t": "q",
+          "x": "Di: “Invocad a Dios, o invocad al Más Misericordioso: como quiera que Le invoquéis, [a Él os dirigís --pues] Suyos son todos los atributos de perfección.”Y no alces excesivamente la voz en tu oración ni la silencies del todo, sino busca un camino medio;",
+          "ref": "Corán 17:110"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Alabadle á son de bocina: alabadle con salterio y arpa.» (Salmos 150:3)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Alabadle con adufe y flauta: alabadle con cuerdas y órgano.» (Salmos 150:4)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Qué papel tiene el coro y los cánticos en la misa?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El coro y los diáconos cantan los textos de la misa y los himnos, el pueblo participa en algunos, y se toca el órgano o instrumentos, de modo que la misa se vuelve celebración sonora; el canto eclesiástico se reformó tras el concilio Vaticano segundo y se permitieron las lenguas de los pueblos."
+        },
+        {
+          "t": "q",
+          "x": "Di: “Invocad a Dios, o invocad al Más Misericordioso: como quiera que Le invoquéis, [a Él os dirigís --pues] Suyos son todos los atributos de perfección.”Y no alces excesivamente la voz en tu oración ni la silencies del todo, sino busca un camino medio;",
+          "ref": "Corán 17:110"
+        },
+        {
+          "t": "q",
+          "x": "Y recuerda a tu Sustentador humildemente y con temor, y sin alzar la voz; [recuérdale] mañana y tarde, y no te permitas ser negligente.",
+          "ref": "Corán 7:205"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Hablando entre vosotros con salmos, y con himnos, y canciones espirituales, cantando y alabando al Señor en vuestros corazones;» (Efesios 5:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y habiendo cantado el himno, salieron al monte de las Olivas.» (Mateo 26:30)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cuál es la postura del Islam ante la música y el canto?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Islam prohíbe el canto acompañado de obscenidad o sedición; los juristas difieren sobre los instrumentos y la música que acompaña al canto, y la piedad es dejarla; coinciden en que todo lo que distrae del recuerdo de Dios y aparta de la oración es reprobable, y lo lícito es lo que se hace en bodas y fiestas sin prohibido."
+        },
+        {
+          "t": "q",
+          "x": "Pero entre los hombres hay quien prefiere meros juegos de palabras [a la guía divina], para extraviar [a los hombres] sin conocimiento del camino de Dios, y tomarlo a burla: a esos les aguarda un castigo humillante.",
+          "ref": "Corán 31:6"
+        },
+        {
+          "t": "q",
+          "x": "Y [sabed que los siervos sinceros de Dios son sólo] aquellos que nunca dan testimonio de lo que es falso, y [que], cuando pasan al lado de [gente ocupada en] la frivolidad, pasan de largo con dignidad;",
+          "ref": "Corán 25:72"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas la hora viene, y ahora es, cuando los verdaderos adoradores adorarán al Padre en espíritu y en verdad; porque también el Padre tales adoradores busca que le adoren.» (Juan 4:23)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Hay en el Islam canto religioso sin instrumentos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Sí: en el Islam están la recitación y el buen cantar del Corán, el canto religioso, los recuerdos y las súplicas transmitidas; se recomienda embellecer la voz con el Corán sin estirar ni forzar; los compañeros cantaban buena poesía y recuerdos, y el musulmán procura que su canto sea sincero para Dios."
+        },
+        {
+          "t": "q",
+          "x": "Dios hace descender la mejor de las enseñanzas en forma de una escritura divina con total coherencia interna, que repite cada formulación [de la verdad] de diversas formas --[una escritura divina] ante la cual se estremece la piel de los que temen a su Sustentador: [pero] después su piel y sus corazones se distienden con el recuerdo de [la gracia de] Dios....Así es la guía de Dios: con ella guía Él a quien quiere [ser guiado] –pero aquel a quien Dios deja que se extravíe jamás podrá hallar quien le guíe.",
+          "ref": "Corán 39:23"
+        },
+        {
+          "t": "q",
+          "x": "o añade algo más [a voluntad]; y [durante ese tiempo] recita el Qur’án pausada y claramente, con tu mente atenta a su significado.",
+          "ref": "Corán 73:4"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y habiendo cantado el himno, salieron al monte de las Olivas.» (Mateo 26:30)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Hablando entre vosotros con salmos, y con himnos, y canciones espirituales, cantando y alabando al Señor en vuestros corazones;» (Efesios 5:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo conservamos la pureza del Corán frente a las melodías?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Aprendiendo las reglas de la recitación y siguiendo sus transmisiones, dejando las melodías cantables y los ritmos musicales que sacan las letras de su lugar, y meditando los sentidos con humildad; se pide buena voz con ejecución correcta: el Corán es libro de guía, no de canciones."
+        },
+        {
+          "t": "q",
+          "x": "o añade algo más [a voluntad]; y [durante ese tiempo] recita el Qur’án pausada y claramente, con tu mente atenta a su significado.",
+          "ref": "Corán 73:4"
+        },
+        {
+          "t": "q",
+          "x": "Di: “Invocad a Dios, o invocad al Más Misericordioso: como quiera que Le invoquéis, [a Él os dirigís --pues] Suyos son todos los atributos de perfección.”Y no alces excesivamente la voz en tu oración ni la silencies del todo, sino busca un camino medio;",
+          "ref": "Corán 17:110"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Dios es Espíritu; y los que le adoran, en espíritu y en verdad es necesario que adoren.» (Juan 4:24)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الموسيقى الكنسية الكاثوليكية جزء من القداس تطور من الترتيل إلى الجوقات والأرغن. والإسلام يعرف ترتيل القرآن والإنشاد بغير آلات، ويحذر من اللهو والغناء الصارف عن الله، ويوجب صفاء التلاوة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La música sacra católica es parte de la misa y se desarrolló del canto llano a coros y órgano. El Islam conoce la recitación del Corán y el canto sin instrumentos, advierte de la distracción y del canto que aparta de Dios, y exige pureza en la recitación."
+        }
+      ]
+    }
+  }
+}

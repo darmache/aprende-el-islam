@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0112",
+  "windowId": "catholics",
+  "number": 112,
+  "status": "published",
+  "titles": {
+    "ar": "متى يدخل المرء الإسلام؟",
+    "es": "¿Cuándo entra una persona en el Islam?"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يبين الدرس معنى الدخول في الإسلام وشروط الشهادتين ولوازمهما، وأنه بالإقرار القلبي والنطق باللسان مع العلم واليقين، وأنه لا يكفي مجرد الانتساب أو النطق بلا عمل، وأن الإكراه ممنوع، وما يجب على من أسلم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección explica el sentido de entrar en el Islam, las condiciones y exigencias de las dos declaraciones, que es con el asentimiento del corazón y la declaración de la lengua con conocimiento y certeza, que no basta la mera pertenencia ni la declaración sin obra, que la coacción está prohibida y qué debe hacer quien se hace musulmán."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما معنى الدخول في الإسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هو الإقرار بلسانك واعتقاد بقلبك أن لا إله إلا الله وأن محمدًا رسول الله، والتزام شرائع الإسلام، وبراءة من كل دين يخالف التوحيد، والإسلام هو الخضوع لله وحده، والقرآن يبين أنه دين الأنبياء جميعًا، والكتاب يدعو إلى الإيمان والتوبة والاعتماد على الله."
+        },
+        {
+          "t": "q",
+          "x": "شَهِدَ ٱللَّهُ أَنَّهُۥ لَآ إِلَٰهَ إِلَّا هُوَ وَٱلْمَلَٰٓئِكَةُ وَأُو۟لُوا۟ ٱلْعِلْمِ قَآئِمًۢا بِٱلْقِسْطِ ۚ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+          "ref": "ال عمران: 18"
+        },
+        {
+          "t": "q",
+          "x": "وَمَن يَبْتَغِ غَيْرَ ٱلْإِسْلَٰمِ دِينًۭا فَلَن يُقْبَلَ مِنْهُ وَهُوَ فِى ٱلْءَاخِرَةِ مِنَ ٱلْخَٰسِرِينَ",
+          "ref": "ال عمران: 85"
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَ لَهُۥ رَبُّهُۥٓ أَسْلِمْ ۖ قَالَ أَسْلَمْتُ لِرَبِّ ٱلْعَٰلَمِينَ",
+          "ref": "البقرة: 131"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَيَقُولُ: «قَدْ كَمَلَ ٱلزَّمَانُ وَٱقْتَرَبَ مَلَكُوتُ ٱللهِ، فَتُوبُوا وَآمِنُوا بِٱلْإِنْجِيلِ».» (مرقس 1:15)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مِنْ ذَلِكَ ٱلزَّمَانِ ٱبْتَدَأَ يَسُوعُ يَكْرِزُ وَيَقُولُ: «تُوبُوا لِأَنَّهُ قَدِ ٱقْتَرَبَ مَلَكُوتُ ٱلسَّمَاوَاتِ».» (متى 4:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما شروط صحة الشهادتين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: العلم بمعناهما، واليقين الجازم، والقبول وعدم الرد، والانقياد والعمل بمقتضاهما، والإخلاص لله، والصدق، والمحبة لله ورسوله وللمؤمنين، والقرآن يبين أن القول بلا عمل ليس إيمانًا كاملًا، والكتاب يبين أن الإيمان بالقلب يصدقه العمل واللسان."
+        },
+        {
+          "t": "q",
+          "x": "فَٱعْلَمْ أَنَّهُۥ لَآ إِلَٰهَ إِلَّا ٱللَّهُ وَٱسْتَغْفِرْ لِذَنۢبِكَ وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ ۗ وَٱللَّهُ يَعْلَمُ مُتَقَلَّبَكُمْ وَمَثْوَىٰكُمْ",
+          "ref": "محمد: 19"
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "q",
+          "x": "۞ قَالَتِ ٱلْأَعْرَابُ ءَامَنَّا ۖ قُل لَّمْ تُؤْمِنُوا۟ وَلَٰكِن قُولُوٓا۟ أَسْلَمْنَا وَلَمَّا يَدْخُلِ ٱلْإِيمَٰنُ فِى قُلُوبِكُمْ ۖ وَإِن تُطِيعُوا۟ ٱللَّهَ وَرَسُولَهُۥ لَا يَلِتْكُم مِّنْ أَعْمَٰلِكُمْ شَيْـًٔا ۚ إِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌ",
+          "ref": "الحجرات: 14"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّكَ إِنِ ٱعْتَرَفْتَ بِفَمِكَ بِٱلرَّبِّ يَسُوعَ، وَآمَنْتَ بِقَلْبِكَ أَنَّ ٱللهَ أَقَامَهُ مِنَ ٱلْأَمْوَاتِ، خَلَصْتَ.» (رومية 10:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ ٱلْقَلْبَ يُؤْمَنُ بِهِ لِلْبِرِّ، وَٱلْفَمَ يُعْتَرَفُ بِهِ لِلْخَلَاصِ.» (رومية 10:10)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: هل يجوز إكراه أحد على الدخول في الإسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لا، فالإيمان لا يصح بالإكراه، والقرآن يقول لا إكراه في الدين قد تبين الرشد من الغي، ويقول أفأنت تكره الناس حتى يكونوا مؤمنين، فالمسلم يبلغ ويدعو بالحكمة والإحسان ويترك القرار لله، والكتاب يبين أن المسيح لم يجبر أحدًا على اتباعه."
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "q",
+          "x": "وَلَوْ شَآءَ رَبُّكَ لَءَامَنَ مَن فِى ٱلْأَرْضِ كُلُّهُمْ جَمِيعًا ۚ أَفَأَنتَ تُكْرِهُ ٱلنَّاسَ حَتَّىٰ يَكُونُوا۟ مُؤْمِنِينَ",
+          "ref": "يونس: 99"
+        },
+        {
+          "t": "q",
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَٱذْهَبُوا وَتَلْمِذُوا جَمِيعَ ٱلْأُمَمِ وَعَمِّدُوهُمْ بِٱسْمِ ٱلْآبِ وَٱلِٱبْنِ وَٱلرُّوحِ ٱلْقُدُسِ.» (متى 28:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: هل يكفي النطق بالشهادتين دون عمل؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لا، فالإسلام التزام وعمل، ومن قال آمن ولم يعمل فقد نقص إيمانه، والقرآن يقول قالت الأعراب آمنا قل لم تؤمنوا ولكن قولوا أسلمنا، ويقرن الإيمان بالعمل الصالح، والكتاب يقول إن الإيمان بلا أعمال ميت، وإن من يقول رب يا رب لا يدخل الملكوت بلا عمل."
+        },
+        {
+          "t": "q",
+          "x": "۞ قَالَتِ ٱلْأَعْرَابُ ءَامَنَّا ۖ قُل لَّمْ تُؤْمِنُوا۟ وَلَٰكِن قُولُوٓا۟ أَسْلَمْنَا وَلَمَّا يَدْخُلِ ٱلْإِيمَٰنُ فِى قُلُوبِكُمْ ۖ وَإِن تُطِيعُوا۟ ٱللَّهَ وَرَسُولَهُۥ لَا يَلِتْكُم مِّنْ أَعْمَٰلِكُمْ شَيْـًٔا ۚ إِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌ",
+          "ref": "الحجرات: 14"
+        },
+        {
+          "t": "q",
+          "x": "بَلَىٰ مَنْ أَسْلَمَ وَجْهَهُۥ لِلَّهِ وَهُوَ مُحْسِنٌۭ فَلَهُۥٓ أَجْرُهُۥ عِندَ رَبِّهِۦ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+          "ref": "البقرة: 112"
+        },
+        {
+          "t": "q",
+          "x": "وَمَن يَبْتَغِ غَيْرَ ٱلْإِسْلَٰمِ دِينًۭا فَلَن يُقْبَلَ مِنْهُ وَهُوَ فِى ٱلْءَاخِرَةِ مِنَ ٱلْخَٰسِرِينَ",
+          "ref": "ال عمران: 85"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَكَذَا ٱلْإِيمَانُ أَيْضًا، إِنْ لَمْ يَكُنْ لَهُ أَعْمَالٌ، مَيِّتٌ فِي ذَاتِهِ.» (يعقوب 2:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««لَيْسَ كُلُّ مَنْ يَقُولُ لِي: يَارَبُّ، يَارَبُّ! يَدْخُلُ مَلَكُوتَ ٱلسَّمَاوَاتِ. بَلِ ٱلَّذِي يَفْعَلُ إِرَادَةَ أَبِي ٱلَّذِي فِي ٱلسَّمَاوَاتِ.» (متى 7:21)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ماذا يجب على من دخل في الإسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أن يغتسل ويتوب من الشرك والذنوب، ويتعلم التوحيد والصلاة والصوم وأحكام الإسلام، ويرد المظالم إلى أهلها، ويكرم والديه وصلة رحمه، ويخالط أهله بالمعروف، والقرآن يأمر بالتوبة والاستغفار والعمل الصالح، والكتاب يدعو إلى التوبة وثمراتها."
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
+        },
+        {
+          "t": "q",
+          "x": "بَلَىٰ مَنْ أَسْلَمَ وَجْهَهُۥ لِلَّهِ وَهُوَ مُحْسِنٌۭ فَلَهُۥٓ أَجْرُهُۥ عِندَ رَبِّهِۦ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+          "ref": "البقرة: 112"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَيَقُولُ: «قَدْ كَمَلَ ٱلزَّمَانُ وَٱقْتَرَبَ مَلَكُوتُ ٱللهِ، فَتُوبُوا وَآمِنُوا بِٱلْإِنْجِيلِ».» (مرقس 1:15)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُمْ بُطْرُسُ: «تُوبُوا وَلْيَعْتَمِدْ كُلُّ وَاحِدٍ مِنْكُمْ عَلَى ٱسْمِ يَسُوعَ ٱلْمَسِيحِ لِغُفْرَانِ ٱلْخَطَايَا، فَتَقْبَلُوا عَطِيَّةَ ٱلرُّوحِ ٱلْقُدُسِ.» (أعمال الرسل 2:38)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف يدخل المرء الإسلام عمليًا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يغتسل ثم يشهد الشهادتين أمام شهود إن تيسر، مع فهم معناهما والتزامهما، ثم يتعلم الصلاة والطهارة، ولا يشترط مكان ولا لغة معينة، والمهم الإخلاص والصدق، والقرآن يبين أن الأعمال بالنيات وأن الله يقبل التوبة، والكتاب يبين أن الله لا يرد من يقبل إليه بقلب صادق."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "q",
+          "x": "بَلَىٰ مَنْ أَسْلَمَ وَجْهَهُۥ لِلَّهِ وَهُوَ مُحْسِنٌۭ فَلَهُۥٓ أَجْرُهُۥ عِندَ رَبِّهِۦ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+          "ref": "البقرة: 112"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «لَيْسَ أَحَدٌ يَضَعُ يَدَهُ عَلَى ٱلْمِحْرَاثِ وَيَنْظُرُ إِلَى ٱلْوَرَاءِ يَصْلُحُ لِمَلَكُوتِ ٱللهِ».» (لوقا 9:62)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ ٱلْقَلْبَ يُؤْمَنُ بِهِ لِلْبِرِّ، وَٱلْفَمَ يُعْتَرَفُ بِهِ لِلْخَلَاصِ.» (رومية 10:10)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué significa entrar en el Islam?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es declarar con la lengua y creer con el corazón que no hay dios sino Dios y que Muhammad es Su enviado, comprometerse con las leyes del Islam y apartarse de toda religión que contradiga el monoteísmo; el Islam es someterse solo a Dios, el Corán dice que es la religión de todos los profetas, y la Biblia llama a la fe, el arrepentimiento y la confianza en Dios."
+        },
+        {
+          "t": "q",
+          "x": "DIOS da testimonio --como [hacen] los ángeles y todos los dotados de conocimiento-- de que no hay deidad sino Él, el Mantenedor de la Equidad: no hay deidad sino Él, el Poderoso, el Realmente Sabio.",
+          "ref": "Corán 3:18"
+        },
+        {
+          "t": "q",
+          "x": "Pues quien busque una religión que no sea la sumisión a Dios, no le será aceptada y en la Otra Vida será de los perdedores.",
+          "ref": "Corán 3:85"
+        },
+        {
+          "t": "q",
+          "x": "Cuando su Sustentador le dijo: “¡Sométete a Mí!”--respondió: “Me someto a [Ti,] el Sustentador de todos los mundos.”",
+          "ref": "Corán 2:131"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y diciendo: El tiempo es cumplido, y el reino de Dios está cerca: arrepentíos, y creed al evangelio.» (Marcos 1:15)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Desde entonces comenzó Jesús á predicar, y á decir: Arrepentíos, que el reino de los cielos se ha acercado.» (Mateo 4:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cuáles son las condiciones de validez de las dos declaraciones?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Conocer su sentido, certeza firme, aceptación sin rechazo, sumisión y obrar según ellas, sinceridad por Dios, verdad y amor a Dios, a Su enviado y a los creyentes; el Corán muestra que la palabra sin obra no es fe completa, y la Biblia que la fe del corazón la confirman la obra y la lengua."
+        },
+        {
+          "t": "q",
+          "x": "Sabe, pues, [Oh hombre,] que no hay más deidad que Dios, y [mientras aún hay tiempo,] pide perdón por tus pecados y por [los de] los creyentes y las creyentes: pues Dios conoce vuestras idas y venidas, y también vuestras morada [de descanso].",
+          "ref": "Corán 47:19"
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "q",
+          "x": "LOS BEDUINOS dicen: “Hemos llegado a creer.”Di[-les, Oh Muhámmad]: “No habéis llegado [aún] a creer; decid, más bien: ‘Nos hemos sometido [externamente]’ –pues la [verdadera] fe no ha entrado aún en vuestros corazones. Pero si obedecéis [realmente] a Dios y a Su Enviado, Él no dejará que se pierda nada de vuestras obras: pues, ciertamente, Dios es indulgente, dispensador de gracia.”",
+          "ref": "Corán 49:14"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Que si confesares con tu boca al Señor Jesús, y creyeres en tu corazón que Dios le levantó de los muertos, serás salvo.» (Romanos 10:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque con el corazón se cree para justicia; mas con la boca se hace confesión para salud.» (Romanos 10:10)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Está permitido forzar a alguien a entrar en el Islam?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: No: la fe no es válida por la fuerza; el Corán dice que no hay coacción en la religión, pues se distinguió el camino recto del extravío, y dice: ¿acaso fuerzas a la gente a ser creyente?; el musulmán comunica e invita con sabiduría y bien y deja la decisión a Dios, y la Biblia muestra que Cristo no obligó a nadie a seguirle."
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "q",
+          "x": "Y [así es:] si tu Sustentador hubiera querido, ciertamente todos los habitantes de la tierra, absolutamente todos, habrían creído: ¿piensas, acaso, que podrías tú obligar a la gente a creer,",
+          "ref": "Corán 10:99"
+        },
+        {
+          "t": "q",
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:» (Mateo 28:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Basta pronunciar las dos declaraciones sin obra?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: No: el Islam es compromiso y obra; quien dice creer y no obra tiene fe deficiente; el Corán dice que los beduinos dijeron creímos, di: no habéis creído, sino decid nos sometimos, y une la fe a la obra buena; la Biblia dice que la fe sin obras está muerta y que quien dice Señor, Señor no entra en el reino sin obrar."
+        },
+        {
+          "t": "q",
+          "x": "LOS BEDUINOS dicen: “Hemos llegado a creer.”Di[-les, Oh Muhámmad]: “No habéis llegado [aún] a creer; decid, más bien: ‘Nos hemos sometido [externamente]’ –pues la [verdadera] fe no ha entrado aún en vuestros corazones. Pero si obedecéis [realmente] a Dios y a Su Enviado, Él no dejará que se pierda nada de vuestras obras: pues, ciertamente, Dios es indulgente, dispensador de gracia.”",
+          "ref": "Corán 49:14"
+        },
+        {
+          "t": "q",
+          "x": "¡No!, en verdad: todo aquel que someta su ser por entero a Dios, y además obre rectamente, tendrá su recompensa junto a su Sustentador; esos nada tienen que temer y no se lamentarán.",
+          "ref": "Corán 2:112"
+        },
+        {
+          "t": "q",
+          "x": "Pues quien busque una religión que no sea la sumisión a Dios, no le será aceptada y en la Otra Vida será de los perdedores.",
+          "ref": "Corán 3:85"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así también la fe, si no tuviere obras, es muerta en sí misma.» (Santiago 2:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No todo el que me dice: Señor, Señor, entrará en el reino de los cielos: mas el que hiciere la voluntad de mi Padre que está en los cielos.» (Mateo 7:21)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Qué debe hacer quien entra en el Islam?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Bañarse, arrepentirse de la asociación y los pecados, aprender el monoteísmo, la oración, el ayuno y las normas del Islam, devolver los derechos a sus dueños, honrar a sus padres y mantener los lazos familiares y tratar a su gente con bien; el Corán manda arrepentirse, pedir perdón y obrar el bien, y la Biblia llama al arrepentimiento y sus frutos."
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "q",
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
+        },
+        {
+          "t": "q",
+          "x": "¡No!, en verdad: todo aquel que someta su ser por entero a Dios, y además obre rectamente, tendrá su recompensa junto a su Sustentador; esos nada tienen que temer y no se lamentarán.",
+          "ref": "Corán 2:112"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y diciendo: El tiempo es cumplido, y el reino de Dios está cerca: arrepentíos, y creed al evangelio.» (Marcos 1:15)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Pedro les dice: Arrepentíos, y bautícese cada uno de vosotros en el nombre de Jesucristo para perdón de los pecados; y recibiréis el don del Espíritu Santo.» (Hechos 2:38)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo entra una persona en el Islam en la práctica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Se baña, luego declara las dos declaraciones ante testigos si es posible, entendiendo y aceptando su sentido, y aprende la oración y la purificación; no se exige lugar ni lengua determinada, pues lo importante es sinceridad y verdad; el Corán dice que las obras son según las intenciones y que Dios acepta el arrepentimiento, y la Biblia que Dios no rechaza al que viene a Él con corazón sincero."
+        },
+        {
+          "t": "q",
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "q",
+          "x": "¡No!, en verdad: todo aquel que someta su ser por entero a Dios, y además obre rectamente, tendrá su recompensa junto a su Sustentador; esos nada tienen que temer y no se lamentarán.",
+          "ref": "Corán 2:112"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús le dijo: Ninguno que poniendo su mano al arado mira atrás, es apto para el reino de Dios.» (Lucas 9:62)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque con el corazón se cree para justicia; mas con la boca se hace confesión para salud.» (Romanos 10:10)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الدخول في الإسلام هو الإقرار بالشهادتين مع العلم واليقين والقبول والعمل، ولا يصح بالإكراه، ولا يكفي النطق دون عمل، وعلى من أسلم الاغتسال والتوبة وتعلم أحكام الإسلام ورد الحقوق وصلة الأرحام، ولا يشترط مكان أو لغة، والمهم الإخلاص والصدق، والله يقبل توبة عباده."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Entrar en el Islam es declarar las dos declaraciones con conocimiento, certeza, aceptación y obra, no es válido por la fuerza ni basta la declaración sin obra; quien se hace musulmán debe bañarse, arrepentirse, aprender las normas del Islam, devolver derechos y mantener los lazos familiares. No se exige lugar ni lengua: lo importante es la sinceridad y la verdad, y Dios acepta el arrepentimiento."
+        }
+      ]
+    }
+  }
+}

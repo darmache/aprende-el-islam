@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0105",
+  "windowId": "catholics",
+  "number": 105,
+  "status": "published",
+  "titles": {
+    "ar": "التعايش بين المسلم والكاثوليكي",
+    "es": "La convivencia entre musulmán y católico"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يؤصل الدرس للتعايش السلمي بين المسلم والكاثوليكي في الأسرة والمجتمع والعمل، وحقوق الجار والزميل، وحدود التعاون المشروع، ودور المسلم في تقديم صورة صادقة عن الإسلام، وثمار العيش المشترك."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección fundamenta la convivencia pacífica entre musulmán y católico en la familia, la sociedad y el trabajo, los derechos del vecino y del compañero, los límites de la cooperación legítima, el papel del musulmán en dar una imagen sincera del Islam y los frutos del vivir común."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما أساس التعايش بين المسلم والكاثوليكي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أساسه أن الناس كلهم من نفس واحدة وأن الله خلقهم شعوبًا وقبائل ليتعارفوا، وأن الإكراه في الدين ممنوع، فلكل عقيدته وحسابه لله، والتعامل بالعدل والبر وحسن الخلق، والقرآن يأمر بالبر والقسط مع من لم يقاتلنا، والكتاب يأمر بمعاملة الناس كما نحب أن يعاملونا."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍۢ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًۭا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌۭ",
+          "ref": "الحجرات: 13"
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَكُلُّ مَا تُرِيدُونَ أَنْ يَفْعَلَ ٱلنَّاسُ بِكُمُ ٱفْعَلُوا هَكَذَا أَنْتُمْ أَيْضًا بِهِمْ، لِأَنَّ هَذَا هُوَ ٱلنَّامُوسُ وَٱلْأَنْبِيَاءُ.» (متى 7:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما حقوق الجار الكاثوليكي على المسلم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: له حق الجوار والإحسان والهدية وزيارة المريض وستر العورة وعدم إيذائه، وقد أوصى النبي ﷺ بالجار حتى ظن الصحابة أنه سيورث، والقرآن يأمر بعبادة الله وبالوالدين والإحسان بالجار، والكتاب يأمر بمحبة القريب وإكرام الغريب."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَٱعْبُدُوا۟ ٱللَّهَ وَلَا تُشْرِكُوا۟ بِهِۦ شَيْـًۭٔا ۖ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًۭا وَبِذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَٱلْجَارِ ذِى ٱلْقُرْبَىٰ وَٱلْجَارِ ٱلْجُنُبِ وَٱلصَّاحِبِ بِٱلْجَنۢبِ وَٱبْنِ ٱلسَّبِيلِ وَمَا مَلَكَتْ أَيْمَٰنُكُمْ ۗ إِنَّ ٱللَّهَ لَا يُحِبُّ مَن كَانَ مُخْتَالًۭا فَخُورًا",
+          "ref": "النساء: 36"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ أَخَذْنَا مِيثَٰقَ بَنِىٓ إِسْرَٰٓءِيلَ لَا تَعْبُدُونَ إِلَّا ٱللَّهَ وَبِٱلْوَٰلِدَيْنِ إِحْسَانًۭا وَذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَقُولُوا۟ لِلنَّاسِ حُسْنًۭا وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ ثُمَّ تَوَلَّيْتُمْ إِلَّا قَلِيلًۭا مِّنكُمْ وَأَنتُم مُّعْرِضُونَ",
+          "ref": "البقرة: 83"
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَحِبُّوا ٱلْغَرِيبَ لِأَنَّكُمْ كُنْتُمْ غُرَبَاءَ فِي أَرْضِ مِصْرَ.» (تثنية 10:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَكُلُّ مَا تُرِيدُونَ أَنْ يَفْعَلَ ٱلنَّاسُ بِكُمُ ٱفْعَلُوا هَكَذَا أَنْتُمْ أَيْضًا بِهِمْ، لِأَنَّ هَذَا هُوَ ٱلنَّامُوسُ وَٱلْأَنْبِيَاءُ.» (متى 7:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: كيف يتعايش المسلم مع الكاثوليكي في العمل والدراسة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: بالإتقان والأمانة واحترام المواعيد، والتعاون في المصالح المشروعة، وترك الجدال العقيم والسخرية، والاعتذار عن مشاركة الحرام بلطف، وحفظ خصوصية عقيدته دون فرضها، والقرآن يكرم بني آدم جميعًا ويأمر بالعدل والإحسان، والكتاب يأمر بالتواضع وحسن الخلق."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَلَقَدْ كَرَّمْنَا بَنِىٓ ءَادَمَ وَحَمَلْنَٰهُمْ فِى ٱلْبَرِّ وَٱلْبَحْرِ وَرَزَقْنَٰهُم مِّنَ ٱلطَّيِّبَٰتِ وَفَضَّلْنَٰهُمْ عَلَىٰ كَثِيرٍۢ مِّمَّنْ خَلَقْنَا تَفْضِيلًۭا",
+          "ref": "الإسراء: 70"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ لِلَّهِ شُهَدَآءَ بِٱلْقِسْطِ ۖ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ عَلَىٰٓ أَلَّا تَعْدِلُوا۟ ۚ ٱعْدِلُوا۟ هُوَ أَقْرَبُ لِلتَّقْوَىٰ ۖ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ خَبِيرٌۢ بِمَا تَعْمَلُونَ",
+          "ref": "المائـدة: 8"
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّ ٱللَّهَ يَأْمُرُ بِٱلْعَدْلِ وَٱلْإِحْسَٰنِ وَإِيتَآئِ ذِى ٱلْقُرْبَىٰ وَيَنْهَىٰ عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ وَٱلْبَغْىِ ۚ يَعِظُكُمْ لَعَلَّكُمْ تَذَكَّرُونَ",
+          "ref": "النحل: 90"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَادِّينَ بَعْضُكُمْ بَعْضًا بِٱلْمَحَبَّةِ ٱلْأَخَوِيَّةِ، مُقَدِّمِينَ بَعْضُكُمْ بَعْضًا فِي ٱلْكَرَامَةِ.» (رومية 12:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكُونُوا لُطَفَاءَ بَعْضُكُمْ نَحْوَ بَعْضٍ، شَفُوقِينَ، مُتَسَامِحِينَ كَمَا سَامَحَكُمُ ٱللهُ أَيْضًا فِي ٱلْمَسِيحِ.» (أفسس 4:32)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما حدود التعايش المشروع في الإسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يجوز التعايش والتعاون والبر والعدل، ولا يجوز الإقرار بالشرك ولا المشاركة في الشعائر المخالفة ولا الرضا بالحرام ولا الولاء لمن يقاتل المسلمين، والقرآن يفرق بين من لم يقاتلنا ومن قاتلنا وأخرجنا من ديارنا، والكتاب ينهى عن مخالطة المفسدين في شرورهم."
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ قَٰتَلُوكُمْ فِى ٱلدِّينِ وَأَخْرَجُوكُم مِّن دِيَٰرِكُمْ وَظَٰهَرُوا۟ عَلَىٰٓ إِخْرَاجِكُمْ أَن تَوَلَّوْهُمْ ۚ وَمَن يَتَوَلَّهُمْ فَأُو۟لَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ",
+          "ref": "الممتحنة: 9"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تُحِلُّوا۟ شَعَٰٓئِرَ ٱللَّهِ وَلَا ٱلشَّهْرَ ٱلْحَرَامَ وَلَا ٱلْهَدْىَ وَلَا ٱلْقَلَٰٓئِدَ وَلَآ ءَآمِّينَ ٱلْبَيْتَ ٱلْحَرَامَ يَبْتَغُونَ فَضْلًۭا مِّن رَّبِّهِمْ وَرِضْوَٰنًۭا ۚ وَإِذَا حَلَلْتُمْ فَٱصْطَادُوا۟ ۚ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ أَن صَدُّوكُمْ عَنِ ٱلْمَسْجِدِ ٱلْحَرَامِ أَن تَعْتَدُوا۟ ۘ وَتَعَاوَنُوا۟ عَلَى ٱلْبِرِّ وَٱلتَّقْوَىٰ ۖ وَلَا تَعَاوَنُوا۟ عَلَى ٱلْإِثْمِ وَٱلْعُدْوَٰنِ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۖ إِنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+          "ref": "المائـدة: 2"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تُجَازُوا أَحَدًا عَنْ شَرٍّ بِشَرٍّ. مُعْتَنِينَ بِأُمُورٍ حَسَنَةٍ قُدَّامَ جَمِيعِ ٱلنَّاسِ.» (رومية 12:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما دور المسلم في تقديم صورة صادقة عن الإسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أن يكون سفيرًا لدينه بصدقه وأمانته ورحمته وابتسامته، فالناس يحكمون على الإسلام بأخلاق أهله أكثر من خطبهم، وأن يرد الشبهات بالحلم والدليل، والقرآن يمدح من يدعو بالحكمة والموعظة الحسنة، والكتاب يأمر بالاستعداد للجواب بوداعة ومخافة."
+        },
+        {
+          "t": "q",
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
+        },
+        {
+          "t": "q",
+          "x": "فَبِمَا رَحْمَةٍۢ مِّنَ ٱللَّهِ لِنتَ لَهُمْ ۖ وَلَوْ كُنتَ فَظًّا غَلِيظَ ٱلْقَلْبِ لَٱنفَضُّوا۟ مِنْ حَوْلِكَ ۖ فَٱعْفُ عَنْهُمْ وَٱسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِى ٱلْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَوَكِّلِينَ",
+          "ref": "ال عمران: 159"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَسْتَوِى ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُ ۚ ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ فَإِذَا ٱلَّذِى بَيْنَكَ وَبَيْنَهُۥ عَدَٰوَةٌۭ كَأَنَّهُۥ وَلِىٌّ حَمِيمٌۭ",
+          "ref": "فصلت: 34"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ما ثمار التعايش السلمي بين المسلمين والكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يعم الأمن وتصان الأرواح والأموال والأعراض، وتزدهر المصالح وتقل الكراهية، ويتعاون الجميع في الخير ومقاومة الفساد وتوعية الأجيال، والقرآن يأمر بالصلح ويحبه، والكتاب يبين أن صانعي السلام أبناء الله وأن ثمر البر يزرع في السلام."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَإِن جَنَحُوا۟ لِلسَّلْمِ فَٱجْنَحْ لَهَا وَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+          "ref": "الأنفال: 61"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+          "ref": "الحجرات: 10"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تُحِلُّوا۟ شَعَٰٓئِرَ ٱللَّهِ وَلَا ٱلشَّهْرَ ٱلْحَرَامَ وَلَا ٱلْهَدْىَ وَلَا ٱلْقَلَٰٓئِدَ وَلَآ ءَآمِّينَ ٱلْبَيْتَ ٱلْحَرَامَ يَبْتَغُونَ فَضْلًۭا مِّن رَّبِّهِمْ وَرِضْوَٰنًۭا ۚ وَإِذَا حَلَلْتُمْ فَٱصْطَادُوا۟ ۚ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ أَن صَدُّوكُمْ عَنِ ٱلْمَسْجِدِ ٱلْحَرَامِ أَن تَعْتَدُوا۟ ۘ وَتَعَاوَنُوا۟ عَلَى ٱلْبِرِّ وَٱلتَّقْوَىٰ ۖ وَلَا تَعَاوَنُوا۟ عَلَى ٱلْإِثْمِ وَٱلْعُدْوَٰنِ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۖ إِنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+          "ref": "المائـدة: 2"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَثَمَرُ ٱلْبِرِّ يُزْرَعُ فِي ٱلسَّلَامِ مِنَ ٱلَّذِينَ يَفْعَلُونَ ٱلسَّلَامَ.» (يعقوب 3:18)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Cuál es la base de la convivencia entre musulmán y católico?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Su base es que la gente viene de un solo ser, que Dios los creó pueblos y tribus para conocerse y que la coacción en la religión está prohibida: cada uno tiene su fe y su juicio es de Dios, y el trato es justo y bondadoso; el Corán manda bondad y justicia con quien no nos combate, y la Biblia manda tratar a los demás como queremos ser tratados."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh gentes! Ciertamente, os hemos creado a todos de varón y hembra, y os hemos hecho naciones y tribus, para que os reconozcáis unos a otros. Realmente, el más noble de vosotros ante Dios es aquel que es más profundamente consciente de Él. Ciertamente, Dios es omnisciente, consciente de todo.",
+          "ref": "Corán 49:13"
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.» (Mateo 7:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Qué derechos tiene el vecino católico sobre el musulmán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Tiene derecho al buen vecindario, la bondad, el regalo, la visita al enfermo, cubrir sus faltas y no dañarlo; el Profeta recomendó tanto al vecino que los compañeros pensaron que lo haría heredar; el Corán manda adorar a Dios, ser bueno con los padres y hacer el bien al vecino, y la Biblia manda amar al prójimo y honrar al extranjero."
+        },
+        {
+          "t": "q",
+          "x": "Y ADORAD [sólo] a Dios y no atribuyáis divinidad, en modo alguno, a nada junto con Él.Y haced el bien a vuestros padres, a los parientes, a los huérfanos, a los pobres, al vecino que es de vuestra gente y al vecino que es un extraño, al compañero que tenéis al lado, al viajero y a aquellos que vuestras diestras poseen.En verdad, Dios no ama a quienes, llenos de engreimiento, actúan de forma jactanciosa;",
+          "ref": "Corán 4:36"
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que aceptamos este solemne compromiso de [vosotros,] los hijos de Israel: “No adoraréis sino a Dios; haréis el bien a vuestros padres y parientes, a los huérfanos y a los pobres; hablaréis a la gente de buena manera; seréis constantes en la oración; y gastaréis en limosnas.” Y sin embargo, a excepción de unos pocos, os apartasteis: pues sois gente obstinada.",
+          "ref": "Corán 2:83"
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Amaréis pues al extranjero: porque extranjeros fuisteis vosotros en tierra de Egipto.» (Deuteronomio 10:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.» (Mateo 7:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cómo convive el musulmán con el católico en el trabajo y el estudio?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Con perfección, lealtad y respeto de los horarios, cooperando en intereses lícitos, dejando la discusión estéril y la burla, excusándose con delicadeza de participar en lo ilícito y guardando su fe sin imponerla; el Corán honra a todos los hijos de Adán y manda justicia y benevolencia, y la Biblia manda humildad y buen carácter."
+        },
+        {
+          "t": "q",
+          "x": "PUES, EN VERDAD, hemos honrado a los hijos de Adán, y los hemos llevado por tierra y por mar, y les hemos dado sustento de las cosas buenas de la vida, y les hemos favorecido por encima de gran parte de Nuestra creación:",
+          "ref": "Corán 17:70"
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Sed firmes en vuestra lealtad a Dios, dando testimonio de la verdad con toda equidad; y que el odio hacia otros no os haga desviaros de la justicia. Sed justos: esto es lo más afín a la consciencia de Dios. Y manteneos conscientes de Dios: en verdad, Dios está bien informado de todo cuanto hacéis.",
+          "ref": "Corán 5:8"
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, Dios ordena la justicia, hacer el bien, y la generosidad para con el prójimo; y prohibe la indecencia y todo lo que va en contra de la razón, así como la envidia; [y] os exhorta [con insistencia] para que tengáis [todo esto] presente.",
+          "ref": "Corán 16:90"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Amándoos los unos á los otros con caridad fraternal; previniéndoos con honra los unos á los otros;» (Romanos 12:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Antes sed los unos con los otros benignos, misericordiosos, perdonándoos los unos á los otros, como también Dios os perdonó en Cristo.» (Efesios 4:32)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cuáles son los límites de la convivencia legítima en el Islam?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Se permite la convivencia, la cooperación, la bondad y la justicia, y no se permite aprobar la asociación, participar en ritos contrarios, aceptar lo ilícito ni aliarse con quien combate a los musulmanes; el Corán distingue a quien no nos combate de quien nos combate y nos expulsa de nuestras casas, y la Biblia prohíbe asociarse a los corruptos en sus males."
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "q",
+          "x": "Dios sólo os prohibe que toméis por amigos a aquellos que os combaten por causa de [vuestra] religión, y que os expulsan de vuestros hogares, o que ayudan [a otros] a expulsaros: ¡y quienes [de vosotros] los tomen por amigos –esos, precisamente, son los verdaderos malhechores!",
+          "ref": "Corán 60:9"
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! No profanéis los símbolos que Dios ha establecido, ni el mes sagrado [de la Peregrinación], ni las ofrendas engalanadas, ni a quienes acuden al Templo Inviolable buscando el favor de su Sustentador y Su complacencia; y [sólo] una vez finalizada vuestra peregrinación podréis cazar.Y no dejéis que vuestro odio hacia aquellos que os impiden el acceso a la Casa Inviolable de Adoración os lleve a transgredir: sino al contrario, colaborad en fomentar la virtud y la consciencia de Dios, y no colaboréis en fomentar la maldad y la enemistad; y manteneos conscientes de Dios: ¡pues, ciertamente, Dios es severo castigando!",
+          "ref": "Corán 5:2"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No paguéis á nadie mal por mal; procurad lo bueno delante de todos los hombres.» (Romanos 12:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cuál es el papel del musulmán en dar una imagen sincera del Islam?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Ser embajador de su religión con su verdad, lealtad, compasión y sonrisa, pues la gente juzga el Islam por la conducta de su gente más que por sus discursos, y responder a las dudas con calma y prueba; el Corán alaba a quien invita con sabiduría y buena exhortación, y la Biblia manda estar dispuesto a responder con mansedumbre y respeto."
+        },
+        {
+          "t": "q",
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
+        },
+        {
+          "t": "q",
+          "x": "Y fue por una misericordia de Dios, que trataste [Oh Profeta] con suavidad a tus seguidores: porque si hubieras sido severo y duro de corazón, ciertamente, se habrían apartado de ti. Así pues, perdónales y pide perdón por ellos.Y consulta con ellos en todos los asuntos de interés público; luego, cuando hayas tomado una decisión, pon tu confianza en Dios: pues, ciertamente, Dios ama a quienes ponen su confianza en Él.",
+          "ref": "Corán 3:159"
+        },
+        {
+          "t": "q",
+          "x": "Pero [como] el bien y el mal no pueden equipararse, repele [el mal] con algo que sea mejor --¡y, he ahí, que aquel entre el cual y tú existía enemistad [se volverá entonces] como si [siempre] hubiera estado cercano [a ti], un verdadero amigo!",
+          "ref": "Corán 41:34"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Qué frutos da la convivencia pacífica entre musulmanes y católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Da seguridad, protege vidas, bienes y honores, prosperan los intereses, disminuye el odio y todos cooperan en el bien, contra la corrupción y en educar a las generaciones; el Corán manda la paz y la ama, y la Biblia dice que los que hacen la paz son hijos de Dios y que el fruto de la justicia se siembra en paz."
+        },
+        {
+          "t": "q",
+          "x": "Pero si se inclinan a la paz, inclínate tú también, y confía en Dios: ¡en verdad, sólo Él todo lo oye, todo lo sabe!",
+          "ref": "Corán 8:61"
+        },
+        {
+          "t": "q",
+          "x": "Todos los creyentes son hermanos. Por tanto, reconciliad a vuestros hermanos [cuando estén enemistados], y sed conscientes de Dios, para que seáis agraciados con Su misericordia.",
+          "ref": "Corán 49:10"
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! No profanéis los símbolos que Dios ha establecido, ni el mes sagrado [de la Peregrinación], ni las ofrendas engalanadas, ni a quienes acuden al Templo Inviolable buscando el favor de su Sustentador y Su complacencia; y [sólo] una vez finalizada vuestra peregrinación podréis cazar.Y no dejéis que vuestro odio hacia aquellos que os impiden el acceso a la Casa Inviolable de Adoración os lleve a transgredir: sino al contrario, colaborad en fomentar la virtud y la consciencia de Dios, y no colaboréis en fomentar la maldad y la enemistad; y manteneos conscientes de Dios: ¡pues, ciertamente, Dios es severo castigando!",
+          "ref": "Corán 5:2"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y el fruto de justicia se siembra en paz para aquellos que hacen paz.» (Santiago 3:18)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التعايش بين المسلم والكاثوليكي يقوم على وحدة الأصل وحرية العقيدة والعدل والبر وحسن الجوار، مع حفظ حدود الولاء وعدم الرضا بالحرام. والمسلم يقدم صورة صادقة لدينه بخلقه ودليله، وثمرة ذلك أمن المجتمعات وازدهار المصالح وتعاون الجميع في الخير والسلام."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La convivencia entre musulmán y católico se basa en la unidad de origen, la libertad de fe, la justicia, la bondad y el buen vecindario, guardando los límites de lealtad y sin aprobar lo ilícito. El musulmán da una imagen sincera de su religión con su carácter y su prueba, y su fruto es la seguridad, la prosperidad y la cooperación de todos en el bien y la paz."
+        }
+      ]
+    }
+  }
+}

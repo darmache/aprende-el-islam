@@ -1,0 +1,389 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0093",
+  "windowId": "catholics",
+  "number": 93,
+  "status": "published",
+  "titles": {
+    "ar": "الطلاق والمعاودة عند الكاثوليك",
+    "es": "El divorcio y la reconciliación"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتناول الدرس موقف الكنيسة الكاثوليكية من الطلاق ومنعها له وبدائلها للمتخاصمين، وموقف الإسلام من الطلاق وأحكامه وإجراءاته والرجعة، ونظرته إلى المعاودة والإصلاح بعد الفراق."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección trata la postura de la Iglesia católica ante el divorcio y su prohibición, las alternativas para los esposos en conflicto, la posición del Islam ante el divorcio, sus normas, trámites y el retorno, y su visión de la reconciliación tras la separación."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما موقف الكنيسة الكاثوليكية من الطلاق؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: تمنعه الكنيسة لأن الزواج سر دائم لا ينفصم، فلا يُحل عقد الزواج الصحيح، لكنها تسمح بالانفصال الجسدي في حالات خطيرة مع بقاء العقد، وتعلن بطلان الزواج إذا ثبت خلل في أصله، والقرآن يقرر أن الطلاق مرتان بإحسان وأن الإصلاح مقدم، والكتاب يقول ما جمعه الله لا يفرقه إنسان."
+        },
+        {
+          "t": "q",
+          "x": "ٱلطَّلَٰقُ مَرَّتَانِ ۖ فَإِمْسَاكٌۢ بِمَعْرُوفٍ أَوْ تَسْرِيحٌۢ بِإِحْسَٰنٍۢ ۗ وَلَا يَحِلُّ لَكُمْ أَن تَأْخُذُوا۟ مِمَّآ ءَاتَيْتُمُوهُنَّ شَيْـًٔا إِلَّآ أَن يَخَافَآ أَلَّا يُقِيمَا حُدُودَ ٱللَّهِ ۖ فَإِنْ خِفْتُمْ أَلَّا يُقِيمَا حُدُودَ ٱللَّهِ فَلَا جُنَاحَ عَلَيْهِمَا فِيمَا ٱفْتَدَتْ بِهِۦ ۗ تِلْكَ حُدُودُ ٱللَّهِ فَلَا تَعْتَدُوهَا ۚ وَمَن يَتَعَدَّ حُدُودَ ٱللَّهِ فَأُو۟لَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ",
+          "ref": "البقرة: 229"
+        },
+        {
+          "t": "q",
+          "x": "وَإِنْ خِفْتُمْ شِقَاقَ بَيْنِهِمَا فَٱبْعَثُوا۟ حَكَمًۭا مِّنْ أَهْلِهِۦ وَحَكَمًۭا مِّنْ أَهْلِهَآ إِن يُرِيدَآ إِصْلَٰحًۭا يُوَفِّقِ ٱللَّهُ بَيْنَهُمَآ ۗ إِنَّ ٱللَّهَ كَانَ عَلِيمًا خَبِيرًۭا",
+          "ref": "النساء: 35"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذًا لَيْسَا بَعْدُ ٱثْنَيْنِ بَلْ جَسَدٌ وَاحِدٌ. فَٱلَّذِي جَمَعَهُ ٱللهُ لَا يُفَرِّقُهُ إِنْسَانٌ».» (متى 19:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِذَلِكَ يَتْرُكُ ٱلرَّجُلُ أَبَاهُ وَأُمَّهُ وَيَلْتَصِقُ بِٱمْرَأَتِهِ وَيَكُونَانِ جَسَدًا وَاحِدًا.» (تكوين 2:24)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما البديل الذي تقدمه الكنيسة للأزواج المتخاصمين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: تقدم الإرشاد الأسري والمصالحة والصلاة المشتركة والاعتراف، وتلجأ إلى المحاكم الكنسية لدرس بطلان الزواج، وتدعو الزوجين إلى الصبر والتسامح، والقرآن يأمر بالإصلاح بحكم من أهله وحكم من أهلها، والكتاب يدعو إلى المحبة والغفران وعدم الإضرار."
+        },
+        {
+          "t": "q",
+          "x": "وَإِنْ خِفْتُمْ شِقَاقَ بَيْنِهِمَا فَٱبْعَثُوا۟ حَكَمًۭا مِّنْ أَهْلِهِۦ وَحَكَمًۭا مِّنْ أَهْلِهَآ إِن يُرِيدَآ إِصْلَٰحًۭا يُوَفِّقِ ٱللَّهُ بَيْنَهُمَآ ۗ إِنَّ ٱللَّهَ كَانَ عَلِيمًا خَبِيرًۭا",
+          "ref": "النساء: 35"
+        },
+        {
+          "t": "q",
+          "x": "وَإِنِ ٱمْرَأَةٌ خَافَتْ مِنۢ بَعْلِهَا نُشُوزًا أَوْ إِعْرَاضًۭا فَلَا جُنَاحَ عَلَيْهِمَآ أَن يُصْلِحَا بَيْنَهُمَا صُلْحًۭا ۚ وَٱلصُّلْحُ خَيْرٌۭ ۗ وَأُحْضِرَتِ ٱلْأَنفُسُ ٱلشُّحَّ ۚ وَإِن تُحْسِنُوا۟ وَتَتَّقُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًۭا",
+          "ref": "النساء: 128"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذًا لَيْسَا بَعْدُ ٱثْنَيْنِ بَلْ جَسَدٌ وَاحِدٌ. فَٱلَّذِي جَمَعَهُ ٱللهُ لَا يُفَرِّقُهُ إِنْسَانٌ».» (متى 19:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَكُلُّ مَا تُرِيدُونَ أَنْ يَفْعَلَ ٱلنَّاسُ بِكُمُ ٱفْعَلُوا هَكَذَا أَنْتُمْ أَيْضًا بِهِمْ، لِأَنَّ هَذَا هُوَ ٱلنَّامُوسُ وَٱلْأَنْبِيَاءُ.» (متى 7:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: متى يبيح الإسلام الطلاق؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يبيحه عند استحالة العشرة وفشل الإصلاح، مع الإحسان وعدم الإضرار، والقرآن يقول الطلاق مرتان فإمساك بمعروف أو تسريح بإحسان، ويأمر بالإشهاد ومراعاة العدة، ويجعل للزوجة حق الخلع والمخالعة، والكتاب يقرر دوام الزواج ويدين الظلم والإضرار."
+        },
+        {
+          "t": "q",
+          "x": "ٱلطَّلَٰقُ مَرَّتَانِ ۖ فَإِمْسَاكٌۢ بِمَعْرُوفٍ أَوْ تَسْرِيحٌۢ بِإِحْسَٰنٍۢ ۗ وَلَا يَحِلُّ لَكُمْ أَن تَأْخُذُوا۟ مِمَّآ ءَاتَيْتُمُوهُنَّ شَيْـًٔا إِلَّآ أَن يَخَافَآ أَلَّا يُقِيمَا حُدُودَ ٱللَّهِ ۖ فَإِنْ خِفْتُمْ أَلَّا يُقِيمَا حُدُودَ ٱللَّهِ فَلَا جُنَاحَ عَلَيْهِمَا فِيمَا ٱفْتَدَتْ بِهِۦ ۗ تِلْكَ حُدُودُ ٱللَّهِ فَلَا تَعْتَدُوهَا ۚ وَمَن يَتَعَدَّ حُدُودَ ٱللَّهِ فَأُو۟لَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ",
+          "ref": "البقرة: 229"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلنَّبِىُّ إِذَا طَلَّقْتُمُ ٱلنِّسَآءَ فَطَلِّقُوهُنَّ لِعِدَّتِهِنَّ وَأَحْصُوا۟ ٱلْعِدَّةَ ۖ وَٱتَّقُوا۟ ٱللَّهَ رَبَّكُمْ ۖ لَا تُخْرِجُوهُنَّ مِنۢ بُيُوتِهِنَّ وَلَا يَخْرُجْنَ إِلَّآ أَن يَأْتِينَ بِفَٰحِشَةٍۢ مُّبَيِّنَةٍۢ ۚ وَتِلْكَ حُدُودُ ٱللَّهِ ۚ وَمَن يَتَعَدَّ حُدُودَ ٱللَّهِ فَقَدْ ظَلَمَ نَفْسَهُۥ ۚ لَا تَدْرِى لَعَلَّ ٱللَّهَ يُحْدِثُ بَعْدَ ذَٰلِكَ أَمْرًۭا",
+          "ref": "الطلاق: 1"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا طَلَّقْتُمُ ٱلنِّسَآءَ فَبَلَغْنَ أَجَلَهُنَّ فَأَمْسِكُوهُنَّ بِمَعْرُوفٍ أَوْ سَرِّحُوهُنَّ بِمَعْرُوفٍۢ ۚ وَلَا تُمْسِكُوهُنَّ ضِرَارًۭا لِّتَعْتَدُوا۟ ۚ وَمَن يَفْعَلْ ذَٰلِكَ فَقَدْ ظَلَمَ نَفْسَهُۥ ۚ وَلَا تَتَّخِذُوٓا۟ ءَايَٰتِ ٱللَّهِ هُزُوًۭا ۚ وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ وَمَآ أَنزَلَ عَلَيْكُم مِّنَ ٱلْكِتَٰبِ وَٱلْحِكْمَةِ يَعِظُكُم بِهِۦ ۚ وَٱتَّقُوا۟ ٱللَّهَ وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ بِكُلِّ شَىْءٍ عَلِيمٌۭ",
+          "ref": "البقرة: 231"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذًا لَيْسَا بَعْدُ ٱثْنَيْنِ بَلْ جَسَدٌ وَاحِدٌ. فَٱلَّذِي جَمَعَهُ ٱللهُ لَا يُفَرِّقُهُ إِنْسَانٌ».» (متى 19:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَكُلُّ مَا تُرِيدُونَ أَنْ يَفْعَلَ ٱلنَّاسُ بِكُمُ ٱفْعَلُوا هَكَذَا أَنْتُمْ أَيْضًا بِهِمْ، لِأَنَّ هَذَا هُوَ ٱلنَّامُوسُ وَٱلْأَنْبِيَاءُ.» (متى 7:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما إجراءات الطلاق في الإسلام وما معنى الرجعة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يقع الطلاق بالإرادة أو الحكم، ويلزم الإشهاد والعدة، وللزوج أن يراجع زوجته في الطلاق الرجعي قبل انقضاء العدة بغير عقد جديد، أما بعد الثلاث فلا تحل له حتى تنكح زوجًا غيره، والقرآن يقرر ذلك ويأمر بأداء الحقوق، والكتاب يدعو إلى حفظ العهد والإصلاح."
+        },
+        {
+          "t": "q",
+          "x": "ٱلطَّلَٰقُ مَرَّتَانِ ۖ فَإِمْسَاكٌۢ بِمَعْرُوفٍ أَوْ تَسْرِيحٌۢ بِإِحْسَٰنٍۢ ۗ وَلَا يَحِلُّ لَكُمْ أَن تَأْخُذُوا۟ مِمَّآ ءَاتَيْتُمُوهُنَّ شَيْـًٔا إِلَّآ أَن يَخَافَآ أَلَّا يُقِيمَا حُدُودَ ٱللَّهِ ۖ فَإِنْ خِفْتُمْ أَلَّا يُقِيمَا حُدُودَ ٱللَّهِ فَلَا جُنَاحَ عَلَيْهِمَا فِيمَا ٱفْتَدَتْ بِهِۦ ۗ تِلْكَ حُدُودُ ٱللَّهِ فَلَا تَعْتَدُوهَا ۚ وَمَن يَتَعَدَّ حُدُودَ ٱللَّهِ فَأُو۟لَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ",
+          "ref": "البقرة: 229"
+        },
+        {
+          "t": "q",
+          "x": "فَإِن طَلَّقَهَا فَلَا تَحِلُّ لَهُۥ مِنۢ بَعْدُ حَتَّىٰ تَنكِحَ زَوْجًا غَيْرَهُۥ ۗ فَإِن طَلَّقَهَا فَلَا جُنَاحَ عَلَيْهِمَآ أَن يَتَرَاجَعَآ إِن ظَنَّآ أَن يُقِيمَا حُدُودَ ٱللَّهِ ۗ وَتِلْكَ حُدُودُ ٱللَّهِ يُبَيِّنُهَا لِقَوْمٍۢ يَعْلَمُونَ",
+          "ref": "البقرة: 230"
+        },
+        {
+          "t": "q",
+          "x": "وَٱلْمُطَلَّقَٰتُ يَتَرَبَّصْنَ بِأَنفُسِهِنَّ ثَلَٰثَةَ قُرُوٓءٍۢ ۚ وَلَا يَحِلُّ لَهُنَّ أَن يَكْتُمْنَ مَا خَلَقَ ٱللَّهُ فِىٓ أَرْحَامِهِنَّ إِن كُنَّ يُؤْمِنَّ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ ۚ وَبُعُولَتُهُنَّ أَحَقُّ بِرَدِّهِنَّ فِى ذَٰلِكَ إِنْ أَرَادُوٓا۟ إِصْلَٰحًۭا ۚ وَلَهُنَّ مِثْلُ ٱلَّذِى عَلَيْهِنَّ بِٱلْمَعْرُوفِ ۚ وَلِلرِّجَالِ عَلَيْهِنَّ دَرَجَةٌۭ ۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
+          "ref": "البقرة: 228"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذًا لَيْسَا بَعْدُ ٱثْنَيْنِ بَلْ جَسَدٌ وَاحِدٌ. فَٱلَّذِي جَمَعَهُ ٱللهُ لَا يُفَرِّقُهُ إِنْسَانٌ».» (متى 19:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَكُلُّ مَا تُرِيدُونَ أَنْ يَفْعَلَ ٱلنَّاسُ بِكُمُ ٱفْعَلُوا هَكَذَا أَنْتُمْ أَيْضًا بِهِمْ، لِأَنَّ هَذَا هُوَ ٱلنَّامُوسُ وَٱلْأَنْبِيَاءُ.» (متى 7:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: كيف تتعامل الكنيسة مع المطلقين والمتزوجين مدنيًا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لا تعترف الكنيسة بالزواج المدني لغير المعمدين أو لغير الملتزمين بالصيغة الكنسية، ولا تمنح سر الزواج لمن سبق له زواج صحيح ما لم يثبت بطلانه، وتحرم المطلقين المتزوجين مدنيًا من المناولة أحيانًا مع دعوتهم للتوبة، والقرآن يقرر لكل حال حكمها والله غفور رحيم."
+        },
+        {
+          "t": "q",
+          "x": "ٱلطَّلَٰقُ مَرَّتَانِ ۖ فَإِمْسَاكٌۢ بِمَعْرُوفٍ أَوْ تَسْرِيحٌۢ بِإِحْسَٰنٍۢ ۗ وَلَا يَحِلُّ لَكُمْ أَن تَأْخُذُوا۟ مِمَّآ ءَاتَيْتُمُوهُنَّ شَيْـًٔا إِلَّآ أَن يَخَافَآ أَلَّا يُقِيمَا حُدُودَ ٱللَّهِ ۖ فَإِنْ خِفْتُمْ أَلَّا يُقِيمَا حُدُودَ ٱللَّهِ فَلَا جُنَاحَ عَلَيْهِمَا فِيمَا ٱفْتَدَتْ بِهِۦ ۗ تِلْكَ حُدُودُ ٱللَّهِ فَلَا تَعْتَدُوهَا ۚ وَمَن يَتَعَدَّ حُدُودَ ٱللَّهِ فَأُو۟لَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ",
+          "ref": "البقرة: 229"
+        },
+        {
+          "t": "q",
+          "x": "وَإِنْ خِفْتُمْ شِقَاقَ بَيْنِهِمَا فَٱبْعَثُوا۟ حَكَمًۭا مِّنْ أَهْلِهِۦ وَحَكَمًۭا مِّنْ أَهْلِهَآ إِن يُرِيدَآ إِصْلَٰحًۭا يُوَفِّقِ ٱللَّهُ بَيْنَهُمَآ ۗ إِنَّ ٱللَّهَ كَانَ عَلِيمًا خَبِيرًۭا",
+          "ref": "النساء: 35"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذًا لَيْسَا بَعْدُ ٱثْنَيْنِ بَلْ جَسَدٌ وَاحِدٌ. فَٱلَّذِي جَمَعَهُ ٱللهُ لَا يُفَرِّقُهُ إِنْسَانٌ».» (متى 19:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ما نظرة الإسلام إلى المعاودة بعد الطلاق؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يشجع الإسلام على الرجعة والإصلاح قبل انقضاء العدة، ويجعل ذلك أفضل من الفراق، ويحرم الإمساك بقصد الإضرار، فإن تم الطلاق ثلاثًا فلا تحل إلا بعد زواج آخر صحيح، والقرآن يبين ذلك، والكتاب يدعو إلى المصالحة والتوبة وحسن العشرة."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا طَلَّقْتُمُ ٱلنِّسَآءَ فَبَلَغْنَ أَجَلَهُنَّ فَأَمْسِكُوهُنَّ بِمَعْرُوفٍ أَوْ سَرِّحُوهُنَّ بِمَعْرُوفٍۢ ۚ وَلَا تُمْسِكُوهُنَّ ضِرَارًۭا لِّتَعْتَدُوا۟ ۚ وَمَن يَفْعَلْ ذَٰلِكَ فَقَدْ ظَلَمَ نَفْسَهُۥ ۚ وَلَا تَتَّخِذُوٓا۟ ءَايَٰتِ ٱللَّهِ هُزُوًۭا ۚ وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ وَمَآ أَنزَلَ عَلَيْكُم مِّنَ ٱلْكِتَٰبِ وَٱلْحِكْمَةِ يَعِظُكُم بِهِۦ ۚ وَٱتَّقُوا۟ ٱللَّهَ وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ بِكُلِّ شَىْءٍ عَلِيمٌۭ",
+          "ref": "البقرة: 231"
+        },
+        {
+          "t": "q",
+          "x": "فَإِن طَلَّقَهَا فَلَا تَحِلُّ لَهُۥ مِنۢ بَعْدُ حَتَّىٰ تَنكِحَ زَوْجًا غَيْرَهُۥ ۗ فَإِن طَلَّقَهَا فَلَا جُنَاحَ عَلَيْهِمَآ أَن يَتَرَاجَعَآ إِن ظَنَّآ أَن يُقِيمَا حُدُودَ ٱللَّهِ ۗ وَتِلْكَ حُدُودُ ٱللَّهِ يُبَيِّنُهَا لِقَوْمٍۢ يَعْلَمُونَ",
+          "ref": "البقرة: 230"
+        },
+        {
+          "t": "q",
+          "x": "وَٱلْمُطَلَّقَٰتُ يَتَرَبَّصْنَ بِأَنفُسِهِنَّ ثَلَٰثَةَ قُرُوٓءٍۢ ۚ وَلَا يَحِلُّ لَهُنَّ أَن يَكْتُمْنَ مَا خَلَقَ ٱللَّهُ فِىٓ أَرْحَامِهِنَّ إِن كُنَّ يُؤْمِنَّ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ ۚ وَبُعُولَتُهُنَّ أَحَقُّ بِرَدِّهِنَّ فِى ذَٰلِكَ إِنْ أَرَادُوٓا۟ إِصْلَٰحًۭا ۚ وَلَهُنَّ مِثْلُ ٱلَّذِى عَلَيْهِنَّ بِٱلْمَعْرُوفِ ۚ وَلِلرِّجَالِ عَلَيْهِنَّ دَرَجَةٌۭ ۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
+          "ref": "البقرة: 228"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذًا لَيْسَا بَعْدُ ٱثْنَيْنِ بَلْ جَسَدٌ وَاحِدٌ. فَٱلَّذِي جَمَعَهُ ٱللهُ لَا يُفَرِّقُهُ إِنْسَانٌ».» (متى 19:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَكُلُّ مَا تُرِيدُونَ أَنْ يَفْعَلَ ٱلنَّاسُ بِكُمُ ٱفْعَلُوا هَكَذَا أَنْتُمْ أَيْضًا بِهِمْ، لِأَنَّ هَذَا هُوَ ٱلنَّامُوسُ وَٱلْأَنْبِيَاءُ.» (متى 7:12)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Cuál es la postura de la Iglesia católica ante el divorcio?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La Iglesia lo prohíbe porque el matrimonio es sacramento permanente e indisoluble: no disuelve el contrato válido, pero permite la separación física en casos graves manteniendo el vínculo, y declara nulo el matrimonio si hubo defecto en su origen; el Corán dice que el divorcio es dos veces con bien y que la enmienda va primero, y la Biblia que lo que Dios unió no lo separe el hombre."
+        },
+        {
+          "t": "q",
+          "x": "Un divorcio puede ser [revocado] dos veces, después de lo cual, o bien se reanuda el matrimonio en forma honorable, o se disuelve de buenas maneras.No os es lícito quedaros con nada de lo que hayáis dado a vuestras esposas; a menos que ambos [cónyuges] teman no poder mantenerse dentro de los límites fijados por Dios: así pues, si teméis que no puedan mantenerse dentro de los límites fijados por Dios, no incurrirán en falta ninguno de los dos por aquello a lo que ella renuncie [en favor del marido] a fin de quedar libre.Estos son los límites que Dios ha fijado; no los violéis: pues quienes violan los límites que Dios ha fijado --¡esos son los malhechores!",
+          "ref": "Corán 2:229"
+        },
+        {
+          "t": "q",
+          "x": "Y si teméis que se produzca una ruptura entre ambos [esposos], nombrad un árbitro de la familia de él y otro de la familia de ella; si ambos desean un arreglo, Dios propiciará su reconciliación. Ciertamente, Dios es en verdad omnisciente, está bien informado.",
+          "ref": "Corán 4:35"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, no son ya más dos, sino una carne: por tanto, lo que Dios juntó, no lo aparte el hombre.» (Mateo 19:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por tanto, dejará el hombre á su padre y á su madre, y allegarse ha á su mujer, y serán una sola carne.» (Génesis 2:24)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Qué alternativa ofrece la Iglesia a los esposos en conflicto?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Ofrece orientación familiar, reconciliación, oración común y confesión, acude a los tribunales eclesiásticos para estudiar la nulidad y llama a los esposos a la paciencia y el perdón; el Corán manda la enmienda con un árbitro de cada familia, y la Biblia llama al amor, el perdón y no dañar."
+        },
+        {
+          "t": "q",
+          "x": "Y si teméis que se produzca una ruptura entre ambos [esposos], nombrad un árbitro de la familia de él y otro de la familia de ella; si ambos desean un arreglo, Dios propiciará su reconciliación. Ciertamente, Dios es en verdad omnisciente, está bien informado.",
+          "ref": "Corán 4:35"
+        },
+        {
+          "t": "q",
+          "x": "Y si una mujer teme ser maltratada o abandonada por su marido, no incurrirán en falta si ambos se avienen a reconciliarse pacíficamente: pues lo mejor es la reconciliación y el ánimo es siempre propenso al egoísmo. Pero si hacéis el bien y sois conscientes de Él --ciertamente, Dios está en verdad bien informado de todo lo que hacéis.",
+          "ref": "Corán 4:128"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, no son ya más dos, sino una carne: por tanto, lo que Dios juntó, no lo aparte el hombre.» (Mateo 19:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.» (Mateo 7:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cuándo permite el Islam el divorcio?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Lo permite cuando la convivencia es imposible y fracasa la enmienda, con buen trato y sin dañar; el Corán dice que el divorcio es dos veces: retener con bien o dejar con bien, manda atestiguar y respetar el plazo, da a la esposa el derecho de separación compensada, y la Biblia afirma la permanencia del matrimonio y condena la injusticia y el daño."
+        },
+        {
+          "t": "q",
+          "x": "Un divorcio puede ser [revocado] dos veces, después de lo cual, o bien se reanuda el matrimonio en forma honorable, o se disuelve de buenas maneras.No os es lícito quedaros con nada de lo que hayáis dado a vuestras esposas; a menos que ambos [cónyuges] teman no poder mantenerse dentro de los límites fijados por Dios: así pues, si teméis que no puedan mantenerse dentro de los límites fijados por Dios, no incurrirán en falta ninguno de los dos por aquello a lo que ella renuncie [en favor del marido] a fin de quedar libre.Estos son los límites que Dios ha fijado; no los violéis: pues quienes violan los límites que Dios ha fijado --¡esos son los malhechores!",
+          "ref": "Corán 2:229"
+        },
+        {
+          "t": "q",
+          "x": "¡OH PROFETA! Cuando divorciéis a las mujeres, hacedlo con vistas al período de espera señalado para ellas, y calculad [bien] el período, y sed conscientes de Dios, vuestro Sustentador. No las expulséis de sus casas; y tampoco deberán [verse obligadas a] marcharse salvo que sean culpables de una indecencia manifiesta. Estos son los límites fijados por Dios –y quien transgrede los límites fijados por Dios peca en verdad contra sí mismo: [pues, Oh hombre,] sin saberlo tú, puede que después de esa [primera ruptura] Dios haga surgir algo nuevo.",
+          "ref": "Corán 65:1"
+        },
+        {
+          "t": "q",
+          "x": "Así pues, cuando habiendo divorciado a vuestras mujeres, se acerque el fin de su período de espera, o bien las retenéis en forma honorable o las dejáis ir de buenas maneras. Pero no las retengáis contra su voluntad por hacer[-les] daño: pues quien tal hace falta contra sí mismo.Y no toméis [estos] mensajes de Dios con frivolidad; y recordad los favores con que Dios os ha bendecido y toda la revelación y la sabiduría que ha hecho descender para vosotros a fin de amonestaros con ello; y manteneos conscientes de Dios y sabed que Dios tiene pleno conocimiento de todo.",
+          "ref": "Corán 2:231"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, no son ya más dos, sino una carne: por tanto, lo que Dios juntó, no lo aparte el hombre.» (Mateo 19:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.» (Mateo 7:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cuáles son los trámites del divorcio en el Islam y qué significa el retorno?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El divorcio ocurre por voluntad o por sentencia, exige testigos y plazo de espera; el esposo puede retornar a su mujer en el divorcio revocable antes de acabar el plazo sin nuevo contrato, y tras el tercero no le es lícita hasta casarse con otro; el Corán lo afirma y manda cumplir los derechos, y la Biblia llama a guardar el pacto y reconciliarse."
+        },
+        {
+          "t": "q",
+          "x": "Un divorcio puede ser [revocado] dos veces, después de lo cual, o bien se reanuda el matrimonio en forma honorable, o se disuelve de buenas maneras.No os es lícito quedaros con nada de lo que hayáis dado a vuestras esposas; a menos que ambos [cónyuges] teman no poder mantenerse dentro de los límites fijados por Dios: así pues, si teméis que no puedan mantenerse dentro de los límites fijados por Dios, no incurrirán en falta ninguno de los dos por aquello a lo que ella renuncie [en favor del marido] a fin de quedar libre.Estos son los límites que Dios ha fijado; no los violéis: pues quienes violan los límites que Dios ha fijado --¡esos son los malhechores!",
+          "ref": "Corán 2:229"
+        },
+        {
+          "t": "q",
+          "x": "Y si él la divorcia [definitivamente], no le estará permitida ya, a menos que ella tome a otro hombre por esposo; entonces, si este la divorcia, ninguno de los dos incurrirá en falta si vuelven a casarse --siempre que ambos crean que serán capaces de mantenerse dentro de los límites que Dios ha fijado: porque estos son los límites de Dios, que Él aclara a gentes de conocimiento [innato].",
+          "ref": "Corán 2:230"
+        },
+        {
+          "t": "q",
+          "x": "Las divorciadas deberán esperar, sin volver a casarse, un período de tres menstruaciones: pues no es lícito que oculten lo que Dios ha creado en su seno, si creen en Dios y en el Último Día. Y sus maridos tienen pleno derecho a tomarlas de nuevo durante ese período, si desean la reconciliación; pero, en justicia, los derechos de las mujeres [con respecto a sus maridos] son iguales que los derechos de estos con respecto a ellas, si bien los hombres tienen prioridad [a este respecto]. Y Dios es poderoso, sabio.",
+          "ref": "Corán 2:228"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, no son ya más dos, sino una carne: por tanto, lo que Dios juntó, no lo aparte el hombre.» (Mateo 19:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.» (Mateo 7:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cómo trata la Iglesia a los divorciados y a los casados solo por lo civil?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La Iglesia no reconoce el matrimonio civil de los no bautizados o de quienes no siguen la fórmula eclesiástica, no da el sacramento a quien tuvo un matrimonio válido sin declarar su nulidad, y a veces priva de la comunión a los divorciados casados civilmente llamándolos a la penitencia; el Corán da a cada caso su norma y Dios es perdonador y misericordioso."
+        },
+        {
+          "t": "q",
+          "x": "Un divorcio puede ser [revocado] dos veces, después de lo cual, o bien se reanuda el matrimonio en forma honorable, o se disuelve de buenas maneras.No os es lícito quedaros con nada de lo que hayáis dado a vuestras esposas; a menos que ambos [cónyuges] teman no poder mantenerse dentro de los límites fijados por Dios: así pues, si teméis que no puedan mantenerse dentro de los límites fijados por Dios, no incurrirán en falta ninguno de los dos por aquello a lo que ella renuncie [en favor del marido] a fin de quedar libre.Estos son los límites que Dios ha fijado; no los violéis: pues quienes violan los límites que Dios ha fijado --¡esos son los malhechores!",
+          "ref": "Corán 2:229"
+        },
+        {
+          "t": "q",
+          "x": "Y si teméis que se produzca una ruptura entre ambos [esposos], nombrad un árbitro de la familia de él y otro de la familia de ella; si ambos desean un arreglo, Dios propiciará su reconciliación. Ciertamente, Dios es en verdad omnisciente, está bien informado.",
+          "ref": "Corán 4:35"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, no son ya más dos, sino una carne: por tanto, lo que Dios juntó, no lo aparte el hombre.» (Mateo 19:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo ve el Islam la reconciliación tras el divorcio?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Islam anima al retorno y la enmienda antes de acabar el plazo de espera y lo considera mejor que la separación, prohíbe retener con intención de dañar, y si el divorcio llega a tres no le es lícita hasta un matrimonio válido posterior; el Corán lo aclara, y la Biblia llama a la reconciliación, la penitencia y el buen trato."
+        },
+        {
+          "t": "q",
+          "x": "Así pues, cuando habiendo divorciado a vuestras mujeres, se acerque el fin de su período de espera, o bien las retenéis en forma honorable o las dejáis ir de buenas maneras. Pero no las retengáis contra su voluntad por hacer[-les] daño: pues quien tal hace falta contra sí mismo.Y no toméis [estos] mensajes de Dios con frivolidad; y recordad los favores con que Dios os ha bendecido y toda la revelación y la sabiduría que ha hecho descender para vosotros a fin de amonestaros con ello; y manteneos conscientes de Dios y sabed que Dios tiene pleno conocimiento de todo.",
+          "ref": "Corán 2:231"
+        },
+        {
+          "t": "q",
+          "x": "Y si él la divorcia [definitivamente], no le estará permitida ya, a menos que ella tome a otro hombre por esposo; entonces, si este la divorcia, ninguno de los dos incurrirá en falta si vuelven a casarse --siempre que ambos crean que serán capaces de mantenerse dentro de los límites que Dios ha fijado: porque estos son los límites de Dios, que Él aclara a gentes de conocimiento [innato].",
+          "ref": "Corán 2:230"
+        },
+        {
+          "t": "q",
+          "x": "Las divorciadas deberán esperar, sin volver a casarse, un período de tres menstruaciones: pues no es lícito que oculten lo que Dios ha creado en su seno, si creen en Dios y en el Último Día. Y sus maridos tienen pleno derecho a tomarlas de nuevo durante ese período, si desean la reconciliación; pero, en justicia, los derechos de las mujeres [con respecto a sus maridos] son iguales que los derechos de estos con respecto a ellas, si bien los hombres tienen prioridad [a este respecto]. Y Dios es poderoso, sabio.",
+          "ref": "Corán 2:228"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, no son ya más dos, sino una carne: por tanto, lo que Dios juntó, no lo aparte el hombre.» (Mateo 19:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.» (Mateo 7:12)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الطلاق في الإسلام دواء للاستحالة بعد الإصلاح، مع العدة والإشهاد والرجعة والإحسان، والكنيسة تمنع الطلاق لكون الزواج سرًا دائمًا. ويجتمعان في الحفاظ على الزواج أصلًا واستنفاد المصالحة، ويفترقان في أحكام الانفصال والرجعة والتعدد."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El divorcio en el Islam es remedio ante la imposibilidad tras la enmienda, con plazo, testigos, retorno y buen trato; la Iglesia lo prohíbe por ser el matrimonio sacramento permanente. Coinciden en guardar el matrimonio como origen y agotar la reconciliación, y difieren en las normas de separación, retorno y pluralidad."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0014",
+  "windowId": "catholics",
+  "number": 14,
+  "status": "published",
+  "titles": {
+    "ar": "المعمودية عند الكاثوليك",
+    "es": "El bautismo católico"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "المعمودية أول الأسرار وأكثرها عمومًا، يغتسل فيها المؤمن بالماء ثلاثًا باسم الآب والابن والروح القدس، ويعتقدون أنها تمحو الخطيئة الأصلية وتدخل المعمود في الكنيسة. ويعمدون الأطفال بعد الولادة، ويجعلون المعمودية بابًا لا يُعاد. ويعرض الدرس أدلة ذلك ويعارضه بالكتاب والقرآن."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El bautismo es el primero y más general de los sacramentos: el fiel se lava con agua tres veces en el nombre del Padre, del Hijo y del Espíritu Santo, y creen que borra el pecado original e incorpora al bautizado a la Iglesia. Bautizan a los niños poco después de nacer y hacen del bautismo una puerta que no se repite. La lección expone sus pruebas y las contrasta con la Biblia y el Corán."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما المعمودية عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هي سر الميلاد الجديد، يغتسل فيه المؤمن بالماء ثلاثًا باسم الآب والابن والروح القدس، فتمحى به الخطيئة الأصلية والخطايا، ويصبح المعمود عضوًا في الكنيسة، ولا تُعاد معموديته مرة أخرى."
+        },
+        {
+          "t": "q",
+          "x": "صِبْغَةَ ٱللَّهِ ۖ وَمَنْ أَحْسَنُ مِنَ ٱللَّهِ صِبْغَةًۭ ۖ وَنَحْنُ لَهُۥ عَٰبِدُونَ",
+          "ref": "البقرة: 138"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَٱذْهَبُوا وَتَلْمِذُوا جَمِيعَ ٱلْأُمَمِ وَعَمِّدُوهُمْ بِٱسْمِ ٱلْآبِ وَٱلِٱبْنِ وَٱلرُّوحِ ٱلْقُدُسِ.» (متى 28:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: هل يعمد الكاثوليك الأطفال؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نعم، يعمدون الأطفال بعد الولادة بوقت قصير، لأنهم يعتقدون أنهم يرثون خطيئة آدم التي تُغسل بالمعمودية، وأن الطفل لا يدخل الكنيسة إلا بها، والقرآن يقرر أن لا تزر وازرة وزر أخرى وأن الإنسان يولد على الفطرة."
+        },
+        {
+          "t": "q",
+          "x": "أَلَّا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ",
+          "ref": "النجم: 38"
+        },
+        {
+          "t": "q",
+          "x": "فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًۭا ۚ فِطْرَتَ ٱللَّهِ ٱلَّتِى فَطَرَ ٱلنَّاسَ عَلَيْهَا ۚ لَا تَبْدِيلَ لِخَلْقِ ٱللَّهِ ۚ ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+          "ref": "الروم: 30"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««لَا يُقْتَلُ ٱلْآبَاءُ عَنِ ٱلْأَوْلَادِ، وَلَا يُقْتَلُ ٱلْأَوْلَادُ عَنِ ٱلْآبَاءِ. كُلُّ إِنْسَانٍ بِخَطِيَّتِهِ يُقْتَلُ.» (تثنية 24:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما موقف القرآن من المعمودية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لم يرد في القرآن ما يسمى المعمودية، بل جعل التوبة والاستغفار طريقًا إلى المغفرة، وذكر طهارة الماء للوضوء والغسل، لكنه لم يجعل الماء سببًا لمحو خطيئة موروثة لأن الإنسان يولد على الفطرة."
+        },
+        {
+          "t": "q",
+          "x": "وَيَسْـَٔلُونَكَ عَنِ ٱلْمَحِيضِ ۖ قُلْ هُوَ أَذًۭى فَٱعْتَزِلُوا۟ ٱلنِّسَآءَ فِى ٱلْمَحِيضِ ۖ وَلَا تَقْرَبُوهُنَّ حَتَّىٰ يَطْهُرْنَ ۖ فَإِذَا تَطَهَّرْنَ فَأْتُوهُنَّ مِنْ حَيْثُ أَمَرَكُمُ ٱللَّهُ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلتَّوَّٰبِينَ وَيُحِبُّ ٱلْمُتَطَهِّرِينَ",
+          "ref": "البقرة: 222"
+        },
+        {
+          "t": "q",
+          "x": "فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًۭا ۚ فِطْرَتَ ٱللَّهِ ٱلَّتِى فَطَرَ ٱلنَّاسَ عَلَيْهَا ۚ لَا تَبْدِيلَ لِخَلْقِ ٱللَّهِ ۚ ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+          "ref": "الروم: 30"
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُمْ بُطْرُسُ: «تُوبُوا وَلْيَعْتَمِدْ كُلُّ وَاحِدٍ مِنْكُمْ عَلَى ٱسْمِ يَسُوعَ ٱلْمَسِيحِ لِغُفْرَانِ ٱلْخَطَايَا، فَتَقْبَلُوا عَطِيَّةَ ٱلرُّوحِ ٱلْقُدُسِ.» (أعمال الرسل 2:38)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما أصل المعمودية في التاريخ الديني؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الاغتسال بالماء معروف في الديانات القديمة، وقد دخلت المعمودية المسيحية مع بطرس وبولس، ثم تطورت إلى سر يمنح المغفرة، وانتقلت إلى الأطفال في القرن الثالث والرابع بعد جدال طويل حول معمودية الصغار."
+        },
+        {
+          "t": "q",
+          "x": "صِبْغَةَ ٱللَّهِ ۖ وَمَنْ أَحْسَنُ مِنَ ٱللَّهِ صِبْغَةًۭ ۖ وَنَحْنُ لَهُۥ عَٰبِدُونَ",
+          "ref": "البقرة: 138"
+        },
+        {
+          "t": "q",
+          "x": "فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًۭا ۚ فِطْرَتَ ٱللَّهِ ٱلَّتِى فَطَرَ ٱلنَّاسَ عَلَيْهَا ۚ لَا تَبْدِيلَ لِخَلْقِ ٱللَّهِ ۚ ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+          "ref": "الروم: 30"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَٱذْهَبُوا وَتَلْمِذُوا جَمِيعَ ٱلْأُمَمِ وَعَمِّدُوهُمْ بِٱسْمِ ٱلْآبِ وَٱلِٱبْنِ وَٱلرُّوحِ ٱلْقُدُسِ.» (متى 28:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما الفرق بين الوضوء والغسل في الإسلام والمعمودية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الوضوء والغسل في الإسلام طهارة حسية يشترط فيها الماء الطهور والنية، فهي عبادة جسدية لا تغفر الذنوب بذاتها، أما المعمودية فعندهم سبب لمحو الخطيئة الأصلية، والغفران في الإسلام بيد الله بالتوبة والعمل الصالح."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا قُمْتُمْ إِلَى ٱلصَّلَوٰةِ فَٱغْسِلُوا۟ وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى ٱلْمَرَافِقِ وَٱمْسَحُوا۟ بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى ٱلْكَعْبَيْنِ ۚ وَإِن كُنتُمْ جُنُبًۭا فَٱطَّهَّرُوا۟ ۚ وَإِن كُنتُم مَّرْضَىٰٓ أَوْ عَلَىٰ سَفَرٍ أَوْ جَآءَ أَحَدٌۭ مِّنكُم مِّنَ ٱلْغَآئِطِ أَوْ لَٰمَسْتُمُ ٱلنِّسَآءَ فَلَمْ تَجِدُوا۟ مَآءًۭ فَتَيَمَّمُوا۟ صَعِيدًۭا طَيِّبًۭا فَٱمْسَحُوا۟ بِوُجُوهِكُمْ وَأَيْدِيكُم مِّنْهُ ۚ مَا يُرِيدُ ٱللَّهُ لِيَجْعَلَ عَلَيْكُم مِّنْ حَرَجٍۢ وَلَٰكِن يُرِيدُ لِيُطَهِّرَكُمْ وَلِيُتِمَّ نِعْمَتَهُۥ عَلَيْكُمْ لَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "المائـدة: 6"
+        },
+        {
+          "t": "q",
+          "x": "وَيَسْـَٔلُونَكَ عَنِ ٱلْمَحِيضِ ۖ قُلْ هُوَ أَذًۭى فَٱعْتَزِلُوا۟ ٱلنِّسَآءَ فِى ٱلْمَحِيضِ ۖ وَلَا تَقْرَبُوهُنَّ حَتَّىٰ يَطْهُرْنَ ۖ فَإِذَا تَطَهَّرْنَ فَأْتُوهُنَّ مِنْ حَيْثُ أَمَرَكُمُ ٱللَّهُ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلتَّوَّٰبِينَ وَيُحِبُّ ٱلْمُتَطَهِّرِينَ",
+          "ref": "البقرة: 222"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَتُوبُوا وَٱرْجِعُوا لِتُمْحَى خَطَايَاكُمْ، لِكَيْ تَأْتِيَ أَوْقَاتُ ٱلْفَرَجِ مِنْ وَجْهِ ٱلرَّبِّ.» (أعمال الرسل 3:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف ننصح من يظن أن المعمودية تنجيه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نبين أن الله يقبل التائبين من كل قوم، وأن الحساب على ما يعمله الإنسان بنفسه لا على غسل ماء سابق، وأن القرآن يبشر من آمن بالله واليوم الآخر وعمل صالحًا بالجنة، وأنه لا إكراه في الدين."
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَٱلَّذِينَ هَادُوا۟ وَٱلنَّصَٰرَىٰ وَٱلصَّٰبِـِٔينَ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَعَمِلَ صَٰلِحًۭا فَلَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+          "ref": "البقرة: 62"
+        },
+        {
+          "t": "q",
+          "x": "فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًۭا ۚ فِطْرَتَ ٱللَّهِ ٱلَّتِى فَطَرَ ٱلنَّاسَ عَلَيْهَا ۚ لَا تَبْدِيلَ لِخَلْقِ ٱللَّهِ ۚ ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+          "ref": "الروم: 30"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««لَيْسَ كُلُّ مَنْ يَقُولُ لِي: يَارَبُّ، يَارَبُّ! يَدْخُلُ مَلَكُوتَ ٱلسَّمَاوَاتِ. بَلِ ٱلَّذِي يَفْعَلُ إِرَادَةَ أَبِي ٱلَّذِي فِي ٱلسَّمَاوَاتِ.» (متى 7:21)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué es el bautismo para los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es el sacramento del nuevo nacimiento: el fiel se lava con agua tres veces en el nombre del Padre, del Hijo y del Espíritu Santo; borra el pecado original y los pecados, el bautizado se hace miembro de la Iglesia y su bautismo no se repite."
+        },
+        {
+          "t": "q",
+          "x": "[Di: \"¡Nuestra vida toma su] tinte de Dios! ¿Y quien puede teñir mejor [la vida] que Dios, si realmente le adoramos a Él?\"",
+          "ref": "Corán 2:138"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:» (Mateo 28:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Bautizan los católicos a los niños?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Sí: bautizan a los niños poco después de nacer porque creen que heredan el pecado de Adán, que se lava con el bautismo, y que el niño no entra en la Iglesia sino por él; el Corán afirma que nadie carga con la carga de otro y que el hombre nace en su disposición natural."
+        },
+        {
+          "t": "q",
+          "x": "que nadie habrá de cargar con la carga de otro;",
+          "ref": "Corán 53:38"
+        },
+        {
+          "t": "q",
+          "x": "ASÍ PUES, dirige tu rostro con firmeza hacia la fe [verdadera y perenne], apartándote de todo lo falso, conforme a la disposición natural que Dios ha infundido al hombre: [pues,] no permitir que ningún cambio corrompa lo que Dios ha creado así --tal es [el propósito de] la fe verdadera y perenne; pero la mayoría de la gente no lo sabe.",
+          "ref": "Corán 30:30"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Los padres no morirán por los hijos, ni los hijos por los padres; cada uno morirá por su pecado.» (Deuteronomio 24:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cuál es la postura del Corán ante el bautismo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán no menciona el bautismo: hace del arrepentimiento y la petición de perdón el camino a la misericordia, menciona la pureza del agua para la ablución y el baño, pero no hace del agua causa de borrar una culpa heredada, pues el hombre nace en su disposición natural."
+        },
+        {
+          "t": "q",
+          "x": "Y TE preguntarán acerca de la menstruación. Di: \"Es un estado de impureza. Así pues, manteneos apartados de las mujeres durante la menstruación, y no os acerquéis a ellas hasta que queden limpias; y cuando queden limpias, id a ellas como Dios os ha ordenado.\"Ciertamente, Dios ama a los que se vuelven a Él arrepentidos, y ama a los que se purifican.",
+          "ref": "Corán 2:222"
+        },
+        {
+          "t": "q",
+          "x": "ASÍ PUES, dirige tu rostro con firmeza hacia la fe [verdadera y perenne], apartándote de todo lo falso, conforme a la disposición natural que Dios ha infundido al hombre: [pues,] no permitir que ningún cambio corrompa lo que Dios ha creado así --tal es [el propósito de] la fe verdadera y perenne; pero la mayoría de la gente no lo sabe.",
+          "ref": "Corán 30:30"
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Pedro les dice: Arrepentíos, y bautícese cada uno de vosotros en el nombre de Jesucristo para perdón de los pecados; y recibiréis el don del Espíritu Santo.» (Hechos 2:38)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cuál es el origen del bautismo en la historia religiosa?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El lavado con agua era conocido en religiones antiguas; el bautismo cristiano entró con Pedro y Pablo, luego se desarrolló como sacramento que concede el perdón y pasó a los niños en los siglos tercero y cuarto tras una larga disputa sobre bautizar a los pequeños."
+        },
+        {
+          "t": "q",
+          "x": "[Di: \"¡Nuestra vida toma su] tinte de Dios! ¿Y quien puede teñir mejor [la vida] que Dios, si realmente le adoramos a Él?\"",
+          "ref": "Corán 2:138"
+        },
+        {
+          "t": "q",
+          "x": "ASÍ PUES, dirige tu rostro con firmeza hacia la fe [verdadera y perenne], apartándote de todo lo falso, conforme a la disposición natural que Dios ha infundido al hombre: [pues,] no permitir que ningún cambio corrompa lo que Dios ha creado así --tal es [el propósito de] la fe verdadera y perenne; pero la mayoría de la gente no lo sabe.",
+          "ref": "Corán 30:30"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:» (Mateo 28:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Qué diferencia hay entre la ablución islámica y el bautismo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La ablución y el baño en el Islam son pureza corporal con agua pura e intención: adoración física que no perdona los pecados por sí misma; el bautismo, en cambio, es para ellos causa de borrar el pecado original, y el perdón en el Islam está en manos de Dios por el arrepentimiento y la obra buena."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Cuando os dispongáis a rezar, lavaos la cara, las manos y los brazos hasta los codos, y pasaos las manos [mojadas] ligeramente por la cabeza, y [lavaos] los pies hasta los tobillos. Y si estáis en un estado que requiera la ablución mayor, purificaos. Pero si estáis enfermos o de viaje, o acabáis de hacer vuestras necesidades, o habéis cohabitado con una mujer y no encontráis agua, recurrid a tierra limpia y pasáosla ligeramente por el rostro y las manos. Dios no quiere imponeros la dificultad, sino que quiere purificaros y concederos la medida completa de Sus bendiciones, para que esto os mueva a ser agradecidos.",
+          "ref": "Corán 5:6"
+        },
+        {
+          "t": "q",
+          "x": "Y TE preguntarán acerca de la menstruación. Di: \"Es un estado de impureza. Así pues, manteneos apartados de las mujeres durante la menstruación, y no os acerquéis a ellas hasta que queden limpias; y cuando queden limpias, id a ellas como Dios os ha ordenado.\"Ciertamente, Dios ama a los que se vuelven a Él arrepentidos, y ama a los que se purifican.",
+          "ref": "Corán 2:222"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, arrepentíos y convertíos, para que sean borrados vuestros pecados; pues que vendrán los tiempos del refrigerio de la presencia del Señor,» (Hechos 3:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo aconsejar a quien cree que el bautismo lo salva?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Le mostramos que Dios acepta a los arrepentidos de todo pueblo, que la cuenta es por lo que cada uno hace y no por un lavado de agua anterior, que el Corán anuncia el paraíso a quien cree en Dios y en el Día Último y obra rectamente, y que no hay coacción en la religión."
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, los que creen [en esta escritura divina], los que profesan el judaísmo, los cristianos y los sabeos --todos los que creen en Dios y en el Último Día y obran con rectitud-- tendrán su recompensa junto a su Sustentador; y nada tienen que temer ni se lamentarán.",
+          "ref": "Corán 2:62"
+        },
+        {
+          "t": "q",
+          "x": "ASÍ PUES, dirige tu rostro con firmeza hacia la fe [verdadera y perenne], apartándote de todo lo falso, conforme a la disposición natural que Dios ha infundido al hombre: [pues,] no permitir que ningún cambio corrompa lo que Dios ha creado así --tal es [el propósito de] la fe verdadera y perenne; pero la mayoría de la gente no lo sabe.",
+          "ref": "Corán 30:30"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No todo el que me dice: Señor, Señor, entrará en el reino de los cielos: mas el que hiciere la voluntad de mi Padre que está en los cielos.» (Mateo 7:21)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "المعمودية سر الميلاد الجديد عند الكاثوليك، يغسل فيه الطفل من الخطيئة الأصلية وينضم إلى الكنيسة. والقرآن يقرر أن الإنسان يولد على الفطرة وأن المغفرة بالتوبة لا بغسل الماء."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El bautismo es para los católicos el sacramento del nuevo nacimiento: lava al niño del pecado original y lo incorpora a la Iglesia. El Corán afirma que el hombre nace en su disposición natural y que el perdón es por el arrepentimiento, no por el agua."
+        }
+      ]
+    }
+  }
+}

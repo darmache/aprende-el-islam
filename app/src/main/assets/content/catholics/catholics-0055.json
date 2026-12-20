@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0055",
+  "windowId": "catholics",
+  "number": 55,
+  "status": "published",
+  "titles": {
+    "ar": "النار والجنة والتطهير",
+    "es": "El infierno, el cielo y el purgatorio"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يؤمن الكاثوليك بحياة بعد الموت: فالجنة رؤية الله والنعيم الدائم، والنار عقاب أبدي لمن مات على الخطيئة، وبينهما المطهر لتطهير المؤمنين من بقايا خطاياهم. ويعرض الدرس هذه المعاني ودليل المطهر عندهم، ثم يقارنها بالقرآن."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los católicos creen en la vida después de la muerte: el cielo es la visión de Dios y el gozo eterno, el infierno castigo eterno para quien muere en pecado, y entre ambos el purgatorio para purificar a los creyentes de los restos de sus pecados. La lección expone estos sentidos y la prueba del purgatorio según ellos, y los compara con el Corán."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما هو المطهر عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: حالة أو مكان تصفو فيه النفس بعد الموت من كل تعلق بالخطيئة، يدخله من مات في نعمة الله ولم يستوفِ عقوبة خطاياه، فتُطهَّر نفسه بالألم والانتظار حتى تدخل الجنة، وليست عقيدته عندهم عقوبة أبدية ولا فرصة ثانية للتوبة."
+        },
+        {
+          "t": "q",
+          "x": "بَلَىٰ مَن كَسَبَ سَيِّئَةًۭ وَأَحَٰطَتْ بِهِۦ خَطِيٓـَٔتُهُۥ فَأُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلنَّارِ ۖ هُمْ فِيهَا خَٰلِدُونَ",
+          "ref": "البقرة: 81"
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ يَجْتَنِبُونَ كَبَٰٓئِرَ ٱلْإِثْمِ وَٱلْفَوَٰحِشَ إِلَّا ٱللَّمَمَ ۚ إِنَّ رَبَّكَ وَٰسِعُ ٱلْمَغْفِرَةِ ۚ هُوَ أَعْلَمُ بِكُمْ إِذْ أَنشَأَكُم مِّنَ ٱلْأَرْضِ وَإِذْ أَنتُمْ أَجِنَّةٌۭ فِى بُطُونِ أُمَّهَٰتِكُمْ ۖ فَلَا تُزَكُّوٓا۟ أَنفُسَكُمْ ۖ هُوَ أَعْلَمُ بِمَنِ ٱتَّقَىٰٓ",
+          "ref": "النجم: 32"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱحْتَرَقَ عَمَلُ أَحَدٍ فَسَيَخْسَرُ، وَأَمَّا هُوَ فَسَيَخْلُصُ، وَلَكِنْ كَمَا بِنَارٍ.» (1 كورنثوس 3:15)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: على أي نصوص يستدل الكاثوليك على وجود المطهر؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يستدلون بآية في سفر المكابيين الثاني يذكر الصلاة والصدقة عن الموتى، وبقول بولس إن عمل الأحد يُختبر بالنار فيخلص بما يشبه النار، وبالصلاة عن الأموات، وقد أقر مجمع فلورنسا سنة 1439م هذا التعليم ثم شرحه مجمع ترنت."
+        },
+        {
+          "t": "q",
+          "x": "وَنَضَعُ ٱلْمَوَٰزِينَ ٱلْقِسْطَ لِيَوْمِ ٱلْقِيَٰمَةِ فَلَا تُظْلَمُ نَفْسٌۭ شَيْـًۭٔا ۖ وَإِن كَانَ مِثْقَالَ حَبَّةٍۢ مِّنْ خَرْدَلٍ أَتَيْنَا بِهَا ۗ وَكَفَىٰ بِنَا حَٰسِبِينَ",
+          "ref": "الأنبياء: 47"
+        },
+        {
+          "t": "q",
+          "x": "كُلُّ نَفْسٍۢ ذَآئِقَةُ ٱلْمَوْتِ ۗ وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ ٱلْقِيَٰمَةِ ۖ فَمَن زُحْزِحَ عَنِ ٱلنَّارِ وَأُدْخِلَ ٱلْجَنَّةَ فَقَدْ فَازَ ۗ وَمَا ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا مَتَٰعُ ٱلْغُرُورِ",
+          "ref": "ال عمران: 185"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱحْتَرَقَ عَمَلُ أَحَدٍ فَسَيَخْسَرُ، وَأَمَّا هُوَ فَسَيَخْلُصُ، وَلَكِنْ كَمَا بِنَارٍ.» (1 كورنثوس 3:15)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: كيف يتصور الكاثوليك عذاب المطهر؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يتحدث التعليم عن ألمين: الفراق عن الله الذي يشتاق إليه المؤمن، وعذاب مؤقت تختلف شدته بحسب الخطايا، ولا يعرف الإنسان مدته، ويرون الصلاة والصدقة والقداس سببًا لتخفيفه، والقرآن يبين أن الشفاعة لله وحده وأن الجزاء بما قدمت الأيدي."
+        },
+        {
+          "t": "q",
+          "x": "وَٱتَّقُوا۟ يَوْمًۭا لَّا تَجْزِى نَفْسٌ عَن نَّفْسٍۢ شَيْـًۭٔا وَلَا يُقْبَلُ مِنْهَا شَفَٰعَةٌۭ وَلَا يُؤْخَذُ مِنْهَا عَدْلٌۭ وَلَا هُمْ يُنصَرُونَ",
+          "ref": "البقرة: 48"
+        },
+        {
+          "t": "q",
+          "x": "قُل لِّلَّهِ ٱلشَّفَٰعَةُ جَمِيعًۭا ۖ لَّهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ ثُمَّ إِلَيْهِ تُرْجَعُونَ",
+          "ref": "الزمر: 44"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا خَوْفَ فِي ٱلْمَحَبَّةِ، بَلِ ٱلْمَحَبَّةُ ٱلْكَامِلَةُ تَطْرَحُ ٱلْخَوْفَ إِلَى خَارِجٍ لِأَنَّ ٱلْخَوْفَ لَهُ عَذَابٌ. وَأَمَّا مَنْ خَافَ فَلَمْ يَتَكَمَّلْ فِي ٱلْمَحَبَّةِ.» (1 يوحنا 4:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما الفرق بين المطهر والنار في الإيمان الكاثوليكي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: النار عقاب أبدي لمن مات على خطيئة مميتة دون توبة، لا خروج منها ولا انقطاع لعذابها، وأما المطهر فمرحلة مؤقتة تنتهي بدخول الجنة، يدخلها من مات في محبة الله ناقص الطهارة، فيجمعان بينهما في أن كليهما عذاب وبينهما فرق في الدوام والمصير."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ لَن تُغْنِىَ عَنْهُمْ أَمْوَٰلُهُمْ وَلَآ أَوْلَٰدُهُم مِّنَ ٱللَّهِ شَيْـًۭٔا ۖ وَأُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلنَّارِ ۚ هُمْ فِيهَا خَٰلِدُونَ",
+          "ref": "ال عمران: 116"
+        },
+        {
+          "t": "q",
+          "x": "قِيلَ ٱدْخُلُوٓا۟ أَبْوَٰبَ جَهَنَّمَ خَٰلِدِينَ فِيهَا ۖ فَبِئْسَ مَثْوَى ٱلْمُتَكَبِّرِينَ",
+          "ref": "الزمر: 72"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا ٱلْخَائِفُونَ وَغَيْرُ ٱلْمُؤْمِنِينَ وَٱلرَّجِسُونَ وَٱلْقَاتِلُونَ وَٱلزُّنَاةُ وَٱلسَّحَرَةُ وَعَبَدَةُ ٱلْأَوْثَانِ وَجَمِيعُ ٱلْكَذَبَةِ، فَنَصِيبُهُمْ فِي ٱلْبُحَيْرَةِ ٱلْمُتَّقِدَةِ بِنَارٍ وَكِبْرِيتٍ، ٱلَّذِي هُوَ ٱلْمَوْتُ ٱلثَّانِي».» (الرؤيا 21:8)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما مصير الأطفال غير المعمدين عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: كان قدماؤهم يضعون لهم الليمبو، وهو مكان بلا عذاب لكن بلا رؤية الله، وأحدث تعليم في الكنيسة قالوا فيه نرجو أن الله يرحمهم ويرفعهم إلى الجنة، ولم يعد الليمبو من العقائد الرسمية، والمسلم يرى أن الله لا يعذب أحدًا قبل بلوغ الدعوة."
+        },
+        {
+          "t": "q",
+          "x": "مَّنِ ٱهْتَدَىٰ فَإِنَّمَا يَهْتَدِى لِنَفْسِهِۦ ۖ وَمَن ضَلَّ فَإِنَّمَا يَضِلُّ عَلَيْهَا ۚ وَلَا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ ۗ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًۭا",
+          "ref": "الإسراء: 15"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ أَغَيْرَ ٱللَّهِ أَبْغِى رَبًّۭا وَهُوَ رَبُّ كُلِّ شَىْءٍۢ ۚ وَلَا تَكْسِبُ كُلُّ نَفْسٍ إِلَّا عَلَيْهَا ۚ وَلَا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ ۚ ثُمَّ إِلَىٰ رَبِّكُم مَّرْجِعُكُمْ فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "الأنعام: 164"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَمَّا يَسُوعُ فَقَالَ: «دَعُوا ٱلْأَوْلَادَ يَأْتُونَ إِلَيَّ وَلَا تَمْنَعُوهُمْ لِأَنَّ لِمِثْلِ هَؤُلَاءِ مَلَكُوتَ ٱلسَّمَاوَاتِ».» (متى 19:14)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف يصوّر القرآن الجنة والنار؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الجنة دار نعيم أبدي فيها أنهار وفواكه ورضوان من الله، والنار دار عذاب وحسرة يسجرها الله، وبين الموت والقيامة عالم البرزخ، والقرآن يصفهما ليرغب في الخير ويرهب من الشر، والمؤمن يدعو الله الجنة ويتعوذ به من النار."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَسَارِعُوٓا۟ إِلَىٰ مَغْفِرَةٍۢ مِّن رَّبِّكُمْ وَجَنَّةٍ عَرْضُهَا ٱلسَّمَٰوَٰتُ وَٱلْأَرْضُ أُعِدَّتْ لِلْمُتَّقِينَ",
+          "ref": "ال عمران: 133"
+        },
+        {
+          "t": "q",
+          "x": "وَسِيقَ ٱلَّذِينَ كَفَرُوٓا۟ إِلَىٰ جَهَنَّمَ زُمَرًا ۖ حَتَّىٰٓ إِذَا جَآءُوهَا فُتِحَتْ أَبْوَٰبُهَا وَقَالَ لَهُمْ خَزَنَتُهَآ أَلَمْ يَأْتِكُمْ رُسُلٌۭ مِّنكُمْ يَتْلُونَ عَلَيْكُمْ ءَايَٰتِ رَبِّكُمْ وَيُنذِرُونَكُمْ لِقَآءَ يَوْمِكُمْ هَٰذَا ۚ قَالُوا۟ بَلَىٰ وَلَٰكِنْ حَقَّتْ كَلِمَةُ ٱلْعَذَابِ عَلَى ٱلْكَٰفِرِينَ",
+          "ref": "الزمر: 71"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فِي بَيْتِ أَبِي مَنَازِلُ كَثِيرَةٌ، وَإِلَّا فَإِنِّي كُنْتُ قَدْ قُلْتُ لَكُمْ. أَنَا أَمْضِي لِأُعِدَّ لَكُمْ مَكَانًا،» (يوحنا 14:2)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَنْ يَدْخُلَهَا شَيْءٌ دَنِسٌ وَلَا مَا يَصْنَعُ رَجِسًا وَكَذِبًا، إِلَّا ٱلْمَكْتُوبِينَ فِي سِفْرِ حَيَاةِ ٱلْخَرُوفِ.» (الرؤيا 21:27)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué es el purgatorio para los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Un estado o lugar donde el alma se purifica tras la muerte de todo apego al pecado; entra quien muere en gracia de Dios sin haber cumplido la pena de sus culpas, y se purifica con el dolor y la espera hasta entrar en el cielo; no es para ellos castigo eterno ni segunda oportunidad de arrepentimiento."
+        },
+        {
+          "t": "q",
+          "x": "¡Sin duda! Quienes hayan obrado mal y estén inmersos en sus faltas --están destinados al fuego y en él permanecerán;",
+          "ref": "Corán 2:81"
+        },
+        {
+          "t": "q",
+          "x": "Aquellos que evitan los pecados [realmente] graves y los actos inmorales –aunque a veces caigan --ciertamente, tu Sustentador es [con ellos] sumamente indulgente.Él es plenamente consciente de vosotros cuando os crea de la tierra, y cuando estáis ocultos aún en el vientre de vuestras madres: no os tengáis, pues, por puros –[porque] Él sabe bien quien es consciente de Él.",
+          "ref": "Corán 53:32"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si la obra de alguno fuere quemada, será perdida: él empero será salvo, mas así como por fuego.» (1 Corintios 3:15)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿En qué textos se apoyan los católicos para la existencia del purgatorio?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Se apoyan en un pasaje del segundo libro de los Macabeos que menciona la oración y la limosna por los muertos, en la palabra de Pablo de que la obra de uno se prueba con fuego y se salva como por fuego, y en la oración por los difuntos; el concilio de Florencia el año 1439 declaró esta enseñanza y luego la explicó Trento."
+        },
+        {
+          "t": "q",
+          "x": "Pero dispondremos balanzas justas en el Día de la Resurrección, y ningún ser humano será tratado injustamente en lo más mínimo: pues aunque hubiera [en él sólo] el peso de un grano de mostaza [de bien o de mal], lo tendríamos en cuenta; y ¡nadie lleva las cuentas tan bien como Nosotros!",
+          "ref": "Corán 21:47"
+        },
+        {
+          "t": "q",
+          "x": "Todo ser humano probará la muerte: pero no recibiréis vuestra recompensa íntegra [por lo que habéis hecho] sino hasta el Día de la Resurrección --entonces, quien sea apartado del fuego y conducido al paraíso, ciertamente habrá logrado un triunfo: pues la vida de este mundo no es sino un disfrute engañoso.",
+          "ref": "Corán 3:185"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si la obra de alguno fuere quemada, será perdida: él empero será salvo, mas así como por fuego.» (1 Corintios 3:15)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cómo imaginan los católicos el dolor del purgatorio?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La enseñanza habla de dos dolores: la separación de Dios que el fiel anhela, y un castigo temporal cuya intensidad varía según las culpas, y el hombre no conoce su duración; ven la oración, la limosna y la misa como causa de alivio, mientras el Corán muestra que la intercesión es de Dios solo y que el premio es por lo que hicieron las manos."
+        },
+        {
+          "t": "q",
+          "x": "y sed conscientes de [la llegada de] un Día en el que ningún ser humano podrá beneficiar a otro, ni se aceptará intercesión o pago de rescate por ninguno de ellos, y nadie será auxiliado.",
+          "ref": "Corán 2:48"
+        },
+        {
+          "t": "q",
+          "x": "Di: “La [potestad de dar permiso de] intercesión pertenece por entero a Dios: Suyo [exclusivamente] es el dominio sobre los cielos y la tierra; y, al final, a Él seréis todos devueltos.”",
+          "ref": "Corán 39:44"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «En amor no hay temor; mas el perfecto amor echa fuera el temor: porque el temor tiene pena. De donde el que teme, no está perfecto en el amor.» (1 Juan 4:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Qué diferencia hay entre el purgatorio y el infierno en la fe católica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El infierno es castigo eterno para quien muere en pecado mortal sin arrepentimiento, sin salida ni fin de su tormento; el purgatorio es una etapa temporal que termina con la entrada al cielo, para quien murió en el amor de Dios con pureza incompleta; ambos tienen castigo, pero difieren en su duración y destino."
+        },
+        {
+          "t": "q",
+          "x": "[Pero,] ciertamente, a aquellos que se obstinan en negar la verdad --ni sus bienes ni sus hijos les servirán de nada frente a Dios: esos están destinados al fuego y en él permanecerán.",
+          "ref": "Corán 3:116"
+        },
+        {
+          "t": "q",
+          "x": "[y] se les dirá: “¡Entrad por las puertas del infierno, en donde permaneceréis!”¡Y qué horrible morada la de los soberbios!",
+          "ref": "Corán 39:72"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas á los temerosos é incrédulos, á los abominables y homicidas, á los fornicarios y hechiceros, y á los idólatras, y á todos los mentirosos, su parte será en el lago ardiendo con fuego y azufre, que es la muerte segunda.» (Apocalipsis 21:8)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cuál es el destino de los niños no bautizados para los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Los antiguos les asignaban el limbo, un lugar sin castigo pero sin visión de Dios; el catecismo reciente dice que esperan que Dios tenga misericordia de ellos y los lleve al cielo, y el limbo ya no es doctrina oficial; el musulmán cree que Dios no castiga a nadie antes de que le llegue la invitación."
+        },
+        {
+          "t": "q",
+          "x": "Quien elija seguir el camino recto, lo sigue sólo en beneficio propio; y quien elija extraviarse, se extravía sólo en detrimento propio; y nadie habrá de soportar la carga de otro.Además, no castigamos [a una comunidad por el mal que hayan hecho] hasta haberles hecho llegar a un enviado.",
+          "ref": "Corán 17:15"
+        },
+        {
+          "t": "q",
+          "x": "Di: “¿Voy, acaso, a buscar un sustentador distinto de Dios, cuando Él es el Sustentador de todos las cosas?”Y todo [el mal] que un ser humano haga recaerá sólo en él; y nadie habrá de soportar la carga de otro. Y, en su momento, habréis de retornar todos a vuestro Sustentador: y entonces Él os hará entender [realmente] todo aquello en lo que solíais diferir.",
+          "ref": "Corán 6:164"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús dijo: Dejad á los niños, y no les impidáis de venir á mí; porque de los tales es el reino de los cielos.» (Mateo 19:14)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo describe el Corán el Paraíso y el Infierno?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Paraíso es morada de gozo eterno con ríos, frutos y la complacencia de Dios, y el Infierno es morada de castigo y pesar que Dios aviva; entre la muerte y la resurrección está el mundo del barzaj; el Corán los describe para motivar al bien y disuadir del mal, y el creyente pide a Dios el Paraíso y busca refugio en Él del Fuego."
+        },
+        {
+          "t": "q",
+          "x": "Y competid entre vosotros por conseguir el perdón de vuestro Sustentador y un jardín tan vasto como los cielos y la tierra, que ha sido preparado para los conscientes de Dios;",
+          "ref": "Corán 3:133"
+        },
+        {
+          "t": "q",
+          "x": "Y los que se empeñaron en negar la verdad serán conducidos en multitudes hacia el infierno hasta que, cuando lleguen a él, se abrirán sus puertas, y sus guardianes les preguntarán: “¿No vinieron a vosotros enviados, de entre vosotros, que os transmitieron los mensajes de Dios y os advirtieron de la llegada de este vuestro Día [del Juicio]?”Responderán: “¡Sí, en verdad!”Pero la sentencia de castigo se habrá hecho [ya] inevitable para quienes negaron la verdad;",
+          "ref": "Corán 39:71"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «En la casa de mi Padre muchas moradas hay: de otra manera os lo hubiera dicho: voy, pues, á preparar lugar para vosotros.» (Juan 14:2)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No entrará en ella ninguna cosa sucia, ó que hace abominación y mentira; sino solamente los que están escritos en el libro de la vida del Cordero.» (Apocalipsis 21:27)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يؤمن الكاثوليك بجنة ونار أبديتين وبمطهر مؤقت لتطهير المؤمنين، ويستدلون على المطهر بسفر المكابيين ورسالة كورنثوس. والقرآن يقرر جنة ونارًا أبديتين وبرزخًا بعد الموت، ويجعل الشفاعة لله وحده، ولا يعرف مطهرًا يطيل العذاب."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los católicos creen en cielo e infierno eternos y en un purgatorio temporal para purificar a los fieles, y lo prueban con Macabeos y Corintios. El Corán afirma paraíso e infierno eternos y un barzaj tras la muerte, hace la intercesión solo de Dios y no conoce un purgatorio que prolongue el castigo."
+        }
+      ]
+    }
+  }
+}

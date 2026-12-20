@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0061",
+  "windowId": "catholics",
+  "number": 61,
+  "status": "published",
+  "titles": {
+    "ar": "الكتاب المقدس عند الكاثوليك",
+    "es": "La Biblia en el catolicismo"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الكتاب المقدس عند الكاثوليك مجموعة الأسفار التي يعتقدون أنها أُلهمت من الله، وينقسم إلى العهد القديم والعهد الجديد، ويُقرأ في القداس وتفسيره للكنيسة. ويعرض الدرس معنى الكتاب وإلهامه ولغاته ومكانته في الصلاة، ثم موقف الإسلام من الكتب السماوية."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La Biblia católica es el conjunto de libros que creen inspirados por Dios, dividida en Antiguo y Nuevo Testamento, leída en la misa e interpretada por la Iglesia. La lección expone su sentido, su inspiración, sus lenguas y su lugar en la oración, y luego la postura del Islam ante los libros revelados."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما هو الكتاب المقدس عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هو مجموعة الأسفار التي يؤمن الكاثوليك أنها موحاة من الله، تنقسم إلى العهد القديم والعهد الجديد، ويسمونه كلمة الله، ويعتقدون أن الله أنزلها بالوحي على أنبيائه ورسله، وأنها مرجع الإيمان والحياة، والقرآن يقر التوراة والإنجيل كتابين من عند الله."
+        },
+        {
+          "t": "q",
+          "x": "وَقَفَّيْنَا عَلَىٰٓ ءَاثَٰرِهِم بِعِيسَى ٱبْنِ مَرْيَمَ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ ۖ وَءَاتَيْنَٰهُ ٱلْإِنجِيلَ فِيهِ هُدًۭى وَنُورٌۭ وَمُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ وَهُدًۭى وَمَوْعِظَةًۭ لِّلْمُتَّقِينَ",
+          "ref": "المائـدة: 46"
+        },
+        {
+          "t": "q",
+          "x": "نَزَّلَ عَلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ وَأَنزَلَ ٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ",
+          "ref": "ال عمران: 3"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كُلُّ ٱلْكِتَابِ هُوَ مُوحًى بِهِ مِنَ ٱللهِ، وَنَافِعٌ لِلتَّعْلِيمِ وَٱلتَّوْبِيخِ، لِلتَّقْوِيمِ وَٱلتَّأْدِيبِ ٱلَّذِي فِي ٱلْبِرِّ،» (2 تيموثاوس 3:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: كيف يفهم الكاثوليك إلهام الكتاب المقدس؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يرون أن الله اختار مؤلفين بشريين وأعانهم بروحه القدس فكتبوا ما أراد الله، فالله مؤلف الكتاب والمؤلفون كتبة بإلهام، ولهذا يؤخذ بكل ما يقصده الله في الأسفار، مع تمييز الكاتب البشري وأسلوبه، والتفسير للكنيسة."
+        },
+        {
+          "t": "q",
+          "x": "قُولُوٓا۟ ءَامَنَّا بِٱللَّهِ وَمَآ أُنزِلَ إِلَيْنَا وَمَآ أُنزِلَ إِلَىٰٓ إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَمَآ أُوتِىَ مُوسَىٰ وَعِيسَىٰ وَمَآ أُوتِىَ ٱلنَّبِيُّونَ مِن رَّبِّهِمْ لَا نُفَرِّقُ بَيْنَ أَحَدٍۢ مِّنْهُمْ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
+          "ref": "البقرة: 136"
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّآ أَوْحَيْنَآ إِلَيْكَ كَمَآ أَوْحَيْنَآ إِلَىٰ نُوحٍۢ وَٱلنَّبِيِّۦنَ مِنۢ بَعْدِهِۦ ۚ وَأَوْحَيْنَآ إِلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَٰرُونَ وَسُلَيْمَٰنَ ۚ وَءَاتَيْنَا دَاوُۥدَ زَبُورًۭا",
+          "ref": "النساء: 163"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كُلُّ ٱلْكِتَابِ هُوَ مُوحًى بِهِ مِنَ ٱللهِ، وَنَافِعٌ لِلتَّعْلِيمِ وَٱلتَّوْبِيخِ، لِلتَّقْوِيمِ وَٱلتَّأْدِيبِ ٱلَّذِي فِي ٱلْبِرِّ،» (2 تيموثاوس 3:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: بأي لغات كُتب الكتاب المقدس؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: كُتب العهد القديم في معظمه بالعبرانية وبعض أجزائه بالآرامية، وكُتب العهد الجديد باليونانية الشعبية مع ألفاظ آرامية، ثم تُرجم إلى اللاتينية وغيرها، وقد استعمل المسلمون العربية في ترجمة الأسفار والدراسة، والقرآن نزل بلغة قومه."
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ أَرْسَلْنَا مِن رَّسُولٍ إِلَّا بِلِسَانِ قَوْمِهِۦ لِيُبَيِّنَ لَهُمْ ۖ فَيُضِلُّ ٱللَّهُ مَن يَشَآءُ وَيَهْدِى مَن يَشَآءُ ۚ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+          "ref": "إبراهيم: 4"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَانَ عُنْوَانٌ مَكْتُوبٌ فَوْقَهُ بِأَحْرُفٍ يُونَانِيَّةٍ وَرُومَانِيَّةٍ وَعِبْرَانِيَّةٍ: «هَذَا هُوَ مَلِكُ ٱلْيَهُودِ».» (لوقا 23:38)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما مكانة الكتاب المقدس في القداس الكاثوليكي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يُقرأ في القداس من العهد القديم ومن الرسائل ومن الأناجيل، وتُقام القراءات على مدار السنة، ويُلقى بعدها العظة، وقد وسع مجمع الفاتيكاني الثاني القراءات وأجازها بلغة الشعب، والمسلم يقرأ القرآن في صلاته ويتدبره."
+        },
+        {
+          "t": "q",
+          "x": "وَقُرْءَانًۭا فَرَقْنَٰهُ لِتَقْرَأَهُۥ عَلَى ٱلنَّاسِ عَلَىٰ مُكْثٍۢ وَنَزَّلْنَٰهُ تَنزِيلًۭا",
+          "ref": "الإسراء: 106"
+        },
+        {
+          "t": "q",
+          "x": "أَوْ زِدْ عَلَيْهِ وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا",
+          "ref": "المزمل: 4"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ مُوسَى مُنْذُ أَجْيَالٍ قَدِيمَةٍ، لَهُ فِي كُلِّ مَدِينَةٍ مَنْ يَكْرِزُ بِهِ، إِذْ يُقْرَأُ فِي ٱلْمَجَامِعِ كُلَّ سَبْتٍ».» (أعمال الرسل 15:21)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: كيف يفسر الكاثوليك الكتاب المقدس؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يقرأونه في وحدة الكتاب كلها وضمن تقليد الكنيسة الحي، ويراعون أساليب الأدب القديمة وتاريخ الأسفار والثقافة التي كُتبت فيها، ويطلبون المعنى الروحي، ويرون أن سلطة التفسير النهائية للكنيسة التعليمية، والقرآن يأمر بالتدبر والعمل."
+        },
+        {
+          "t": "q",
+          "x": "هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَٰبَ مِنْهُ ءَايَٰتٌۭ مُّحْكَمَٰتٌ هُنَّ أُمُّ ٱلْكِتَٰبِ وَأُخَرُ مُتَشَٰبِهَٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَٰبِ",
+          "ref": "ال عمران: 7"
+        },
+        {
+          "t": "q",
+          "x": "بِٱلْبَيِّنَٰتِ وَٱلزُّبُرِ ۗ وَأَنزَلْنَآ إِلَيْكَ ٱلذِّكْرَ لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ وَلَعَلَّهُمْ يَتَفَكَّرُونَ",
+          "ref": "النحل: 44"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱجْتَهِدْ أَنْ تُقِيمَ نَفْسَكَ لِلهِ مُزَكًّى، عَامِلًا لَا يُخْزَى، مُفَصِّلًا كَلِمَةَ ٱلْحَقِّ بِٱلِٱسْتِقَامَةِ.» (2 تيموثاوس 2:15)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ما موقف الإسلام من الكتب السماوية السابقة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يؤمن المسلم بالتوراة والإنجيل والزبور وصحف إبراهيم وموسى أنها من عند الله، وأنها جاءت لهداية الناس، وأن القرآن مهيمن عليها ومصدق لما فيها من الحق، وما في النسخ من تحريف وتبديل لا يُنسب إلى الله، بل إلى أيدي الناس."
+        },
+        {
+          "t": "q",
+          "x": "نَزَّلَ عَلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ وَأَنزَلَ ٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ",
+          "ref": "ال عمران: 3"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنِّي أَشْهَدُ لِكُلِّ مَنْ يَسْمَعُ أَقْوَالَ نُبُوَّةِ هَذَا ٱلْكِتَابِ: إِنْ كَانَ أَحَدٌ يَزِيدُ عَلَى هَذَا، يَزِيدُ ٱللهُ عَلَيْهِ ٱلضَّرَبَاتِ ٱلْمَكْتُوبَةَ فِي هَذَا ٱلْكِتَابِ.» (الرؤيا 22:18)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué es la Biblia para los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es el conjunto de libros que los católicos creen inspirados por Dios, dividido en Antiguo y Nuevo Testamento; lo llaman palabra de Dios, creen que Dios los reveló a sus profetas y enviados, y los tienen por referencia de fe y vida; el Corán afirma que la Torá y el Evangelio son libros de Dios."
+        },
+        {
+          "t": "q",
+          "x": "E hicimos que Jesús, el hijo de María, siguiera los pasos de esos [profetas anteriores] en confirmación de la verdad de lo que aún quedaba de la Tora; y le dimos el Evangelio, en el que había guía y luz, como confirmación de la verdad de lo que aún quedaba de la Tora, y como guía y amonestación para los conscientes de Dios.",
+          "ref": "Corán 5:46"
+        },
+        {
+          "t": "q",
+          "x": "Él ha hecho descender sobre ti gradualmente esta escritura divina, que expone la verdad en confirmación de lo que aún queda [de anteriores revelaciones]: porque es Él quien hizo descender la Tora y el Evangelio",
+          "ref": "Corán 3:3"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,» (2 Timoteo 3:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cómo entienden los católicos la inspiración de la Biblia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Creen que Dios eligió autores humanos y los asistió con su Espíritu Santo para escribir lo que Él quiso: Dios es autor de la Escritura y los autores escribas inspirados; por eso se acepta todo lo que Dios pretende en los libros, distinguiendo al escritor humano y su estilo, y la interpretación corresponde a la Iglesia."
+        },
+        {
+          "t": "q",
+          "x": "Decid: \"Creemos en Dios y en lo que se ha hecho descender sobre nosotros y en lo que descendió sobre Abraham, Ismail, Isaac, Jacob y sus descendientes, y lo que fue entregado a Moisés y a Jesús, y en lo que fue entregado a todos los [demás] profetas por su Sustentador: no hacemos distinciones entre ninguno de ellos. Y es a Él a quien nos sometemos.\"",
+          "ref": "Corán 2:136"
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, te hemos inspirado [Oh Profeta] como inspiramos a Noé y a todos los profetas después de él --e inspiramos a Abraham, a Ismail, a Isaac, a Jacob y a sus descendientes, incluyendo a Jesús, Job, Jonás, Aarón y Salomón; y dimos a David un libro de sabiduría divina;",
+          "ref": "Corán 4:163"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,» (2 Timoteo 3:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿En qué lenguas se escribió la Biblia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Antiguo Testamento se escribió en su mayor parte en hebreo y algunas partes en arameo, y el Nuevo en griego popular con palabras arameas; luego se tradujo al latín y a otras lenguas, y los musulmanes usaron el árabe en la traducción y el estudio, y el Corán descendió en la lengua de su pueblo."
+        },
+        {
+          "t": "q",
+          "x": "Y NUNCA hemos mandado a un enviado sino [con un mensaje] en la lengua de su propio pueblo, para que pudiera exponerles [la verdad] con claridad; pero Dios deja que se extravíe a quien quiere [extraviarse], y guía a quien quiere [ser guiado] --pues sólo Él es todopoderoso, realmente sabio.",
+          "ref": "Corán 14:4"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y había también sobre él un título escrito con letras griegas, y latinas, y hebraicas: ESTE ES EL REY DE LOS JUDIOS.» (Lucas 23:38)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Qué lugar ocupa la Biblia en la misa católica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: En la misa se lee del Antiguo Testamento, de las cartas y de los Evangelios, las lecturas se reparten a lo largo del año, sigue la homilía, y el concilio Vaticano segundo amplió las lecturas y permitió la lengua del pueblo; el musulmán lee el Corán en su oración y lo medita."
+        },
+        {
+          "t": "q",
+          "x": "[para proclamar] un discurso que hemos dividido en partes [consecutivas], para que lo recites a los hombres paso a paso, ya que lo hemos hecho descender gradualmente, como una revelación [completa]",
+          "ref": "Corán 17:106"
+        },
+        {
+          "t": "q",
+          "x": "o añade algo más [a voluntad]; y [durante ese tiempo] recita el Qur’án pausada y claramente, con tu mente atenta a su significado.",
+          "ref": "Corán 73:4"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque Moisés desde los tiempos antiguos tiene en cada ciudad quien le predique en las sinagogas, donde es leído cada sábado.» (Hechos 15:21)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cómo interpretan los católicos la Biblia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Lo leen en la unidad de toda la Escritura y dentro de la tradición viva de la Iglesia, atienden a los géneros literarios antiguos, la historia de los libros y la cultura en que se escribieron, buscan el sentido espiritual, y ven que la interpretación definitiva corresponde al magisterio; el Corán manda meditar y obrar."
+        },
+        {
+          "t": "q",
+          "x": "Él es quien ha hecho descender sobre ti esta escritura divina, en la que hay mensajes que son claros por, y en sí mismos --que son la esencia de la escritura divina-- junto con otros que son alegóricos. Pero aquellos cuyos corazones tienden a desviarse de la verdad van tras esa parte de la escritura divina que ha sido expresada en alegoría, buscando [lo que habrá de crear] confusión, y queriendo [llegar a] su significado último [de una forma arbitraria]; pero su significado último sólo Dios lo conoce. De ahí que aquellos que están profundamente arraigados en el conocimiento digan:\"Creemos en ella; toda [la escritura divina] proviene de nuestro Sustentador --aunque sólo los dotados de perspicacia tienen esto presente.",
+          "ref": "Corán 3:7"
+        },
+        {
+          "t": "q",
+          "x": "[y ellos os dirán que sus profetas, también, eran hombres mortales a los que dimos] todas las pruebas de la verdad y libros de sabiduría divina.Y sobre ti [también] hemos hecho descender este recordatorio, para que expongas a la humanidad todo lo que se ha hecho descender para ellos, y para que reflexionen.",
+          "ref": "Corán 16:44"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Procura con diligencia presentarte á Dios aprobado, como obrero que no tiene de qué avergonzarse, que traza bien la palabra de verdad.» (2 Timoteo 2:15)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cuál es la postura del Islam ante los libros revelados anteriores?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El musulmán cree que la Torá, el Evangelio, los Salmos y las hojas de Abraham y Moisés son de Dios y vinieron para guiar a la gente, y que el Corán domina sobre ellos y confirma la verdad que contienen; la alteración y el cambio en las copias no se atribuyen a Dios sino a las manos de los hombres."
+        },
+        {
+          "t": "q",
+          "x": "Él ha hecho descender sobre ti gradualmente esta escritura divina, que expone la verdad en confirmación de lo que aún queda [de anteriores revelaciones]: porque es Él quien hizo descender la Tora y el Evangelio",
+          "ref": "Corán 3:3"
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque yo protesto á cualquiera que oye las palabras de la profecía de este libro: Si alguno añadiere á estas cosas, Dios pondrá sobre él las plagas que están escritas en este libro.» (Apocalipsis 22:18)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الكتاب المقدس عند الكاثوليك كلمة الله الموحاة بعهديه، كُتب بالعبرية واليونانية، ويُقرأ في القداس وتفسره الكنيسة. والإسلام يؤمن بالكتب السابقة ويعظم القرآن المهيمن عليها، وينسب التحريف إلى أيدي الناس."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La Biblia católica es la palabra inspirada de Dios en dos Testamentos, escrita en hebreo y griego, leída en la misa e interpretada por la Iglesia. El Islam cree en los libros anteriores, honra al Corán que domina sobre ellos y atribuye la alteración a las manos de los hombres."
+        }
+      ]
+    }
+  }
+}

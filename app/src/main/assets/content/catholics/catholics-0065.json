@@ -1,0 +1,389 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0065",
+  "windowId": "catholics",
+  "number": 65,
+  "status": "published",
+  "titles": {
+    "ar": "الترجمة والتحريف في الكتب",
+    "es": "La traducción y la alteración de los libros"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يعرض هذا الدرس معنى التحريف في القرآن وأنواعه ودوافعه، ثم يفرق بينه وبين الترجمة التي تنقل معنى النص إلى لغة أخرى، ويبين أسباب اختلاف الترجمات وأشهر الترجمات العربية للكتاب المقدس، وكيف يحفظ الله القرآن من التحريف."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección expone el sentido de la alteración en el Corán, sus formas y motivos, y luego distingue entre ella y la traducción que pasa el sentido del texto a otra lengua; muestra por qué difieren las traducciones, las traducciones árabes más conocidas de la Biblia y cómo guarda Dios al Corán de la alteración."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما معنى تحريف الكلم عن مواضعه في القرآن؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: التحريف هو تغيير كلام الله وصرفه عن معناه الحق، ذكره القرآن في أهل الكتاب فقال إنهم يحرفون الكلم عن مواضعه ويحرفونه من بعد ما عقلوه، وصوره في كتمان الحق وتلبيسه بالباطل وكتابة أسفار بأيديهم ونسبتها إلى الله، وهو من أشد الظلم."
+        },
+        {
+          "t": "q",
+          "x": "فَبِمَا نَقْضِهِم مِّيثَٰقَهُمْ لَعَنَّٰهُمْ وَجَعَلْنَا قُلُوبَهُمْ قَٰسِيَةًۭ ۖ يُحَرِّفُونَ ٱلْكَلِمَ عَن مَّوَاضِعِهِۦ ۙ وَنَسُوا۟ حَظًّۭا مِّمَّا ذُكِّرُوا۟ بِهِۦ ۚ وَلَا تَزَالُ تَطَّلِعُ عَلَىٰ خَآئِنَةٍۢ مِّنْهُمْ إِلَّا قَلِيلًۭا مِّنْهُمْ ۖ فَٱعْفُ عَنْهُمْ وَٱصْفَحْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُحْسِنِينَ",
+          "ref": "المائـدة: 13"
+        },
+        {
+          "t": "q",
+          "x": "مِّنَ ٱلَّذِينَ هَادُوا۟ يُحَرِّفُونَ ٱلْكَلِمَ عَن مَّوَاضِعِهِۦ وَيَقُولُونَ سَمِعْنَا وَعَصَيْنَا وَٱسْمَعْ غَيْرَ مُسْمَعٍۢ وَرَٰعِنَا لَيًّۢا بِأَلْسِنَتِهِمْ وَطَعْنًۭا فِى ٱلدِّينِ ۚ وَلَوْ أَنَّهُمْ قَالُوا۟ سَمِعْنَا وَأَطَعْنَا وَٱسْمَعْ وَٱنظُرْنَا لَكَانَ خَيْرًۭا لَّهُمْ وَأَقْوَمَ وَلَٰكِن لَّعَنَهُمُ ٱللَّهُ بِكُفْرِهِمْ فَلَا يُؤْمِنُونَ إِلَّا قَلِيلًۭا",
+          "ref": "النساء: 46"
+        },
+        {
+          "t": "q",
+          "x": "فَوَيْلٌۭ لِّلَّذِينَ يَكْتُبُونَ ٱلْكِتَٰبَ بِأَيْدِيهِمْ ثُمَّ يَقُولُونَ هَٰذَا مِنْ عِندِ ٱللَّهِ لِيَشْتَرُوا۟ بِهِۦ ثَمَنًۭا قَلِيلًۭا ۖ فَوَيْلٌۭ لَّهُم مِّمَّا كَتَبَتْ أَيْدِيهِمْ وَوَيْلٌۭ لَّهُم مِّمَّا يَكْسِبُونَ",
+          "ref": "البقرة: 79"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنِّي أَشْهَدُ لِكُلِّ مَنْ يَسْمَعُ أَقْوَالَ نُبُوَّةِ هَذَا ٱلْكِتَابِ: إِنْ كَانَ أَحَدٌ يَزِيدُ عَلَى هَذَا، يَزِيدُ ٱللهُ عَلَيْهِ ٱلضَّرَبَاتِ ٱلْمَكْتُوبَةَ فِي هَذَا ٱلْكِتَابِ.» (الرؤيا 22:18)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَإِنْ كَانَ أَحَدٌ يَحْذِفُ مِنْ أَقْوَالِ كِتَابِ هَذِهِ ٱلنُّبُوَّةِ، يَحْذِفُ ٱللهُ نَصِيبَهُ مِنْ سِفْرِ ٱلْحَيَاةِ، وَمِنَ ٱلْمَدِينَةِ ٱلْمُقَدَّسَةِ، وَمِنَ ٱلْمَكْتُوبِ فِي هَذَا ٱلْكِتَابِ.» (الرؤيا 22:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: لماذا حرّف أهل الكتاب كلام الله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ذكر القرآن من دوافعهم البغي والحسد بعد ما جاءهم العلم، وابتغاء عرض الدنيا القليل، وكتمان ما عندهم من بيان الحق، واتباع الأهواء، ولبس الحق بالباطل، وقد وبخهم على ذلك، وبين أن هذا الصنيع لا يخفى على الله وأنه محاسبهم عليه."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ أَخَذَ ٱللَّهُ مِيثَٰقَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ لَتُبَيِّنُنَّهُۥ لِلنَّاسِ وَلَا تَكْتُمُونَهُۥ فَنَبَذُوهُ وَرَآءَ ظُهُورِهِمْ وَٱشْتَرَوْا۟ بِهِۦ ثَمَنًۭا قَلِيلًۭا ۖ فَبِئْسَ مَا يَشْتَرُونَ",
+          "ref": "ال عمران: 187"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَلْبِسُوا۟ ٱلْحَقَّ بِٱلْبَٰطِلِ وَتَكْتُمُوا۟ ٱلْحَقَّ وَأَنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 42"
+        },
+        {
+          "t": "q",
+          "x": "وَإِنَّ مِنْهُمْ لَفَرِيقًۭا يَلْوُۥنَ أَلْسِنَتَهُم بِٱلْكِتَٰبِ لِتَحْسَبُوهُ مِنَ ٱلْكِتَٰبِ وَمَا هُوَ مِنَ ٱلْكِتَٰبِ وَيَقُولُونَ هُوَ مِنْ عِندِ ٱللَّهِ وَمَا هُوَ مِنْ عِندِ ٱللَّهِ وَيَقُولُونَ عَلَى ٱللَّهِ ٱلْكَذِبَ وَهُمْ يَعْلَمُونَ",
+          "ref": "ال عمران: 78"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَدْ أَبْطَلْتُمْ وَصِيَّةَ ٱللهِ بِسَبَبِ تَقْلِيدِكُمْ!» (متى 15:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَإِنْ كُنْتُمْ لَسْتُمْ تُصَدِّقُونَ كُتُبَ ذَاكَ، فَكَيْفَ تُصَدِّقُونَ كَلَامِي؟».» (يوحنا 5:47)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: هل تُعد ترجمة الكتاب إلى لغة أخرى تحريفًا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لا، فالترجمة نقل لمعنى النص من لغة إلى أخرى لمن لا يعرف الأصل، وليست تبديلًا للنص نفسه، وقد جرى في يوم العنصرة أن كل أمة سمعت الرسل بلغتها، والتحريف الحقيقي هو تبديل الأصل أو كتمانه، على أن الترجمة قد يقع فيها خطأ بشري فيُقوم بالرجوع إلى الأصل."
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ أَرْسَلْنَا مِن رَّسُولٍ إِلَّا بِلِسَانِ قَوْمِهِۦ لِيُبَيِّنَ لَهُمْ ۖ فَيُضِلُّ ٱللَّهُ مَن يَشَآءُ وَيَهْدِى مَن يَشَآءُ ۚ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+          "ref": "إبراهيم: 4"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّآ أَنزَلْنَٰهُ قُرْءَٰنًا عَرَبِيًّۭا لَّعَلَّكُمْ تَعْقِلُونَ",
+          "ref": "يوسف: 2"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَلَمَّا صَارَ هَذَا ٱلصَّوْتُ، ٱجْتَمَعَ ٱلْجُمْهُورُ وَتَحَيَّرُوا، لِأَنَّ كُلَّ وَاحِدٍ كَانَ يَسْمَعُهُمْ يَتَكَلَّمُونَ بِلُغَتِهِ.» (أعمال الرسل 2:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَانَ عُنْوَانٌ مَكْتُوبٌ فَوْقَهُ بِأَحْرُفٍ يُونَانِيَّةٍ وَرُومَانِيَّةٍ وَعِبْرَانِيَّةٍ: «هَذَا هُوَ مَلِكُ ٱلْيَهُودِ».» (لوقا 23:38)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: لماذا تختلف الترجمات في ألفاظ بعض الآيات؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لاختلاف اللغات واتساع المعنى واختيار المترجم بين الحرفي والمعنى، ولتباين النسخ التي ينقل عنها، فتجده يذكر في الهامش أكثر من ترجمة للكلمة الواحدة، ومقارنة النص بلغته الأصلية مع الترجمات أدق من الوقوف على ترجمة واحدة، والقرآن يبين أنه لا اختلاف فيه لأنه من عند الله."
+        },
+        {
+          "t": "q",
+          "x": "أَفَلَا يَتَدَبَّرُونَ ٱلْقُرْءَانَ ۚ وَلَوْ كَانَ مِنْ عِندِ غَيْرِ ٱللَّهِ لَوَجَدُوا۟ فِيهِ ٱخْتِلَٰفًۭا كَثِيرًۭا",
+          "ref": "النساء: 82"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَبَادَرَ إِلَيْهِ فِيلُبُّسُ، وَسَمِعَهُ يَقْرَأُ ٱلنَّبِيَّ إِشَعْيَاءَ، فَقَالَ: «أَلَعَلَّكَ تَفْهَمُ مَا أَنْتَ تَقْرَأُ؟».» (أعمال الرسل 8:30)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ: «كَيْفَ يُمْكِنُنِي إِنْ لَمْ يُرْشِدْنِي أَحَدٌ؟». وَطَلَبَ إِلَى فِيلُبُّسَ أَنْ يَصْعَدَ وَيَجْلِسَ مَعَهُ.» (أعمال الرسل 8:31)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما أشهر الترجمات العربية للكتاب المقدس؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: من القديمة ترجمة سعديا الفيومي للتوراة في القرن العاشر الميلادي، ومن الحديثة ترجمة الآباء اليسوعيين الكاثوليك، وترجمة فان دايك البروتستانتية التي طبعت سنة 1865م، ولكل كنيسة ترجماتها المعتمدة، والكنيسة الكاثوليكية تشجع الترجمة من اللغات الأصلية بإشراف الأساقفة."
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ أَرْسَلْنَا مِن رَّسُولٍ إِلَّا بِلِسَانِ قَوْمِهِۦ لِيُبَيِّنَ لَهُمْ ۖ فَيُضِلُّ ٱللَّهُ مَن يَشَآءُ وَيَهْدِى مَن يَشَآءُ ۚ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+          "ref": "إبراهيم: 4"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّآ أَنزَلْنَٰهُ قُرْءَٰنًا عَرَبِيًّۭا لَّعَلَّكُمْ تَعْقِلُونَ",
+          "ref": "يوسف: 2"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَلَمَّا صَارَ هَذَا ٱلصَّوْتُ، ٱجْتَمَعَ ٱلْجُمْهُورُ وَتَحَيَّرُوا، لِأَنَّ كُلَّ وَاحِدٍ كَانَ يَسْمَعُهُمْ يَتَكَلَّمُونَ بِلُغَتِهِ.» (أعمال الرسل 2:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ مُوسَى مُنْذُ أَجْيَالٍ قَدِيمَةٍ، لَهُ فِي كُلِّ مَدِينَةٍ مَنْ يَكْرِزُ بِهِ، إِذْ يُقْرَأُ فِي ٱلْمَجَامِعِ كُلَّ سَبْتٍ».» (أعمال الرسل 15:21)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف يحفظ الله القرآن من التحريف؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: تكفل الله بحفظه فقال إنا نحن نزلنا الذكر وإنا له لحافظون، فهو محفوظ في الصدور والألواح، لا يأتيه الباطل من بين يديه ولا من خلفه، ولو كان من عند غير الله لوجدوا فيه اختلافًا كثيرًا، وقد نقله المسلمون بالتواتر جيلًا بعد جيل تلاوة وحفظًا وكتابة."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّا نَحْنُ نَزَّلْنَا ٱلذِّكْرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ",
+          "ref": "الحجر: 9"
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَأْتِيهِ ٱلْبَٰطِلُ مِنۢ بَيْنِ يَدَيْهِ وَلَا مِنْ خَلْفِهِۦ ۖ تَنزِيلٌۭ مِّنْ حَكِيمٍ حَمِيدٍۢ",
+          "ref": "فصلت: 42"
+        },
+        {
+          "t": "q",
+          "x": "أَفَلَا يَتَدَبَّرُونَ ٱلْقُرْءَانَ ۚ وَلَوْ كَانَ مِنْ عِندِ غَيْرِ ٱللَّهِ لَوَجَدُوا۟ فِيهِ ٱخْتِلَٰفًۭا كَثِيرًۭا",
+          "ref": "النساء: 82"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَدِّسْهُمْ فِي حَقِّكَ. كَلَامُكَ هُوَ حَقٌّ.» (يوحنا 17:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «رَأْسُ كَلَامِكَ حَقٌّ، وَإِلَى ٱلدَّهْرِ كُلُّ أَحْكَامِ عَدْلِكَ.» (المزامير 119:160)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué significa alterar las palabras de su lugar en el Corán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Alterar es cambiar la palabra de Dios y desviarla de su sentido verdadero; el Corán lo menciona en la gente del Libro: tuercen las palabras de su lugar y las alteran después de haberlas entendido, y lo describe como ocultar la verdad, mezclarla con la falsedad y escribir libros con sus manos atribuyéndolos a Dios, una gran injusticia."
+        },
+        {
+          "t": "q",
+          "x": "Luego, por haber roto su solemne compromiso, les rechazamos y endurecimos sus corazones --[y así ahora] tergiversan el sentido de las palabras [reveladas], sacándolas de su contexto; y han olvidado mucho de lo que se les dijo que tuvieran presente; y, a excepción de unos pocos, no cesarás de descubrir traiciones por su parte. Perdónales, sin embargo, y sé tolerante: ciertamente, Dios ama a quienes hacen el bien.",
+          "ref": "Corán 5:13"
+        },
+        {
+          "t": "q",
+          "x": "Algunos de los que practican el judaísmo tergiversan el significado de las palabras [reveladas], sacándolas de su contexto y diciendo [cosas como]: “Oímos, pero desobedecemos”; “Oye, pero no te des por enterado,” y “Préstanos atención tú [Oh Muhammad]” --haciendo un juego de palabras para dar a entender que la [verdadera] Religión es falsa. Si hubieran dicho: “Oímos y obedecemos,” y “Escucha[-nos] y ten paciencia con nosotros,” hubiera sido mejor para ellos y más correcto: pero Dios les ha rechazado por negarse a reconocer la verdad --porque poco es aquello en lo que creen.",
+          "ref": "Corán 4:46"
+        },
+        {
+          "t": "q",
+          "x": "¡Ay de aquellos que escriben con sus manos [algo que alegan ser] la escritura divina, y luego dicen: “Esto viene de Dios, ”para obtener con ello un provecho insignificante!; ¡Ay de ellos por lo que han escrito sus manos! ¡Ay de ellos por lo que se han ganado!",
+          "ref": "Corán 2:79"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque yo protesto á cualquiera que oye las palabras de la profecía de este libro: Si alguno añadiere á estas cosas, Dios pondrá sobre él las plagas que están escritas en este libro.» (Apocalipsis 22:18)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y si alguno quitare de las palabras del libro de esta profecía, Dios quitará su parte del libro de la vida, y de la santa ciudad, y de las cosas que están escritas en este libro.» (Apocalipsis 22:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Por qué alteraron algunos de la gente del Libro la palabra de Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán menciona entre sus motivos la injusticia y la envidia tras venirles el conocimiento, buscar el escaso provecho del mundo, ocultar la explicación de la verdad que tenían, seguir los deseos y mezclar lo verdadero con lo falso; los reprendió por ello y mostró que nada de eso oculta a Dios, que les pedirá cuentas."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que Dios concertó un pacto con aquellos a quienes se dio la revelación con anterioridad [cuando les dijo]: \"¡Exponédsela a la gente y no la ocultéis!\"Pero se desentendieron de ese [pacto] canjeándolo por un provecho insignificante: ¡que mal negocio hicieron!",
+          "ref": "Corán 3:187"
+        },
+        {
+          "t": "q",
+          "x": "Y no cubráis la verdad con falsedad, ni ocultéis la verdad a sabiendas;",
+          "ref": "Corán 2:42"
+        },
+        {
+          "t": "q",
+          "x": "Y, ciertamente, hay algunos entre ellos que distorsionan la Biblia con sus lenguas, para haceros pensar que [lo que dicen] procede de la Biblia, cuando no procede de la Biblia; y que dicen: \"Esto procede de Dios\", cuando no procede de Dios. Dicen así una mentira acerca de Dios a sabiendas.",
+          "ref": "Corán 3:78"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No deberá honrar á su padre ó á su madre con socorro. Así habéis invalidado el mandamiento de Dios por vuestra tradición.» (Mateo 15:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y si á sus escritos no creéis, ¿cómo creeréis á mis palabras?» (Juan 5:47)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Se considera alteración traducir la Biblia a otra lengua?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: No: la traducción pasa el sentido del texto de una lengua a otra para quien no conoce el original y no cambia el texto mismo; en el día de Pentecostés cada pueblo oyó a los apóstoles en su lengua, y la alteración verdadera es cambiar el original u ocultarlo, aunque en la traducción puede haber error humano que se corrige volviendo al original."
+        },
+        {
+          "t": "q",
+          "x": "Y NUNCA hemos mandado a un enviado sino [con un mensaje] en la lengua de su propio pueblo, para que pudiera exponerles [la verdad] con claridad; pero Dios deja que se extravíe a quien quiere [extraviarse], y guía a quien quiere [ser guiado] --pues sólo Él es todopoderoso, realmente sabio.",
+          "ref": "Corán 14:4"
+        },
+        {
+          "t": "q",
+          "x": "ciertamente, la hemos hecho descender como un discurso en lengua árabe, para que podáis abarcarla con vuestra razón.",
+          "ref": "Corán 12:2"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y hecho este estruendo, juntóse la multitud; y estaban confusos, porque cada uno les oía hablar su propia lengua.» (Hechos 2:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y había también sobre él un título escrito con letras griegas, y latinas, y hebraicas: ESTE ES EL REY DE LOS JUDIOS.» (Lucas 23:38)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Por qué difieren las traducciones en algunas palabras de los versículos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Por la diversidad de lenguas, la amplitud del sentido, la elección del traductor entre lo literal y lo libre y la variedad de copias de las que traduce; suele anotar al margen más de una traducción de una palabra, y comparar el texto original con varias traducciones es más exacto que apoyarse en una sola; el Corán muestra que no tiene discrepancia porque es de Dios."
+        },
+        {
+          "t": "q",
+          "x": "¿Es que no van a reflexionar sobre este Qur’an? Si procediera de alguien distinto de Dios, ciertamente habrían hallado en él muchas contradicciones.",
+          "ref": "Corán 4:82"
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y acudiendo Felipe, le oyó que leía el profeta Isaías, y dijo: Mas ¿entiendes lo que lees?» (Hechos 8:30)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y él dijo: ¿Y cómo podré, si alguno no me enseñare? Y rogó á Felipe que subiese, y se sentase con él.» (Hechos 8:31)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cuáles son las traducciones árabes más conocidas de la Biblia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Entre las antiguas está la traducción de la Torá por Saadia Gaón en el siglo décimo, y entre las modernas la de los padres jesuitas católicos y la de Van Dyck protestante, impresa el año 1865; cada Iglesia tiene sus traducciones aprobadas, y la Iglesia católica fomenta traducir desde las lenguas originales bajo la supervisión de los obispos."
+        },
+        {
+          "t": "q",
+          "x": "Y NUNCA hemos mandado a un enviado sino [con un mensaje] en la lengua de su propio pueblo, para que pudiera exponerles [la verdad] con claridad; pero Dios deja que se extravíe a quien quiere [extraviarse], y guía a quien quiere [ser guiado] --pues sólo Él es todopoderoso, realmente sabio.",
+          "ref": "Corán 14:4"
+        },
+        {
+          "t": "q",
+          "x": "ciertamente, la hemos hecho descender como un discurso en lengua árabe, para que podáis abarcarla con vuestra razón.",
+          "ref": "Corán 12:2"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y hecho este estruendo, juntóse la multitud; y estaban confusos, porque cada uno les oía hablar su propia lengua.» (Hechos 2:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque Moisés desde los tiempos antiguos tiene en cada ciudad quien le predique en las sinagogas, donde es leído cada sábado.» (Hechos 15:21)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo protege Dios al Corán de la alteración?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Dios garantizó su custodia al decir que Él reveló el Recuerdo y que es su guardián; está preservado en los pechos y en las tablas, no le llega la falsedad por delante ni por detrás, y si fuera de otro que Dios hallarían en él mucha discrepancia; los musulmanes lo transmitieron por vías múltiples generación tras generación, recitándolo, memorizándolo y escribiéndolo."
+        },
+        {
+          "t": "q",
+          "x": "Ciertamente, somos Nosotros quienes hemos hecho descender, gradualmente, este recordatorio: y, ciertamente, somos Nosotros quienes en verdad lo protegemos [de toda alteración].",
+          "ref": "Corán 15:9"
+        },
+        {
+          "t": "q",
+          "x": "a la que no alcanza la falsedad, ni abierta ni furtivamente, [por ser] revelación de Uno realmente sabio, digno de toda alabanza.",
+          "ref": "Corán 41:42"
+        },
+        {
+          "t": "q",
+          "x": "¿Es que no van a reflexionar sobre este Qur’an? Si procediera de alguien distinto de Dios, ciertamente habrían hallado en él muchas contradicciones.",
+          "ref": "Corán 4:82"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Santifícalos en tu verdad: tu palabra es verdad.» (Juan 17:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El principio de tu palabra es verdad; y eterno es todo juicio de tu justicia.» (Salmos 119:160)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "التحريف تغيير كلام الله وصرفه عن معناه، ودافعه البغي والحسد وحب الدنيا. والترجمة نقل للمعنى لا تحريف، وقد تختلف لاختلاف اللغات والنسخ، وللكتاب ترجمات عربية قديمة وحديثة. والقرآن محفوظ بتكفل الله وتواتره."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La alteración cambia la palabra de Dios y la desvía de su sentido, por injusticia, envidia y amor al mundo. La traducción pasa el sentido y no es alteración, aunque varíe por las lenguas y las copias, y la Biblia tiene traducciones árabes antiguas y modernas. El Corán está guardado por Dios y por su transmisión múltiple."
+        }
+      ]
+    }
+  }
+}

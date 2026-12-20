@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0030",
+  "windowId": "catholics",
+  "number": 30,
+  "status": "published",
+  "titles": {
+    "ar": "مراجعة: أساسيات العقيدة الكاثوليكية",
+    "es": "Repaso: fundamentos de la fe católica"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هذه مراجعة جامعة لأصول العقيدة الكاثوليكية: الثالوث، وألوهية المسيح وتجسده وصلبه، ومريم ورفعها، والبابا والمجالس، والأسرار السبعة، والقديسون والصور، والتقليد والمطهر. ويعرض الدرس خلاصة ذلك كله ويقارنه بتوحيد الإسلام الذي جاءت به الرسل جميعًا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Repaso general de los fundamentos católicos: Trinidad, divinidad de Cristo, encarnación y crucifixión, María y su elevación, el papa y los concilios, los siete sacramentos, los santos y las imágenes, la tradición y el purgatorio. Expone su resumen y lo compara con el monoteísmo del Islam que trajeron todos los profetas."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما أصول العقيدة الكاثوليكية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الله واحد في ثلاثة أقانيم، والمسيح إله تام وإنسان تام مات على الصليب وقام، ومريم والدة الله الدائمة العذرية، والبابا خليفة بطرس المعصوم في الإيمان، وسبعة أسرار، وتقليد مع الكتاب، وقديسون يُدعون ويُعظمون."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَٱلْكَلِمَةُ صَارَ جَسَدًا وَحَلَّ بَيْنَنَا، وَرَأَيْنَا مَجْدَهُ، مَجْدًا كَمَا لِوَحِيدٍ مِنَ ٱلْآبِ، مَمْلُوءًا نِعْمَةً وَحَقًّا.» (يوحنا 1:14)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما موقف القرآن من هذه الأصول جملة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يرفض القرآن أصلها فيرد التثليث ويقرر أن الله أحد صمد لم يلد ولم يولد، ويبين أن المسيح عبد الله ورسوله وُلد من مريم بلا أب بكلمة كن، لم يُصلب ولم يُقتل بل رفعه الله، وأن مريم صديقة طاهرة، وأن الحساب بالعمل."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلنَّفْسُ ٱلَّتِي تُخْطِئُ هِيَ تَمُوتُ. اَلِٱبْنُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلْأَبِ، وَٱلْأَبُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلِٱبْنِ. بِرُّ ٱلْبَارِّ عَلَيْهِ يَكُونُ، وَشَرُّ ٱلشِّرِّيرِ عَلَيْهِ يَكُونُ.» (حزقيال 18:20)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما الخلاص عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يقولون إن المسيح مات فداءً لخطايا البشر، وإن الخلاص يأتي بالإيمان به والأسرار في الكنيسة، ويستدلون بقول الكتاب: ليس بأحد غيره الخلاص، وبقول المسيح: أنا هو الطريق والحق والحياة، والقرآن يرد الفداء بأن لا تزر وازرة وزر أخرى."
+        },
+        {
+          "t": "q",
+          "x": "أَلَّا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ",
+          "ref": "النجم: 38"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ أَغَيْرَ ٱللَّهِ أَبْغِى رَبًّۭا وَهُوَ رَبُّ كُلِّ شَىْءٍۢ ۚ وَلَا تَكْسِبُ كُلُّ نَفْسٍ إِلَّا عَلَيْهَا ۚ وَلَا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ ۚ ثُمَّ إِلَىٰ رَبِّكُم مَّرْجِعُكُمْ فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "الأنعام: 164"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَيْسَ بِأَحَدٍ غَيْرِهِ ٱلْخَلَاصُ. لِأَنْ لَيْسَ ٱسْمٌ آخَرُ تَحْتَ ٱلسَّمَاءِ، قَدْ أُعْطِيَ بَيْنَ ٱلنَّاسِ، بِهِ يَنْبَغِي أَنْ نَخْلُصَ».» (أعمال الرسل 4:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما الخلاص في الإسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هو الإيمان بالله وملائكته وكتبه ورسله واليوم الآخر والقدر، مع العمل الصالح والتوبة والاستغفار، قال تعالى: قل يا عبادي الذين أسرفوا على أنفسهم لا تقنطوا من رحمة الله إن الله يغفر الذنوب جميعًا، ولا وسيط في المغفرة بشر."
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَتُوبُوا وَٱرْجِعُوا لِتُمْحَى خَطَايَاكُمْ، لِكَيْ تَأْتِيَ أَوْقَاتُ ٱلْفَرَجِ مِنْ وَجْهِ ٱلرَّبِّ.» (أعمال الرسل 3:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ماذا بعد الموت عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يؤمنون بالجنة والنار وبالمطهر موضعًا لتطهير من مات وعليه خطايا خفيفة، وبالمجيء الثاني للمسيح والحساب الأخير، والقرآن يقرر الجنة والنار والحساب وأنه لا تظلم نفس شيئًا ولا تهمل من عملها مثقال ذرة."
+        },
+        {
+          "t": "q",
+          "x": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًۭا يَرَهُۥ",
+          "ref": "الزلزلة: 7"
+        },
+        {
+          "t": "q",
+          "x": "وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍۢ شَرًّۭا يَرَهُۥ",
+          "ref": "الزلزلة: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَمَا وُضِعَ لِلنَّاسِ أَنْ يَمُوتُوا مَرَّةً ثُمَّ بَعْدَ ذَلِكَ ٱلدَّيْنُونَةُ،» (عبرانيين 9:27)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ما سبيل تصحيح الاعتقاد عند المسلم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: رد الأصول إلى الكتاب والسنة، ومحاكمة الآراء إليهما، واتباع ما جاءت به الرسل من التوحيد، والتزام القرآن الذي لا يأتيه الباطل، والإعراض عما خالف الوحي، والدعوة بالحكمة والموعظة الحسنة."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَطِيعُوا۟ ٱللَّهَ وَأَطِيعُوا۟ ٱلرَّسُولَ وَأُو۟لِى ٱلْأَمْرِ مِنكُمْ ۖ فَإِن تَنَٰزَعْتُمْ فِى شَىْءٍۢ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ إِن كُنتُمْ تُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ ۚ ذَٰلِكَ خَيْرٌۭ وَأَحْسَنُ تَأْوِيلًا",
+          "ref": "النساء: 59"
+        },
+        {
+          "t": "q",
+          "x": "وَمَنْ أَحْسَنُ قَوْلًۭا مِّمَّن دَعَآ إِلَى ٱللَّهِ وَعَمِلَ صَٰلِحًۭا وَقَالَ إِنَّنِى مِنَ ٱلْمُسْلِمِينَ",
+          "ref": "فصلت: 33"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَانَ هَؤُلَاءِ أَشْرَفَ مِنَ ٱلَّذِينَ فِي تَسَالُونِيكِي، فَقَبِلُوا ٱلْكَلِمَةَ بِكُلِّ نَشَاطٍ فَاحِصِينَ ٱلْكُتُبَ كُلَّ يَوْمٍ: هَلْ هَذِهِ ٱلْأُمُورُ هَكَذَا؟» (أعمال الرسل 17:11)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Cuáles son los fundamentos de la fe católica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Dios uno en tres personas, Cristo Dios perfecto y hombre perfecto que murió en la cruz y resucitó, María madre de Dios y siempre virgen, el papa sucesor de Pedro e infalible en la fe, siete sacramentos, una tradición junto a la Biblia, y santos a quienes se invoca y venera."
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.» (Juan 1:14)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cuál es la postura del Corán ante estos fundamentos en conjunto?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán rechaza su base: niega la Trinidad y afirma que Dios es Uno, el Eterno, que no engendra ni es engendrado; muestra que Cristo es siervo y enviado de Dios, nacido de María sin padre por la palabra sé y fue, no fue crucificado ni muerto sino elevado por Dios, que María es veraz y pura, y que la cuenta es por la obra."
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El alma que pecare, esa morirá: el hijo no llevará por el pecado del padre, ni el padre llevará por el pecado del hijo: la justicia del justo será sobre él, y la impiedad del impío será sobre él.» (Ezequiel 18:20)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Qué es la salvación para los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Dicen que Cristo murió en rescate por los pecados de los hombres y que la salvación viene por la fe en Él y los sacramentos en la Iglesia; se apoyan en que en ningún otro hay salvación y en que Cristo dijo: yo soy el camino, la verdad y la vida; el Corán rechaza el rescate porque nadie carga con la carga de otro."
+        },
+        {
+          "t": "q",
+          "x": "que nadie habrá de cargar con la carga de otro;",
+          "ref": "Corán 53:38"
+        },
+        {
+          "t": "q",
+          "x": "Di: “¿Voy, acaso, a buscar un sustentador distinto de Dios, cuando Él es el Sustentador de todos las cosas?”Y todo [el mal] que un ser humano haga recaerá sólo en él; y nadie habrá de soportar la carga de otro. Y, en su momento, habréis de retornar todos a vuestro Sustentador: y entonces Él os hará entender [realmente] todo aquello en lo que solíais diferir.",
+          "ref": "Corán 6:164"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y en ningún otro hay salud; porque no hay otro nombre debajo del cielo, dado á los hombres, en que podamos ser salvos.» (Hechos 4:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Qué es la salvación en el Islam?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es la fe en Dios, Sus ángeles, Sus libros, Sus enviados, el Último Día y el destino, con la obra buena, el arrepentimiento y la petición de perdón; dijo Dios: di a Mis siervos que se excedieron contra sí mismos que no desesperen de la misericordia de Dios, pues Él perdona todos los pecados; y no hay mediador humano en el perdón."
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "q",
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, arrepentíos y convertíos, para que sean borrados vuestros pecados; pues que vendrán los tiempos del refrigerio de la presencia del Señor,» (Hechos 3:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Qué hay después de la muerte para los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Creen en el paraíso y el infierno, en el purgatorio como lugar donde se purifican los que murieron con faltas leves, en el segundo advenimiento de Cristo y el juicio final; el Corán afirma el paraíso, el infierno y la cuenta, y que nadie es oprimido ni se descuida el peso de un átomo de su obra."
+        },
+        {
+          "t": "q",
+          "x": "Y, entonces, quien haya hecho el peso de un átomo de bien, lo verá;",
+          "ref": "Corán 99:7"
+        },
+        {
+          "t": "q",
+          "x": "y quien haya hecho el peso de un átomo de mal, lo verá.",
+          "ref": "Corán 99:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y de la manera que está establecido á los hombres que mueran una vez, y después el juicio;» (Hebreos 9:27)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cuál es el camino para corregir la creencia del musulmán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Remitir los fundamentos al Corán y a la Sunna, someter a ellos las opiniones, seguir el monoteísmo que trajeron los profetas, atenerse al Corán al que no alcanza la falsedad, apartarse de lo que contradice la revelación e invitar con sabiduría y buena exhortación."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Obedeced a Dios, obedeced al Enviado y a aquellos de vosotros a quienes se ha dado autoridad; y si discrepáis en algo, referidlo a Dios y al Enviado, si [en verdad] creéis en Dios y en el Último Día. Esto es lo mejor [para vosotros], y lo mejor en definitiva.",
+          "ref": "Corán 4:59"
+        },
+        {
+          "t": "q",
+          "x": "¿Y qué mejor palabra que la de aquel que llama [a los hombres] a Dios, obra con rectitud, y dice: “En verdad, soy de los que se han sometido a Dios”?",
+          "ref": "Corán 41:33"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y fueron éstos más nobles que los que estaban en Tesalónica, pues recibieron la palabra con toda solicitud, escudriñando cada día las Escrituras, si estas cosas eran así.» (Hechos 17:11)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "مراجعة أصول الكاثوليك تجمع الثالوث وألوهية المسيح والفداء ومريم والبابا والأسرار والقديسين. والإسلام يقابل ذلك بتوحيد الله ورسالة المسيح وعبوديته، وبالحساب بالعمل لا بالوسائط والطقوس."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El repaso católico reúne Trinidad, divinidad de Cristo, redención, María, papa, sacramentos y santos. El Islam le opone la unicidad de Dios, la misión de Cristo y su servidumbre, y la cuenta por la obra, no por mediaciones ni ritos."
+        }
+      ]
+    }
+  }
+}

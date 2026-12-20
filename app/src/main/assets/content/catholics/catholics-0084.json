@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0084",
+  "windowId": "catholics",
+  "number": 84,
+  "status": "published",
+  "titles": {
+    "ar": "لا إكراه في الدين",
+    "es": "No hay coacción en la religión"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يوضح الدرس معنى آية لا إكراه في الدين، وأن الجهاد لدفع الظلم لا لفرض العقيدة، وحرية الإنسان في اختيار دينه ومسؤوليته، وأمر الدعوة بالحكمة، وسيرة النبي ﷺ في العفو وحرية الدين، وموقف الإسلام من البر بالمسالمين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección explica el sentido de no hay coacción en la religión, que la lucha es para rechazar la injusticia y no para imponer la fe, la libertad del ser humano para elegir su religión y su responsabilidad, el mandato de invitar con sabiduría, la conducta del Profeta en el perdón y la libertad religiosa, y la postura del Islam sobre la bondad con los no hostiles."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما معنى قول الله تعالى لا إكراه في الدين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: تعني أن الإيمان لا يقبل بالإكراه، وأن طريق الهدى قد تبين من الضلال، فمن آمن له إيمانه ومن كفر فعليه حسابه عند الله، ولا يُجبر أحد على الدخول في الإسلام، لأن الإيمان قول وعمل ومحبة لا يصح بالخوف، والقرآن يبين أن الهداية بيد الله وحده."
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "q",
+          "x": "وَقُلِ ٱلْحَقُّ مِن رَّبِّكُمْ ۖ فَمَن شَآءَ فَلْيُؤْمِن وَمَن شَآءَ فَلْيَكْفُرْ ۚ إِنَّآ أَعْتَدْنَا لِلظَّٰلِمِينَ نَارًا أَحَاطَ بِهِمْ سُرَادِقُهَا ۚ وَإِن يَسْتَغِيثُوا۟ يُغَاثُوا۟ بِمَآءٍۢ كَٱلْمُهْلِ يَشْوِى ٱلْوُجُوهَ ۚ بِئْسَ ٱلشَّرَابُ وَسَآءَتْ مُرْتَفَقًا",
+          "ref": "الكهف: 29"
+        },
+        {
+          "t": "q",
+          "x": "وَلَوْ شَآءَ رَبُّكَ لَءَامَنَ مَن فِى ٱلْأَرْضِ كُلُّهُمْ جَمِيعًا ۚ أَفَأَنتَ تُكْرِهُ ٱلنَّاسَ حَتَّىٰ يَكُونُوا۟ مُؤْمِنِينَ",
+          "ref": "يونس: 99"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: هل قصد الجهاد في الإسلام إجبار الناس على الإسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لا، فالجهاد شرع لدفع العدوان وإزالة الطغيان وحماية الدعوة والعبادة، والقرآن يقرر أن الله يدفع الناس بعضهم ببعض لتهدم صوامع وبيع وصلوات ومساجد، ويقول لا إكراه في الدين، وكان النبي ﷺ يرسل رسله بالدعوة لا بالسيف، ويبين أن الهداية لله."
+        },
+        {
+          "t": "q",
+          "x": "وَقَٰتِلُوهُمْ حَتَّىٰ لَا تَكُونَ فِتْنَةٌۭ وَيَكُونَ ٱلدِّينُ لِلَّهِ ۖ فَإِنِ ٱنتَهَوْا۟ فَلَا عُدْوَٰنَ إِلَّا عَلَى ٱلظَّٰلِمِينَ",
+          "ref": "البقرة: 193"
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ أُخْرِجُوا۟ مِن دِيَٰرِهِم بِغَيْرِ حَقٍّ إِلَّآ أَن يَقُولُوا۟ رَبُّنَا ٱللَّهُ ۗ وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍۢ لَّهُدِّمَتْ صَوَٰمِعُ وَبِيَعٌۭ وَصَلَوَٰتٌۭ وَمَسَٰجِدُ يُذْكَرُ فِيهَا ٱسْمُ ٱللَّهِ كَثِيرًۭا ۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓ ۗ إِنَّ ٱللَّهَ لَقَوِىٌّ عَزِيزٌ",
+          "ref": "الحج: 40"
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «تُحِبُّ ٱلرَّبَّ إِلَهَكَ مِنْ كُلِّ قَلْبِكَ، وَمِنْ كُلِّ نَفْسِكَ، وَمِنْ كُلِّ فِكْرِكَ.» (متى 22:37)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما موقف الإسلام من حرية اختيار الدين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يقرر القرآن أن الإنسان مخير وأنه مسؤول عن اختياره، فمن شاء فليؤمن ومن شاء فليكفر، وأنه لو شاء الله لآمن من في الأرض كلهم جميعًا، وأن الدعوة تكون بالإقناع لا بالإجبار، وأن الرسول ﷺ مذكر وليس بمسيطر على القلوب، والكتاب يدعو إلى المحبة والسلام."
+        },
+        {
+          "t": "q",
+          "x": "وَقُلِ ٱلْحَقُّ مِن رَّبِّكُمْ ۖ فَمَن شَآءَ فَلْيُؤْمِن وَمَن شَآءَ فَلْيَكْفُرْ ۚ إِنَّآ أَعْتَدْنَا لِلظَّٰلِمِينَ نَارًا أَحَاطَ بِهِمْ سُرَادِقُهَا ۚ وَإِن يَسْتَغِيثُوا۟ يُغَاثُوا۟ بِمَآءٍۢ كَٱلْمُهْلِ يَشْوِى ٱلْوُجُوهَ ۚ بِئْسَ ٱلشَّرَابُ وَسَآءَتْ مُرْتَفَقًا",
+          "ref": "الكهف: 29"
+        },
+        {
+          "t": "q",
+          "x": "وَلَوْ شَآءَ رَبُّكَ لَءَامَنَ مَن فِى ٱلْأَرْضِ كُلُّهُمْ جَمِيعًا ۚ أَفَأَنتَ تُكْرِهُ ٱلنَّاسَ حَتَّىٰ يَكُونُوا۟ مُؤْمِنِينَ",
+          "ref": "يونس: 99"
+        },
+        {
+          "t": "q",
+          "x": "لَّسْتَ عَلَيْهِم بِمُصَيْطِرٍ",
+          "ref": "الغاشية: 22"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: لماذا أمر الإسلام بالدعوة إلى الله بالحكمة والموعظة الحسنة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لأن العقيدة الصحيحة تحتاج إلى بيان حسن وإقناع بالحجة لا إلى قهر، ولأن القرآن يقول ادع إلى سبيل ربك بالحكمة والموعظة الحسنة وجادلهم بالتي هي أحسن، وأن ادفع بالتي هي أحسن فإذا الذي بينك وبينه عداوة كأنه ولي حميم، والكتاب يأمر بحب الأعداء والإحسان إليهم."
+        },
+        {
+          "t": "q",
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَلَا تُجَٰدِلُوٓا۟ أَهْلَ ٱلْكِتَٰبِ إِلَّا بِٱلَّتِى هِىَ أَحْسَنُ إِلَّا ٱلَّذِينَ ظَلَمُوا۟ مِنْهُمْ ۖ وَقُولُوٓا۟ ءَامَنَّا بِٱلَّذِىٓ أُنزِلَ إِلَيْنَا وَأُنزِلَ إِلَيْكُمْ وَإِلَٰهُنَا وَإِلَٰهُكُمْ وَٰحِدٌۭ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
+          "ref": "العنكبوت: 46"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَسْتَوِى ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُ ۚ ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ فَإِذَا ٱلَّذِى بَيْنَكَ وَبَيْنَهُۥ عَدَٰوَةٌۭ كَأَنَّهُۥ وَلِىٌّ حَمِيمٌۭ",
+          "ref": "فصلت: 34"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَكُلُّ مَا تُرِيدُونَ أَنْ يَفْعَلَ ٱلنَّاسُ بِكُمُ ٱفْعَلُوا هَكَذَا أَنْتُمْ أَيْضًا بِهِمْ، لِأَنَّ هَذَا هُوَ ٱلنَّامُوسُ وَٱلْأَنْبِيَاءُ.» (متى 7:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: كيف عامل النبي ﷺ وأصحابه المخالفين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: عاش النبي ﷺ في المدينة مع اليهود بعهود، وأمر بوفاء العهود وحفظ الأمان، وأسلم على من آمن ولم يجبر أحدًا، وقال يوم فتح مكة اذهبوا فأنتم الطلقاء، وقد أمر القرآن ببر من لم يقاتلنا ولم يظلمنا والقسط إليه، والكتاب يأمر بالصدق والعدل مع كل الناس."
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَإِن جَنَحُوا۟ لِلسَّلْمِ فَٱجْنَحْ لَهَا وَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+          "ref": "الأنفال: 61"
+        },
+        {
+          "t": "q",
+          "x": "وَإِنْ أَحَدٌۭ مِّنَ ٱلْمُشْرِكِينَ ٱسْتَجَارَكَ فَأَجِرْهُ حَتَّىٰ يَسْمَعَ كَلَٰمَ ٱللَّهِ ثُمَّ أَبْلِغْهُ مَأْمَنَهُۥ ۚ ذَٰلِكَ بِأَنَّهُمْ قَوْمٌۭ لَّا يَعْلَمُونَ",
+          "ref": "التوبة: 6"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَفَتَحَ بُطْرُسُ فَاهُ وَقَالَ: «بِٱلْحَقِّ أَنَا أَجِدُ أَنَّ ٱللهَ لَا يَقْبَلُ ٱلْوُجُوهَ.» (أعمال الرسل 10:34)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ فِي كُلِّ أُمَّةٍ، ٱلَّذِي يَتَّقِيهِ وَيَصْنَعُ ٱلْبِرَّ مَقْبُولٌ عِنْدَهُ.» (أعمال الرسل 10:35)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: لماذا يرفض المسلمون الإكراه في الدين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لأن الإيمان بالإكراه نفاق لا إخلاص، ولأن الله يريد عبادة عن قناعة ومحبة، ولأن الإنسان مكرم له حرية اختياره ومسؤوليته، ولأن حرب الفتنة للظالمين لا للمسالمين، والقرآن يقرر الهداية لله وحده، والكتاب يقول أعطوا الله ما لله، ويأمر بطاعة الله قبل الناس."
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "q",
+          "x": "وَلَوْ شَآءَ رَبُّكَ لَءَامَنَ مَن فِى ٱلْأَرْضِ كُلُّهُمْ جَمِيعًا ۚ أَفَأَنتَ تُكْرِهُ ٱلنَّاسَ حَتَّىٰ يَكُونُوا۟ مُؤْمِنِينَ",
+          "ref": "يونس: 99"
+        },
+        {
+          "t": "q",
+          "x": "فَإِنْ حَآجُّوكَ فَقُلْ أَسْلَمْتُ وَجْهِىَ لِلَّهِ وَمَنِ ٱتَّبَعَنِ ۗ وَقُل لِّلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ وَٱلْأُمِّيِّۦنَ ءَأَسْلَمْتُمْ ۚ فَإِنْ أَسْلَمُوا۟ فَقَدِ ٱهْتَدَوا۟ ۖ وَّإِن تَوَلَّوْا۟ فَإِنَّمَا عَلَيْكَ ٱلْبَلَٰغُ ۗ وَٱللَّهُ بَصِيرٌۢ بِٱلْعِبَادِ",
+          "ref": "ال عمران: 20"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ بُطْرُسُ وَٱلرُّسُلُ وَقَالُوا: «يَنْبَغِي أَنْ يُطَاعَ ٱللهُ أَكْثَرَ مِنَ ٱلنَّاسِ.» (أعمال الرسل 5:29)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué significa la palabra de Dios: no hay coacción en la religión?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Significa que la fe no se acepta por la fuerza y que el camino de la guía se distingue del error: quien cree tiene su fe y quien niega responderá ante Dios; nadie es obligado a entrar en el Islam, porque la fe es palabra, obra y amor, no vale por miedo, y el Corán muestra que la guía está en manos de Dios."
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "q",
+          "x": "Y di: “La verdad [ha venido ahora] de vuestro Sustentador: así pues, quien quiera, que crea, y quien quiera, que la rechace.”Ciertamente, para todos los que pecan contra sí mismos [al rechazar Nuestra verdad] hemos preparado un fuego cuyo humeante dosel les cercará por todos lados; y si imploran agua, les será dada un agua [caliente] como plomo fundido, que escaldará sus rostros: ¡qué horrible bebida, y qué horrible lugar de reposo!",
+          "ref": "Corán 18:29"
+        },
+        {
+          "t": "q",
+          "x": "Y [así es:] si tu Sustentador hubiera querido, ciertamente todos los habitantes de la tierra, absolutamente todos, habrían creído: ¿piensas, acaso, que podrías tú obligar a la gente a creer,",
+          "ref": "Corán 10:99"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Buscaba la lucha en el Islam obligar a la gente a abrazar el Islam?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: No: la lucha se estableció para rechazar la agresión, quitar la tiranía y proteger la llamada y la adoración; el Corán dice que Dios rechaza a unos mediante otros para que no sean demolidos monasterios, iglesias, sinagogas y mezquitas, y afirma que no hay coacción en la religión; el Profeta enviaba sus cartas con la invitación, no con la espada, y la guía es de Dios."
+        },
+        {
+          "t": "q",
+          "x": "Por tanto, combatidles hasta que cese la opresión y la adoración esté consagrada por entero a Dios; pero si cesan, deben acabar todas las hostilidades, salvo contra aquellos que [deliberadamente] hacen el mal.",
+          "ref": "Corán 2:193"
+        },
+        {
+          "t": "q",
+          "x": "aquellos que han sido expulsados de sus hogares, contra todo derecho, sólo por haber dicho: \"¡Nuestro Sustentador es Dios!\"Pues, si Dios no hubiera permitido que la gente se defendiera a sí misma unos contra otros, [todos] los monasterios, iglesias, sinagogas y mezquitas --en [todos] los cuales se menciona el nombre de Dios en abundancia-- habrían sido [ya] destruidos.Y Dios, sin duda, ha de auxiliar a quien auxilia a Su causa: pues, ciertamente, Dios es en verdad fuerte, todopoderoso,",
+          "ref": "Corán 22:40"
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.» (Mateo 22:37)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cuál es la postura del Islam ante la libertad de elegir la religión?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán afirma que el ser humano elige y responde por su elección: quien quiera que crea y quien quiera que niegue, y si Dios hubiera querido creerían todos los que están en la tierra, y la invitación es por convicción y no por fuerza; el Profeta es solo recordador, no dominador de los corazones, y la Biblia llama al amor y la paz."
+        },
+        {
+          "t": "q",
+          "x": "Y di: “La verdad [ha venido ahora] de vuestro Sustentador: así pues, quien quiera, que crea, y quien quiera, que la rechace.”Ciertamente, para todos los que pecan contra sí mismos [al rechazar Nuestra verdad] hemos preparado un fuego cuyo humeante dosel les cercará por todos lados; y si imploran agua, les será dada un agua [caliente] como plomo fundido, que escaldará sus rostros: ¡qué horrible bebida, y qué horrible lugar de reposo!",
+          "ref": "Corán 18:29"
+        },
+        {
+          "t": "q",
+          "x": "Y [así es:] si tu Sustentador hubiera querido, ciertamente todos los habitantes de la tierra, absolutamente todos, habrían creído: ¿piensas, acaso, que podrías tú obligar a la gente a creer,",
+          "ref": "Corán 10:99"
+        },
+        {
+          "t": "q",
+          "x": "no puedes obligarles [a creer].",
+          "ref": "Corán 88:22"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Por qué manda el Islam invitar a Dios con sabiduría y buena exhortación?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Porque la fe correcta necesita buena exposición y convencimiento con pruebas, no violencia; el Corán dice invita al camino de tu Señor con sabiduría y buena exhortación y disputa de la mejor manera, y repele con la mejor conducta y quien te era enemigo será como amigo íntimo; la Biblia manda amar a los enemigos y hacerles bien."
+        },
+        {
+          "t": "q",
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
+        },
+        {
+          "t": "q",
+          "x": "Y no discutáis con los seguidores de revelaciones anteriores sino de la forma más amable --a no ser que sean de los que están empeñados en hacer el mal --y decid: \"Creemos en lo que se ha hecho descender para nosotros, y también en lo que se ha hecho descender para vosotros: pues nuestro Dios y vuestro Dios es Uno sólo, y a Él nos sometemos.\"",
+          "ref": "Corán 29:46"
+        },
+        {
+          "t": "q",
+          "x": "Pero [como] el bien y el mal no pueden equipararse, repele [el mal] con algo que sea mejor --¡y, he ahí, que aquel entre el cual y tú existía enemistad [se volverá entonces] como si [siempre] hubiera estado cercano [a ti], un verdadero amigo!",
+          "ref": "Corán 41:34"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.» (Mateo 7:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cómo trataron el Profeta y sus compañeros a los que les contradecían?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Vivió el Profeta en Medina con los judíos bajo pactos, mandó cumplirlos y respetar la seguridad, no forzó a nadie y el día de la conquista de La Meca dijo: id, sois libres; el Corán manda ser benévolo y justo con quien no nos combate ni nos oprime, y la Biblia manda verdad y justicia con toda persona."
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "q",
+          "x": "Pero si se inclinan a la paz, inclínate tú también, y confía en Dios: ¡en verdad, sólo Él todo lo oye, todo lo sabe!",
+          "ref": "Corán 8:61"
+        },
+        {
+          "t": "q",
+          "x": "Y si alguno de aquellos que atribuyen divinidad a otros junto con Dios busca tu protección,concédesela, para que tenga ocasión de escuchar [de ti] la palabra de Dios; y luego hazle llegar a donde esté seguro:esto, porque [pueden ser] gentes que [pecan sólo porque] no conocen [la verdad].",
+          "ref": "Corán 9:6"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Pedro, abriendo su boca, dijo: Por verdad hallo que Dios no hace acepción de personas;» (Hechos 10:34)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sino que de cualquiera nación que le teme y obra justicia, se agrada.» (Hechos 10:35)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Por qué rechazan los musulmanes la coacción en la religión?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Porque la fe por la fuerza es hipocresía y no sinceridad; Dios quiere adoración por convicción y amor, el ser humano es honrado con libertad y responsabilidad, y la lucha contra la sedición es contra los injustos, no contra los pacíficos; el Corán dice que la guía es de Dios solo, y la Biblia manda dar a Dios lo de Dios y obedecerle antes que a los hombres."
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "q",
+          "x": "Y [así es:] si tu Sustentador hubiera querido, ciertamente todos los habitantes de la tierra, absolutamente todos, habrían creído: ¿piensas, acaso, que podrías tú obligar a la gente a creer,",
+          "ref": "Corán 10:99"
+        },
+        {
+          "t": "q",
+          "x": "Por tanto, si disputan contigo, [Oh Profeta], di: \"¡Me he sometido por entero a Dios, como [han hecho] todos los que me siguen!\" --y pregunta a aquellos a quienes fue dada la revelación con anterioridad y a quienes son iletrados: \"¿Os habéis sometido vosotros [también] a Él?\"Y si se someten a Él, están en el camino recto; pero si se apartan --tu deber es sólo transmitir el mensaje: pues Dios ve todo cuanto hay en [el corazón de] Sus criaturas.",
+          "ref": "Corán 3:20"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo Pedro y los apóstoles, dijeron: Es menester obedecer á Dios antes que á los hombres.» (Hechos 5:29)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "آية لا إكراه في الدين تقرر حرية الإيمان وأن الجهاد لدفع العدوان وحماية العبادة، لا لفرض العقيدة. والدعوة تكون بالحكمة والحجة والقدوة، وقد عامل النبي ﷺ مخالفيه بالعهد والعفو والبر، كما يأمر القرآن والكتاب بالعدل والإحسان لجميع الناس."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La palabra no hay coacción en la religión afirma la libertad de fe y que la lucha es para rechazar la agresión y proteger la adoración, no para imponer la creencia. La invitación se hace con sabiduría, argumento y ejemplo; el Profeta trató a sus oponentes con pacto, perdón y bondad, como el Corán y la Biblia mandan justicia y benevolencia con toda persona."
+        }
+      ]
+    }
+  }
+}

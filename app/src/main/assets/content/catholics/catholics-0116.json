@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0116",
+  "windowId": "catholics",
+  "number": 116,
+  "status": "published",
+  "titles": {
+    "ar": "الصدقة والعمل الخيري",
+    "es": "La caridad y la obra benéfica"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يعرض الدرس فضل الصدقة في الإسلام وأنواعها وآدابها، وموقف الكنيسة من الصدقة والعمل الخيري، وكيفية اختيار وجوه الصدقة، والتعاون المشترك بين المسلمين والكاثوليك في خدمة الإنسان."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección expone el mérito de la limosna en el Islam, sus tipos y normas, la postura de la Iglesia sobre la caridad y la obra benéfica, cómo elegir sus destinatarios y la cooperación común entre musulmanes y católicos al servicio del ser humano."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما فضل الصدقة في الإسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الصدقة تطهر المال وتطفئ غضب الرب وتضاعف الأجر أضعافًا كثيرة، وتجلب البركة وتدفع البلاء وتكفر السيئات، وهي من أفضل القربات بعد الفرائض، والقرآن يضرب لها مثل الحبة التي أنبتت سبع سنابل، والكتاب يقول إن من يعطي الفقير يقرض الله ومن يزرع بالبركات يحصدها."
+        },
+        {
+          "t": "q",
+          "x": "مَّثَلُ ٱلَّذِينَ يُنفِقُونَ أَمْوَٰلَهُمْ فِى سَبِيلِ ٱللَّهِ كَمَثَلِ حَبَّةٍ أَنۢبَتَتْ سَبْعَ سَنَابِلَ فِى كُلِّ سُنۢبُلَةٍۢ مِّا۟ئَةُ حَبَّةٍۢ ۗ وَٱللَّهُ يُضَٰعِفُ لِمَن يَشَآءُ ۗ وَٱللَّهُ وَٰسِعٌ عَلِيمٌ",
+          "ref": "البقرة: 261"
+        },
+        {
+          "t": "q",
+          "x": "إِن تُبْدُوا۟ ٱلصَّدَقَٰتِ فَنِعِمَّا هِىَ ۖ وَإِن تُخْفُوهَا وَتُؤْتُوهَا ٱلْفُقَرَآءَ فَهُوَ خَيْرٌۭ لَّكُمْ ۚ وَيُكَفِّرُ عَنكُم مِّن سَيِّـَٔاتِكُمْ ۗ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌۭ",
+          "ref": "البقرة: 271"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلْمُصَّدِّقِينَ وَٱلْمُصَّدِّقَٰتِ وَأَقْرَضُوا۟ ٱللَّهَ قَرْضًا حَسَنًۭا يُضَٰعَفُ لَهُمْ وَلَهُمْ أَجْرٌۭ كَرِيمٌۭ",
+          "ref": "الحديد: 18"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَمْ أَنَا وَبَرْنَابَا وَحْدَنَا لَيْسَ لَنَا سُلْطَانٌ أَنْ لَا نَشْتَغِلَ؟» (1 كورنثوس 9:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مَنْ تَجَنَّدَ قَطُّ بِنَفَقَةِ نَفْسِهِ؟ وَمَنْ يَغْرِسُ كَرْمًا وَمِنْ ثَمَرِهِ لَا يَأْكُلُ؟ أَوْ مَنْ يَرْعَى رَعِيَّةً وَمِنْ لَبَنِ ٱلرَّعِيَّةِ لَا يَأْكُلُ؟» (1 كورنثوس 9:7)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما أنواع الصدقة في الإسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الزكاة المفروضة وهي ركن، والصدقة التطوعية بالمال والطعام والكساء، وصدقة العلم والنفع كبناء المسجد والمدرسة وحفر البئر، وصدقة الجارية التي يبقى أجرها بعد الموت، والقرآن يبين أن الله يضاعف لمن يشاء، والكتاب يمدح من يعطي المحتاج بلا منّ."
+        },
+        {
+          "t": "q",
+          "x": "۞ لَّيْسَ ٱلْبِرَّ أَن تُوَلُّوا۟ وُجُوهَكُمْ قِبَلَ ٱلْمَشْرِقِ وَٱلْمَغْرِبِ وَلَٰكِنَّ ٱلْبِرَّ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَٱلْمَلَٰٓئِكَةِ وَٱلْكِتَٰبِ وَٱلنَّبِيِّۦنَ وَءَاتَى ٱلْمَالَ عَلَىٰ حُبِّهِۦ ذَوِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينَ وَٱبْنَ ٱلسَّبِيلِ وَٱلسَّآئِلِينَ وَفِى ٱلرِّقَابِ وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰةَ وَٱلْمُوفُونَ بِعَهْدِهِمْ إِذَا عَٰهَدُوا۟ ۖ وَٱلصَّٰبِرِينَ فِى ٱلْبَأْسَآءِ وَٱلضَّرَّآءِ وَحِينَ ٱلْبَأْسِ ۗ أُو۟لَٰٓئِكَ ٱلَّذِينَ صَدَقُوا۟ ۖ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُتَّقُونَ",
+          "ref": "البقرة: 177"
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّمَا ٱلصَّدَقَٰتُ لِلْفُقَرَآءِ وَٱلْمَسَٰكِينِ وَٱلْعَٰمِلِينَ عَلَيْهَا وَٱلْمُؤَلَّفَةِ قُلُوبُهُمْ وَفِى ٱلرِّقَابِ وَٱلْغَٰرِمِينَ وَفِى سَبِيلِ ٱللَّهِ وَٱبْنِ ٱلسَّبِيلِ ۖ فَرِيضَةًۭ مِّنَ ٱللَّهِ ۗ وَٱللَّهُ عَلِيمٌ حَكِيمٌۭ",
+          "ref": "التوبة: 60"
+        },
+        {
+          "t": "q",
+          "x": "مَّثَلُ ٱلَّذِينَ يُنفِقُونَ أَمْوَٰلَهُمْ فِى سَبِيلِ ٱللَّهِ كَمَثَلِ حَبَّةٍ أَنۢبَتَتْ سَبْعَ سَنَابِلَ فِى كُلِّ سُنۢبُلَةٍۢ مِّا۟ئَةُ حَبَّةٍۢ ۗ وَٱللَّهُ يُضَٰعِفُ لِمَن يَشَآءُ ۗ وَٱللَّهُ وَٰسِعٌ عَلِيمٌ",
+          "ref": "البقرة: 261"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ لَا تُفْقَدُ ٱلْفُقَرَاءُ مِنَ ٱلْأَرْضِ. لِذَلِكَ أَنَا أُوصِيكَ قَائِلًا: ٱفْتَحْ يَدَكَ لِأَخِيكَ ٱلْمِسْكِينِ وَٱلْفَقِيرِ فِي أَرْضِكَ.» (تثنية 15:11)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَيُجِيبُ ٱلْمَلِكُ وَيَقُولُ لَهُمُ: ٱلْحَقَّ أَقُولُ لَكُمْ: بِمَا أَنَّكُمْ فَعَلْتُمُوهُ بِأَحَدِ إِخْوَتِي هَؤُلَاءِ ٱلْأَصَاغِرِ، فَبِي فَعَلْتُمْ.» (متى 25:40)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما موقف الكنيسة الكاثوليكية من الصدقة والعمل الخيري؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: تعد الكنيسة أعمال الرحمة من جوهر الإيمان، وتدير المستشفيات والمدارس ودور الأيتام والمسنين، وتدعو إلى خيار الفقراء والعدالة، والإسلام يوافق على ذلك ويشرع الزكاة والصدقة والوقف، والقرآن يجعل إطعام المسكين وإفك الرقاب من البر، والكتاب يبين أن الإيمان بلا أعمال ميت."
+        },
+        {
+          "t": "q",
+          "x": "أَوْ إِطْعَٰمٌۭ فِى يَوْمٍۢ ذِى مَسْغَبَةٍۢ",
+          "ref": "البلد: 14"
+        },
+        {
+          "t": "q",
+          "x": "أَوْ مِسْكِينًۭا ذَا مَتْرَبَةٍۢ",
+          "ref": "البلد: 16"
+        },
+        {
+          "t": "q",
+          "x": "۞ لَّيْسَ ٱلْبِرَّ أَن تُوَلُّوا۟ وُجُوهَكُمْ قِبَلَ ٱلْمَشْرِقِ وَٱلْمَغْرِبِ وَلَٰكِنَّ ٱلْبِرَّ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَٱلْمَلَٰٓئِكَةِ وَٱلْكِتَٰبِ وَٱلنَّبِيِّۦنَ وَءَاتَى ٱلْمَالَ عَلَىٰ حُبِّهِۦ ذَوِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينَ وَٱبْنَ ٱلسَّبِيلِ وَٱلسَّآئِلِينَ وَفِى ٱلرِّقَابِ وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰةَ وَٱلْمُوفُونَ بِعَهْدِهِمْ إِذَا عَٰهَدُوا۟ ۖ وَٱلصَّٰبِرِينَ فِى ٱلْبَأْسَآءِ وَٱلضَّرَّآءِ وَحِينَ ٱلْبَأْسِ ۗ أُو۟لَٰٓئِكَ ٱلَّذِينَ صَدَقُوا۟ ۖ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُتَّقُونَ",
+          "ref": "البقرة: 177"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ أَخٌ وَأُخْتٌ عُرْيَانَيْنِ وَمُعْتَازَيْنِ لِلْقُوتِ ٱلْيَوْمِيِّ،» (يعقوب 2:15)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَكَذَا ٱلْإِيمَانُ أَيْضًا، إِنْ لَمْ يَكُنْ لَهُ أَعْمَالٌ، مَيِّتٌ فِي ذَاتِهِ.» (يعقوب 2:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما آداب الصدقة في الإسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أن تكون من مال طيب حلال، وأن يعطيها وهو محتاج إليها، ويخفيها إن قدر، ولا يتبعها بمنّ ولا أذى، ولا يبطلها بالرياء، ويبتدئ بمن يعول، ويعطي المحتاج الذي لا يسأل الناس، والقرآن يبين أن الصدقة الخفية خير، والكتاب يقول لا تعلم شمالك ما أعطت يمينك."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تُبْطِلُوا۟ صَدَقَٰتِكُم بِٱلْمَنِّ وَٱلْأَذَىٰ كَٱلَّذِى يُنفِقُ مَالَهُۥ رِئَآءَ ٱلنَّاسِ وَلَا يُؤْمِنُ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ ۖ فَمَثَلُهُۥ كَمَثَلِ صَفْوَانٍ عَلَيْهِ تُرَابٌۭ فَأَصَابَهُۥ وَابِلٌۭ فَتَرَكَهُۥ صَلْدًۭا ۖ لَّا يَقْدِرُونَ عَلَىٰ شَىْءٍۢ مِّمَّا كَسَبُوا۟ ۗ وَٱللَّهُ لَا يَهْدِى ٱلْقَوْمَ ٱلْكَٰفِرِينَ",
+          "ref": "البقرة: 264"
+        },
+        {
+          "t": "q",
+          "x": "إِن تُبْدُوا۟ ٱلصَّدَقَٰتِ فَنِعِمَّا هِىَ ۖ وَإِن تُخْفُوهَا وَتُؤْتُوهَا ٱلْفُقَرَآءَ فَهُوَ خَيْرٌۭ لَّكُمْ ۚ وَيُكَفِّرُ عَنكُم مِّن سَيِّـَٔاتِكُمْ ۗ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌۭ",
+          "ref": "البقرة: 271"
+        },
+        {
+          "t": "q",
+          "x": "لِلْفُقَرَآءِ ٱلَّذِينَ أُحْصِرُوا۟ فِى سَبِيلِ ٱللَّهِ لَا يَسْتَطِيعُونَ ضَرْبًۭا فِى ٱلْأَرْضِ يَحْسَبُهُمُ ٱلْجَاهِلُ أَغْنِيَآءَ مِنَ ٱلتَّعَفُّفِ تَعْرِفُهُم بِسِيمَٰهُمْ لَا يَسْـَٔلُونَ ٱلنَّاسَ إِلْحَافًۭا ۗ وَمَا تُنفِقُوا۟ مِنْ خَيْرٍۢ فَإِنَّ ٱللَّهَ بِهِۦ عَلِيمٌ",
+          "ref": "البقرة: 273"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتَ فَمَتَى صَنَعْتَ صَدَقَةً فَلَا تُعَرِّفْ شِمَالَكَ مَا تَفْعَلُ يَمِينُكَ،» (متى 6:3)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِكَيْ تَكُونَ صَدَقَتُكَ فِي ٱلْخَفَاءِ. فَأَبُوكَ ٱلَّذِي يَرَى فِي ٱلْخَفَاءِ هُوَ يُجَازِيكَ عَلَانِيَةً.» (متى 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: كيف نختار وجوه الصدقة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الأولى الأقربون المحتاجون ثم الجيران والفقراء، ثم ذوو الحاجات الخاصة كالأيتام والأرامل والمرضى وطلاب العلم، ثم المشاريع النافعة العامة كالمدارس والمستشفيات والمياه، والقرآن يبين أن الصدقة للأقربين واليتامى والمساكين، والكتاب يأمر بالإحسان إلى الأهل ثم القريب."
+        },
+        {
+          "t": "q",
+          "x": "يَسْـَٔلُونَكَ مَاذَا يُنفِقُونَ ۖ قُلْ مَآ أَنفَقْتُم مِّنْ خَيْرٍۢ فَلِلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَٱبْنِ ٱلسَّبِيلِ ۗ وَمَا تَفْعَلُوا۟ مِنْ خَيْرٍۢ فَإِنَّ ٱللَّهَ بِهِۦ عَلِيمٌۭ",
+          "ref": "البقرة: 215"
+        },
+        {
+          "t": "q",
+          "x": "۞ لَّيْسَ ٱلْبِرَّ أَن تُوَلُّوا۟ وُجُوهَكُمْ قِبَلَ ٱلْمَشْرِقِ وَٱلْمَغْرِبِ وَلَٰكِنَّ ٱلْبِرَّ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَٱلْمَلَٰٓئِكَةِ وَٱلْكِتَٰبِ وَٱلنَّبِيِّۦنَ وَءَاتَى ٱلْمَالَ عَلَىٰ حُبِّهِۦ ذَوِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينَ وَٱبْنَ ٱلسَّبِيلِ وَٱلسَّآئِلِينَ وَفِى ٱلرِّقَابِ وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰةَ وَٱلْمُوفُونَ بِعَهْدِهِمْ إِذَا عَٰهَدُوا۟ ۖ وَٱلصَّٰبِرِينَ فِى ٱلْبَأْسَآءِ وَٱلضَّرَّآءِ وَحِينَ ٱلْبَأْسِ ۗ أُو۟لَٰٓئِكَ ٱلَّذِينَ صَدَقُوا۟ ۖ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُتَّقُونَ",
+          "ref": "البقرة: 177"
+        },
+        {
+          "t": "q",
+          "x": "أَوْ إِطْعَٰمٌۭ فِى يَوْمٍۢ ذِى مَسْغَبَةٍۢ",
+          "ref": "البلد: 14"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَنَطْلُبُ إِلَيْكُمْ أَيُّهَا ٱلْإِخْوَةُ: أَنْذِرُوا ٱلَّذِينَ بِلَا تَرْتِيبٍ. شَجِّعُوا صِغَارَ ٱلنُّفُوسِ. أَسْنِدُوا ٱلضُّعَفَاءَ. تَأَنَّوْا عَلَى ٱلْجَمِيعِ.» (1 تسالونيكي 5:14)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱنْظُرُوا أَنْ لَا يُجَازِيَ أَحَدٌ أَحَدًا عَنْ شَرٍّ بِشَرٍّ، بَلْ كُلَّ حِينٍ ٱتَّبِعُوا ٱلْخَيْرَ بَعْضُكُمْ لِبَعْضٍ وَلِلْجَمِيعِ.» (1 تسالونيكي 5:15)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف يتعاون المسلم والكاثوليكي في العمل الخيري؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يتعاونان في كفالة اليتيم وإطعام الفقير وبناء المستشفيات والمدارس وإغاثة المنكوبين وحماية الأسرة، بالتنظيم المشترك والاحترام المتبادل بلا مساومة على العقيدة، والقرآن يأمر بالتعاون على البر والتقوى، والكتاب يأمر بعمل الخير للجميع بلا تمييز."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تُحِلُّوا۟ شَعَٰٓئِرَ ٱللَّهِ وَلَا ٱلشَّهْرَ ٱلْحَرَامَ وَلَا ٱلْهَدْىَ وَلَا ٱلْقَلَٰٓئِدَ وَلَآ ءَآمِّينَ ٱلْبَيْتَ ٱلْحَرَامَ يَبْتَغُونَ فَضْلًۭا مِّن رَّبِّهِمْ وَرِضْوَٰنًۭا ۚ وَإِذَا حَلَلْتُمْ فَٱصْطَادُوا۟ ۚ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ أَن صَدُّوكُمْ عَنِ ٱلْمَسْجِدِ ٱلْحَرَامِ أَن تَعْتَدُوا۟ ۘ وَتَعَاوَنُوا۟ عَلَى ٱلْبِرِّ وَٱلتَّقْوَىٰ ۖ وَلَا تَعَاوَنُوا۟ عَلَى ٱلْإِثْمِ وَٱلْعُدْوَٰنِ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۖ إِنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+          "ref": "المائـدة: 2"
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "q",
+          "x": "أَوْ مِسْكِينًۭا ذَا مَتْرَبَةٍۢ",
+          "ref": "البلد: 16"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَيُجِيبُ ٱلْمَلِكُ وَيَقُولُ لَهُمُ: ٱلْحَقَّ أَقُولُ لَكُمْ: بِمَا أَنَّكُمْ فَعَلْتُمُوهُ بِأَحَدِ إِخْوَتِي هَؤُلَاءِ ٱلْأَصَاغِرِ، فَبِي فَعَلْتُمْ.» (متى 25:40)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué mérito tiene la limosna en el Islam?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La limosna purifica el dinero, apaga la ira del Señor, multiplica la recompensa muchas veces, trae bendición, aleja la desgracia y expía las faltas, y es de las mejores obras tras los deberes; el Corán la compara con un grano que produce siete espigas, y la Biblia dice que quien da al pobre presta a Dios y quien siembra con bendición cosechará."
+        },
+        {
+          "t": "q",
+          "x": "LA PARÁBOLA de aquellos que gastan sus bienes por la causa de Dios es la de un grano que produce siete espigas y cada espiga contiene cien granos: pues Dios dobla la ganancia a quien Él quiere; y Dios es infinito, omnisciente.",
+          "ref": "Corán 2:261"
+        },
+        {
+          "t": "q",
+          "x": "Si dais limosna públicamente, excelente; pero si la entregáis a los pobres en secreto, mejor aún para vosotros, y os servirá como expiación de parte de vuestras faltas. Y Dios está bien informado de todo cuanto hacéis.",
+          "ref": "Corán 2:271"
+        },
+        {
+          "t": "q",
+          "x": "Realmente, a aquellos hombres y mujeres que aceptan la verdad como verdadera, y que hacen [así] a Dios un préstamo generoso, este les será devuelto con creces y obtendrán una espléndida recompensa [en la Otra Vida].",
+          "ref": "Corán 57:18"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿O sólo yo y Bernabé no tenemos potestad de no trabajar?» (1 Corintios 9:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Quién jamás peleó á sus expensas? ¿quién planta viña, y no come de su fruto? ¿ó quién apacienta el ganado, y no come de la leche del ganado?» (1 Corintios 9:7)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cuáles son los tipos de limosna en el Islam?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La limosna obligatoria, que es un pilar, la voluntaria con dinero, comida y ropa, la limosna de conocimiento y utilidad como construir mezquitas, escuelas y pozos, y la limosna continua cuyo premio queda tras la muerte; el Corán dice que Dios multiplica a quien quiere, y la Biblia alaba a quien da al necesitado sin echar en cara."
+        },
+        {
+          "t": "q",
+          "x": "La piedad verdadera no consiste en volver el rostro hacia el este o hacia el oeste --piadoso, en verdad, es quien cree en Dios, en el Último Día, en los ángeles, en la revelación y en los profetas; y gasta de lo que tiene --a pesar de su apego a ello-- en sus parientes, en los huérfanos, los necesitados, los viajeros, los mendigos y en rescatar a otros del sometimiento; es constante en la oración y paga el impuesto de purificación; y [piadosos en verdad son] los que, cuando prometen, cumplen sus promesas, y son pacientes en la desgracia, en la adversidad y en los momentos de peligro: esos son los que han sido fieles a su palabra, y esos son los que han sido conscientes de Dios.",
+          "ref": "Corán 2:177"
+        },
+        {
+          "t": "q",
+          "x": "Las ofrendas dadas por Dios son sólo para los pobres, los necesitados, los que se ocupan de ellas, aquellos cuyos corazones deben ser reconciliados, para la liberación de seres humanos de la esclavitud, [para] aquellos que están agobiados por deudas, [para toda lucha] por la causa de Dios y [para] el viajero: [esta es] una prescripción de Dios --y Dios es omnisciente, sabio.",
+          "ref": "Corán 9:60"
+        },
+        {
+          "t": "q",
+          "x": "LA PARÁBOLA de aquellos que gastan sus bienes por la causa de Dios es la de un grano que produce siete espigas y cada espiga contiene cien granos: pues Dios dobla la ganancia a quien Él quiere; y Dios es infinito, omnisciente.",
+          "ref": "Corán 2:261"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque no faltarán menesterosos de en medio de la tierra; por eso yo te mando, diciendo: Abrirás tu mano á tu hermano, á tu pobre, y á tu menesteroso en tu tierra.» (Deuteronomio 15:11)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo el Rey, les dirá: De cierto os digo que en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis.» (Mateo 25:40)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cuál es la postura de la Iglesia católica ante la caridad y la obra benéfica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La Iglesia considera las obras de misericordia parte del núcleo de la fe, gestiona hospitales, escuelas, orfanatos y hogares de ancianos y llama a la opción por los pobres y la justicia; el Islam coincide, legisla la limosna y el depósito pío, el Corán pone alimentar al necesitado y liberar cautivos entre la bondad, y la Biblia dice que la fe sin obras está muerta."
+        },
+        {
+          "t": "q",
+          "x": "o alimentar, en tiempos de escasez [propia],",
+          "ref": "Corán 90:14"
+        },
+        {
+          "t": "q",
+          "x": "o a un pobre [desconocido] tirado en el suelo –",
+          "ref": "Corán 90:16"
+        },
+        {
+          "t": "q",
+          "x": "La piedad verdadera no consiste en volver el rostro hacia el este o hacia el oeste --piadoso, en verdad, es quien cree en Dios, en el Último Día, en los ángeles, en la revelación y en los profetas; y gasta de lo que tiene --a pesar de su apego a ello-- en sus parientes, en los huérfanos, los necesitados, los viajeros, los mendigos y en rescatar a otros del sometimiento; es constante en la oración y paga el impuesto de purificación; y [piadosos en verdad son] los que, cuando prometen, cumplen sus promesas, y son pacientes en la desgracia, en la adversidad y en los momentos de peligro: esos son los que han sido fieles a su palabra, y esos son los que han sido conscientes de Dios.",
+          "ref": "Corán 2:177"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y si el hermano ó la hermana están desnudos, y tienen necesidad del mantenimiento de cada día,» (Santiago 2:15)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así también la fe, si no tuviere obras, es muerta en sí misma.» (Santiago 2:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cuáles son las normas de la limosna en el Islam?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Que sea de bien lícito, darla aun necesitándola, ocultarla si puede, no seguirla con reproche ni daño, no anularla con ostentación, empezar por los que mantiene y dar al necesitado que no pide; el Corán dice que la limosna oculta es mejor, y la Biblia dice que no sepa tu izquierda lo que da tu derecha."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! No malogréis vuestras limosnas echándolas en cara o hiriendo [los sentimientos de los necesitados], como aquel que gasta su riqueza sólo para ser visto y elogiado por la gente, pero que no cree en Dios ni en el Último Día: su parábola es la de una roca lisa, con [un poco de] tierra encima, sobre la que cae un aguacero dejándola limpia. Esos no obtendrán ganancia alguna por todas sus [buenas] obras: pues Dios no guía a gentes que se niegan a reconocer la verdad.",
+          "ref": "Corán 2:264"
+        },
+        {
+          "t": "q",
+          "x": "Si dais limosna públicamente, excelente; pero si la entregáis a los pobres en secreto, mejor aún para vosotros, y os servirá como expiación de parte de vuestras faltas. Y Dios está bien informado de todo cuanto hacéis.",
+          "ref": "Corán 2:271"
+        },
+        {
+          "t": "q",
+          "x": "[Y dad] a [aquellos] necesitados que por estar totalmente entregados a la causa de Dios, no pueden ocuparse de buscar su sustento. El que ignora [su situación] pensaría que son ricos, porque se abstienen [de pedir]; [pero] podréis reconocerles por su marca especial: no piden a la gente inoportunamente. Y cualquier bien que gastéis [en ellos], ciertamente, Dios lo conoce.",
+          "ref": "Corán 2:273"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas cuando tú haces limosna, no sepa tu izquierda lo que hace tu derecha;» (Mateo 6:3)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Para que sea tu limosna en secreto: y tu Padre que ve en secreto, él te recompensará en público.» (Mateo 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cómo elegimos los destinatarios de la limosna?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Primero los parientes necesitados, luego los vecinos y pobres, después los de necesidades especiales como huérfanos, viudas, enfermos y estudiantes, y luego proyectos útiles generales como escuelas, hospitales y agua; el Corán dice que la limosna es para los parientes, huérfanos y necesitados, y la Biblia manda hacer el bien a los de casa y luego al prójimo."
+        },
+        {
+          "t": "q",
+          "x": "TE PREGUNTARAN qué deben gastar en los demás. Di: \"Lo que gastéis de vuestra riqueza debe ser [primero] para vuestros padres y parientes, para los huérfanos, los necesitados y los viajeros; y todo el bien que hagáis, ciertamente, Dios lo conoce.\"",
+          "ref": "Corán 2:215"
+        },
+        {
+          "t": "q",
+          "x": "La piedad verdadera no consiste en volver el rostro hacia el este o hacia el oeste --piadoso, en verdad, es quien cree en Dios, en el Último Día, en los ángeles, en la revelación y en los profetas; y gasta de lo que tiene --a pesar de su apego a ello-- en sus parientes, en los huérfanos, los necesitados, los viajeros, los mendigos y en rescatar a otros del sometimiento; es constante en la oración y paga el impuesto de purificación; y [piadosos en verdad son] los que, cuando prometen, cumplen sus promesas, y son pacientes en la desgracia, en la adversidad y en los momentos de peligro: esos son los que han sido fieles a su palabra, y esos son los que han sido conscientes de Dios.",
+          "ref": "Corán 2:177"
+        },
+        {
+          "t": "q",
+          "x": "o alimentar, en tiempos de escasez [propia],",
+          "ref": "Corán 90:14"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «También os rogamos, hermanos, que amonestéis á los que andan desordenadamente, que consoléis á los de poco ánimo, que soportéis á los flacos, que seáis sufridos para con todos.» (1 Tesalonicenses 5:14)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mirad que ninguno dé á otro mal por mal; antes seguid lo bueno siempre los unos para con los otros, y para con todos.» (1 Tesalonicenses 5:15)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo cooperan musulmán y católico en la obra benéfica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Cooperan en amparar al huérfano, alimentar al pobre, construir hospitales y escuelas, socorrer a los damnificados y proteger a la familia, con organización común y respeto mutuo sin negociar la fe; el Corán manda cooperar en la bondad y la piedad, y la Biblia manda hacer el bien a todos sin distinción."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! No profanéis los símbolos que Dios ha establecido, ni el mes sagrado [de la Peregrinación], ni las ofrendas engalanadas, ni a quienes acuden al Templo Inviolable buscando el favor de su Sustentador y Su complacencia; y [sólo] una vez finalizada vuestra peregrinación podréis cazar.Y no dejéis que vuestro odio hacia aquellos que os impiden el acceso a la Casa Inviolable de Adoración os lleve a transgredir: sino al contrario, colaborad en fomentar la virtud y la consciencia de Dios, y no colaboréis en fomentar la maldad y la enemistad; y manteneos conscientes de Dios: ¡pues, ciertamente, Dios es severo castigando!",
+          "ref": "Corán 5:2"
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "q",
+          "x": "o a un pobre [desconocido] tirado en el suelo –",
+          "ref": "Corán 90:16"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo el Rey, les dirá: De cierto os digo que en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis.» (Mateo 25:40)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الصدقة تطهر المال وتضاعف الأجر وتدفع البلاء، وهي زكاة مفروضة وصدقة تطوعية وصدقة جارية، والكنيسة تعد أعمال الرحمة جوهر الإيمان وتدير المستشفيات والمدارس. وآدابها من كسب طيب بلا منّ ولا رياء، وتُقدم للأقربين والمحتاجين، ويتعاون المسلم والكاثوليكي في خدمة الإنسان دون مساومة على العقيدة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La limosna purifica el dinero, multiplica el premio y aleja la desgracia; es obligatoria, voluntaria y continua. La Iglesia considera las obras de misericordia núcleo de la fe y gestiona hospitales y escuelas. Sus normas: ganancia lícita, sin reproche ni ostentación, y se da a parientes y necesitados; musulmán y católico cooperan al servicio del ser humano sin negociar la fe."
+        }
+      ]
+    }
+  }
+}

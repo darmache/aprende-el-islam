@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0005",
+  "windowId": "catholics",
+  "number": 5,
+  "status": "published",
+  "titles": {
+    "ar": "الثالوث في العقيدة الكاثوليكية",
+    "es": "La Trinidad en la fe católica"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الثالوث عند الكاثوليك هو الإيمان بإله واحد في ثلاثة أقانيم: الآب والابن والروح القدس، على أنهم إله واحد لا ثلاثة آلهة. وقد صاغ المجمعان المسكونيان الأول والثاني هذا التعليم، وأقرته المجالس اللاحقة. وهذا أصل الخلاف الأكبر مع التوحيد الذي جاءت به الرسل جميعًا، ويبين القرآن بطلانه بأدلة واضحة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La Trinidad católica es la fe en un solo Dios en tres personas: el Padre, el Hijo y el Espíritu Santo, siendo un solo Dios y no tres dioses. Los dos primeros concilios ecuménicos formularon esta enseñanza y los concilios posteriores la confirmaron. Es la raíz de la mayor diferencia con el monoteísmo que trajeron todos los profetas, y el Corán muestra su falsedad con claras pruebas."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما هو الثالوث في العقيدة الكاثوليكية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هو الإيمان بأن الله واحد في ثلاثة أقانيم: الآب والابن والروح القدس، لكل أقنوم خصوصية لا تنفصل عن الآخر، والثلاثة إله واحد لا ثلاثة آلهة، وقد صاغته المجالس المسكونية في القرنين الرابع والخامس."
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَٱذْهَبُوا وَتَلْمِذُوا جَمِيعَ ٱلْأُمَمِ وَعَمِّدُوهُمْ بِٱسْمِ ٱلْآبِ وَٱلِٱبْنِ وَٱلرُّوحِ ٱلْقُدُسِ.» (متى 28:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: متى ظهرت صيغة الثالوث في المجالس الكنسية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ظهرت في مجمع نيقية سنة 325م ثم مجمع القسطنطينية سنة 381م، اللذين صاغا قانون الإيمان القائل إن الابن مولود من الآب والروح منبثق، وقد خالف في ذلك أريوس الذي أنكر ألوهية الابن فأُدين."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "q",
+          "x": "مَا ٱتَّخَذَ ٱللَّهُ مِن وَلَدٍۢ وَمَا كَانَ مَعَهُۥ مِنْ إِلَٰهٍ ۚ إِذًۭا لَّذَهَبَ كُلُّ إِلَٰهٍۭ بِمَا خَلَقَ وَلَعَلَا بَعْضُهُمْ عَلَىٰ بَعْضٍۢ ۚ سُبْحَٰنَ ٱللَّهِ عَمَّا يَصِفُونَ",
+          "ref": "المؤمنون: 91"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَبَاطِلًا يَعْبُدُونَنِي وَهُمْ يُعَلِّمُونَ تَعَالِيمَ هِيَ وَصَايَا ٱلنَّاسِ.» (مرقس 7:7)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما موقف القرآن من القول بالثالوث؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يرفضه القرآن رفضًا قاطعًا، فينص على أن الله إله واحد لا ثاني له ولا ثالث، وأنه سبحانه غني عن الولد والشريك، وأن القول بثلاثة قول باطل يجب الانتهاء عنه، كما في قوله: ولا تقولوا ثلاثة انتهوا خيرًا لكم."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَهُ يَسُوعُ: «إِنَّ أَوَّلَ كُلِّ ٱلْوَصَايَا هِيَ: ٱسْمَعْ يَا إِسْرَائِيلُ. ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (مرقس 12:29)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: لماذا يرى المسلمون أن الثالوث يخالف التوحيد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لأن التوحيد الخالص يوجب إفراد الله بالربوبية والألوهية والأسماء والصفات، والثالوث يجعل الابن شريكًا للآب في الأزلية والقدرة، ويجعل من المسيح الذي كان يأكل الطعام ويمشي في الأسواق إلهًا، وهذا يعارض العقل والنقل."
+        },
+        {
+          "t": "q",
+          "x": "مَّا ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ إِلَّا رَسُولٌۭ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٌۭ ۖ كَانَا يَأْكُلَانِ ٱلطَّعَامَ ۗ ٱنظُرْ كَيْفَ نُبَيِّنُ لَهُمُ ٱلْءَايَٰتِ ثُمَّ ٱنظُرْ أَنَّىٰ يُؤْفَكُونَ",
+          "ref": "المائـدة: 75"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَقَالَ ٱللَّهُ لَا تَتَّخِذُوٓا۟ إِلَٰهَيْنِ ٱثْنَيْنِ ۖ إِنَّمَا هُوَ إِلَٰهٌۭ وَٰحِدٌۭ ۖ فَإِيَّٰىَ فَٱرْهَبُونِ",
+          "ref": "النحل: 51"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَهَذِهِ هِيَ ٱلْحَيَاةُ ٱلْأَبَدِيَّةُ: أَنْ يَعْرِفُوكَ أَنْتَ ٱلْإِلَهَ ٱلْحَقِيقِيَّ وَحْدَكَ وَيَسُوعَ ٱلْمَسِيحَ ٱلَّذِي أَرْسَلْتَهُ.» (يوحنا 17:3)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: هل يقول الكاثوليك بثلاثة آلهة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ينكرون أن يكونوا يعبدون ثلاثة آلهة، بل يقولون بإله واحد في ثلاثة أقانيم، لكن صياغتهم لا تخرج في ميزان التوحيد عن تعدد الأقانيم، والقرآن يرد عليهم: لقد كفر الذين قالوا إن الله ثالث ثلاثة وما من إله إلا إله واحد."
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "q",
+          "x": "لَقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ هُوَ ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ ۖ وَقَالَ ٱلْمَسِيحُ يَٰبَنِىٓ إِسْرَٰٓءِيلَ ٱعْبُدُوا۟ ٱللَّهَ رَبِّى وَرَبَّكُمْ ۖ إِنَّهُۥ مَن يُشْرِكْ بِٱللَّهِ فَقَدْ حَرَّمَ ٱللَّهُ عَلَيْهِ ٱلْجَنَّةَ وَمَأْوَىٰهُ ٱلنَّارُ ۖ وَمَا لِلظَّٰلِمِينَ مِنْ أَنصَارٍۢ",
+          "ref": "المائـدة: 72"
+        },
+        {
+          "t": "q",
+          "x": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+          "ref": "الإخلاص: 4"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا أَنَا ٱلرَّبُّ، وَلَيْسَ غَيْرِي مُخَلِّصٌ.» (إشعياء 43:11)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف يرد المسلم على القول بالثالوث؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ببيان أن الله أحد صمد لم يلد ولم يولد ولم يكن له كفوًا أحد، وأن المسيح عبد الله ورسوله وكلمته ألقاها إلى مريم، وأنه كان يدعو إلى عبادة الله وحده، وأن العقل السليم يشهد بوحدانية الخالق لا بتركيبه."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "q",
+          "x": "ٱللَّهُ ٱلصَّمَدُ",
+          "ref": "الإخلاص: 2"
+        },
+        {
+          "t": "q",
+          "x": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "ref": "الإخلاص: 3"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَكَذَا يَقُولُ ٱلرَّبُّ مَلِكُ إِسْرَائِيلَ وَفَادِيهِ، رَبُّ ٱلْجُنُودِ: «أَنَا ٱلْأَوَّلُ وَأَنَا ٱلْآخِرُ، وَلَا إِلَهَ غَيْرِي.» (إشعياء 44:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنَّكَ قَدْ أُرِيتَ لِتَعْلَمَ أَنَّ ٱلرَّبَّ هُوَ ٱلْإِلَهُ. لَيْسَ آخَرَ سِوَاهُ.» (تثنية 4:35)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué es la Trinidad en la fe católica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es creer que Dios es uno en tres personas: Padre, Hijo y Espíritu Santo; cada persona tiene una propiedad que no se separa de las otras, y los tres son un solo Dios, no tres dioses; lo formularon los concilios ecuménicos de los siglos cuarto y quinto."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:» (Mateo 28:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cuándo apareció la fórmula trinitaria en los concilios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Apareció en el concilio de Nicea el año 325 y luego en el de Constantinopla el año 381, que formularon el credo: el Hijo engendrado del Padre y el Espíritu procedente de Él; Arrio, que negó la divinidad del Hijo, fue condenado."
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "q",
+          "x": "¡Jamás ha tomado Dios para Sí descendencia alguna, ni ha existido deidad alguna junto con Él: pues, [de haber existido,] ciertamente, cada deidad se habría distanciado [de las otras] en lo que hubiera creado, y sin duda habrían [intentado] dominarse unas a otras!¡Infinita es la gloria de Dios, [muy] por encima de cuanto los hombres conciban por definirle,",
+          "ref": "Corán 23:91"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y en vano me honran, enseñando como doctrinas mandamientos de hombres.» (Marcos 7:7)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cuál es la posición del Corán ante la Trinidad?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán lo rechaza de forma tajante: afirma que Dios es un solo Dios sin segundo ni tercero, que es rico en gloria y no necesita hijo ni socio, y que decir tres es falso y hay que cesar en ello, como dice: no digáis tres, desistid, es mejor para vosotros."
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús le respondió: El primer mandamiento de todos es: Oye, Israel, el Señor nuestro Dios, el Señor uno es.» (Marcos 12:29)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Por qué los musulmanes ven la Trinidad contraria al monoteísmo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Porque el monoteísmo puro exige atribuir solo a Dios la señoría, la divinidad y los nombres y atributos; la Trinidad hace al Hijo socio del Padre en eternidad y poder, y convierte en Dios a Cristo, que comía y caminaba por los mercados, lo que contradice razón y revelación."
+        },
+        {
+          "t": "q",
+          "x": "El Ungido, hijo de María, fue sólo un enviado; todos los [otros] enviados anteriores a él habían fallecido; su madre nunca se desvió de la verdad; y ambos tomaban alimentos [como los demás mortales]. ¡Ved cuan claros les hacemos estos mensajes: y ved luego la deformación de sus mentes!",
+          "ref": "Corán 5:75"
+        },
+        {
+          "t": "q",
+          "x": "Y Dios ha dicho: “¡No toméis a dos [o más] deidades. Sólo Él es el Dios Único: temedme, pues, a Mí, sólo a Mí!”",
+          "ref": "Corán 16:51"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Esta empero es la vida eterna: que te conozcan el solo Dios verdadero, y á Jesucristo, al cual has enviado.» (Juan 17:3)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Acaso dicen los católicos que hay tres dioses?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Niegan adorar a tres dioses y dicen creer en un Dios en tres personas, pero su fórmula no sale, en la medida del monoteísmo, de la pluralidad de personas; el Corán responde: niegan la verdad quienes dicen que Dios es el tercero de una trinidad, pues no hay más deidad que el Dios Único."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Ciertamente, Dios es el Ungido, hijo de María!”, niegan la verdad --cuando [el propio] Jesús dijo: “¡Oh hijos de Israel! ¡Adorad [sólo] a Dios, [que es] mi Sustentador y también vuestro Sustentador!” Ciertamente, a quien atribuye divinidad a otro ser junto con Dios, a ese Dios le vedará al paraíso y tendrá por morada el fuego; ¡y tales malhechores no tendrán quien les auxilie!(]",
+          "ref": "Corán 5:72"
+        },
+        {
+          "t": "q",
+          "x": "“y nada hay que pueda ser comparado con Él.”",
+          "ref": "Corán 112:4"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Yo, yo Jehová; y fuera de mí no hay quien salve.» (Isaías 43:11)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo responde el musulmán a la Trinidad?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Mostrando que Dios es Uno, el Eterno, que no engendra ni es engendrado y no tiene semejante; que Cristo es siervo de Dios, Su enviado y Su palabra comunicada a María, y que llamaba a adorar solo a Dios; y que la razón sana atestigua la unidad del Creador, no su composición."
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "q",
+          "x": "“Dios, el Eterno, la Causa Primera de Todo Cuanto Existe.”",
+          "ref": "Corán 112:2"
+        },
+        {
+          "t": "q",
+          "x": "“No engendra, ni ha sido engendrado;",
+          "ref": "Corán 112:3"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así dice Jehová, Rey de Israel, y su Redentor, Jehová de los ejércitos: Yo el primero, y yo el postrero, y fuera de mí no hay Dios.» (Isaías 44:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «A ti te fué mostrado, para que supieses que Jehová él es Dios; no hay más fuera de él.» (Deuteronomio 4:35)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الثالوث أصل العقيدة الكاثوليكية: إله واحد في ثلاثة أقانيم، وقد صاغته المجالس الكنسية. والقرآن يرده ويدعو إلى التوحيد الخالص: الله أحد لم يلد ولم يولد."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La Trinidad es el eje de la fe católica: un solo Dios en tres personas, formulado en los concilios. El Corán lo rechaza y llama al monoteísmo puro: Dios es Uno, no engendra ni es engendrado."
+        }
+      ]
+    }
+  }
+}

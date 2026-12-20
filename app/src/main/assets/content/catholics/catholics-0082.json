@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0082",
+  "windowId": "catholics",
+  "number": 82,
+  "status": "published",
+  "titles": {
+    "ar": "الرد على تعظيم القديسين",
+    "es": "Respuesta a la devoción a los santos"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يتعرف الدرس على القديسين في الكنيسة الكاثوليكية وكيف تعلن قداستهم، وموقف الإسلام من تعظيم الصالحين، والفرق بين الاقتداء والعبادة، ولماذا يرفض المسلم الاستغاثة بالأولياء، وهل الكاثوليك يعبدون القديسين، وكيف نتعامل مع من يعظمهم."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección presenta a los santos en la Iglesia católica y cómo declara su santidad, la postura del Islam ante honrar a los justos, la diferencia entre imitar y adorar, por qué el musulmán rechaza implorar a los santos, si los católicos los adoran, y cómo tratar a quien los honra."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: من هم القديسون في الكنيسة الكاثوليكية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هم من عاشوا الإيمان والفضيلة وماتوا على مسيحيتهم، وتعلن الكنيسة قداستهم بعد تحقيق في حياتهم ومعجزات تُنسب إليهم، ثم تخصص لهم يومًا في السنة، ويدعونهم شفعاء وقدوة، ويعتقد الكاثوليك أنهم في السماء يرون الله ويشفعون للمؤمنين، والمسلم يجل الصالحين ولا يغلو فيهم."
+        },
+        {
+          "t": "q",
+          "x": "وَإِنَّ مِنْ أَهْلِ ٱلْكِتَٰبِ لَمَن يُؤْمِنُ بِٱللَّهِ وَمَآ أُنزِلَ إِلَيْكُمْ وَمَآ أُنزِلَ إِلَيْهِمْ خَٰشِعِينَ لِلَّهِ لَا يَشْتَرُونَ بِـَٔايَٰتِ ٱللَّهِ ثَمَنًۭا قَلِيلًا ۗ أُو۟لَٰٓئِكَ لَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ ۗ إِنَّ ٱللَّهَ سَرِيعُ ٱلْحِسَابِ",
+          "ref": "ال عمران: 199"
+        },
+        {
+          "t": "q",
+          "x": "۞ لَتَجِدَنَّ أَشَدَّ ٱلنَّاسِ عَدَٰوَةًۭ لِّلَّذِينَ ءَامَنُوا۟ ٱلْيَهُودَ وَٱلَّذِينَ أَشْرَكُوا۟ ۖ وَلَتَجِدَنَّ أَقْرَبَهُم مَّوَدَّةًۭ لِّلَّذِينَ ءَامَنُوا۟ ٱلَّذِينَ قَالُوٓا۟ إِنَّا نَصَٰرَىٰ ۚ ذَٰلِكَ بِأَنَّ مِنْهُمْ قِسِّيسِينَ وَرُهْبَانًۭا وَأَنَّهُمْ لَا يَسْتَكْبِرُونَ",
+          "ref": "المائـدة: 82"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «عَزِيزٌ فِي عَيْنَيِ ٱلرَّبِّ مَوْتُ أَتْقِيَائِهِ.» (المزامير 116:15)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتُمْ فَجِنْسٌ مُخْتَارٌ، وَكَهَنُوتٌ مُلُوكِيٌّ، أُمَّةٌ مُقَدَّسَةٌ، شَعْبُ ٱقْتِنَاءٍ، لِكَيْ تُخْبِرُوا بِفَضَائِلِ ٱلَّذِي دَعَاكُمْ مِنَ ٱلظُّلْمَةِ إِلَى نُورِهِ ٱلْعَجِيبِ.» (1 بطرس 2:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما موقف الإسلام من تعظيم الصالحين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الإسلام يأمر بمحبتهم وذكر سيرتهم والاقتداء بهم والترحم عليهم، وينهى عن الغلو فيهم برفعهم فوق منزلتهم أو دعائهم أو الاستغاثة بهم، لأن ذلك أصل الشرك في الأمم السابقة، والقرآن يبين أن المسيح أمر بعبادة الله وحده، وأن الأنبياء بشر عبيد لله."
+        },
+        {
+          "t": "q",
+          "x": "مَّا ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ إِلَّا رَسُولٌۭ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٌۭ ۖ كَانَا يَأْكُلَانِ ٱلطَّعَامَ ۗ ٱنظُرْ كَيْفَ نُبَيِّنُ لَهُمُ ٱلْءَايَٰتِ ثُمَّ ٱنظُرْ أَنَّىٰ يُؤْفَكُونَ",
+          "ref": "المائـدة: 75"
+        },
+        {
+          "t": "q",
+          "x": "مَا كَانَ لِبَشَرٍ أَن يُؤْتِيَهُ ٱللَّهُ ٱلْكِتَٰبَ وَٱلْحُكْمَ وَٱلنُّبُوَّةَ ثُمَّ يَقُولَ لِلنَّاسِ كُونُوا۟ عِبَادًۭا لِّى مِن دُونِ ٱللَّهِ وَلَٰكِن كُونُوا۟ رَبَّٰنِيِّۦنَ بِمَا كُنتُمْ تُعَلِّمُونَ ٱلْكِتَٰبَ وَبِمَا كُنتُمْ تَدْرُسُونَ",
+          "ref": "ال عمران: 79"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا يَأْمُرَكُمْ أَن تَتَّخِذُوا۟ ٱلْمَلَٰٓئِكَةَ وَٱلنَّبِيِّۦنَ أَرْبَابًا ۗ أَيَأْمُرُكُم بِٱلْكُفْرِ بَعْدَ إِذْ أَنتُم مُّسْلِمُونَ",
+          "ref": "ال عمران: 80"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَمَّا دَخَلَ بُطْرُسُ ٱسْتَقْبَلَهُ كَرْنِيلِيُوسُ وَسَجَدَ وَاقِعًا عَلَى قَدَمَيْهِ.» (أعمال الرسل 10:25)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «حِينَئِذٍ قَالَ لَهُ يَسُوعُ: «ٱذْهَبْ ياشَيْطَانُ! لِأَنَّهُ مَكْتُوبٌ: لِلرَّبِّ إِلَهِكَ تَسْجُدُ وَإِيَّاهُ وَحْدَهُ تَعْبُدُ».» (متى 4:10)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما الفرق بين الاقتداء بالصالحين وعبادتهم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الاقتداء أن يتأسى المسلم بإيمانهم وعملهم وصدقهم وورعهم فيكون ذلك عبادة لله، أما عبادتهم فتشمل دعاءهم والاستغاثة بهم والسجود لهم والنذر لهم، وهذا لا يجوز إلا لله، وقد نهى القرآن عن اتخاذ الأنبياء والصالحين أربابًا من دون الله."
+        },
+        {
+          "t": "q",
+          "x": "مَا كَانَ لِبَشَرٍ أَن يُؤْتِيَهُ ٱللَّهُ ٱلْكِتَٰبَ وَٱلْحُكْمَ وَٱلنُّبُوَّةَ ثُمَّ يَقُولَ لِلنَّاسِ كُونُوا۟ عِبَادًۭا لِّى مِن دُونِ ٱللَّهِ وَلَٰكِن كُونُوا۟ رَبَّٰنِيِّۦنَ بِمَا كُنتُمْ تُعَلِّمُونَ ٱلْكِتَٰبَ وَبِمَا كُنتُمْ تَدْرُسُونَ",
+          "ref": "ال عمران: 79"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا يَأْمُرَكُمْ أَن تَتَّخِذُوا۟ ٱلْمَلَٰٓئِكَةَ وَٱلنَّبِيِّۦنَ أَرْبَابًا ۗ أَيَأْمُرُكُم بِٱلْكُفْرِ بَعْدَ إِذْ أَنتُم مُّسْلِمُونَ",
+          "ref": "ال عمران: 80"
+        },
+        {
+          "t": "q",
+          "x": "ٱتَّخَذُوٓا۟ أَحْبَارَهُمْ وَرُهْبَٰنَهُمْ أَرْبَابًۭا مِّن دُونِ ٱللَّهِ وَٱلْمَسِيحَ ٱبْنَ مَرْيَمَ وَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوٓا۟ إِلَٰهًۭا وَٰحِدًۭا ۖ لَّآ إِلَٰهَ إِلَّا هُوَ ۚ سُبْحَٰنَهُۥ عَمَّا يُشْرِكُونَ",
+          "ref": "التوبة: 31"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَمَّا دَخَلَ بُطْرُسُ ٱسْتَقْبَلَهُ كَرْنِيلِيُوسُ وَسَجَدَ وَاقِعًا عَلَى قَدَمَيْهِ.» (أعمال الرسل 10:25)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَقَامَهُ بُطْرُسُ قَائِلًا: «قُمْ، أَنَا أَيْضًا إِنْسَانٌ».» (أعمال الرسل 10:26)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: لماذا يرفض المسلم الاستغاثة بالأولياء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لأنهم أموات لا يملكون لأنفسهم نفعًا ولا ضرًا، ولا يسمعون دعاء من ناداهم، والله هو الحي الذي لا يموت وهو على كل شيء وكيل، والقرآن يقرر أن الذين تدعون من دونه ما يملكون من قطمير، وأنك لا تسمع من في القبور، والكتاب يقول إن الأموات لا يسبحون الله."
+        },
+        {
+          "t": "q",
+          "x": "وَمَا يَسْتَوِى ٱلْأَحْيَآءُ وَلَا ٱلْأَمْوَٰتُ ۚ إِنَّ ٱللَّهَ يُسْمِعُ مَن يَشَآءُ ۖ وَمَآ أَنتَ بِمُسْمِعٍۢ مَّن فِى ٱلْقُبُورِ",
+          "ref": "فاطر: 22"
+        },
+        {
+          "t": "q",
+          "x": "يُولِجُ ٱلَّيْلَ فِى ٱلنَّهَارِ وَيُولِجُ ٱلنَّهَارَ فِى ٱلَّيْلِ وَسَخَّرَ ٱلشَّمْسَ وَٱلْقَمَرَ كُلٌّۭ يَجْرِى لِأَجَلٍۢ مُّسَمًّۭى ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ لَهُ ٱلْمُلْكُ ۚ وَٱلَّذِينَ تَدْعُونَ مِن دُونِهِۦ مَا يَمْلِكُونَ مِن قِطْمِيرٍ",
+          "ref": "فاطر: 13"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّكَ لَا تُسْمِعُ ٱلْمَوْتَىٰ وَلَا تُسْمِعُ ٱلصُّمَّ ٱلدُّعَآءَ إِذَا وَلَّوْا۟ مُدْبِرِينَ",
+          "ref": "النمل: 80"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَيْسَ ٱلْأَمْوَاتُ يُسَبِّحُونَ ٱلرَّبَّ، وَلَا مَنْ يَنْحَدِرُ إِلَى أَرْضِ ٱلسُّكُوتِ.» (المزامير 115:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلرَّبُّ قَرِيبٌ لِكُلِّ ٱلَّذِينَ يَدْعُونَهُ، ٱلَّذِينَ يَدْعُونَهُ بِٱلْحَقِّ.» (المزامير 145:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: هل يعبد الكاثوليك القديسين أم يكتفون بتكريمهم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يقول الكاثوليك إنهم يكرمون القديسين ويطلبون شفاعتهم ولا يعبدونهم، لأن العبادة لله وحده، فيجيب المسلم بأن الدعاء عبادة، ومن دعا ميتًا أو استغاث به فقد صرف عبادة لغير الله، وأن الكتاب ينسب الشفاعة لله وحده، وأن الرسول نهى عن اتخاذ القبور مساجد."
+        },
+        {
+          "t": "q",
+          "x": "وَيَعْبُدُونَ مِن دُونِ ٱللَّهِ مَا لَا يَضُرُّهُمْ وَلَا يَنفَعُهُمْ وَيَقُولُونَ هَٰٓؤُلَآءِ شُفَعَٰٓؤُنَا عِندَ ٱللَّهِ ۚ قُلْ أَتُنَبِّـُٔونَ ٱللَّهَ بِمَا لَا يَعْلَمُ فِى ٱلسَّمَٰوَٰتِ وَلَا فِى ٱلْأَرْضِ ۚ سُبْحَٰنَهُۥ وَتَعَٰلَىٰ عَمَّا يُشْرِكُونَ",
+          "ref": "يونس: 18"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنَّ ٱلْمَسَٰجِدَ لِلَّهِ فَلَا تَدْعُوا۟ مَعَ ٱللَّهِ أَحَدًۭا",
+          "ref": "الجن: 18"
+        },
+        {
+          "t": "q",
+          "x": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌۭ وَلَا نَوْمٌۭ ۚ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍۢ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ",
+          "ref": "البقرة: 255"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا أَنَا ٱلرَّبُّ، وَلَيْسَ غَيْرِي مُخَلِّصٌ.» (إشعياء 43:11)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَيْسَ ٱلْأَمْوَاتُ يُسَبِّحُونَ ٱلرَّبَّ، وَلَا مَنْ يَنْحَدِرُ إِلَى أَرْضِ ٱلسُّكُوتِ.» (المزامير 115:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف نتعامل مع من يعظم الصالحين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نعترف بصلاحهم ونفرح بذكرهم، ونبين لهم بلطف أن العبادة والدعاء لله وحده، وأن النبي ﷺ نهى عن الغلو فيمن أحب، وأن المسيح نفسه قال إنه عبد الله، وندعو لهم بالهداية ونحسن إليهم، والقرآن يقول وجادلهم بالتي هي أحسن."
+        },
+        {
+          "t": "q",
+          "x": "۞ وَلَا تُجَٰدِلُوٓا۟ أَهْلَ ٱلْكِتَٰبِ إِلَّا بِٱلَّتِى هِىَ أَحْسَنُ إِلَّا ٱلَّذِينَ ظَلَمُوا۟ مِنْهُمْ ۖ وَقُولُوٓا۟ ءَامَنَّا بِٱلَّذِىٓ أُنزِلَ إِلَيْنَا وَأُنزِلَ إِلَيْكُمْ وَإِلَٰهُنَا وَإِلَٰهُكُمْ وَٰحِدٌۭ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
+          "ref": "العنكبوت: 46"
+        },
+        {
+          "t": "q",
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ إِنَّمَآ أَنَا۠ بَشَرٌۭ مِّثْلُكُمْ يُوحَىٰٓ إِلَىَّ أَنَّمَآ إِلَٰهُكُمْ إِلَٰهٌۭ وَٰحِدٌۭ ۖ فَمَن كَانَ يَرْجُوا۟ لِقَآءَ رَبِّهِۦ فَلْيَعْمَلْ عَمَلًۭا صَٰلِحًۭا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِۦٓ أَحَدًۢا",
+          "ref": "الكهف: 110"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «حِينَئِذٍ قَالَ لَهُ يَسُوعُ: «ٱذْهَبْ ياشَيْطَانُ! لِأَنَّهُ مَكْتُوبٌ: لِلرَّبِّ إِلَهِكَ تَسْجُدُ وَإِيَّاهُ وَحْدَهُ تَعْبُدُ».» (متى 4:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَقَامَهُ بُطْرُسُ قَائِلًا: «قُمْ، أَنَا أَيْضًا إِنْسَانٌ».» (أعمال الرسل 10:26)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Quiénes son los santos en la Iglesia católica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Son quienes vivieron la fe y la virtud y murieron cristianos; la Iglesia declara su santidad tras investigar su vida y milagros que se les atribuyen, les dedica un día al año, los invoca como intercesores y modelos, y cree que en el cielo ven a Dios e interceden por los creyentes; el musulmán honra a los justos sin excederse."
+        },
+        {
+          "t": "q",
+          "x": "Y, ciertamente, entre los seguidores de la revelación anterior hay quienes creen [verdaderamente] en Dios y en lo que se ha hecho descender para vosotros y en lo que se hizo descender para ellos. Reverentes ante Dios, no malvenden los mensajes de Dios por un provecho insignificante. Esos tendrán su recompensa junto a su Sustentador --¡pues, ciertamente, Dios es rápido en ajustar cuentas!",
+          "ref": "Corán 3:199"
+        },
+        {
+          "t": "q",
+          "x": "Hallarás sin duda que los mayores adversarios de los que creen [en esta escritura divina] son los judíos y los que se obstinan en atribuir divinidad a algo junto con Dios; y hallarás sin duda que las gentes más próximas en afecto a los que creen [en esta escritura divina] son los que dicen: “En verdad, somos cristianos”: porque entre ellos hay sacerdotes y monjes, y porque no son arrogantes.",
+          "ref": "Corán 5:82"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Estimada es en los ojos de Jehová la muerte de sus santos.» (Salmos 116:15)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas vosotros sois linaje escogido, real sacerdocio, gente santa, pueblo adquirido, para que anunciéis las virtudes de aquel que os ha llamado de las tinieblas á su luz admirable:» (1 Pedro 2:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cuál es la postura del Islam ante honrar a los justos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Islam manda amarlos, recordar su vida, imitarlos y pedir misericordia para ellos, y prohíbe excederse elevándolos sobre su rango, invocarlos o pedirles auxilio, porque esa fue la raíz de la asociación en pueblos anteriores; el Corán muestra que Cristo mandó adorar solo a Dios y que los profetas son siervos humanos de Dios."
+        },
+        {
+          "t": "q",
+          "x": "El Ungido, hijo de María, fue sólo un enviado; todos los [otros] enviados anteriores a él habían fallecido; su madre nunca se desvió de la verdad; y ambos tomaban alimentos [como los demás mortales]. ¡Ved cuan claros les hacemos estos mensajes: y ved luego la deformación de sus mentes!",
+          "ref": "Corán 5:75"
+        },
+        {
+          "t": "q",
+          "x": "Es inconcebible que un ser humano a quien Dios ha dado la revelación, un criterio justo y la Profecía, diga luego a la gente: \"Adoradme a mí en vez de Dios\"; sino más bien [les exhortó]: \"Hacéos hombres de Dios divulgando el conocimiento de la escritura divina y profundizando en su estudio.\"",
+          "ref": "Corán 3:79"
+        },
+        {
+          "t": "q",
+          "x": "Y tampoco os ordenó que tomárais por señores vuestros a los ángeles y a los profetas: [pues] ¿cómo iba a ordenaros que negárais la verdad después de haberos sometido a Dios?",
+          "ref": "Corán 3:80"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y como Pedro entró, salió Cornelio á recibirle; y derribándose á sus pies, adoró.» (Hechos 10:25)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vete, Satanás, que escrito está: Al Señor tu Dios adorarás y á él solo servirás.» (Mateo 4:10)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cuál es la diferencia entre imitar a los justos y adorarlos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Imitar es tomar ejemplo de su fe, obra, verdad y piedad, y eso es adoración a Dios; adorarles incluye invocarles, pedirles auxilio, postrarse y hacer votos para ellos, y esto no es lícito sino para Dios; el Corán prohíbe tomar a profetas y justos por señores fuera de Dios."
+        },
+        {
+          "t": "q",
+          "x": "Es inconcebible que un ser humano a quien Dios ha dado la revelación, un criterio justo y la Profecía, diga luego a la gente: \"Adoradme a mí en vez de Dios\"; sino más bien [les exhortó]: \"Hacéos hombres de Dios divulgando el conocimiento de la escritura divina y profundizando en su estudio.\"",
+          "ref": "Corán 3:79"
+        },
+        {
+          "t": "q",
+          "x": "Y tampoco os ordenó que tomárais por señores vuestros a los ángeles y a los profetas: [pues] ¿cómo iba a ordenaros que negárais la verdad después de haberos sometido a Dios?",
+          "ref": "Corán 3:80"
+        },
+        {
+          "t": "q",
+          "x": "Han tomado a sus rabinos y a sus monjes --y también al Ungido, hijo de María-- por señores suyos junto con Dios,cuando se les ordenó que no adorasen sino al Dios Único --no hay deidad sino Él: ¡absolutamente distante está Él, en Su infinita gloria, de todo a lo que hacen partícipe en Su divinidad!",
+          "ref": "Corán 9:31"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y como Pedro entró, salió Cornelio á recibirle; y derribándose á sus pies, adoró.» (Hechos 10:25)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas Pedro le levantó, diciendo: Levántate; yo mismo también soy hombre.» (Hechos 10:26)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Por qué rechaza el musulmán implorar auxilio a los santos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Porque están muertos, no poseen para sí beneficio ni daño, no oyen a quien les llama, y Dios es el Viviente que no muere y de todo es guardián; el Corán afirma que quienes invocáis fuera de Él no poseen ni la piel de un dátil y que no oyes a los que están en las tumbas, y la Biblia dice que los muertos no alaban a Dios."
+        },
+        {
+          "t": "q",
+          "x": "como tampoco lo son los vivos y los muertos [de corazón].Ciertamente, [Oh Muhámmad,] Dios puede hacer oír a quien Él quiera, mientras que tú no puedes hacer que oigan quienes están [muertos de corazón como los muertos] en sus tumbas:",
+          "ref": "Corán 35:22"
+        },
+        {
+          "t": "q",
+          "x": "Él alarga la noche acortando el día, y alarga el día acortando la noche; y ha hecho que el sol y la luna estén sujetos [a Sus leyes], recorriendo cada cual su curso en un plazo fijado [por Él].¡Ese es Dios, vuestro Sustentador: Suyo es todo el dominio –mientras que esos a los que invocáis en vez de Él no poseen ni la piel de un hueso de dátil!",
+          "ref": "Corán 35:13"
+        },
+        {
+          "t": "q",
+          "x": "[Pero,] en verdad, tú no puedes hacer que oigan los muertos: y no puedes hacer [tampoco] que los sordos [de corazón] escuchen esta llamada cuando [te] dan la espalda y se marchan,",
+          "ref": "Corán 27:80"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No alabarán los muertos á JAH, ni cuantos descienden al silencio;» (Salmos 115:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Cercano está Jehová á todos los que le invocan, á todos los que le invocan de veras.» (Salmos 145:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Adoran los católicos a los santos o solo los honran?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Dicen que honran a los santos y piden su intercesión sin adorarles, porque la adoración es solo de Dios; el musulmán responde que la súplica es adoración, y quien invoca a un muerto o le pide auxilio dirige adoración a otro que Dios, que la Biblia atribuye la intercesión solo a Dios, y que el Profeta prohibió tomar las tumbas por lugares de oración."
+        },
+        {
+          "t": "q",
+          "x": "como [no lo harán] quienes adoran, junto con Dios, a objetos y seres que no pueden causarles daño ni beneficiarles, y que dicen [entre ellos]: “¡Estos son nuestros intercesores ante Dios!”Di: ¿Es que [creéis poder] informar a Dios de algo, en los cielos o en la tierra, que Él no conozca? ¡Infinita es Su gloria, y Él está sublimemente exaltado por encima de todo a lo que hacen partícipe en Su divinidad!",
+          "ref": "Corán 10:18"
+        },
+        {
+          "t": "q",
+          "x": "Y [sabed] que toda adoración es debida [sólo] a Dios: ¡no invoquéis, pues, a nadie junto con Dios!",
+          "ref": "Corán 72:18"
+        },
+        {
+          "t": "q",
+          "x": "DIOS --no hay deidad sino Él, el Viviente, la Fuente Autosubsistente de Todo Ser.Ni la somnolencia ni el sueño se apoderan de Él. Suyo es cuanto hay en los cielos y cuanto hay en la tierra. ¿Quien puede interceder ante Él, si no es con Su venia?Conoce lo está manifiesto ante los hombres y lo que les está oculto, mientras que ellos no abarcan de Su conocimiento sino aquello que Él quiere [que abarquen].Su poder eterno se extiende sobre los cielos y sobre la tierra, y el mantenimiento de estos no le fatiga. Y Él es el altísimo, el grandioso.",
+          "ref": "Corán 2:255"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Yo, yo Jehová; y fuera de mí no hay quien salve.» (Isaías 43:11)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No alabarán los muertos á JAH, ni cuantos descienden al silencio;» (Salmos 115:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo tratamos a quien honra a los justos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Reconocemos su virtud y nos alegramos al recordarlos, les explicamos con amabilidad que la adoración y la súplica son solo de Dios, que el Profeta prohibió el exceso con los amados y que Cristo mismo dijo ser siervo de Dios; pedimos a Dios que los guíe y les tratamos bien, y el Corán manda disputar de la mejor manera."
+        },
+        {
+          "t": "q",
+          "x": "Y no discutáis con los seguidores de revelaciones anteriores sino de la forma más amable --a no ser que sean de los que están empeñados en hacer el mal --y decid: \"Creemos en lo que se ha hecho descender para nosotros, y también en lo que se ha hecho descender para vosotros: pues nuestro Dios y vuestro Dios es Uno sólo, y a Él nos sometemos.\"",
+          "ref": "Corán 29:46"
+        },
+        {
+          "t": "q",
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
+        },
+        {
+          "t": "q",
+          "x": "Di [Oh Profeta]: “¡Soy sólo un mortal como todos vosotros. Me ha sido revelado que vuestro Dios es un Dios Único. Así pues, quien espere [con anhelo y temor] el encuentro con su Sustentador [en el Día del Juicio], que haga buenas obras, y que no atribuya parte en la adoración debida a su Sustentador a nadie ni a nada!”",
+          "ref": "Corán 18:110"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vete, Satanás, que escrito está: Al Señor tu Dios adorarás y á él solo servirás.» (Mateo 4:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas Pedro le levantó, diciendo: Levántate; yo mismo también soy hombre.» (Hechos 10:26)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يكرم المسلم الصالحين ويقتدي بهم ويترحم عليهم، لكنه لا يدعوهم ولا يستغيث بهم، لأن الموتى لا يملكون نفعًا ولا ضرًا، والدعاء عبادة لله وحده. والكاثوليك يطلبون شفاعة القديسين، والمسلم يبين لهم أن الشفاعة لله وأن العبادة لا تكون إلا له."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El musulmán honra a los justos, les imita y pide misericordia para ellos, pero no les invoca ni les pide auxilio, porque los muertos no poseen beneficio ni daño y la súplica es adoración solo de Dios. Los católicos piden la intercesión de los santos, y el musulmán les muestra que la intercesión es de Dios y la adoración solo para Él."
+        }
+      ]
+    }
+  }
+}

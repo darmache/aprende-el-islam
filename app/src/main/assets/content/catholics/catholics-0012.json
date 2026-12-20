@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0012",
+  "windowId": "catholics",
+  "number": 12,
+  "status": "published",
+  "titles": {
+    "ar": "الصليب والصلب في العقيدة الكاثوليكية",
+    "es": "La cruz y la crucifixión en la fe católica"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يجعل الكاثوليك صليب المسيح محور الإيمان ومصدر الخلاص، فيرسمونه على صدورهم ويعلقونه في كنائسهم، ويعتقدون أن المسيح صلب ومات ليكفر عن خطايا البشر ثم قام من الأموات. ويخالف القرآن ذلك، فينفي قتل المسيح وصلبه ويقرر رفعه إلى الله، وينفي أن تحمل نفس وزر أخرى."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los católicos hacen de la cruz de Cristo el eje de la fe y la fuente de salvación: la trazan sobre su pecho y la cuelgan en sus iglesias, y creen que Cristo fue crucificado y murió para expiar los pecados de la humanidad y que resucitó al tercer día. El Corán contradice esto: niega la muerte y crucifixión de Cristo, afirma su elevación a Dios y niega que un alma cargue con la culpa de otra."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ماذا يعتقد الكاثوليك في صلب المسيح؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يعتقدون أن المسيح أُمسك وحُكم عليه بالموت صلبًا على يد الرومان، وأنه حمل خطايا البشر ومات فداءً لهم، ثم دُفن وقام من الأموات في اليوم الثالث، وأن الصليب صار علامة الخلاص."
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "q",
+          "x": "بَل رَّفَعَهُ ٱللَّهُ إِلَيْهِ ۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًۭا",
+          "ref": "النساء: 158"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَإِنَّنِي سَلَّمْتُ إِلَيْكُمْ فِي ٱلْأَوَّلِ مَا قَبِلْتُهُ أَنَا أَيْضًا: أَنَّ ٱلْمَسِيحَ مَاتَ مِنْ أَجْلِ خَطَايَانَا حَسَبَ ٱلْكُتُبِ،» (1 كورنثوس 15:3)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما موقف القرآن من الصلب؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: ينفي القرآن قتل المسيح وصلبه، ويقرر أن الذين اختلفوا فيه ما لهم به من علم إلا اتباع الظن، وأن الله رفعه إليه، وأن الشبه ألقي، وهذا من الإخبار الغيبي الذي يوافق إكرام الله لأنبيائه."
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "q",
+          "x": "بَل رَّفَعَهُ ٱللَّهُ إِلَيْهِ ۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًۭا",
+          "ref": "النساء: 158"
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَ ٱللَّهُ يَٰعِيسَىٰٓ إِنِّى مُتَوَفِّيكَ وَرَافِعُكَ إِلَىَّ وَمُطَهِّرُكَ مِنَ ٱلَّذِينَ كَفَرُوا۟ وَجَاعِلُ ٱلَّذِينَ ٱتَّبَعُوكَ فَوْقَ ٱلَّذِينَ كَفَرُوٓا۟ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ ۖ ثُمَّ إِلَىَّ مَرْجِعُكُمْ فَأَحْكُمُ بَيْنَكُمْ فِيمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "ال عمران: 55"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «يَعْلَمُ ٱلرَّبُّ أَنْ يُنْقِذَ ٱلْأَتْقِيَاءَ مِنَ ٱلتَّجْرِبَةِ، وَيَحْفَظَ ٱلْأَثَمَةَ إِلَى يَوْمِ ٱلدِّينِ مُعَاقَبِينَ،» (2 بطرس 2:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: لماذا أنكر القرآن صلبه مع ذكر الأناجيل له؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: القرآن مصدق لما بين يدي أهل الكتاب ومهيمن عليه، فما وافق الوحي فيه أخذناه وما خالفه بينا وجهه، والصلب في الأناجيل جاء بروايات متباينة في التفاصيل، والقرآن يبين أن الأمر شُبّه عليهم وأنهم ما قتلوه يقينًا."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَدِّسْهُمْ فِي حَقِّكَ. كَلَامُكَ هُوَ حَقٌّ.» (يوحنا 17:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما قول الكاثوليك في الفداء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يقولون إن خطيئة آدم أفسدت الطبيعة البشرية، فاقتضى عدل الله تقديم فداء يعادل خطيئة لا حد لها، فمات ابن الله على الصليب ليفدي البشرية، ومن يؤمن به ويعيش بأسرار الكنيسة غُفر له."
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ أَغَيْرَ ٱللَّهِ أَبْغِى رَبًّۭا وَهُوَ رَبُّ كُلِّ شَىْءٍۢ ۚ وَلَا تَكْسِبُ كُلُّ نَفْسٍ إِلَّا عَلَيْهَا ۚ وَلَا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ ۚ ثُمَّ إِلَىٰ رَبِّكُم مَّرْجِعُكُمْ فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "الأنعام: 164"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ هَكَذَا أَحَبَّ ٱللهُ ٱلْعَالَمَ حَتَّى بَذَلَ ٱبْنَهُ ٱلْوَحِيدَ، لِكَيْ لَا يَهْلِكَ كُلُّ مَنْ يُؤْمِنُ بِهِ، بَلْ تَكُونُ لَهُ ٱلْحَيَاةُ ٱلْأَبَدِيَّةُ.» (يوحنا 3:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: هل في الكتاب والقرآن ما ينفي الفداء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نعم، الكتاب يقول: النفس التي تخطئ هي تموت، والقرآن يقرر: ألا تزر وازرة وزر أخرى، وأن ليس للإنسان إلا ما سعى، فالعدل الإلهي لا يقبل أن يتحمل بريء ذنب خطئين، والتوبة الصادقة تكفي غفرانًا."
+        },
+        {
+          "t": "q",
+          "x": "أَلَّا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ",
+          "ref": "النجم: 38"
+        },
+        {
+          "t": "q",
+          "x": "وَأَن لَّيْسَ لِلْإِنسَٰنِ إِلَّا مَا سَعَىٰ",
+          "ref": "النجم: 39"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ أَغَيْرَ ٱللَّهِ أَبْغِى رَبًّۭا وَهُوَ رَبُّ كُلِّ شَىْءٍۢ ۚ وَلَا تَكْسِبُ كُلُّ نَفْسٍ إِلَّا عَلَيْهَا ۚ وَلَا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ ۚ ثُمَّ إِلَىٰ رَبِّكُم مَّرْجِعُكُمْ فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "الأنعام: 164"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلنَّفْسُ ٱلَّتِي تُخْطِئُ هِيَ تَمُوتُ. اَلِٱبْنُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلْأَبِ، وَٱلْأَبُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلِٱبْنِ. بِرُّ ٱلْبَارِّ عَلَيْهِ يَكُونُ، وَشَرُّ ٱلشِّرِّيرِ عَلَيْهِ يَكُونُ.» (حزقيال 18:20)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««لَا يُقْتَلُ ٱلْآبَاءُ عَنِ ٱلْأَوْلَادِ، وَلَا يُقْتَلُ ٱلْأَوْلَادُ عَنِ ٱلْآبَاءِ. كُلُّ إِنْسَانٍ بِخَطِيَّتِهِ يُقْتَلُ.» (تثنية 24:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ما معنى تقديس الصليب عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يعلق الكاثوليك الصليب ويرسمونه على جباههم ويقدسونه، والمسلم لا يسيء إليه ولا إلى غيره لكنه لا يعتقد فيه سرًا، بل يعتقد أن الله رفع المسيح إليه، وأن المحبة الحقيقية للأنبياء تكون باتباع ما جاؤوا به من التوحيد."
+        },
+        {
+          "t": "q",
+          "x": "بَل رَّفَعَهُ ٱللَّهُ إِلَيْهِ ۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًۭا",
+          "ref": "النساء: 158"
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ أَرْسَلْنَٰكَ إِلَّا رَحْمَةًۭ لِّلْعَٰلَمِينَ",
+          "ref": "الأنبياء: 107"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ فِي كُلِّ أُمَّةٍ، ٱلَّذِي يَتَّقِيهِ وَيَصْنَعُ ٱلْبِرَّ مَقْبُولٌ عِنْدَهُ.» (أعمال الرسل 10:35)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué creen los católicos sobre la crucifixión de Cristo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Creen que Cristo fue prendido y condenado a morir crucificado por los romanos, que cargó con los pecados de los hombres y murió en rescate por ellos, que fue sepultado y resucitó al tercer día, y que la cruz se convirtió en señal de salvación."
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "q",
+          "x": "sino al contrario, Dios lo exaltó hacia Sí --y Dios es en verdad poderoso, sabio.",
+          "ref": "Corán 4:158"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque primeramente os he enseñado lo que asimismo recibí: Que Cristo fué muerto por nuestros pecados, conforme á las Escrituras;» (1 Corintios 15:3)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cuál es la posición del Corán sobre la crucifixión?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán niega la muerte y crucifixión de Cristo, afirma que quienes discrepan de ello no tienen conocimiento sino conjeturas, que Dios lo elevó hacia Sí y que se les hizo parecer así; es una noticia del invisible que concuerda con el honor de Dios a Sus profetas."
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "q",
+          "x": "sino al contrario, Dios lo exaltó hacia Sí --y Dios es en verdad poderoso, sabio.",
+          "ref": "Corán 4:158"
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que Dios dijo: \"¡Oh Jesús! Ciertamente, te haré fallecer y te exaltaré hacia Mí, y te libraré de [la presencia de] los que se empeñan en negar la verdad; y situaré a los que te siguen [muy] por encima de los que se empeñan en negar la verdad, hasta el Día de la Resurrección. Entonces, volveréis todos a Mí y Yo juzgaré entre vosotros sobre aquello en lo que discrepabais.",
+          "ref": "Corán 3:55"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sabe el Señor librar de tentación á los píos, y reservar á los injustos para ser atormentados en el día del juicio;» (2 Pedro 2:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Por qué niega el Corán la crucifixión si los evangelios la mencionan?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán confirma lo anterior de la gente del Libro y lo juzga: tomamos lo que coincide con la revelación y explicamos lo que difiere; la crucifixión en los evangelios tiene relatos con detalles divergentes, y el Corán declara que se les hizo parecer así y que no lo mataron con certeza."
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Santifícalos en tu verdad: tu palabra es verdad.» (Juan 17:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Qué dicen los católicos de la redención?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Dicen que el pecado de Adán corrompió la naturaleza humana, y la justicia de Dios exigió un rescate que igualara una culpa ilimitada: el Hijo de Dios murió en la cruz para redimir a la humanidad, y quien cree en Él y vive con los sacramentos de la Iglesia es perdonado."
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "q",
+          "x": "Di: “¿Voy, acaso, a buscar un sustentador distinto de Dios, cuando Él es el Sustentador de todos las cosas?”Y todo [el mal] que un ser humano haga recaerá sólo en él; y nadie habrá de soportar la carga de otro. Y, en su momento, habréis de retornar todos a vuestro Sustentador: y entonces Él os hará entender [realmente] todo aquello en lo que solíais diferir.",
+          "ref": "Corán 6:164"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque de tal manera amó Dios al mundo, que ha dado á su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.» (Juan 3:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Hay en la Biblia y el Corán algo que niegue la redención?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Sí: la Biblia dice que el alma que peca morirá, y el Corán afirma que nadie carga con la carga de otro y que el ser humano no tiene sino lo que se ha esforzado; la justicia divina no acepta que un inocente cargue la culpa de los pecadores, y el arrepentimiento sincero basta para el perdón."
+        },
+        {
+          "t": "q",
+          "x": "que nadie habrá de cargar con la carga de otro;",
+          "ref": "Corán 53:38"
+        },
+        {
+          "t": "q",
+          "x": "que no contará para el hombre sino aquello por lo que se esfuerza;",
+          "ref": "Corán 53:39"
+        },
+        {
+          "t": "q",
+          "x": "Di: “¿Voy, acaso, a buscar un sustentador distinto de Dios, cuando Él es el Sustentador de todos las cosas?”Y todo [el mal] que un ser humano haga recaerá sólo en él; y nadie habrá de soportar la carga de otro. Y, en su momento, habréis de retornar todos a vuestro Sustentador: y entonces Él os hará entender [realmente] todo aquello en lo que solíais diferir.",
+          "ref": "Corán 6:164"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El alma que pecare, esa morirá: el hijo no llevará por el pecado del padre, ni el padre llevará por el pecado del hijo: la justicia del justo será sobre él, y la impiedad del impío será sobre él.» (Ezequiel 18:20)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Los padres no morirán por los hijos, ni los hijos por los padres; cada uno morirá por su pecado.» (Deuteronomio 24:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Qué significa la veneración de la cruz para los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Los católicos cuelgan la cruz, la trazan en su frente y la veneran; el musulmán no la ofende ni ofende a nadie, pero no cree en ella un misterio: cree que Dios elevó a Cristo hacia Sí y que el amor verdadero a los profetas es seguir el monoteísmo que trajeron."
+        },
+        {
+          "t": "q",
+          "x": "sino al contrario, Dios lo exaltó hacia Sí --y Dios es en verdad poderoso, sabio.",
+          "ref": "Corán 4:158"
+        },
+        {
+          "t": "q",
+          "x": "Y [así, Oh Profeta,] te hemos enviado sólo como [prueba de Nuestra] misericordia para todos los mundos.",
+          "ref": "Corán 21:107"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sino que de cualquiera nación que le teme y obra justicia, se agrada.» (Hechos 10:35)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الصليب محور العقيدة الكاثوليكية، يبنون عليه الخلاص والفداء. والقرآن ينفي قتل المسيح وصلبه ويقرر رفعه إلى الله، ويؤكد أن كل نفس تحمل وزرها ولا تزر وازرة وزر أخرى."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La cruz es el eje de la fe católica, sobre ella construyen la salvación y la redención. El Corán niega la muerte y crucifixión de Cristo, afirma su elevación a Dios y confirma que cada alma carga con su culpa y nadie con la de otro."
+        }
+      ]
+    }
+  }
+}

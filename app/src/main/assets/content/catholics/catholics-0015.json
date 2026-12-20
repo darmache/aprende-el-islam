@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0015",
+  "windowId": "catholics",
+  "number": 15,
+  "status": "published",
+  "titles": {
+    "ar": "القربان الأعظم عند الكاثوليك",
+    "es": "La Eucaristía católica"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "القربان المقدس هو سر المناولة الذي يعتقد الكاثوليك فيه أن الخبز والخمر يتحولان حقيقة إلى جسد المسيح ودمه، فيأكلهما المؤمن في المناولة اتحادًا بالمسيح. وقد أقر مجمع ترنت هذا التحول سنة 1551م. ويعرض الدرس أصل العقيدة وأدلتها ويبين موقف القرآن والإنجيل منها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La Eucaristía es el sacramento de la comunión en el que los católicos creen que el pan y el vino se convierten realmente en el cuerpo y la sangre de Cristo, que el fiel come en la comunión para unirse a Él. El concilio de Trento afirmó esta conversión el año 1551. La lección expone el origen de la doctrina, sus pruebas y la postura del Corán y del Evangelio."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما هو القربان المقدس عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هو سر المناولة الذي يعتقدون فيه أن الخبز والخمر يتحولان حقيقة إلى جسد المسيح ودمه، فيأكلهما المؤمن في المناولة اتحادًا بالمسيح، ويُحفظ القربان في بيت القربان للعبادة."
+        },
+        {
+          "t": "q",
+          "x": "مَّا ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ إِلَّا رَسُولٌۭ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٌۭ ۖ كَانَا يَأْكُلَانِ ٱلطَّعَامَ ۗ ٱنظُرْ كَيْفَ نُبَيِّنُ لَهُمُ ٱلْءَايَٰتِ ثُمَّ ٱنظُرْ أَنَّىٰ يُؤْفَكُونَ",
+          "ref": "المائـدة: 75"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَفِيمَا هُمْ يَأْكُلُونَ أَخَذَ يَسُوعُ ٱلْخُبْزَ، وَبَارَكَ وَكَسَّرَ وَأَعْطَى ٱلتَّلَامِيذَ وَقَالَ: «خُذُوا كُلُوا. هَذَا هُوَ جَسَدِي».» (متى 26:26)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُمْ يَسُوعُ: «ٱلْحَقَّ ٱلْحَقَّ أَقُولُ لَكُمْ: إِنْ لَمْ تَأْكُلُوا جَسَدَ ٱبْنِ ٱلْإِنْسَانِ وَتَشْرَبُوا دَمَهُ، فَلَيْسَ لَكُمْ حَيَاةٌ فِيكُمْ.» (يوحنا 6:53)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما دليل الكاثوليك على تحول الخبز والخمر؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يستدلون بعبارات المسيح: هذا هو جسدي وهذا هو دمي، وبقول يوحنا: من يأكل جسدي ويشرب دمي فله حياة أبدية، ويردون أن المسيح يستعمل المجاز كقوله: أنا باب وأنارخبز الحياة، وأكل الجسد يعني الإيمان به."
+        },
+        {
+          "t": "q",
+          "x": "وَمِنَ ٱلْأَنْعَٰمِ حَمُولَةًۭ وَفَرْشًۭا ۚ كُلُوا۟ مِمَّا رَزَقَكُمُ ٱللَّهُ وَلَا تَتَّبِعُوا۟ خُطُوَٰتِ ٱلشَّيْطَٰنِ ۚ إِنَّهُۥ لَكُمْ عَدُوٌّۭ مُّبِينٌۭ",
+          "ref": "الأنعام: 142"
+        },
+        {
+          "t": "q",
+          "x": "حُرِّمَتْ عَلَيْكُمُ ٱلْمَيْتَةُ وَٱلدَّمُ وَلَحْمُ ٱلْخِنزِيرِ وَمَآ أُهِلَّ لِغَيْرِ ٱللَّهِ بِهِۦ وَٱلْمُنْخَنِقَةُ وَٱلْمَوْقُوذَةُ وَٱلْمُتَرَدِّيَةُ وَٱلنَّطِيحَةُ وَمَآ أَكَلَ ٱلسَّبُعُ إِلَّا مَا ذَكَّيْتُمْ وَمَا ذُبِحَ عَلَى ٱلنُّصُبِ وَأَن تَسْتَقْسِمُوا۟ بِٱلْأَزْلَٰمِ ۚ ذَٰلِكُمْ فِسْقٌ ۗ ٱلْيَوْمَ يَئِسَ ٱلَّذِينَ كَفَرُوا۟ مِن دِينِكُمْ فَلَا تَخْشَوْهُمْ وَٱخْشَوْنِ ۚ ٱلْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِى وَرَضِيتُ لَكُمُ ٱلْإِسْلَٰمَ دِينًۭا ۚ فَمَنِ ٱضْطُرَّ فِى مَخْمَصَةٍ غَيْرَ مُتَجَانِفٍۢ لِّإِثْمٍۢ ۙ فَإِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌۭ",
+          "ref": "المائـدة: 3"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَفِيمَا هُمْ يَأْكُلُونَ أَخَذَ يَسُوعُ ٱلْخُبْزَ، وَبَارَكَ وَكَسَّرَ وَأَعْطَى ٱلتَّلَامِيذَ وَقَالَ: «خُذُوا كُلُوا. هَذَا هُوَ جَسَدِي».» (متى 26:26)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مَنْ يَأْكُلُ جَسَدِي وَيَشْرَبُ دَمِي فَلَهُ حَيَاةٌ أَبَدِيَّةٌ، وَأَنَا أُقِيمُهُ فِي ٱلْيَوْمِ ٱلْأَخِيرِ،» (يوحنا 6:54)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما موقف الإسلام من تحويل الخبز إلى جسد إلهي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يرفضه الإسلام جملة، فالله منزه عن أن يصير جسده مأكولًا في الخبز، والطعام مدعاة لحاجة الآكل، ويقول القرآن: ما المسيح ابن مريم إلا رسول قد خلت من قبله الرسل وأمه صديقة كانا يأكلان الطعام."
+        },
+        {
+          "t": "q",
+          "x": "مَّا ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ إِلَّا رَسُولٌۭ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٌۭ ۖ كَانَا يَأْكُلَانِ ٱلطَّعَامَ ۗ ٱنظُرْ كَيْفَ نُبَيِّنُ لَهُمُ ٱلْءَايَٰتِ ثُمَّ ٱنظُرْ أَنَّىٰ يُؤْفَكُونَ",
+          "ref": "المائـدة: 75"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلرُّوحُ هُوَ ٱلَّذِي يُحْيِي. أَمَّا ٱلْجَسَدُ فَلَا يُفِيدُ شَيْئًا. اَلْكَلَامُ ٱلَّذِي أُكَلِّمُكُمْ بِهِ هُوَ رُوحٌ وَحَيَاةٌ،» (يوحنا 6:63)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: متى تقررت عقيدة التحول الجوهري؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: تقررت في مجمع ترنت سنة 1551م ردًا على البروتستانت، فأعلن أن الخبز والخمر يفقدان جوهرهما ويصيران جسد المسيح ودمه، وقد سبق أن استقر الإيمان بالمناولة في القرون الوسطى بعد جدل طويل."
+        },
+        {
+          "t": "q",
+          "x": "حُرِّمَتْ عَلَيْكُمُ ٱلْمَيْتَةُ وَٱلدَّمُ وَلَحْمُ ٱلْخِنزِيرِ وَمَآ أُهِلَّ لِغَيْرِ ٱللَّهِ بِهِۦ وَٱلْمُنْخَنِقَةُ وَٱلْمَوْقُوذَةُ وَٱلْمُتَرَدِّيَةُ وَٱلنَّطِيحَةُ وَمَآ أَكَلَ ٱلسَّبُعُ إِلَّا مَا ذَكَّيْتُمْ وَمَا ذُبِحَ عَلَى ٱلنُّصُبِ وَأَن تَسْتَقْسِمُوا۟ بِٱلْأَزْلَٰمِ ۚ ذَٰلِكُمْ فِسْقٌ ۗ ٱلْيَوْمَ يَئِسَ ٱلَّذِينَ كَفَرُوا۟ مِن دِينِكُمْ فَلَا تَخْشَوْهُمْ وَٱخْشَوْنِ ۚ ٱلْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِى وَرَضِيتُ لَكُمُ ٱلْإِسْلَٰمَ دِينًۭا ۚ فَمَنِ ٱضْطُرَّ فِى مَخْمَصَةٍ غَيْرَ مُتَجَانِفٍۢ لِّإِثْمٍۢ ۙ فَإِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌۭ",
+          "ref": "المائـدة: 3"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ هَذَا هُوَ دَمِي ٱلَّذِي لِلْعَهْدِ ٱلْجَدِيدِ ٱلَّذِي يُسْفَكُ مِنْ أَجْلِ كَثِيرِينَ لِمَغْفِرَةِ ٱلْخَطَايَا.» (متى 26:28)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: لماذا يرفض المسلم أكل الخبز على أنه جسد المسيح؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لأن المسيح عبد الله ورسوله، وأكل الطعام دليل على بشريته، والطعام رزق خلقه الله للعباد، وليس في العقل ولا في الشرائع أن يؤكل الإله، والله أعظم من أن يحل في الخبز والخمر."
+        },
+        {
+          "t": "q",
+          "x": "مَّا ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ إِلَّا رَسُولٌۭ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٌۭ ۖ كَانَا يَأْكُلَانِ ٱلطَّعَامَ ۗ ٱنظُرْ كَيْفَ نُبَيِّنُ لَهُمُ ٱلْءَايَٰتِ ثُمَّ ٱنظُرْ أَنَّىٰ يُؤْفَكُونَ",
+          "ref": "المائـدة: 75"
+        },
+        {
+          "t": "q",
+          "x": "وَمِنَ ٱلْأَنْعَٰمِ حَمُولَةًۭ وَفَرْشًۭا ۚ كُلُوا۟ مِمَّا رَزَقَكُمُ ٱللَّهُ وَلَا تَتَّبِعُوا۟ خُطُوَٰتِ ٱلشَّيْطَٰنِ ۚ إِنَّهُۥ لَكُمْ عَدُوٌّۭ مُّبِينٌۭ",
+          "ref": "الأنعام: 142"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلرُّوحُ هُوَ ٱلَّذِي يُحْيِي. أَمَّا ٱلْجَسَدُ فَلَا يُفِيدُ شَيْئًا. اَلْكَلَامُ ٱلَّذِي أُكَلِّمُكُمْ بِهِ هُوَ رُوحٌ وَحَيَاةٌ،» (يوحنا 6:63)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف ندعو الكاثوليك إلى ترك عقيدة القربان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: بالرفق وبيان أن المسيح نفسه جاء بالتوحيد ودعا إلى عبادة الله وحده، وأنه بشر يأكل الطعام، وأن الله طلب الشكر على الرزق لا تحويله إلى جسد، وأن الحكمة والموعظة الحسنة هما السبيل."
+        },
+        {
+          "t": "q",
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
+        },
+        {
+          "t": "q",
+          "x": "مَّا ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ إِلَّا رَسُولٌۭ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٌۭ ۖ كَانَا يَأْكُلَانِ ٱلطَّعَامَ ۗ ٱنظُرْ كَيْفَ نُبَيِّنُ لَهُمُ ٱلْءَايَٰتِ ثُمَّ ٱنظُرْ أَنَّىٰ يُؤْفَكُونَ",
+          "ref": "المائـدة: 75"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلرُّوحُ هُوَ ٱلَّذِي يُحْيِي. أَمَّا ٱلْجَسَدُ فَلَا يُفِيدُ شَيْئًا. اَلْكَلَامُ ٱلَّذِي أُكَلِّمُكُمْ بِهِ هُوَ رُوحٌ وَحَيَاةٌ،» (يوحنا 6:63)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué es la Eucaristía para los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es el sacramento de la comunión en el que creen que el pan y el vino se convierten realmente en el cuerpo y la sangre de Cristo; el fiel los come en la comunión para unirse a Él, y la Eucaristía se guarda en el sagrario para la adoración."
+        },
+        {
+          "t": "q",
+          "x": "El Ungido, hijo de María, fue sólo un enviado; todos los [otros] enviados anteriores a él habían fallecido; su madre nunca se desvió de la verdad; y ambos tomaban alimentos [como los demás mortales]. ¡Ved cuan claros les hacemos estos mensajes: y ved luego la deformación de sus mentes!",
+          "ref": "Corán 5:75"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y comiendo ellos, tomó Jesús el pan, y bendijo, y lo partió, y dió á sus discípulos, y dijo: Tomad, comed: esto es mi cuerpo.» (Mateo 26:26)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús les dijo: De cierto, de cierto os digo: Si no comiereis la carne del Hijo del hombre, y bebiereis su sangre, no tendréis vida en vosotros.» (Juan 6:53)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿En qué se apoyan los católicos para la conversión del pan y del vino?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Se apoyan en las palabras de Cristo: esto es mi cuerpo y ésta es mi sangre, y en Juan: quien come mi carne y bebe mi sangre tiene vida eterna; y responden que Cristo usa el lenguaje figurado, como cuando dice: yo soy la puerta y el pan de vida, y comer su carne significa creer en Él."
+        },
+        {
+          "t": "q",
+          "x": "Y del ganado criado para trabajar y por su carne, comed de lo que Dios os ha proveído como sustento, y no sigáis los pasos de Satán: ¡ciertamente, él es enemigo declarado vuestro!",
+          "ref": "Corán 6:142"
+        },
+        {
+          "t": "q",
+          "x": "OS ESTÁ prohibido todo animal hallado muerto, la sangre, la carne de cerdo y aquello sobre lo que se ha invocado un nombre distinto del de Dios, y el animal muerto por asfixia, o apaleado, o de una caída, o de una cornada o devorado por una fiera, salvo si estando aún vivo lo sacrificáis [vosotros]; y [os está prohibido] todo aquello que haya sido sacrificado en altares idólatras.Y [os está prohibido] que intentéis saber por medio de la adivinación lo que el futuro os depara: esto es una abominación.Hoy quienes se empeñan en negar la verdad han perdido toda esperanza de [que abandonéis] vuestra religión: ¡no les temáis, pues, a ellos, sino temedme a Mí!Hoy he perfeccionado para vosotros vuestra ley religiosa y os he otorgado la medida completa de Mis bendiciones, y he dispuesto que el autosometimiento a Mí sea vuestra religión.Pero quien se vea empujado [a usar lo prohibido] por necesidad extrema y no con ánimo de transgredir --ciertamente, Dios es indulgente, dispensador de gracia.",
+          "ref": "Corán 5:3"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y comiendo ellos, tomó Jesús el pan, y bendijo, y lo partió, y dió á sus discípulos, y dijo: Tomad, comed: esto es mi cuerpo.» (Mateo 26:26)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El que come mi carne y bebe mi sangre, tiene vida eterna: y yo le resucitaré en el día postrero.» (Juan 6:54)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cuál es la postura del Islam ante la conversión del pan en cuerpo divino?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Islam lo rechaza por completo: Dios está muy por encima de que su cuerpo sea comido en el pan, y el comer supone necesidad; el Corán dice: el Ungido, hijo de María, no es sino un enviado anterior al cual pasaron otros enviados; su madre fue veraz y ambos comían alimento."
+        },
+        {
+          "t": "q",
+          "x": "El Ungido, hijo de María, fue sólo un enviado; todos los [otros] enviados anteriores a él habían fallecido; su madre nunca se desvió de la verdad; y ambos tomaban alimentos [como los demás mortales]. ¡Ved cuan claros les hacemos estos mensajes: y ved luego la deformación de sus mentes!",
+          "ref": "Corán 5:75"
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El espíritu es el que da vida; la carne nada aprovecha: las palabras que yo os he hablado, son espíritu, y son vida.» (Juan 6:63)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cuándo se fijó la doctrina de la transubstanciación?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Se fijó en el concilio de Trento el año 1551 en respuesta a los protestantes: declaró que el pan y el vino pierden su sustancia y se hacen cuerpo y sangre de Cristo; antes la fe en la comunión se había establecido en la Edad Media tras larga disputa."
+        },
+        {
+          "t": "q",
+          "x": "OS ESTÁ prohibido todo animal hallado muerto, la sangre, la carne de cerdo y aquello sobre lo que se ha invocado un nombre distinto del de Dios, y el animal muerto por asfixia, o apaleado, o de una caída, o de una cornada o devorado por una fiera, salvo si estando aún vivo lo sacrificáis [vosotros]; y [os está prohibido] todo aquello que haya sido sacrificado en altares idólatras.Y [os está prohibido] que intentéis saber por medio de la adivinación lo que el futuro os depara: esto es una abominación.Hoy quienes se empeñan en negar la verdad han perdido toda esperanza de [que abandonéis] vuestra religión: ¡no les temáis, pues, a ellos, sino temedme a Mí!Hoy he perfeccionado para vosotros vuestra ley religiosa y os he otorgado la medida completa de Mis bendiciones, y he dispuesto que el autosometimiento a Mí sea vuestra religión.Pero quien se vea empujado [a usar lo prohibido] por necesidad extrema y no con ánimo de transgredir --ciertamente, Dios es indulgente, dispensador de gracia.",
+          "ref": "Corán 5:3"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque esto es mi sangre del nuevo pacto, la cual es derramada por muchos para remisión de los pecados.» (Mateo 26:28)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Por qué rechaza el musulmán comer el pan como cuerpo de Cristo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Porque Cristo es siervo de Dios y Su enviado, comer prueba su humanidad, el alimento es sustento creado por Dios para los siervos, y ni la razón ni las leyes admiten que se coma a Dios, que está muy por encima de encarnarse en pan y vino."
+        },
+        {
+          "t": "q",
+          "x": "El Ungido, hijo de María, fue sólo un enviado; todos los [otros] enviados anteriores a él habían fallecido; su madre nunca se desvió de la verdad; y ambos tomaban alimentos [como los demás mortales]. ¡Ved cuan claros les hacemos estos mensajes: y ved luego la deformación de sus mentes!",
+          "ref": "Corán 5:75"
+        },
+        {
+          "t": "q",
+          "x": "Y del ganado criado para trabajar y por su carne, comed de lo que Dios os ha proveído como sustento, y no sigáis los pasos de Satán: ¡ciertamente, él es enemigo declarado vuestro!",
+          "ref": "Corán 6:142"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El espíritu es el que da vida; la carne nada aprovecha: las palabras que yo os he hablado, son espíritu, y son vida.» (Juan 6:63)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo invitamos a los católicos a dejar la doctrina eucarística?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Con suavidad y mostrando que Cristo vino con el monoteísmo y llamó a adorar solo a Dios, que era humano y comía, que Dios pide gratitud por el sustento y no convertirlo en cuerpo, y que la sabiduría y la buena exhortación son el camino."
+        },
+        {
+          "t": "q",
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
+        },
+        {
+          "t": "q",
+          "x": "El Ungido, hijo de María, fue sólo un enviado; todos los [otros] enviados anteriores a él habían fallecido; su madre nunca se desvió de la verdad; y ambos tomaban alimentos [como los demás mortales]. ¡Ved cuan claros les hacemos estos mensajes: y ved luego la deformación de sus mentes!",
+          "ref": "Corán 5:75"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El espíritu es el que da vida; la carne nada aprovecha: las palabras que yo os he hablado, son espíritu, y son vida.» (Juan 6:63)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يعتقد الكاثوليك أن الخبز والخمر يتحولان إلى جسد المسيح ودمه في المناولة، وأقر مجمع ترنت ذلك. والقرآن يبين أن المسيح رسول كان يأكل الطعام، وأن الله منزه عن أن يُجعل جسده مأكولًا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los católicos creen que pan y vino se convierten en el cuerpo y la sangre de Cristo en la comunión, y Trento lo afirmó. El Corán muestra que Cristo era un enviado que comía alimento y que Dios está muy por encima de que su cuerpo sea comido."
+        }
+      ]
+    }
+  }
+}

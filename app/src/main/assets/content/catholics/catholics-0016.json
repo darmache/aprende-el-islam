@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0016",
+  "windowId": "catholics",
+  "number": 16,
+  "status": "published",
+  "titles": {
+    "ar": "التوبة والاعتراف للكاهن",
+    "es": "La penitencia y la confesión al sacerdote"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "سر التوبة عند الكاثوليك هو إقرار المؤمن بخطاياه أمام الكاهن سرًا، فيشترطون الندم والاعتراف والعزم على ترك الذنب، ثم يمنح الكاهن الحِل باسم المسيح. وقد فرض مجمع لاتران الرابع سنة 1215م الاعتراف السنوي. ويعرض الدرس ذلك ويقابله بموقف القرآن والكتاب المقدس من التوبة والمغفرة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El sacramento de la penitencia católica es la confesión del fiel de sus pecados ante el sacerdote en secreto: exigen arrepentimiento, confesión y propósito de dejar el pecado, y luego el sacerdote da la absolución en nombre de Cristo. El cuarto concilio de Letrán el año 1215 impuso la confesión anual. La lección lo expone y lo compara con la postura del Corán y de la Biblia sobre el arrepentimiento y el perdón."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما سر التوبة عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هو أن يقر المؤمن بخطاياه أمام الكاهن سرًا، فيشترطون الندم والاعتراف والعزم على عدم العودة، ثم يقوم الكاهن بحل المغفرة له باسم المسيح، فيؤدي إقامة صلاة الكفارة عن خطاياه."
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱللَّهَ لَا يَغْفِرُ أَن يُشْرَكَ بِهِۦ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَن يَشَآءُ ۚ وَمَن يُشْرِكْ بِٱللَّهِ فَقَدِ ٱفْتَرَىٰٓ إِثْمًا عَظِيمًا",
+          "ref": "النساء: 48"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اِعْتَرِفُوا بَعْضُكُمْ لِبَعْضٍ بِٱلزَلَّاتِ، وَصَلُّوا بَعْضُكُمْ لِأَجْلِ بَعْضٍ، لِكَيْ تُشْفَوْا. طَلِبَةُ ٱلْبَارِّ تَقْتَدِرُ كَثِيرًا فِي فِعْلِهَا.» (يعقوب 5:16)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما دليل الكاثوليك على الاعتراف للكاهن؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يستدلون بقول المسيح لبطرس: سأعطيك مفاتيح ملكوت السماوات، فما ربطته على الأرض يكون مربوطًا في السماء وما حللته يكون محلولًا في السماء، وبقول يعقوب: اعترفوا بعضكم لبعض بزللاتكم، فيرون أن الكهنة خلفاء الرسل."
+        },
+        {
+          "t": "q",
+          "x": "أَمْ لَهُمْ شُرَكَٰٓؤُا۟ شَرَعُوا۟ لَهُم مِّنَ ٱلدِّينِ مَا لَمْ يَأْذَنۢ بِهِ ٱللَّهُ ۚ وَلَوْلَا كَلِمَةُ ٱلْفَصْلِ لَقُضِىَ بَيْنَهُمْ ۗ وَإِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌۭ",
+          "ref": "الشورى: 21"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّآ أَنزَلْنَا ٱلتَّوْرَىٰةَ فِيهَا هُدًۭى وَنُورٌۭ ۚ يَحْكُمُ بِهَا ٱلنَّبِيُّونَ ٱلَّذِينَ أَسْلَمُوا۟ لِلَّذِينَ هَادُوا۟ وَٱلرَّبَّٰنِيُّونَ وَٱلْأَحْبَارُ بِمَا ٱسْتُحْفِظُوا۟ مِن كِتَٰبِ ٱللَّهِ وَكَانُوا۟ عَلَيْهِ شُهَدَآءَ ۚ فَلَا تَخْشَوُا۟ ٱلنَّاسَ وَٱخْشَوْنِ وَلَا تَشْتَرُوا۟ بِـَٔايَٰتِى ثَمَنًۭا قَلِيلًۭا ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَٰٓئِكَ هُمُ ٱلْكَٰفِرُونَ",
+          "ref": "المائـدة: 44"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأُعْطِيكَ مَفَاتِيحَ مَلَكُوتِ ٱلسَّمَاوَاتِ، فَكُلُّ مَا تَرْبِطُهُ عَلَى ٱلْأَرْضِ يَكُونُ مَرْبُوطًا فِي ٱلسَّمَاوَاتِ. وَكُلُّ مَا تَحُلُّهُ عَلَى ٱلْأَرْضِ يَكُونُ مَحْلُولًا فِي ٱلسَّمَاوَاتِ».» (متى 16:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اِعْتَرِفُوا بَعْضُكُمْ لِبَعْضٍ بِٱلزَلَّاتِ، وَصَلُّوا بَعْضُكُمْ لِأَجْلِ بَعْضٍ، لِكَيْ تُشْفَوْا. طَلِبَةُ ٱلْبَارِّ تَقْتَدِرُ كَثِيرًا فِي فِعْلِهَا.» (يعقوب 5:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: من يغفر الذنوب في الإسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الله وحده هو الغفور، يغفر الذنوب جميعًا لمن تاب، ولا يحتاج إلى وسيط بشري، والتوبة الصادقة تجب ما قبلها، قال تعالى: قل يا عبادي الذين أسرفوا على أنفسهم لا تقنطوا من رحمة الله إن الله يغفر الذنوب جميعًا."
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَتُوبُوا وَٱرْجِعُوا لِتُمْحَى خَطَايَاكُمْ، لِكَيْ تَأْتِيَ أَوْقَاتُ ٱلْفَرَجِ مِنْ وَجْهِ ٱلرَّبِّ.» (أعمال الرسل 3:19)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: هل الاعتراف للكاهن شرط في المغفرة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: عند الكاثوليك لا بد من الاعتراف للكاهن في الخطايا الموبقة بعد المعمودية، لكن الإسلام يبين أن المغفرة بيد الله، وأن المسلم يرجو رحمة الله ويكثر من الاستغفار، ولا يجعل وسيطًا بينه وبين ربه."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱللَّهَ لَا يَغْفِرُ أَن يُشْرَكَ بِهِۦ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَن يَشَآءُ ۚ وَمَن يُشْرِكْ بِٱللَّهِ فَقَدِ ٱفْتَرَىٰٓ إِثْمًا عَظِيمًا",
+          "ref": "النساء: 48"
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ يُوجَدُ إِلَهٌ وَاحِدٌ وَوَسِيطٌ وَاحِدٌ بَيْنَ ٱللهِ وَٱلنَّاسِ: ٱلْإِنْسَانُ يَسُوعُ ٱلْمَسِيحُ،» (1 تيموثاوس 2:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما أثر الاعتراف على أخلاق الإنسان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يرى علماء النفس أن الاعتراف بالخطأ يريح الضمير، لكن المغفرة الحقيقية هي التي يمنحها الله للتائب الصادق، أما جعل العبد يعتمد على إنسان يقرر غفران الله له فقد يوقعه في الجرأة أو التهاون."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ إِذَا فَعَلُوا۟ فَٰحِشَةً أَوْ ظَلَمُوٓا۟ أَنفُسَهُمْ ذَكَرُوا۟ ٱللَّهَ فَٱسْتَغْفَرُوا۟ لِذُنُوبِهِمْ وَمَن يَغْفِرُ ٱلذُّنُوبَ إِلَّا ٱللَّهُ وَلَمْ يُصِرُّوا۟ عَلَىٰ مَا فَعَلُوا۟ وَهُمْ يَعْلَمُونَ",
+          "ref": "ال عمران: 135"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف نتوب إلى الله توبة نصوحًا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: بالإقلاع عن الذنب والندم عليه والعزم على عدم العودة ورد المظالم إلى أصحابها، والاستغفار والأعمال الصالحة، فتلك التوبة التي يحبها الله، وإذا تاب العبد تاب الله عليه مهما عظم الذنب."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ تُوبُوٓا۟ إِلَى ٱللَّهِ تَوْبَةًۭ نَّصُوحًا عَسَىٰ رَبُّكُمْ أَن يُكَفِّرَ عَنكُمْ سَيِّـَٔاتِكُمْ وَيُدْخِلَكُمْ جَنَّٰتٍۢ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ يَوْمَ لَا يُخْزِى ٱللَّهُ ٱلنَّبِىَّ وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ ۖ نُورُهُمْ يَسْعَىٰ بَيْنَ أَيْدِيهِمْ وَبِأَيْمَٰنِهِمْ يَقُولُونَ رَبَّنَآ أَتْمِمْ لَنَا نُورَنَا وَٱغْفِرْ لَنَآ ۖ إِنَّكَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌۭ",
+          "ref": "التحريم: 8"
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَتُوبُوا وَٱرْجِعُوا لِتُمْحَى خَطَايَاكُمْ، لِكَيْ تَأْتِيَ أَوْقَاتُ ٱلْفَرَجِ مِنْ وَجْهِ ٱلرَّبِّ.» (أعمال الرسل 3:19)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué es el sacramento de la penitencia para los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es que el fiel declare sus pecados al sacerdote en secreto; exigen arrepentimiento, confesión y propósito de no volver, y luego el sacerdote pronuncia la absolución en nombre de Cristo; después cumple una oración de expiación por sus pecados."
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "q",
+          "x": "EN VERDAD, Dios no perdona que se atribuya divinidad a nada excepto a Él, pero perdona lo que es más leve a quien Él quiere: pues quien atribuye divinidad a algo junto con Dios ha urdido en verdad un enorme delito.",
+          "ref": "Corán 4:48"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Confesaos vuestras faltas unos á otros, y rogad los unos por los otros, para que seáis sanos; la oración del justo, obrando eficazmente, puede mucho.» (Santiago 5:16)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿En qué se apoyan los católicos para confesarse con el sacerdote?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Se apoyan en el dicho de Cristo a Pedro: te daré las llaves del reino de los cielos; lo que atares en la tierra será atado en el cielo y lo que desatares será desatado en el cielo; y en Santiago: confesaos unos a otros vuestras faltas, viendo a los sacerdotes sucesores de los apóstoles."
+        },
+        {
+          "t": "q",
+          "x": "¿Es que [esos que desean sólo esta vida] creen en fuerzas que supuestamente tienen parte en la divinidad de Dios, las cuales les imponen como ley moral algo que Dios no ha sancionado?Pero de no ser por el decreto [divino] del juicio final, todo habría sido en verdad decidido entre ellos [en esta vida]: realmente, un castigo doloroso aguarda a los malhechores [en la Otra Vida].",
+          "ref": "Corán 42:21"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, hicimos descender la Tora, en la que había guía y luz. En base a ella los profetas, que se habían sometido a Dios, administraron justicia a los seguidores del judaísmo; como hicieron los [primeros] hombres de Dios y los rabinos, ya que parte de la escritura de Dios había sido confiada a su custodia; y [todos] ellos dieron testimonio de su verdad.Así pues, [Oh hijos de Israel,] no temáis a los hombres, sino temedme a Mí; y no malvendáis Mis mensajes por un provecho insignificante: pues quienes no juzgan de acuerdo con lo que Dios ha hecho descender, esos, precisamente, son los que niegan la verdad.",
+          "ref": "Corán 5:44"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y á ti daré las llaves del reino de los cielos; y todo lo que ligares en la tierra será ligado en los cielos; y todo lo que desatares en la tierra será desatado en los cielos.» (Mateo 16:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Confesaos vuestras faltas unos á otros, y rogad los unos por los otros, para que seáis sanos; la oración del justo, obrando eficazmente, puede mucho.» (Santiago 5:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Quién perdona los pecados en el Islam?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Solo Dios es el Perdonador: perdona todos los pecados a quien se arrepiente y no necesita mediador humano; el arrepentimiento sincero borra lo anterior, como dice: di a Mis siervos que se excedieron contra sí mismos que no desesperen de la misericordia de Dios, pues Dios perdona todos los pecados."
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "q",
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, arrepentíos y convertíos, para que sean borrados vuestros pecados; pues que vendrán los tiempos del refrigerio de la presencia del Señor,» (Hechos 3:19)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Es la confesión al sacerdote condición para el perdón?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Para los católicos la confesión al sacerdote es obligatoria en los pecados graves tras el bautismo; pero el Islam muestra que el perdón está en manos de Dios, que el musulmán espera la misericordia de Dios y pide mucho perdón, y no pone mediador entre él y su Señor."
+        },
+        {
+          "t": "q",
+          "x": "EN VERDAD, Dios no perdona que se atribuya divinidad a nada excepto a Él, pero perdona lo que es más leve a quien Él quiere: pues quien atribuye divinidad a algo junto con Dios ha urdido en verdad un enorme delito.",
+          "ref": "Corán 4:48"
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque hay un Dios, asimismo un mediador entre Dios y los hombres, Jesucristo hombre;» (1 Timoteo 2:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Qué efecto tiene la confesión en la moral del hombre?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Los psicólogos ven que reconocer el error alivia la conciencia, pero el perdón verdadero es el que Dios concede al arrepentido sincero; hacer depender al siervo de un hombre que decide el perdón de Dios podría llevarle a la osadía o la negligencia."
+        },
+        {
+          "t": "q",
+          "x": "y que, cuando han cometido un acto vergonzoso o han sido injustos consigo mismos, recuerdan a Dios y piden perdón por sus faltas --¿pues quien puede perdonar las faltas sino Dios?-- y no reinciden a sabiendas en el [mal] que hicieron.",
+          "ref": "Corán 3:135"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo nos arrepentimos ante Dios con arrepentimiento sincero?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Dejando el pecado, lamentándolo, proponiendo no volver y devolviendo los derechos a sus dueños, con petición de perdón y obras buenas: ese es el arrepentimiento que Dios ama, y si el siervo se arrepiente Dios le perdona por grande que sea el pecado."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Volveos a Dios con arrepentimiento sincero: puede que vuestro Sustentador borre vuestras malas acciones, y os haga entrar en jardines por los que corren arroyos, el Día en el que Dios no avergonzará al Profeta ni a los que comparten su fe: su luz se extenderá delante de ellos, y a su derecha; [y] suplicarán: “¡Oh Sustentador nuestro! ¡Completa nuestra luz, y perdona nuestros pecados: ciertamente, Tú tienes poder para disponer cualquier cosa!”",
+          "ref": "Corán 66:8"
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, arrepentíos y convertíos, para que sean borrados vuestros pecados; pues que vendrán los tiempos del refrigerio de la presencia del Señor,» (Hechos 3:19)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "سر التوبة عند الكاثوليك إقرار للكاهن مع ندم وعزم ثم حِل باسم المسيح. والإسلام يجعل المغفرة بيد الله وحده، والتوبة الصادقة تجب ما قبلها دون وسيط بشري."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La penitencia católica es confesión ante el sacerdote con arrepentimiento y propósito, seguida de absolución en nombre de Cristo. El Islam pone el perdón solo en manos de Dios, y el arrepentimiento sincero borra lo anterior sin mediador humano."
+        }
+      ]
+    }
+  }
+}

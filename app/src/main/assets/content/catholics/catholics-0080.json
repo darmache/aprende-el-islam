@@ -1,0 +1,389 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0080",
+  "windowId": "catholics",
+  "number": 80,
+  "status": "published",
+  "titles": {
+    "ar": "الرد على القول بالخطيئة الأصلية",
+    "es": "Respuesta al pecado original"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يبين الدرس عقيدة الخطيئة الأصلية عند الكاثوليك، وقصة آدم وحواء في القرآن، ورفض المسلم أن يحمل الأبناء خطيئة أبيهم، ومعنى الفطرة ومكانة الأطفال، ثم الرد على التعميد لرفع الخطيئة الأصلية."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección explica la doctrina católica del pecado original, la historia de Adán y Eva en el Corán, por qué el musulmán rechaza que los hijos carguen la culpa del padre, el sentido de la naturaleza pura y el lugar de los niños, y la respuesta al bautismo que borra el pecado original."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما عقيدة الخطيئة الأصلية عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يعتقدون أن آدم عصى الله بأكله من الشجرة، فانتقلت الخطيئة إلى جميع ذريته، فصار الإنسان مولودًا ملوثًا يميل إلى الشر، حتى جاء المسيح فرفعها بموته عن المعمدين، وقد صاغ القديس أوغسطين هذه العقيدة بعد نزاع طويل، والقرآن يقرر أن آدم تاب فتاب الله عليه."
+        },
+        {
+          "t": "q",
+          "x": "فَتَلَقَّىٰٓ ءَادَمُ مِن رَّبِّهِۦ كَلِمَٰتٍۢ فَتَابَ عَلَيْهِ ۚ إِنَّهُۥ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+          "ref": "البقرة: 37"
+        },
+        {
+          "t": "q",
+          "x": "ثُمَّ ٱجْتَبَٰهُ رَبُّهُۥ فَتَابَ عَلَيْهِ وَهَدَىٰ",
+          "ref": "طه: 122"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مِنْ أَجْلِ ذَلِكَ كَأَنَّمَا بِإِنْسَانٍ وَاحِدٍ دَخَلَتِ ٱلْخَطِيَّةُ إِلَى ٱلْعَالَمِ، وَبِٱلْخَطِيَّةِ ٱلْمَوْتُ، وَهَكَذَا ٱجْتَازَ ٱلْمَوْتُ إِلَى جَمِيعِ ٱلنَّاسِ، إِذْ أَخْطَأَ ٱلْجَمِيعُ.» (رومية 5:12)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَأَنَذَا بِٱلْإِثْمِ صُوِّرْتُ، وَبِٱلْخَطِيَّةِ حَبِلَتْ بِي أُمِّي.» (المزامير 51:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما قصة آدم وحواء في القرآن؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: خلقهما الله وأنزلهما الجنة وأباح لهما كل شيء إلا شجرة، فوسوس لهما الشيطان فأكلا منها، فبدت لهما سوآتهما وطفقا يخصفان عليهما من ورق الجنة، ثم تلقى آدم من ربه كلمات فتاب عليه، ونهى الله عن الشيطان وحذر من اتباعه، وأخبر أنه عدو مبين للإنسان."
+        },
+        {
+          "t": "q",
+          "x": "وَقُلْنَا يَٰٓـَٔادَمُ ٱسْكُنْ أَنتَ وَزَوْجُكَ ٱلْجَنَّةَ وَكُلَا مِنْهَا رَغَدًا حَيْثُ شِئْتُمَا وَلَا تَقْرَبَا هَٰذِهِ ٱلشَّجَرَةَ فَتَكُونَا مِنَ ٱلظَّٰلِمِينَ",
+          "ref": "البقرة: 35"
+        },
+        {
+          "t": "q",
+          "x": "فَأَزَلَّهُمَا ٱلشَّيْطَٰنُ عَنْهَا فَأَخْرَجَهُمَا مِمَّا كَانَا فِيهِ ۖ وَقُلْنَا ٱهْبِطُوا۟ بَعْضُكُمْ لِبَعْضٍ عَدُوٌّۭ ۖ وَلَكُمْ فِى ٱلْأَرْضِ مُسْتَقَرٌّۭ وَمَتَٰعٌ إِلَىٰ حِينٍۢ",
+          "ref": "البقرة: 36"
+        },
+        {
+          "t": "q",
+          "x": "فَتَلَقَّىٰٓ ءَادَمُ مِن رَّبِّهِۦ كَلِمَٰتٍۢ فَتَابَ عَلَيْهِ ۚ إِنَّهُۥ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+          "ref": "البقرة: 37"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَرَأَتِ ٱلْمَرْأَةُ أَنَّ ٱلشَّجَرَةَ جَيِّدَةٌ لِلْأَكْلِ، وَأَنَّهَا بَهِجَةٌ لِلْعُيُونِ، وَأَنَّ ٱلشَّجَرَةَ شَهِيَّةٌ لِلنَّظَرِ. فَأَخَذَتْ مِنْ ثَمَرِهَا وَأَكَلَتْ، وَأَعْطَتْ رَجُلَهَا أَيْضًا مَعَهَا فَأَكَلَ.» (تكوين 3:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «مِنْ أَجْلِ ذَلِكَ كَأَنَّمَا بِإِنْسَانٍ وَاحِدٍ دَخَلَتِ ٱلْخَطِيَّةُ إِلَى ٱلْعَالَمِ، وَبِٱلْخَطِيَّةِ ٱلْمَوْتُ، وَهَكَذَا ٱجْتَازَ ٱلْمَوْتُ إِلَى جَمِيعِ ٱلنَّاسِ، إِذْ أَخْطَأَ ٱلْجَمِيعُ.» (رومية 5:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: لماذا يرفض المسلم أن يحمل الأبناء خطيئة أبيهم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لأن الله يأمر بالعدل ولا يظلم مثقال ذرة، والقرآن يقرر ألا تزر وازرة وزر أخرى وأن كل امرئ بما كسب رهين، ويعد الظلم من الشرك، والكتاب نفسه يقول لا يموت الأب عن البنين ولا البنون عن الآباء، بل كل واحد يموت بخطيئته، فحمل الجنين أو الطفل ذنب غيره منافٍ للعدل الإلهي."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ أَغَيْرَ ٱللَّهِ أَبْغِى رَبًّۭا وَهُوَ رَبُّ كُلِّ شَىْءٍۢ ۚ وَلَا تَكْسِبُ كُلُّ نَفْسٍ إِلَّا عَلَيْهَا ۚ وَلَا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ ۚ ثُمَّ إِلَىٰ رَبِّكُم مَّرْجِعُكُمْ فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "الأنعام: 164"
+        },
+        {
+          "t": "q",
+          "x": "مَّنِ ٱهْتَدَىٰ فَإِنَّمَا يَهْتَدِى لِنَفْسِهِۦ ۖ وَمَن ضَلَّ فَإِنَّمَا يَضِلُّ عَلَيْهَا ۚ وَلَا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ ۗ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًۭا",
+          "ref": "الإسراء: 15"
+        },
+        {
+          "t": "q",
+          "x": "أَلَّا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ",
+          "ref": "النجم: 38"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلنَّفْسُ ٱلَّتِي تُخْطِئُ هِيَ تَمُوتُ. اَلِٱبْنُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلْأَبِ، وَٱلْأَبُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلِٱبْنِ. بِرُّ ٱلْبَارِّ عَلَيْهِ يَكُونُ، وَشَرُّ ٱلشِّرِّيرِ عَلَيْهِ يَكُونُ.» (حزقيال 18:20)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««لَا يُقْتَلُ ٱلْآبَاءُ عَنِ ٱلْأَوْلَادِ، وَلَا يُقْتَلُ ٱلْأَوْلَادُ عَنِ ٱلْآبَاءِ. كُلُّ إِنْسَانٍ بِخَطِيَّتِهِ يُقْتَلُ.» (تثنية 24:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما معنى الفطرة التي يولد عليها الإنسان في الإسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الفطرة هي الاستعداد والتوحيد الذي فطر الله الناس عليه، فكل مولود يولد على الفطرة، ثم يأتي الأبوان والمجتمع فيغيران، والقرآن يقرر فطرة الله التي فطر الناس عليها وعهد الله إلى ذرية آدم بالتوحيد، والكتاب يبين أن الله خلق الإنسان على صورته وحمله أمانة، والقرآن يقرر أنه لا تزر وازرة وزر أخرى."
+        },
+        {
+          "t": "q",
+          "x": "فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًۭا ۚ فِطْرَتَ ٱللَّهِ ٱلَّتِى فَطَرَ ٱلنَّاسَ عَلَيْهَا ۚ لَا تَبْدِيلَ لِخَلْقِ ٱللَّهِ ۚ ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+          "ref": "الروم: 30"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ أَخَذَ رَبُّكَ مِنۢ بَنِىٓ ءَادَمَ مِن ظُهُورِهِمْ ذُرِّيَّتَهُمْ وَأَشْهَدَهُمْ عَلَىٰٓ أَنفُسِهِمْ أَلَسْتُ بِرَبِّكُمْ ۖ قَالُوا۟ بَلَىٰ ۛ شَهِدْنَآ ۛ أَن تَقُولُوا۟ يَوْمَ ٱلْقِيَٰمَةِ إِنَّا كُنَّا عَنْ هَٰذَا غَٰفِلِينَ",
+          "ref": "الأعراف: 172"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ أَغَيْرَ ٱللَّهِ أَبْغِى رَبًّۭا وَهُوَ رَبُّ كُلِّ شَىْءٍۢ ۚ وَلَا تَكْسِبُ كُلُّ نَفْسٍ إِلَّا عَلَيْهَا ۚ وَلَا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ ۚ ثُمَّ إِلَىٰ رَبِّكُم مَّرْجِعُكُمْ فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "الأنعام: 164"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَخَلَقَ ٱللهُ ٱلْإِنْسَانَ عَلَى صُورَتِهِ. عَلَى صُورَةِ ٱللهِ خَلَقَهُ. ذَكَرًا وَأُنْثَى خَلَقَهُمْ.» (تكوين 1:27)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَمَّا يَسُوعُ فَقَالَ: «دَعُوا ٱلْأَوْلَادَ يَأْتُونَ إِلَيَّ وَلَا تَمْنَعُوهُمْ لِأَنَّ لِمِثْلِ هَؤُلَاءِ مَلَكُوتَ ٱلسَّمَاوَاتِ».» (متى 19:14)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما مكانة الأطفال في القرآن والكتاب؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الأطفال في القرآن بشرى ومسؤولية، وهم على الفطرة لا يحملون ذنب أحد، والقرآن يذكر طفولة المسيح وأنه كلم الناس في المهد، ويأمر برحمة الأطفال، والسنة تقرر أن كل مولود يولد على الفطرة، والكتاب يقول إن ملكوت الله للصغار، والمسيح احتضن الأطفال ودعا لهم، فالأطفال أبرياء."
+        },
+        {
+          "t": "q",
+          "x": "فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًۭا ۚ فِطْرَتَ ٱللَّهِ ٱلَّتِى فَطَرَ ٱلنَّاسَ عَلَيْهَا ۚ لَا تَبْدِيلَ لِخَلْقِ ٱللَّهِ ۚ ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+          "ref": "الروم: 30"
+        },
+        {
+          "t": "q",
+          "x": "وَيُكَلِّمُ ٱلنَّاسَ فِى ٱلْمَهْدِ وَكَهْلًۭا وَمِنَ ٱلصَّٰلِحِينَ",
+          "ref": "ال عمران: 46"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَمَّا يَسُوعُ فَقَالَ: «دَعُوا ٱلْأَوْلَادَ يَأْتُونَ إِلَيَّ وَلَا تَمْنَعُوهُمْ لِأَنَّ لِمِثْلِ هَؤُلَاءِ مَلَكُوتَ ٱلسَّمَاوَاتِ».» (متى 19:14)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَقَالَ: «اَلْحَقَّ أَقُولُ لَكُمْ: إِنْ لَمْ تَرْجِعُوا وَتَصِيرُوا مِثْلَ ٱلْأَوْلَادِ فَلَنْ تَدْخُلُوا مَلَكُوتَ ٱلسَّمَاوَاتِ.» (متى 18:3)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف يرد المسلم على عقيدة التعميد لرفع الخطيئة الأصلية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يرد بأن الله خلق الناس على الفطرة، وأن آدم تاب فتاب الله عليه فتبعه بنوه في التوبة لا في الخطيئة، وأن الكتاب نفسه يجعل التوبة والاعتراف بالذنب طريق المغفرة قبل الماء، وأن كل مولود بريء حتى يُحاسب، وأن المسيح دعا إلى التوبة، والقرآن يقرر أن الله يقبل توبة عباده."
+        },
+        {
+          "t": "q",
+          "x": "فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًۭا ۚ فِطْرَتَ ٱللَّهِ ٱلَّتِى فَطَرَ ٱلنَّاسَ عَلَيْهَا ۚ لَا تَبْدِيلَ لِخَلْقِ ٱللَّهِ ۚ ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+          "ref": "الروم: 30"
+        },
+        {
+          "t": "q",
+          "x": "وَهُوَ ٱلَّذِى يَقْبَلُ ٱلتَّوْبَةَ عَنْ عِبَادِهِۦ وَيَعْفُوا۟ عَنِ ٱلسَّيِّـَٔاتِ وَيَعْلَمُ مَا تَفْعَلُونَ",
+          "ref": "الشورى: 25"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُمْ بُطْرُسُ: «تُوبُوا وَلْيَعْتَمِدْ كُلُّ وَاحِدٍ مِنْكُمْ عَلَى ٱسْمِ يَسُوعَ ٱلْمَسِيحِ لِغُفْرَانِ ٱلْخَطَايَا، فَتَقْبَلُوا عَطِيَّةَ ٱلرُّوحِ ٱلْقُدُسِ.» (أعمال الرسل 2:38)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué es la doctrina del pecado original para los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Creen que Adán desobedeció al comer del árbol, su culpa pasó a toda su descendencia y el hombre nace manchado e inclinado al mal, hasta que Cristo la levantó con su muerte de los bautizados; san Agustín formuló esta doctrina tras larga disputa, y el Corán afirma que Adán se arrepintió y Dios le perdonó."
+        },
+        {
+          "t": "q",
+          "x": "Luego Adán recibió palabras [de guía] de su Sustentador, que aceptó su arrepentimiento: pues, en verdad, sólo Él es el Aceptador de Arrepentimiento, el Dispensador de Gracia.",
+          "ref": "Corán 2:37"
+        },
+        {
+          "t": "q",
+          "x": "Luego, [no obstante,] su Sustentador lo eligió [para Su gracia], aceptó su arrepentimiento, y le concedió Su guía,",
+          "ref": "Corán 20:122"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «De consiguiente, vino la reconciliación por uno, así como el pecado entró en el mundo por un hombre, y por el pecado la muerte, y la muerte así pasó á todos los hombres, pues que todos pecaron.» (Romanos 5:12)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «He aquí, en maldad he sido formado, y en pecado me concibió mi madre.» (Salmos 51:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cuál es la historia de Adán y Eva en el Corán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Dios los creó, los estableció en el jardín y les permitió todo salvo un árbol; el demonio les susurró y comieron, apareció su desnudez y se cubrieron con hojas del jardín; luego Adán recibió de su Señor palabras y Él le perdonó, prohibió al demonio y advirtió de seguirlo, pues es enemigo declarado de los hombres."
+        },
+        {
+          "t": "q",
+          "x": "Y dijimos: “¡Oh Adán! Habita con tu esposa en este jardín, y comed con libertad de lo que en él hay; pero no os acerquéis a este árbol, porque seriáis transgresores.”",
+          "ref": "Corán 2:35"
+        },
+        {
+          "t": "q",
+          "x": "Pero Satán les hizo caer en eso, y precipitó con ello la pérdida de su estado anterior. Y dijimos: “¡Descended, [y sed en adelante] enemigos unos de otros; y en la tierra tendréis vuestra morada y bienes de que disfrutar por un tiempo!”",
+          "ref": "Corán 2:36"
+        },
+        {
+          "t": "q",
+          "x": "Luego Adán recibió palabras [de guía] de su Sustentador, que aceptó su arrepentimiento: pues, en verdad, sólo Él es el Aceptador de Arrepentimiento, el Dispensador de Gracia.",
+          "ref": "Corán 2:37"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y vió la mujer que el árbol era bueno para comer, y que era agradable á los ojos, y árbol codiciable para alcanzar la sabiduría; y tomó de su fruto, y comió; y dió también á su marido, el cual comió así como ella.» (Génesis 3:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «De consiguiente, vino la reconciliación por uno, así como el pecado entró en el mundo por un hombre, y por el pecado la muerte, y la muerte así pasó á todos los hombres, pues que todos pecaron.» (Romanos 5:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Por qué rechaza el musulmán que los hijos carguen la culpa de su padre?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Porque Dios manda justicia y no oprime ni un átomo; el Corán afirma que nadie carga culpa ajena y que cada uno responde por lo que gana, y cuenta la injusticia entre la asociación; la Biblia dice que el padre no muere por los hijos ni los hijos por los padres, sino que cada uno muere por su culpa; cargar al niño culpa ajena contradice la justicia divina."
+        },
+        {
+          "t": "q",
+          "x": "Di: “¿Voy, acaso, a buscar un sustentador distinto de Dios, cuando Él es el Sustentador de todos las cosas?”Y todo [el mal] que un ser humano haga recaerá sólo en él; y nadie habrá de soportar la carga de otro. Y, en su momento, habréis de retornar todos a vuestro Sustentador: y entonces Él os hará entender [realmente] todo aquello en lo que solíais diferir.",
+          "ref": "Corán 6:164"
+        },
+        {
+          "t": "q",
+          "x": "Quien elija seguir el camino recto, lo sigue sólo en beneficio propio; y quien elija extraviarse, se extravía sólo en detrimento propio; y nadie habrá de soportar la carga de otro.Además, no castigamos [a una comunidad por el mal que hayan hecho] hasta haberles hecho llegar a un enviado.",
+          "ref": "Corán 17:15"
+        },
+        {
+          "t": "q",
+          "x": "que nadie habrá de cargar con la carga de otro;",
+          "ref": "Corán 53:38"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El alma que pecare, esa morirá: el hijo no llevará por el pecado del padre, ni el padre llevará por el pecado del hijo: la justicia del justo será sobre él, y la impiedad del impío será sobre él.» (Ezequiel 18:20)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Los padres no morirán por los hijos, ni los hijos por los padres; cada uno morirá por su pecado.» (Deuteronomio 24:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Qué significa la naturaleza pura con la que nace el ser humano en el Islam?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La fitra es la disposición al monoteísmo con que Dios creó a la gente: todo nacido nace en esa naturaleza, y luego padres y sociedad la cambian; el Corán afirma esa naturaleza y el pacto con la descendencia de Adán sobre la unicidad; la Biblia muestra que Dios creó al hombre a su imagen y le confió un depósito, y el Corán afirma que nadie carga culpa ajena."
+        },
+        {
+          "t": "q",
+          "x": "ASÍ PUES, dirige tu rostro con firmeza hacia la fe [verdadera y perenne], apartándote de todo lo falso, conforme a la disposición natural que Dios ha infundido al hombre: [pues,] no permitir que ningún cambio corrompa lo que Dios ha creado así --tal es [el propósito de] la fe verdadera y perenne; pero la mayoría de la gente no lo sabe.",
+          "ref": "Corán 30:30"
+        },
+        {
+          "t": "q",
+          "x": "Y SIEMPRE que tu Sustentador saca de las entrañas de los hijos de Adán a su descendencia, les hace dar testimonio de sí mismos: “¿No soy acaso vuestro Sustentador?” --a lo cual responden: “¡Así es, en verdad! ¡Damos testimonio de ello!”[Os recordamos esto,] no fuerais a decir en el Día de la Resurrección: “En verdad, nada sabíamos de esto”;",
+          "ref": "Corán 7:172"
+        },
+        {
+          "t": "q",
+          "x": "Di: “¿Voy, acaso, a buscar un sustentador distinto de Dios, cuando Él es el Sustentador de todos las cosas?”Y todo [el mal] que un ser humano haga recaerá sólo en él; y nadie habrá de soportar la carga de otro. Y, en su momento, habréis de retornar todos a vuestro Sustentador: y entonces Él os hará entender [realmente] todo aquello en lo que solíais diferir.",
+          "ref": "Corán 6:164"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.» (Génesis 1:27)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús dijo: Dejad á los niños, y no les impidáis de venir á mí; porque de los tales es el reino de los cielos.» (Mateo 19:14)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cuál es la situación de los niños en el Corán y la Biblia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Los niños en el Corán son heraldo y responsabilidad, están en la naturaleza pura y no cargan culpa ajena; el Corán menciona la infancia de Cristo y que habló en la cuna, manda ternura con ellos, y la Sunna afirma que todo nacido nace puro; la Biblia dice que el reino de Dios es de los pequeños, y Cristo abrazó a los niños y oró por ellos: son inocentes."
+        },
+        {
+          "t": "q",
+          "x": "ASÍ PUES, dirige tu rostro con firmeza hacia la fe [verdadera y perenne], apartándote de todo lo falso, conforme a la disposición natural que Dios ha infundido al hombre: [pues,] no permitir que ningún cambio corrompa lo que Dios ha creado así --tal es [el propósito de] la fe verdadera y perenne; pero la mayoría de la gente no lo sabe.",
+          "ref": "Corán 30:30"
+        },
+        {
+          "t": "q",
+          "x": "Y hablará a la gente desde la cuna y de adulto, y será de los justos.\"",
+          "ref": "Corán 3:46"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús dijo: Dejad á los niños, y no les impidáis de venir á mí; porque de los tales es el reino de los cielos.» (Mateo 19:14)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y dijo: De cierto os digo, que si no os volviereis, y fuereis como niños, no entraréis en el reino de los cielos.» (Mateo 18:3)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo responde el musulmán a la doctrina del bautismo que borra el pecado original?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Responde que Dios creó a la gente en la naturaleza pura, que Adán se arrepintió y Dios le perdonó, y sus hijos le siguen en la penitencia, no en la culpa; la Biblia pone el arrepentimiento y la confesión como camino de perdón antes del agua, cada nacido es inocente hasta responder, Cristo llamó a la penitencia, y el Corán afirma que Dios acepta el retorno de Sus siervos."
+        },
+        {
+          "t": "q",
+          "x": "ASÍ PUES, dirige tu rostro con firmeza hacia la fe [verdadera y perenne], apartándote de todo lo falso, conforme a la disposición natural que Dios ha infundido al hombre: [pues,] no permitir que ningún cambio corrompa lo que Dios ha creado así --tal es [el propósito de] la fe verdadera y perenne; pero la mayoría de la gente no lo sabe.",
+          "ref": "Corán 30:30"
+        },
+        {
+          "t": "q",
+          "x": "y Él es quien acepta el arrepentimiento de Sus siervos, y perdona las malas acciones, y sabe todo lo que hacéis,",
+          "ref": "Corán 42:25"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Pedro les dice: Arrepentíos, y bautícese cada uno de vosotros en el nombre de Jesucristo para perdón de los pecados; y recibiréis el don del Espíritu Santo.» (Hechos 2:38)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يرى الكاثوليك أن آدم نقل خطيئته إلى ذريته، وأن المعمودية ترفعها بفداء المسيح. والقرآن يبين أن آدم تاب فتاب الله عليه، وأن كل نفس تحاسب بعملها ولا تحمل وزر غيرها، وأن الإنسان يولد على الفطرة. والكتاب نفسه يؤكد أن كل واحد يموت بخطيئته وأن الله يغفر بالتوبة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los católicos creen que Adán transmitió su culpa a sus hijos y que el bautismo la borra por el rescate de Cristo. El Corán muestra que Adán se arrepintió y Dios le perdonó, que cada alma responde por su obra sin cargar culpa ajena y que el hombre nace en la naturaleza pura. La Biblia misma afirma que cada uno muere por su culpa y que Dios perdona con el arrepentimiento."
+        }
+      ]
+    }
+  }
+}

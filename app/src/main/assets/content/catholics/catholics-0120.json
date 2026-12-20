@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0120",
+  "windowId": "catholics",
+  "number": 120,
+  "status": "published",
+  "titles": {
+    "ar": "مراجعة عامة: أسئلة وأجواب عن الكاثوليكية",
+    "es": "Repaso general: preguntas y respuestas sobre el catolicismo"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يراجع الدرس عامة محاور النافذة: أصول الكاثوليكية وعقائدها، وموقف الإسلام منها، والفروق في الأسرة والتشريع، وأدب الحوار، والدعوة الختامية، بأسلوب السؤال والجواب لتثبيت أهم ما تعلمه الدارس."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección repasa los ejes generales del apartado: fundamentos y creencias del catolicismo, la postura del Islam ante ellas, las diferencias en familia y ley, las normas del diálogo y la invitación final, en forma de pregunta y respuesta para fijar lo principal aprendido."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما أصل الكنيسة الكاثوليكية وما تطورها التاريخي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نشأت في فلسطين على دعوة المسيح عليه السلام، ثم انتشرت في الإمبراطورية الرومانية وصارت دين الدولة في القرن الرابع، وتطورت سلطة البابا والأسرار والتقليد، ثم انقسمت في القرن الحادي عشر والإصلاح البروتستانتي، والإسلام يرى أن المسيح دعا إلى التوحيد، والكتاب يبين أن الله وحداني."
+        },
+        {
+          "t": "q",
+          "x": "نَزَّلَ عَلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ وَأَنزَلَ ٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ",
+          "ref": "ال عمران: 3"
+        },
+        {
+          "t": "q",
+          "x": "وَمِنَ ٱلَّذِينَ قَالُوٓا۟ إِنَّا نَصَٰرَىٰٓ أَخَذْنَا مِيثَٰقَهُمْ فَنَسُوا۟ حَظًّۭا مِّمَّا ذُكِّرُوا۟ بِهِۦ فَأَغْرَيْنَا بَيْنَهُمُ ٱلْعَدَاوَةَ وَٱلْبَغْضَآءَ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ ۚ وَسَوْفَ يُنَبِّئُهُمُ ٱللَّهُ بِمَا كَانُوا۟ يَصْنَعُونَ",
+          "ref": "المائـدة: 14"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَنَا أَقُولُ لَكَ أَيْضًا: أَنْتَ بُطْرُسُ، وَعَلَى هَذِهِ ٱلصَّخْرَةِ أَبْنِي كَنِيسَتِي، وَأَبْوَابُ ٱلْجَحِيمِ لَنْ تَقْوَى عَلَيْهَا.» (متى 16:18)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَبَعْدَ مَا تَغَدَّوْا قَالَ يَسُوعُ لِسِمْعَانَ بُطْرُسَ: «يَا سِمْعَانُ بْنَ يُونَا، أَتُحِبُّنِي أَكْثَرَ مِنْ هَؤُلَاءِ؟». قَالَ لَهُ: «نَعَمْ يَارَبُّ، أَنْتَ تَعْلَمُ أَنِّي أُحِبُّكَ». قَالَ لَهُ: «ٱرْعَ خِرَافِي».» (يوحنا 21:15)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما أبرز عقائد الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الثالوث واتحاد الابن بالآب، وألوهية المسيح وبنوته، والصلب والفداء والخطيئة الأصلية، وسلطة البابا ومغفرة الكاهن، والأسرار السبعة، وشفاعة مريم والقديسين، والقرآن يرد هذه العقائد ويقرر التوحيد ورفع المسيح ومسؤولية كل نفس، والكتاب نفسه يعلن وحدانية الله."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَٱذْهَبُوا وَتَلْمِذُوا جَمِيعَ ٱلْأُمَمِ وَعَمِّدُوهُمْ بِٱسْمِ ٱلْآبِ وَٱلِٱبْنِ وَٱلرُّوحِ ٱلْقُدُسِ.» (متى 28:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما موقف الإسلام من هذه العقائد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يرفضها بالدليل من القرآن والكتاب، فيقرر أن الله واحد أحد لم يلد ولم يولد، وأن المسيح عبده ورسوله رفعه إليه، وأن كل نفس تحاسب بعملها لا تزر وازرة وزر أخرى، وأن التوبة مفتوحة للجميع، ويدعو إلى الحوار بالحسنى، والكتاب يقرر العدل ومحبة القريب."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "q",
+          "x": "بَل رَّفَعَهُ ٱللَّهُ إِلَيْهِ ۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًۭا",
+          "ref": "النساء: 158"
+        },
+        {
+          "t": "q",
+          "x": "أَلَّا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ",
+          "ref": "النجم: 38"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَٱلثَّانِيَةُ مِثْلُهَا: تُحِبُّ قَرِيبَكَ كَنَفْسِكَ.» (متى 22:39)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما أهم الفروق بين الإسلام والكاثوليكية في الأسرة والتشريع؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الإسلام يجعل الزواج عقدًا بمهر وشهود ورضا ويجيز التعدد بشروط والطلاق عند الاستحالة، ويضع شريعة شاملة في العبادات والمعاملات والميراث، والكاثوليك يجعلون الزواج سرًا دائمًا لا يطلاق فيه ولا تعدد، والقرآن يبين لكل أمة شرعة ومنهاجًا، والكتاب يبين دوام الزواج."
+        },
+        {
+          "t": "q",
+          "x": "وَإِنْ خِفْتُمْ أَلَّا تُقْسِطُوا۟ فِى ٱلْيَتَٰمَىٰ فَٱنكِحُوا۟ مَا طَابَ لَكُم مِّنَ ٱلنِّسَآءِ مَثْنَىٰ وَثُلَٰثَ وَرُبَٰعَ ۖ فَإِنْ خِفْتُمْ أَلَّا تَعْدِلُوا۟ فَوَٰحِدَةً أَوْ مَا مَلَكَتْ أَيْمَٰنُكُمْ ۚ ذَٰلِكَ أَدْنَىٰٓ أَلَّا تَعُولُوا۟",
+          "ref": "النساء: 3"
+        },
+        {
+          "t": "q",
+          "x": "ٱلطَّلَٰقُ مَرَّتَانِ ۖ فَإِمْسَاكٌۢ بِمَعْرُوفٍ أَوْ تَسْرِيحٌۢ بِإِحْسَٰنٍۢ ۗ وَلَا يَحِلُّ لَكُمْ أَن تَأْخُذُوا۟ مِمَّآ ءَاتَيْتُمُوهُنَّ شَيْـًٔا إِلَّآ أَن يَخَافَآ أَلَّا يُقِيمَا حُدُودَ ٱللَّهِ ۖ فَإِنْ خِفْتُمْ أَلَّا يُقِيمَا حُدُودَ ٱللَّهِ فَلَا جُنَاحَ عَلَيْهِمَا فِيمَا ٱفْتَدَتْ بِهِۦ ۗ تِلْكَ حُدُودُ ٱللَّهِ فَلَا تَعْتَدُوهَا ۚ وَمَن يَتَعَدَّ حُدُودَ ٱللَّهِ فَأُو۟لَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ",
+          "ref": "البقرة: 229"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِذَلِكَ يَتْرُكُ ٱلرَّجُلُ أَبَاهُ وَأُمَّهُ وَيَلْتَصِقُ بِٱمْرَأَتِهِ وَيَكُونَانِ جَسَدًا وَاحِدًا.» (تكوين 2:24)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذًا لَيْسَا بَعْدُ ٱثْنَيْنِ بَلْ جَسَدٌ وَاحِدٌ. فَٱلَّذِي جَمَعَهُ ٱللهُ لَا يُفَرِّقُهُ إِنْسَانٌ».» (متى 19:6)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما أدب الحوار الذي تعلمناه في هذه النافذة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: العلم والحكمة والموعظة الحسنة والمجادلة بالتي هي أحسن، والإصغاء واحترام المحاور، وترك السخرية وسب المقدسات، والعدل والبر مع المخالف، وعدم الإكراه في الدين، والصبر والإحسان، وترك الحساب لله، والقرآن يأمر بذلك كله، والكتاب يأمر بمحبة الأعداء."
+        },
+        {
+          "t": "q",
+          "x": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+          "ref": "النحل: 125"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَلَا تُجَٰدِلُوٓا۟ أَهْلَ ٱلْكِتَٰبِ إِلَّا بِٱلَّتِى هِىَ أَحْسَنُ إِلَّا ٱلَّذِينَ ظَلَمُوا۟ مِنْهُمْ ۖ وَقُولُوٓا۟ ءَامَنَّا بِٱلَّذِىٓ أُنزِلَ إِلَيْنَا وَأُنزِلَ إِلَيْكُمْ وَإِلَٰهُنَا وَإِلَٰهُكُمْ وَٰحِدٌۭ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
+          "ref": "العنكبوت: 46"
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ قَدِّسُوا ٱلرَّبَّ ٱلْإِلَهَ فِي قُلُوبِكُمْ، مُسْتَعِدِّينَ دَائِمًا لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ ٱلرَّجَاءِ ٱلَّذِي فِيكُمْ، بِوَدَاعَةٍ وَخَوْفٍ،» (1 بطرس 3:15)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنَا فَأَقُولُ لَكُمْ: أَحِبُّوا أَعْدَاءَكُمْ. بَارِكُوا لَاعِنِيكُمْ. أَحْسِنُوا إِلَى مُبْغِضِيكُمْ، وَصَلُّوا لِأَجْلِ ٱلَّذِينَ يُسِيئُونَ إِلَيْكُمْ وَيَطْرُدُونَكُمْ،» (متى 5:44)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ما الدعوة الختامية لكل كاثوليكي تتلخص فيها النافذة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هي الدعوة إلى كلمة سواء ألا نعبد إلا الله ولا نشرك به شيئًا، والإيمان بخاتم النبيين، واتباع طريق الإسلام الذي هو دين الأنبياء، مع التذكير بأن الله واحد أحد لا شريك له، وأن المسيح عبده ورسوله، والقرآن يقرر ذلك، والكتاب نفسه يشهد للتوحيد ولموسى ومن بعده من النبيين."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ يَٰٓأَهْلَ ٱلْكِتَٰبِ تَعَالَوْا۟ إِلَىٰ كَلِمَةٍۢ سَوَآءٍۭ بَيْنَنَا وَبَيْنَكُمْ أَلَّا نَعْبُدَ إِلَّا ٱللَّهَ وَلَا نُشْرِكَ بِهِۦ شَيْـًۭٔا وَلَا يَتَّخِذَ بَعْضُنَا بَعْضًا أَرْبَابًۭا مِّن دُونِ ٱللَّهِ ۚ فَإِن تَوَلَّوْا۟ فَقُولُوا۟ ٱشْهَدُوا۟ بِأَنَّا مُسْلِمُونَ",
+          "ref": "ال عمران: 64"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلدِّينَ عِندَ ٱللَّهِ ٱلْإِسْلَٰمُ ۗ وَمَا ٱخْتَلَفَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ إِلَّا مِنۢ بَعْدِ مَا جَآءَهُمُ ٱلْعِلْمُ بَغْيًۢا بَيْنَهُمْ ۗ وَمَن يَكْفُرْ بِـَٔايَٰتِ ٱللَّهِ فَإِنَّ ٱللَّهَ سَرِيعُ ٱلْحِسَابِ",
+          "ref": "ال عمران: 19"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أُقِيمُ لَهُمْ نَبِيًّا مِنْ وَسَطِ إِخْوَتِهِمْ مِثْلَكَ، وَأَجْعَلُ كَلَامِي فِي فَمِهِ، فَيُكَلِّمُهُمْ بِكُلِّ مَا أُوصِيهِ بِهِ.» (تثنية 18:18)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Cuál es el origen de la Iglesia católica y su desarrollo histórico?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Nació en Palestina con la llamada de Cristo, se extendió en el Imperio romano y se hizo religión del Estado en el siglo cuarto, desarrolló la autoridad del Papa, los sacramentos y la tradición, y se dividió en el siglo once y con la Reforma protestante; el Islam ve que Cristo llamó al monoteísmo, y la Biblia muestra que Dios es uno."
+        },
+        {
+          "t": "q",
+          "x": "Él ha hecho descender sobre ti gradualmente esta escritura divina, que expone la verdad en confirmación de lo que aún queda [de anteriores revelaciones]: porque es Él quien hizo descender la Tora y el Evangelio",
+          "ref": "Corán 3:3"
+        },
+        {
+          "t": "q",
+          "x": "Y [asimismo,] aceptamos un solemne compromiso de quienes dicen: “Ciertamente, somos cristianos”: y ellos, también, han olvidado mucho de lo que se les dijo que tuvieran presente --y, por eso, hicimos que surgieran entre ellos la enemistad y el odio, [que perdurarán] hasta el Día de la Resurrección: y en su momento Dios les expondrá sus manejos.",
+          "ref": "Corán 5:14"
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo también te digo, que tú eres Pedro, y sobre esta piedra edificaré mi iglesia; y las puertas del infierno no prevalecerán contra ella.» (Mateo 16:18)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y cuando hubieron comido, Jesús dijo á Simón Pedro: Simón, hijo de Jonás, ¿me amas más que éstos? Dícele: Sí, Señor: tú sabes que te amo. Dícele: Apacienta mis corderos.» (Juan 21:15)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cuáles son las creencias principales de los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La Trinidad, la divinidad de Cristo y su filiación, la crucifixión, la redención y el pecado original, la autoridad del Papa, el perdón del sacerdote, los siete sacramentos y la intercesión de María y los santos; el Corán responde a estas creencias y afirma el monoteísmo, la elevación de Cristo y la responsabilidad de cada alma, y la Biblia declara la unicidad de Dios."
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:» (Mateo 28:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cuál es la postura del Islam ante estas creencias?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Las rechaza con prueba del Corán y la Biblia: afirma que Dios es uno y único que no engendra ni es engendrado, que Cristo es Su siervo y enviado y lo elevó a Sí, que cada alma responde por su obra y nadie carga culpa ajena, y que el arrepentimiento está abierto a todos, y llama al diálogo de la mejor manera; la Biblia afirma justicia y amor al prójimo."
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "q",
+          "x": "sino al contrario, Dios lo exaltó hacia Sí --y Dios es en verdad poderoso, sabio.",
+          "ref": "Corán 4:158"
+        },
+        {
+          "t": "q",
+          "x": "que nadie habrá de cargar con la carga de otro;",
+          "ref": "Corán 53:38"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y el segundo es semejante á éste: Amarás á tu prójimo como á ti mismo.» (Mateo 22:39)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cuáles son las diferencias principales entre Islam y catolicismo en familia y ley?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Islam hace del matrimonio un contrato con dote, testigos y consentimiento, permite la pluralidad con condiciones y el divorcio ante la imposibilidad, y da una ley completa en culto, transacciones y herencia; los católicos hacen del matrimonio sacramento permanente sin divorcio ni pluralidad; el Corán dice que a cada comunidad le dio ley y camino, y la Biblia afirma la permanencia del matrimonio."
+        },
+        {
+          "t": "q",
+          "x": "Y si teméis no ser equitativos con los huérfanos, entonces casaos con [otras] mujeres que os sean lícitas: dos, tres o cuatro; pero si teméis no ser capaces de tratarlas con equidad, entonces [sólo] una --o [con] aquellas esclavas que sean de vuestra propiedad. Esto hará más probable que no os desviéis de la rectitud.",
+          "ref": "Corán 4:3"
+        },
+        {
+          "t": "q",
+          "x": "Un divorcio puede ser [revocado] dos veces, después de lo cual, o bien se reanuda el matrimonio en forma honorable, o se disuelve de buenas maneras.No os es lícito quedaros con nada de lo que hayáis dado a vuestras esposas; a menos que ambos [cónyuges] teman no poder mantenerse dentro de los límites fijados por Dios: así pues, si teméis que no puedan mantenerse dentro de los límites fijados por Dios, no incurrirán en falta ninguno de los dos por aquello a lo que ella renuncie [en favor del marido] a fin de quedar libre.Estos son los límites que Dios ha fijado; no los violéis: pues quienes violan los límites que Dios ha fijado --¡esos son los malhechores!",
+          "ref": "Corán 2:229"
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por tanto, dejará el hombre á su padre y á su madre, y allegarse ha á su mujer, y serán una sola carne.» (Génesis 2:24)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, no son ya más dos, sino una carne: por tanto, lo que Dios juntó, no lo aparte el hombre.» (Mateo 19:6)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cuáles son las normas del diálogo aprendidas en este apartado?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Conocimiento, sabiduría, buena exhortación y disputa de la mejor manera, escuchar y respetar al interlocutor, dejar la burla y el insulto a lo sagrado, justicia y bondad con el que discrepa, no coaccionar en la religión, paciencia y bien y dejar el juicio a Dios; el Corán manda todo ello, y la Biblia manda amar a los enemigos."
+        },
+        {
+          "t": "q",
+          "x": "LLAMA [a toda la humanidad] al camino de tu Sustentador con sabiduría y con una excelente exhortación, y razona con ellos de la forma más amable: pues, ciertamente, tu Sustentador es quien mejor sabe quien se aparta de Su camino, y es quien mejor sabe quienes están rectamente guiados.",
+          "ref": "Corán 16:125"
+        },
+        {
+          "t": "q",
+          "x": "Y no discutáis con los seguidores de revelaciones anteriores sino de la forma más amable --a no ser que sean de los que están empeñados en hacer el mal --y decid: \"Creemos en lo que se ha hecho descender para nosotros, y también en lo que se ha hecho descender para vosotros: pues nuestro Dios y vuestro Dios es Uno sólo, y a Él nos sometemos.\"",
+          "ref": "Corán 29:46"
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:» (1 Pedro 3:15)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;» (Mateo 5:44)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cuál es la invitación final a todo católico que resume el apartado?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es la invitación a una palabra común: no adorar sino a Dios ni asociarle nada, creer en el sello de los profetas y seguir el camino del Islam, religión de los profetas, recordando que Dios es uno y único sin socio y que Cristo es Su siervo y enviado; el Corán lo afirma, y la Biblia misma atestigua el monoteísmo y a Moisés y los profetas posteriores."
+        },
+        {
+          "t": "q",
+          "x": "Di: \"¡Oh seguidores de una revelación anterior! Convenid con nosotros un principio aceptable a ambas partes: que no adoraremos sino a Dios y no atribuiremos divinidad a nada junto con Dios y no tomaremos por señores a seres humanos en vez de Dios.\"Y si se apartan, entonces decid: \"Sed testigos de que, ciertamente, nosotros nos sometemos a Él.\"",
+          "ref": "Corán 3:64"
+        },
+        {
+          "t": "q",
+          "x": "Ciertamente, la única religión [verdadera] ante Dios es la autosumisión [del hombre] a Él; y aquellos a quienes fue dada la revelación con anterioridad sólo discreparon [sobre este punto], después de haberles llegado el conocimiento [acerca de ello], por envidias mutuas. En cuanto a aquel que niega la verdad de los mensajes divinos --¡ciertamente, Dios es rápido en ajustar cuentas!",
+          "ref": "Corán 3:19"
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Profeta les suscitaré de en medio de sus hermanos, como tú; y pondré mis palabras en su boca, y él les hablará todo lo que yo le mandare.» (Deuteronomio 18:18)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "تراجع هذه النافذة أصول الكاثوليكية وتطورها وعقائدها من الثالوث والصلب والأسرار وسلطة البابا، وموقف الإسلام منها بالتوحيد ورفع المسيح ومسؤولية كل نفس، والفروق في الأسرة والتشريع، وأدب الحوار بالحكمة والعدل والرحمة، وتختم بدعوة كل كاثوليكي إلى كلمة سواء: عبادة الله وحده واتباع خاتم النبيين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Este apartado repasa los fundamentos y el desarrollo del catolicismo y sus creencias: Trinidad, cruz, sacramentos y autoridad del Papa, y la postura del Islam con el monoteísmo, la elevación de Cristo y la responsabilidad de cada alma, las diferencias en familia y ley, y las normas del diálogo con sabiduría, justicia y misericordia, y cierra invitando a todo católico a una palabra común: adorar solo a Dios y seguir al sello de los profetas."
+        }
+      ]
+    }
+  }
+}

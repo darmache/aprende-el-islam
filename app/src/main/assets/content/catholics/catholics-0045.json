@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0045",
+  "windowId": "catholics",
+  "number": 45,
+  "status": "published",
+  "titles": {
+    "ar": "الصوم الكبير عند الكاثوليك",
+    "es": "La Cuaresma católica"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الصوم الكبير عند الكاثوليك أربعون يومًا قبل عيد الفصح، يبدأ بأربعاء الرماد وينتهي مساء الخميس المقدس، ويقوم على الصيام والامتناع والصلاة والصدقة والتوبة. وهو زمن استعداد للفصح إحياءً لصوم المسيح في البرية. والإسلام له صوم رمضان وغيره، لكنه عبادة محددة بنص الوحي."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La Cuaresma católica son cuarenta días antes de la Pascua: empieza el Miércoles de Ceniza y termina la tarde del Jueves Santo, y se basa en ayuno, abstinencia, oración, limosna y penitencia. Es tiempo de preparación para la Pascua, reviviendo el ayuno de Cristo en el desierto. El Islam tiene el ayuno de Ramadán y otros, pero es adoración fijada por la revelación."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما هي مدة الصوم الكبير ومتى يبدأ؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: مدته أربعون يومًا قبل عيد الفصح، يبدأ بأربعاء الرماد وينتهي مساء الخميس المقدس، ويُعد زمن توبة وصلاة وصدقة وامتناع، وقد استقرت مدته على أربعين تتبعًا لصوم المسيح أربعين يومًا في البرية."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 183"
+        },
+        {
+          "t": "q",
+          "x": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًۭى لِّلنَّاسِ وَبَيِّنَٰتٍۢ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "البقرة: 185"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ثُمَّ أُصْعِدَ يَسُوعُ إِلَى ٱلْبَرِّيَّةِ مِنَ ٱلرُّوحِ لِيُجَرَّبَ مِنْ إِبْلِيسَ.» (متى 4:1)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَبَعْدَ مَا صَامَ أَرْبَعِينَ نَهَارًا وَأَرْبَعِينَ لَيْلَةً، جَاعَ أَخِيرًا.» (متى 4:2)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما أهم محطات الصوم الكبير عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يبدأ بأربعاء الرماد، وتقام فيه الصلوات والرياضات الروحية، وفي أسبوعه الأخير يدخل في أسبوع الآلام بأحد السعف والخميس المقدس والجمعة العظيمة والسبت المقدس، ثم يختم بسهرة الفصح."
+        },
+        {
+          "t": "q",
+          "x": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًۭى لِّلنَّاسِ وَبَيِّنَٰتٍۢ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "البقرة: 185"
+        },
+        {
+          "t": "q",
+          "x": "أُحِلَّ لَكُمْ لَيْلَةَ ٱلصِّيَامِ ٱلرَّفَثُ إِلَىٰ نِسَآئِكُمْ ۚ هُنَّ لِبَاسٌۭ لَّكُمْ وَأَنتُمْ لِبَاسٌۭ لَّهُنَّ ۗ عَلِمَ ٱللَّهُ أَنَّكُمْ كُنتُمْ تَخْتَانُونَ أَنفُسَكُمْ فَتَابَ عَلَيْكُمْ وَعَفَا عَنكُمْ ۖ فَٱلْـَٰٔنَ بَٰشِرُوهُنَّ وَٱبْتَغُوا۟ مَا كَتَبَ ٱللَّهُ لَكُمْ ۚ وَكُلُوا۟ وَٱشْرَبُوا۟ حَتَّىٰ يَتَبَيَّنَ لَكُمُ ٱلْخَيْطُ ٱلْأَبْيَضُ مِنَ ٱلْخَيْطِ ٱلْأَسْوَدِ مِنَ ٱلْفَجْرِ ۖ ثُمَّ أَتِمُّوا۟ ٱلصِّيَامَ إِلَى ٱلَّيْلِ ۚ وَلَا تُبَٰشِرُوهُنَّ وَأَنتُمْ عَٰكِفُونَ فِى ٱلْمَسَٰجِدِ ۗ تِلْكَ حُدُودُ ٱللَّهِ فَلَا تَقْرَبُوهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ ءَايَٰتِهِۦ لِلنَّاسِ لَعَلَّهُمْ يَتَّقُونَ",
+          "ref": "البقرة: 187"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَبَعْدَ مَا صَامَ أَرْبَعِينَ نَهَارًا وَأَرْبَعِينَ لَيْلَةً، جَاعَ أَخِيرًا.» (متى 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَبَيْنَمَا هُمْ يَخْدِمُونَ ٱلرَّبَّ وَيَصُومُونَ، قَالَ ٱلرُّوحُ ٱلْقُدُسُ: «أَفْرِزُوا لِي بَرْنَابَا وَشَاوُلَ لِلْعَمَلِ ٱلَّذِي دَعَوْتُهُمَا إِلَيْهِ».» (أعمال الرسل 13:2)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما هي أربعاء الرماد في الصوم الكبير؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هو اليوم الذي يبدأ به الصوم الكبير، يوضع فيه الرماد على جباه المؤمنين علامة على التوبة والبشرية والزوال، ويقال لهم: تذكروا أنكم من تراب وإلى تراب تعودون، وتقام فيه القداسات مع الصيام."
+        },
+        {
+          "t": "q",
+          "x": "وَٱلَّذِينَ إِذَا فَعَلُوا۟ فَٰحِشَةً أَوْ ظَلَمُوٓا۟ أَنفُسَهُمْ ذَكَرُوا۟ ٱللَّهَ فَٱسْتَغْفَرُوا۟ لِذُنُوبِهِمْ وَمَن يَغْفِرُ ٱلذُّنُوبَ إِلَّا ٱللَّهُ وَلَمْ يُصِرُّوا۟ عَلَىٰ مَا فَعَلُوا۟ وَهُمْ يَعْلَمُونَ",
+          "ref": "ال عمران: 135"
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««وَلَكِنِ ٱلْآنَ، يَقُولُ ٱلرَّبُّ، ٱرْجِعُوا إِلَيَّ بِكُلِّ قُلُوبِكُمْ، وَبِٱلصَّوْمِ وَٱلْبُكَاءِ وَٱلنَّوْحِ.» (يوئيل 2:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما مطالب الكنيسة من الصائم في الصوم الكبير؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: تطلب الكنيسة الصيام والامتناع عن اللحوم في أيام معلومة، والصلاة والصدقة والتوبة والتخلي عن الخطايا، وقد خففت بعض الأحكام لمن عجز أو مرض أو كبر، ويستحب فيه الاعتراف والمصالحة مع الناس."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 183"
+        },
+        {
+          "t": "q",
+          "x": "أَيَّامًۭا مَّعْدُودَٰتٍۢ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌۭ طَعَامُ مِسْكِينٍۢ ۖ فَمَن تَطَوَّعَ خَيْرًۭا فَهُوَ خَيْرٌۭ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌۭ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 184"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««وَمَتَى صُمْتُمْ فَلَا تَكُونُوا عَابِسِينَ كَٱلْمُرَائِينَ، فَإِنَّهُمْ يُغَيِّرُونَ وُجُوهَهُمْ لِكَيْ يَظْهَرُوا لِلنَّاسِ صَائِمِينَ. اَلْحَقَّ أَقُولُ لَكُمْ: إِنَّهُمْ قَدِ ٱسْتَوْفَوْا أَجْرَهُمْ.» (متى 6:16)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِكَيْ لَا تَظْهَرَ لِلنَّاسِ صَائِمًا، بَلْ لِأَبِيكَ ٱلَّذِي فِي ٱلْخَفَاءِ. فَأَبُوكَ ٱلَّذِي يَرَى فِي ٱلْخَفَاءِ يُجَازِيكَ عَلَانِيَةً.» (متى 6:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: كيف يستعد الكاثوليك للفصح في الصوم الكبير؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يستعدون بالتوبة والاعتراف والصلاة والصيام والصدقة، ويقرأون الكتاب في القداسات، ويشاركون في الرياضات الروحية والجمعات، ويتطهرون من الخصومات، ليكونوا مستعدين لعيد الفصح الذي هو غاية الصوم."
+        },
+        {
+          "t": "q",
+          "x": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًۭى لِّلنَّاسِ وَبَيِّنَٰتٍۢ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+          "ref": "البقرة: 185"
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَصَامُوا حِينَئِذٍ وَصَلُّوا وَوَضَعُوا عَلَيْهِمَا ٱلْأَيَادِيَ، ثُمَّ أَطْلَقُوهُمَا.» (أعمال الرسل 13:3)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَهِيَ أَرْمَلَةٌ نَحْوَ أَرْبَعٍ وَثَمَانِينَ سَنَةً، لَا تُفَارِقُ ٱلْهَيْكَلَ، عَابِدَةً بِأَصْوَامٍ وَطَلِبَاتٍ لَيْلًا وَنَهَارًا.» (لوقا 2:37)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ما الفرق بين صوم الكاثوليك وصوم رمضان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: صوم رمضان فريضة شهرية محددة بأوقاتها وأحكامها بنص القرآن، يمسك فيه المسلم عن الطعام والشراب وسائر المفطرات من الفجر إلى المغرب، أما الصوم الكبير فموسم كنسي فيه صيام وامتناع وطقوس متطورة، وأحكامه تختلف بين الكنائس."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+          "ref": "البقرة: 183"
+        },
+        {
+          "t": "q",
+          "x": "أُحِلَّ لَكُمْ لَيْلَةَ ٱلصِّيَامِ ٱلرَّفَثُ إِلَىٰ نِسَآئِكُمْ ۚ هُنَّ لِبَاسٌۭ لَّكُمْ وَأَنتُمْ لِبَاسٌۭ لَّهُنَّ ۗ عَلِمَ ٱللَّهُ أَنَّكُمْ كُنتُمْ تَخْتَانُونَ أَنفُسَكُمْ فَتَابَ عَلَيْكُمْ وَعَفَا عَنكُمْ ۖ فَٱلْـَٰٔنَ بَٰشِرُوهُنَّ وَٱبْتَغُوا۟ مَا كَتَبَ ٱللَّهُ لَكُمْ ۚ وَكُلُوا۟ وَٱشْرَبُوا۟ حَتَّىٰ يَتَبَيَّنَ لَكُمُ ٱلْخَيْطُ ٱلْأَبْيَضُ مِنَ ٱلْخَيْطِ ٱلْأَسْوَدِ مِنَ ٱلْفَجْرِ ۖ ثُمَّ أَتِمُّوا۟ ٱلصِّيَامَ إِلَى ٱلَّيْلِ ۚ وَلَا تُبَٰشِرُوهُنَّ وَأَنتُمْ عَٰكِفُونَ فِى ٱلْمَسَٰجِدِ ۗ تِلْكَ حُدُودُ ٱللَّهِ فَلَا تَقْرَبُوهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ ءَايَٰتِهِۦ لِلنَّاسِ لَعَلَّهُمْ يَتَّقُونَ",
+          "ref": "البقرة: 187"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««وَمَتَى صُمْتُمْ فَلَا تَكُونُوا عَابِسِينَ كَٱلْمُرَائِينَ، فَإِنَّهُمْ يُغَيِّرُونَ وُجُوهَهُمْ لِكَيْ يَظْهَرُوا لِلنَّاسِ صَائِمِينَ. اَلْحَقَّ أَقُولُ لَكُمْ: إِنَّهُمْ قَدِ ٱسْتَوْفَوْا أَجْرَهُمْ.» (متى 6:16)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Cuánto dura la Cuaresma y cuándo empieza?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Dura cuarenta días antes de la Pascua: empieza el Miércoles de Ceniza y termina la tarde del Jueves Santo; es tiempo de penitencia, oración, limosna y abstinencia, y su duración de cuarenta días sigue el ayuno de Cristo cuarenta días en el desierto."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito el ayuno como se les prescribió a los que os precedieron, para que os mantengáis conscientes de Dios:",
+          "ref": "Corán 2:183"
+        },
+        {
+          "t": "q",
+          "x": "El mes de Ramadán, en el que se hizo descender [por vez primera] el Qur’an como guía para la humanidad y una prueba evidente de esa guía, y el criterio por el que discernir lo verdadero de lo falso. Así pues, quien de vosotros presencie la llegada de este mes, deberá ayunarlo todo; pero el que esté enfermo o de viaje, [ayunará igual] número de otros días. Dios quiere para vosotros la facilidad y no quiere la dificultad; pero [quiere] que completéis el número [requerido de días] y que ensalcéis a Dios por haberos guiado rectamente, y que [Le] deis gracias.",
+          "ref": "Corán 2:185"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «ENTONCES Jesús fué llevado del Espíritu al desierto, para ser tentado del diablo.» (Mateo 4:1)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y habiendo ayunado cuarenta días y cuarenta noches, después tuvo hambre.» (Mateo 4:2)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cuáles son las etapas principales de la Cuaresma católica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Empieza el Miércoles de Ceniza, con oraciones y ejercicios espirituales; en su última semana entra en la Semana Santa con el Domingo de Ramos, el Jueves Santo, el Viernes Santo y el Sábado Santo, y concluye con la vigilia pascual."
+        },
+        {
+          "t": "q",
+          "x": "El mes de Ramadán, en el que se hizo descender [por vez primera] el Qur’an como guía para la humanidad y una prueba evidente de esa guía, y el criterio por el que discernir lo verdadero de lo falso. Así pues, quien de vosotros presencie la llegada de este mes, deberá ayunarlo todo; pero el que esté enfermo o de viaje, [ayunará igual] número de otros días. Dios quiere para vosotros la facilidad y no quiere la dificultad; pero [quiere] que completéis el número [requerido de días] y que ensalcéis a Dios por haberos guiado rectamente, y que [Le] deis gracias.",
+          "ref": "Corán 2:185"
+        },
+        {
+          "t": "q",
+          "x": "OS ESTÁ permitido uniros con vuestras mujeres la noche del [día del] ayuno: ellas son una vestimenta para vosotros y vosotros sois una vestimenta para ellas. Dios sabe que os habríais privado de este derecho y se ha vuelto a vosotros en Su misericordia y os ha suprimido esa dificultad. Así pues, yaced con ellas y aprovechad lo que Dios os ha prescrito, y comed y bebed hasta que distingáis la raya del alba contra la oscuridad de la noche, y entonces seguid ayunando hasta la caída de la noche; pero absteneos de yacer con ellas si estáis de retiro en casas de adoración.Estos son los límites fijados por Dios: no os acerquéis a ellos --[pues] así aclara Dios Sus mensajes a la humanidad, para que se mantengan conscientes de Él.",
+          "ref": "Corán 2:187"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y habiendo ayunado cuarenta días y cuarenta noches, después tuvo hambre.» (Mateo 4:2)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Ministrando pues éstos al Señor, y ayunando, dijo el Espíritu Santo: Apartadme á Bernabé y á Saulo para la obra para la cual los he llamado.» (Hechos 13:2)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Qué es el Miércoles de Ceniza en la Cuaresma?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es el día en que empieza la Cuaresma: se pone ceniza sobre la frente de los fieles como signo de penitencia, humanidad y caducidad, y se les dice: recuerda que eres polvo y al polvo volverás; se celebran misas con ayuno."
+        },
+        {
+          "t": "q",
+          "x": "y que, cuando han cometido un acto vergonzoso o han sido injustos consigo mismos, recuerdan a Dios y piden perdón por sus faltas --¿pues quien puede perdonar las faltas sino Dios?-- y no reinciden a sabiendas en el [mal] que hicieron.",
+          "ref": "Corán 3:135"
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por eso pues ahora, dice Jehová, convertíos á mí con todo vuestro corazón, con ayuno y lloro y llanto.» (Joel 2:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Qué exige la Iglesia al que ayuna en Cuaresma?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La Iglesia pide ayuno y abstinencia de carne en días determinados, oración, limosna, arrepentimiento y dejar los pecados; ha suavizado algunas normas para el impedido, el enfermo o el anciano, y recomienda la confesión y la reconciliación con la gente."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito el ayuno como se les prescribió a los que os precedieron, para que os mantengáis conscientes de Dios:",
+          "ref": "Corán 2:183"
+        },
+        {
+          "t": "q",
+          "x": "[habréis de ayunar] durante un número determinado de días. Pero, si alguno de vosotros está enfermo o de viaje, [ayunará igual] número de otros días; y [en tales casos] aquellos que se lo puedan permitir, que alimenten a un pobre como rescate. Y quien hace un bien mayor del que debe a sí mismo se lo hace; porque ayunar es bueno para vosotros --si supierais.",
+          "ref": "Corán 2:184"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y cuando ayunáis, no seáis como los hipócritas, austeros; porque ellos demudan sus rostros para parecer á los hombres que ayunan: de cierto os digo, que ya tienen su pago.» (Mateo 6:16)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Para no parecer á los hombres que ayunas, sino á tu Padre que está en secreto: y tu Padre que ve en secreto, te recompensará en público.» (Mateo 6:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cómo se preparan los católicos para la Pascua en Cuaresma?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Se preparan con arrepentimiento, confesión, oración, ayuno y limosna, leen la Biblia en las misas, participan en ejercicios espirituales y reuniones y se purifican de rencores, para estar dispuestos a la Pascua, que es la meta del ayuno."
+        },
+        {
+          "t": "q",
+          "x": "El mes de Ramadán, en el que se hizo descender [por vez primera] el Qur’an como guía para la humanidad y una prueba evidente de esa guía, y el criterio por el que discernir lo verdadero de lo falso. Así pues, quien de vosotros presencie la llegada de este mes, deberá ayunarlo todo; pero el que esté enfermo o de viaje, [ayunará igual] número de otros días. Dios quiere para vosotros la facilidad y no quiere la dificultad; pero [quiere] que completéis el número [requerido de días] y que ensalcéis a Dios por haberos guiado rectamente, y que [Le] deis gracias.",
+          "ref": "Corán 2:185"
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces habiendo ayunado y orado, y puesto las manos encima de ellos, despidiéronlos.» (Hechos 13:3)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y era viuda de hasta ochenta y cuatro años, que no se apartaba del templo, sirviendo de noche y de día con ayunos y oraciones.» (Lucas 2:37)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Qué diferencia hay entre la Cuaresma católica y el ayuno de Ramadán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El ayuno de Ramadán es obligación mensual fijada en sus tiempos y normas por el texto del Corán: el musulmán se abstiene de comida, bebida y lo que rompe el ayuno desde el alba hasta la puesta del sol; la Cuaresma es un tiempo eclesiástico con ayuno, abstinencia y ritos desarrollados, y sus normas varían entre iglesias."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Se os ha prescrito el ayuno como se les prescribió a los que os precedieron, para que os mantengáis conscientes de Dios:",
+          "ref": "Corán 2:183"
+        },
+        {
+          "t": "q",
+          "x": "OS ESTÁ permitido uniros con vuestras mujeres la noche del [día del] ayuno: ellas son una vestimenta para vosotros y vosotros sois una vestimenta para ellas. Dios sabe que os habríais privado de este derecho y se ha vuelto a vosotros en Su misericordia y os ha suprimido esa dificultad. Así pues, yaced con ellas y aprovechad lo que Dios os ha prescrito, y comed y bebed hasta que distingáis la raya del alba contra la oscuridad de la noche, y entonces seguid ayunando hasta la caída de la noche; pero absteneos de yacer con ellas si estáis de retiro en casas de adoración.Estos son los límites fijados por Dios: no os acerquéis a ellos --[pues] así aclara Dios Sus mensajes a la humanidad, para que se mantengan conscientes de Él.",
+          "ref": "Corán 2:187"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y cuando ayunáis, no seáis como los hipócritas, austeros; porque ellos demudan sus rostros para parecer á los hombres que ayunan: de cierto os digo, que ya tienen su pago.» (Mateo 6:16)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الصوم الكبير أربعون يومًا قبل الفصح يبدأ بأربعاء الرماد وينتهي بالخميس المقدس، وفيه صيام وصدقة وتوبة. وصوم رمضان فريضة نصية محددة، والمطلوب من المسلم التزام أمر الله وترك المبالغة في غير ما شرع."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La Cuaresma son cuarenta días antes de la Pascua, del Miércoles de Ceniza al Jueves Santo, con ayuno, limosna y penitencia. El ayuno de Ramadán es obligación textual fijada; el musulmán debe cumplir lo que Dios ordenó y no excederse en lo que no legisló."
+        }
+      ]
+    }
+  }
+}

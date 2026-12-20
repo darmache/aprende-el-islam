@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0087",
+  "windowId": "catholics",
+  "number": 87,
+  "status": "published",
+  "titles": {
+    "ar": "ما يختلف فيه المسلم والكاثوليكي",
+    "es": "Diferencias entre musulmán y católico"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يعرض الدرس مواضع الخلاف الكبرى بين المسلم والكاثوليكي: التوحيد والثالوث، وعصمة الأنبياء، وطريق الخلاص، والشفاعة والوسائط، والكتاب والتحريف، والشريعة والعبادة، مع بيان الرد وأدب الحوار."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección expone las grandes diferencias entre musulmán y católico: monoteísmo y Trinidad, protección de los profetas, camino de salvación, intercesión y mediadores, Biblia y alteración, ley y adoración, con la respuesta y el buen talante del diálogo."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما أكبر خلاف بين المسلم والكاثوليكي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هو التوحيد والثالوث، فالمسلم يعبد إلهًا واحدًا لا شريك له ولا ولد ولا صاحبة، والكاثوليكي يقول بإله واحد في ثلاثة أقانيم، ويقرر القرآن أن الله واحد وأن القول بثلاثة كفر، والكتاب نفسه يعلن أن الرب إلهنا رب واحد وأنه لا إله غيره."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "q",
+          "x": "لَّقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ ثَالِثُ ثَلَٰثَةٍۢ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّآ إِلَٰهٌۭ وَٰحِدٌۭ ۚ وَإِن لَّمْ يَنتَهُوا۟ عَمَّا يَقُولُونَ لَيَمَسَّنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+          "ref": "المائـدة: 73"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَٱذْهَبُوا وَتَلْمِذُوا جَمِيعَ ٱلْأُمَمِ وَعَمِّدُوهُمْ بِٱسْمِ ٱلْآبِ وَٱلِٱبْنِ وَٱلرُّوحِ ٱلْقُدُسِ.» (متى 28:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: كيف يختلفان في نظرتهما إلى الأنبياء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: المسلم ينزه الأنبياء عن الكبائر ويعتقد أنهم معصومون فيما يبلغونه عن الله، وأن ما وقع منهم من ترك الأفضل، أما الكتاب فقد ذكر ما نُسب إلى بعضهم من الخطأ، فيراه المسلم محاولة بشرية أثرت في النقل، والقرآن يبين أن الأنبياء لا يسبقون الله بالقول وهم بأمره يعملون."
+        },
+        {
+          "t": "q",
+          "x": "لَا يَسْبِقُونَهُۥ بِٱلْقَوْلِ وَهُم بِأَمْرِهِۦ يَعْمَلُونَ",
+          "ref": "الأنبياء: 27"
+        },
+        {
+          "t": "q",
+          "x": "وَلَقَدْ هَمَّتْ بِهِۦ ۖ وَهَمَّ بِهَا لَوْلَآ أَن رَّءَا بُرْهَٰنَ رَبِّهِۦ ۚ كَذَٰلِكَ لِنَصْرِفَ عَنْهُ ٱلسُّوٓءَ وَٱلْفَحْشَآءَ ۚ إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُخْلَصِينَ",
+          "ref": "يوسف: 24"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَانَا كِلَاهُمَا بَارَّيْنِ أَمَامَ ٱللهِ، سَالِكَيْنِ فِي جَمِيعِ وَصَايَا ٱلرَّبِّ وَأَحْكَامِهِ بِلَا لَوْمٍ.» (لوقا 1:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِلَيْكَ وَحْدَكَ أَخْطَأْتُ، وَٱلشَّرَّ قُدَّامَ عَيْنَيْكَ صَنَعْتُ، لِكَيْ تَتَبَرَّرَ فِي أَقْوَالِكَ، وَتَزْكُوَ فِي قَضَائِكَ.» (المزامير 51:4)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: كيف يختلفان في مصير الإنسان وطريق الخلاص؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: المسلم يقول إن كل نفس تحاسب بعملها، وأن الخلاص بالتوبة والإيمان والعمل الصالح، ولا يحمل أحد ذنب غيره، والكاثوليك يرون أن الخلاص بموت المسيح على الصليب والتبرير بالنعمة، فيجيب المسلم بأن الكتاب نفسه يقول إن كل واحد يموت بخطيئته وإن الله يغفر لمن يتوب."
+        },
+        {
+          "t": "q",
+          "x": "أَلَّا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ",
+          "ref": "النجم: 38"
+        },
+        {
+          "t": "q",
+          "x": "وَأَن لَّيْسَ لِلْإِنسَٰنِ إِلَّا مَا سَعَىٰ",
+          "ref": "النجم: 39"
+        },
+        {
+          "t": "q",
+          "x": "وَهُوَ ٱلَّذِى يَقْبَلُ ٱلتَّوْبَةَ عَنْ عِبَادِهِۦ وَيَعْفُوا۟ عَنِ ٱلسَّيِّـَٔاتِ وَيَعْلَمُ مَا تَفْعَلُونَ",
+          "ref": "الشورى: 25"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلنَّفْسُ ٱلَّتِي تُخْطِئُ هِيَ تَمُوتُ. اَلِٱبْنُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلْأَبِ، وَٱلْأَبُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلِٱبْنِ. بِرُّ ٱلْبَارِّ عَلَيْهِ يَكُونُ، وَشَرُّ ٱلشِّرِّيرِ عَلَيْهِ يَكُونُ.» (حزقيال 18:20)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: كيف يختلفان في الشفاعة والوسائط؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: المسلم يقر بأن الشفاعة كلها لله ولا يشفع أحد إلا بإذنه، ويبين أن دعاء الأموات لا ينفع وأن الرسل والأنبياء لا يملكون لأنفسهم نفعًا ولا ضرًا، والكاثوليك يطلبون شفاعة المسيح والقديسين ومريم، والكتاب ينسب الخلاص لله وحده."
+        },
+        {
+          "t": "q",
+          "x": "قُل لِّلَّهِ ٱلشَّفَٰعَةُ جَمِيعًۭا ۖ لَّهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ ثُمَّ إِلَيْهِ تُرْجَعُونَ",
+          "ref": "الزمر: 44"
+        },
+        {
+          "t": "q",
+          "x": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌۭ وَلَا نَوْمٌۭ ۚ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍۢ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ",
+          "ref": "البقرة: 255"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنَّ ٱلْمَسَٰجِدَ لِلَّهِ فَلَا تَدْعُوا۟ مَعَ ٱللَّهِ أَحَدًۭا",
+          "ref": "الجن: 18"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا أَنَا ٱلرَّبُّ، وَلَيْسَ غَيْرِي مُخَلِّصٌ.» (إشعياء 43:11)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَيْسَ ٱلْأَمْوَاتُ يُسَبِّحُونَ ٱلرَّبَّ، وَلَا مَنْ يَنْحَدِرُ إِلَى أَرْضِ ٱلسُّكُوتِ.» (المزامير 115:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: كيف يختلفان في الكتاب المقدس والتحريف؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: المسلم يؤمن بأصل الكتب السماوية وأنزل الله التوراة والإنجيل، ويرى أن ما بيد أهل الكتاب قد دخله النسخ والتبديل، وأن القرآن مهيمن عليه وشاهد، والكاثوليك يقولون إن الكتاب وحي بلا خطأ، والكتاب نفسه يذكر أن قلم الكتبة كتب بالباطل وأن التحريف دخل."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "فَوَيْلٌۭ لِّلَّذِينَ يَكْتُبُونَ ٱلْكِتَٰبَ بِأَيْدِيهِمْ ثُمَّ يَقُولُونَ هَٰذَا مِنْ عِندِ ٱللَّهِ لِيَشْتَرُوا۟ بِهِۦ ثَمَنًۭا قَلِيلًۭا ۖ فَوَيْلٌۭ لَّهُم مِّمَّا كَتَبَتْ أَيْدِيهِمْ وَوَيْلٌۭ لَّهُم مِّمَّا يَكْسِبُونَ",
+          "ref": "البقرة: 79"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَلْبِسُوا۟ ٱلْحَقَّ بِٱلْبَٰطِلِ وَتَكْتُمُوا۟ ٱلْحَقَّ وَأَنتُمْ تَعْلَمُونَ",
+          "ref": "البقرة: 42"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كَيْفَ تَقُولُونَ: نَحْنُ حُكَمَاءُ وَشَرِيعَةُ ٱلرَّبِّ مَعَنَا؟ حَقًّا إِنَّهُ إِلَى ٱلْكَذِبِ حَوَّلَهَا قَلَمُ ٱلْكَتَبَةِ ٱلْكَاذِبُ.» (إرميا 8:8)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «كُلُّ ٱلْكِتَابِ هُوَ مُوحًى بِهِ مِنَ ٱللهِ، وَنَافِعٌ لِلتَّعْلِيمِ وَٱلتَّوْبِيخِ، لِلتَّقْوِيمِ وَٱلتَّأْدِيبِ ٱلَّذِي فِي ٱلْبِرِّ،» (2 تيموثاوس 3:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف يختلفان في الشريعة والعبادة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الإسلام له شريعة شاملة في الأحوال والعبادات والطعام والزواج، وكل مسلم يعبد الله مباشرة، أما الكاثوليك فشريعتهم الكنسية وصلواتهم في القداس والأسرار بإدارة الكنيسة، والقرآن يقرر لكل أمة شرعة ومنهاجًا، والكتاب يقرر عبادة الله وحده."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "q",
+          "x": "لِّكُلِّ أُمَّةٍۢ جَعَلْنَا مَنسَكًا هُمْ نَاسِكُوهُ ۖ فَلَا يُنَٰزِعُنَّكَ فِى ٱلْأَمْرِ ۚ وَٱدْعُ إِلَىٰ رَبِّكَ ۖ إِنَّكَ لَعَلَىٰ هُدًۭى مُّسْتَقِيمٍۢ",
+          "ref": "الحج: 67"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «حِينَئِذٍ قَالَ لَهُ يَسُوعُ: «ٱذْهَبْ ياشَيْطَانُ! لِأَنَّهُ مَكْتُوبٌ: لِلرَّبِّ إِلَهِكَ تَسْجُدُ وَإِيَّاهُ وَحْدَهُ تَعْبُدُ».» (متى 4:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا يَكُنْ لَكَ آلِهَةٌ أُخْرَى أَمَامِي.» (خروج 20:3)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Cuál es la mayor diferencia entre musulmán y católico?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es el monoteísmo y la Trinidad: el musulmán adora a un solo Dios sin socio, hijo ni consorte, y el católico dice un Dios en tres personas; el Corán afirma que Dios es uno y que decir tres es incredulidad, y la Biblia misma proclama que el Señor nuestro Dios es uno y no hay otro Dios."
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, quienes dicen: “¡Dios es el tercero en una trinidad!”, niegan la verdad --pues no hay más deidad que el Dios Único. Y a menos que desistan de esa afirmación suya, un doloroso castigo ha de caer sobre quienes de ellos se obstinan en negar la verdad.",
+          "ref": "Corán 5:73"
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:» (Mateo 28:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿En qué difieren sus visiones de los profetas?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El musulmán exalta a los profetas de los pecados graves, cree que están protegidos en lo que transmiten de Dios y que lo ocurrido fue dejar lo preferible; la Biblia menciona faltas atribuidas a algunos, que el musulmán ve como intento humano que afectó la transmisión, y el Corán dice que los profetas no se adelantan a Dios en la palabra y obran por Su orden."
+        },
+        {
+          "t": "q",
+          "x": "no hablan si antes Él no les dirige la palabra, y [cuando obran,] actúan siguiendo Sus órdenes.",
+          "ref": "Corán 21:27"
+        },
+        {
+          "t": "q",
+          "x": "Y, en verdad, ella le deseaba y él la deseó; [y habría sucumbido] de no haber visto [en esta tentación] una manifestación de la verdad de su Sustentador: así [lo dispusimos] para apartar de él todo mal y toda acción indecente --pues, en verdad, era realmente uno de Nuestros siervos.",
+          "ref": "Corán 12:24"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y eran ambos justos delante de Dios, andando sin reprensión en todos los mandamientos y estatutos del Señor.» (Lucas 1:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «A ti, á ti solo he pecado, y he hecho lo malo delante de tus ojos: porque seas reconocido justo en tu palabra, y tenido por puro en tu juicio.» (Salmos 51:4)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿En qué difieren sobre el destino del ser humano y el camino de la salvación?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El musulmán dice que cada alma responde por su obra y que la salvación es por arrepentimiento, fe y obra buena, sin que nadie cargue culpa ajena; los católicos ven la salvación en la muerte de Cristo en la cruz y la justificación por la gracia; el musulmán responde que la Biblia misma dice que cada uno muere por su culpa y que Dios perdona a quien se arrepiente."
+        },
+        {
+          "t": "q",
+          "x": "que nadie habrá de cargar con la carga de otro;",
+          "ref": "Corán 53:38"
+        },
+        {
+          "t": "q",
+          "x": "que no contará para el hombre sino aquello por lo que se esfuerza;",
+          "ref": "Corán 53:39"
+        },
+        {
+          "t": "q",
+          "x": "y Él es quien acepta el arrepentimiento de Sus siervos, y perdona las malas acciones, y sabe todo lo que hacéis,",
+          "ref": "Corán 42:25"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El alma que pecare, esa morirá: el hijo no llevará por el pecado del padre, ni el padre llevará por el pecado del hijo: la justicia del justo será sobre él, y la impiedad del impío será sobre él.» (Ezequiel 18:20)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿En qué difieren sobre la intercesión y los mediadores?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El musulmán afirma que toda intercesión es de Dios y nadie intercede sino con Su permiso, que invocar a los muertos no aprovecha y que los profetas no poseen para sí beneficio ni daño; los católicos piden la intercesión de Cristo, los santos y María, y la Biblia atribuye la salvación solo a Dios."
+        },
+        {
+          "t": "q",
+          "x": "Di: “La [potestad de dar permiso de] intercesión pertenece por entero a Dios: Suyo [exclusivamente] es el dominio sobre los cielos y la tierra; y, al final, a Él seréis todos devueltos.”",
+          "ref": "Corán 39:44"
+        },
+        {
+          "t": "q",
+          "x": "DIOS --no hay deidad sino Él, el Viviente, la Fuente Autosubsistente de Todo Ser.Ni la somnolencia ni el sueño se apoderan de Él. Suyo es cuanto hay en los cielos y cuanto hay en la tierra. ¿Quien puede interceder ante Él, si no es con Su venia?Conoce lo está manifiesto ante los hombres y lo que les está oculto, mientras que ellos no abarcan de Su conocimiento sino aquello que Él quiere [que abarquen].Su poder eterno se extiende sobre los cielos y sobre la tierra, y el mantenimiento de estos no le fatiga. Y Él es el altísimo, el grandioso.",
+          "ref": "Corán 2:255"
+        },
+        {
+          "t": "q",
+          "x": "Y [sabed] que toda adoración es debida [sólo] a Dios: ¡no invoquéis, pues, a nadie junto con Dios!",
+          "ref": "Corán 72:18"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Yo, yo Jehová; y fuera de mí no hay quien salve.» (Isaías 43:11)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No alabarán los muertos á JAH, ni cuantos descienden al silencio;» (Salmos 115:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿En qué difieren sobre la Biblia y su alteración?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El musulmán cree en el origen de los libros revelados: Dios reveló la Torá y el Evangelio, pero lo que tienen los del Libro sufrió copia y cambio, y el Corán los domina y atestigua; los católicos dicen que la Biblia es palabra inspirada sin error, y la Biblia misma menciona que la pluma de los escribas escribió mentira y que entró la alteración."
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "¡Ay de aquellos que escriben con sus manos [algo que alegan ser] la escritura divina, y luego dicen: “Esto viene de Dios, ”para obtener con ello un provecho insignificante!; ¡Ay de ellos por lo que han escrito sus manos! ¡Ay de ellos por lo que se han ganado!",
+          "ref": "Corán 2:79"
+        },
+        {
+          "t": "q",
+          "x": "Y no cubráis la verdad con falsedad, ni ocultéis la verdad a sabiendas;",
+          "ref": "Corán 2:42"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿Cómo decís: Nosotros somos sabios, y la ley de Jehová es con nosotros? Ciertamente, he aquí que en vano se cortó la pluma, por demás fueron los escribas.» (Jeremías 8:8)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,» (2 Timoteo 3:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿En qué difieren sobre la ley y la adoración?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Islam tiene una ley completa en asuntos, culto, comida y matrimonio, y cada musulmán adora a Dios directamente; los católicos tienen ley eclesiástica, misa y sacramentos dirigidos por la Iglesia; el Corán afirma que a cada comunidad le dimos ley y camino, y la Biblia manda adorar solo a Dios."
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "q",
+          "x": "HEMOS ASIGNADO a cada comunidad formas de adoración [distintas], que deberían observar. Así pues, [Oh creyente,] no permitas que esos [que siguen formas distintas a la tuya] te arrastren a disputar sobre esta cuestión, sino llama [a todos ellos] a tu Sustentador: pues, ciertamente, tú estás en verdad en el camino recto.",
+          "ref": "Corán 22:67"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vete, Satanás, que escrito está: Al Señor tu Dios adorarás y á él solo servirás.» (Mateo 4:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No tendrás dioses ajenos delante de mí.» (Éxodo 20:3)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يفترق المسلم والكاثوليكي في أصول كبرى: توحيد الله والثالوث، وعصمة الأنبياء، وطريق الخلاص، والشفاعة، وسلامة الكتاب من التحريف، والشريعة والعبادة. ويرد المسلم على كل ذلك بالقرآن والكتاب، مع بيان المحبة والاحترام وترك الحساب إلى الله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El musulmán y el católico difieren en grandes principios: el monoteísmo y la Trinidad, la protección de los profetas, el camino de la salvación, la intercesión, la integridad de la Biblia y la ley y la adoración. El musulmán responde con el Corán y la Biblia, con amor y respeto, dejando el juicio a Dios."
+        }
+      ]
+    }
+  }
+}

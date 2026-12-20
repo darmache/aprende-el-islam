@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0002",
+  "windowId": "catholics",
+  "number": 2,
+  "status": "published",
+  "titles": {
+    "ar": "نشأة الكنيسة الكاثوليكية",
+    "es": "Los orígenes de la Iglesia católica"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "نشأت الكنيسة الأولى من أتباع المسيح وتلاميذه في فلسطين، ثم انتشرت في المشرق واليونان وروما. وبمرور القرون تطورت البطريركيات القديمة، وبرزت روما كمرجع روحي في الغرب، وانفصلت عنها كنائس المشرق ثم ظهرت حركات إصلاح في الغرب. وتعرض هذه الدروس نشأة الكنيسة الكاثوليكية وتطورها التاريخي في ضوء الكتاب والقرآن."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La primera iglesia surgió de los seguidores y discípulos de Jesús en Palestina y se extendió por Oriente, Grecia y Roma. Con los siglos se desarrollaron los patriarcados antiguos, Roma destacó como referencia espiritual en Occidente y se separaron de ella las iglesias de Oriente, apareciendo luego movimientos de reforma. Estas lecciones estudian el origen y el desarrollo histórico de la Iglesia católica a la luz de la Biblia y del Corán."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: كيف تشكلت الكنيسة الأولى بعد المسيح؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: تشكلت من تلاميذ المسيح الذين تبعوه ودعوا الناس إلى التوبة وعبادة الله، وقد حمل المسيح إليهم البشارة كما ورد في الأناجيل، فاجتمعوا على التعليم والصلاة ومشاركة الطعام، ثم انتشروا في المدن يدعون إلى الإيمان."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوٓا۟ أَنصَارَ ٱللَّهِ كَمَا قَالَ عِيسَى ٱبْنُ مَرْيَمَ لِلْحَوَارِيِّۦنَ مَنْ أَنصَارِىٓ إِلَى ٱللَّهِ ۖ قَالَ ٱلْحَوَارِيُّونَ نَحْنُ أَنصَارُ ٱللَّهِ ۖ فَـَٔامَنَت طَّآئِفَةٌۭ مِّنۢ بَنِىٓ إِسْرَٰٓءِيلَ وَكَفَرَت طَّآئِفَةٌۭ ۖ فَأَيَّدْنَا ٱلَّذِينَ ءَامَنُوا۟ عَلَىٰ عَدُوِّهِمْ فَأَصْبَحُوا۟ ظَٰهِرِينَ",
+          "ref": "الصف: 14"
+        },
+        {
+          "t": "q",
+          "x": "۞ فَلَمَّآ أَحَسَّ عِيسَىٰ مِنْهُمُ ٱلْكُفْرَ قَالَ مَنْ أَنصَارِىٓ إِلَى ٱللَّهِ ۖ قَالَ ٱلْحَوَارِيُّونَ نَحْنُ أَنصَارُ ٱللَّهِ ءَامَنَّا بِٱللَّهِ وَٱشْهَدْ بِأَنَّا مُسْلِمُونَ",
+          "ref": "ال عمران: 52"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَانُوا يُواظِبُونَ عَلَى تَعْلِيمِ ٱلرُّسُلِ، وَٱلشَّرِكَةِ، وَكَسْرِ ٱلْخُبْزِ، وَٱلصَّلَوَاتِ.» (أعمال الرسل 2:42)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: كيف أصبحت روما مركزًا للمسيحية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: انتقل الكرسي الرسولي إلى روما بحسب التقليد الكاثوليكي، ونمت مكانة أساقفتها بعد اضطهاد طويل واعتراف الإمبراطورية بالمسيحية، فصارت روما أقوى مركز ديني في الغرب، ويرى الكاثوليك في قول المسيح لبطرس: أنت بطرس وعلى هذه الصخرة أبني كنيستي، سندًا لرئاستها."
+        },
+        {
+          "t": "q",
+          "x": "وَمَا تَفَرَّقُوٓا۟ إِلَّا مِنۢ بَعْدِ مَا جَآءَهُمُ ٱلْعِلْمُ بَغْيًۢا بَيْنَهُمْ ۚ وَلَوْلَا كَلِمَةٌۭ سَبَقَتْ مِن رَّبِّكَ إِلَىٰٓ أَجَلٍۢ مُّسَمًّۭى لَّقُضِىَ بَيْنَهُمْ ۚ وَإِنَّ ٱلَّذِينَ أُورِثُوا۟ ٱلْكِتَٰبَ مِنۢ بَعْدِهِمْ لَفِى شَكٍّۢ مِّنْهُ مُرِيبٍۢ",
+          "ref": "الشورى: 14"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَنَا أَقُولُ لَكَ أَيْضًا: أَنْتَ بُطْرُسُ، وَعَلَى هَذِهِ ٱلصَّخْرَةِ أَبْنِي كَنِيسَتِي، وَأَبْوَابُ ٱلْجَحِيمِ لَنْ تَقْوَى عَلَيْهَا.» (متى 16:18)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَكِنَّكُمْ سَتَنَالُونَ قُوَّةً مَتَى حَلَّ ٱلرُّوحُ ٱلْقُدُسُ عَلَيْكُمْ، وَتَكُونُونَ لِي شُهُودًا فِي أُورُشَلِيمَ وَفِي كُلِّ ٱلْيَهُودِيَّةِ وَٱلسَّامِرَةِ وَإِلَى أَقْصَى ٱلْأَرْضِ».» (أعمال الرسل 1:8)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما موقف القرآن من انقسام الكنيسة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يبين القرآن أن الناس كانوا أمة واحدة فاختلفوا، وأن أهل الكتاب لم يتفرقوا إلا من بعد ما جاءهم العلم بغيًا بينهم، ويذكر أن الله أمر بالاعتصام بحبله جميعًا ونهى عن التفرق، وهذا ما وقع في تاريخ الكنيسة من انقسامات وطوائف."
+        },
+        {
+          "t": "q",
+          "x": "كَانَ ٱلنَّاسُ أُمَّةًۭ وَٰحِدَةًۭ فَبَعَثَ ٱللَّهُ ٱلنَّبِيِّۦنَ مُبَشِّرِينَ وَمُنذِرِينَ وَأَنزَلَ مَعَهُمُ ٱلْكِتَٰبَ بِٱلْحَقِّ لِيَحْكُمَ بَيْنَ ٱلنَّاسِ فِيمَا ٱخْتَلَفُوا۟ فِيهِ ۚ وَمَا ٱخْتَلَفَ فِيهِ إِلَّا ٱلَّذِينَ أُوتُوهُ مِنۢ بَعْدِ مَا جَآءَتْهُمُ ٱلْبَيِّنَٰتُ بَغْيًۢا بَيْنَهُمْ ۖ فَهَدَى ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ لِمَا ٱخْتَلَفُوا۟ فِيهِ مِنَ ٱلْحَقِّ بِإِذْنِهِۦ ۗ وَٱللَّهُ يَهْدِى مَن يَشَآءُ إِلَىٰ صِرَٰطٍۢ مُّسْتَقِيمٍ",
+          "ref": "البقرة: 213"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَكُونُوا۟ كَٱلَّذِينَ تَفَرَّقُوا۟ وَٱخْتَلَفُوا۟ مِنۢ بَعْدِ مَا جَآءَهُمُ ٱلْبَيِّنَٰتُ ۚ وَأُو۟لَٰٓئِكَ لَهُمْ عَذَابٌ عَظِيمٌۭ",
+          "ref": "ال عمران: 105"
+        },
+        {
+          "t": "q",
+          "x": "وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًۭا وَلَا تَفَرَّقُوا۟ ۚ وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءًۭ فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِۦٓ إِخْوَٰنًۭا وَكُنتُمْ عَلَىٰ شَفَا حُفْرَةٍۢ مِّنَ ٱلنَّارِ فَأَنقَذَكُم مِّنْهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَهْتَدُونَ",
+          "ref": "ال عمران: 103"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَعَلِمَ يَسُوعُ أَفْكَارَهُمْ، وَقَالَ لَهُمْ: «كُلُّ مَمْلَكَةٍ مُنْقَسِمَةٍ عَلَى ذَاتِهَا تُخْرَبُ، وَكُلُّ مَدِينَةٍ أَوْ بَيْتٍ مُنْقَسِمٍ عَلَى ذَاتِهِ لَا يَثْبُتُ.» (متى 12:25)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما الذي ميز الكنيسة الكاثوليكية عبر التاريخ؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: تميزت الكاثوليكية بسلطة مركزية في البابا، وبنظام الأسرار السبعة والتقليد الكنسي، ثم انعقد مجمع ترنت ردًا على الإصلاح البروتستانتي فأكد كثيرًا من عقائدها وممارساتها التي أنكرها المصلحون."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلَّذِينَ فَرَّقُوا۟ دِينَهُمْ وَكَانُوا۟ شِيَعًۭا لَّسْتَ مِنْهُمْ فِى شَىْءٍ ۚ إِنَّمَآ أَمْرُهُمْ إِلَى ٱللَّهِ ثُمَّ يُنَبِّئُهُم بِمَا كَانُوا۟ يَفْعَلُونَ",
+          "ref": "الأنعام: 159"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَبَاطِلًا يَعْبُدُونَنِي وَهُمْ يُعَلِّمُونَ تَعَالِيمَ هِيَ وَصَايَا ٱلنَّاسِ.» (مرقس 7:7)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما أثر الإمبراطورية الرومانية في الكنيسة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لما اعترف الإمبراطور قسطنطين بالمسيحية في القرن الرابع تحولت من دين مضطهد إلى دين الدولة، فدخل فيها من لم يتجرد للإيمان، وتداخلت السلطتان الدينية والسياسية، ثم انتقلت العاصمة إلى القسطنطينية ونشط مركز روما في الغرب."
+        },
+        {
+          "t": "q",
+          "x": "مَا تَعْبُدُونَ مِن دُونِهِۦٓ إِلَّآ أَسْمَآءًۭ سَمَّيْتُمُوهَآ أَنتُمْ وَءَابَآؤُكُم مَّآ أَنزَلَ ٱللَّهُ بِهَا مِن سُلْطَٰنٍ ۚ إِنِ ٱلْحُكْمُ إِلَّا لِلَّهِ ۚ أَمَرَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ ۚ ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+          "ref": "يوسف: 40"
+        },
+        {
+          "t": "q",
+          "x": "أَمْ لَهُمْ شُرَكَٰٓؤُا۟ شَرَعُوا۟ لَهُم مِّنَ ٱلدِّينِ مَا لَمْ يَأْذَنۢ بِهِ ٱللَّهُ ۚ وَلَوْلَا كَلِمَةُ ٱلْفَصْلِ لَقُضِىَ بَيْنَهُمْ ۗ وَإِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌۭ",
+          "ref": "الشورى: 21"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ بُطْرُسُ وَٱلرُّسُلُ وَقَالُوا: «يَنْبَغِي أَنْ يُطَاعَ ٱللهُ أَكْثَرَ مِنَ ٱلنَّاسِ.» (أعمال الرسل 5:29)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف نقرأ تاريخ الكنيسة قراءة نقدية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نقرأه بالعدل والإنصاف، فنذكر ما قامت به الكنيسة من خدمة المرضى والفقراء ونشر التعليم، ولا نغفل عن محاكم التفتيش والحملات الصليبية واضطهاد المخالفين، ونرد ذلك إلى انحراف البشر عن تعاليم المسيح لا إلى أصل الرسالة."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ لِلَّهِ شُهَدَآءَ بِٱلْقِسْطِ ۖ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ عَلَىٰٓ أَلَّا تَعْدِلُوا۟ ۚ ٱعْدِلُوا۟ هُوَ أَقْرَبُ لِلتَّقْوَىٰ ۖ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ خَبِيرٌۢ بِمَا تَعْمَلُونَ",
+          "ref": "المائـدة: 8"
+        },
+        {
+          "t": "q",
+          "x": "وَمَن يُشَاقِقِ ٱلرَّسُولَ مِنۢ بَعْدِ مَا تَبَيَّنَ لَهُ ٱلْهُدَىٰ وَيَتَّبِعْ غَيْرَ سَبِيلِ ٱلْمُؤْمِنِينَ نُوَلِّهِۦ مَا تَوَلَّىٰ وَنُصْلِهِۦ جَهَنَّمَ ۖ وَسَآءَتْ مَصِيرًا",
+          "ref": "النساء: 115"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَكُلُّ مَا تُرِيدُونَ أَنْ يَفْعَلَ ٱلنَّاسُ بِكُمُ ٱفْعَلُوا هَكَذَا أَنْتُمْ أَيْضًا بِهِمْ، لِأَنَّ هَذَا هُوَ ٱلنَّامُوسُ وَٱلْأَنْبِيَاءُ.» (متى 7:12)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Cómo se formó la primera iglesia después de Cristo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La formaron los discípulos de Jesús que le siguieron y llamaron a la gente a la penitencia y a adorar a Dios; Jesús les anunció la Buena Nueva como aparece en los evangelios, y ellos se reunían en la enseñanza, la oración y la mesa común, y luego salieron por las ciudades a predicar la fe."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Sed auxiliares [en la causa] de Dios –como dijo Jesús, hijo de María, a los vestidos de blanco: “¿Quiénes serán mis auxiliares en la causa de Dios?” –a lo que respondieron los vestidos de blanco: “¡Nosotros seremos [tus] auxiliares [en la causa] de Dios!” Y así [fue como] algunos de los hijos de Israel creyeron [en el apostolado de Jesús], mientras que otros negaron la verdad. Pero [ahora] hemos fortalecido a los que [realmente] han llegado a creer frente a sus enemigos: y han salido victoriosos.",
+          "ref": "Corán 61:14"
+        },
+        {
+          "t": "q",
+          "x": "Y cuando Jesús percibió su negativa a aceptar la verdad, preguntó: \"¿Quienes serán mis auxiliares en la causa de Dios?\"Los vestidos de blanco respondieron: \"¡Nosotros seremos [tus] auxiliares [en la causa] de Dios! ¡Creemos en Dios: sé testigo de que nos hemos sometido a Él!",
+          "ref": "Corán 3:52"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y perseveraban en la doctrina de los apóstoles, y en la comunión, y en el partimiento del pan, y en las oraciones.» (Hechos 2:42)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cómo llegó Roma a ser centro del cristianismo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Según la tradición católica la sede apostólica pasó a Roma, y la posición de sus obispos creció tras una larga persecución y el reconocimiento imperial del cristianismo, hasta ser Roma el centro religioso más fuerte de Occidente; los católicos ven en el dicho de Jesús a Pedro: tú eres Pedro y sobre esta piedra edificaré mi iglesia, el fundamento de su primacía."
+        },
+        {
+          "t": "q",
+          "x": "Y [los seguidores de revelaciones anteriores] sólo rompieron su unidad después de haber llegado a conocer [la verdad], por envidias entre ellos. Y de no haber sido por un decreto previo de tu Sustentador, [que posponía toda decisión] hasta un plazo fijado [por Él], en verdad habría sido decidido todo entre ellos [desde un principio]. Pues [ahora], ciertamente los que han heredado su escritura divina de los que les precedieron tienen serias dudas, y aun sospechas, acerca de lo que presagia.",
+          "ref": "Corán 42:14"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas yo también te digo, que tú eres Pedro, y sobre esta piedra edificaré mi iglesia; y las puertas del infierno no prevalecerán contra ella.» (Mateo 16:18)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas recibiréis la virtud del Espíritu Santo que vendrá sobre vosotros; y me sereís testigos en Jerusalem, y en toda Judea, y Samaria, y hasta lo último de la tierra.» (Hechos 1:8)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Qué dice el Corán de la división de las iglesias?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán explica que la humanidad era una sola comunidad y se dividió, y que la gente del Libro no se separó sino después de llegarles el conocimiento, por envidia entre ellos; manda aferrarse todos a la cuerda de Dios y prohíbe la división, como ocurrió en la historia de la Iglesia con cismas y confesiones."
+        },
+        {
+          "t": "q",
+          "x": "LA HUMANIDAD entera fue antaño una sola comunidad; [luego empezaron a discrepar --] y entonces Dios les suscitó a los profetas como portadores de buenas nuevas y advertidores, y por medio de ellos les transmitió la revelación, como exposición de la verdad, para que juzgara entre los hombres en todo aquello sobre lo que discrepaban. Y precísamente aquellos a quienes había sido dada [esta revelación] empezaron, por envidias mutuas, a discrepar sobre su significado, después de haberles llegado todas las pruebas de la verdad. Pero Dios guió a los creyentes a la verdad sobre la que, con Su venia, discrepaban: pues Dios dirige al camino recto a quien quiere [ser guiado].",
+          "ref": "Corán 2:213"
+        },
+        {
+          "t": "q",
+          "x": "Y no seáis como aquellos que se dividieron y discreparon entre sí, después de haberles llegado todas las pruebas de la verdad: a esos les aguarda un terrible castigo",
+          "ref": "Corán 3:105"
+        },
+        {
+          "t": "q",
+          "x": "Y aferráos, todos juntos, al pacto con Dios y no os separéis. Y recordad las bendiciones que Dios os ha concedido: y cómo, cuando erais enemigos, unió vuestros corazones, de forma que por Su bendición habéis llegado a ser hermanos; y [cómo, cuando] estabais al borde de un abismo de fuego, os libró de él.Así os explica Dios Sus mensajes, para que podáis hallar la guía,",
+          "ref": "Corán 3:103"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús, como sabía los pensamientos de ellos, les dijo: Todo reino dividido contra sí mismo, es desolado; y toda ciudad ó casa dividida contra sí misma, no permanecerá.» (Mateo 12:25)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Qué distinguió a la Iglesia católica a lo largo de la historia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El catolicismo se distinguió por la autoridad central del papa, por los siete sacramentos y la tradición eclesiástica; después el concilio de Trento respondió a la Reforma protestante reafirmando muchas de sus doctrinas y prácticas que los reformadores rechazaban."
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, con aquellos que han roto la unidad de su religión convirtiéndose en sectas, tú nada tienes que ver. En verdad, su caso se remite a Dios: y, en su momento, Él les hará entender lo que hacían.",
+          "ref": "Corán 6:159"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y en vano me honran, enseñando como doctrinas mandamientos de hombres.» (Marcos 7:7)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Qué efecto tuvo el Imperio romano en la Iglesia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Cuando el emperador Constantino reconoció el cristianismo en el siglo cuarto, pasó de religión perseguida a religión del Estado: entraron en ella muchos sin fe sincera, se mezclaron el poder religioso y el político, la capital pasó a Constantinopla y cobró fuerza el centro de Roma en Occidente."
+        },
+        {
+          "t": "q",
+          "x": "“Todo lo que adoráis en vez de Dios no son sino nombres [vacíos] que habéis inventado --vosotros y vuestros antepasados-- [y] para los cuales Dios no ha hecho descender autorización alguna. El dictamen [de qué es cierto y qué falso] pertenece sólo a Dios --[y] Él ha ordenado que no adoréis a nada excepto a Él; esta es la [única] fe verdadera; pero la mayoría de la gente no lo sabe.",
+          "ref": "Corán 12:40"
+        },
+        {
+          "t": "q",
+          "x": "¿Es que [esos que desean sólo esta vida] creen en fuerzas que supuestamente tienen parte en la divinidad de Dios, las cuales les imponen como ley moral algo que Dios no ha sancionado?Pero de no ser por el decreto [divino] del juicio final, todo habría sido en verdad decidido entre ellos [en esta vida]: realmente, un castigo doloroso aguarda a los malhechores [en la Otra Vida].",
+          "ref": "Corán 42:21"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo Pedro y los apóstoles, dijeron: Es menester obedecer á Dios antes que á los hombres.» (Hechos 5:29)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo leer críticamente la historia de la Iglesia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Lo leemos con justicia y equidad: recordamos la labor de la Iglesia al servir a enfermos y pobres y difundir la enseñanza, y no ocultamos la Inquisición, las cruzadas ni la persecución de los disidentes, atribuyéndolo a la desviación de los hombres respecto a las enseñanzas de Cristo, no al origen del mensaje."
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Sed firmes en vuestra lealtad a Dios, dando testimonio de la verdad con toda equidad; y que el odio hacia otros no os haga desviaros de la justicia. Sed justos: esto es lo más afín a la consciencia de Dios. Y manteneos conscientes de Dios: en verdad, Dios está bien informado de todo cuanto hacéis.",
+          "ref": "Corán 5:8"
+        },
+        {
+          "t": "q",
+          "x": "Pero a aquel que, después de habérsele concedido la guía, se aparta del Enviado y sigue un camino distinto al de los creyentes --le dejaremos con lo que ha elegido, y le haremos sufrir el infierno: ¡que horrible destino!",
+          "ref": "Corán 4:115"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.» (Mateo 7:12)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "نشأت الكنيسة الأولى من تلاميذ المسيح، ثم برزت روما مركزًا لها في الغرب، وتطورت الكاثوليكية عبر التاريخ بالمجالس والتقليد حتى صارت أكبر الطوائف المسيحية."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La primera iglesia nació de los discípulos de Jesús, luego destacó Roma como su centro en Occidente, y el catolicismo se desarrolló a través de concilios y tradición hasta ser la mayor confesión cristiana."
+        }
+      ]
+    }
+  }
+}

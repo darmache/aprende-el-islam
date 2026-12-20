@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0097",
+  "windowId": "catholics",
+  "number": 97,
+  "status": "published",
+  "titles": {
+    "ar": "الفقر والعمل والعدل الاجتماعي",
+    "es": "La pobreza, el trabajo y la justicia social"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يعالج الدرس نظرة الإسلام والكنيسة إلى الفقر والفقراء، وقيمة العمل والكسب الحلال، ومبدأ العدالة الاجتماعية والزكاة والصدقة، وحكم الربا وأثره في الفقر، والتعاون المشترك في خدمة المحتاجين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La lección trata la visión del Islam y de la Iglesia sobre la pobreza y los pobres, el valor del trabajo y la ganancia lícita, el principio de justicia social, la limosna obligatoria y voluntaria, la usura y su efecto en la pobreza, y la cooperación común al servicio de los necesitados."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما موقف الإسلام من الفقر والفقراء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يجعل الإسلام الفقر ابتلاءً ويمدح الصابرين عليه، ويأمر بإعطاء الفقير حقه، ويجعل كفالة اليتيم والمسكين من البر، وشرع الزكاة حقًا معلومًا للفقراء، والقرآن يجعل إطعام المسكين من صفات الأبرار، والكتاب يأمر بإكرام الفقير وإقامة العدل له."
+        },
+        {
+          "t": "q",
+          "x": "۞ لَّيْسَ ٱلْبِرَّ أَن تُوَلُّوا۟ وُجُوهَكُمْ قِبَلَ ٱلْمَشْرِقِ وَٱلْمَغْرِبِ وَلَٰكِنَّ ٱلْبِرَّ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَٱلْمَلَٰٓئِكَةِ وَٱلْكِتَٰبِ وَٱلنَّبِيِّۦنَ وَءَاتَى ٱلْمَالَ عَلَىٰ حُبِّهِۦ ذَوِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينَ وَٱبْنَ ٱلسَّبِيلِ وَٱلسَّآئِلِينَ وَفِى ٱلرِّقَابِ وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰةَ وَٱلْمُوفُونَ بِعَهْدِهِمْ إِذَا عَٰهَدُوا۟ ۖ وَٱلصَّٰبِرِينَ فِى ٱلْبَأْسَآءِ وَٱلضَّرَّآءِ وَحِينَ ٱلْبَأْسِ ۗ أُو۟لَٰٓئِكَ ٱلَّذِينَ صَدَقُوا۟ ۖ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُتَّقُونَ",
+          "ref": "البقرة: 177"
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّمَا ٱلصَّدَقَٰتُ لِلْفُقَرَآءِ وَٱلْمَسَٰكِينِ وَٱلْعَٰمِلِينَ عَلَيْهَا وَٱلْمُؤَلَّفَةِ قُلُوبُهُمْ وَفِى ٱلرِّقَابِ وَٱلْغَٰرِمِينَ وَفِى سَبِيلِ ٱللَّهِ وَٱبْنِ ٱلسَّبِيلِ ۖ فَرِيضَةًۭ مِّنَ ٱللَّهِ ۗ وَٱللَّهُ عَلِيمٌ حَكِيمٌۭ",
+          "ref": "التوبة: 60"
+        },
+        {
+          "t": "q",
+          "x": "وَفِىٓ أَمْوَٰلِهِمْ حَقٌّۭ لِّلسَّآئِلِ وَٱلْمَحْرُومِ",
+          "ref": "الذاريات: 19"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ لَا تُفْقَدُ ٱلْفُقَرَاءُ مِنَ ٱلْأَرْضِ. لِذَلِكَ أَنَا أُوصِيكَ قَائِلًا: ٱفْتَحْ يَدَكَ لِأَخِيكَ ٱلْمِسْكِينِ وَٱلْفَقِيرِ فِي أَرْضِكَ.» (تثنية 15:11)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَيُجِيبُ ٱلْمَلِكُ وَيَقُولُ لَهُمُ: ٱلْحَقَّ أَقُولُ لَكُمْ: بِمَا أَنَّكُمْ فَعَلْتُمُوهُ بِأَحَدِ إِخْوَتِي هَؤُلَاءِ ٱلْأَصَاغِرِ، فَبِي فَعَلْتُمْ.» (متى 25:40)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما قيمة العمل والكسب الحلال في الإسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: العمل عبادة وسبب للرزق، والكسب الحلال واجب على القادر، والبطالة والاحتيال مذمومان، ويحرم الغش والربا والاحتكار، ويستحب الإتقان والأمانة وأداء الأجور، والقرآن يأمر بإتقان العمل وبالسعي في الأرض بعد الصلاة، ويبين أن الله يحب المحسنين، والكتاب يمدح العامل الأمين."
+        },
+        {
+          "t": "q",
+          "x": "فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُوا۟ فِى ٱلْأَرْضِ وَٱبْتَغُوا۟ مِن فَضْلِ ٱللَّهِ وَٱذْكُرُوا۟ ٱللَّهَ كَثِيرًۭا لَّعَلَّكُمْ تُفْلِحُونَ",
+          "ref": "الجمعة: 10"
+        },
+        {
+          "t": "q",
+          "x": "وَٱبْتَغِ فِيمَآ ءَاتَىٰكَ ٱللَّهُ ٱلدَّارَ ٱلْءَاخِرَةَ ۖ وَلَا تَنسَ نَصِيبَكَ مِنَ ٱلدُّنْيَا ۖ وَأَحْسِن كَمَآ أَحْسَنَ ٱللَّهُ إِلَيْكَ ۖ وَلَا تَبْغِ ٱلْفَسَادَ فِى ٱلْأَرْضِ ۖ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْمُفْسِدِينَ",
+          "ref": "القصص: 77"
+        },
+        {
+          "t": "q",
+          "x": "وَيْلٌۭ لِّلْمُطَفِّفِينَ",
+          "ref": "المطففين: 1"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طَالِبِينَ لَيْلًا وَنَهَارًا أَوْفَرَ طَلَبٍ، أَنْ نَرَى وُجُوهَكُمْ، وَنُكَمِّلَ نَقَائِصَ إِيمَانِكُمْ.» (1 تسالونيكي 3:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هُوَذَا أُجْرَةُ ٱلْفَعَلَةِ ٱلَّذِينَ حَصَدُوا حُقُولَكُمُ، ٱلْمَبْخُوسَةُ مِنْكُمْ تَصْرُخُ، وَصِيَاحُ ٱلْحَصَّادِينَ قَدْ دَخَلَ إِلَى أُذْنَيْ رَبِّ ٱلْجُنُودِ.» (يعقوب 5:4)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما موقف الكنيسة الكاثوليكية من الفقر؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: تعليم الكنيسة الاجتماعي يدعو إلى الخيار التفضيلي للفقراء، ويندد بالظلم والاستغلال، ويطالب بالعدالة والرحمة، ويؤكد أن الخيرات ملك لله وأنها أمانة، والإسلام يوافق على مبدأ التكافل ويجعل الزكاة حقًا للفقراء، والقرآن يجعل إطعام المسكين في يوم ذي مسغبة من أفضل القربات، والكتاب يأمر بالإحسان إلى المساكين."
+        },
+        {
+          "t": "q",
+          "x": "أَوْ إِطْعَٰمٌۭ فِى يَوْمٍۢ ذِى مَسْغَبَةٍۢ",
+          "ref": "البلد: 14"
+        },
+        {
+          "t": "q",
+          "x": "أَوْ مِسْكِينًۭا ذَا مَتْرَبَةٍۢ",
+          "ref": "البلد: 16"
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّمَا ٱلصَّدَقَٰتُ لِلْفُقَرَآءِ وَٱلْمَسَٰكِينِ وَٱلْعَٰمِلِينَ عَلَيْهَا وَٱلْمُؤَلَّفَةِ قُلُوبُهُمْ وَفِى ٱلرِّقَابِ وَٱلْغَٰرِمِينَ وَفِى سَبِيلِ ٱللَّهِ وَٱبْنِ ٱلسَّبِيلِ ۖ فَرِيضَةًۭ مِّنَ ٱللَّهِ ۗ وَٱللَّهُ عَلِيمٌ حَكِيمٌۭ",
+          "ref": "التوبة: 60"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ لَا تُفْقَدُ ٱلْفُقَرَاءُ مِنَ ٱلْأَرْضِ. لِذَلِكَ أَنَا أُوصِيكَ قَائِلًا: ٱفْتَحْ يَدَكَ لِأَخِيكَ ٱلْمِسْكِينِ وَٱلْفَقِيرِ فِي أَرْضِكَ.» (تثنية 15:11)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَيُجِيبُ ٱلْمَلِكُ وَيَقُولُ لَهُمُ: ٱلْحَقَّ أَقُولُ لَكُمْ: بِمَا أَنَّكُمْ فَعَلْتُمُوهُ بِأَحَدِ إِخْوَتِي هَؤُلَاءِ ٱلْأَصَاغِرِ، فَبِي فَعَلْتُمْ.» (متى 25:40)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما هي العدالة الاجتماعية في الإسلام؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هي أن يأخذ كل ذي حق حقه، ويحرم الظلم والغش والتطفيف، ويوزع الثروة بالكسب الحلال والزكاة والصدقة، وتكفل الدولة والمعاملة الحسنة للضعفاء، ويأمر القرآن بالعدل والإحسان وإيتاء ذي القربى، ويبين أن الله يحب المقسطين، والكتاب يأمر بالعدل للمحبة ولا يحابي الوجه."
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّ ٱللَّهَ يَأْمُرُ بِٱلْعَدْلِ وَٱلْإِحْسَٰنِ وَإِيتَآئِ ذِى ٱلْقُرْبَىٰ وَيَنْهَىٰ عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ وَٱلْبَغْىِ ۚ يَعِظُكُمْ لَعَلَّكُمْ تَذَكَّرُونَ",
+          "ref": "النحل: 90"
+        },
+        {
+          "t": "q",
+          "x": "وَأَقِيمُوا۟ ٱلْوَزْنَ بِٱلْقِسْطِ وَلَا تُخْسِرُوا۟ ٱلْمِيزَانَ",
+          "ref": "الرحمن: 9"
+        },
+        {
+          "t": "q",
+          "x": "۞ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ بِٱلْقِسْطِ شُهَدَآءَ لِلَّهِ وَلَوْ عَلَىٰٓ أَنفُسِكُمْ أَوِ ٱلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ ۚ إِن يَكُنْ غَنِيًّا أَوْ فَقِيرًۭا فَٱللَّهُ أَوْلَىٰ بِهِمَا ۖ فَلَا تَتَّبِعُوا۟ ٱلْهَوَىٰٓ أَن تَعْدِلُوا۟ ۚ وَإِن تَلْوُۥٓا۟ أَوْ تُعْرِضُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًۭا",
+          "ref": "النساء: 135"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««لَا تَظْلِمْ أَجِيرًا مِسْكِينًا وَفَقِيرًا مِنْ إِخْوَتِكَ أَوْ مِنَ ٱلْغُرَبَاءِ ٱلَّذِينَ فِي أَرْضِكَ، فِي أَبْوَابِكَ.» (تثنية 24:14)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««لَا تُقْرِضْ أَخَاكَ بِرِبًا، رِبَا فِضَّةٍ، أَوْ رِبَا طَعَامٍ، أَوْ رِبَا شَيْءٍ مَّا مِمَّا يُقْرَضُ بِرِبًا،» (تثنية 23:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما حكم الربا وأثره على الفقراء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: الربا محرم قطعًا في الإسلام لأنه يزيد الغني فقرًا ويرهن الفقير، وقد توعد القرآن آكله بالحرب، وأمر بترك ما بقي منه والتوبة والصدقة، ويحرم على المسلم أخذ الربا وإعطاؤه والكتابة عليه، والقرآن يمحق الربا ويربي الصدقات، والكتاب ينهى عن أخذ الربا من الفقير."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ يَأْكُلُونَ ٱلرِّبَوٰا۟ لَا يَقُومُونَ إِلَّا كَمَا يَقُومُ ٱلَّذِى يَتَخَبَّطُهُ ٱلشَّيْطَٰنُ مِنَ ٱلْمَسِّ ۚ ذَٰلِكَ بِأَنَّهُمْ قَالُوٓا۟ إِنَّمَا ٱلْبَيْعُ مِثْلُ ٱلرِّبَوٰا۟ ۗ وَأَحَلَّ ٱللَّهُ ٱلْبَيْعَ وَحَرَّمَ ٱلرِّبَوٰا۟ ۚ فَمَن جَآءَهُۥ مَوْعِظَةٌۭ مِّن رَّبِّهِۦ فَٱنتَهَىٰ فَلَهُۥ مَا سَلَفَ وَأَمْرُهُۥٓ إِلَى ٱللَّهِ ۖ وَمَنْ عَادَ فَأُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلنَّارِ ۖ هُمْ فِيهَا خَٰلِدُونَ",
+          "ref": "البقرة: 275"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَذَرُوا۟ مَا بَقِىَ مِنَ ٱلرِّبَوٰٓا۟ إِن كُنتُم مُّؤْمِنِينَ",
+          "ref": "البقرة: 278"
+        },
+        {
+          "t": "q",
+          "x": "وَمَآ ءَاتَيْتُم مِّن رِّبًۭا لِّيَرْبُوَا۟ فِىٓ أَمْوَٰلِ ٱلنَّاسِ فَلَا يَرْبُوا۟ عِندَ ٱللَّهِ ۖ وَمَآ ءَاتَيْتُم مِّن زَكَوٰةٍۢ تُرِيدُونَ وَجْهَ ٱللَّهِ فَأُو۟لَٰٓئِكَ هُمُ ٱلْمُضْعِفُونَ",
+          "ref": "الروم: 39"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ أَقْرَضْتَ فِضَّةً لِشَعْبِي ٱلْفَقِيرِ ٱلَّذِي عِنْدَكَ فَلَا تَكُنْ لَهُ كَٱلْمُرَابِي. لَا تَضَعُوا عَلَيْهِ رِبًا.» (خروج 22:25)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««لَا تُقْرِضْ أَخَاكَ بِرِبًا، رِبَا فِضَّةٍ، أَوْ رِبَا طَعَامٍ، أَوْ رِبَا شَيْءٍ مَّا مِمَّا يُقْرَضُ بِرِبًا،» (تثنية 23:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف يتعاون المسلم والكاثوليكي في خدمة الفقراء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يتعاونان في إطعام الجائع وكسوة العاري وإيواء المشرد ورعاية اليتيم وبناء المدارس والمستشفيات، وفي مقاومة الظلم والفساد، بلا مساومة على العقيدة ولا مشاركة في الحرام، والقرآن يأمر بالتعاون على البر والتقوى، ويقول لا ينهاكم الله عن الذين لم يقاتلوكم أن تبروهم، والكتاب يدعو إلى عمل المحبة والرحمة."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تُحِلُّوا۟ شَعَٰٓئِرَ ٱللَّهِ وَلَا ٱلشَّهْرَ ٱلْحَرَامَ وَلَا ٱلْهَدْىَ وَلَا ٱلْقَلَٰٓئِدَ وَلَآ ءَآمِّينَ ٱلْبَيْتَ ٱلْحَرَامَ يَبْتَغُونَ فَضْلًۭا مِّن رَّبِّهِمْ وَرِضْوَٰنًۭا ۚ وَإِذَا حَلَلْتُمْ فَٱصْطَادُوا۟ ۚ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ أَن صَدُّوكُمْ عَنِ ٱلْمَسْجِدِ ٱلْحَرَامِ أَن تَعْتَدُوا۟ ۘ وَتَعَاوَنُوا۟ عَلَى ٱلْبِرِّ وَٱلتَّقْوَىٰ ۖ وَلَا تَعَاوَنُوا۟ عَلَى ٱلْإِثْمِ وَٱلْعُدْوَٰنِ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۖ إِنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+          "ref": "المائـدة: 2"
+        },
+        {
+          "t": "q",
+          "x": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+          "ref": "الممتحنة: 8"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَٱلثَّانِيَةُ مِثْلُهَا: تُحِبُّ قَرِيبَكَ كَنَفْسِكَ.» (متى 22:39)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Cuál es la postura del Islam ante la pobreza y los pobres?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Islam ve la pobreza prueba y alaba a quien tiene paciencia, manda dar al pobre su derecho y cuenta cuidar al huérfano y al necesitado entre la bondad, y establece la limosna obligatoria como derecho conocido de los pobres; el Corán cuenta alimentar al necesitado entre los justos, y la Biblia manda honrar al pobre y hacerle justicia."
+        },
+        {
+          "t": "q",
+          "x": "La piedad verdadera no consiste en volver el rostro hacia el este o hacia el oeste --piadoso, en verdad, es quien cree en Dios, en el Último Día, en los ángeles, en la revelación y en los profetas; y gasta de lo que tiene --a pesar de su apego a ello-- en sus parientes, en los huérfanos, los necesitados, los viajeros, los mendigos y en rescatar a otros del sometimiento; es constante en la oración y paga el impuesto de purificación; y [piadosos en verdad son] los que, cuando prometen, cumplen sus promesas, y son pacientes en la desgracia, en la adversidad y en los momentos de peligro: esos son los que han sido fieles a su palabra, y esos son los que han sido conscientes de Dios.",
+          "ref": "Corán 2:177"
+        },
+        {
+          "t": "q",
+          "x": "Las ofrendas dadas por Dios son sólo para los pobres, los necesitados, los que se ocupan de ellas, aquellos cuyos corazones deben ser reconciliados, para la liberación de seres humanos de la esclavitud, [para] aquellos que están agobiados por deudas, [para toda lucha] por la causa de Dios y [para] el viajero: [esta es] una prescripción de Dios --y Dios es omnisciente, sabio.",
+          "ref": "Corán 9:60"
+        },
+        {
+          "t": "q",
+          "x": "y de sus bienes una parte era, por derecho, de los que pidieran [ayuda] o de quienes sufrieran privación.",
+          "ref": "Corán 51:19"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque no faltarán menesterosos de en medio de la tierra; por eso yo te mando, diciendo: Abrirás tu mano á tu hermano, á tu pobre, y á tu menesteroso en tu tierra.» (Deuteronomio 15:11)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo el Rey, les dirá: De cierto os digo que en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis.» (Mateo 25:40)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Qué valor tienen el trabajo y la ganancia lícita en el Islam?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El trabajo es adoración y causa del sustento, la ganancia lícita deber del capaz, y la ociosidad y el fraude son reprochables; prohíbe el engaño, la usura y el acaparamiento, y recomienda la perfección, la lealtad y pagar los salarios; el Corán manda obrar con excelencia y esforzarse tras la oración, dice que Dios ama a los bienhechores, y la Biblia alaba al trabajador fiel."
+        },
+        {
+          "t": "q",
+          "x": "Y cuando acabe la oración, dispersaos por la tierra y buscad [algo de] el favor de Dios; pero recordad a Dios con frecuencia, para que así alcancéis la felicidad.",
+          "ref": "Corán 62:10"
+        },
+        {
+          "t": "q",
+          "x": "¡Busca, mejor, [el bien de] la Otra Vida, por medio de lo que Dios te ha dado, sin olvidar, no obstante, tu [justa] parte en este vida; y haz el bien [a los demás] como Dios ha hecho el bien contigo; y no quieras sembrar la corrupción en la tierra: pues, ciertamente, Dios no ama a los que siembran la corrupción!\"",
+          "ref": "Corán 28:77"
+        },
+        {
+          "t": "q",
+          "x": "¡AY de los defraudadores:",
+          "ref": "Corán 83:1"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Orando de noche y de día con grande instancia, que veamos vuestro rostro, y que cumplamos lo que falta á vuestra fe?» (1 Tesalonicenses 3:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «He aquí, el jornal de los obreros que han segado vuestras tierras, el cual por engaño no les ha sido pagado de vosotros, clama; y los clamores de los que habían segado, han entrado en los oídos del Señor de los ejércitos.» (Santiago 5:4)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cuál es la postura de la Iglesia católica ante la pobreza?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La doctrina social de la Iglesia llama a la opción preferencial por los pobres, denuncia la injusticia y la explotación, afirma que los bienes son de Dios y depósito confiado; el Islam coincide en la solidaridad y hace de la limosna un derecho de los pobres; el Corán cuenta alimentar al necesitado en día de hambre entre las mejores obras, y la Biblia manda hacer bien a los pobres."
+        },
+        {
+          "t": "q",
+          "x": "o alimentar, en tiempos de escasez [propia],",
+          "ref": "Corán 90:14"
+        },
+        {
+          "t": "q",
+          "x": "o a un pobre [desconocido] tirado en el suelo –",
+          "ref": "Corán 90:16"
+        },
+        {
+          "t": "q",
+          "x": "Las ofrendas dadas por Dios son sólo para los pobres, los necesitados, los que se ocupan de ellas, aquellos cuyos corazones deben ser reconciliados, para la liberación de seres humanos de la esclavitud, [para] aquellos que están agobiados por deudas, [para toda lucha] por la causa de Dios y [para] el viajero: [esta es] una prescripción de Dios --y Dios es omnisciente, sabio.",
+          "ref": "Corán 9:60"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque no faltarán menesterosos de en medio de la tierra; por eso yo te mando, diciendo: Abrirás tu mano á tu hermano, á tu pobre, y á tu menesteroso en tu tierra.» (Deuteronomio 15:11)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo el Rey, les dirá: De cierto os digo que en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis.» (Mateo 25:40)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Qué es la justicia social en el Islam?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es que cada uno reciba su derecho, prohibiendo la injusticia, el engaño y el fraude en la medida, distribuyendo la riqueza con ganancia lícita, limosna obligatoria y voluntaria, y garantizando al débil trato justo; el Corán manda justicia, benevolencia y dar al pariente, dice que Dios ama a los justos, y la Biblia manda justicia imparcial."
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, Dios ordena la justicia, hacer el bien, y la generosidad para con el prójimo; y prohibe la indecencia y todo lo que va en contra de la razón, así como la envidia; [y] os exhorta [con insistencia] para que tengáis [todo esto] presente.",
+          "ref": "Corán 16:90"
+        },
+        {
+          "t": "q",
+          "x": "¡sopesad, pues, [vuestras acciones] con equidad, y no os quedéis cortos en la medida!",
+          "ref": "Corán 55:9"
+        },
+        {
+          "t": "q",
+          "x": "¡OH VOSOTROS que habéis llegado a creer! Sed firmes en establecer la justicia, dando testimonio de la verdad por Dios, aunque sea en contra vuestra o de vuestros padres y parientes. Tanto si la persona es rica o pobre, el derecho de Dios está por encima de los [derechos] de ambos. No sigáis, pues, vuestros propios deseos, no sea que os apartéis de la justicia: porque si alteráis [la verdad], u os evadís, ¡ciertamente, Dios está bien informado de todo cuanto hacéis!",
+          "ref": "Corán 4:135"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No hagas agravio al jornalero pobre y menesteroso, así de tus hermanos como de tus extranjeros que están en tu tierra en tus ciudades:» (Deuteronomio 24:14)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No tomarás de tu hermano logro de dinero, ni logro de comida, ni logro de cosa alguna de que se suele tomar.» (Deuteronomio 23:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cuál es la sentencia sobre la usura y su efecto en los pobres?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La usura está terminantemente prohibida en el Islam porque enriquece al rico y esclaviza al pobre; el Corán amenaza a quien la cobra con la guerra, manda dejar lo que quede de ella, arrepentirse y dar limosna, y prohíbe cobrarla, pagarla o escribirla; el Corán dice que Dios destruye la usura y hace crecer las limosnas, y la Biblia prohíbe cobrarla al pobre."
+        },
+        {
+          "t": "q",
+          "x": "LOS QUE devoran la usura se comportan como aquel a quien el toque de Satán ha sumido en el desconcierto; porque dicen: \"El comercio es una forma de usura\" --siendo así que Dios ha hecho lícito el comercio y ha prohibido la usura. Así pues, quien sea consciente de la advertencia de su Sustentador y desista [de la usura], podrá quedarse con sus ganancias pasadas y su caso queda en manos de Dios; pero los que reincidan --¡esos están destinados al fuego y en él permanecerán!",
+          "ref": "Corán 2:275"
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! Sed conscientes de Dios y renunciad a todas las ganancias de la usura que tengáis pendientes, si sois [verdaderamente] creyentes;",
+          "ref": "Corán 2:278"
+        },
+        {
+          "t": "q",
+          "x": "Y [recordad:] lo que deis con usura para que se incremente a costa de los bienes ajenos no [os] producirá incremento ante Dios mientras que lo que dais en limosnas, buscando la faz de Dios, [será bendecido por Él:] ¡pues son esos, precisamente, [los que buscan Su faz,] los que verán multiplicada su recompensa!",
+          "ref": "Corán 30:39"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si dieres á mi pueblo dinero emprestado, al pobre que está contigo, no te portarás con él como logrero, ni le impondrás usura.» (Éxodo 22:25)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No tomarás de tu hermano logro de dinero, ni logro de comida, ni logro de cosa alguna de que se suele tomar.» (Deuteronomio 23:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo cooperan musulmán y católico al servicio de los pobres?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Cooperan en dar de comer al hambriento, vestir al desnudo, albergar al sin hogar, cuidar al huérfano, construir escuelas y hospitales y combatir la injusticia y la corrupción, sin ceder en la fe ni participar en lo ilícito; el Corán manda cooperar en la bondad y no prohíbe ser buenos con quienes no nos combaten, y la Biblia llama a las obras de amor y misericordia."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh vosotros que habéis llegado a creer! No profanéis los símbolos que Dios ha establecido, ni el mes sagrado [de la Peregrinación], ni las ofrendas engalanadas, ni a quienes acuden al Templo Inviolable buscando el favor de su Sustentador y Su complacencia; y [sólo] una vez finalizada vuestra peregrinación podréis cazar.Y no dejéis que vuestro odio hacia aquellos que os impiden el acceso a la Casa Inviolable de Adoración os lleve a transgredir: sino al contrario, colaborad en fomentar la virtud y la consciencia de Dios, y no colaboréis en fomentar la maldad y la enemistad; y manteneos conscientes de Dios: ¡pues, ciertamente, Dios es severo castigando!",
+          "ref": "Corán 5:2"
+        },
+        {
+          "t": "q",
+          "x": "En cuanto a aquellos [incrédulos] que no os combaten por causa de [vuestra] religión, ni os expulsan de vuestros hogares, Dios no os prohibe que seáis amables y equitativos con ellos: pues, realmente, Dios ama a quienes son equitativos.",
+          "ref": "Corán 60:8"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y el segundo es semejante á éste: Amarás á tu prójimo como á ti mismo.» (Mateo 22:39)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يجعل الإسلام الفقر والغنى اختبارًا، ويشرع الزكاة والصدقة والكسب الحلال ويحرم الربا والغش. وتدعو الكنيسة إلى خيار الفقراء والعدالة الاجتماعية. ويجتمع المسلم والكاثوليكي في الرحمة بالمحتاج ومقاومة الظلم، ويتعاونان في الخير دون مساومة على العقيدة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "El Islam ve pobreza y riqueza prueba, establece la limosna y la ganancia lícita y prohíbe la usura y el fraude. La Iglesia llama a la opción por los pobres y la justicia social. Musulmán y católico coinciden en la compasión por el necesitado y combatir la injusticia, y cooperan en el bien sin ceder en la fe."
+        }
+      ]
+    }
+  }
+}

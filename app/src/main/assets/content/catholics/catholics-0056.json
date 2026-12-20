@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0056",
+  "windowId": "catholics",
+  "number": 56,
+  "status": "published",
+  "titles": {
+    "ar": "نزول المسيح إلى الجحيم",
+    "es": "La bajada de Cristo a los infiernos"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "نزول المسيح إلى الجحيم بند في قانون الإيمان الكاثوليكي، معناه أنه بعد موته وقبل قيامته نزل إلى عالم الأموات وأخرج منه الصالحين. ويعرض الدرس معنى هذا البند وأدلته عندهم ومن أخرجهم، ثم موقف القرآن والإسلام من الصلب والنزول."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La bajada de Cristo a los infiernos es un artículo del credo católico: tras su muerte y antes de su resurrección descendió al mundo de los muertos y sacó de él a los justos. La lección expone el sentido de este artículo, sus pruebas según ellos y a quiénes sacó, y luego la postura del Corán y del Islam ante la crucifixión y el descenso."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ماذا يعني نزول المسيح إلى الجحيم في قانون الإيمان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يعني أن المسيح بعد موته وقبل قيامته نزل بروحه إلى مكان أرواح الموتى، لا إلى جحيم المعذبين، بل إلى موضع الصالحين من العهد القديم، فأعلن لهم تمام الخلاص، وهذا البند مذكور في قانون الإيمان المعروف بقانون الرسل."
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَ ٱللَّهُ يَٰعِيسَىٰٓ إِنِّى مُتَوَفِّيكَ وَرَافِعُكَ إِلَىَّ وَمُطَهِّرُكَ مِنَ ٱلَّذِينَ كَفَرُوا۟ وَجَاعِلُ ٱلَّذِينَ ٱتَّبَعُوكَ فَوْقَ ٱلَّذِينَ كَفَرُوٓا۟ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ ۖ ثُمَّ إِلَىَّ مَرْجِعُكُمْ فَأَحْكُمُ بَيْنَكُمْ فِيمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "ال عمران: 55"
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّكَ لَنْ تَتْرُكَ نَفْسِي فِي ٱلْهَاوِيَةِ وَلَا تَدَعَ قُدُّوسَكَ يَرَى فَسَادًا.» (أعمال الرسل 2:27)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ كَمَا كَانَ يُونَانُ فِي بَطْنِ ٱلْحُوتِ ثَلَاثَةَ أَيَّامٍ وَثَلَاثَ لَيَالٍ، هَكَذَا يَكُونُ ٱبْنُ ٱلْإِنْسَانِ فِي قَلْبِ ٱلْأَرْضِ ثَلَاثَةَ أَيَّامٍ وَثَلَاثَ لَيَالٍ.» (متى 12:40)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: من هم الصالحون الذين أخرجهم المسيح من الجحيم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يرون أنهم المؤمنون الذين ماتوا قبل صلب المسيح من عهد آدم إلى عصره: الأنبياء والصالحون كآدم ونوح وإبراهيم وموسى وداود ويوحنا المعمدان، وكانوا في انتظار الفداء، فلما نزل إليهم أخرجهم إلى النعيم، والقرآن يبين أن الشهداء والصالحين أحياء عند الله."
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَحْسَبَنَّ ٱلَّذِينَ قُتِلُوا۟ فِى سَبِيلِ ٱللَّهِ أَمْوَٰتًۢا ۚ بَلْ أَحْيَآءٌ عِندَ رَبِّهِمْ يُرْزَقُونَ",
+          "ref": "ال عمران: 169"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَقُولُوا۟ لِمَن يُقْتَلُ فِى سَبِيلِ ٱللَّهِ أَمْوَٰتٌۢ ۚ بَلْ أَحْيَآءٌۭ وَلَٰكِن لَّا تَشْعُرُونَ",
+          "ref": "البقرة: 154"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَهَؤُلَاءِ كُلُّهُمْ، مَشْهُودًا لَهُمْ بِٱلْإِيمَانِ، لَمْ يَنَالُوا ٱلْمَوْعِدَ،» (عبرانيين 11:39)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذْ سَبَقَ ٱللهُ فَنَظَرَ لَنَا شَيْئًا أَفْضَلَ، لِكَيْ لَا يُكْمَلُوا بِدُونِنَا.» (عبرانيين 11:40)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: هل كان نزول المسيح إلى الجحيم عقيدة ثابتة عند القدماء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نعم، ذكره آباء الكنيسة القدماء مثل إيرينيوس وترتليانوس، وتضمنه قانون الإيمان الذي تلتزمه الكنيسة، وشرحه اللاهوتيون بأنه بشارة للصالحين وانتظارهم للفداء، ثم صار موضوعًا للتصوير في العصور الوسطى."
+        },
+        {
+          "t": "q",
+          "x": "كُلُّ نَفْسٍۢ ذَآئِقَةُ ٱلْمَوْتِ ۗ وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ ٱلْقِيَٰمَةِ ۖ فَمَن زُحْزِحَ عَنِ ٱلنَّارِ وَأُدْخِلَ ٱلْجَنَّةَ فَقَدْ فَازَ ۗ وَمَا ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا مَتَٰعُ ٱلْغُرُورِ",
+          "ref": "ال عمران: 185"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَالَ لَهَا يَسُوعُ: «أَنَا هُوَ ٱلْقِيَامَةُ وَٱلْحَيَاةُ. مَنْ آمَنَ بِي وَلَوْ مَاتَ فَسَيَحْيَا،» (يوحنا 11:25)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما الفرق بين نزول المسيح إلى الجحيم وقيامته؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: النزول كان بين موته ودفنه وقيامته، وفيه أعلن الخلاص لأرواح الصالحين، أما القيامة فقيام جسده من القبر في اليوم الثالث وظهوره للتلاميذ، فيؤمنون أن جسده لم يبق في القبر وأنه حي، والقرآن يقرر أنه ما قتلوه وما صلبوه وأن الله رفعه إليه."
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "q",
+          "x": "بَل رَّفَعَهُ ٱللَّهُ إِلَيْهِ ۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًۭا",
+          "ref": "النساء: 158"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَيْسَ هُوَ هَهُنَا، لِأَنَّهُ قَامَ كَمَا قَالَ! هَلُمَّا ٱنْظُرَا ٱلْمَوْضِعَ ٱلَّذِي كَانَ ٱلرَّبُّ مُضْطَجِعًا فِيهِ.» (متى 28:6)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكُلُّ مَنْ كَانَ حَيًّا وَآمَنَ بِي فَلَنْ يَمُوتَ إِلَى ٱلْأَبَدِ. أَتُؤْمِنِينَ بِهَذَا؟».» (يوحنا 11:26)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: لماذا يرد المسلم عقيدة نزول المسيح إلى الجحيم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لأنها مبنية على موته ودفنه، والقرآن ينفي صلبه وقتله ويقرر رفعه إلى الله، ولأنها تجعل الخلاص معلقًا بزيارة الأموات، والله الذي أحيا المسيح قادر على رفعه بلا موت، والمسلم يوقن أن المسيح عبد الله ورسوله وكلمته ألقاها إلى مريم."
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "q",
+          "x": "بَل رَّفَعَهُ ٱللَّهُ إِلَيْهِ ۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًۭا",
+          "ref": "النساء: 158"
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَ ٱللَّهُ يَٰعِيسَىٰٓ إِنِّى مُتَوَفِّيكَ وَرَافِعُكَ إِلَىَّ وَمُطَهِّرُكَ مِنَ ٱلَّذِينَ كَفَرُوا۟ وَجَاعِلُ ٱلَّذِينَ ٱتَّبَعُوكَ فَوْقَ ٱلَّذِينَ كَفَرُوٓا۟ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ ۖ ثُمَّ إِلَىَّ مَرْجِعُكُمْ فَأَحْكُمُ بَيْنَكُمْ فِيمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "ال عمران: 55"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «سَبَقَ فَرَأَى وَتَكَلَّمَ عَنْ قِيَامَةِ ٱلْمَسِيحِ، أَنَّهُ لَمْ تُتْرَكْ نَفْسُهُ فِي ٱلْهَاوِيَةِ وَلَا رَأَى جَسَدُهُ فَسَادًا.» (أعمال الرسل 2:31)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ما أثر عقيدة النزول في فهم الكاثوليك للخلاص؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: تجعل الخلاص يشمل من مات قبل المسيح، فالمسيح عندهم مخلص الأجيال كلها وحتى الذين في الجحيم أنقذهم، فتربط العهد القديم بالجديد، وترى الكنيسة أن المسيح هو الطريق الوحيد إلى الآب، والقرآن يجعل كل نفس تحاسب على عملها وأن الله يغفر بالتوبة."
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «ٱلْحَقَّ أَقُولُ لَكَ: إِنَّكَ ٱلْيَوْمَ تَكُونُ مَعِي فِي ٱلْفِرْدَوْسِ».» (لوقا 23:43)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué significa el descenso de Cristo a los infiernos en el credo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Significa que Cristo, tras su muerte y antes de su resurrección, descendió en espíritu al lugar de las almas de los muertos, no al infierno de los condenados sino al lugar de los justos del Antiguo Testamento, y les anunció la plenitud de la salvación; este artículo figura en el credo llamado de los Apóstoles."
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que Dios dijo: \"¡Oh Jesús! Ciertamente, te haré fallecer y te exaltaré hacia Mí, y te libraré de [la presencia de] los que se empeñan en negar la verdad; y situaré a los que te siguen [muy] por encima de los que se empeñan en negar la verdad, hasta el Día de la Resurrección. Entonces, volveréis todos a Mí y Yo juzgaré entre vosotros sobre aquello en lo que discrepabais.",
+          "ref": "Corán 3:55"
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Que no dejarás mi alma en el infierno, ni darás á tu Santo que vea corrupción.» (Hechos 2:27)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque como estuvo Jonás en el vientre de la ballena tres días y tres noches, así estará el Hijo del hombre en el corazón de la tierra tres días y tres noches.» (Mateo 12:40)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Quiénes son los justos que Cristo sacó del infierno?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Creen que son los creyentes que murieron antes de la crucifixión, desde Adán hasta su tiempo: profetas y justos como Adán, Noé, Abraham, Moisés, David y Juan el Bautista, que esperaban la redención; al descender a ellos los sacó al gozo, y el Corán muestra que los mártires y justos viven junto a Dios."
+        },
+        {
+          "t": "q",
+          "x": "Pero no penséis que quienes han caído por la causa de Dios están muertos. ¡Que va! ¡Están vivos! Tienen su provisión junto a su Sustentador,",
+          "ref": "Corán 3:169"
+        },
+        {
+          "t": "q",
+          "x": "Y no digáis de los que han caído luchando por la causa de Dios: \"Están muertos\". Al contrario, están vivos, pero no os dais cuenta.",
+          "ref": "Corán 2:154"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y todos éstos, aprobados por testimonio de la fe, no recibieron la promesa;» (Hebreos 11:39)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Proveyendo Dios alguna cosa mejor para nosotros, para que no fuesen perfeccionados sin nosotros.» (Hebreos 11:40)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Era el descenso de Cristo a los infiernos doctrina firme entre los antiguos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Sí: lo mencionaron Padres antiguos como Ireneo y Tertuliano, está incluido en el credo que la Iglesia sostiene, y los teólogos lo explicaron como anuncio de la redención a los justos que esperaban; luego fue tema de representaciones en la Edad Media."
+        },
+        {
+          "t": "q",
+          "x": "Todo ser humano probará la muerte: pero no recibiréis vuestra recompensa íntegra [por lo que habéis hecho] sino hasta el Día de la Resurrección --entonces, quien sea apartado del fuego y conducido al paraíso, ciertamente habrá logrado un triunfo: pues la vida de este mundo no es sino un disfrute engañoso.",
+          "ref": "Corán 3:185"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Dícele Jesús: Yo soy la resurrección y la vida: el que cree en mí, aunque esté muerto, vivirá.» (Juan 11:25)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Qué diferencia hay entre el descenso de Cristo a los infiernos y su resurrección?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El descenso ocurrió entre su muerte, sepultura y resurrección, y en él anunció la salvación a las almas de los justos; la resurrección es la salida de su cuerpo del sepulcro al tercer día y sus apariciones a los discípulos: creen que su cuerpo no quedó en la tumba y que vive, y el Corán afirma que no lo mataron ni lo crucificaron y que Dios lo elevó hacia Sí."
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "q",
+          "x": "sino al contrario, Dios lo exaltó hacia Sí --y Dios es en verdad poderoso, sabio.",
+          "ref": "Corán 4:158"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No está aquí; porque ha resucitado, como dijo. Venid, ved el lugar donde fué puesto el Señor.» (Mateo 28:6)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y todo aquel que vive y cree en mí, no morirá eternamente. ¿Crees esto?» (Juan 11:26)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Por qué rechaza el musulmán la doctrina del descenso de Cristo a los infiernos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Porque se basa en su muerte y sepultura, y el Corán niega su crucifixión y muerte y afirma su elevación a Dios; además hace la salvación pendiente de una visita a los muertos, cuando Dios que lo preservó es capaz de elevarlo sin muerte; el musulmán cree que Cristo es siervo de Dios, Su enviado y Su palabra que envió a María."
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "q",
+          "x": "sino al contrario, Dios lo exaltó hacia Sí --y Dios es en verdad poderoso, sabio.",
+          "ref": "Corán 4:158"
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que Dios dijo: \"¡Oh Jesús! Ciertamente, te haré fallecer y te exaltaré hacia Mí, y te libraré de [la presencia de] los que se empeñan en negar la verdad; y situaré a los que te siguen [muy] por encima de los que se empeñan en negar la verdad, hasta el Día de la Resurrección. Entonces, volveréis todos a Mí y Yo juzgaré entre vosotros sobre aquello en lo que discrepabais.",
+          "ref": "Corán 3:55"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Viéndolo antes, habló de la resurrección de Cristo, que su alma no fué dejada en el infierno, ni su carne vió corrupción.» (Hechos 2:31)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Qué efecto tiene la doctrina del descenso en la comprensión católica de la salvación?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Hace que la salvación abarque a quienes murieron antes de Cristo: para ellos Cristo es salvador de todas las generaciones y aun de los que estaban en el infierno; une el Antiguo Testamento con el Nuevo y la Iglesia ve a Cristo único camino al Padre, mientras el Corán hace que cada alma sea juzgada por su obra y que Dios perdone con el arrepentimiento."
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dijo: De cierto te digo, que hoy estarás conmigo en el paraíso.» (Lucas 23:43)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "نزول المسيح إلى الجحيم بند في قانون الإيمان عند الكاثوليك، معناه بشارة الصالحين في عالم الأموات وإخراجهم معه. والقرآن ينفي صلب المسيح وموته ويقرر رفعه إلى الله، ويجعل الجزاء لكل نفس بعملها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La bajada de Cristo a los infiernos es un artículo del credo católico: el anuncio de la salvación a los justos en el mundo de los muertos y su salida con Él. El Corán niega la crucifixión y muerte de Cristo, afirma su elevación a Dios y hace el juicio de cada alma según su obra."
+        }
+      ]
+    }
+  }
+}

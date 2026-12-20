@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0009",
+  "windowId": "catholics",
+  "number": 9,
+  "status": "published",
+  "titles": {
+    "ar": "الصلاة إلى القديسين",
+    "es": "La oración a los santos"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يصلي الكاثوليك إلى القديسين والملائكة، فيطلبون منهم الشفاعة والتوسط لدى الله، ويخصون كل قديس بحاجة معينة، ويرفعون الصلاة إلى مريم أكثر من غيرها. ويستدلون على ذلك بأن القديسين أحياء عند ربهم وأنهم يشفعون بإذنه. ويجيب القرآن بأن الدعاء عبادة لا تصرف إلا لله، وأن الشفاعة لا تكون إلا لمن أذن له."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los católicos rezan a los santos y a los ángeles pidiéndoles intercesión y mediación ante Dios, asignan a cada santo una necesidad concreta y dirigen sus oraciones a María más que a nadie. Se apoyan en que los santos viven junto a su Señor y que interceden con Su permiso. El Corán responde que la invocación es adoración que solo a Dios se debe y que la intercesión es solo para quien Él autoriza."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما معنى الصلاة إلى القديسين عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هي أن يدعو المؤمن القديس أو الشهيد أو مريم فيطلب منهم العون والشفاعة لدى الله، ويعتقدون أنهم يسمعون الدعاء وأنهم أحياء في السماء يتوسطون للمؤمنين، ويعظمون بعضهم في مناسبات خاصة."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلَّذِينَ تَدْعُونَ مِن دُونِ ٱللَّهِ عِبَادٌ أَمْثَالُكُمْ ۖ فَٱدْعُوهُمْ فَلْيَسْتَجِيبُوا۟ لَكُمْ إِن كُنتُمْ صَٰدِقِينَ",
+          "ref": "الأعراف: 194"
+        },
+        {
+          "t": "q",
+          "x": "وَمَنْ أَضَلُّ مِمَّن يَدْعُوا۟ مِن دُونِ ٱللَّهِ مَن لَّا يَسْتَجِيبُ لَهُۥٓ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ وَهُمْ عَن دُعَآئِهِمْ غَٰفِلُونَ",
+          "ref": "الأحقاف: 5"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ يُوجَدُ إِلَهٌ وَاحِدٌ وَوَسِيطٌ وَاحِدٌ بَيْنَ ٱللهِ وَٱلنَّاسِ: ٱلْإِنْسَانُ يَسُوعُ ٱلْمَسِيحُ،» (1 تيموثاوس 2:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ما دليل الكاثوليك على جواز الصلاة إلى القديسين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يستدلون بأن المسيحيين شركاء في الجسد الواحد، وأن أرواح الصديقين بعد الموت تحيا في السماء، وأن الكتاب يذكر تقديم الصلوات والصيام لبعضهم بعضًا، ويرون في ذلك صلة بين أهل الأرض وأهل السماء."
+        },
+        {
+          "t": "q",
+          "x": "أَلَا لِلَّهِ ٱلدِّينُ ٱلْخَالِصُ ۚ وَٱلَّذِينَ ٱتَّخَذُوا۟ مِن دُونِهِۦٓ أَوْلِيَآءَ مَا نَعْبُدُهُمْ إِلَّا لِيُقَرِّبُونَآ إِلَى ٱللَّهِ زُلْفَىٰٓ إِنَّ ٱللَّهَ يَحْكُمُ بَيْنَهُمْ فِى مَا هُمْ فِيهِ يَخْتَلِفُونَ ۗ إِنَّ ٱللَّهَ لَا يَهْدِى مَنْ هُوَ كَٰذِبٌۭ كَفَّارٌۭ",
+          "ref": "الزمر: 3"
+        },
+        {
+          "t": "q",
+          "x": "إِن تَدْعُوهُمْ لَا يَسْمَعُوا۟ دُعَآءَكُمْ وَلَوْ سَمِعُوا۟ مَا ٱسْتَجَابُوا۟ لَكُمْ ۖ وَيَوْمَ ٱلْقِيَٰمَةِ يَكْفُرُونَ بِشِرْكِكُمْ ۚ وَلَا يُنَبِّئُكَ مِثْلُ خَبِيرٍۢ",
+          "ref": "فاطر: 14"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَلْنَتَقَدَّمْ بِثِقَةٍ إِلَى عَرْشِ ٱلنِّعْمَةِ لِكَيْ نَنَالَ رَحْمَةً وَنَجِدَ نِعْمَةً عَوْنًا فِي حِينِهِ.» (عبرانيين 4:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: لماذا يرفض المسلم الصلاة إلى مريم والقديسين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لأن الدعاء عبادة لا يستحقها إلا الله، فلا يُدعى إلا هو سبحانه، ولأن القديسين عباد محتاجون إلى ربهم لا يملكون لأنفسهم نفعًا ولا ضرًا ولا يسمعون من دعاهم في الأرض، فالاستغاثة بهم عبادة لغير الله."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنَّ ٱلْمَسَٰجِدَ لِلَّهِ فَلَا تَدْعُوا۟ مَعَ ٱللَّهِ أَحَدًۭا",
+          "ref": "الجن: 18"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلَّذِينَ تَدْعُونَ مِن دُونِ ٱللَّهِ عِبَادٌ أَمْثَالُكُمْ ۖ فَٱدْعُوهُمْ فَلْيَسْتَجِيبُوا۟ لَكُمْ إِن كُنتُمْ صَٰدِقِينَ",
+          "ref": "الأعراف: 194"
+        },
+        {
+          "t": "q",
+          "x": "وَمَنْ أَضَلُّ مِمَّن يَدْعُوا۟ مِن دُونِ ٱللَّهِ مَن لَّا يَسْتَجِيبُ لَهُۥٓ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ وَهُمْ عَن دُعَآئِهِمْ غَٰفِلُونَ",
+          "ref": "الأحقاف: 5"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««فَصَلُّوا أَنْتُمْ هَكَذَا: أَبَانَا ٱلَّذِي فِي ٱلسَّمَاوَاتِ، لِيَتَقَدَّسِ ٱسْمُكَ.» (متى 6:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ألا تشفع الملائكة والأنبياء بإذن الله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نعم، من أثبت القرآن شفاعة للملائكة والأنبياء والصالحين فإنها بإذن الله ورضاه، وبعد أن يأذن للشافع أن يتكلم، وليست حقًا مستقلًا لهم، فأي دعوى لشفاعة القديسين على أنها مصدر مستقل للشفاعة باطلة."
+        },
+        {
+          "t": "q",
+          "x": "يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلَا يَشْفَعُونَ إِلَّا لِمَنِ ٱرْتَضَىٰ وَهُم مِّنْ خَشْيَتِهِۦ مُشْفِقُونَ",
+          "ref": "الأنبياء: 28"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَكَم مِّن مَّلَكٍۢ فِى ٱلسَّمَٰوَٰتِ لَا تُغْنِى شَفَٰعَتُهُمْ شَيْـًٔا إِلَّا مِنۢ بَعْدِ أَن يَأْذَنَ ٱللَّهُ لِمَن يَشَآءُ وَيَرْضَىٰٓ",
+          "ref": "النجم: 26"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ رَبَّكُمُ ٱللَّهُ ٱلَّذِى خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ فِى سِتَّةِ أَيَّامٍۢ ثُمَّ ٱسْتَوَىٰ عَلَى ٱلْعَرْشِ ۖ يُدَبِّرُ ٱلْأَمْرَ ۖ مَا مِن شَفِيعٍ إِلَّا مِنۢ بَعْدِ إِذْنِهِۦ ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ فَٱعْبُدُوهُ ۚ أَفَلَا تَذَكَّرُونَ",
+          "ref": "يونس: 3"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ يُوجَدُ إِلَهٌ وَاحِدٌ وَوَسِيطٌ وَاحِدٌ بَيْنَ ٱللهِ وَٱلنَّاسِ: ٱلْإِنْسَانُ يَسُوعُ ٱلْمَسِيحُ،» (1 تيموثاوس 2:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما الفرق بين التوسل المشروع وطلب الشفاعة من الأموات؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: التوسل المشروع يكون بالأسماء الحسنى وبالعمل الصالح وبالدعاء من الحي، أما دعاء الأموات وطلب الشفاعة منهم بذواتهم فليس من الدين، بل يناقض قوله تعالى: ما من شفيع إلا من بعد إذنه."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ رَبَّكُمُ ٱللَّهُ ٱلَّذِى خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ فِى سِتَّةِ أَيَّامٍۢ ثُمَّ ٱسْتَوَىٰ عَلَى ٱلْعَرْشِ ۖ يُدَبِّرُ ٱلْأَمْرَ ۖ مَا مِن شَفِيعٍ إِلَّا مِنۢ بَعْدِ إِذْنِهِۦ ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ فَٱعْبُدُوهُ ۚ أَفَلَا تَذَكَّرُونَ",
+          "ref": "يونس: 3"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا يَمْلِكُ ٱلَّذِينَ يَدْعُونَ مِن دُونِهِ ٱلشَّفَٰعَةَ إِلَّا مَن شَهِدَ بِٱلْحَقِّ وَهُمْ يَعْلَمُونَ",
+          "ref": "الزخرف: 86"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَيْسَ بِأَحَدٍ غَيْرِهِ ٱلْخَلَاصُ. لِأَنْ لَيْسَ ٱسْمٌ آخَرُ تَحْتَ ٱلسَّمَاءِ، قَدْ أُعْطِيَ بَيْنَ ٱلنَّاسِ، بِهِ يَنْبَغِي أَنْ نَخْلُصَ».» (أعمال الرسل 4:12)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف يحاور المسلم من يصلي للقديسين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يبدأ بالاتفاق على تعظيم الصالحين ومحبتهم، ثم يبين أن الله وحده يجيب المضطر ويكشف السوء، وأن الشفاعة ملك له يؤتيها من يشاء من عباده، وأن محبة القديسين لا تعني عبادتهم أو دعاءهم من دون الله."
+        },
+        {
+          "t": "q",
+          "x": "أَمَّن يُجِيبُ ٱلْمُضْطَرَّ إِذَا دَعَاهُ وَيَكْشِفُ ٱلسُّوٓءَ وَيَجْعَلُكُمْ خُلَفَآءَ ٱلْأَرْضِ ۗ أَءِلَٰهٌۭ مَّعَ ٱللَّهِ ۚ قَلِيلًۭا مَّا تَذَكَّرُونَ",
+          "ref": "النمل: 62"
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ رَبَّكُمُ ٱللَّهُ ٱلَّذِى خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ فِى سِتَّةِ أَيَّامٍۢ ثُمَّ ٱسْتَوَىٰ عَلَى ٱلْعَرْشِ ۖ يُدَبِّرُ ٱلْأَمْرَ ۖ مَا مِن شَفِيعٍ إِلَّا مِنۢ بَعْدِ إِذْنِهِۦ ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ فَٱعْبُدُوهُ ۚ أَفَلَا تَذَكَّرُونَ",
+          "ref": "يونس: 3"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَالَ لَهُ يَسُوعُ: «أَنَا هُوَ ٱلطَّرِيقُ وَٱلْحَقُّ وَٱلْحَيَاةُ. لَيْسَ أَحَدٌ يَأْتِي إِلَى ٱلْآبِ إِلَّا بِي.» (يوحنا 14:6)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué significa orar a los santos para los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es que el creyente invoque al santo, al mártir o a María pidiéndoles ayuda e intercesión ante Dios; creen que ellos escuchan la oración, que viven en el cielo e interceden por los fieles, y veneran a algunos en ocasiones especiales."
+        },
+        {
+          "t": "q",
+          "x": "En verdad, todos esos a quienes invocáis en vez de Dios son tan sólo seres creados como vosotros: ¡Invocadles, pues, y que os respondan --si es verdad lo que alegáis!",
+          "ref": "Corán 7:194"
+        },
+        {
+          "t": "q",
+          "x": "¿Y quién puede estar más extraviado que el que invoca, en lugar de Dios, a lo que no habrá de responderle, ni ahora ni en el Día de la Resurrección, y que ni siquiera es consciente de estar siendo invocado, –",
+          "ref": "Corán 46:5"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque hay un Dios, asimismo un mediador entre Dios y los hombres, Jesucristo hombre;» (1 Timoteo 2:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿En qué se apoyan los católicos para orar a los santos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Se apoyan en que los cristianos son miembros de un solo cuerpo, en que las almas de los justos viven en el cielo tras la muerte, y en que la Biblia menciona oraciones y ayunos ofrecidos unos por otros, viendo ahí un vínculo entre la tierra y el cielo."
+        },
+        {
+          "t": "q",
+          "x": "¿No es a Dios, solo, a quien es debida la fe sincera?Y, no obstante, quienes toman a otros por protectores en vez de a Dios [suelen decir]: “No los adoramos sino para que nos acerquen a Dios.”Ciertamente, Dios juzgará entre ellos [el Día de la Resurrección] sobre todo aquello en lo que discrepan [de la verdad]: ¡pues, realmente, Dios no guía a quien se empeña en mentir[-se a sí mismo ] y es tercamente ingrato!",
+          "ref": "Corán 39:3"
+        },
+        {
+          "t": "q",
+          "x": "Si les invocáis, no oyen vuestra súplica; y aun si la oyeran, no [podrían] responderos. Y en el Día de la Resurrección renegarán por completo de que les hayáis asociado con Dios.Y nadie puede hacerte entender [la verdad] como Aquel que es consciente de todo.",
+          "ref": "Corán 35:14"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Lleguémonos pues confiadamente al trono de la gracia, para alcanzar misericordia, y hallar gracia para el oportuno socorro.» (Hebreos 4:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Por qué rechaza el musulmán orar a María y a los santos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Porque la invocación es adoración debida solo a Dios, y solo a Él se invoca; porque los santos son siervos necesitados de su Señor, no poseen para sí daño ni beneficio y no oyen a quien los invoca en la tierra; invocarles es adorar a otro fuera de Dios."
+        },
+        {
+          "t": "q",
+          "x": "Y [sabed] que toda adoración es debida [sólo] a Dios: ¡no invoquéis, pues, a nadie junto con Dios!",
+          "ref": "Corán 72:18"
+        },
+        {
+          "t": "q",
+          "x": "En verdad, todos esos a quienes invocáis en vez de Dios son tan sólo seres creados como vosotros: ¡Invocadles, pues, y que os respondan --si es verdad lo que alegáis!",
+          "ref": "Corán 7:194"
+        },
+        {
+          "t": "q",
+          "x": "¿Y quién puede estar más extraviado que el que invoca, en lugar de Dios, a lo que no habrá de responderle, ni ahora ni en el Día de la Resurrección, y que ni siquiera es consciente de estar siendo invocado, –",
+          "ref": "Corán 46:5"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Vosotros pues, oraréis así: Padre nuestro que estás en los cielos, santificado sea tu nombre.» (Mateo 6:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Acaso interceden ángeles y profetas con permiso de Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Sí: la intercesión que el Corán reconoce a ángeles, profetas y justos es con permiso y complacencia de Dios y después de autorizar al intercesor a hablar, no es derecho independiente suyo; toda pretensión de una intercesión de los santos como fuente autónoma es falsa."
+        },
+        {
+          "t": "q",
+          "x": "Conoce cuanto está manifiesto ante los hombres y cuanto les está oculto: por tanto, no interceden sino por aquellos a los que Él ha agraciado [ya] con Su complacencia, pues ellos mismos están sobrecogidos de temor a Él.",
+          "ref": "Corán 21:28"
+        },
+        {
+          "t": "q",
+          "x": "Pues, por muchos ángeles que haya en los cielos, de nada sirve su intercesión [por nadie] –a menos que Dios dé permiso [para interceder] por quien Él quiera y con quien Él esté complacido.",
+          "ref": "Corán 53:26"
+        },
+        {
+          "t": "q",
+          "x": "EN VERDAD, vuestro Sustentador es Dios, que ha creado los cielos y la tierra en seis eras, y está asentado sobre el trono de Su omnipotencia, gobernando todo cuanto existe. Nadie puede interceder ante Él a menos que Él otorgue Su venia.Ese es Dios, vuestro Sustentador: adoradle, pues, [sólo] a Él: ¿es que no vais a tener esto presente?",
+          "ref": "Corán 10:3"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque hay un Dios, asimismo un mediador entre Dios y los hombres, Jesucristo hombre;» (1 Timoteo 2:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Qué diferencia hay entre la súplica legítima y pedir intercesión a los muertos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La súplica legítima se hace con los nombres más bellos de Dios, con la obra buena y con la oración del vivo; invocar a los muertos y pedirles intercesión por sí mismos no es de la religión, sino que contradice: no hay intercesor sino después de Su permiso."
+        },
+        {
+          "t": "q",
+          "x": "EN VERDAD, vuestro Sustentador es Dios, que ha creado los cielos y la tierra en seis eras, y está asentado sobre el trono de Su omnipotencia, gobernando todo cuanto existe. Nadie puede interceder ante Él a menos que Él otorgue Su venia.Ese es Dios, vuestro Sustentador: adoradle, pues, [sólo] a Él: ¿es que no vais a tener esto presente?",
+          "ref": "Corán 10:3"
+        },
+        {
+          "t": "q",
+          "x": "Y esos [seres] a los que algunos invocan en vez de Dios no pueden interceder [en el Día del Juicio] por nadie salvo por aquellos que [en vida] han dado fe de la verdad, y que han sido conscientes [de que Dios es uno y único].",
+          "ref": "Corán 43:86"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y en ningún otro hay salud; porque no hay otro nombre debajo del cielo, dado á los hombres, en que podamos ser salvos.» (Hechos 4:12)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo dialoga el musulmán con quien ora a los santos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Empieza coincidiendo en honrar y amar a los justos, y luego muestra que solo Dios responde al afligido y descubre el mal, que la intercesión es Suya y la concede a quien quiere de Sus siervos, y que amar a los santos no significa adorarlos ni invocarlos fuera de Dios."
+        },
+        {
+          "t": "q",
+          "x": "¿O quién, si no, es el que responde al afligido cuando Le invoca, y elimina el mal [que causó la aflicción], y os ha hecho heredar la tierra?¿Podría existir un poder divino además de Dios? ¡Qué poco recapacitáis!",
+          "ref": "Corán 27:62"
+        },
+        {
+          "t": "q",
+          "x": "EN VERDAD, vuestro Sustentador es Dios, que ha creado los cielos y la tierra en seis eras, y está asentado sobre el trono de Su omnipotencia, gobernando todo cuanto existe. Nadie puede interceder ante Él a menos que Él otorgue Su venia.Ese es Dios, vuestro Sustentador: adoradle, pues, [sólo] a Él: ¿es que no vais a tener esto presente?",
+          "ref": "Corán 10:3"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Jesús le dice: Yo soy el camino, y la verdad, y la vida: nadie viene al Padre, sino por mí.» (Juan 14:6)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يصلي الكاثوليك إلى مريم والقديسين طلبًا للشفاعة، والقرآن يرد الدعاء لله وحده، ويقرر أن الشفاعة بإذنه وليست ملكًا لأحد من دونه."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los católicos oran a María y a los santos buscando intercesión; el Corán dirige la invocación solo a Dios y afirma que la intercesión es con Su permiso y no propiedad de nadie fuera de Él."
+        }
+      ]
+    }
+  }
+}

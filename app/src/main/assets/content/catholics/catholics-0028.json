@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0028",
+  "windowId": "catholics",
+  "number": 28,
+  "status": "published",
+  "titles": {
+    "ar": "القداسة في الكاثوليكية",
+    "es": "La santidad en el catolicismo"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "القداسة في الكاثوليكية دعوة عامة للمؤمنين، لكن الكنيسة تخصص قديسين تُثبت لهم قداسة رسمية بعد وفاتهم بمدة ومعجزات، وتدعوهم كنماذج مبجلة لهم أعياد وصور ودعاء. والإسلام يرى أن كل مؤمن مدعو إلى الإخلاص والعبادة، والفضل عند الله بالإيمان والعمل لا بإعلان كنسي."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La santidad en el catolicismo es llamada general a los fieles, pero la Iglesia destaca santos cuya santidad declara oficialmente tras un tiempo de su muerte y con milagros, y los propone como modelos con fiestas, imágenes y oraciones. El Islam ve que todo creyente es llamado a la sinceridad y la adoración, y el mérito ante Dios es por fe y obra, no por declaración eclesiástica."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما هي القداسة في الكاثوليكية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: دعوة إلى الاقتداء بالمسيح وبمن ساروا على خطاه من المؤمنين، لكن الكنيسة تمنح بعض الأموات لقب قديس بعد التحقق من فضائلهم ومعجزاتهم، فتصير لهم أعياد وصور ودعاء وصلاة وتقديم تراتيل."
+        },
+        {
+          "t": "q",
+          "x": "أَلَآ إِنَّ أَوْلِيَآءَ ٱللَّهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+          "ref": "يونس: 62"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَدْعُ مِن دُونِ ٱللَّهِ مَا لَا يَنفَعُكَ وَلَا يَضُرُّكَ ۖ فَإِن فَعَلْتَ فَإِنَّكَ إِذًۭا مِّنَ ٱلظَّٰلِمِينَ",
+          "ref": "يونس: 106"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««كَلِّمْ كُلَّ جَمَاعَةِ بَنِي إِسْرَائِيلَ وَقُلْ لَهُمْ: تَكُونُونَ قِدِّيسِينَ لِأَنِّي قُدُّوسٌ ٱلرَّبُّ إِلَهُكُمْ.» (لاويين 19:2)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: من هم القديسون عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هم أناس أعلنت الكنيسة قداستهم بعد موتهم بعد فحص حياتهم وثبوت معجزة عند قبرهم، ويتدرج الأمر من خادم الله إلى طوباوي إلى قديس، فيُكرمون بالصور والأعياد والصلاة والتوسل بهم."
+        },
+        {
+          "t": "q",
+          "x": "وَإِن يَمْسَسْكَ ٱللَّهُ بِضُرٍّۢ فَلَا كَاشِفَ لَهُۥٓ إِلَّا هُوَ ۖ وَإِن يَمْسَسْكَ بِخَيْرٍۢ فَهُوَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌۭ",
+          "ref": "الأنعام: 17"
+        },
+        {
+          "t": "q",
+          "x": "أَلَآ إِنَّ أَوْلِيَآءَ ٱللَّهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+          "ref": "يونس: 62"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اِتْبَعُوا ٱلسَّلَامَ مَعَ ٱلْجَمِيعِ، وَٱلْقَدَاسَةَ ٱلَّتِي بِدُونِهَا لَنْ يَرَى أَحَدٌ ٱلرَّبَّ،» (عبرانيين 12:14)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: كيف تُعلن الكنيسة قداسة أحدهم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يبدأ طلب من المؤمنين أو الأسقف المحلي، تبحثه لجنة في الأبرشية ثم مجلس القديسين في الفاتيكان، ويُشترط ثبوت فضائل بطلانية ومعجزة واحدة على الأقل، ثم يعلن البابا قداسته رسميًا."
+        },
+        {
+          "t": "q",
+          "x": "وَمَن يُطِعِ ٱللَّهَ وَٱلرَّسُولَ فَأُو۟لَٰٓئِكَ مَعَ ٱلَّذِينَ أَنْعَمَ ٱللَّهُ عَلَيْهِم مِّنَ ٱلنَّبِيِّۦنَ وَٱلصِّدِّيقِينَ وَٱلشُّهَدَآءِ وَٱلصَّٰلِحِينَ ۚ وَحَسُنَ أُو۟لَٰٓئِكَ رَفِيقًۭا",
+          "ref": "النساء: 69"
+        },
+        {
+          "t": "q",
+          "x": "أَمْ لَهُمْ شُرَكَٰٓؤُا۟ شَرَعُوا۟ لَهُم مِّنَ ٱلدِّينِ مَا لَمْ يَأْذَنۢ بِهِ ٱللَّهُ ۚ وَلَوْلَا كَلِمَةُ ٱلْفَصْلِ لَقُضِىَ بَيْنَهُمْ ۗ وَإِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌۭ",
+          "ref": "الشورى: 21"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَكُونُوا أَنْتُمْ كَامِلِينَ كَمَا أَنَّ أَبَاكُمُ ٱلَّذِي فِي ٱلسَّمَاوَاتِ هُوَ كَامِلٌ.» (متى 5:48)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما معنى التطويب في الكنيسة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: هو خطوة قبل إعلان القداسة، يُعلن فيها البابا أن متوفى عاش الفضائل الإيمانية، فيجوز تكريمه في حدود إقليم أو رهبانية دون الكنيسة كلها، ويُشترط للتطويب ثبوت معجزة واحدة."
+        },
+        {
+          "t": "q",
+          "x": "مَا كَانَ لِبَشَرٍ أَن يُؤْتِيَهُ ٱللَّهُ ٱلْكِتَٰبَ وَٱلْحُكْمَ وَٱلنُّبُوَّةَ ثُمَّ يَقُولَ لِلنَّاسِ كُونُوا۟ عِبَادًۭا لِّى مِن دُونِ ٱللَّهِ وَلَٰكِن كُونُوا۟ رَبَّٰنِيِّۦنَ بِمَا كُنتُمْ تُعَلِّمُونَ ٱلْكِتَٰبَ وَبِمَا كُنتُمْ تَدْرُسُونَ",
+          "ref": "ال عمران: 79"
+        },
+        {
+          "t": "q",
+          "x": "أَمْ لَهُمْ شُرَكَٰٓؤُا۟ شَرَعُوا۟ لَهُم مِّنَ ٱلدِّينِ مَا لَمْ يَأْذَنۢ بِهِ ٱللَّهُ ۚ وَلَوْلَا كَلِمَةُ ٱلْفَصْلِ لَقُضِىَ بَيْنَهُمْ ۗ وَإِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌۭ",
+          "ref": "الشورى: 21"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَتَرَى أَنَّ ٱلْإِيمَانَ عَمِلَ مَعَ أَعْمَالِهِ، وَبِٱلْأَعْمَالِ أُكْمِلَ ٱلْإِيمَانُ،» (يعقوب 2:22)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: ما الفرق بين القديس والأنبياء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: النبي يوحى إليه ويبلّغ عن الله، والقديس عندهم مؤمن تُثبت له الكنيسة فضائل ومعجزات بعد موته، والقرآن يبين أن الله اصطفى النبيين بالوحي والرسالة، وأن الوحي انقطع بخاتم النبيين، فلا عصمة لأحد بعدهم."
+        },
+        {
+          "t": "q",
+          "x": "مَا كَانَ لِبَشَرٍ أَن يُؤْتِيَهُ ٱللَّهُ ٱلْكِتَٰبَ وَٱلْحُكْمَ وَٱلنُّبُوَّةَ ثُمَّ يَقُولَ لِلنَّاسِ كُونُوا۟ عِبَادًۭا لِّى مِن دُونِ ٱللَّهِ وَلَٰكِن كُونُوا۟ رَبَّٰنِيِّۦنَ بِمَا كُنتُمْ تُعَلِّمُونَ ٱلْكِتَٰبَ وَبِمَا كُنتُمْ تَدْرُسُونَ",
+          "ref": "ال عمران: 79"
+        },
+        {
+          "t": "q",
+          "x": "۞ إِنَّآ أَوْحَيْنَآ إِلَيْكَ كَمَآ أَوْحَيْنَآ إِلَىٰ نُوحٍۢ وَٱلنَّبِيِّۦنَ مِنۢ بَعْدِهِۦ ۚ وَأَوْحَيْنَآ إِلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَٰرُونَ وَسُلَيْمَٰنَ ۚ وَءَاتَيْنَا دَاوُۥدَ زَبُورًۭا",
+          "ref": "النساء: 163"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ هَذِهِ هِيَ إِرَادَةُ ٱللهِ: قَدَاسَتُكُمْ. أَنْ تَمْتَنِعُوا عَنِ ٱلزِّنَا،» (1 تسالونيكي 4:3)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: هل يجوز للمسلم تعظيم الصالحين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يجوز للمسلم أن يحب الصالحين ويقتدي بهم ويترحم عليهم ويعتبر بسيرهم، ولا يجوز أن يدعوهم أو يستغيث بهم أو يعتقد فيهم النفع والضر، لأن الدعاء عبادة لله وحده، وقد أمر الله بإخلاص الدين له."
+        },
+        {
+          "t": "q",
+          "x": "أَلَآ إِنَّ أَوْلِيَآءَ ٱللَّهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+          "ref": "يونس: 62"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَدْعُ مِن دُونِ ٱللَّهِ مَا لَا يَنفَعُكَ وَلَا يَضُرُّكَ ۖ فَإِن فَعَلْتَ فَإِنَّكَ إِذًۭا مِّنَ ٱلظَّٰلِمِينَ",
+          "ref": "يونس: 106"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ نَظِيرَ ٱلْقُدُّوسِ ٱلَّذِي دَعَاكُمْ، كُونُوا أَنْتُمْ أَيْضًا قِدِّيسِينَ فِي كُلِّ سِيرَةٍ.» (1 بطرس 1:15)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué es la santidad en el catolicismo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es una llamada a imitar a Cristo y a los fieles que siguieron sus pasos, pero la Iglesia otorga a algunos difuntos el título de santo tras verificar sus virtudes y milagros, y entonces tienen fiestas, imágenes, oraciones y cánticos."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh, en verdad, quienes están próximos a Dios --nada tienen que temer y no se lamentarán:",
+          "ref": "Corán 10:62"
+        },
+        {
+          "t": "q",
+          "x": "Y no invoques, junto con Dios, a lo que no te puede beneficiar ni perjudicar: ¡pues, si lo haces, serás ciertamente de los malhechores!",
+          "ref": "Corán 10:106"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Habla á toda la congregación de los hijos de Israel, y diles: Santos seréis, porque santo soy yo Jehová vuestro Dios.» (Levítico 19:2)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Quiénes son los santos para los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Son personas cuya santidad declaró la Iglesia tras su muerte, después de examinar su vida y comprobar un milagro junto a su tumba; se pasa de siervo de Dios a beato a santo, y se les honra con imágenes, fiestas, oraciones y súplicas."
+        },
+        {
+          "t": "q",
+          "x": "Y si Dios te aflige con una desgracia, nadie excepto Él podrá librarte de ella; y si te asigna un bien --Él es quien tiene el poder para disponer cualquier cosa:",
+          "ref": "Corán 6:17"
+        },
+        {
+          "t": "q",
+          "x": "¡Oh, en verdad, quienes están próximos a Dios --nada tienen que temer y no se lamentarán:",
+          "ref": "Corán 10:62"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Seguid la paz con todos, y la santidad, sin la cual nadie verá al Señor:» (Hebreos 12:14)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Cómo declara la Iglesia la santidad de alguien?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Empieza con una petición de los fieles o del obispo local, la estudia una comisión en la diócesis y luego la congregación de los santos en el Vaticano; se exige comprobar virtudes heroicas y al menos un milagro, y después el papa declara su santidad oficialmente."
+        },
+        {
+          "t": "q",
+          "x": "Pues quienes obedecen a Dios y al Enviado estarán, junto a aquellos sobre los que Dios ha derramado Sus bendiciones: los profetas; aquellos que nunca se desviaron de la verdad; aquellos que dieron testimonio de la verdad [con sus vidas] y los justos: ¡que excelente compañía!",
+          "ref": "Corán 4:69"
+        },
+        {
+          "t": "q",
+          "x": "¿Es que [esos que desean sólo esta vida] creen en fuerzas que supuestamente tienen parte en la divinidad de Dios, las cuales les imponen como ley moral algo que Dios no ha sancionado?Pero de no ser por el decreto [divino] del juicio final, todo habría sido en verdad decidido entre ellos [en esta vida]: realmente, un castigo doloroso aguarda a los malhechores [en la Otra Vida].",
+          "ref": "Corán 42:21"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sed, pues, vosotros perfectos, como vuestro Padre que está en los cielos es perfecto.» (Mateo 5:48)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Qué significa la beatificación en la Iglesia?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Es un paso previo a la canonización: el papa declara que un difunto vivió las virtudes de la fe, y se le puede honrar dentro de un ámbito regional o religioso, no en toda la Iglesia; para beatificar se exige comprobar un milagro."
+        },
+        {
+          "t": "q",
+          "x": "Es inconcebible que un ser humano a quien Dios ha dado la revelación, un criterio justo y la Profecía, diga luego a la gente: \"Adoradme a mí en vez de Dios\"; sino más bien [les exhortó]: \"Hacéos hombres de Dios divulgando el conocimiento de la escritura divina y profundizando en su estudio.\"",
+          "ref": "Corán 3:79"
+        },
+        {
+          "t": "q",
+          "x": "¿Es que [esos que desean sólo esta vida] creen en fuerzas que supuestamente tienen parte en la divinidad de Dios, las cuales les imponen como ley moral algo que Dios no ha sancionado?Pero de no ser por el decreto [divino] del juicio final, todo habría sido en verdad decidido entre ellos [en esta vida]: realmente, un castigo doloroso aguarda a los malhechores [en la Otra Vida].",
+          "ref": "Corán 42:21"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «¿No ves que la fe obró con sus obras, y que la fe fué perfecta por las obras?» (Santiago 2:22)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Qué diferencia hay entre el santo y los profetas?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El profeta recibe revelación y transmite de Dios; el santo es un creyente a quien la Iglesia atribuye virtudes y milagros tras su muerte; el Corán muestra que Dios eligió a los profetas con revelación y mensaje y que la revelación cesó con el sello de los profetas: nadie después es infalible."
+        },
+        {
+          "t": "q",
+          "x": "Es inconcebible que un ser humano a quien Dios ha dado la revelación, un criterio justo y la Profecía, diga luego a la gente: \"Adoradme a mí en vez de Dios\"; sino más bien [les exhortó]: \"Hacéos hombres de Dios divulgando el conocimiento de la escritura divina y profundizando en su estudio.\"",
+          "ref": "Corán 3:79"
+        },
+        {
+          "t": "q",
+          "x": "CIERTAMENTE, te hemos inspirado [Oh Profeta] como inspiramos a Noé y a todos los profetas después de él --e inspiramos a Abraham, a Ismail, a Isaac, a Jacob y a sus descendientes, incluyendo a Jesús, Job, Jonás, Aarón y Salomón; y dimos a David un libro de sabiduría divina;",
+          "ref": "Corán 4:163"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque la voluntad de Dios es vuestra santificación: que os apartéis de fornicación;» (1 Tesalonicenses 4:3)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Puede el musulmán honrar a los justos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Al musulmán le es lícito amar a los justos, imitarlos, pedir misericordia por ellos y tomar ejemplo de su vida; no le es lícito invocarlos, pedirles auxilio ni creer que poseen daño o beneficio, porque la invocación es adoración solo a Dios, y Dios mandó dedicarle la religión con sinceridad."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh, en verdad, quienes están próximos a Dios --nada tienen que temer y no se lamentarán:",
+          "ref": "Corán 10:62"
+        },
+        {
+          "t": "q",
+          "x": "Y no invoques, junto con Dios, a lo que no te puede beneficiar ni perjudicar: ¡pues, si lo haces, serás ciertamente de los malhechores!",
+          "ref": "Corán 10:106"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sino como aquel que os ha llamado es santo, sed también vosotros santos en toda conversación:» (1 Pedro 1:15)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "القداسة عند الكاثوليك دعوة يخص بها البابا بعض الأموات بعد فحص حياتهم ومعجزاتهم، ولهم أعياد ودعاء. والإسلام يدعو كل مؤمن إلى الإخلاص والعبادة ولا يجعل للأولياء إعلانًا كنسيًا ولا دعاءً من دون الله."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "La santidad católica es llamada en la que el papa destaca a algunos difuntos tras examinar su vida y milagros, con fiestas y oraciones. El Islam llama a todo creyente a la sinceridad y la adoración, sin declaración eclesiástica de santos ni invocación fuera de Dios."
+        }
+      ]
+    }
+  }
+}

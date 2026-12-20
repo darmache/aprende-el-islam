@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0007",
+  "windowId": "catholics",
+  "number": 7,
+  "status": "published",
+  "titles": {
+    "ar": "مريم العذراء في العقيدة الكاثوليكية",
+    "es": "La Virgen María en la fe católica"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "لمريم العذراء مكانة كبيرة في الكاثوليكية، فيعتقدون أنها والدة الله وأنها بقيت عذراء دائمًا، وأنها رُفعت إلى السماء، ويرفعون إليها الصلوات ويتوسلون بها. وقد أثنى القرآن عليها وأكرمها بالتصديق والطهارة والاصطفاء، لكنه يبين أنها عبدة مصلحة تحتاج إلى ربها، كما هو حال سائر البشر."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "María tiene un gran lugar en el catolicismo: creen que es madre de Dios, que permaneció siempre virgen y que fue elevada al cielo, y le dirigen oraciones y buscan su intercesión. El Corán la elogió y la honró con la verdad, la pureza y la elección, pero muestra que es sierva que necesita a su Señor, como todo ser humano."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما مكانة مريم في العقيدة الكاثوليكية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: تعدها الكاثوليكية والدة الله، لأن المسيح إله وإنسان، وتسميها ملكة السماء، وتعتقد أن الله اصطفاها وطهرها من الخطيئة، وأنها تشفع لدى ابنها في أمور كثيرة، فذاع تكريمها في الكنائس."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 42"
+        },
+        {
+          "t": "q",
+          "x": "فَلَمَّا وَضَعَتْهَا قَالَتْ رَبِّ إِنِّى وَضَعْتُهَآ أُنثَىٰ وَٱللَّهُ أَعْلَمُ بِمَا وَضَعَتْ وَلَيْسَ ٱلذَّكَرُ كَٱلْأُنثَىٰ ۖ وَإِنِّى سَمَّيْتُهَا مَرْيَمَ وَإِنِّىٓ أُعِيذُهَا بِكَ وَذُرِّيَّتَهَا مِنَ ٱلشَّيْطَٰنِ ٱلرَّجِيمِ",
+          "ref": "ال عمران: 36"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَدَخَلَ إِلَيْهَا ٱلْمَلَاكُ وَقَالَ: «سَلَامٌ لَكِ أَيَّتُهَا ٱلْمُنْعَمُ عَلَيْهَا! اَلرَّبُّ مَعَكِ. مُبَارَكَةٌ أَنْتِ فِي ٱلنِّسَاءِ».» (لوقا 1:28)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَصَرَخَتْ بِصَوْتٍ عَظِيمٍ وَقَالَتْ: «مُبَارَكَةٌ أَنْتِ فِي ٱلنِّسَاءِ وَمُبَارَكَةٌ هِيَ ثَمَرَةُ بَطْنِكِ!» (لوقا 1:42)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: ماذا يقول القرآن في مريم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أثنى القرآن عليها ووصفها بالصديقة والطاهرة والمخلصة، وذكر اصطفاءها واصطفاء آل عمران، وأمر بتذكر قصتها في سورة تحمل اسمها، وكرمها بمعجزة الرزق، وأثبت عبوديتها لله وأنها تحتاج إلى ربها."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 42"
+        },
+        {
+          "t": "q",
+          "x": "وَمَرْيَمَ ٱبْنَتَ عِمْرَٰنَ ٱلَّتِىٓ أَحْصَنَتْ فَرْجَهَا فَنَفَخْنَا فِيهِ مِن رُّوحِنَا وَصَدَّقَتْ بِكَلِمَٰتِ رَبِّهَا وَكُتُبِهِۦ وَكَانَتْ مِنَ ٱلْقَٰنِتِينَ",
+          "ref": "التحريم: 12"
+        },
+        {
+          "t": "q",
+          "x": "مَّا ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ إِلَّا رَسُولٌۭ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٌۭ ۖ كَانَا يَأْكُلَانِ ٱلطَّعَامَ ۗ ٱنظُرْ كَيْفَ نُبَيِّنُ لَهُمُ ٱلْءَايَٰتِ ثُمَّ ٱنظُرْ أَنَّىٰ يُؤْفَكُونَ",
+          "ref": "المائـدة: 75"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ نَظَرَ إِلَى ٱتِّضَاعِ أَمَتِهِ. فَهُوَذَا مُنْذُ ٱلْآنَ جَمِيعُ ٱلْأَجْيَالِ تُطَوِّبُنِي،» (لوقا 1:48)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: هل كانت مريم عذراء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نعم، القرآن يقرر أن مريم لم يمسسها بشر، وأن حملها بعيسى كان بكلمة الله وبروح منه دون أب، كما أن الله خلق آدم من غير أب وأم، فإذا أراد شيئًا قال له كن فيكون، وما في الإنجيل يوافق ذلك."
+        },
+        {
+          "t": "q",
+          "x": "قَالَتْ أَنَّىٰ يَكُونُ لِى غُلَٰمٌۭ وَلَمْ يَمْسَسْنِى بَشَرٌۭ وَلَمْ أَكُ بَغِيًّۭا",
+          "ref": "مريم: 20"
+        },
+        {
+          "t": "q",
+          "x": "قَالَتْ رَبِّ أَنَّىٰ يَكُونُ لِى وَلَدٌۭ وَلَمْ يَمْسَسْنِى بَشَرٌۭ ۖ قَالَ كَذَٰلِكِ ٱللَّهُ يَخْلُقُ مَا يَشَآءُ ۚ إِذَا قَضَىٰٓ أَمْرًۭا فَإِنَّمَا يَقُولُ لَهُۥ كُن فَيَكُونُ",
+          "ref": "ال عمران: 47"
+        },
+        {
+          "t": "q",
+          "x": "وَمَرْيَمَ ٱبْنَتَ عِمْرَٰنَ ٱلَّتِىٓ أَحْصَنَتْ فَرْجَهَا فَنَفَخْنَا فِيهِ مِن رُّوحِنَا وَصَدَّقَتْ بِكَلِمَٰتِ رَبِّهَا وَكُتُبِهِۦ وَكَانَتْ مِنَ ٱلْقَٰنِتِينَ",
+          "ref": "التحريم: 12"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَتْ مَرْيَمُ لِلْمَلَاكِ: «كَيْفَ يَكُونُ هَذَا وَأَنَا لَسْتُ أَعْرِفُ رَجُلًا؟».» (لوقا 1:34)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَكِنْ فِيمَا هُوَ مُتَفَكِّرٌ فِي هَذِهِ ٱلْأُمُورِ، إِذَا مَلَاكُ ٱلرَّبِّ قَدْ ظَهَرَ لَهُ فِي حُلْمٍ قَائِلًا: «يَا يُوسُفُ ٱبْنَ دَاوُدَ، لَا تَخَفْ أَنْ تَأْخُذَ مَرْيَمَ ٱمْرَأَتَكَ. لِأَنَّ ٱلَّذِي حُبِلَ بِهِ فِيهَا هُوَ مِنَ ٱلرُّوحِ ٱلْقُدُسِ.» (متى 1:20)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما القول في رفعها إلى السماء؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يعتقد الكاثوليك أن مريم رفعت بنفسها وجسدها إلى السماء، وهو قول لا أصل له في الكتاب المقدس ولا ذكر له في القرآن، والقرآن يذكر أن الله توفى المسيح ورفعه إليه، وأن مريم امرأة صالحة تحشر يوم القيامة مع الناس."
+        },
+        {
+          "t": "q",
+          "x": "إِذْ قَالَ ٱللَّهُ يَٰعِيسَىٰٓ إِنِّى مُتَوَفِّيكَ وَرَافِعُكَ إِلَىَّ وَمُطَهِّرُكَ مِنَ ٱلَّذِينَ كَفَرُوا۟ وَجَاعِلُ ٱلَّذِينَ ٱتَّبَعُوكَ فَوْقَ ٱلَّذِينَ كَفَرُوٓا۟ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ ۖ ثُمَّ إِلَىَّ مَرْجِعُكُمْ فَأَحْكُمُ بَيْنَكُمْ فِيمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "ال عمران: 55"
+        },
+        {
+          "t": "q",
+          "x": "بَل رَّفَعَهُ ٱللَّهُ إِلَيْهِ ۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًۭا",
+          "ref": "النساء: 158"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَيْسَ أَحَدٌ صَعِدَ إِلَى ٱلسَّمَاءِ إِلَّا ٱلَّذِي نَزَلَ مِنَ ٱلسَّمَاءِ، ٱبْنُ ٱلْإِنْسَانِ ٱلَّذِي هُوَ فِي ٱلسَّمَاءِ.» (يوحنا 3:13)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: لماذا لا تجوز الصلاة إلى مريم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: لأن الصلاة والدعاء عبادة لا تصرف إلا لله، ومريم نفسها صرحت بتعبيد نفسها لله، وحتى الذين يؤلهونها يذكرون في صلواتهم أنها أمة مخلصة، والقرآن حذر من اتخاذ الأنبياء والصالحين أربابًا من دون الله."
+        },
+        {
+          "t": "q",
+          "x": "مَا كَانَ لِبَشَرٍ أَن يُؤْتِيَهُ ٱللَّهُ ٱلْكِتَٰبَ وَٱلْحُكْمَ وَٱلنُّبُوَّةَ ثُمَّ يَقُولَ لِلنَّاسِ كُونُوا۟ عِبَادًۭا لِّى مِن دُونِ ٱللَّهِ وَلَٰكِن كُونُوا۟ رَبَّٰنِيِّۦنَ بِمَا كُنتُمْ تُعَلِّمُونَ ٱلْكِتَٰبَ وَبِمَا كُنتُمْ تَدْرُسُونَ",
+          "ref": "ال عمران: 79"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا يَأْمُرَكُمْ أَن تَتَّخِذُوا۟ ٱلْمَلَٰٓئِكَةَ وَٱلنَّبِيِّۦنَ أَرْبَابًا ۗ أَيَأْمُرُكُم بِٱلْكُفْرِ بَعْدَ إِذْ أَنتُم مُّسْلِمُونَ",
+          "ref": "ال عمران: 80"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَ ٱللَّهُ يَٰعِيسَى ٱبْنَ مَرْيَمَ ءَأَنتَ قُلْتَ لِلنَّاسِ ٱتَّخِذُونِى وَأُمِّىَ إِلَٰهَيْنِ مِن دُونِ ٱللَّهِ ۖ قَالَ سُبْحَٰنَكَ مَا يَكُونُ لِىٓ أَنْ أَقُولَ مَا لَيْسَ لِى بِحَقٍّ ۚ إِن كُنتُ قُلْتُهُۥ فَقَدْ عَلِمْتَهُۥ ۚ تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ ۚ إِنَّكَ أَنتَ عَلَّٰمُ ٱلْغُيُوبِ",
+          "ref": "المائـدة: 116"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ «كُلَّ مَنْ يَدْعُو بِٱسْمِ ٱلرَّبِّ يَخْلُصُ».» (رومية 10:13)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَيَكُونُ كُلُّ مَنْ يَدْعُو بِٱسْمِ ٱلرَّبِّ يَخْلُصُ.» (أعمال الرسل 2:21)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: كيف نكرم مريم كما يليق بها؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: بتصديق ما أثنى به الله عليها من الطهارة والعبودية والصدق والإخلاص، والتأسي بها في العفة والطاعة والقنوت، من غير غلو ولا تقصير، فالمسلمون يجلونها ويبرؤونها مما افتراه اليهود، ولا يرفعونها فوق منزلتها."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 42"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَ ٱللَّهُ يَٰعِيسَى ٱبْنَ مَرْيَمَ ءَأَنتَ قُلْتَ لِلنَّاسِ ٱتَّخِذُونِى وَأُمِّىَ إِلَٰهَيْنِ مِن دُونِ ٱللَّهِ ۖ قَالَ سُبْحَٰنَكَ مَا يَكُونُ لِىٓ أَنْ أَقُولَ مَا لَيْسَ لِى بِحَقٍّ ۚ إِن كُنتُ قُلْتُهُۥ فَقَدْ عَلِمْتَهُۥ ۚ تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ ۚ إِنَّكَ أَنتَ عَلَّٰمُ ٱلْغُيُوبِ",
+          "ref": "المائـدة: 116"
+        },
+        {
+          "t": "q",
+          "x": "فَٱتَّخَذَتْ مِن دُونِهِمْ حِجَابًۭا فَأَرْسَلْنَآ إِلَيْهَا رُوحَنَا فَتَمَثَّلَ لَهَا بَشَرًۭا سَوِيًّۭا",
+          "ref": "مريم: 17"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَطُوبَى لِلَّتِي آمَنَتْ أَنْ يَتِمَّ مَا قِيلَ لَهَا مِنْ قِبَلِ ٱلرَّبِّ».» (لوقا 1:45)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّهُ نَظَرَ إِلَى ٱتِّضَاعِ أَمَتِهِ. فَهُوَذَا مُنْذُ ٱلْآنَ جَمِيعُ ٱلْأَجْيَالِ تُطَوِّبُنِي،» (لوقا 1:48)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Qué lugar tiene María en la fe católica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La catolicidad la llama madre de Dios, porque Cristo es Dios y hombre, la nombra reina del cielo y cree que Dios la escogió y la purificó del pecado, y que intercede ante su Hijo en muchas cosas; por eso su veneración se extendió en las iglesias."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
+          "ref": "Corán 3:42"
+        },
+        {
+          "t": "q",
+          "x": "Pero cuando dio a luz a una hija, dijo: \"¡Oh Sustentador mío! He dado a luz a una hembra\" --cuando Dios sabía bien lo que iba a dar a luz, y [sabía bien que] el varón [que ella esperaba] nunca podría haber sido como esta hembra -- \"y le he puesto por nombre María. E imploro Tu protección para ella y su descendencia contra Satán, el maldito.\"",
+          "ref": "Corán 3:36"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y entrando el ángel á donde estaba, dijo, ¡Salve, muy favorecida! el Señor es contigo: bendita tú entre las mujeres.» (Lucas 1:28)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y exclamó á gran voz, y dijo: Bendita tú entre las mujeres, y bendito el fruto de tu vientre.» (Lucas 1:42)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Qué dice el Corán de María?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El Corán la elogia como veraz, pura y sincera, recuerda su elección y la de la familia de Imrán, manda recordar su historia en una sura que lleva su nombre, la honró con el milagro del sustento y afirmó su servidumbre a Dios y su necesidad de su Señor."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
+          "ref": "Corán 3:42"
+        },
+        {
+          "t": "q",
+          "x": "Y [hemos planteado además otra parábola de la conciencia de Dios en la historia de] María, hija de Imrán, que guardó su castidad, y luego insuflamos [algo] de Nuestro espíritu en eso [que había en su vientre], y que confirmó la verdad de las palabras de su Sustentador –y [con ello,] Sus revelaciones --y fue de las realmente devotas.",
+          "ref": "Corán 66:12"
+        },
+        {
+          "t": "q",
+          "x": "El Ungido, hijo de María, fue sólo un enviado; todos los [otros] enviados anteriores a él habían fallecido; su madre nunca se desvió de la verdad; y ambos tomaban alimentos [como los demás mortales]. ¡Ved cuan claros les hacemos estos mensajes: y ved luego la deformación de sus mentes!",
+          "ref": "Corán 5:75"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque ha mirado á la bajeza de su criada; porque he aquí, desde ahora me dirán bienaventurada todas las generaciones.» (Lucas 1:48)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Era María virgen?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Sí: el Corán afirma que ningún hombre la tocó y que su embarazo de Jesús fue por la palabra de Dios y Su espíritu, sin padre, como creó a Adán sin padre ni madre; cuando quiere algo le dice sé y es, y el Evangelio coincide con ello."
+        },
+        {
+          "t": "q",
+          "x": "Ella dijo: “¿Cómo voy a tener un hijo si ningún hombre me ha tocado? --pues, no he sido una mujer licenciosa.”",
+          "ref": "Corán 19:20"
+        },
+        {
+          "t": "q",
+          "x": "Dijo: \"¡Oh Sustentador mío! ¿Cómo podré tener un hijo, si ningún hombre me ha tocado?\"Respondió [el ángel]: \"Así ha de ser: Dios crea lo que Él quiere: cuando dispone un asunto, le dice tan sólo: “Sé” --y es.",
+          "ref": "Corán 3:47"
+        },
+        {
+          "t": "q",
+          "x": "Y [hemos planteado además otra parábola de la conciencia de Dios en la historia de] María, hija de Imrán, que guardó su castidad, y luego insuflamos [algo] de Nuestro espíritu en eso [que había en su vientre], y que confirmó la verdad de las palabras de su Sustentador –y [con ello,] Sus revelaciones --y fue de las realmente devotas.",
+          "ref": "Corán 66:12"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces María dijo al ángel: ¿Cómo será esto? porque no conozco varón.» (Lucas 1:34)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y pensando él en esto, he aquí el ángel del Señor le aparece en sueños, diciendo: José, hijo de David, no temas de recibir á María tu mujer, porque lo que en ella es engendrado, del Espíritu Santo es.» (Mateo 1:20)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Qué decir de su elevación al cielo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Los católicos creen que María fue elevada en cuerpo y alma al cielo, afirmación sin base en la Biblia y sin mención en el Corán; el Corán dice que Dios tomó a Cristo y lo elevó hacia Sí, y que María es una mujer justa que será reunida con la gente el Día Final."
+        },
+        {
+          "t": "q",
+          "x": "He ahí, que Dios dijo: \"¡Oh Jesús! Ciertamente, te haré fallecer y te exaltaré hacia Mí, y te libraré de [la presencia de] los que se empeñan en negar la verdad; y situaré a los que te siguen [muy] por encima de los que se empeñan en negar la verdad, hasta el Día de la Resurrección. Entonces, volveréis todos a Mí y Yo juzgaré entre vosotros sobre aquello en lo que discrepabais.",
+          "ref": "Corán 3:55"
+        },
+        {
+          "t": "q",
+          "x": "sino al contrario, Dios lo exaltó hacia Sí --y Dios es en verdad poderoso, sabio.",
+          "ref": "Corán 4:158"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y nadie subió al cielo, sino el que descendió del cielo, el Hijo del hombre, que está en el cielo.» (Juan 3:13)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Por qué no se reza a María?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Porque la oración y la invocación son adoración que solo a Dios se dirige, y María misma se declaró sierva de Dios; hasta quienes la divinizan la llaman sierva fiel en sus oraciones; y el Corán advierte de tomar a profetas y justos por señores fuera de Dios."
+        },
+        {
+          "t": "q",
+          "x": "Es inconcebible que un ser humano a quien Dios ha dado la revelación, un criterio justo y la Profecía, diga luego a la gente: \"Adoradme a mí en vez de Dios\"; sino más bien [les exhortó]: \"Hacéos hombres de Dios divulgando el conocimiento de la escritura divina y profundizando en su estudio.\"",
+          "ref": "Corán 3:79"
+        },
+        {
+          "t": "q",
+          "x": "Y tampoco os ordenó que tomárais por señores vuestros a los ángeles y a los profetas: [pues] ¿cómo iba a ordenaros que negárais la verdad después de haberos sometido a Dios?",
+          "ref": "Corán 3:80"
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que Dios dijo: “¡Oh Jesús, hijo de María! ¿Dijiste acaso a la gente: ‘Adoradme a mí y a mi madre como divinidades junto con Dios’?”[Jesús] respondió: “¡Gloria a Ti! ¿Cómo habría de decir algo que no tengo derecho [a decir]? ¡Si lo hubiera dicho, ciertamente, Tú lo habrías sabido! Tú conoces todo lo que hay en mí, mientras que yo no conozco lo que hay en Ti. En verdad, sólo Tú conoces todo lo que está fuera del alcance de la percepción del ser humano.",
+          "ref": "Corán 5:116"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque todo aquel que invocare el nombre del Señor, será salvo.» (Romanos 10:13)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y será que todo aquel que invocare el nombre del Señor, será salvo.» (Hechos 2:21)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cómo honramos a María como merece?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Confirmando la pureza, la servidumbre, la sinceridad y la devoción que Dios elogia en ella, e imitándola en la castidad, la obediencia y la piedad, sin exceso ni negligencia: los musulmanes la honran y la declaran inocente de lo que inventaron los judíos, sin elevarla sobre su rango."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
+          "ref": "Corán 3:42"
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que Dios dijo: “¡Oh Jesús, hijo de María! ¿Dijiste acaso a la gente: ‘Adoradme a mí y a mi madre como divinidades junto con Dios’?”[Jesús] respondió: “¡Gloria a Ti! ¿Cómo habría de decir algo que no tengo derecho [a decir]? ¡Si lo hubiera dicho, ciertamente, Tú lo habrías sabido! Tú conoces todo lo que hay en mí, mientras que yo no conozco lo que hay en Ti. En verdad, sólo Tú conoces todo lo que está fuera del alcance de la percepción del ser humano.",
+          "ref": "Corán 5:116"
+        },
+        {
+          "t": "q",
+          "x": "y se recluyó apartada de ellos, y entonces le enviamos a Nuestro ángel de la revelación, que se apareció a ella en la forma perfecta de un ser humano.",
+          "ref": "Corán 19:17"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y bienaventurada la que creyó, porque se cumplirán las cosas que le fueron dichas de parte del Señor.» (Lucas 1:45)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque ha mirado á la bajeza de su criada; porque he aquí, desde ahora me dirán bienaventurada todas las generaciones.» (Lucas 1:48)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "لمريم مكانة عظيمة في الكاثوليكية: والدة الله العذراء المرفوعة إلى السماء. والقرآن يثني عليها ويقرر عبوديتها، وينزهها عن الغلو ومنزلة الألوهية."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "María ocupa un lugar eminente en el catolicismo: madre de Dios, virgen y elevada al cielo. El Corán la elogia, afirma su servidumbre y la exime del exceso y del rango de divinidad."
+        }
+      ]
+    }
+  }
+}

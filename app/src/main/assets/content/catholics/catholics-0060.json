@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 1,
+  "id": "catholics-0060",
+  "windowId": "catholics",
+  "number": 60,
+  "status": "published",
+  "titles": {
+    "ar": "مراجعة: مريم والقديسان والطقوس",
+    "es": "Repaso: María, los santos y la liturgia"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "يراجع هذا الدرس أهم ما سبق في قسم مريم والقديسين والطقوس: عقائد مريم الأربع، ومكانة القديسين، والأيقونات، والأعياد، والأسرار من المولد إلى الممات. ويبين كيف يجمع المسلم ذلك في نظرة واحدة: تعظيم بلا غلو، وعبادة لله وحده."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Esta lección repasa lo esencial del apartado sobre María, los santos y la liturgia: los cuatro dogmas marianos, el lugar de los santos, los iconos, las fiestas y los sacramentos desde el nacimiento hasta la muerte. Muestra cómo el musulmán lo resume en una mirada: honra sin exceso y adoración solo a Dios."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: ما أهم العقائد الكاثوليكية في مريم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أربع عقائد: أم الله التي أُعلنت سنة 431م، ودوام البتولية، والحبل بلا معصية سنة 1854م، وصعودها بالجسد إلى السماء سنة 1950م، مع تكريمها بالصلوات والروزاري والأعياد، والقرآن يكرمها ويبرئها وينزه الله عن اتخاذ ولد."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 42"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَصَرَخَتْ بِصَوْتٍ عَظِيمٍ وَقَالَتْ: «مُبَارَكَةٌ أَنْتِ فِي ٱلنِّسَاءِ وَمُبَارَكَةٌ هِيَ ثَمَرَةُ بَطْنِكِ!» (لوقا 1:42)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: كيف أقرت الكنيسة تكريم الأيقونات والصور؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أقر مجمع نيقية الثاني سنة 787م تكريم الأيقونات ومنع تحطيمها، وميز بين عبادة الله وتكريم الصور، وبعد الإصلاح رفض المحتجون ذلك فرفع كثيرون الصور من الكنائس، والإسلام يحرم الصور ذوات الأرواح سدًا للذريعة ويقر الاعتبار بدور العبادة الأخرى."
+        },
+        {
+          "t": "q",
+          "x": "وَٱتَّخَذَ قَوْمُ مُوسَىٰ مِنۢ بَعْدِهِۦ مِنْ حُلِيِّهِمْ عِجْلًۭا جَسَدًۭا لَّهُۥ خُوَارٌ ۚ أَلَمْ يَرَوْا۟ أَنَّهُۥ لَا يُكَلِّمُهُمْ وَلَا يَهْدِيهِمْ سَبِيلًا ۘ ٱتَّخَذُوهُ وَكَانُوا۟ ظَٰلِمِينَ",
+          "ref": "الأعراف: 148"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَصْنَعْ لَكَ تِمْثَالًا مَنْحُوتًا، وَلَا صُورَةً مَا مِمَّا فِي ٱلسَّمَاءِ مِنْ فَوْقُ، وَمَا فِي ٱلْأَرْضِ مِنْ تَحْتُ، وَمَا فِي ٱلْمَاءِ مِنْ تَحْتِ ٱلْأَرْضِ.» (خروج 20:4)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: ما الفرق بين قديسي العهد القديم وقديسي العهد الجديد عند الكاثوليك؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يرون أن صالحي العهد القديم كانوا ينتظرون الفداء في عالم الأموات إلى أن نزل المسيح فأدخلهم النعيم، أما القديسون بعد المسيح فتُعلن الكنيسة قداستهم ويدخلون الجنة ويشفعون للمؤمنين، والقرآن يبين أن الله يجزي الصالحين ويرفع درجاتهم."
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَحْسَبَنَّ ٱلَّذِينَ قُتِلُوا۟ فِى سَبِيلِ ٱللَّهِ أَمْوَٰتًۢا ۚ بَلْ أَحْيَآءٌ عِندَ رَبِّهِمْ يُرْزَقُونَ",
+          "ref": "ال عمران: 169"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَقُولُوا۟ لِمَن يُقْتَلُ فِى سَبِيلِ ٱللَّهِ أَمْوَٰتٌۢ ۚ بَلْ أَحْيَآءٌۭ وَلَٰكِن لَّا تَشْعُرُونَ",
+          "ref": "البقرة: 154"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَهَؤُلَاءِ كُلُّهُمْ، مَشْهُودًا لَهُمْ بِٱلْإِيمَانِ، لَمْ يَنَالُوا ٱلْمَوْعِدَ،» (عبرانيين 11:39)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذْ سَبَقَ ٱللهُ فَنَظَرَ لَنَا شَيْئًا أَفْضَلَ، لِكَيْ لَا يُكْمَلُوا بِدُونِنَا.» (عبرانيين 11:40)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: ما أهم الأعياد الكنسية في الكنيسة الكاثوليكية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: عيد الفصح وأسبوع الآلام، والميلاد، والظهور، والعنصرة، وعيد الحبل بلا معصية، وصعود العذراء، وعيد جميع القديسين، مع أيام الصوم الكبير، وتُحسب الأعياد بالسنة الليتورجية، والمسلم له عيد الفطر والأضحى ويوم عرفة."
+        },
+        {
+          "t": "q",
+          "x": "حُرِّمَتْ عَلَيْكُمُ ٱلْمَيْتَةُ وَٱلدَّمُ وَلَحْمُ ٱلْخِنزِيرِ وَمَآ أُهِلَّ لِغَيْرِ ٱللَّهِ بِهِۦ وَٱلْمُنْخَنِقَةُ وَٱلْمَوْقُوذَةُ وَٱلْمُتَرَدِّيَةُ وَٱلنَّطِيحَةُ وَمَآ أَكَلَ ٱلسَّبُعُ إِلَّا مَا ذَكَّيْتُمْ وَمَا ذُبِحَ عَلَى ٱلنُّصُبِ وَأَن تَسْتَقْسِمُوا۟ بِٱلْأَزْلَٰمِ ۚ ذَٰلِكُمْ فِسْقٌ ۗ ٱلْيَوْمَ يَئِسَ ٱلَّذِينَ كَفَرُوا۟ مِن دِينِكُمْ فَلَا تَخْشَوْهُمْ وَٱخْشَوْنِ ۚ ٱلْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِى وَرَضِيتُ لَكُمُ ٱلْإِسْلَٰمَ دِينًۭا ۚ فَمَنِ ٱضْطُرَّ فِى مَخْمَصَةٍ غَيْرَ مُتَجَانِفٍۢ لِّإِثْمٍۢ ۙ فَإِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌۭ",
+          "ref": "المائـدة: 3"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَّهُ وُلِدَ لَكُمُ ٱلْيَوْمَ فِي مَدِينَةِ دَاوُدَ مُخَلِّصٌ هُوَ ٱلْمَسِيحُ ٱلرَّبُّ.» (لوقا 2:11)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««ٱلْمَجْدُ لِلهِ فِي ٱلْأَعَالِي، وَعَلَى ٱلْأَرْضِ ٱلسَّلَامُ، وَبِالنَّاسِ ٱلْمَسَرَّةُ».» (لوقا 2:14)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: كيف ترافق الأسرار حياة الكاثوليكي من مولده إلى مماته؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: يعمده الكاثوليكي في طفولته غاسلًا الخطيئة الأصلية، ثم يثبته الأسقف شابًا، ويرتاد الاعتراف والقربان في حياته، فيتزوج أو يُرسم كاهنًا، وإذا مرض مسحه الكاهن، وعند موته تُصلى له القداسات، وهي مراحل مبنية على سبعة أسرار."
+        },
+        {
+          "t": "q",
+          "x": "كُلُّ نَفْسٍۢ ذَآئِقَةُ ٱلْمَوْتِ ۗ وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ ٱلْقِيَٰمَةِ ۖ فَمَن زُحْزِحَ عَنِ ٱلنَّارِ وَأُدْخِلَ ٱلْجَنَّةَ فَقَدْ فَازَ ۗ وَمَا ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا مَتَٰعُ ٱلْغُرُورِ",
+          "ref": "ال عمران: 185"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَانُوا يُواظِبُونَ عَلَى تَعْلِيمِ ٱلرُّسُلِ، وَٱلشَّرِكَةِ، وَكَسْرِ ٱلْخُبْزِ، وَٱلصَّلَوَاتِ.» (أعمال الرسل 2:42)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: ما الخلاصة التي يقدمها هذا القسم للمسلم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: أن الكاثوليكية جمعت تعظيمًا لمريم والقديسين والطقوس والأسرار تجاوزت به حدود الكتاب، وأن الإسلام يعظم الصالحين ويحفظ للمسلم عبادته لله وحده، ويدعو إلى حوار هادئ يبين الحق برفق ويتمسك بالتوحيد والبراهين."
+        },
+        {
+          "t": "q",
+          "x": "وَلَن تَرْضَىٰ عَنكَ ٱلْيَهُودُ وَلَا ٱلنَّصَٰرَىٰ حَتَّىٰ تَتَّبِعَ مِلَّتَهُمْ ۗ قُلْ إِنَّ هُدَى ٱللَّهِ هُوَ ٱلْهُدَىٰ ۗ وَلَئِنِ ٱتَّبَعْتَ أَهْوَآءَهُم بَعْدَ ٱلَّذِى جَآءَكَ مِنَ ٱلْعِلْمِ ۙ مَا لَكَ مِنَ ٱللَّهِ مِن وَلِىٍّۢ وَلَا نَصِيرٍ",
+          "ref": "البقرة: 120"
+        },
+        {
+          "t": "q",
+          "x": "أَلَا لِلَّهِ ٱلدِّينُ ٱلْخَالِصُ ۚ وَٱلَّذِينَ ٱتَّخَذُوا۟ مِن دُونِهِۦٓ أَوْلِيَآءَ مَا نَعْبُدُهُمْ إِلَّا لِيُقَرِّبُونَآ إِلَى ٱللَّهِ زُلْفَىٰٓ إِنَّ ٱللَّهَ يَحْكُمُ بَيْنَهُمْ فِى مَا هُمْ فِيهِ يَخْتَلِفُونَ ۗ إِنَّ ٱللَّهَ لَا يَهْدِى مَنْ هُوَ كَٰذِبٌۭ كَفَّارٌۭ",
+          "ref": "الزمر: 3"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَيْسَ بِأَحَدٍ غَيْرِهِ ٱلْخَلَاصُ. لِأَنْ لَيْسَ ٱسْمٌ آخَرُ تَحْتَ ٱلسَّمَاءِ، قَدْ أُعْطِيَ بَيْنَ ٱلنَّاسِ، بِهِ يَنْبَغِي أَنْ نَخْلُصَ».» (أعمال الرسل 4:12)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: ¿Cuáles son los dogmas católicos principales sobre María?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Cuatro dogmas: Madre de Dios, proclamado el año 431; la virginidad perpetua; la Inmaculada Concepción el año 1854; y la asunción al cielo el año 1950, además de su honor con oraciones, rosario y fiestas; el Corán la honra, la declara inocente y exalta a Dios de tener hijo."
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que los ángeles dijeron: \"¡Oh María! Ciertamente, Dios te ha escogido y te ha purificado, y te ha exaltado sobre todas las mujeres de la creación.",
+          "ref": "Corán 3:42"
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y exclamó á gran voz, y dijo: Bendita tú entre las mujeres, y bendito el fruto de tu vientre.» (Lucas 1:42)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: ¿Cómo aprobó la Iglesia la veneración de los iconos y las imágenes?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: El segundo concilio de Nicea, el año 787, aprobó la veneración de los iconos y prohibió destruirlos, distinguiendo entre adorar a Dios y honrar las imágenes; tras la Reforma los protestantes lo rechazaron y muchos quitaron las imágenes de las iglesias; el Islam prohíbe las imágenes de seres vivos para cerrar la puerta a la idolatría y respeta los templos ajenos."
+        },
+        {
+          "t": "q",
+          "x": "Y EN SU ausencia, el pueblo de Moisés dio en adorar la efigie [hecha] con sus ornamentos, de un becerro que emitía un mujido. ¿No veían acaso que no podía hablarles ni les guiaba de ningún modo? [Y aún así] dieron en adorarle, porque eran malhechores:",
+          "ref": "Corán 7:148"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No te harás imagen, ni ninguna semejanza de cosa que esté arriba en el cielo, ni abajo en la tierra, ni en las aguas debajo de la tierra:» (Éxodo 20:4)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: ¿Qué diferencia hay entre los santos del Antiguo y del Nuevo Testamento para los católicos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Creen que los justos del Antiguo Testamento esperaban la redención en el mundo de los muertos hasta que Cristo descendió y los llevó al gozo, mientras a los santos posteriores a Cristo la Iglesia les declara santos, entran en el cielo e interceden por los fieles; el Corán muestra que Dios premia a los justos y eleva sus grados."
+        },
+        {
+          "t": "q",
+          "x": "Pero no penséis que quienes han caído por la causa de Dios están muertos. ¡Que va! ¡Están vivos! Tienen su provisión junto a su Sustentador,",
+          "ref": "Corán 3:169"
+        },
+        {
+          "t": "q",
+          "x": "Y no digáis de los que han caído luchando por la causa de Dios: \"Están muertos\". Al contrario, están vivos, pero no os dais cuenta.",
+          "ref": "Corán 2:154"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y todos éstos, aprobados por testimonio de la fe, no recibieron la promesa;» (Hebreos 11:39)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Proveyendo Dios alguna cosa mejor para nosotros, para que no fuesen perfeccionados sin nosotros.» (Hebreos 11:40)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: ¿Cuáles son las fiestas litúrgicas principales de la Iglesia católica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: La Pascua y la Semana Santa, la Navidad, la Epifanía, Pentecostés, la Inmaculada Concepción, la Asunción de María y la fiesta de Todos los Santos, además de los días de la Cuaresma, ordenados por el año litúrgico; el musulmán tiene la fiesta del fin del ayuno, la del sacrificio y el día de Arafat."
+        },
+        {
+          "t": "q",
+          "x": "OS ESTÁ prohibido todo animal hallado muerto, la sangre, la carne de cerdo y aquello sobre lo que se ha invocado un nombre distinto del de Dios, y el animal muerto por asfixia, o apaleado, o de una caída, o de una cornada o devorado por una fiera, salvo si estando aún vivo lo sacrificáis [vosotros]; y [os está prohibido] todo aquello que haya sido sacrificado en altares idólatras.Y [os está prohibido] que intentéis saber por medio de la adivinación lo que el futuro os depara: esto es una abominación.Hoy quienes se empeñan en negar la verdad han perdido toda esperanza de [que abandonéis] vuestra religión: ¡no les temáis, pues, a ellos, sino temedme a Mí!Hoy he perfeccionado para vosotros vuestra ley religiosa y os he otorgado la medida completa de Mis bendiciones, y he dispuesto que el autosometimiento a Mí sea vuestra religión.Pero quien se vea empujado [a usar lo prohibido] por necesidad extrema y no con ánimo de transgredir --ciertamente, Dios es indulgente, dispensador de gracia.",
+          "ref": "Corán 5:3"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Que os ha nacido hoy, en la ciudad de David, un Salvador, que es CRISTO el Señor.» (Lucas 2:11)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Gloria en las alturas á Dios, y en la tierra paz, buena voluntad para con los hombres.» (Lucas 2:14)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: ¿Cómo acompañan los sacramentos la vida del católico desde su nacimiento hasta su muerte?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Al católico lo bautizan en la infancia lavando el pecado original, luego el obispo lo confirma de joven, frecuenta la confesión y la Eucaristía en su vida, se casa o recibe el orden sacerdotal, si enferma el sacerdote lo unge, y al morir se celebran misas por él: etapas fundadas en siete sacramentos."
+        },
+        {
+          "t": "q",
+          "x": "Todo ser humano probará la muerte: pero no recibiréis vuestra recompensa íntegra [por lo que habéis hecho] sino hasta el Día de la Resurrección --entonces, quien sea apartado del fuego y conducido al paraíso, ciertamente habrá logrado un triunfo: pues la vida de este mundo no es sino un disfrute engañoso.",
+          "ref": "Corán 3:185"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y perseveraban en la doctrina de los apóstoles, y en la comunión, y en el partimiento del pan, y en las oraciones.» (Hechos 2:42)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: ¿Cuál es la conclusión que ofrece esta sección al musulmán?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Que el catolicismo reunió honores a María, los santos, los ritos y los sacramentos que sobrepasan los límites del Libro, y que el Islam honra a los justos y guarda al musulmán la adoración solo a Dios, llamando a un diálogo sereno que exponga la verdad con amabilidad y mantenga el monoteísmo y las pruebas."
+        },
+        {
+          "t": "q",
+          "x": "Pues los judíos nunca estarán complacidos contigo, ni tampoco los cristianos, mientras no sigas sus creencias. Di: “Ciertamente, la guía de Dios es la única guía verdadera.” Y, ciertamente, si siguieras sus erróneas opiniones, después de todo el conocimiento que te ha llegado, no tendrías quien te protegiera de Dios ni quien te auxiliara.",
+          "ref": "Corán 2:120"
+        },
+        {
+          "t": "q",
+          "x": "¿No es a Dios, solo, a quien es debida la fe sincera?Y, no obstante, quienes toman a otros por protectores en vez de a Dios [suelen decir]: “No los adoramos sino para que nos acerquen a Dios.”Ciertamente, Dios juzgará entre ellos [el Día de la Resurrección] sobre todo aquello en lo que discrepan [de la verdad]: ¡pues, realmente, Dios no guía a quien se empeña en mentir[-se a sí mismo ] y es tercamente ingrato!",
+          "ref": "Corán 39:3"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y en ningún otro hay salud; porque no hay otro nombre debajo del cielo, dado á los hombres, en que podamos ser salvos.» (Hechos 4:12)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الكاثوليك يعظمون مريم بأربع عقائد، ويكرمون القديسين والأيقونات، ويحتفلون بأعياد وأسرار ترافق حياتهم. والمسلم يعظم الصالحين من غير غلو، ويصرف العبادة لله وحده، ويحاور بالحكمة والرحمة متمسكًا بالتوحيد والبرهان."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Los católicos honran a María con cuatro dogmas, veneran a los santos y los iconos, y celebran fiestas y sacramentos que acompañan su vida. El musulmán honra a los justos sin exceso, dirige la adoración solo a Dios y dialoga con sabiduría y misericordia, firme en el monoteísmo y la prueba."
+        }
+      ]
+    }
+  }
+}
