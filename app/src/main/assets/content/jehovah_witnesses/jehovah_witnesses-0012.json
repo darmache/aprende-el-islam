@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "jehovah_witnesses-0012",
+  "windowId": "jehovah_witnesses",
+  "number": 12,
+  "status": "published",
+  "titles": {
+    "ar": "الصليب والموت على خشبة عند شهود يهوه",
+    "es": "La cruz y la muerte en un madero entre los testigos de Jehová"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يقول الشاهد إن يسوع مات على خشبة عمودية لا صليب، وأن موته فداء، ونرد بأن القرآن نفى قتله وصلبه أصلًا ورفعه حيًا، وأن دعوى الخشبة لا تغير بطلان الفداء بالموت، فالحدث نفسه منفي في القرآن لا شكله الخشبي فقط."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el testigo dice que Jesús murió en estaca vertical y no cruz, y que muerte rescate, y respondemos que el Corán negó raíz matarlo y crucificarlo y lo elevó vivo, y pretensión estaca no cambia falsedad redención por muerte, así hecho mismo está negado en Corán y no solo forma madero."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الشاهد: يسوع مات على عمود لا صليب متقاطع؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن قال وما قتلوه وما صلبوه ولكن شبه لهم ورفعه الله إليه، فنفى القتل والصلب بأي صورة خشبية، والكتاب يقدم الصلب الروماني أداة ظلم، فالنزاع في شكل الخشبة فرع تافه إذا كان الحدث كله منفيًا في وحي الإسلام."
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "q",
+          "x": "بَل رَّفَعَهُ ٱللَّهُ إِلَيْهِ ۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًۭا",
+          "ref": "النساء: 158"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَذَا أَخَذْتُمُوهُ مُسَلَّمًا بِمَشُورَةِ ٱللهِ ٱلْمَحْتُومَةِ وَعِلْمِهِ ٱلسَّابِقِ، وَبِأَيْدِي أَثَمَةٍ صَلَبْتُمُوهُ وَقَتَلْتُمُوهُ.» (أعمال الرسل 2:23)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلَّذِي قَدَّمَهُ ٱللهُ كَفَّارَةً بِٱلْإِيمَانِ بِدَمِهِ، لِإِظْهَارِ بِرِّهِ، مِنْ أَجْلِ ٱلصَّفْحِ عَنِ ٱلْخَطَايَا ٱلسَّالِفَةِ بِإِمْهَالِ ٱللهِ،» (رومية 3:25)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الشاهد: كلمة صليب يونانية تعني عمودًا فقط؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن لم يناقش أصل الكلمة بل نفى الحدث بنص صريح وما قتلوه وما صلبوه، والكتاب يصف حمل يسوع خشبة الصليب وعلقه الظالمون عليها، فالاشتقاق اللغوي لا يثبت موتًا فدائيًا لملاك مدّعى، والنفي القرآني للصلب أعمق من تصحيح لفظي يوناني."
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَ ٱللَّهُ يَٰعِيسَى ٱبْنَ مَرْيَمَ ءَأَنتَ قُلْتَ لِلنَّاسِ ٱتَّخِذُونِى وَأُمِّىَ إِلَٰهَيْنِ مِن دُونِ ٱللَّهِ ۖ قَالَ سُبْحَٰنَكَ مَا يَكُونُ لِىٓ أَنْ أَقُولَ مَا لَيْسَ لِى بِحَقٍّ ۚ إِن كُنتُ قُلْتُهُۥ فَقَدْ عَلِمْتَهُۥ ۚ تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ ۚ إِنَّكَ أَنتَ عَلَّٰمُ ٱلْغُيُوبِ",
+          "ref": "المائـدة: 116"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَخَرَجَ وَهُوَ حَامِلٌ صَلِيبَهُ إِلَى ٱلْمَوْضِعِ ٱلَّذِي يُقَالُ لَهُ «مَوْضِعُ ٱلْجُمْجُمَةِ» وَيُقَالُ لَهُ بِٱلْعِبْرَانِيَّةِ «جُلْجُثَةُ»،» (يوحنا 19:17)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «ٱلَّذِي قَدَّمَهُ ٱللهُ كَفَّارَةً بِٱلْإِيمَانِ بِدَمِهِ، لِإِظْهَارِ بِرِّهِ، مِنْ أَجْلِ ٱلصَّفْحِ عَنِ ٱلْخَطَايَا ٱلسَّالِفَةِ بِإِمْهَالِ ٱللهِ،» (رومية 3:25)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الشاهد: نرفض الصليب كرمز وثني لا نعبد الخشبة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن مسلم يوافق على رفض تقديس الخشبة والرموز الوثنية، لكنه يزيد عليها إنكار موت المسيح وصلبه فداءً أصلًا، والقرآن رفع المسيح حيًا ولم يمته على خشبة ولا صليب، فالموقفان في رفض العبادة والخلاف في حقيقة حدث لم يقع في منطق الإسلام."
+        },
+        {
+          "t": "q",
+          "x": "بَل رَّفَعَهُ ٱللَّهُ إِلَيْهِ ۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًۭا",
+          "ref": "النساء: 158"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذْ قَالَ ٱللَّهُ يَٰعِيسَى ٱبْنَ مَرْيَمَ ءَأَنتَ قُلْتَ لِلنَّاسِ ٱتَّخِذُونِى وَأُمِّىَ إِلَٰهَيْنِ مِن دُونِ ٱللَّهِ ۖ قَالَ سُبْحَٰنَكَ مَا يَكُونُ لِىٓ أَنْ أَقُولَ مَا لَيْسَ لِى بِحَقٍّ ۚ إِن كُنتُ قُلْتُهُۥ فَقَدْ عَلِمْتَهُۥ ۚ تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ ۚ إِنَّكَ أَنتَ عَلَّٰمُ ٱلْغُيُوبِ",
+          "ref": "المائـدة: 116"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَذَا أَخَذْتُمُوهُ مُسَلَّمًا بِمَشُورَةِ ٱللهِ ٱلْمَحْتُومَةِ وَعِلْمِهِ ٱلسَّابِقِ، وَبِأَيْدِي أَثَمَةٍ صَلَبْتُمُوهُ وَقَتَلْتُمُوهُ.» (أعمال الرسل 2:23)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَخَرَجَ وَهُوَ حَامِلٌ صَلِيبَهُ إِلَى ٱلْمَوْضِعِ ٱلَّذِي يُقَالُ لَهُ «مَوْضِعُ ٱلْجُمْجُمَةِ» وَيُقَالُ لَهُ بِٱلْعِبْرَانِيَّةِ «جُلْجُثَةُ»،» (يوحنا 19:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الشاهد: موت يسوع على الخشبة فداء للبشرية عندنا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن نفى موته أصلًا فلا فداء بحدث لم يقع، وكل نفس تحاسب بعملها ولا تزر وازرة وزر أخرى، والكتاب نفسه يقرر مسؤولية كل نفس وغفران التوبة، فالفداء بالموت عقيدة مشتركة بينكم وبين الكنائس ضد القرآن في أصل الحدث لا في شكل الخشبة."
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "q",
+          "x": "أَلَّا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ",
+          "ref": "النجم: 38"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلنَّفْسُ ٱلَّتِي تُخْطِئُ هِيَ تَمُوتُ. اَلِٱبْنُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلْأَبِ، وَٱلْأَبُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلِٱبْنِ. بِرُّ ٱلْبَارِّ عَلَيْهِ يَكُونُ، وَشَرُّ ٱلشِّرِّيرِ عَلَيْهِ يَكُونُ.» (حزقيال 18:20)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الشاهد: لماذا تركزون على الصليب ونحن نرفضه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن تركيزنا ليس على شكل الخشبة بل على إنكار حدث القتل والصلب والفداء كله كما في القرآن، وأنتم تشتركون مع الكنائس في إثبات الموت الفدائي وتختلفون في الاسم والرمز فقط، والكتاب يقرر أن كل نفس بما كسبت رهينة، فالخلاف الجوهري موت وفداء لا صليب وعمود."
+        },
+        {
+          "t": "q",
+          "x": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+          "ref": "النساء: 157"
+        },
+        {
+          "t": "q",
+          "x": "كُلُّ نَفْسٍۭ بِمَا كَسَبَتْ رَهِينَةٌ",
+          "ref": "المدثر: 38"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اَلنَّفْسُ ٱلَّتِي تُخْطِئُ هِيَ تَمُوتُ. اَلِٱبْنُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلْأَبِ، وَٱلْأَبُ لَا يَحْمِلُ مِنْ إِثْمِ ٱلِٱبْنِ. بِرُّ ٱلْبَارِّ عَلَيْهِ يَكُونُ، وَشَرُّ ٱلشِّرِّيرِ عَلَيْهِ يَكُونُ.» (حزقيال 18:20)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِذِ ٱلْجَمِيعُ أَخْطَأُوا وَأَعْوَزَهُمْ مَجْدُ ٱللهِ،» (رومية 3:23)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الشاهد: أليس تصحيح الخشبة كافيًا للاتفاق بيننا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الاتفاق على رفض الصليب رمزًا لا يكفي ما دمتما تثبتان موت المسيح فداءً ينقضه القرآن، والمسلم يثبت رفع المسيح حيًا عبدًا ورسولًا بلا موت ولا فداء، والكتاب يقرر مسؤولية كل نفس، فالتصحيح المطلوب إنكار الحدث كله لا تغيير اسم أداته الخشبية فقط."
+        },
+        {
+          "t": "q",
+          "x": "بَل رَّفَعَهُ ٱللَّهُ إِلَيْهِ ۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًۭا",
+          "ref": "النساء: 158"
+        },
+        {
+          "t": "q",
+          "x": "أَلَّا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ",
+          "ref": "النجم: 38"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «سَمِعْتُمْ أَنِّي قُلْتُ لَكُمْ: أَنَا أَذْهَبُ ثُمَّ آتِي إِلَيْكُمْ. لَوْ كُنْتُمْ تُحِبُّونَنِي لَكُنْتُمْ تَفْرَحُونَ لِأَنِّي قُلْتُ أَمْضِي إِلَى ٱلْآبِ، لِأَنَّ أَبِي أَعْظَمُ مِنِّي.» (يوحنا 14:28)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el testigo: ¿Jesús murió en estaca y no cruz transversal?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán dijo no lo mataron ni crucificaron, sino que se les pareció y Dios lo elevó a Sí, así negó matar y crucificar en cualquier forma madero, y la Biblia presenta crucifixión romana instrumento injusticia, así disputa forma madero es rama trivial si hecho entero está negado en revelación Islam."
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "q",
+          "x": "sino al contrario, Dios lo exaltó hacia Sí --y Dios es en verdad poderoso, sabio.",
+          "ref": "Corán 4:158"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «A éste, entregado por determinado consejo y providencia de Dios, prendisteis y matasteis por manos de los inicuos, crucificándole;» (Hechos 2:23)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Al cual Dios ha propuesto en propiciación por la fe en su sangre, para manifestación de su justicia, atento á haber pasado por alto, en su paciencia, los pecados pasados,» (Romanos 3:25)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el testigo: ¿palabra griega cruz significa solo estaca?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán no discutió origen palabra sino negó hecho con texto expreso no lo mataron ni crucificaron, y la Biblia describe Jesús cargar madero cruz y injustos colgarlo en él, así derivación lingüística no prueba muerte redentora ángel pretendido, y negación coránica crucifixión es más profunda que corrección verbal griega."
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que Dios dijo: “¡Oh Jesús, hijo de María! ¿Dijiste acaso a la gente: ‘Adoradme a mí y a mi madre como divinidades junto con Dios’?”[Jesús] respondió: “¡Gloria a Ti! ¿Cómo habría de decir algo que no tengo derecho [a decir]? ¡Si lo hubiera dicho, ciertamente, Tú lo habrías sabido! Tú conoces todo lo que hay en mí, mientras que yo no conozco lo que hay en Ti. En verdad, sólo Tú conoces todo lo que está fuera del alcance de la percepción del ser humano.",
+          "ref": "Corán 5:116"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y llevando su cruz, salió al lugar que se dice de la Calavera, y en hebreo, Gólgotha;» (Juan 19:17)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Al cual Dios ha propuesto en propiciación por la fe en su sangre, para manifestación de su justicia, atento á haber pasado por alto, en su paciencia, los pecados pasados,» (Romanos 3:25)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el testigo: ¿rechazamos cruz como símbolo pagano y no adoramos madero?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que musulmán coincide rechazar santificar madero y símbolos paganos, pero añade negar muerte y crucifixión Cristo redención raíz, y el Corán elevó Cristo vivo y no lo mató en estaca ni cruz, así ambas posturas en rechazar adoración y discrepancia está realidad hecho no ocurrido en lógica Islam."
+        },
+        {
+          "t": "q",
+          "x": "sino al contrario, Dios lo exaltó hacia Sí --y Dios es en verdad poderoso, sabio.",
+          "ref": "Corán 4:158"
+        },
+        {
+          "t": "q",
+          "x": "Y, HE AHÍ, que Dios dijo: “¡Oh Jesús, hijo de María! ¿Dijiste acaso a la gente: ‘Adoradme a mí y a mi madre como divinidades junto con Dios’?”[Jesús] respondió: “¡Gloria a Ti! ¿Cómo habría de decir algo que no tengo derecho [a decir]? ¡Si lo hubiera dicho, ciertamente, Tú lo habrías sabido! Tú conoces todo lo que hay en mí, mientras que yo no conozco lo que hay en Ti. En verdad, sólo Tú conoces todo lo que está fuera del alcance de la percepción del ser humano.",
+          "ref": "Corán 5:116"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «A éste, entregado por determinado consejo y providencia de Dios, prendisteis y matasteis por manos de los inicuos, crucificándole;» (Hechos 2:23)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y llevando su cruz, salió al lugar que se dice de la Calavera, y en hebreo, Gólgotha;» (Juan 19:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el testigo: ¿muerte Jesús en estaca es rescate humanidad entre nosotros?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán negó raíz su muerte, así no hay redención por hecho no ocurrido, y cada alma responde por obra y ninguna carga culpa ajena, y la Biblia misma afirma responsabilidad cada alma y perdón arrepentimiento, así redención por muerte es creencia común entre vosotros e Iglesias contra Corán en origen hecho y no forma estaca."
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "q",
+          "x": "que nadie habrá de cargar con la carga de otro;",
+          "ref": "Corán 53:38"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El alma que pecare, esa morirá: el hijo no llevará por el pecado del padre, ni el padre llevará por el pecado del hijo: la justicia del justo será sobre él, y la impiedad del impío será sobre él.» (Ezequiel 18:20)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el testigo: ¿por qué os concentráis en cruz si nosotros la rechazamos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que nuestro enfoque no es forma madero sino negar hecho matar, crucificar y redención entero como en Corán, y vosotros compartís con Iglesias probar muerte redentora y discrepáis nombre y símbolo solo, y la Biblia afirma cada alma empeñada por lo que ganó, así diferencia sustancial es muerte y redención y no cruz y estaca."
+        },
+        {
+          "t": "q",
+          "x": "y por alardear diciendo: “¡Ciertamente, hemos matado al Ungido Jesús, hijo de María, [que decía ser] el enviado de Dios!”Sin embargo, no le mataron ni le crucificaron, sino que les pareció [que había ocurrido] así; y, en verdad, quienes discrepan acerca de esto están ciertamente confusos, carecen de [verdadero] conocimiento de ello y siguen meras conjeturas. Pues, con toda certeza, no le mataron:",
+          "ref": "Corán 4:157"
+        },
+        {
+          "t": "q",
+          "x": "[En el Día del Juicio,] cada ser humano será rehén del [mal] que haya hecho –",
+          "ref": "Corán 74:38"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «El alma que pecare, esa morirá: el hijo no llevará por el pecado del padre, ni el padre llevará por el pecado del hijo: la justicia del justo será sobre él, y la impiedad del impío será sobre él.» (Ezequiel 18:20)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por cuanto todos pecaron, y están destituídos de la gloria de Dios;» (Romanos 3:23)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el testigo: ¿corregir estaca no basta para acuerdo entre nosotros?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que coincidir rechazar cruz símbolo no basta mientras ambos probáis muerte Cristo redención negada por Corán, y musulmán afirma elevación Cristo vivo siervo y enviado sin muerte ni redención, y la Biblia afirma responsabilidad cada alma, así corrección exigida es negar hecho entero y no cambiar nombre instrumento madero solo."
+        },
+        {
+          "t": "q",
+          "x": "sino al contrario, Dios lo exaltó hacia Sí --y Dios es en verdad poderoso, sabio.",
+          "ref": "Corán 4:158"
+        },
+        {
+          "t": "q",
+          "x": "que nadie habrá de cargar con la carga de otro;",
+          "ref": "Corán 53:38"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Habéis oído cómo yo os he dicho: Voy, y vengo á vosotros. Si me amaseis, ciertamente os gozaríais, porque he dicho que voy al Padre: porque el Padre mayor es que yo.» (Juan 14:28)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن القرآن نفى قتل المسيح وصلبه بأي صورة ورفعه حيًا، وأن نزاع العمود والصليب فرع لفظي لا يغير بطلان الفداء بالموت، وأن المسلم والشاهد يتفقان على رفض تقديس الخشبة ويفترقان في إثبات الموت الفدائي، وأن كل نفس تحاسب بعملها."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que el Corán negó matar y crucificar Cristo en cualquier forma y lo elevó vivo, que disputa estaca y cruz es rama verbal que no cambia falsedad redención por muerte, que musulmán y testigo coinciden rechazar santificar madero y difieren probar muerte redentora, y cada alma responde por su obra."
+        }
+      ]
+    }
+  }
+}

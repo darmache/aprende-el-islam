@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "jehovah_witnesses-0005",
+  "windowId": "jehovah_witnesses",
+  "number": 5,
+  "status": "published",
+  "titles": {
+    "ar": "اسم الله يهوه في عقيدة شهود يهوه",
+    "es": "El nombre de Dios, Jehová, en la fe de los testigos de Jehová"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هنا نواجه اسم يهوه عند الشاهد: أنه الاسم الشخصي الوحيد لله ويجب نطقه ونشره، ونرد بأن القرآن أثبت أسماء الله الحسنى وأمر بدعائه بها، وأن إثبات اسم يهوه في النصوص لا يثبت تعاليم منظمتكم الخاصة به، والكتاب نفسه يقدّم الرب والله أسماء عهدية لا احتكار لفظي."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aquí enfrentamos nombre Jehová entre testigos: que es único nombre personal de Dios y debe pronunciarse y difundirse, y respondemos que el Corán afirmó nombres hermosos de Dios y mandó invocarlo con ellos, y que probar nombre Jehová en textos no prueba enseñanzas propias organización sobre él, y la Biblia misma presenta Señor y Dios nombres pacto y no monopolio verbal."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الشاهد: يهوه هو الاسم الشخصي الوحيد الحقيقي لله؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن أثبت لله أسماء حسنى كثيرة ودعا أن ندعوه بأيها شئنا، والكتاب نفسه يستعمل الرب والله وإلوهيم في سياقات العهد، فالاسم يهوه صحيح تاريخيًا لكن حصره وحده نطقًا تعليميًا خاص بمنظمتكم، لا نص يوجب الاقتصار عليه في الدعاء والعبادة."
+        },
+        {
+          "t": "q",
+          "x": "وَلِلَّهِ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ فَٱدْعُوهُ بِهَا ۖ وَذَرُوا۟ ٱلَّذِينَ يُلْحِدُونَ فِىٓ أَسْمَٰٓئِهِۦ ۚ سَيُجْزَوْنَ مَا كَانُوا۟ يَعْمَلُونَ",
+          "ref": "الأعراف: 180"
+        },
+        {
+          "t": "q",
+          "x": "قُلِ ٱدْعُوا۟ ٱللَّهَ أَوِ ٱدْعُوا۟ ٱلرَّحْمَٰنَ ۖ أَيًّۭا مَّا تَدْعُوا۟ فَلَهُ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ ۚ وَلَا تَجْهَرْ بِصَلَاتِكَ وَلَا تُخَافِتْ بِهَا وَٱبْتَغِ بَيْنَ ذَٰلِكَ سَبِيلًۭا",
+          "ref": "الإسراء: 110"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «هَذِهِ مَبَادِئُ ٱلسَّمَاوَاتِ وَٱلْأَرْضِ حِينَ خُلِقَتْ، يَوْمَ عَمِلَ ٱلرَّبُّ ٱلْإِلَهُ ٱلْأَرْضَ وَٱلسَّمَاوَاتِ.» (تكوين 2:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ مُوسَى لِلهِ: «هَا أَنَا آتِي إِلَى بَنِي إِسْرَائِيلَ وَأَقُولُ لَهُمْ: إِلَهُ آبَائِكُمْ أَرْسَلَنِي إِلَيْكُمْ. فَإِذَا قَالُوا لِي: مَا ٱسْمُهُ؟ فَمَاذَا أَقُولُ لَهُمْ؟»» (خروج 3:13)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الشاهد: إسعاد يهوه بمعرفة اسمه شرط الخلاص؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن ربط النجاة بالإيمان بالله وحده والعمل الصالح والتوبة، لا بتكرار لفظ يهوه أو الانتماء لمنظمتكم، والكتاب يقول من دعا باسم الرب يخلص بمعنى الخضوع لله لا حفظ نطق معين، فالاسم وسيلة معرفة لا مفتاح خلاص مستقل بذاته."
+        },
+        {
+          "t": "q",
+          "x": "۞ قَالَتِ ٱلْأَعْرَابُ ءَامَنَّا ۖ قُل لَّمْ تُؤْمِنُوا۟ وَلَٰكِن قُولُوٓا۟ أَسْلَمْنَا وَلَمَّا يَدْخُلِ ٱلْإِيمَٰنُ فِى قُلُوبِكُمْ ۖ وَإِن تُطِيعُوا۟ ٱللَّهَ وَرَسُولَهُۥ لَا يَلِتْكُم مِّنْ أَعْمَٰلِكُمْ شَيْـًٔا ۚ إِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌ",
+          "ref": "الحجرات: 14"
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ «كُلَّ مَنْ يَدْعُو بِٱسْمِ ٱلرَّبِّ يَخْلُصُ».» (رومية 10:13)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلِشِيثَ أَيْضًا وُلِدَ ٱبْنٌ فَدَعَا ٱسْمَهُ أَنُوشَ. حِينَئِذٍ ٱبْتُدِئَ أَنْ يُدْعَى بِٱسْمِ ٱلرَّبِّ.» (تكوين 4:26)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الشاهد: أعدنا اسم يهوه إلى الترجمات الحديثة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن إدخال يهوه في ترجمة العالم الجديد في مواضع العهد الجديد التي كتبت باليونانية بلا التتراغراماطون اجتهاد تنظيمي متنازع عليه، والقرآن جعل أصله العربي للكتاب العربي مرجعًا، والكتاب نفسه لم ينص على إعادة الاسم في كل موضع، فالاجتهاد لا يصبح وحيًا ملزمًا لكل مسيحي."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّآ أَنزَلْنَٰهُ قُرْءَٰنًا عَرَبِيًّۭا لَّعَلَّكُمْ تَعْقِلُونَ",
+          "ref": "يوسف: 2"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+          "ref": "المائـدة: 48"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَسْتُ أَنَا بَعْدُ فِي ٱلْعَالَمِ، وَأَمَّا هَؤُلَاءِ فَهُمْ فِي ٱلْعَالَمِ، وَأَنَا آتِي إِلَيْكَ. أَيُّهَا ٱلْآبُ ٱلْقُدُّوسُ، ٱحْفَظْهُمْ فِي ٱسْمِكَ ٱلَّذِينَ أَعْطَيْتَنِي، لِيَكُونُوا وَاحِدًا كَمَا نَحْنُ.» (يوحنا 17:11)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَيَكُونُ كُلُّ مَنْ يَدْعُو بِٱسْمِ ٱلرَّبِّ يَخْلُصُ.» (أعمال الرسل 2:21)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الشاهد: لماذا تخفون اسم يهوه في عبادتكم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسلم يدعو الله بأسمائه الحسنى كلها ومنها الاسم الأعظم المقترن بصفاته، ولم يأمره ربه بحصر الدعاء بلفظ يهوه وحده، والكتاب يستعمل الرب والله في الصلوات المسيحية ذاتها، فليس إخفاء بل اتباع تنوع أسماء الوحي في النصين معًا."
+        },
+        {
+          "t": "q",
+          "x": "وَلِلَّهِ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ فَٱدْعُوهُ بِهَا ۖ وَذَرُوا۟ ٱلَّذِينَ يُلْحِدُونَ فِىٓ أَسْمَٰٓئِهِۦ ۚ سَيُجْزَوْنَ مَا كَانُوا۟ يَعْمَلُونَ",
+          "ref": "الأعراف: 180"
+        },
+        {
+          "t": "q",
+          "x": "وَقَالَ رَبُّكُمُ ٱدْعُونِىٓ أَسْتَجِبْ لَكُمْ ۚ إِنَّ ٱلَّذِينَ يَسْتَكْبِرُونَ عَنْ عِبَادَتِى سَيَدْخُلُونَ جَهَنَّمَ دَاخِرِينَ",
+          "ref": "غافر: 60"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««فَصَلُّوا أَنْتُمْ هَكَذَا: أَبَانَا ٱلَّذِي فِي ٱلسَّمَاوَاتِ، لِيَتَقَدَّسِ ٱسْمُكَ.» (متى 6:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ «كُلَّ مَنْ يَدْعُو بِٱسْمِ ٱلرَّبِّ يَخْلُصُ».» (رومية 10:13)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الشاهد: اسمنا يميزنا شعبًا ليهوه وحده؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن التمييز في القرآن بالتقوى والإيمان والعمل الصالح لا بلقب جماعة، وسمّى الله المؤمنين مسلمين شهداء على الناس، والكتاب يقدم شعب الله في كل أمة يخافه، فاحتكار لقب الشعب باسم يهوه دعوى تنظيمية لا أصل لها في نص التوحيد العام."
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍۢ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًۭا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌۭ",
+          "ref": "الحجرات: 13"
+        },
+        {
+          "t": "q",
+          "x": "وَجَٰهِدُوا۟ فِى ٱللَّهِ حَقَّ جِهَادِهِۦ ۚ هُوَ ٱجْتَبَىٰكُمْ وَمَا جَعَلَ عَلَيْكُمْ فِى ٱلدِّينِ مِنْ حَرَجٍۢ ۚ مِّلَّةَ أَبِيكُمْ إِبْرَٰهِيمَ ۚ هُوَ سَمَّىٰكُمُ ٱلْمُسْلِمِينَ مِن قَبْلُ وَفِى هَٰذَا لِيَكُونَ ٱلرَّسُولُ شَهِيدًا عَلَيْكُمْ وَتَكُونُوا۟ شُهَدَآءَ عَلَى ٱلنَّاسِ ۚ فَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ وَٱعْتَصِمُوا۟ بِٱللَّهِ هُوَ مَوْلَىٰكُمْ ۖ فَنِعْمَ ٱلْمَوْلَىٰ وَنِعْمَ ٱلنَّصِيرُ",
+          "ref": "الحج: 78"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَفَتَحَ بُطْرُسُ فَاهُ وَقَالَ: «بِٱلْحَقِّ أَنَا أَجِدُ أَنَّ ٱللهَ لَا يَقْبَلُ ٱلْوُجُوهَ.» (أعمال الرسل 10:34)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «بَلْ فِي كُلِّ أُمَّةٍ، ٱلَّذِي يَتَّقِيهِ وَيَصْنَعُ ٱلْبِرَّ مَقْبُولٌ عِنْدَهُ.» (أعمال الرسل 10:35)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الشاهد: أليس نشر اسم يهوه هو قلب الحق؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن قلب الحق في القرآن توحيد الله ونفي الشريك والإيمان برسله وعمل الصالحات، ونشر الاسم وحده بلا تصحيح عقيدة يسوع ميخائيل والفداء والمنظمة ناقص، والكتاب يقول إن الرب واحد ومحبته أول وصية، فالاسم جزء من الحق لا كل الحق المنجي."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَهْلَ ٱلْكِتَٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌۭ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًۭا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَٰهٌۭ وَٰحِدٌۭ ۖ سُبْحَٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌۭ ۘ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًۭا",
+          "ref": "النساء: 171"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««اِسْمَعْ يَا إِسْرَائِيلُ: ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.» (تثنية 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَقَالَ لَهُ يَسُوعُ: «تُحِبُّ ٱلرَّبَّ إِلَهَكَ مِنْ كُلِّ قَلْبِكَ، وَمِنْ كُلِّ نَفْسِكَ، وَمِنْ كُلِّ فِكْرِكَ.» (متى 22:37)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el testigo: ¿Jehová es único nombre personal verdadero de Dios?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán afirmó para Dios muchos nombres hermosos y llamó invocarlo con cualquiera, y la Biblia misma usa Señor, Dios y Elohim en contextos pacto, así nombre Jehová es históricamente correcto pero limitarlo solo pronunciarlo es enseñanza propia vuestra organización, y no texto obliga restringirlo en súplica y adoración."
+        },
+        {
+          "t": "q",
+          "x": "Y [SOLO] de Dios son los atributos de perfección; así pues, invocadle por medio de ellos y alejaos de aquellos que desvirtúan el significado de Sus atributos: ¡serán retribuidos por todo lo que solían hacer!",
+          "ref": "Corán 7:180"
+        },
+        {
+          "t": "q",
+          "x": "Di: “Invocad a Dios, o invocad al Más Misericordioso: como quiera que Le invoquéis, [a Él os dirigís --pues] Suyos son todos los atributos de perfección.”Y no alces excesivamente la voz en tu oración ni la silencies del todo, sino busca un camino medio;",
+          "ref": "Corán 17:110"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Estos son los orígenes de los cielos y de la tierra cuando fueron criados, el día que Jehová Dios hizo la tierra y los cielos,» (Génesis 2:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y dijo Moisés á Dios: He aquí que llego yo á los hijos de Israel, y les digo, El Dios de vuestros padres me ha enviado á vosotros; si ellos me preguntaren: ¿Cuál es su nombre? ¿qué les responderé?» (Éxodo 3:13)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el testigo: ¿conocer nombre Jehová es condición salvación?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán ligó salvación a creer solo en Dios, obra buena y arrepentimiento, no repetir palabra Jehová ni pertenecer vuestra organización, y la Biblia dice quien invoque nombre Señor será salvo en sentido someterse a Dios y no guardar pronunciación determinada, así nombre es medio conocimiento y no llave salvación independiente."
+        },
+        {
+          "t": "q",
+          "x": "LOS BEDUINOS dicen: “Hemos llegado a creer.”Di[-les, Oh Muhámmad]: “No habéis llegado [aún] a creer; decid, más bien: ‘Nos hemos sometido [externamente]’ –pues la [verdadera] fe no ha entrado aún en vuestros corazones. Pero si obedecéis [realmente] a Dios y a Su Enviado, Él no dejará que se pierda nada de vuestras obras: pues, ciertamente, Dios es indulgente, dispensador de gracia.”",
+          "ref": "Corán 49:14"
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque todo aquel que invocare el nombre del Señor, será salvo.» (Romanos 10:13)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y á Seth también le nació un hijo, y llamó su nombre Enós. Entonces los hombres comenzaron á llamarse del nombre de Jehová.» (Génesis 4:26)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el testigo: ¿devolvimos nombre Jehová a traducciones modernas?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que insertar Jehová en Traducción Nuevo Mundo en pasajes Nuevo Testamento escritos griego sin tetragrámaton es diligencia organizativa disputada, y el Corán hizo origen árabe del Libro árabe referente, y la Biblia misma no declaró devolver nombre en cada pasaje, así diligencia no se vuelve revelación obligatoria todo cristiano."
+        },
+        {
+          "t": "q",
+          "x": "ciertamente, la hemos hecho descender como un discurso en lengua árabe, para que podáis abarcarla con vuestra razón.",
+          "ref": "Corán 12:2"
+        },
+        {
+          "t": "q",
+          "x": "Y te hemos revelado a ti [Oh Muhammad] esta escritura divina, que expone la verdad, como confirmación de la verdad de lo que aún queda de revelaciones anteriores y como determinante de lo que de ello es verdadero. Juzga, pues, entre los seguidores de revelaciones anteriores de acuerdo con lo que Dios ha hecho descender, y no sigas sus erróneas opiniones en contra de lo que te ha llegado de la verdad.A cada uno de vosotros le hemos asignado una ley y un modo de vida [distintos]. Y si Dios hubiera querido, ciertamente, os habría hecho una sola comunidad: pero [lo dispuso así] para probaros en lo que os ha dado. ¡Competid, pues, unos con otros en hacer buenas obras! Habréis de volver todos a Dios: y, entonces, Él os hará entender aquello sobre lo que discrepabais.",
+          "ref": "Corán 5:48"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y ya no estoy en el mundo; mas éstos están en el mundo, y yo á ti vengo. Padre santo, á los que me has dado, guárdalos por tu nombre, para que sean una cosa, como también nosotros.» (Juan 17:11)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y será que todo aquel que invocare el nombre del Señor, será salvo.» (Hechos 2:21)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el testigo: ¿por qué ocultáis nombre Jehová en vuestra adoración?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que musulmán invoca a Dios con todos sus nombres hermosos, incluidos el mayor ligado atributos, y su Señor no le mandó limitar súplica a palabra Jehová sola, y la Biblia usa Señor y Dios en propias oraciones cristianas, así no es ocultación sino seguir variedad nombres revelación en ambos textos juntos."
+        },
+        {
+          "t": "q",
+          "x": "Y [SOLO] de Dios son los atributos de perfección; así pues, invocadle por medio de ellos y alejaos de aquellos que desvirtúan el significado de Sus atributos: ¡serán retribuidos por todo lo que solían hacer!",
+          "ref": "Corán 7:180"
+        },
+        {
+          "t": "q",
+          "x": "Sin embargo, vuestro Sustentador dice: “¡Invocadme, [y] os responderé! ¡Ciertamente, los que sean demasiado orgullosos como para adorarme entrarán, humillados, en el infierno!”",
+          "ref": "Corán 40:60"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Vosotros pues, oraréis así: Padre nuestro que estás en los cielos, santificado sea tu nombre.» (Mateo 6:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque todo aquel que invocare el nombre del Señor, será salvo.» (Romanos 10:13)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el testigo: ¿nuestro nombre nos distingue pueblo solo de Jehová?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que distinción en el Corán es piedad, fe y obra buena y no título comunidad, y Dios llamó creyentes musulmanes testigos sobre gente, y la Biblia presenta pueblo de Dios en toda nación que le teme, así monopolizar título pueblo en nombre Jehová es pretensión organizativa sin origen texto monoteísmo general."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh gentes! Ciertamente, os hemos creado a todos de varón y hembra, y os hemos hecho naciones y tribus, para que os reconozcáis unos a otros. Realmente, el más noble de vosotros ante Dios es aquel que es más profundamente consciente de Él. Ciertamente, Dios es omnisciente, consciente de todo.",
+          "ref": "Corán 49:13"
+        },
+        {
+          "t": "q",
+          "x": "Y esforzaos por la causa de Dios con todo el esfuerzo que Le es debido: Él os ha elegido [como portadores de Su mensaje], y no os ha impuesto ninguna dificultad en [lo relativo a] la religión, [y ha hecho que sigáis] la fe de vuestro padre Abraham.Él os ha llamado --antes, y también en esta [escritura divina]-- \"los que se han sometido a Dios\", para que el Enviado dé testimonio de la verdad ante vosotros, y para que vosotros deis testimonio de ella ante toda la humanidad.Sed, pues, constantes en la oración, y pagad el impuesto de purificación, y aferraos a Dios. Él es vuestro Señor Supremo: ¡qué excelente Señor Supremo, y qué excelente Auxiliador!",
+          "ref": "Corán 22:78"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Pedro, abriendo su boca, dijo: Por verdad hallo que Dios no hace acepción de personas;» (Hechos 10:34)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Sino que de cualquiera nación que le teme y obra justicia, se agrada.» (Hechos 10:35)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el testigo: ¿difundir nombre Jehová no es corazón verdad?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que corazón verdad en el Corán es unificar Dios, negar socio, creer sus enviados y obrar bienes, y difundir nombre solo sin corregir creencia Jesús Miguel, redención y organización es incompleto, y la Biblia dice Señor es uno y su amor primer mandamiento, así nombre es parte verdad y no toda verdad salvadora."
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "q",
+          "x": "¡OH SEGUIDORES del Evangelio! No excedáis los límites [de la verdad] en vuestras creencias religiosas, y no digáis acerca de Dios sino la verdad. El Ungido Jesús, hijo de María, fue sólo un enviado de Dios --[el cumplimiento de] Su promesa, que Él había hecho llegar a María-- y un espíritu creado por Él. Creed, pues, en Dios y en Sus enviados, y no digáis: “[Dios es] una trinidad”. Desistid [de esa afirmación] por vuestro propio bien. Dios es sólo un Dios Unico; muy distante está, en Su gloria, de tener un hijo: Suyo es todo cuanto hay en los cielos y todo cuanto hay en la tierra; y nadie es tan digno de confianza como Dios.",
+          "ref": "Corán 4:171"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Oye, Israel: Jehová nuestro Dios, Jehová uno es:» (Deuteronomio 6:4)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.» (Mateo 22:37)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن اسم يهوه صحيح لكن حصر الدعاء والنجاة فيه اجتهاد تنظيمي لا نص ملزم، وأن القرآن دعا بأسماء الله الحسنى كلها، وأن إدخاله في ترجمة العهد الجديد اليونانية متنازع عليه، وأن قلب الحق التوحيد والعمل لا تكرار لفظ وحده."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que nombre Jehová es correcto pero limitar súplica y salvación a él es diligencia organizativa sin texto obligatorio, que el Corán llamó con todos nombres hermosos de Dios, que insertarlo en traducción griega Nuevo Testamento es disputado, y corazón verdad es monoteísmo y obra y no repetir palabra sola."
+        }
+      ]
+    }
+  }
+}
