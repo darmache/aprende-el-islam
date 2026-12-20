@@ -100,6 +100,34 @@ object ContentProgressStore {
         editor.apply()
     }
 
+    /** Instantánea completa del progreso, para sincronizar por cuenta. */
+    data class ProgressSnapshot(
+        val opened: Set<String>,
+        val completed: Set<String>,
+        val favorites: Set<String>,
+        val last: String?,
+    )
+
+    fun snapshot(context: Context): ProgressSnapshot = ProgressSnapshot(
+        opened = openedIds(context),
+        completed = completedIds(context),
+        favorites = favoriteIds(context),
+        last = lastLessonId(context),
+    )
+
+    fun restore(context: Context, snapshot: ProgressSnapshot) {
+        val editor = prefs(context).edit()
+            .putStringSet(KEY_OPENED, snapshot.opened)
+            .putStringSet(KEY_COMPLETED, snapshot.completed)
+            .putStringSet(KEY_FAVORITES, snapshot.favorites)
+        if (snapshot.last != null) {
+            editor.putString(KEY_LAST, snapshot.last)
+        } else {
+            editor.remove(KEY_LAST)
+        }
+        editor.apply()
+    }
+
     fun clearAll(context: Context) {
         prefs(context).edit().clear().apply()
     }

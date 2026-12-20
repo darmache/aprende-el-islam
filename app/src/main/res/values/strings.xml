@@ -230,4 +230,21 @@
     <string name="prayer_male">Para el hombre</string>
     <string name="prayer_female">Para la mujer</string>
     <string name="prayer_ikhlas_title">Sura Al-Ikhlas (la sura corta tras Al-Fatiha)</string>
+    <string name="auth_title">Iniciar sesión</string>
+    <string name="auth_subtitle">Accede con tu correo para guardar tu progreso y tus favoritos.</string>
+    <string name="auth_email">Correo electrónico</string>
+    <string name="auth_password">Contraseña</string>
+    <string name="auth_login">Entrar</string>
+    <string name="auth_register">Crear cuenta</string>
+    <string name="auth_switch_to_register">¿No tienes cuenta? Regístrate</string>
+    <string name="auth_switch_to_login">¿Ya tienes cuenta? Inicia sesión</string>
+    <string name="auth_show_password">Mostrar contraseña</string>
+    <string name="auth_hide_password">Ocultar contraseña</string>
+    <string name="auth_err_invalid_email">Escribe un correo electrónico válido.</string>
+    <string name="auth_err_weak_password">La contraseña debe tener al menos 6 caracteres.</string>
+    <string name="auth_err_email_exists">Este correo ya tiene una cuenta. Inicia sesión.</string>
+    <string name="auth_err_no_account">No hay cuenta con este correo. Regístrate.</string>
+    <string name="auth_err_wrong_password">La contraseña es incorrecta.</string>
+    <string name="auth_account">Cuenta</string>
+    <string name="auth_logout">Cerrar sesión</string>
 </resources>

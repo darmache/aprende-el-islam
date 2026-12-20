@@ -27,6 +27,7 @@ import androidx.compose.material.icons.rounded.DarkMode
 import androidx.compose.material.icons.rounded.Language
 import androidx.compose.material.icons.rounded.LightMode
 import androidx.compose.material.icons.rounded.Palette
+import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.TextFields
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -88,6 +89,8 @@ fun SettingsScreen(
     onIconSecondaryChange: (Color?) -> Unit,
     onIconOneColorChange: (Boolean) -> Unit,
     onResetIconColors: () -> Unit,
+    accountEmail: String? = null,
+    onLogout: () -> Unit = {},
 ) {
     val scheme = MaterialTheme.colorScheme
     val context = LocalContext.current
@@ -334,6 +337,22 @@ fun SettingsScreen(
                     selected = uiLanguage == LessonLang.AR,
                     onClick = { onSelectLanguage(LessonLang.AR) },
                 )
+            }
+
+            Spacer(modifier = Modifier.height(10.dp))
+
+            // ---------- Cuenta ----------
+            SettingsSectionLabel(
+                text = stringResource(R.string.auth_account),
+                icon = Icons.Rounded.Person,
+            )
+            Text(
+                text = accountEmail ?: "",
+                fontSize = 15.sp,
+                color = scheme.onBackground.copy(alpha = 0.8f),
+            )
+            TextButton(onClick = onLogout) {
+                Text(stringResource(R.string.auth_logout))
             }
 
             Spacer(modifier = Modifier.height(10.dp))

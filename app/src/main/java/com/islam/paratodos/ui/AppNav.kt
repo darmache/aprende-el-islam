@@ -145,6 +145,8 @@ fun AppNav(
     onWelcomeChanged: (Boolean) -> Unit,
     deepLink: String? = null,
     onDeepLinkConsumed: () -> Unit = {},
+    accountEmail: String? = null,
+    onLogout: () -> Unit = {},
 ) {
     val navController = rememberNavController()
     val backStackEntry by navController.currentBackStackEntryAsState()
@@ -312,6 +314,8 @@ fun AppNav(
                                     fontPercent = fontPercent,
                                     onFontChange = onFontChange,
                                     onFontScaleChange = onFontScaleChange,
+                                    accountEmail = accountEmail,
+                                    onLogout = onLogout,
                                 )
                             } else if (tab.route == Routes.LECCIONES) {
                                 LessonsScreen(

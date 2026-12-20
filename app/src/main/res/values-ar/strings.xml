@@ -230,4 +230,21 @@
     <string name="prayer_male">للرجل</string>
     <string name="prayer_female">للمرأة</string>
     <string name="prayer_ikhlas_title">سورة الإخلاص (السورة القصيرة بعد الفاتحة)</string>
+    <string name="auth_title">تسجيل الدخول</string>
+    <string name="auth_subtitle">سجّل بالبريد الإلكتروني لحفظ تقدمك ومفضلتك.</string>
+    <string name="auth_email">البريد الإلكتروني</string>
+    <string name="auth_password">كلمة المرور</string>
+    <string name="auth_login">دخول</string>
+    <string name="auth_register">إنشاء حساب</string>
+    <string name="auth_switch_to_register">ليس لديك حساب؟ أنشئ حسابًا</string>
+    <string name="auth_switch_to_login">لديك حساب بالفعل؟ سجّل الدخول</string>
+    <string name="auth_show_password">إظهار كلمة المرور</string>
+    <string name="auth_hide_password">إخفاء كلمة المرور</string>
+    <string name="auth_err_invalid_email">اكتب بريدًا إلكترونيًا صحيحًا.</string>
+    <string name="auth_err_weak_password">يجب أن تكون كلمة المرور 6 أحرف على الأقل.</string>
+    <string name="auth_err_email_exists">هذا البريد لديه حساب بالفعل. سجّل الدخول.</string>
+    <string name="auth_err_no_account">لا يوجد حساب بهذا البريد. أنشئ حسابًا.</string>
+    <string name="auth_err_wrong_password">كلمة المرور غير صحيحة.</string>
+    <string name="auth_account">الحساب</string>
+    <string name="auth_logout">تسجيل الخروج</string>
 </resources>

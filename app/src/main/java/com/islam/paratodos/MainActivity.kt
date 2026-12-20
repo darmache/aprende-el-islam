@@ -21,7 +21,11 @@ import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.LayoutDirection
 import android.graphics.Color
 import androidx.compose.ui.graphics.Color as ComposeColor
+import com.islam.paratodos.auth.AccountSync
+import com.islam.paratodos.auth.AuthStore
+import com.islam.paratodos.content.ContentProgressStore
 import com.islam.paratodos.ui.AppNav
+import com.islam.paratodos.ui.screens.LoginScreen
 import com.islam.paratodos.ui.LessonStore
 import com.islam.paratodos.ui.lessons.LessonLang
 import com.islam.paratodos.ui.theme.AppAccent
@@ -101,6 +105,10 @@ class MainActivity : ComponentActivity() {
                             ?: resources.configuration.locales[0].language,
                     ),
                 )
+            }
+
+            var sessionEmail by remember {
+                mutableStateOf(AuthStore.currentEmail(this@MainActivity))
             }
 
             fun storedColor(key: String): ComposeColor? {
@@ -196,6 +204,9 @@ class MainActivity : ComponentActivity() {
                     },
                 ),
             ) {
+                if (sessionEmail == null) {
+                    LoginScreen(onAuthenticated = { sessionEmail = it })
+                } else {
                 AppNav(
                     darkMode = darkMode,
                     accent = accent,
@@ -236,7 +247,24 @@ class MainActivity : ComponentActivity() {
                     onWelcomeChanged = { onWelcome = it },
                     deepLink = pendingDeepLink,
                     onDeepLinkConsumed = { pendingDeepLink = null },
+                    accountEmail = sessionEmail,
+                    onLogout = {
+                        val email = AuthStore.currentEmail(this@MainActivity)
+                        if (email != null) AccountSync.saveFor(this@MainActivity, email)
+                        AuthStore.logout(this@MainActivity)
+                        ContentProgressStore.restore(
+                            this@MainActivity,
+                            ContentProgressStore.ProgressSnapshot(
+                                opened = emptySet(),
+                                completed = emptySet(),
+                                favorites = emptySet(),
+                                last = null,
+                            ),
+                        )
+                        sessionEmail = null
+                    },
                 )
+                }
             }
             }
         }
