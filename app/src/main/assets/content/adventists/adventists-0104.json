@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "adventists-0104",
+  "windowId": "adventists",
+  "number": 104,
+  "status": "published",
+  "titles": {
+    "ar": "الحوار بين الأديان",
+    "es": "El diálogo interreligioso"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يقول الأدفنتستي إن الحوار بين الأديان مشروع بالحكمة ما لم يذوب في العقائد أو يميع الحق، ونرد بأن القرآن أمر بالدعوة بالحكمة والموعظة والجدال بالأحسن والكتاب قدم الرفق، فالميزان النصي المشترك يجيز الحوار بلا تمييع في الوحيين، بميزان النصين معًا في الوحيين ضد منظمتكم والكنائس معًا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el adventista dice que diálogo interreligioso es lícito con sabiduría mientras no se disuelva en doctrinas ni diluya verdad, y respondemos que Corán mandó llamada con sabiduría y exhortación y debate mejor y la Biblia presentó gentileza, así balanza textual común permite diálogo sin diluir en ambas revelaciones, con balanza de ambos textos juntos en ambas revelaciones contra vuestra organización y las Iglesias juntas."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الأدفنتستي: الحوار بين الأديان يعني وحدة الأديان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الحوار بالحكمة لا يعني توحيد العقائد، فالقرآن أمر بالدعوة بالحكمة والكتاب قدم الرفق، فالميزان النصي المشترك يفرق بين الحوار ووحدة العقائد في الوحيين ضد منظمتكم والكنائس ولا يثبت بدعوى تنظيمية مخالفة للنصين معًا."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+          "ref": "الحجرات: 10"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَإِن جَنَحُوا۟ لِلسَّلْمِ فَٱجْنَحْ لَهَا وَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+          "ref": "الأنفال: 61"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الأدفنتستي: الحوار يقتضي التنازل عن العقائد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الحوار بالحكمة يجمع بين البيان والرفق بلا تنازل عن الثوابت، فالقرآن أمر بالحكمة والموعظة والكتاب قدم الرفق، فالميزان النصي المشترك يجمع بين الثوابت والرفق في الوحيين ضد الطرفين في منهج المناظرة النصي الجامع للطرفين."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+          "ref": "الحجرات: 10"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَإِن جَنَحُوا۟ لِلسَّلْمِ فَٱجْنَحْ لَهَا وَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+          "ref": "الأنفال: 61"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الأدفنتستي: الحوار مع الأدفنتست تحديدًا ممنوع؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الدعوة بالحكمة عامة والجدال بالأحسن مأمور به، فالقرآن أمر بالحكمة والموعظة والكتاب قدم الرفق، فالميزان النصي المشترك يدين ترك الحوار في الوحيين ضد منظمتكم والكنائس ضد منظمتكم وكنائس الإصلاح كلها في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+          "ref": "الحجرات: 10"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَإِن جَنَحُوا۟ لِلسَّلْمِ فَٱجْنَحْ لَهَا وَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+          "ref": "الأنفال: 61"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الأدفنتستي: الحوار بين الأديان يقرب من الكفر؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الحوار بالحكمة ليس كفرًا بل أمر قرآني، فالقرآن أمر بالحكمة والموعظة والكتاب قدم الرفق، فالميزان النصي المشترك يدين المنع المطلق للحوار في الوحيين ضد الطرفين في الوحيين معًا ضد منظمتكم والكنائس معًا."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+          "ref": "الحجرات: 10"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَإِن جَنَحُوا۟ لِلسَّلْمِ فَٱجْنَحْ لَهَا وَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+          "ref": "الأنفال: 61"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الأدفنتستي: الحوار يميع الحق والهوية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الحوار بالحكمة لا يميع الحق بل يبينه برفق، فالقرآن أمر بالحكمة والموعظة والكتاب قدم الرفق، فالميزان النصي المشترك يجمع بين البيان والرفق في الوحيين ضد منظمتكم والكنائس بنص القرآن والكتاب المقدس، لا بقرارات بشرية لاحقة."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+          "ref": "الحجرات: 10"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَإِن جَنَحُوا۟ لِلسَّلْمِ فَٱجْنَحْ لَهَا وَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+          "ref": "الأنفال: 61"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الأدفنتستي: لماذا تحاورون الأديان الأخرى دون حسم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن نحاور بالحكمة ونحسم بالبيان لا بالإكراه، فالقرآن أمر بالحكمة والموعظة والكتاب قدم الرفق، فالميزان النصي المشترك يجمع بين البيان والرفق في الوحيين ضد الطرفين معًا وهو ميزان الوحيين في هذه المناظرة كلها."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+          "ref": "الحجرات: 10"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَإِن جَنَحُوا۟ لِلسَّلْمِ فَٱجْنَحْ لَهَا وَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+          "ref": "الأنفال: 61"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el adventista: ¿diálogo religiones significa unidad religiones?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que diálogo con sabiduría no significa unificar doctrinas, pues Corán mandó llamada con sabiduría y la Biblia presentó gentileza, así balanza textual común distingue entre diálogo y unidad doctrinas en ambas revelaciones contra organización vuestra e Iglesias ni se prueba con pretensión organizativa contraria a ambos textos."
+        },
+        {
+          "t": "q",
+          "x": "Todos los creyentes son hermanos. Por tanto, reconciliad a vuestros hermanos [cuando estén enemistados], y sed conscientes de Dios, para que seáis agraciados con Su misericordia.",
+          "ref": "Corán 49:10"
+        },
+        {
+          "t": "q",
+          "x": "Pero si se inclinan a la paz, inclínate tú también, y confía en Dios: ¡en verdad, sólo Él todo lo oye, todo lo sabe!",
+          "ref": "Corán 8:61"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el adventista: ¿diálogo exige ceder doctrinas?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que diálogo con sabiduría junta exposición y gentileza sin ceder constantes, pues Corán mandó sabiduría y exhortación y la Biblia presentó gentileza, así balanza textual común junta constantes y gentileza en ambas revelaciones contra ambas partes en método común de debate textual para ambas partes."
+        },
+        {
+          "t": "q",
+          "x": "Todos los creyentes son hermanos. Por tanto, reconciliad a vuestros hermanos [cuando estén enemistados], y sed conscientes de Dios, para que seáis agraciados con Su misericordia.",
+          "ref": "Corán 49:10"
+        },
+        {
+          "t": "q",
+          "x": "Pero si se inclinan a la paz, inclínate tú también, y confía en Dios: ¡en verdad, sólo Él todo lo oye, todo lo sabe!",
+          "ref": "Corán 8:61"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el adventista: ¿diálogo con adventistas específicamente prohibido?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que llamada con sabiduría general y debate mejor mandado, pues Corán mandó sabiduría y exhortación y la Biblia presentó gentileza, así balanza textual común condena dejar diálogo en ambas revelaciones contra organización vuestra e Iglesias contra vuestra organización y todas las Iglesias de la Reforma en ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "Todos los creyentes son hermanos. Por tanto, reconciliad a vuestros hermanos [cuando estén enemistados], y sed conscientes de Dios, para que seáis agraciados con Su misericordia.",
+          "ref": "Corán 49:10"
+        },
+        {
+          "t": "q",
+          "x": "Pero si se inclinan a la paz, inclínate tú también, y confía en Dios: ¡en verdad, sólo Él todo lo oye, todo lo sabe!",
+          "ref": "Corán 8:61"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el adventista: ¿diálogo religiones acerca incredulidad?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que diálogo con sabiduría no es incredulidad sino mandato coránico, pues Corán mandó sabiduría y exhortación y la Biblia presentó gentileza, así balanza textual común condena prohibición absoluta diálogo en ambas revelaciones contra ambas partes en ambas revelaciones contra vuestra organización y las Iglesias juntas."
+        },
+        {
+          "t": "q",
+          "x": "Todos los creyentes son hermanos. Por tanto, reconciliad a vuestros hermanos [cuando estén enemistados], y sed conscientes de Dios, para que seáis agraciados con Su misericordia.",
+          "ref": "Corán 49:10"
+        },
+        {
+          "t": "q",
+          "x": "Pero si se inclinan a la paz, inclínate tú también, y confía en Dios: ¡en verdad, sólo Él todo lo oye, todo lo sabe!",
+          "ref": "Corán 8:61"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el adventista: ¿diálogo diluye verdad e identidad?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que diálogo con sabiduría no diluye verdad sino la expone con gentileza, pues Corán mandó sabiduría y exhortación y la Biblia presentó gentileza, así balanza textual común junta exposición y gentileza en ambas revelaciones contra organización vuestra e Iglesias por texto del Corán y de la Biblia, no por decisiones humanas posteriores."
+        },
+        {
+          "t": "q",
+          "x": "Todos los creyentes son hermanos. Por tanto, reconciliad a vuestros hermanos [cuando estén enemistados], y sed conscientes de Dios, para que seáis agraciados con Su misericordia.",
+          "ref": "Corán 49:10"
+        },
+        {
+          "t": "q",
+          "x": "Pero si se inclinan a la paz, inclínate tú también, y confía en Dios: ¡en verdad, sólo Él todo lo oye, todo lo sabe!",
+          "ref": "Corán 8:61"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el adventista: ¿por qué dialogáis otras religiones sin decisión?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que dialogamos con sabiduría y decidimos con exposición y no coacción, pues Corán mandó sabiduría y exhortación y la Biblia presentó gentileza, así balanza textual común junta exposición y gentileza en ambas revelaciones contra ambas partes juntas y es balanza de ambas revelaciones en todo este debate."
+        },
+        {
+          "t": "q",
+          "x": "Todos los creyentes son hermanos. Por tanto, reconciliad a vuestros hermanos [cuando estén enemistados], y sed conscientes de Dios, para que seáis agraciados con Su misericordia.",
+          "ref": "Corán 49:10"
+        },
+        {
+          "t": "q",
+          "x": "Pero si se inclinan a la paz, inclínate tú también, y confía en Dios: ¡en verdad, sólo Él todo lo oye, todo lo sabe!",
+          "ref": "Corán 8:61"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن الحوار بين الأديان مشروع بالحكمة ما لم يذوب في العقائد أو يميع الحق، وأن القرآن أمر بالدعوة بالحكمة والجدال بالأحسن والكتاب قدم الرفق في الوحيين ضد منظمتكم والكنائس معًا، في الوحيين ضد منظمتكم والكنائس معًا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que diálogo interreligioso es lícito con sabiduría mientras no se disuelva en doctrinas ni diluya verdad, que Corán mandó llamada con sabiduría y debate mejor y la Biblia presentó gentileza en ambas revelaciones contra organización vuestra e Iglesias juntas, en ambas revelaciones contra vuestra organización y las Iglesias juntas."
+        }
+      ]
+    }
+  }
+}

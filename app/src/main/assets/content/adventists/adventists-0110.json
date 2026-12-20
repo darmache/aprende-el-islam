@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "adventists-0110",
+  "windowId": "adventists",
+  "number": 110,
+  "status": "published",
+  "titles": {
+    "ar": "الدعوة إلى الإسلام بالحكمة",
+    "es": "La llamada al Islam con sabiduría"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يقول الأدفنتستي إن الدعوة إلى الإسلام بالحكمة أصل قرآني في البيان بلا إكراه ولا تعصب، ونرد بأن القرآن أمر بالدعوة بالحكمة والموعظة الحسنة والجدال بالأحسن، والكتاب قدم الرفق، فالميزان النصي المشترك يقرر الدعوة بالحكمة في الوحيين، بميزان النصين معًا في الوحيين ضد منظمتكم والكنائس معًا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el adventista dice que llamada Islam con sabiduría es origen coránico en exposición sin coacción ni fanatismo, y respondemos que Corán mandó llamada con sabiduría y exhortación buena y debate mejor, y la Biblia presentó gentileza, así balanza textual común afirma llamada con sabiduría en ambas revelaciones, con balanza de ambos textos juntos en ambas revelaciones contra vuestra organización y las Iglesias juntas."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الأدفنتستي: الدعوة إلى الإسلام إكراه مقنع؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الدعوة بالحكمة بيان لا إكراه، فالقرآن أمر بالدعوة بالحكمة وقرر لا إكراه والكتاب قدم الرفق، فالميزان النصي المشترك يفرق بين الدعوة والإكراه في الوحيين ضد منظمتكم والكنائس ولا يثبت بدعوى تنظيمية مخالفة للنصين معًا."
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍۢ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًۭا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌۭ",
+          "ref": "الحجرات: 13"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَتَعْرِفُونَ ٱلْحَقَّ، وَٱلْحَقُّ يُحَرِّرُكُمْ».» (يوحنا 8:32)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ يَسُوعُ وَقَالَ لَهُمْ: «أَعْطُوا مَا لِقَيْصَرَ لِقَيْصَرَ وَمَا لِلهِ لِلهِ». فَتَعَجَّبُوا مِنْهُ.» (مرقس 12:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الأدفنتستي: الدعوة بالحكمة تعني ترك الدعوة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الحكمة في البيان لا في الترك، فالقرآن أمر بالدعوة بالحكمة والموعظة والكتاب قدم الرفق، فالميزان النصي المشترك يجمع بين الدعوة والحكمة في الوحيين ضد الطرفين في منهج المناظرة النصي الجامع للطرفين."
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍۢ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًۭا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌۭ",
+          "ref": "الحجرات: 13"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَتَعْرِفُونَ ٱلْحَقَّ، وَٱلْحَقُّ يُحَرِّرُكُمْ».» (يوحنا 8:32)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ يَسُوعُ وَقَالَ لَهُمْ: «أَعْطُوا مَا لِقَيْصَرَ لِقَيْصَرَ وَمَا لِلهِ لِلهِ». فَتَعَجَّبُوا مِنْهُ.» (مرقس 12:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الأدفنتستي: الدعوة إلى الإسلام واجبة بالإكراه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الإكراه مرفوض في الدعوة، فالقرآن قرر لا إكراه في الدين والكتاب قدم الاقتناع، فالميزان النصي المشترك يدين الإكراه في الدعوة في الوحيين ضد منظمتكم والكنائس ضد منظمتكم وكنائس الإصلاح كلها في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍۢ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًۭا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌۭ",
+          "ref": "الحجرات: 13"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَتَعْرِفُونَ ٱلْحَقَّ، وَٱلْحَقُّ يُحَرِّرُكُمْ».» (يوحنا 8:32)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ يَسُوعُ وَقَالَ لَهُمْ: «أَعْطُوا مَا لِقَيْصَرَ لِقَيْصَرَ وَمَا لِلهِ لِلهِ». فَتَعَجَّبُوا مِنْهُ.» (مرقس 12:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الأدفنتستي: الدعوة إلى الإسلام تعصب ديني؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الدعوة بالحكمة بيان لا تعصب، فالقرآن أمر بالدعوة بالحكمة والكتاب قدم الرفق، فالميزان النصي المشترك يدين التعصب لا الدعوة في الوحيين ضد الطرفين في الوحيين معًا ضد منظمتكم والكنائس معًا."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+          "ref": "الحجرات: 10"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَإِن جَنَحُوا۟ لِلسَّلْمِ فَٱجْنَحْ لَهَا وَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+          "ref": "الأنفال: 61"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الأدفنتستي: الدعوة بالحكمة خاصة بالعلماء فقط؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الدعوة بالحكمة عامة لمن قدر عليها، فالقرآن أمر بالدعوة بالحكمة والكتاب قدم الرفق، فالميزان النصي المشترك يقرر الدعوة بالحكمة عامة في الوحيين ضد منظمتكم والكنائس بنص القرآن والكتاب المقدس، لا بقرارات بشرية لاحقة."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+          "ref": "الحجرات: 10"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَإِن جَنَحُوا۟ لِلسَّلْمِ فَٱجْنَحْ لَهَا وَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+          "ref": "الأنفال: 61"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «طُوبَى لِصَانِعِي ٱلسَّلَامِ، لِأَنَّهُمْ أَبْنَاءَ ٱللهِ يُدْعَوْنَ.» (متى 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنْ كَانَ مُمْكِنًا فَحَسَبَ طَاقَتِكُمْ سَالِمُوا جَمِيعَ ٱلنَّاسِ.» (رومية 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الأدفنتستي: لماذا تدعوننا إلى الإسلام دون إكراه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن ندعو بالحكمة والبيان لا بالإكراه كما أمر القرآن والكتاب قدم الرفق، فالميزان النصي المشترك يجمع بين الدعوة والحرية في الوحيين ضد الطرفين معًا وهو ميزان الوحيين في هذه المناظرة كلها."
+        },
+        {
+          "t": "q",
+          "x": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+          "ref": "البقرة: 256"
+        },
+        {
+          "t": "q",
+          "x": "يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍۢ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًۭا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌۭ",
+          "ref": "الحجرات: 13"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَتَعْرِفُونَ ٱلْحَقَّ، وَٱلْحَقُّ يُحَرِّرُكُمْ».» (يوحنا 8:32)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ يَسُوعُ وَقَالَ لَهُمْ: «أَعْطُوا مَا لِقَيْصَرَ لِقَيْصَرَ وَمَا لِلهِ لِلهِ». فَتَعَجَّبُوا مِنْهُ.» (مرقس 12:17)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el adventista: ¿llamada Islam es coacción disfrazada?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que llamada con sabiduría es exposición y no coacción, pues Corán mandó llamada con sabiduría y afirmó no coacción y la Biblia presentó gentileza, así balanza textual común distingue entre llamada y coacción en ambas revelaciones contra organización vuestra e Iglesias ni se prueba con pretensión organizativa contraria a ambos textos."
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "q",
+          "x": "¡Oh gentes! Ciertamente, os hemos creado a todos de varón y hembra, y os hemos hecho naciones y tribus, para que os reconozcáis unos a otros. Realmente, el más noble de vosotros ante Dios es aquel que es más profundamente consciente de Él. Ciertamente, Dios es omnisciente, consciente de todo.",
+          "ref": "Corán 49:13"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y conoceréis la verdad, y la verdad os libertará.» (Juan 8:32)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo Jesús, les dijo: Dad lo que es de César á César; y lo que es de Dios, á Dios. Y se maravillaron de ello.» (Marcos 12:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el adventista: ¿llamada con sabiduría significa dejar llamada?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que sabiduría en exposición y no en dejar, pues Corán mandó llamada con sabiduría y exhortación y la Biblia presentó gentileza, así balanza textual común junta llamada y sabiduría en ambas revelaciones contra ambas partes en método común de debate textual para ambas partes."
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "q",
+          "x": "¡Oh gentes! Ciertamente, os hemos creado a todos de varón y hembra, y os hemos hecho naciones y tribus, para que os reconozcáis unos a otros. Realmente, el más noble de vosotros ante Dios es aquel que es más profundamente consciente de Él. Ciertamente, Dios es omnisciente, consciente de todo.",
+          "ref": "Corán 49:13"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y conoceréis la verdad, y la verdad os libertará.» (Juan 8:32)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo Jesús, les dijo: Dad lo que es de César á César; y lo que es de Dios, á Dios. Y se maravillaron de ello.» (Marcos 12:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el adventista: ¿llamada Islam obligatoria con coacción?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que coacción rechazada en llamada, pues Corán afirmó no coacción religión y la Biblia presentó convicción, así balanza textual común condena coacción en llamada en ambas revelaciones contra organización vuestra e Iglesias contra vuestra organización y todas las Iglesias de la Reforma en ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "q",
+          "x": "¡Oh gentes! Ciertamente, os hemos creado a todos de varón y hembra, y os hemos hecho naciones y tribus, para que os reconozcáis unos a otros. Realmente, el más noble de vosotros ante Dios es aquel que es más profundamente consciente de Él. Ciertamente, Dios es omnisciente, consciente de todo.",
+          "ref": "Corán 49:13"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y conoceréis la verdad, y la verdad os libertará.» (Juan 8:32)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo Jesús, les dijo: Dad lo que es de César á César; y lo que es de Dios, á Dios. Y se maravillaron de ello.» (Marcos 12:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el adventista: ¿llamada Islam es fanatismo religioso?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que llamada con sabiduría es exposición y no fanatismo, pues Corán mandó llamada con sabiduría y la Biblia presentó gentileza, así balanza textual común condena fanatismo y no llamada en ambas revelaciones contra ambas partes en ambas revelaciones contra vuestra organización y las Iglesias juntas."
+        },
+        {
+          "t": "q",
+          "x": "Todos los creyentes son hermanos. Por tanto, reconciliad a vuestros hermanos [cuando estén enemistados], y sed conscientes de Dios, para que seáis agraciados con Su misericordia.",
+          "ref": "Corán 49:10"
+        },
+        {
+          "t": "q",
+          "x": "Pero si se inclinan a la paz, inclínate tú también, y confía en Dios: ¡en verdad, sólo Él todo lo oye, todo lo sabe!",
+          "ref": "Corán 8:61"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el adventista: ¿llamada con sabiduría es específica sabios solo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que llamada con sabiduría general quien puede, pues Corán mandó llamada con sabiduría y la Biblia presentó gentileza, así balanza textual común afirma llamada con sabiduría general en ambas revelaciones contra organización vuestra e Iglesias por texto del Corán y de la Biblia, no por decisiones humanas posteriores."
+        },
+        {
+          "t": "q",
+          "x": "Todos los creyentes son hermanos. Por tanto, reconciliad a vuestros hermanos [cuando estén enemistados], y sed conscientes de Dios, para que seáis agraciados con Su misericordia.",
+          "ref": "Corán 49:10"
+        },
+        {
+          "t": "q",
+          "x": "Pero si se inclinan a la paz, inclínate tú también, y confía en Dios: ¡en verdad, sólo Él todo lo oye, todo lo sabe!",
+          "ref": "Corán 8:61"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.» (Mateo 5:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.» (Romanos 12:18)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el adventista: ¿por qué nos llamáis Islam sin coacción?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que llamamos con sabiduría y exposición y no coacción como mandó Corán y la Biblia presentó gentileza, así balanza textual común junta llamada y libertad en ambas revelaciones contra ambas partes juntas y es balanza de ambas revelaciones en todo este debate."
+        },
+        {
+          "t": "q",
+          "x": "NO CABE coacción en asuntos de fe.Ahora la guía recta se distingue claramente del extravío: por eso, quien rechaza a los poderes del mal y cree en Dios, ciertamente se ha aferrado al soporte más firme, al que nunca cede: pues Dios todo lo oye, es omnisciente.",
+          "ref": "Corán 2:256"
+        },
+        {
+          "t": "q",
+          "x": "¡Oh gentes! Ciertamente, os hemos creado a todos de varón y hembra, y os hemos hecho naciones y tribus, para que os reconozcáis unos a otros. Realmente, el más noble de vosotros ante Dios es aquel que es más profundamente consciente de Él. Ciertamente, Dios es omnisciente, consciente de todo.",
+          "ref": "Corán 49:13"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y conoceréis la verdad, y la verdad os libertará.» (Juan 8:32)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo Jesús, les dijo: Dad lo que es de César á César; y lo que es de Dios, á Dios. Y se maravillaron de ello.» (Marcos 12:17)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن الدعوة إلى الإسلام بالحكمة أصل قرآني في البيان بلا إكراه ولا تعصب، وأن القرآن أمر بالدعوة بالحكمة والموعظة الحسنة والكتاب قدم الرفق في الوحيين ضد منظمتكم والكنائس معًا، في الوحيين ضد منظمتكم والكنائس معًا."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que llamada Islam con sabiduría es origen coránico en exposición sin coacción ni fanatismo, que Corán mandó llamada con sabiduría y exhortación buena y la Biblia presentó gentileza en ambas revelaciones contra organización vuestra e Iglesias juntas, en ambas revelaciones contra vuestra organización y las Iglesias juntas."
+        }
+      ]
+    }
+  }
+}

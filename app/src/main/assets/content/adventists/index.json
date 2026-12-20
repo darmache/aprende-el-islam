@@ -1,6 +1,1087 @@
 {
   "schemaVersion": 1,
   "windowId": "adventists",
-  "count": 0,
-  "lessons": []
+  "count": 120,
+  "lessons": [
+    {
+      "id": "adventists-0001",
+      "number": 1,
+      "status": "published",
+      "titles": {
+        "ar": "من هم الأدفنتست السبتيون؟",
+        "es": "¿Quiénes son los adventistas del séptimo día?"
+      }
+    },
+    {
+      "id": "adventists-0002",
+      "number": 2,
+      "status": "published",
+      "titles": {
+        "ar": "نشأة الأدفنتستية ووليام ميلر",
+        "es": "Los orígenes del adventismo y Guillermo Miller"
+      }
+    },
+    {
+      "id": "adventists-0003",
+      "number": 3,
+      "status": "published",
+      "titles": {
+        "ar": "إلين وايت: من هي وما وظيفتها؟",
+        "es": "Ellen White: ¿quién es y cuál es su función?"
+      }
+    },
+    {
+      "id": "adventists-0004",
+      "number": 4,
+      "status": "published",
+      "titles": {
+        "ar": "السلطة التنظيمية والمؤتمرات عند الأدفنتست",
+        "es": "La autoridad organizativa y las conferencias adventistas"
+      }
+    },
+    {
+      "id": "adventists-0005",
+      "number": 5,
+      "status": "published",
+      "titles": {
+        "ar": "الثالوث في العقيدة الأدفنتستية",
+        "es": "La Trinidad en la fe adventista"
+      }
+    },
+    {
+      "id": "adventists-0006",
+      "number": 6,
+      "status": "published",
+      "titles": {
+        "ar": "ألوهية المسيح عند الأدفنتست",
+        "es": "La divinidad de Cristo en el adventismo"
+      }
+    },
+    {
+      "id": "adventists-0007",
+      "number": 7,
+      "status": "published",
+      "titles": {
+        "ar": "مريم العذراء في العقيدة الأدفنتستية",
+        "es": "La Virgen María en la fe adventista"
+      }
+    },
+    {
+      "id": "adventists-0008",
+      "number": 8,
+      "status": "published",
+      "titles": {
+        "ar": "عذريّة مريم والحبل بلا معصية",
+        "es": "La virginidad y la inmaculada concepción"
+      }
+    },
+    {
+      "id": "adventists-0009",
+      "number": 9,
+      "status": "published",
+      "titles": {
+        "ar": "الصلاة والشفاعة عند الأدفنتست",
+        "es": "La oración y la intercesión entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0010",
+      "number": 10,
+      "status": "published",
+      "titles": {
+        "ar": "الشفاعة والوساطة في الأدفنتستية",
+        "es": "La intercesión en el adventismo"
+      }
+    },
+    {
+      "id": "adventists-0011",
+      "number": 11,
+      "status": "published",
+      "titles": {
+        "ar": "الأيقونات والتماثيل في الكنائس",
+        "es": "Las imágenes y estatuas en las iglesias"
+      }
+    },
+    {
+      "id": "adventists-0012",
+      "number": 12,
+      "status": "published",
+      "titles": {
+        "ar": "الصليب والصلب في العقيدة الأدفنتستية",
+        "es": "La cruz y la crucifixión en la fe adventista"
+      }
+    },
+    {
+      "id": "adventists-0013",
+      "number": 13,
+      "status": "published",
+      "titles": {
+        "ar": "شعائر الأدفنتست: المعمودية وغسل الأرجل والعشاء",
+        "es": "Los ritos adventistas: bautismo, lavamiento de pies y Cena"
+      }
+    },
+    {
+      "id": "adventists-0014",
+      "number": 14,
+      "status": "published",
+      "titles": {
+        "ar": "المعمودية عند الأدفنتست",
+        "es": "El bautismo adventista"
+      }
+    },
+    {
+      "id": "adventists-0015",
+      "number": 15,
+      "status": "published",
+      "titles": {
+        "ar": "عشاء الرب وغسل الأرجل عند الأدفنتست",
+        "es": "La Cena del Señor y el lavamiento de pies entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0016",
+      "number": 16,
+      "status": "published",
+      "titles": {
+        "ar": "التوبة والاعتراف المباشر عند الأدفنتست",
+        "es": "El arrepentimiento y la confesión directa entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0017",
+      "number": 17,
+      "status": "published",
+      "titles": {
+        "ar": "مسح المرضى وصلاة الإيمان عند الأدفنتست",
+        "es": "La unción de enfermos y oración de fe entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0018",
+      "number": 18,
+      "status": "published",
+      "titles": {
+        "ar": "الزواج عند الأدفنتست",
+        "es": "El matrimonio entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0019",
+      "number": 19,
+      "status": "published",
+      "titles": {
+        "ar": "القيادة والقساوسة والشيوخ عند الأدفنتست",
+        "es": "El liderazgo, pastores y ancianos entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0020",
+      "number": 20,
+      "status": "published",
+      "titles": {
+        "ar": "الهرم الكنسي وتقاليد النبوة الأدفنتستية",
+        "es": "La jerarquía eclesiástica y la tradición profética adventista"
+      }
+    },
+    {
+      "id": "adventists-0021",
+      "number": 21,
+      "status": "published",
+      "titles": {
+        "ar": "الجمعية العامة ومؤتمرات الكنيسة الأدفنتستية",
+        "es": "La Asociación General y las conferencias de la Iglesia adventista"
+      }
+    },
+    {
+      "id": "adventists-0022",
+      "number": 22,
+      "status": "published",
+      "titles": {
+        "ar": "دليل الكنيسة والقانون الكنسي عند الأدفنتست",
+        "es": "El Manual de Iglesia y el derecho eclesiástico adventista"
+      }
+    },
+    {
+      "id": "adventists-0023",
+      "number": 23,
+      "status": "published",
+      "titles": {
+        "ar": "كتابات إلين وايت: ما هي وما فائدتها؟",
+        "es": "Los escritos de Ellen White: qué son y para qué sirven"
+      }
+    },
+    {
+      "id": "adventists-0024",
+      "number": 24,
+      "status": "published",
+      "titles": {
+        "ar": "اجتماعات السبت ومدرسة السبت",
+        "es": "Las reuniones del sábado y la Escuela Sabática"
+      }
+    },
+    {
+      "id": "adventists-0025",
+      "number": 25,
+      "status": "published",
+      "titles": {
+        "ar": "الصيام عند الأدفنتست",
+        "es": "El ayuno adventista"
+      }
+    },
+    {
+      "id": "adventists-0026",
+      "number": 26,
+      "status": "published",
+      "titles": {
+        "ar": "السبت: يوم الراحة المقدس عند الأدفنتست",
+        "es": "El sábado, día de reposo sagrado entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0027",
+      "number": 27,
+      "status": "published",
+      "titles": {
+        "ar": "وليام ميلر وحركة المجيء الثاني",
+        "es": "Guillermo Miller y el movimiento del segundo advenimiento"
+      }
+    },
+    {
+      "id": "adventists-0028",
+      "number": 28,
+      "status": "published",
+      "titles": {
+        "ar": "القداسة في الأدفنتستية",
+        "es": "La santidad en el adventismo"
+      }
+    },
+    {
+      "id": "adventists-0029",
+      "number": 29,
+      "status": "published",
+      "titles": {
+        "ar": "الأدفنتستية والبروتستانتية",
+        "es": "El adventismo y el protestantismo"
+      }
+    },
+    {
+      "id": "adventists-0030",
+      "number": 30,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة: أساسيات العقيدة الأدفنتستية",
+        "es": "Repaso: fundamentos de la fe adventista"
+      }
+    },
+    {
+      "id": "adventists-0031",
+      "number": 31,
+      "status": "published",
+      "titles": {
+        "ar": "مريم أم الله؟",
+        "es": "¿María madre de Dios?"
+      }
+    },
+    {
+      "id": "adventists-0032",
+      "number": 32,
+      "status": "published",
+      "titles": {
+        "ar": "تكريم مريم عند الأدفنتست",
+        "es": "La honra a María entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0033",
+      "number": 33,
+      "status": "published",
+      "titles": {
+        "ar": "رفض الأدفنتست لعيد الحبل العذري",
+        "es": "El rechazo adventista a la fiesta de la Inmaculada Concepción"
+      }
+    },
+    {
+      "id": "adventists-0034",
+      "number": 34,
+      "status": "published",
+      "titles": {
+        "ar": "مريم عند الأدفنتست بلا صعود",
+        "es": "María entre los adventistas sin asunción"
+      }
+    },
+    {
+      "id": "adventists-0035",
+      "number": 35,
+      "status": "published",
+      "titles": {
+        "ar": "إلين وايت ورؤى النبوة",
+        "es": "Ellen White y las visiones proféticas"
+      }
+    },
+    {
+      "id": "adventists-0036",
+      "number": 36,
+      "status": "published",
+      "titles": {
+        "ar": "جيمس وايت وتنظيم الكنيسة الأدفنتستية",
+        "es": "Jaime White y la organización de la Iglesia adventista"
+      }
+    },
+    {
+      "id": "adventists-0037",
+      "number": 37,
+      "status": "published",
+      "titles": {
+        "ar": "وليام ميلر وخيبة الأمل الكبرى عام 1844",
+        "es": "Guillermo Miller y la Gran Decepción de 1844"
+      }
+    },
+    {
+      "id": "adventists-0038",
+      "number": 38,
+      "status": "published",
+      "titles": {
+        "ar": "من هم البقية الباقية عند الأدفنتست؟",
+        "es": "¿Quiénes son el remanente entre los adventistas?"
+      }
+    },
+    {
+      "id": "adventists-0039",
+      "number": 39,
+      "status": "published",
+      "titles": {
+        "ar": "كيف تُختبر موهبة النبوة عند الأدفنتست؟",
+        "es": "¿Cómo se prueba el don de profecía entre los adventistas?"
+      }
+    },
+    {
+      "id": "adventists-0040",
+      "number": 40,
+      "status": "published",
+      "titles": {
+        "ar": "الفرق بين عبادة الله وتكريم الأنبياء عند الأدفنتست",
+        "es": "Diferencia entre adorar a Dios y honrar profetas entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0041",
+      "number": 41,
+      "status": "published",
+      "titles": {
+        "ar": "الشموع والصلوات الخاصة",
+        "es": "Las velas y las oraciones particulares"
+      }
+    },
+    {
+      "id": "adventists-0042",
+      "number": 42,
+      "status": "published",
+      "titles": {
+        "ar": "أسبوع الآلام عند الأدفنتست",
+        "es": "La Semana Santa adventista"
+      }
+    },
+    {
+      "id": "adventists-0043",
+      "number": 43,
+      "status": "published",
+      "titles": {
+        "ar": "عيد الفصح عند الأدفنتست",
+        "es": "La Pascua entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0044",
+      "number": 44,
+      "status": "published",
+      "titles": {
+        "ar": "عيد الميلاد عند الأدفنتست",
+        "es": "La Navidad adventista"
+      }
+    },
+    {
+      "id": "adventists-0045",
+      "number": 45,
+      "status": "published",
+      "titles": {
+        "ar": "الصوم الكبير عند الأدفنتست",
+        "es": "La Cuaresma adventista"
+      }
+    },
+    {
+      "id": "adventists-0046",
+      "number": 46,
+      "status": "published",
+      "titles": {
+        "ar": "الصيام التطوعي عند الأدفنتست",
+        "es": "El ayuno voluntario entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0047",
+      "number": 47,
+      "status": "published",
+      "titles": {
+        "ar": "الكنيسة والفن عند الأدفنتست",
+        "es": "La Iglesia y el arte entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0048",
+      "number": 48,
+      "status": "published",
+      "titles": {
+        "ar": "الموسيقى الكنسية",
+        "es": "La música sacra"
+      }
+    },
+    {
+      "id": "adventists-0049",
+      "number": 49,
+      "status": "published",
+      "titles": {
+        "ar": "الكنائس والمؤسسات الأدفنتستية",
+        "es": "Las iglesias e instituciones adventistas"
+      }
+    },
+    {
+      "id": "adventists-0050",
+      "number": 50,
+      "status": "published",
+      "titles": {
+        "ar": "الجمعية العامة وسلطتها الروحية",
+        "es": "La Asociación General y su autoridad espiritual"
+      }
+    },
+    {
+      "id": "adventists-0051",
+      "number": 51,
+      "status": "published",
+      "titles": {
+        "ar": "الزي الرسمي وخادم الكنيسة عند الأدفنتست",
+        "es": "El atuendo formal y el ministro de la Iglesia entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0052",
+      "number": 52,
+      "status": "published",
+      "titles": {
+        "ar": "الاعتراف المباشر عند الأدفنتست",
+        "es": "La confesión directa entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0053",
+      "number": 53,
+      "status": "published",
+      "titles": {
+        "ar": "الخلاص والدينونة التحقيقية عند الأدفنتست",
+        "es": "La salvación y el juicio investigador entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0054",
+      "number": 54,
+      "status": "published",
+      "titles": {
+        "ar": "الخطيئة الأصلية وطبيعة الخطيئة عند الأدفنتست",
+        "es": "El pecado original y la naturaleza pecaminosa entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0055",
+      "number": 55,
+      "status": "published",
+      "titles": {
+        "ar": "الجحيم الفاني ونوم الأموات عند الأدفنتست",
+        "es": "El infierno mortal y el sueño de los muertos entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0056",
+      "number": 56,
+      "status": "published",
+      "titles": {
+        "ar": "الدينونة التحقيقية في المقدس السماوي",
+        "es": "El juicio investigador en el santuario celestial"
+      }
+    },
+    {
+      "id": "adventists-0057",
+      "number": 57,
+      "status": "published",
+      "titles": {
+        "ar": "البعث والقيامة عند الأدفنتست",
+        "es": "La resurrección según los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0058",
+      "number": 58,
+      "status": "published",
+      "titles": {
+        "ar": "نهاية العالم ورسائل الملائكة الثلاثة عند الأدفنتست",
+        "es": "El fin del mundo y los tres mensajes angélicos entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0059",
+      "number": 59,
+      "status": "published",
+      "titles": {
+        "ar": "العقيدة الأدفنتستية والقرآن",
+        "es": "La fe adventista y el Corán"
+      }
+    },
+    {
+      "id": "adventists-0060",
+      "number": 60,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة: السبت والنبوة والدينونة",
+        "es": "Repaso: sábado, profecía y juicio"
+      }
+    },
+    {
+      "id": "adventists-0061",
+      "number": 61,
+      "status": "published",
+      "titles": {
+        "ar": "الكتاب المقدس وكتابات إلين وايت عند الأدفنتست",
+        "es": "La Biblia y los escritos de Ellen White entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0062",
+      "number": 62,
+      "status": "published",
+      "titles": {
+        "ar": "الكتب المقبولة ونبوة إلين وايت",
+        "es": "Los libros aceptados y la profecía de Ellen White"
+      }
+    },
+    {
+      "id": "adventists-0063",
+      "number": 63,
+      "status": "published",
+      "titles": {
+        "ar": "الترجمة والمخطوطات عند الأدفنتست",
+        "es": "La traducción y los manuscritos entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0064",
+      "number": 64,
+      "status": "published",
+      "titles": {
+        "ar": "سلطة الكتاب وسلطة نبوة إلين وايت",
+        "es": "La autoridad de la Biblia y de la profecía de Ellen White"
+      }
+    },
+    {
+      "id": "adventists-0065",
+      "number": 65,
+      "status": "published",
+      "titles": {
+        "ar": "الترجمة والتحريف في الكتب",
+        "es": "La traducción y la alteración de los libros"
+      }
+    },
+    {
+      "id": "adventists-0066",
+      "number": 66,
+      "status": "published",
+      "titles": {
+        "ar": "إلين وايت وكتاباتها ونقدها",
+        "es": "Ellen White, sus escritos y su crítica"
+      }
+    },
+    {
+      "id": "adventists-0067",
+      "number": 67,
+      "status": "published",
+      "titles": {
+        "ar": "عبادة البيت والسبت عند الأدفنتست",
+        "es": "El culto en el hogar y el sábado entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0068",
+      "number": 68,
+      "status": "published",
+      "titles": {
+        "ar": "المزامير في عبادة الأدفنتست",
+        "es": "Los salmos en la adoración adventista"
+      }
+    },
+    {
+      "id": "adventists-0069",
+      "number": 69,
+      "status": "published",
+      "titles": {
+        "ar": "العهد القديم والعهد الجديد عند الأدفنتست",
+        "es": "El Antiguo y el Nuevo Testamento entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0070",
+      "number": 70,
+      "status": "published",
+      "titles": {
+        "ar": "الإنجيل الأربعة",
+        "es": "Los cuatro Evangelios"
+      }
+    },
+    {
+      "id": "adventists-0071",
+      "number": 71,
+      "status": "published",
+      "titles": {
+        "ar": "القديس بولس وأسفاره",
+        "es": "San Pablo y sus cartas"
+      }
+    },
+    {
+      "id": "adventists-0072",
+      "number": 72,
+      "status": "published",
+      "titles": {
+        "ar": "الصلاة الربانية",
+        "es": "El Padre Nuestro"
+      }
+    },
+    {
+      "id": "adventists-0073",
+      "number": 73,
+      "status": "published",
+      "titles": {
+        "ar": "توحيد الله في الكتاب المقدس",
+        "es": "La unicidad de Dios en la Biblia"
+      }
+    },
+    {
+      "id": "adventists-0074",
+      "number": 74,
+      "status": "published",
+      "titles": {
+        "ar": "النهي عن اتخاذ أرباب من دون الله",
+        "es": "La prohibición de señores fuera de Dios"
+      }
+    },
+    {
+      "id": "adventists-0075",
+      "number": 75,
+      "status": "published",
+      "titles": {
+        "ar": "وحدة الرب في الكتاب والقرآن",
+        "es": "La unidad del Señor en Biblia y Corán"
+      }
+    },
+    {
+      "id": "adventists-0076",
+      "number": 76,
+      "status": "published",
+      "titles": {
+        "ar": "الرد على القول بالثالوث",
+        "es": "Respuesta a la idea de la Trinidad"
+      }
+    },
+    {
+      "id": "adventists-0077",
+      "number": 77,
+      "status": "published",
+      "titles": {
+        "ar": "الرد على القول إن الله ثالث ثلاثة",
+        "es": "Respuesta a la idea de que Dios es tres"
+      }
+    },
+    {
+      "id": "adventists-0078",
+      "number": 78,
+      "status": "published",
+      "titles": {
+        "ar": "الرد على ألوهية المسيح عند الأدفنتست",
+        "es": "Respuesta a la divinidad de Cristo entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0079",
+      "number": 79,
+      "status": "published",
+      "titles": {
+        "ar": "الرد على الخلاص بالصلب عند الأدفنتست",
+        "es": "Respuesta a la salvación por la cruz entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0080",
+      "number": 80,
+      "status": "published",
+      "titles": {
+        "ar": "الرد على القول بالخطيئة الأصلية",
+        "es": "Respuesta al pecado original"
+      }
+    },
+    {
+      "id": "adventists-0081",
+      "number": 81,
+      "status": "published",
+      "titles": {
+        "ar": "الرد على شفاعة المسيح في المقدس السماوي",
+        "es": "Respuesta a la intercesión de Cristo en el santuario celestial"
+      }
+    },
+    {
+      "id": "adventists-0082",
+      "number": 82,
+      "status": "published",
+      "titles": {
+        "ar": "الرد على تعظيم الأنبياء والرؤساء",
+        "es": "Respuesta a la veneración de profetas y dirigentes"
+      }
+    },
+    {
+      "id": "adventists-0083",
+      "number": 83,
+      "status": "published",
+      "titles": {
+        "ar": "الرد على خصوصية القسيس والشيوخ",
+        "es": "Respuesta a la exclusividad del pastor y los ancianos"
+      }
+    },
+    {
+      "id": "adventists-0084",
+      "number": 84,
+      "status": "published",
+      "titles": {
+        "ar": "لا إكراه في الدين",
+        "es": "No hay coacción en la religión"
+      }
+    },
+    {
+      "id": "adventists-0085",
+      "number": 85,
+      "status": "published",
+      "titles": {
+        "ar": "الحوار مع الأدفنتست بالتي هي أحسن",
+        "es": "El diálogo con los adventistas de la mejor manera"
+      }
+    },
+    {
+      "id": "adventists-0086",
+      "number": 86,
+      "status": "published",
+      "titles": {
+        "ar": "أوجه الاتفاق مع الأدفنتست",
+        "es": "Puntos de acuerdo con los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0087",
+      "number": 87,
+      "status": "published",
+      "titles": {
+        "ar": "ما يختلف فيه المسلم والأدفنتستي",
+        "es": "Diferencias entre musulmán y adventista"
+      }
+    },
+    {
+      "id": "adventists-0088",
+      "number": 88,
+      "status": "published",
+      "titles": {
+        "ar": "موهبة النبوة عند الأدفنتست وإلين وايت",
+        "es": "El don de profecía entre los adventistas y Ellen White"
+      }
+    },
+    {
+      "id": "adventists-0089",
+      "number": 89,
+      "status": "published",
+      "titles": {
+        "ar": "رسالة الإسلام إلى الأدفنتست",
+        "es": "El mensaje del Islam para los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0090",
+      "number": 90,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة: الكتاب والعقيدة والرد",
+        "es": "Repaso: Escritura, fe y respuesta"
+      }
+    },
+    {
+      "id": "adventists-0091",
+      "number": 91,
+      "status": "published",
+      "titles": {
+        "ar": "الأسرة عند الأدفنتست",
+        "es": "La familia entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0092",
+      "number": 92,
+      "status": "published",
+      "titles": {
+        "ar": "الزواج عند الأدفنتست",
+        "es": "El matrimonio según los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0093",
+      "number": 93,
+      "status": "published",
+      "titles": {
+        "ar": "الطلاق والمعاودة عند الأدفنتست",
+        "es": "El divorcio y la reconciliación"
+      }
+    },
+    {
+      "id": "adventists-0094",
+      "number": 94,
+      "status": "published",
+      "titles": {
+        "ar": "تحريم الإجهاض وحياة الإنسان",
+        "es": "La condena del aborto y la vida humana"
+      }
+    },
+    {
+      "id": "adventists-0095",
+      "number": 95,
+      "status": "published",
+      "titles": {
+        "ar": "الغذاء الطاهر والنباتية عند الأدفنتست",
+        "es": "La dieta pura y el vegetarianismo entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0096",
+      "number": 96,
+      "status": "published",
+      "titles": {
+        "ar": "الأخلاق الجنسية عند الأدفنتست",
+        "es": "La moral sexual adventista"
+      }
+    },
+    {
+      "id": "adventists-0097",
+      "number": 97,
+      "status": "published",
+      "titles": {
+        "ar": "الفقر والعمل والعدل الاجتماعي",
+        "es": "La pobreza, el trabajo y la justicia social"
+      }
+    },
+    {
+      "id": "adventists-0098",
+      "number": 98,
+      "status": "published",
+      "titles": {
+        "ar": "قانون الأحد والحرية الدينية عند الأدفنتست",
+        "es": "La ley dominical y la libertad religiosa entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0099",
+      "number": 99,
+      "status": "published",
+      "titles": {
+        "ar": "التاريخ الأدفنتستي: ميلر وخيبة 1844",
+        "es": "La historia adventista: Miller y la decepción de 1844"
+      }
+    },
+    {
+      "id": "adventists-0100",
+      "number": 100,
+      "status": "published",
+      "titles": {
+        "ar": "أورشليم والمشرق في نبوات الأدفنتست",
+        "es": "Jerusalén y Oriente en las profecías adventistas"
+      }
+    },
+    {
+      "id": "adventists-0101",
+      "number": 101,
+      "status": "published",
+      "titles": {
+        "ar": "الردة الكبرى والبقية الباقية عند الأدفنتست",
+        "es": "La Gran Apostasía y el remanente entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0102",
+      "number": 102,
+      "status": "published",
+      "titles": {
+        "ar": "ميلر وحركة المجيء الثاني والإصلاح الأدفنتستي",
+        "es": "Miller, el movimiento del advenimiento y la reforma adventista"
+      }
+    },
+    {
+      "id": "adventists-0103",
+      "number": 103,
+      "status": "published",
+      "titles": {
+        "ar": "الكنيسة الأدفنتستية اليوم",
+        "es": "La Iglesia adventista hoy"
+      }
+    },
+    {
+      "id": "adventists-0104",
+      "number": 104,
+      "status": "published",
+      "titles": {
+        "ar": "الحوار بين الأديان",
+        "es": "El diálogo interreligioso"
+      }
+    },
+    {
+      "id": "adventists-0105",
+      "number": 105,
+      "status": "published",
+      "titles": {
+        "ar": "التعايش بين المسلم والأدفنتستي",
+        "es": "La convivencia entre musulmán y adventista"
+      }
+    },
+    {
+      "id": "adventists-0106",
+      "number": 106,
+      "status": "published",
+      "titles": {
+        "ar": "حقوق الإنسان في الكتاب والقرآن",
+        "es": "Los derechos humanos en Biblia y Corán"
+      }
+    },
+    {
+      "id": "adventists-0107",
+      "number": 107,
+      "status": "published",
+      "titles": {
+        "ar": "السلام والتسامح",
+        "es": "La paz y la tolerancia"
+      }
+    },
+    {
+      "id": "adventists-0108",
+      "number": 108,
+      "status": "published",
+      "titles": {
+        "ar": "تربية الأبناء بين المدارس",
+        "es": "La crianza de los hijos en las distintas tradiciones"
+      }
+    },
+    {
+      "id": "adventists-0109",
+      "number": 109,
+      "status": "published",
+      "titles": {
+        "ar": "القيم المشتركة بيننا",
+        "es": "Los valores que nos unen"
+      }
+    },
+    {
+      "id": "adventists-0110",
+      "number": 110,
+      "status": "published",
+      "titles": {
+        "ar": "الدعوة إلى الإسلام بالحكمة",
+        "es": "La llamada al Islam con sabiduría"
+      }
+    },
+    {
+      "id": "adventists-0111",
+      "number": 111,
+      "status": "published",
+      "titles": {
+        "ar": "أدب الحوار مع الأدفنتست",
+        "es": "El respeto en el diálogo con los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0112",
+      "number": 112,
+      "status": "published",
+      "titles": {
+        "ar": "متى يصبح المرء أدفنتستيًا معمّدًا؟",
+        "es": "¿Cuándo se convierte una persona en adventista bautizada?"
+      }
+    },
+    {
+      "id": "adventists-0113",
+      "number": 113,
+      "status": "published",
+      "titles": {
+        "ar": "تجارب دخول الأدفنتست في الإسلام",
+        "es": "Experiencias de adventistas que entran en el Islam"
+      }
+    },
+    {
+      "id": "adventists-0114",
+      "number": 114,
+      "status": "published",
+      "titles": {
+        "ar": "المسلم في مجتمع الأدفنتست",
+        "es": "El musulmán en la comunidad adventista"
+      }
+    },
+    {
+      "id": "adventists-0115",
+      "number": 115,
+      "status": "published",
+      "titles": {
+        "ar": "الأعياد عند الأدفنتست",
+        "es": "Las fiestas entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0116",
+      "number": 116,
+      "status": "published",
+      "titles": {
+        "ar": "العشور والصدقة والخدمات الصحية عند الأدفنتست",
+        "es": "El diezmo, la caridad y los servicios de salud entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0117",
+      "number": 117,
+      "status": "published",
+      "titles": {
+        "ar": "الصيام التطوعي عند الأدفنتست",
+        "es": "El ayuno voluntario entre los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0118",
+      "number": 118,
+      "status": "published",
+      "titles": {
+        "ar": "أسئلة شائعة عن الأدفنتستية",
+        "es": "Preguntas frecuentes sobre el adventismo"
+      }
+    },
+    {
+      "id": "adventists-0119",
+      "number": 119,
+      "status": "published",
+      "titles": {
+        "ar": "خاتمة: رسالة الإسلام للأدفنتست",
+        "es": "Cierre: el mensaje del Islam para los adventistas"
+      }
+    },
+    {
+      "id": "adventists-0120",
+      "number": 120,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة عامة: أسئلة وأجواب عن الأدفنتستية",
+        "es": "Repaso general: preguntas y respuestas sobre el adventismo"
+      }
+    }
+  ]
 }
