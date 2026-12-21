@@ -21,14 +21,60 @@ private const val CHANNEL_ID = "prayer_times_v2"
 private const val BASE_CODE = 7200
 private const val DAYS_AHEAD = 7
 
+data class ResolvedPrayerLocation(
+    val latitude: Double,
+    val longitude: Double,
+    val zoneId: String,
+)
+
 object PrayerSettings {
     private fun prefs(context: Context) =
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
 
-    fun cityIndex(context: Context): Int =
-        prefs(context).getInt("city", 0).coerceIn(0, latinAmericaCities.lastIndex)
+    fun cityIndex(context: Context): Int {
+        val raw = prefs(context).getInt("city", 0)
+        return if (raw < 0) -1 else raw.coerceAtMost(latinAmericaCities.lastIndex)
+    }
 
-    fun city(context: Context): PrayerCity = latinAmericaCities[cityIndex(context)]
+    fun city(context: Context): PrayerCity =
+        latinAmericaCities[cityIndex(context).coerceAtLeast(0)]
+
+    /** Ubicación resuelta: ciudad elegida o posición GPS guardada (índice −1). */
+    fun location(context: Context): ResolvedPrayerLocation {
+        val p = prefs(context)
+        return if (cityIndex(context) < 0) {
+            val lat = p.getFloat("gps_lat", 0f).toDouble()
+            val lng = p.getFloat("gps_lng", 0f).toDouble()
+            val zone = p.getString("gps_zone", null) ?: ZoneId.systemDefault().id
+            if (lat == 0.0 && lng == 0.0) {
+                val c = latinAmericaCities[0]
+                ResolvedPrayerLocation(c.latitude, c.longitude, c.timeZone)
+            } else {
+                ResolvedPrayerLocation(lat, lng, zone)
+            }
+        } else {
+            val c = latinAmericaCities[cityIndex(context)]
+            ResolvedPrayerLocation(c.latitude, c.longitude, c.timeZone)
+        }
+    }
+
+    fun saveGps(
+        context: Context,
+        latitude: Double,
+        longitude: Double,
+        zoneId: String,
+        method: PrayerMethod,
+        notifications: Boolean,
+    ) {
+        prefs(context).edit()
+            .putInt("city", -1)
+            .putFloat("gps_lat", latitude.toFloat())
+            .putFloat("gps_lng", longitude.toFloat())
+            .putString("gps_zone", zoneId)
+            .putString("method", method.name)
+            .putBoolean("notifications", notifications)
+            .apply()
+    }
 
     fun method(context: Context): PrayerMethod =
         runCatching { PrayerMethod.valueOf(prefs(context).getString("method", "MWL") ?: "MWL") }
@@ -84,14 +130,14 @@ object PrayerAlarms {
     private fun scheduleInternal(context: Context) {
         ensureChannel(context)
         val am = context.getSystemService(AlarmManager::class.java) ?: return
-        val city = PrayerSettings.city(context)
-        val zone = ZoneId.of(city.timeZone)
+        val loc = PrayerSettings.location(context)
+        val zone = ZoneId.of(loc.zoneId)
         val method = PrayerSettings.method(context)
         val nowMillis = System.currentTimeMillis()
         val today = LocalDate.now(zone)
         for (offset in 0 until DAYS_AHEAD) {
             val date = today.plusDays(offset.toLong())
-            val times = PrayerTimesCalculator.compute(date, city.latitude, city.longitude, zone, method)
+            val times = PrayerTimesCalculator.compute(date, loc.latitude, loc.longitude, zone, method)
             val keys = listOf("fajr", "dhuhr", "asr", "maghrib", "isha")
             for (idx in 0..4) {
                 val trigger = times.at(idx).atDate(date).atZone(zone).toInstant().toEpochMilli()

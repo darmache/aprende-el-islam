@@ -277,6 +277,12 @@
     <string name="prayer_times_notifications">Activar avisos de oración</string>
     <string name="prayer_notif_channel">Avisos de oración</string>
     <string name="prayer_notif_body">Es hora de la oración de %1$s</string>
+    <string name="prayer_location_current">Mi ubicación actual</string>
+    <string name="prayer_location_denied">No se pudo obtener tu ubicación. Elige una ciudad.</string>
+    <string name="prayer_qibla_title">Dirección de la Qibla</string>
+    <string name="prayer_qibla_angle">Qibla: %1$.0f°</string>
+    <string name="prayer_qibla_kaaba">Kaaba</string>
+    <string name="prayer_countdown">Falta: %1$s</string>
     <string name="auth_err_invalid_code">Código de recuperación incorrecto.</string>
     <string name="auth_forgot_password">¿Olvidaste tu contraseña?</string>
     <string name="auth_recovery_title">Recuperar acceso</string>

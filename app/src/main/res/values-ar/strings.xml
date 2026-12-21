@@ -277,6 +277,12 @@
     <string name="prayer_times_notifications">تفعيل تنبيهات الصلاة</string>
     <string name="prayer_notif_channel">تنبيهات الصلاة</string>
     <string name="prayer_notif_body">حان وقت صلاة %1$s</string>
+    <string name="prayer_location_current">موقعي الحالي</string>
+    <string name="prayer_location_denied">تعذّر الحصول على موقعك. اختر مدينة من القائمة.</string>
+    <string name="prayer_qibla_title">اتجاه القبلة</string>
+    <string name="prayer_qibla_angle">القبلة: %1$.0f°</string>
+    <string name="prayer_qibla_kaaba">الكعبة</string>
+    <string name="prayer_countdown">المتبقي: %1$s</string>
     <string name="auth_err_invalid_code">كود الاسترداد غير صحيح.</string>
     <string name="auth_forgot_password">نسيت كلمة المرور؟</string>
     <string name="auth_recovery_title">استعادة الوصول</string>

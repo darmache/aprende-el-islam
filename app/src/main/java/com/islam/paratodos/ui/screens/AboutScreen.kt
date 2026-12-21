@@ -56,7 +56,7 @@ private val WhatsAppGreen = Color(0xFF25D366)
 
 private const val SUPPORT_EMAIL = "micaminoalislammx@gmail.com"
 private const val PRIVACY_POLICY_URL =
-    "https://telegra.ph/Política-de-privacidad--Islam-Para-Todos-12-21"
+    "https://telegra.ph/Política-de-privacidad--Islam-Para-Todos-12-21-2"
 
 /**
  * Abre un enlace externo sin cerrar nunca la app: el contexto local es un

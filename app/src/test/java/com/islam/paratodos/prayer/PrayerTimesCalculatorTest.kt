@@ -26,6 +26,15 @@ class PrayerTimesCalculatorTest {
     }
 
     @Test
+    fun qiblaDesdeMexicoYLatam() {
+        // CDMX → Kaaba ≈ 47° (noreste, ruta polar). Bogotá ≈ 65°.
+        val mx = PrayerMath.qiblaAngle(19.4326, -99.1332)
+        assertTrue("Qibla CDMX fuera de rango: $mx", mx in 42.0..52.0)
+        val bo = PrayerMath.qiblaAngle(4.7109, -74.0721)
+        assertTrue("Qibla Bogotá fuera de rango: $bo", bo in 60.0..70.0)
+    }
+
+    @Test
     fun mediodiaBogotaCercanoAMediodia() {
         val t = PrayerTimesCalculator.compute(
             LocalDate.of(2026, 3, 20), 4.7109, -74.0721,

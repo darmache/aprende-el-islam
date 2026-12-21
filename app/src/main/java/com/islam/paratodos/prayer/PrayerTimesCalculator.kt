@@ -5,6 +5,7 @@ import java.time.LocalTime
 import java.time.ZoneId
 import kotlin.math.acos
 import kotlin.math.atan
+import kotlin.math.atan2
 import kotlin.math.cos
 import kotlin.math.sin
 import kotlin.math.tan
@@ -16,6 +17,22 @@ enum class PrayerMethod(val fajrAngle: Double, val ishaAngle: Double) {
 
     /** Sociedad Islámica de América del Norte (15° / 15°). */
     ISNA(15.0, 15.0),
+}
+
+object PrayerMath {
+    private const val KAABA_LAT = 21.4225
+    private const val KAABA_LNG = 39.8262
+
+    /** Rumbo inicial (grados desde el norte verdadero, sentido horario) hacia la Kaaba. */
+    fun qiblaAngle(latitude: Double, longitude: Double): Double {
+        val phi = Math.toRadians(latitude)
+        val phiK = Math.toRadians(KAABA_LAT)
+        val deltaLambda = Math.toRadians(KAABA_LNG - longitude)
+        val y = sin(deltaLambda)
+        val x = cos(phi) * tan(phiK) - sin(phi) * cos(deltaLambda)
+        val deg = Math.toDegrees(atan2(y, x))
+        return (deg + 360.0) % 360.0
+    }
 }
 
 data class PrayerTimes(

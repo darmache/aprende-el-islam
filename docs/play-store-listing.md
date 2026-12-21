@@ -6,7 +6,7 @@
 
 ## URLs
 
-- Política de privacidad: https://telegra.ph/Política-de-privacidad--Islam-Para-Todos-12-21
+- Política de privacidad: https://telegra.ph/Política-de-privacidad--Islam-Para-Todos-12-21-2
 - Account deletion URL (en Play Console): la misma URL de privacidad
 
 ## Nombre de la aplicación
