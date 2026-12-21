@@ -6,6 +6,7 @@ import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
@@ -49,6 +50,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Shadow
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
@@ -278,64 +280,89 @@ private fun KaabaHeader() {
         label = "clockColonColor",
     )
 
+    val bgPalettes = listOf(
+        Color(0xFF06362E) to Color(0xFF0B5C4A),
+        Color(0xFF101E4B) to Color(0xFF1E3A8A),
+        Color(0xFF052E22) to Color(0xFF065F46),
+        Color(0xFF3B0F2A) to Color(0xFF7C2D52),
+        Color(0xFF2A1A08) to Color(0xFF6B4A12),
+        Color(0xFF043B4E) to Color(0xFF0E7490),
+    )
+    var bgIdx by remember { mutableIntStateOf(0) }
+    LaunchedEffect(Unit) {
+        while (true) {
+            delay(8_000)
+            bgIdx = (bgIdx + 1) % bgPalettes.size
+        }
+    }
+    val bgColor1 by animateColorAsState(
+        targetValue = bgPalettes[bgIdx].first,
+        animationSpec = tween(durationMillis = 2_000),
+        label = "clockBg1",
+    )
+    val bgColor2 by animateColorAsState(
+        targetValue = bgPalettes[bgIdx].second,
+        animationSpec = tween(durationMillis = 2_000),
+        label = "clockBg2",
+    )
+
     Box(
         modifier = Modifier
             .fillMaxWidth()
-            .height(178.dp)
-            .clip(RoundedCornerShape(20.dp)),
+            .height(190.dp)
+            .clip(RoundedCornerShape(20.dp))
+            .background(Brush.verticalGradient(listOf(bgColor1, bgColor2)))
+            .border(
+                2.dp,
+                Brush.linearGradient(listOf(clockBorderColor, Color(0xFF8A6D1F), clockColor)),
+                RoundedCornerShape(20.dp),
+            ),
     ) {
-        Image(
-            painter = painterResource(R.drawable.kaaba_header),
-            contentDescription = null,
-            modifier = Modifier.fillMaxSize(),
-            contentScale = ContentScale.Crop,
-        )
-        Box(
+        Canvas(modifier = Modifier.fillMaxSize()) {
+            val step = 44.dp.toPx()
+            var gx = step / 2f
+            while (gx < size.width) {
+                var gy = step / 2f
+                while (gy < size.height) {
+                    drawCircle(
+                        Color.White.copy(alpha = 0.07f), step * 0.36f, Offset(gx, gy),
+                        style = Stroke(1.2.dp.toPx()),
+                    )
+                    drawCircle(Color(0xFFFFD700).copy(alpha = 0.10f), step * 0.10f, Offset(gx, gy))
+                    gy += step
+                }
+                gx += step
+            }
+            drawCircle(
+                Color.White.copy(alpha = 0.05f), 110.dp.toPx(),
+                Offset(size.width * 0.92f, size.height * 0.10f),
+            )
+            drawCircle(
+                Color(0xFFFFD700).copy(alpha = 0.08f), 70.dp.toPx(),
+                Offset(size.width * 0.08f, size.height * 0.88f),
+            )
+        }
+        Column(
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.Center,
             modifier = Modifier
                 .fillMaxSize()
-                .background(
-                    Brush.verticalGradient(
-                        colors = listOf(
-                            Color.Transparent,
-                            Color.Black.copy(alpha = 0.35f),
-                        ),
-                    ),
-                ),
-        )
-        Box(
-            modifier = Modifier
-                .align(Alignment.BottomCenter)
-                .padding(bottom = 12.dp)
-                .shadow(14.dp, RoundedCornerShape(26.dp), spotColor = clockColor.copy(alpha = 0.55f))
-                .clip(RoundedCornerShape(26.dp))
-                .background(
-                    Brush.linearGradient(
-                        listOf(clockBorderColor, Color(0xFF8A6D1F), clockColor, Color(0xFF8A6D1F)),
-                    ),
-                )
-                .padding(3.dp),
+                .padding(horizontal = 18.dp, vertical = 10.dp),
         ) {
-            Column(
-                horizontalAlignment = Alignment.CenterHorizontally,
-                modifier = Modifier
-                    .clip(RoundedCornerShape(23.dp))
-                    .background(Color.Black.copy(alpha = 0.58f))
-                    .padding(horizontal = 30.dp, vertical = 12.dp),
-            ) {
-                Text(
-                    text = stringResource(R.string.prayer_times_next) + " · " + prayerName + " · " + nextTimeText,
-                    fontSize = 16.sp,
-                    fontWeight = FontWeight.SemiBold,
-                    color = Color(0xFFF3D27A),
-                )
-                DotMatrixCountdown(
-                    text = countdown,
-                    hourColor = clockColor,
-                    minuteColor = minuteClockColor,
-                    secondColor = secondClockColor,
-                    colonColor = colonClockColor,
-                )
-            }
+            Text(
+                text = stringResource(R.string.prayer_times_next) + " · " + prayerName + " · " + nextTimeText,
+                fontSize = 17.sp,
+                fontWeight = FontWeight.SemiBold,
+                color = Color(0xFFF3D27A),
+            )
+            Spacer(modifier = Modifier.height(4.dp))
+            DotMatrixCountdown(
+                text = countdown,
+                hourColor = clockColor,
+                minuteColor = minuteClockColor,
+                secondColor = secondClockColor,
+                colonColor = colonClockColor,
+            )
         }
     }
 }
@@ -372,7 +399,6 @@ private fun DotMatrixCountdown(
         ) {
             val unit = size.width / totalCols
             val topPad = (size.height - unit * 7f) / 2f
-            // Fondo de rejilla de puntos tenue.
             var gx = unit * 0.25f
             while (gx < size.width) {
                 var gy = unit * 0.25f
