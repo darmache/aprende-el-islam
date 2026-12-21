@@ -4,6 +4,8 @@
     <!-- El texto del Corán y las lecciones funcionan sin conexión.
          Internet solo se usa, bajo demanda del usuario, para descargar audio MP3. -->
     <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <application
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
@@ -35,6 +37,13 @@
                 <data android:scheme="islamparatodos" />
             </intent-filter>
         </activity>
+
+        <receiver android:name=".prayer.PrayerAlarmReceiver" android:exported="false" />
+        <receiver android:name=".prayer.PrayerBootReceiver" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
 
         <!-- Actividad de trampolín mantenida por compatibilidad, sin uso como lanzador. -->
         <activity

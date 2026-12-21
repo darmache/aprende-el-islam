@@ -416,6 +416,8 @@ fun PrayerScreen(
         }
 
         if (prayerIndex < 0) {
+            PrayerTimesCard(langAr = langAr)
+            Spacer(modifier = Modifier.height(14.dp))
             PrayerHub(
                 langAr = langAr,
                 onOpen = { prayerIndex = it },

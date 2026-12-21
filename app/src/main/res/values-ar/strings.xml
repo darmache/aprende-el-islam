@@ -262,4 +262,18 @@
     <string name="settings_export_done">تم تصدير التقدم</string>
     <string name="settings_import_done">تم استيراد التقدم</string>
     <string name="settings_import_invalid">الملف ليس نسخة صالحة من إسلام للجميع</string>
+    <string name="prayer_times_title">أوقات الصلاة</string>
+    <string name="prayer_times_city">المدينة</string>
+    <string name="prayer_times_method">طريقة الحساب</string>
+    <string name="prayer_method_mwl">رابطة العالم الإسلامي</string>
+    <string name="prayer_method_isna">أمريكا الشمالية</string>
+    <string name="prayer_name_fajr">الفجر</string>
+    <string name="prayer_name_dhuhr">الظهر</string>
+    <string name="prayer_name_asr">العصر</string>
+    <string name="prayer_name_maghrib">المغرب</string>
+    <string name="prayer_name_isha">العشاء</string>
+    <string name="prayer_times_next">الصلاة القادمة</string>
+    <string name="prayer_times_notifications">تفعيل تنبيهات الصلاة</string>
+    <string name="prayer_notif_channel">تنبيهات الصلاة</string>
+    <string name="prayer_notif_body">حان وقت صلاة %1$s</string>
 </resources>

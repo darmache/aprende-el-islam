@@ -262,4 +262,18 @@
     <string name="settings_export_done">Progreso exportado</string>
     <string name="settings_import_done">Progreso importado</string>
     <string name="settings_import_invalid">El archivo no es una copia válida de Islam Para Todos</string>
+    <string name="prayer_times_title">Horarios de oración</string>
+    <string name="prayer_times_city">Ciudad</string>
+    <string name="prayer_times_method">Método de cálculo</string>
+    <string name="prayer_method_mwl">Liga Mundial Islámica</string>
+    <string name="prayer_method_isna">América del Norte</string>
+    <string name="prayer_name_fajr">Fayr</string>
+    <string name="prayer_name_dhuhr">Dhuhr</string>
+    <string name="prayer_name_asr">Asr</string>
+    <string name="prayer_name_maghrib">Magreb</string>
+    <string name="prayer_name_isha">Ishá</string>
+    <string name="prayer_times_next">Próxima oración</string>
+    <string name="prayer_times_notifications">Activar avisos de oración</string>
+    <string name="prayer_notif_channel">Avisos de oración</string>
+    <string name="prayer_notif_body">Es hora de la oración de %1$s</string>
 </resources>
