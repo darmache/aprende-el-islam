@@ -1,6 +1,1087 @@
 {
   "schemaVersion": 1,
   "windowId": "money",
-  "count": 0,
-  "lessons": []
+  "count": 120,
+  "lessons": [
+    {
+      "id": "money-0001",
+      "number": 1,
+      "status": "published",
+      "titles": {
+        "ar": "مفهوم المال في الإسلام",
+        "es": "Concepto del dinero en el Islam"
+      }
+    },
+    {
+      "id": "money-0002",
+      "number": 2,
+      "status": "published",
+      "titles": {
+        "ar": "الكسب الحلال وفضله",
+        "es": "Ganancia lícita y su virtud"
+      }
+    },
+    {
+      "id": "money-0003",
+      "number": 3,
+      "status": "published",
+      "titles": {
+        "ar": "العمل والإنتاج في القرآن",
+        "es": "Trabajo y producción en el Corán"
+      }
+    },
+    {
+      "id": "money-0004",
+      "number": 4,
+      "status": "published",
+      "titles": {
+        "ar": "التجارة المشروعة وآدابها",
+        "es": "Comercio legítimo y su conducta"
+      }
+    },
+    {
+      "id": "money-0005",
+      "number": 5,
+      "status": "published",
+      "titles": {
+        "ar": "الزراعة وعمارة الأرض",
+        "es": "Agricultura y cultivo de la tierra"
+      }
+    },
+    {
+      "id": "money-0006",
+      "number": 6,
+      "status": "published",
+      "titles": {
+        "ar": "الصناعة والحرف النافعة",
+        "es": "Industria y oficios útiles"
+      }
+    },
+    {
+      "id": "money-0007",
+      "number": 7,
+      "status": "published",
+      "titles": {
+        "ar": "أجرة العمل وحق العامل",
+        "es": "Salario y derecho del trabajador"
+      }
+    },
+    {
+      "id": "money-0008",
+      "number": 8,
+      "status": "published",
+      "titles": {
+        "ar": "الرزق بيد الله والكسب بالأسباب",
+        "es": "Sustento en mano de Dios y ganancia por causas"
+      }
+    },
+    {
+      "id": "money-0009",
+      "number": 9,
+      "status": "published",
+      "titles": {
+        "ar": "طلب الرزق لا يلهي عن العبادة",
+        "es": "Buscar sustento no distrae de adoración"
+      }
+    },
+    {
+      "id": "money-0010",
+      "number": 10,
+      "status": "published",
+      "titles": {
+        "ar": "الجمع بين العلم والعمل",
+        "es": "Unir ciencia y trabajo"
+      }
+    },
+    {
+      "id": "money-0011",
+      "number": 11,
+      "status": "published",
+      "titles": {
+        "ar": "المشاريع الصغيرة المشروعة",
+        "es": "Proyectos pequeños legítimos"
+      }
+    },
+    {
+      "id": "money-0012",
+      "number": 12,
+      "status": "published",
+      "titles": {
+        "ar": "الاستثمار الحلال وضوابطه",
+        "es": "Inversión lícita y sus normas"
+      }
+    },
+    {
+      "id": "money-0013",
+      "number": 13,
+      "status": "published",
+      "titles": {
+        "ar": "الادخار للمستقبل بلا إسراف",
+        "es": "Ahorro para futuro sin derroche"
+      }
+    },
+    {
+      "id": "money-0014",
+      "number": 14,
+      "status": "published",
+      "titles": {
+        "ar": "رأس المال والأمانة",
+        "es": "Capital y honradez"
+      }
+    },
+    {
+      "id": "money-0015",
+      "number": 15,
+      "status": "published",
+      "titles": {
+        "ar": "الغنى الشاكر والفقر الصابر",
+        "es": "Riqueza agradecida y pobreza paciente"
+      }
+    },
+    {
+      "id": "money-0016",
+      "number": 16,
+      "status": "published",
+      "titles": {
+        "ar": "التوكل مع الأخذ بالأسباب",
+        "es": "Confianza con tomar causas"
+      }
+    },
+    {
+      "id": "money-0017",
+      "number": 17,
+      "status": "published",
+      "titles": {
+        "ar": "الكسب الطيب عمل عبادة",
+        "es": "Ganancia buena es acto de adoración"
+      }
+    },
+    {
+      "id": "money-0018",
+      "number": 18,
+      "status": "published",
+      "titles": {
+        "ar": "ثمرة العمل للأسرة والمجتمع",
+        "es": "Fruto del trabajo para familia y sociedad"
+      }
+    },
+    {
+      "id": "money-0019",
+      "number": 19,
+      "status": "published",
+      "titles": {
+        "ar": "الزكاة ركن المال العظيم",
+        "es": "Limosna legal, pilar grande del dinero"
+      }
+    },
+    {
+      "id": "money-0020",
+      "number": 20,
+      "status": "published",
+      "titles": {
+        "ar": "مصارف الزكاة الثمانية",
+        "es": "Destinos de la limosna legal"
+      }
+    },
+    {
+      "id": "money-0021",
+      "number": 21,
+      "status": "published",
+      "titles": {
+        "ar": "زكاة الذهب والفضة والمال",
+        "es": "Limosna legal de oro, plata y dinero"
+      }
+    },
+    {
+      "id": "money-0022",
+      "number": 22,
+      "status": "published",
+      "titles": {
+        "ar": "زكاة عروض التجارة",
+        "es": "Limosna legal de mercancías comerciales"
+      }
+    },
+    {
+      "id": "money-0023",
+      "number": 23,
+      "status": "published",
+      "titles": {
+        "ar": "زكاة الزروع والثمار",
+        "es": "Limosna legal de cultivos y frutos"
+      }
+    },
+    {
+      "id": "money-0024",
+      "number": 24,
+      "status": "published",
+      "titles": {
+        "ar": "زكاة الأنعام والماشية",
+        "es": "Limosna legal de ganados"
+      }
+    },
+    {
+      "id": "money-0025",
+      "number": 25,
+      "status": "published",
+      "titles": {
+        "ar": "الصدقة الجارية وأجرها",
+        "es": "Caridad continua y su recompensa"
+      }
+    },
+    {
+      "id": "money-0026",
+      "number": 26,
+      "status": "published",
+      "titles": {
+        "ar": "الصدقة الخفية وفضلها",
+        "es": "Caridad oculta y su virtud"
+      }
+    },
+    {
+      "id": "money-0027",
+      "number": 27,
+      "status": "published",
+      "titles": {
+        "ar": "إطعام المسكين وكسوته",
+        "es": "Alimentar y vestir al pobre"
+      }
+    },
+    {
+      "id": "money-0028",
+      "number": 28,
+      "status": "published",
+      "titles": {
+        "ar": "الصدقة على الأقارب المحتاجين",
+        "es": "Caridad a parientes necesitados"
+      }
+    },
+    {
+      "id": "money-0029",
+      "number": 29,
+      "status": "published",
+      "titles": {
+        "ar": "الوقف الخيري ومنافعه",
+        "es": "Fundación benéfica y beneficios"
+      }
+    },
+    {
+      "id": "money-0030",
+      "number": 30,
+      "status": "published",
+      "titles": {
+        "ar": "الصدقة في رمضان وليلة القدر",
+        "es": "Caridad en Ramadán y Noche del Destino"
+      }
+    },
+    {
+      "id": "money-0031",
+      "number": 31,
+      "status": "published",
+      "titles": {
+        "ar": "العطاء بلا من ولا أذى",
+        "es": "Dar sin reproche ni daño"
+      }
+    },
+    {
+      "id": "money-0032",
+      "number": 32,
+      "status": "published",
+      "titles": {
+        "ar": "الإنفاق في سبيل الله",
+        "es": "Gasto en camino de Dios"
+      }
+    },
+    {
+      "id": "money-0033",
+      "number": 33,
+      "status": "published",
+      "titles": {
+        "ar": "حق الفقراء والمساكين في المال",
+        "es": "Derecho de pobres en el dinero"
+      }
+    },
+    {
+      "id": "money-0034",
+      "number": 34,
+      "status": "published",
+      "titles": {
+        "ar": "تطهير المال بالزكاة",
+        "es": "Purificar dinero con limosna legal"
+      }
+    },
+    {
+      "id": "money-0035",
+      "number": 35,
+      "status": "published",
+      "titles": {
+        "ar": "زكاة الفطر وحكمتها",
+        "es": "Limosna de ruptura y sabiduría"
+      }
+    },
+    {
+      "id": "money-0036",
+      "number": 36,
+      "status": "published",
+      "titles": {
+        "ar": "البر والإحسان بالمال",
+        "es": "Bondad y beneficencia con dinero"
+      }
+    },
+    {
+      "id": "money-0037",
+      "number": 37,
+      "status": "published",
+      "titles": {
+        "ar": "الزكاة تنمي المال ولا تنقصه",
+        "es": "Limosna legal hace crecer dinero y no lo merma"
+      }
+    },
+    {
+      "id": "money-0038",
+      "number": 38,
+      "status": "published",
+      "titles": {
+        "ar": "الصدقة دواء للمال والنفس",
+        "es": "Caridad es medicina de dinero y alma"
+      }
+    },
+    {
+      "id": "money-0039",
+      "number": 39,
+      "status": "published",
+      "titles": {
+        "ar": "الاعتدال في الإنفاق اليومي",
+        "es": "Moderación en gasto diario"
+      }
+    },
+    {
+      "id": "money-0040",
+      "number": 40,
+      "status": "published",
+      "titles": {
+        "ar": "تحريم الإسراف والتبذير",
+        "es": "Prohibición de derroche y disipación"
+      }
+    },
+    {
+      "id": "money-0041",
+      "number": 41,
+      "status": "published",
+      "titles": {
+        "ar": "النفقة على الأهل واجبة",
+        "es": "Manutención familiar es obligatoria"
+      }
+    },
+    {
+      "id": "money-0042",
+      "number": 42,
+      "status": "published",
+      "titles": {
+        "ar": "ميزانية الأسرة الشهرية",
+        "es": "Presupuesto familiar mensual"
+      }
+    },
+    {
+      "id": "money-0043",
+      "number": 43,
+      "status": "published",
+      "titles": {
+        "ar": "الادخار والاستعداد للمستقبل",
+        "es": "Ahorro y preparación para futuro"
+      }
+    },
+    {
+      "id": "money-0044",
+      "number": 44,
+      "status": "published",
+      "titles": {
+        "ar": "الإنفاق على التعليم والصحة",
+        "es": "Gasto en educación y salud"
+      }
+    },
+    {
+      "id": "money-0045",
+      "number": 45,
+      "status": "published",
+      "titles": {
+        "ar": "النفقة على الضيف وإكرامه",
+        "es": "Manutención e honra a huésped"
+      }
+    },
+    {
+      "id": "money-0046",
+      "number": 46,
+      "status": "published",
+      "titles": {
+        "ar": "العدل في النفقة بين الأبناء",
+        "es": "Justicia en gasto entre hijos"
+      }
+    },
+    {
+      "id": "money-0047",
+      "number": 47,
+      "status": "published",
+      "titles": {
+        "ar": "الإنفاق بلا بخل ولا إسراف",
+        "es": "Gastar sin avaricia ni derroche"
+      }
+    },
+    {
+      "id": "money-0048",
+      "number": 48,
+      "status": "published",
+      "titles": {
+        "ar": "أولويات الإنفاق عند ضيق الحال",
+        "es": "Prioridades de gasto en estrechez"
+      }
+    },
+    {
+      "id": "money-0049",
+      "number": 49,
+      "status": "published",
+      "titles": {
+        "ar": "النفقة على الوالدين الكبيرين",
+        "es": "Manutención a padres ancianos"
+      }
+    },
+    {
+      "id": "money-0050",
+      "number": 50,
+      "status": "published",
+      "titles": {
+        "ar": "شراء الحاجيات بلا مغالاة",
+        "es": "Comprar necesidades sin exagerar"
+      }
+    },
+    {
+      "id": "money-0051",
+      "number": 51,
+      "status": "published",
+      "titles": {
+        "ar": "حفظ المال من الضياع والتبذير",
+        "es": "Guardar dinero de pérdida y disipación"
+      }
+    },
+    {
+      "id": "money-0052",
+      "number": 52,
+      "status": "published",
+      "titles": {
+        "ar": "التخطيط المالي للأسرة المسلمة",
+        "es": "Planificación financiera familiar musulmana"
+      }
+    },
+    {
+      "id": "money-0053",
+      "number": 53,
+      "status": "published",
+      "titles": {
+        "ar": "المصاريف الضرورية وتنظيمها",
+        "es": "Gastos necesarios y su organización"
+      }
+    },
+    {
+      "id": "money-0054",
+      "number": 54,
+      "status": "published",
+      "titles": {
+        "ar": "الإنفاق في الخير خير من الكنز",
+        "es": "Gastar en bien mejor que acumular"
+      }
+    },
+    {
+      "id": "money-0055",
+      "number": 55,
+      "status": "published",
+      "titles": {
+        "ar": "شكر النعمة بالطاعة والإنفاق",
+        "es": "Agradecer bendición con obediencia y gasto"
+      }
+    },
+    {
+      "id": "money-0056",
+      "number": 56,
+      "status": "published",
+      "titles": {
+        "ar": "الاقتصاد في المعيشة بلا تقتير",
+        "es": "Economía en vida sin tacañería"
+      }
+    },
+    {
+      "id": "money-0057",
+      "number": 57,
+      "status": "published",
+      "titles": {
+        "ar": "البيع الحلال وشروط صحته",
+        "es": "Venta lícita y condiciones validez"
+      }
+    },
+    {
+      "id": "money-0058",
+      "number": 58,
+      "status": "published",
+      "titles": {
+        "ar": "الشراء بلا غش ولا خداع",
+        "es": "Compra sin fraude ni engaño"
+      }
+    },
+    {
+      "id": "money-0059",
+      "number": 59,
+      "status": "published",
+      "titles": {
+        "ar": "الصدق في التجارة وبركتها",
+        "es": "Veracidad en comercio y bendición"
+      }
+    },
+    {
+      "id": "money-0060",
+      "number": 60,
+      "status": "published",
+      "titles": {
+        "ar": "تحريم الربا وأقسامه",
+        "es": "Prohibición de usura y tipos"
+      }
+    },
+    {
+      "id": "money-0061",
+      "number": 61,
+      "status": "published",
+      "titles": {
+        "ar": "القرض الحسن بين المسلمين",
+        "es": "Préstamo bueno entre musulmanes"
+      }
+    },
+    {
+      "id": "money-0062",
+      "number": 62,
+      "status": "published",
+      "titles": {
+        "ar": "الديون وأحكامها الشرعية",
+        "es": "Deudas y normas legales"
+      }
+    },
+    {
+      "id": "money-0063",
+      "number": 63,
+      "status": "published",
+      "titles": {
+        "ar": "كتابة الدين والإشهاد عليه",
+        "es": "Escribir deuda y llevar testigos"
+      }
+    },
+    {
+      "id": "money-0064",
+      "number": 64,
+      "status": "published",
+      "titles": {
+        "ar": "سداد الدين وعدم المماطلة",
+        "es": "Pagar deuda sin demora"
+      }
+    },
+    {
+      "id": "money-0065",
+      "number": 65,
+      "status": "published",
+      "titles": {
+        "ar": "الغرر والمقامرة في المعاملة",
+        "es": "Incertidumbre y juego en transacción"
+      }
+    },
+    {
+      "id": "money-0066",
+      "number": 66,
+      "status": "published",
+      "titles": {
+        "ar": "الاحتكار وظلم الناس",
+        "es": "Monopolio e injusticia a gente"
+      }
+    },
+    {
+      "id": "money-0067",
+      "number": 67,
+      "status": "published",
+      "titles": {
+        "ar": "الرشوة في المعاملات محرمة",
+        "es": "Soborno en transacciones prohibido"
+      }
+    },
+    {
+      "id": "money-0068",
+      "number": 68,
+      "status": "published",
+      "titles": {
+        "ar": "أكل أموال الناس بالباطل",
+        "es": "Comer bienes ajenos falsamente"
+      }
+    },
+    {
+      "id": "money-0069",
+      "number": 69,
+      "status": "published",
+      "titles": {
+        "ar": "السرقة والغصب والنهب",
+        "es": "Robo, usurpación y saqueo"
+      }
+    },
+    {
+      "id": "money-0070",
+      "number": 70,
+      "status": "published",
+      "titles": {
+        "ar": "العقود والشروط في البيع",
+        "es": "Contratos y condiciones en venta"
+      }
+    },
+    {
+      "id": "money-0071",
+      "number": 71,
+      "status": "published",
+      "titles": {
+        "ar": "خيار المجلس في البيع",
+        "es": "Opción de sesión en venta"
+      }
+    },
+    {
+      "id": "money-0072",
+      "number": 72,
+      "status": "published",
+      "titles": {
+        "ar": "بيان عيوب السلعة للمشتري",
+        "es": "Declarar defectos de mercancía a comprador"
+      }
+    },
+    {
+      "id": "money-0073",
+      "number": 73,
+      "status": "published",
+      "titles": {
+        "ar": "الوفاء بالمكيال والميزان",
+        "es": "Cumplir medida y balanza"
+      }
+    },
+    {
+      "id": "money-0074",
+      "number": 74,
+      "status": "published",
+      "titles": {
+        "ar": "أجرة الأجير وحقه المعجل",
+        "es": "Salario trabajador y derecho inmediato"
+      }
+    },
+    {
+      "id": "money-0075",
+      "number": 75,
+      "status": "published",
+      "titles": {
+        "ar": "الإجارة والكراء بالعدل",
+        "es": "Alquiler con justicia"
+      }
+    },
+    {
+      "id": "money-0076",
+      "number": 76,
+      "status": "published",
+      "titles": {
+        "ar": "الشركة والمضاربة المشروعة",
+        "es": "Sociedad y comercio legítimos"
+      }
+    },
+    {
+      "id": "money-0077",
+      "number": 77,
+      "status": "published",
+      "titles": {
+        "ar": "الوكالة في البيع والشراء",
+        "es": "Agencia en compra y venta"
+      }
+    },
+    {
+      "id": "money-0078",
+      "number": 78,
+      "status": "published",
+      "titles": {
+        "ar": "الحوالة والضمان في الدين",
+        "es": "Transferencia y garantía en deuda"
+      }
+    },
+    {
+      "id": "money-0079",
+      "number": 79,
+      "status": "published",
+      "titles": {
+        "ar": "المقايضة والمساومة بالعدل",
+        "es": "Trueque y regateo con justicia"
+      }
+    },
+    {
+      "id": "money-0080",
+      "number": 80,
+      "status": "published",
+      "titles": {
+        "ar": "البيع بالتقسيط وضوابطه",
+        "es": "Venta a plazos y normas"
+      }
+    },
+    {
+      "id": "money-0081",
+      "number": 81,
+      "status": "published",
+      "titles": {
+        "ar": "حق اليتيم في ماله",
+        "es": "Derecho de huérfano en su dinero"
+      }
+    },
+    {
+      "id": "money-0082",
+      "number": 82,
+      "status": "published",
+      "titles": {
+        "ar": "أكل مال اليتيم ظلم عظيم",
+        "es": "Comer dinero huérfano gran injusticia"
+      }
+    },
+    {
+      "id": "money-0083",
+      "number": 83,
+      "status": "published",
+      "titles": {
+        "ar": "بر الوالدين بالنفقة والهدية",
+        "es": "Bondad padres con manutención y regalo"
+      }
+    },
+    {
+      "id": "money-0084",
+      "number": 84,
+      "status": "published",
+      "titles": {
+        "ar": "صلة الرحم بالمال والهدية",
+        "es": "Vínculo parentesco con dinero y regalo"
+      }
+    },
+    {
+      "id": "money-0085",
+      "number": 85,
+      "status": "published",
+      "titles": {
+        "ar": "القناعة بما قسم الله",
+        "es": "Contentamiento con lo asignado por Dios"
+      }
+    },
+    {
+      "id": "money-0086",
+      "number": 86,
+      "status": "published",
+      "titles": {
+        "ar": "الزهد في الدنيا وحب الآخرة",
+        "es": "Ascetismo en mundo y amor por Más Allá"
+      }
+    },
+    {
+      "id": "money-0087",
+      "number": 87,
+      "status": "published",
+      "titles": {
+        "ar": "الشكر على النعمة وحفظها",
+        "es": "Agradecer bendición y guardarla"
+      }
+    },
+    {
+      "id": "money-0088",
+      "number": 88,
+      "status": "published",
+      "titles": {
+        "ar": "الأمانة في حفظ أموال الناس",
+        "es": "Honradez en guardar bienes ajenos"
+      }
+    },
+    {
+      "id": "money-0089",
+      "number": 89,
+      "status": "published",
+      "titles": {
+        "ar": "الخيانة في الأموال من الكبائر",
+        "es": "Traición en bienes es falta grave"
+      }
+    },
+    {
+      "id": "money-0090",
+      "number": 90,
+      "status": "published",
+      "titles": {
+        "ar": "البخل وعلاجه الشرعي",
+        "es": "Avaricia y remedio legal"
+      }
+    },
+    {
+      "id": "money-0091",
+      "number": 91,
+      "status": "published",
+      "titles": {
+        "ar": "الشح وحب المال المفرط",
+        "es": "Codicia y amor excesivo a dinero"
+      }
+    },
+    {
+      "id": "money-0092",
+      "number": 92,
+      "status": "published",
+      "titles": {
+        "ar": "أكل الحرام وآثاره السيئة",
+        "es": "Comer ilícito y efectos malos"
+      }
+    },
+    {
+      "id": "money-0093",
+      "number": 93,
+      "status": "published",
+      "titles": {
+        "ar": "الكسب الطيب وأثره في الدعاء",
+        "es": "Ganancia buena e influencia en súplica"
+      }
+    },
+    {
+      "id": "money-0094",
+      "number": 94,
+      "status": "published",
+      "titles": {
+        "ar": "التكافل الاجتماعي في الإسلام",
+        "es": "Solidaridad social en Islam"
+      }
+    },
+    {
+      "id": "money-0095",
+      "number": 95,
+      "status": "published",
+      "titles": {
+        "ar": "العدل في قسمة الميراث",
+        "es": "Justicia en reparto herencia"
+      }
+    },
+    {
+      "id": "money-0096",
+      "number": 96,
+      "status": "published",
+      "titles": {
+        "ar": "الوصية الشرعية وحدودها",
+        "es": "Testamento legal y límites"
+      }
+    },
+    {
+      "id": "money-0097",
+      "number": 97,
+      "status": "published",
+      "titles": {
+        "ar": "صدقة العمر ووقف النفس على الخير",
+        "es": "Caridad de vida y dedicación a bien"
+      }
+    },
+    {
+      "id": "money-0098",
+      "number": 98,
+      "status": "published",
+      "titles": {
+        "ar": "حفظ مال الغائب واليتيم",
+        "es": "Guardar dinero ausente y huérfano"
+      }
+    },
+    {
+      "id": "money-0099",
+      "number": 99,
+      "status": "published",
+      "titles": {
+        "ar": "إحسان المؤمن إلى جاره بالمال",
+        "es": "Beneficencia creyente a vecino con dinero"
+      }
+    },
+    {
+      "id": "money-0100",
+      "number": 100,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة معاملات المال في الإسلام",
+        "es": "Repaso transacciones dinero en Islam"
+      }
+    },
+    {
+      "id": "money-0101",
+      "number": 101,
+      "status": "published",
+      "titles": {
+        "ar": "تنظيم الدخل والمصاريف في دفتر",
+        "es": "Organizar ingresos y gastos en cuaderno"
+      }
+    },
+    {
+      "id": "money-0102",
+      "number": 102,
+      "status": "published",
+      "titles": {
+        "ar": "صندوق الطوارئ في الأسرة",
+        "es": "Fondo emergencia familiar"
+      }
+    },
+    {
+      "id": "money-0103",
+      "number": 103,
+      "status": "published",
+      "titles": {
+        "ar": "سداد الديون بالتدريج المنظم",
+        "es": "Pagar deudas gradualmente organizado"
+      }
+    },
+    {
+      "id": "money-0104",
+      "number": 104,
+      "status": "published",
+      "titles": {
+        "ar": "تجنب الديون الاستهلاكية",
+        "es": "Evitar deudas consumo"
+      }
+    },
+    {
+      "id": "money-0105",
+      "number": 105,
+      "status": "published",
+      "titles": {
+        "ar": "تعليم الأولاد قيمة المال",
+        "es": "Enseñar a hijos valor del dinero"
+      }
+    },
+    {
+      "id": "money-0106",
+      "number": 106,
+      "status": "published",
+      "titles": {
+        "ar": "القدوة في الإنفاق والادخار",
+        "es": "Ejemplo en gasto y ahorro"
+      }
+    },
+    {
+      "id": "money-0107",
+      "number": 107,
+      "status": "published",
+      "titles": {
+        "ar": "مشاورة الأسرة في شراء الكبير",
+        "es": "Consultar familia en compra grande"
+      }
+    },
+    {
+      "id": "money-0108",
+      "number": 108,
+      "status": "published",
+      "titles": {
+        "ar": "حفظ الأسرار المالية للأسرة",
+        "es": "Guardar secretos financieros familia"
+      }
+    },
+    {
+      "id": "money-0109",
+      "number": 109,
+      "status": "published",
+      "titles": {
+        "ar": "التوثيق والحفظ للأموال والعقود",
+        "es": "Documentar y guardar bienes y contratos"
+      }
+    },
+    {
+      "id": "money-0110",
+      "number": 110,
+      "status": "published",
+      "titles": {
+        "ar": "التأمين التعاوني وضوابطه",
+        "es": "Seguro cooperativo y normas"
+      }
+    },
+    {
+      "id": "money-0111",
+      "number": 111,
+      "status": "published",
+      "titles": {
+        "ar": "أسهم الشركات وحكم الاستثمار فيها",
+        "es": "Acciones empresas y norma inversión"
+      }
+    },
+    {
+      "id": "money-0112",
+      "number": 112,
+      "status": "published",
+      "titles": {
+        "ar": "العملات الرقمية وضوابط التعامل بها",
+        "es": "Monedas digitales y normas trato"
+      }
+    },
+    {
+      "id": "money-0113",
+      "number": 113,
+      "status": "published",
+      "titles": {
+        "ar": "التجارة الإلكترونية وآدابها",
+        "es": "Comercio electrónico y conducta"
+      }
+    },
+    {
+      "id": "money-0114",
+      "number": 114,
+      "status": "published",
+      "titles": {
+        "ar": "التسوق عبر الإنترنت وحفظ الحقوق",
+        "es": "Compra internet y derechos"
+      }
+    },
+    {
+      "id": "money-0115",
+      "number": 115,
+      "status": "published",
+      "titles": {
+        "ar": "تخطيط المصاريف المدرسية للأبناء",
+        "es": "Planificar gastos escolares hijos"
+      }
+    },
+    {
+      "id": "money-0116",
+      "number": 116,
+      "status": "published",
+      "titles": {
+        "ar": "الادخار لعمرة وحج",
+        "es": "Ahorrar para umra y peregrinación"
+      }
+    },
+    {
+      "id": "money-0117",
+      "number": 117,
+      "status": "published",
+      "titles": {
+        "ar": "إنفاق المال في طلب العلم",
+        "es": "Gastar dinero en buscar ciencia"
+      }
+    },
+    {
+      "id": "money-0118",
+      "number": 118,
+      "status": "published",
+      "titles": {
+        "ar": "التوازن بين الكسب والعبادة",
+        "es": "Equilibrio entre ganancia y adoración"
+      }
+    },
+    {
+      "id": "money-0119",
+      "number": 119,
+      "status": "published",
+      "titles": {
+        "ar": "أسئلة وأجوبة عن المال والزكاة",
+        "es": "Preguntas respuestas dinero y limosna"
+      }
+    },
+    {
+      "id": "money-0120",
+      "number": 120,
+      "status": "published",
+      "titles": {
+        "ar": "خاتمة قواعد المال والمعاملات",
+        "es": "Cierre normas dinero y transacciones"
+      }
+    }
+  ]
 }
