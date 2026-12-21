@@ -1,6 +1,1087 @@
 {
   "schemaVersion": 1,
   "windowId": "jews_karaite",
-  "count": 0,
-  "lessons": []
+  "count": 120,
+  "lessons": [
+    {
+      "id": "jews_karaite-0001",
+      "number": 1,
+      "status": "published",
+      "titles": {
+        "ar": "من هم اليهود القراؤون؟",
+        "es": "¿Quiénes son los judíos caraítas?"
+      }
+    },
+    {
+      "id": "jews_karaite-0002",
+      "number": 2,
+      "status": "published",
+      "titles": {
+        "ar": "إبراهيم وإسحاق ونسب بني إسرائيل",
+        "es": "Abraham, Isaac y el linaje de los hijos de Israel"
+      }
+    },
+    {
+      "id": "jews_karaite-0003",
+      "number": 3,
+      "status": "published",
+      "titles": {
+        "ar": "موسى والتوراة",
+        "es": "Moisés y la Torá"
+      }
+    },
+    {
+      "id": "jews_karaite-0004",
+      "number": 4,
+      "status": "published",
+      "titles": {
+        "ar": "التوراة الشفهية عند الحاخامات",
+        "es": "La Torá oral según los rabinos"
+      }
+    },
+    {
+      "id": "jews_karaite-0005",
+      "number": 5,
+      "status": "published",
+      "titles": {
+        "ar": "المشناه والجمارا والتلمود",
+        "es": "La Mishná, el Guemará y el Talmud"
+      }
+    },
+    {
+      "id": "jews_karaite-0006",
+      "number": 6,
+      "status": "published",
+      "titles": {
+        "ar": "سلطة الحاخامات التشريعية",
+        "es": "La autoridad legislativa de los rabinos"
+      }
+    },
+    {
+      "id": "jews_karaite-0007",
+      "number": 7,
+      "status": "published",
+      "titles": {
+        "ar": "الكنيس والمجلس اليهودي",
+        "es": "La sinagoga y la congregación judía"
+      }
+    },
+    {
+      "id": "jews_karaite-0008",
+      "number": 8,
+      "status": "published",
+      "titles": {
+        "ar": "السبت في الشريعة اليهودية",
+        "es": "El sábado en la ley judía"
+      }
+    },
+    {
+      "id": "jews_karaite-0009",
+      "number": 9,
+      "status": "published",
+      "titles": {
+        "ar": "الكشروت والطعام المحرم",
+        "es": "Kashrut y alimentos prohibidos"
+      }
+    },
+    {
+      "id": "jews_karaite-0010",
+      "number": 10,
+      "status": "published",
+      "titles": {
+        "ar": "الختان وعهد إبراهيم",
+        "es": "La circuncisión y el pacto de Abraham"
+      }
+    },
+    {
+      "id": "jews_karaite-0011",
+      "number": 11,
+      "status": "published",
+      "titles": {
+        "ar": "الصلاة اليهودية والعميدة",
+        "es": "La oración judía y la Amidá"
+      }
+    },
+    {
+      "id": "jews_karaite-0012",
+      "number": 12,
+      "status": "published",
+      "titles": {
+        "ar": "التيفيلين والتفيلين",
+        "es": "Los tefilín y las filacterias"
+      }
+    },
+    {
+      "id": "jews_karaite-0013",
+      "number": 13,
+      "status": "published",
+      "titles": {
+        "ar": "الميزوزة على الأبواب",
+        "es": "La mezuzá en las puertas"
+      }
+    },
+    {
+      "id": "jews_karaite-0014",
+      "number": 14,
+      "status": "published",
+      "titles": {
+        "ar": "البار ميتسفاه والبر ميتسفاه",
+        "es": "Bar mitzvá y bat mitzvá"
+      }
+    },
+    {
+      "id": "jews_karaite-0015",
+      "number": 15,
+      "status": "published",
+      "titles": {
+        "ar": "الزواج في الشريعة اليهودية",
+        "es": "El matrimonio en la ley judía"
+      }
+    },
+    {
+      "id": "jews_karaite-0016",
+      "number": 16,
+      "status": "published",
+      "titles": {
+        "ar": "الطلاق في الشريعة اليهودية",
+        "es": "El divorcio en la ley judía"
+      }
+    },
+    {
+      "id": "jews_karaite-0017",
+      "number": 17,
+      "status": "published",
+      "titles": {
+        "ar": "الجنازة والحداد عند اليهود",
+        "es": "El funeral y el duelo judío"
+      }
+    },
+    {
+      "id": "jews_karaite-0018",
+      "number": 18,
+      "status": "published",
+      "titles": {
+        "ar": "الكهنة واللاويون والهيكل",
+        "es": "Sacerdotes, levitas y el templo"
+      }
+    },
+    {
+      "id": "jews_karaite-0019",
+      "number": 19,
+      "status": "published",
+      "titles": {
+        "ar": "روش هشانا رأس السنة",
+        "es": "Rosh Hashaná, año nuevo"
+      }
+    },
+    {
+      "id": "jews_karaite-0020",
+      "number": 20,
+      "status": "published",
+      "titles": {
+        "ar": "يوم كيبور صوم الغفران",
+        "es": "Yom Kipur, ayuno del perdón"
+      }
+    },
+    {
+      "id": "jews_karaite-0021",
+      "number": 21,
+      "status": "published",
+      "titles": {
+        "ar": "عيد الفصح اليهودي",
+        "es": "La Pascua judía"
+      }
+    },
+    {
+      "id": "jews_karaite-0022",
+      "number": 22,
+      "status": "published",
+      "titles": {
+        "ar": "عيد الفطير",
+        "es": "La fiesta de los panes sin levadura"
+      }
+    },
+    {
+      "id": "jews_karaite-0023",
+      "number": 23,
+      "status": "published",
+      "titles": {
+        "ar": "عيد الأسابيع",
+        "es": "La fiesta de las semanas"
+      }
+    },
+    {
+      "id": "jews_karaite-0024",
+      "number": 24,
+      "status": "published",
+      "titles": {
+        "ar": "عيد المظال",
+        "es": "La fiesta de los tabernáculos"
+      }
+    },
+    {
+      "id": "jews_karaite-0025",
+      "number": 25,
+      "status": "published",
+      "titles": {
+        "ar": "عيد الحنكة",
+        "es": "La fiesta de Janucá"
+      }
+    },
+    {
+      "id": "jews_karaite-0026",
+      "number": 26,
+      "status": "published",
+      "titles": {
+        "ar": "عيد المساخر",
+        "es": "La fiesta de Purim"
+      }
+    },
+    {
+      "id": "jews_karaite-0027",
+      "number": 27,
+      "status": "published",
+      "titles": {
+        "ar": "صوم جداليا",
+        "es": "El ayuno de Guedalia"
+      }
+    },
+    {
+      "id": "jews_karaite-0028",
+      "number": 28,
+      "status": "published",
+      "titles": {
+        "ar": "صوم العاشر من تيفيت",
+        "es": "El ayuno del diez de Tevet"
+      }
+    },
+    {
+      "id": "jews_karaite-0029",
+      "number": 29,
+      "status": "published",
+      "titles": {
+        "ar": "التوحيد في التوراة والقرآن",
+        "es": "El monoteísmo en la Torá y el Corán"
+      }
+    },
+    {
+      "id": "jews_karaite-0030",
+      "number": 30,
+      "status": "published",
+      "titles": {
+        "ar": "وحدانية الله في الشماع",
+        "es": "La unicidad de Dios en el Shemá"
+      }
+    },
+    {
+      "id": "jews_karaite-0031",
+      "number": 31,
+      "status": "published",
+      "titles": {
+        "ar": "نفي التجسيد عن الله",
+        "es": "La negación de la corporeidad de Dios"
+      }
+    },
+    {
+      "id": "jews_karaite-0032",
+      "number": 32,
+      "status": "published",
+      "titles": {
+        "ar": "التوراة كلمة الله المنزلة",
+        "es": "La Torá como palabra revelada de Dios"
+      }
+    },
+    {
+      "id": "jews_karaite-0033",
+      "number": 33,
+      "status": "published",
+      "titles": {
+        "ar": "الوحي والكتاب عند اليهود",
+        "es": "La revelación y la Escritura entre los judíos"
+      }
+    },
+    {
+      "id": "jews_karaite-0034",
+      "number": 34,
+      "status": "published",
+      "titles": {
+        "ar": "النبوة وختمها عند اليهود",
+        "es": "La profecía y su cierre entre los judíos"
+      }
+    },
+    {
+      "id": "jews_karaite-0035",
+      "number": 35,
+      "status": "published",
+      "titles": {
+        "ar": "نبوة موسى ومكانتها",
+        "es": "La profecía de Moisés y su lugar"
+      }
+    },
+    {
+      "id": "jews_karaite-0036",
+      "number": 36,
+      "status": "published",
+      "titles": {
+        "ar": "النبي الموعود في التثنية",
+        "es": "El profeta prometido en Deuteronomio"
+      }
+    },
+    {
+      "id": "jews_karaite-0037",
+      "number": 37,
+      "status": "published",
+      "titles": {
+        "ar": "المسيح المنتظر عند اليهود",
+        "es": "El Mesías esperado por los judíos"
+      }
+    },
+    {
+      "id": "jews_karaite-0038",
+      "number": 38,
+      "status": "published",
+      "titles": {
+        "ar": "الفداء والعودة في الفكر اليهودي",
+        "es": "La redención y el retorno en el pensamiento judío"
+      }
+    },
+    {
+      "id": "jews_karaite-0039",
+      "number": 39,
+      "status": "published",
+      "titles": {
+        "ar": "شعب الله المختار",
+        "es": "El pueblo elegido de Dios"
+      }
+    },
+    {
+      "id": "jews_karaite-0040",
+      "number": 40,
+      "status": "published",
+      "titles": {
+        "ar": "العهد والختان",
+        "es": "El pacto y la circuncisión"
+      }
+    },
+    {
+      "id": "jews_karaite-0041",
+      "number": 41,
+      "status": "published",
+      "titles": {
+        "ar": "أرض الميعاد",
+        "es": "La tierra prometida"
+      }
+    },
+    {
+      "id": "jews_karaite-0042",
+      "number": 42,
+      "status": "published",
+      "titles": {
+        "ar": "الهيكل الأول",
+        "es": "El primer templo"
+      }
+    },
+    {
+      "id": "jews_karaite-0043",
+      "number": 43,
+      "status": "published",
+      "titles": {
+        "ar": "الهيكل الثاني",
+        "es": "El segundo templo"
+      }
+    },
+    {
+      "id": "jews_karaite-0044",
+      "number": 44,
+      "status": "published",
+      "titles": {
+        "ar": "الهيكل الثالث والذبيحة",
+        "es": "El tercer templo y el sacrificio"
+      }
+    },
+    {
+      "id": "jews_karaite-0045",
+      "number": 45,
+      "status": "published",
+      "titles": {
+        "ar": "أورشليم في التوراة",
+        "es": "Jerusalén en la Torá"
+      }
+    },
+    {
+      "id": "jews_karaite-0046",
+      "number": 46,
+      "status": "published",
+      "titles": {
+        "ar": "السبي البابلي",
+        "es": "El exilio babilónico"
+      }
+    },
+    {
+      "id": "jews_karaite-0047",
+      "number": 47,
+      "status": "published",
+      "titles": {
+        "ar": "الهولوكوست في التاريخ",
+        "es": "El Holocausto en la historia"
+      }
+    },
+    {
+      "id": "jews_karaite-0048",
+      "number": 48,
+      "status": "published",
+      "titles": {
+        "ar": "الصهيونية والحركة السياسية",
+        "es": "El sionismo como movimiento político"
+      }
+    },
+    {
+      "id": "jews_karaite-0049",
+      "number": 49,
+      "status": "published",
+      "titles": {
+        "ar": "دولة إسرائيل",
+        "es": "El Estado de Israel"
+      }
+    },
+    {
+      "id": "jews_karaite-0050",
+      "number": 50,
+      "status": "published",
+      "titles": {
+        "ar": "قبة الصخرة والمسجد الأقصى",
+        "es": "La Cúpula de la Roca y Al-Aqsa"
+      }
+    },
+    {
+      "id": "jews_karaite-0051",
+      "number": 51,
+      "status": "published",
+      "titles": {
+        "ar": "اليهودية الأرثوذكسية",
+        "es": "El judaísmo ortodoxo"
+      }
+    },
+    {
+      "id": "jews_karaite-0052",
+      "number": 52,
+      "status": "published",
+      "titles": {
+        "ar": "اليهودية الحريدية",
+        "es": "El judaísmo jaredí"
+      }
+    },
+    {
+      "id": "jews_karaite-0053",
+      "number": 53,
+      "status": "published",
+      "titles": {
+        "ar": "اليهودية المحافظة",
+        "es": "El judaísmo conservador"
+      }
+    },
+    {
+      "id": "jews_karaite-0054",
+      "number": 54,
+      "status": "published",
+      "titles": {
+        "ar": "اليهودية الإصلاحية",
+        "es": "El judaísmo reformista"
+      }
+    },
+    {
+      "id": "jews_karaite-0055",
+      "number": 55,
+      "status": "published",
+      "titles": {
+        "ar": "اليهودية القرائية",
+        "es": "El judaísmo caraíta"
+      }
+    },
+    {
+      "id": "jews_karaite-0056",
+      "number": 56,
+      "status": "published",
+      "titles": {
+        "ar": "اليهودية الإثيوبية",
+        "es": "El judaísmo etíope"
+      }
+    },
+    {
+      "id": "jews_karaite-0057",
+      "number": 57,
+      "status": "published",
+      "titles": {
+        "ar": "السفارديم والأشكناز",
+        "es": "Sefardíes y asquenazíes"
+      }
+    },
+    {
+      "id": "jews_karaite-0058",
+      "number": 58,
+      "status": "published",
+      "titles": {
+        "ar": "الحسيدية والقبالة",
+        "es": "El jasidismo y la cábala"
+      }
+    },
+    {
+      "id": "jews_karaite-0059",
+      "number": 59,
+      "status": "published",
+      "titles": {
+        "ar": "الحاخامية الحديثة",
+        "es": "El rabinato moderno"
+      }
+    },
+    {
+      "id": "jews_karaite-0060",
+      "number": 60,
+      "status": "published",
+      "titles": {
+        "ar": "الداخلون في اليهودية",
+        "es": "Los conversos al judaísmo"
+      }
+    },
+    {
+      "id": "jews_karaite-0061",
+      "number": 61,
+      "status": "published",
+      "titles": {
+        "ar": "أسفار موسى الخمسة",
+        "es": "Los cinco libros de Moisés"
+      }
+    },
+    {
+      "id": "jews_karaite-0062",
+      "number": 62,
+      "status": "published",
+      "titles": {
+        "ar": "أسفار الأنبياء والمكتوبات",
+        "es": "Los Profetas y los Escritos"
+      }
+    },
+    {
+      "id": "jews_karaite-0063",
+      "number": 63,
+      "status": "published",
+      "titles": {
+        "ar": "نصوص الشريعة في التوراة",
+        "es": "Los textos de la ley en la Torá"
+      }
+    },
+    {
+      "id": "jews_karaite-0064",
+      "number": 64,
+      "status": "published",
+      "titles": {
+        "ar": "الوصايا العشر",
+        "es": "Los Diez Mandamientos"
+      }
+    },
+    {
+      "id": "jews_karaite-0065",
+      "number": 65,
+      "status": "published",
+      "titles": {
+        "ar": "الوصايا الست مئة والثلاث عشرة",
+        "es": "Los seiscientos trece preceptos"
+      }
+    },
+    {
+      "id": "jews_karaite-0066",
+      "number": 66,
+      "status": "published",
+      "titles": {
+        "ar": "السبت في التوراة",
+        "es": "El sábado en la Torá"
+      }
+    },
+    {
+      "id": "jews_karaite-0067",
+      "number": 67,
+      "status": "published",
+      "titles": {
+        "ar": "سنة السبت",
+        "es": "El año sabático"
+      }
+    },
+    {
+      "id": "jews_karaite-0068",
+      "number": 68,
+      "status": "published",
+      "titles": {
+        "ar": "سنة اليوبيل",
+        "es": "El año del jubileo"
+      }
+    },
+    {
+      "id": "jews_karaite-0069",
+      "number": 69,
+      "status": "published",
+      "titles": {
+        "ar": "العشور والصدقة في التوراة",
+        "es": "El diezmo y la caridad en la Torá"
+      }
+    },
+    {
+      "id": "jews_karaite-0070",
+      "number": 70,
+      "status": "published",
+      "titles": {
+        "ar": "الخلاص والدينونة في التوراة",
+        "es": "La salvación y el juicio en la Torá"
+      }
+    },
+    {
+      "id": "jews_karaite-0071",
+      "number": 71,
+      "status": "published",
+      "titles": {
+        "ar": "التلمود البابلي",
+        "es": "El Talmud de Babilonia"
+      }
+    },
+    {
+      "id": "jews_karaite-0072",
+      "number": 72,
+      "status": "published",
+      "titles": {
+        "ar": "التلمود الأورشليمي",
+        "es": "El Talmud de Jerusalén"
+      }
+    },
+    {
+      "id": "jews_karaite-0073",
+      "number": 73,
+      "status": "published",
+      "titles": {
+        "ar": "الهالاخاة والتشريع الحاخامي",
+        "es": "La Halajá y la legislación rabínica"
+      }
+    },
+    {
+      "id": "jews_karaite-0074",
+      "number": 74,
+      "status": "published",
+      "titles": {
+        "ar": "الأغادا والقصص",
+        "es": "La Hagadá y los relatos"
+      }
+    },
+    {
+      "id": "jews_karaite-0075",
+      "number": 75,
+      "status": "published",
+      "titles": {
+        "ar": "الميدراش والتفسير",
+        "es": "El Midrash y la interpretación"
+      }
+    },
+    {
+      "id": "jews_karaite-0076",
+      "number": 76,
+      "status": "published",
+      "titles": {
+        "ar": "التفسير الحاخامي للكتاب",
+        "es": "La exégesis rabínica de la Escritura"
+      }
+    },
+    {
+      "id": "jews_karaite-0077",
+      "number": 77,
+      "status": "published",
+      "titles": {
+        "ar": "الترجمة السبعينية",
+        "es": "La Septuaginta"
+      }
+    },
+    {
+      "id": "jews_karaite-0078",
+      "number": 78,
+      "status": "published",
+      "titles": {
+        "ar": "الأدب الحاخامي وعلاقته بالوحي",
+        "es": "La literatura rabínica y su relación con la revelación"
+      }
+    },
+    {
+      "id": "jews_karaite-0079",
+      "number": 79,
+      "status": "published",
+      "titles": {
+        "ar": "نقد التلمود وشروحه",
+        "es": "Crítica del Talmud y sus comentarios"
+      }
+    },
+    {
+      "id": "jews_karaite-0080",
+      "number": 80,
+      "status": "published",
+      "titles": {
+        "ar": "تقليد الآباء عند الحاخامات",
+        "es": "La tradición de los padres entre los rabinos"
+      }
+    },
+    {
+      "id": "jews_karaite-0081",
+      "number": 81,
+      "status": "published",
+      "titles": {
+        "ar": "دعاوى محمد في كتب اليهود",
+        "es": "Las afirmaciones sobre Mahoma en libros judíos"
+      }
+    },
+    {
+      "id": "jews_karaite-0082",
+      "number": 82,
+      "status": "published",
+      "titles": {
+        "ar": "البشارة بإسماعيل",
+        "es": "El anuncio de Ismael"
+      }
+    },
+    {
+      "id": "jews_karaite-0083",
+      "number": 83,
+      "status": "published",
+      "titles": {
+        "ar": "تحريف التوراة والنقل",
+        "es": "La alteración de la Torá y su transmisión"
+      }
+    },
+    {
+      "id": "jews_karaite-0084",
+      "number": 84,
+      "status": "published",
+      "titles": {
+        "ar": "التوراة والقرآن",
+        "es": "La Torá y el Corán"
+      }
+    },
+    {
+      "id": "jews_karaite-0085",
+      "number": 85,
+      "status": "published",
+      "titles": {
+        "ar": "السبت بين اليهودية والإسلام",
+        "es": "El sábado entre el judaísmo y el Islam"
+      }
+    },
+    {
+      "id": "jews_karaite-0086",
+      "number": 86,
+      "status": "published",
+      "titles": {
+        "ar": "الكشروت والحلال",
+        "es": "Kashrut y halal"
+      }
+    },
+    {
+      "id": "jews_karaite-0087",
+      "number": 87,
+      "status": "published",
+      "titles": {
+        "ar": "الذبائح والتوبة",
+        "es": "Los sacrificios y el arrepentimiento"
+      }
+    },
+    {
+      "id": "jews_karaite-0088",
+      "number": 88,
+      "status": "published",
+      "titles": {
+        "ar": "الصلب المزعوم في التلمود",
+        "es": "La supuesta crucifixión en el Talmud"
+      }
+    },
+    {
+      "id": "jews_karaite-0089",
+      "number": 89,
+      "status": "published",
+      "titles": {
+        "ar": "المسيح في القرآن",
+        "es": "El Mesías en el Corán"
+      }
+    },
+    {
+      "id": "jews_karaite-0090",
+      "number": 90,
+      "status": "published",
+      "titles": {
+        "ar": "المسيح في المصادر اليهودية",
+        "es": "El Mesías en las fuentes judías"
+      }
+    },
+    {
+      "id": "jews_karaite-0091",
+      "number": 91,
+      "status": "published",
+      "titles": {
+        "ar": "الجنة والنار في الفكر اليهودي",
+        "es": "El paraíso y el infierno en el pensamiento judío"
+      }
+    },
+    {
+      "id": "jews_karaite-0092",
+      "number": 92,
+      "status": "published",
+      "titles": {
+        "ar": "بعث الموتى",
+        "es": "La resurrección de los muertos"
+      }
+    },
+    {
+      "id": "jews_karaite-0093",
+      "number": 93,
+      "status": "published",
+      "titles": {
+        "ar": "يوم القيامة",
+        "es": "El día del juicio"
+      }
+    },
+    {
+      "id": "jews_karaite-0094",
+      "number": 94,
+      "status": "published",
+      "titles": {
+        "ar": "القضاء والقدر",
+        "es": "La predestinación y el destino"
+      }
+    },
+    {
+      "id": "jews_karaite-0095",
+      "number": 95,
+      "status": "published",
+      "titles": {
+        "ar": "الملائكة والجن",
+        "es": "Los ángeles y los yinn"
+      }
+    },
+    {
+      "id": "jews_karaite-0096",
+      "number": 96,
+      "status": "published",
+      "titles": {
+        "ar": "الشيطان في المصادر اليهودية",
+        "es": "Satanás en las fuentes judías"
+      }
+    },
+    {
+      "id": "jews_karaite-0097",
+      "number": 97,
+      "status": "published",
+      "titles": {
+        "ar": "آدم والخطيئة الأصلية",
+        "es": "Adán y el pecado original"
+      }
+    },
+    {
+      "id": "jews_karaite-0098",
+      "number": 98,
+      "status": "published",
+      "titles": {
+        "ar": "مكانة المرأة في اليهودية",
+        "es": "El lugar de la mujer en el judaísmo"
+      }
+    },
+    {
+      "id": "jews_karaite-0099",
+      "number": 99,
+      "status": "published",
+      "titles": {
+        "ar": "الأسرة والطلاق",
+        "es": "La familia y el divorcio"
+      }
+    },
+    {
+      "id": "jews_karaite-0100",
+      "number": 100,
+      "status": "published",
+      "titles": {
+        "ar": "الحوار بين المسلم واليهودي",
+        "es": "El diálogo entre musulmán y judío"
+      }
+    },
+    {
+      "id": "jews_karaite-0101",
+      "number": 101,
+      "status": "published",
+      "titles": {
+        "ar": "أوجه الاتفاق بين المسلم واليهودي",
+        "es": "Puntos de acuerdo entre musulmán y judío"
+      }
+    },
+    {
+      "id": "jews_karaite-0102",
+      "number": 102,
+      "status": "published",
+      "titles": {
+        "ar": "ما يختلف فيه المسلم واليهودي",
+        "es": "Diferencias entre musulmán y judío"
+      }
+    },
+    {
+      "id": "jews_karaite-0103",
+      "number": 103,
+      "status": "published",
+      "titles": {
+        "ar": "رسالة الإسلام إلى اليهود",
+        "es": "El mensaje del Islam para los judíos"
+      }
+    },
+    {
+      "id": "jews_karaite-0104",
+      "number": 104,
+      "status": "published",
+      "titles": {
+        "ar": "لا إكراه في الدين",
+        "es": "No hay coacción en la religión"
+      }
+    },
+    {
+      "id": "jews_karaite-0105",
+      "number": 105,
+      "status": "published",
+      "titles": {
+        "ar": "التعايش بين المسلم واليهودي",
+        "es": "La convivencia entre musulmán y judío"
+      }
+    },
+    {
+      "id": "jews_karaite-0106",
+      "number": 106,
+      "status": "published",
+      "titles": {
+        "ar": "حقوق الإنسان في الكتاب والقرآن",
+        "es": "Los derechos humanos en la Biblia y el Corán"
+      }
+    },
+    {
+      "id": "jews_karaite-0107",
+      "number": 107,
+      "status": "published",
+      "titles": {
+        "ar": "السلام والتسامح",
+        "es": "La paz y la tolerancia"
+      }
+    },
+    {
+      "id": "jews_karaite-0108",
+      "number": 108,
+      "status": "published",
+      "titles": {
+        "ar": "تربية الأبناء بين المدارس",
+        "es": "La crianza de los hijos en las escuelas"
+      }
+    },
+    {
+      "id": "jews_karaite-0109",
+      "number": 109,
+      "status": "published",
+      "titles": {
+        "ar": "القيم المشتركة بيننا",
+        "es": "Los valores que nos unen"
+      }
+    },
+    {
+      "id": "jews_karaite-0110",
+      "number": 110,
+      "status": "published",
+      "titles": {
+        "ar": "الدعوة إلى الإسلام بالحكمة",
+        "es": "La llamada al Islam con sabiduría"
+      }
+    },
+    {
+      "id": "jews_karaite-0111",
+      "number": 111,
+      "status": "published",
+      "titles": {
+        "ar": "أدب الحوار مع اليهود",
+        "es": "El respeto en el diálogo con los judíos"
+      }
+    },
+    {
+      "id": "jews_karaite-0112",
+      "number": 112,
+      "status": "published",
+      "titles": {
+        "ar": "تجارب دخول اليهود في الإسلام",
+        "es": "Experiencias de judíos que entran en el Islam"
+      }
+    },
+    {
+      "id": "jews_karaite-0113",
+      "number": 113,
+      "status": "published",
+      "titles": {
+        "ar": "المسلم في مجتمع يهودي",
+        "es": "El musulmán en una comunidad judía"
+      }
+    },
+    {
+      "id": "jews_karaite-0114",
+      "number": 114,
+      "status": "published",
+      "titles": {
+        "ar": "الأعياد والصيام بين اليهودية والإسلام",
+        "es": "Fiestas y ayunos entre el judaísmo y el Islam"
+      }
+    },
+    {
+      "id": "jews_karaite-0115",
+      "number": 115,
+      "status": "published",
+      "titles": {
+        "ar": "الصدقة والعدل الاجتماعي",
+        "es": "La caridad y la justicia social"
+      }
+    },
+    {
+      "id": "jews_karaite-0116",
+      "number": 116,
+      "status": "published",
+      "titles": {
+        "ar": "الطعام والشراب بين الشرائع",
+        "es": "La comida y la bebida entre las leyes"
+      }
+    },
+    {
+      "id": "jews_karaite-0117",
+      "number": 117,
+      "status": "published",
+      "titles": {
+        "ar": "اليهود في التاريخ الإسلامي",
+        "es": "Los judíos en la historia islámica"
+      }
+    },
+    {
+      "id": "jews_karaite-0118",
+      "number": 118,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة عقائد اليهود",
+        "es": "Repaso de las creencias judías"
+      }
+    },
+    {
+      "id": "jews_karaite-0119",
+      "number": 119,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة النصوص والفرق",
+        "es": "Repaso de los textos y las ramas"
+      }
+    },
+    {
+      "id": "jews_karaite-0120",
+      "number": 120,
+      "status": "published",
+      "titles": {
+        "ar": "خاتمة الحوار مع اليهود",
+        "es": "Cierre del diálogo con los judíos"
+      }
+    }
+  ]
 }
