@@ -50,6 +50,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import com.islam.paratodos.R
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
@@ -257,6 +259,8 @@ fun QuranReaderScreen(onBack: () -> Unit) {
     var transMode by remember { mutableStateOf("es") }
     var repeatAyah by remember { mutableStateOf(1) }
     var repeatSurah by remember { mutableStateOf(false) }
+    var memorizeMode by remember { mutableStateOf(false) }
+    var revealed by remember(selected) { mutableStateOf(emptySet<Int>()) }
     var playingKey by remember { mutableStateOf<String?>(null) }
     var downloading by remember { mutableStateOf<String?>(null) }
     val audio = remember { QuranAudio(context.applicationContext) }
@@ -349,6 +353,14 @@ fun QuranReaderScreen(onBack: () -> Unit) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text("Pronunciación (transliteración latina)", fontSize = 11.sp, color = scheme.onBackground, modifier = Modifier.weight(1f), maxLines = 1)
                 SmallSwitch(checked = showTr, onCheckedChange = { showTr = it })
+            }
+            Spacer(Modifier.height(1.dp))
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(stringResource(R.string.quran_memorize_mode), fontSize = 11.sp, color = scheme.onBackground, modifier = Modifier.weight(1f), maxLines = 1)
+                SmallSwitch(checked = memorizeMode, onCheckedChange = { memorizeMode = it })
+            }
+            if (memorizeMode) {
+                Text(stringResource(R.string.quran_memorize_hint), fontSize = 10.5.sp, color = currentIconPrimary())
             }
             Spacer(Modifier.height(1.dp))
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
@@ -444,8 +456,12 @@ fun QuranReaderScreen(onBack: () -> Unit) {
             items(surah.ayahs, key = { it.n }) { ayah ->
                 val key = ayahKey(ayah.n)
                 val isPlaying = playingKey == key
+                val hiddenByMemorize = memorizeMode && ayah.n !in revealed
                 Column(
                     Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp))
+                        .clickable(enabled = memorizeMode) {
+                            revealed = if (ayah.n in revealed) revealed - ayah.n else revealed + ayah.n
+                        }
                         .background(if (isPlaying) currentIconPrimary().copy(alpha = 0.14f) else scheme.surface)
                         .border(1.dp, if (isPlaying) currentIconPrimary() else scheme.outline.copy(alpha = 0.25f), RoundedCornerShape(16.dp))
                         .padding(10.dp),
@@ -479,12 +495,12 @@ fun QuranReaderScreen(onBack: () -> Unit) {
                             ayah.ar,
                             fontSize = 32.sp,
                             lineHeight = 54.sp,
-                            color = scheme.onBackground,
+                            color = if (hiddenByMemorize) scheme.onBackground.copy(alpha = 0.06f) else scheme.onBackground,
                             textAlign = TextAlign.End,
                             modifier = Modifier.fillMaxWidth().padding(top = 4.dp),
                         )
                     }
-                    if (showTr && ayah.tr.isNotBlank()) {
+                    if (showTr && ayah.tr.isNotBlank() && !hiddenByMemorize) {
                         Text(
                             ayah.tr,
                             fontSize = 14.sp,
@@ -497,7 +513,7 @@ fun QuranReaderScreen(onBack: () -> Unit) {
                         "es" -> ayah.es
                         else -> ""
                     }
-                    if (trans.isNotBlank()) {
+                    if (trans.isNotBlank() && !hiddenByMemorize) {
                         Text(trans, fontSize = 15.sp, color = scheme.onBackground.copy(alpha = 0.85f), modifier = Modifier.fillMaxWidth().padding(top = 5.dp))
                     }
                 }

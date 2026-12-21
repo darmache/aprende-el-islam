@@ -304,6 +304,16 @@
     <string name="zakat_below">Tu total no alcanza el nisab; no hay zakat que pagar.</string>
     <string name="widget_desc">Muestra la próxima oración y su hora</string>
     <string name="zakat_note">El zakat es el 2,5 % del total que alcanza el nisab durante un año lunar.</string>
+    <string name="adhkar_title">Recuerdos (Adhkar)</string>
+    <string name="adhkar_morning">Mañana</string>
+    <string name="adhkar_evening">Tarde</string>
+    <string name="adhkar_postprayer">Tras la oración</string>
+    <string name="adhkar_reset">Reiniciar esta lista</string>
+    <string name="prayer_log_streak">Días seguidos completos: %1$d</string>
+    <string name="ramadan_countdown">Ramadán en %1$d días</string>
+    <string name="white_days_next">Días blancos en %1$d días</string>
+    <string name="quran_memorize_mode">Modo memorización</string>
+    <string name="quran_memorize_hint">Toca un verso para revelarlo</string>
     <string name="auth_err_invalid_code">Código de recuperación incorrecto.</string>
     <string name="auth_forgot_password">¿Olvidaste tu contraseña?</string>
     <string name="auth_recovery_title">Recuperar acceso</string>

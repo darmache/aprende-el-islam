@@ -323,6 +323,7 @@ fun PrayerScreen(
     }
     var prayerIndex by remember { mutableStateOf(-1) }
     var showTasbih by remember { mutableStateOf(false) }
+    var showAdhkar by remember { mutableStateOf(false) }
 
     Column(
         modifier = Modifier
@@ -343,7 +344,8 @@ fun PrayerScreen(
         ) {
             IconButton(
                 onClick = {
-                    if (showTasbih) showTasbih = false
+                    if (showAdhkar) showAdhkar = false
+                    else if (showTasbih) showTasbih = false
                     else if (prayerIndex >= 0) prayerIndex = -1 else onBack()
                 },
             ) {
@@ -417,7 +419,9 @@ fun PrayerScreen(
             }
         }
 
-        if (showTasbih) {
+        if (showAdhkar) {
+            AdhkarScreen(langAr = langAr, onBack = { showAdhkar = false })
+        } else if (showTasbih) {
             TasbihScreen(langAr = langAr, onBack = { showTasbih = false })
         } else if (prayerIndex < 0) {
             PrayerTimesCard(langAr = langAr)
@@ -434,6 +438,26 @@ fun PrayerScreen(
             ) {
                 Text(
                     text = stringResource(R.string.tasbih_open),
+                    fontSize = 16.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = prayerCream(),
+                    modifier = Modifier.weight(1f),
+                )
+                Text(text = "›", fontSize = 22.sp, color = prayerGold())
+            }
+            Spacer(modifier = Modifier.height(14.dp))
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(RoundedCornerShape(18.dp))
+                    .background(prayerCard())
+                    .border(1.dp, prayerGold().copy(alpha = 0.6f), RoundedCornerShape(18.dp))
+                    .clickable { showAdhkar = true }
+                    .padding(horizontal = 16.dp, vertical = 14.dp),
+            ) {
+                Text(
+                    text = stringResource(R.string.adhkar_title),
                     fontSize = 16.sp,
                     fontWeight = FontWeight.Bold,
                     color = prayerCream(),

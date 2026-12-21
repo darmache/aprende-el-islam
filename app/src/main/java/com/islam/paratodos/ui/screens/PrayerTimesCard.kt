@@ -44,6 +44,7 @@ import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -76,6 +77,8 @@ import com.islam.paratodos.prayer.latinAmericaCities
 import kotlinx.coroutines.delay
 import java.time.Duration
 import java.time.Instant
+import java.time.LocalDate
+import java.time.temporal.ChronoField
 import java.time.LocalDateTime
 import java.time.ZoneId
 import java.time.chrono.ChronoLocalDate
@@ -116,6 +119,8 @@ fun PrayerTimesCard(langAr: Boolean) {
     var enabled by remember { mutableStateOf(PrayerSettings.notificationsEnabled(context)) }
     var showCities by remember { mutableStateOf(false) }
     var nowMillis by remember { mutableLongStateOf(System.currentTimeMillis()) }
+    val logPrefs = remember { context.getSharedPreferences("prayer_log_v1", Context.MODE_PRIVATE) }
+    var logTick by remember { mutableIntStateOf(0) }
     var adhanPlayer by remember { mutableStateOf<MediaPlayer?>(null) }
     var adhanPlaying by remember { mutableStateOf(false) }
     DisposableEffect(Unit) {
@@ -202,6 +207,45 @@ fun PrayerTimesCard(langAr: Boolean) {
         val total = d.seconds.coerceAtLeast(0)
         "%02d:%02d:%02d".format(total / 3600, (total % 3600) / 60, total % 60)
     }
+    val todayDate: LocalDate = nowInCity.toLocalDate()
+    val doneToday = remember(logTick, todayDate) {
+        (0..4).map { logPrefs.getBoolean("d_${todayDate}_$it", false) }
+    }
+    val streak = remember(logTick, todayDate) {
+        fun fullDay(d: LocalDate): Boolean =
+            (0..4).all { logPrefs.getBoolean("d_${d}_$it", false) }
+        var s = 0
+        var d = if (fullDay(todayDate)) todayDate else todayDate.minusDays(1)
+        while (s < 365 && fullDay(d)) {
+            s++
+            d = d.minusDays(1)
+        }
+        s
+    }
+    val ramadanDays = remember(todayDate) {
+        runCatching {
+            val hijriToday = HijrahChronology.INSTANCE.date(todayDate)
+            val hy = hijriToday.get(ChronoField.YEAR)
+            var start = HijrahChronology.INSTANCE.date(hy, 9, 1).toEpochDay()
+            if (start < todayDate.toEpochDay()) {
+                start = HijrahChronology.INSTANCE.date(hy + 1, 9, 1).toEpochDay()
+            }
+            (start - todayDate.toEpochDay()).toInt()
+        }.getOrNull() ?: -1
+    }
+    val whiteDaysIn = remember(todayDate) {
+        runCatching {
+            val hijriToday = HijrahChronology.INSTANCE.date(todayDate)
+            val hy = hijriToday.get(ChronoField.YEAR)
+            val hm = hijriToday.get(ChronoField.MONTH_OF_YEAR)
+            val months = listOf(hy to hm, if (hm == 12) (hy + 1) to 1 else hy to (hm + 1))
+            val candidates = months.flatMap { (y, m) ->
+                listOf(13, 14, 15).map { HijrahChronology.INSTANCE.date(y, m, it).toEpochDay() }
+            }
+            candidates.filter { it >= todayDate.toEpochDay() }.minOrNull()
+                ?.let { (it - todayDate.toEpochDay()).toInt() } ?: -1
+        }.getOrNull() ?: -1
+    }
     val hijriText = remember(nowInCity.toLocalDate(), langAr) {
         runCatching {
             val hijri = HijrahChronology.INSTANCE.date(nowInCity.toLocalDate())
@@ -280,6 +324,14 @@ fun PrayerTimesCard(langAr: Boolean) {
                         .fillMaxWidth()
                         .clip(RoundedCornerShape(10.dp))
                         .background(if (isNext) scheme.primaryContainer else scheme.surface)
+                        .clickable {
+                            val key = "d_${todayDate}_$idx"
+                            val editor = logPrefs.edit()
+                            if (logPrefs.getBoolean(key, false)) editor.remove(key)
+                            else editor.putBoolean(key, true)
+                            editor.apply()
+                            logTick++
+                        }
                         .padding(horizontal = 12.dp, vertical = 7.dp),
                 ) {
                     Text(
@@ -289,12 +341,22 @@ fun PrayerTimesCard(langAr: Boolean) {
                         fontWeight = if (isNext) FontWeight.Bold else FontWeight.Normal,
                         color = if (isNext) scheme.onPrimaryContainer else scheme.onSurface,
                     )
-                    Text(
-                        text = times.at(idx).format(timeFormat),
-                        fontSize = 14.5.sp,
-                        fontWeight = if (isNext) FontWeight.Bold else FontWeight.Normal,
-                        color = if (isNext) scheme.onPrimaryContainer else scheme.onSurface,
-                    )
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        if (doneToday.getOrElse(idx) { false }) {
+                            Text(
+                                text = "✓ ",
+                                fontSize = 15.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = scheme.primary,
+                            )
+                        }
+                        Text(
+                            text = times.at(idx).format(timeFormat),
+                            fontSize = 14.5.sp,
+                            fontWeight = if (isNext) FontWeight.Bold else FontWeight.Normal,
+                            color = if (isNext) scheme.onPrimaryContainer else scheme.onSurface,
+                        )
+                    }
                 }
             }
         }
@@ -305,6 +367,27 @@ fun PrayerTimesCard(langAr: Boolean) {
             fontWeight = FontWeight.SemiBold,
             color = scheme.primary,
         )
+        if (streak >= 2) {
+            Text(
+                text = stringResource(R.string.prayer_log_streak, streak),
+                fontSize = 13.sp,
+                color = scheme.onSurfaceVariant,
+            )
+        }
+        if (ramadanDays in 1..90) {
+            Text(
+                text = stringResource(R.string.ramadan_countdown, ramadanDays),
+                fontSize = 13.sp,
+                color = scheme.onSurfaceVariant,
+            )
+        }
+        if (whiteDaysIn in 0..31) {
+            Text(
+                text = stringResource(R.string.white_days_next, whiteDaysIn),
+                fontSize = 13.sp,
+                color = scheme.onSurfaceVariant,
+            )
+        }
 
         Text(
             text = stringResource(R.string.prayer_times_method),
