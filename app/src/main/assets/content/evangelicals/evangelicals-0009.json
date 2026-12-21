@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "id": "evangelicals-0009",
+  "windowId": "evangelicals",
+  "number": 9,
+  "status": "published",
+  "titles": {
+    "ar": "الصلاة إلى القديسين",
+    "es": "La oración a los santos"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هنا نواجه اعتراض دعاء القديسين المشهور عند الإنجيلي: أن طلب صلاة المؤمنين جائز مطلقًا، وأن القديسين أحياء يسمعون، ونرد بأن الدعاء عبادة لا تكون إلا لله الحي السميع، والأموات لا يسمعون."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aquí enfrentamos la objeción conocida de invocar a los santos entre los evangélicos: que pedir oración de creyentes es permitido en absoluto y que los santos están vivos y oyen, y respondemos que la invocación es adoración y solo puede ser para Dios vivo y oyente, y que los muertos no oyen."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الإنجيلي: لماذا تحرمون طلب صلاة المؤمنين إن كان جائزًا؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن طلب الصلاة من الأحياء جائز ومشروع في الإسلام، وتحريم دعاء الأموات المنتقلين، والقرآن يقرر أن الأموات لا يسمعون، والكتاب يقول إن الأموات لا يعلمون شيئًا، فالفرق بين حي حاضر وميت غائب جوهري لا شكلي."
+        },
+        {
+          "t": "q",
+          "x": "وَمَا يَسْتَوِى ٱلْأَحْيَآءُ وَلَا ٱلْأَمْوَٰتُ ۚ إِنَّ ٱللَّهَ يُسْمِعُ مَن يَشَآءُ ۖ وَمَآ أَنتَ بِمُسْمِعٍۢ مَّن فِى ٱلْقُبُورِ",
+          "ref": "فاطر: 22"
+        },
+        {
+          "t": "q",
+          "x": "وَمَنْ أَضَلُّ مِمَّن يَدْعُوا۟ مِن دُونِ ٱللَّهِ مَن لَّا يَسْتَجِيبُ لَهُۥٓ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ وَهُمْ عَن دُعَآئِهِمْ غَٰفِلُونَ",
+          "ref": "الأحقاف: 5"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ ٱلْأَحْيَاءَ يَعْلَمُونَ أَنَّهُمْ سَيَمُوتُونَ، أَمَّا ٱلْمَوْتَى فَلَا يَعْلَمُونَ شَيْئًا، وَلَيْسَ لَهُمْ أَجْرٌ بَعْدُ لِأَنَّ ذِكْرَهُمْ نُسِيَ.» (الجامعة 9:5)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَيْسَ ٱلْأَمْوَاتُ يُسَبِّحُونَ ٱلرَّبَّ، وَلَا مَنْ يَنْحَدِرُ إِلَى أَرْضِ ٱلسُّكُوتِ.» (المزامير 115:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الإنجيلي: القديسون أحياء عند الله فيسمعون دعاءنا إن دعوناهم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن حياة البرزخ لا تعني سماع دعاء الأحياء في القرآن، قال الله إنك لا تسمع الموتى، ودعاء من دون الله باطل لا ينفع، والكتاب يقول إن الأموات لا يعلمون شيئًا، فلا سماع لأموات لدعاء أحياء في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "وَمَا يَسْتَوِى ٱلْأَحْيَآءُ وَلَا ٱلْأَمْوَٰتُ ۚ إِنَّ ٱللَّهَ يُسْمِعُ مَن يَشَآءُ ۖ وَمَآ أَنتَ بِمُسْمِعٍۢ مَّن فِى ٱلْقُبُورِ",
+          "ref": "فاطر: 22"
+        },
+        {
+          "t": "q",
+          "x": "وَيَعْبُدُونَ مِن دُونِ ٱللَّهِ مَا لَا يَضُرُّهُمْ وَلَا يَنفَعُهُمْ وَيَقُولُونَ هَٰٓؤُلَآءِ شُفَعَٰٓؤُنَا عِندَ ٱللَّهِ ۚ قُلْ أَتُنَبِّـُٔونَ ٱللَّهَ بِمَا لَا يَعْلَمُ فِى ٱلسَّمَٰوَٰتِ وَلَا فِى ٱلْأَرْضِ ۚ سُبْحَٰنَهُۥ وَتَعَٰلَىٰ عَمَّا يُشْرِكُونَ",
+          "ref": "يونس: 18"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ ٱلْأَحْيَاءَ يَعْلَمُونَ أَنَّهُمْ سَيَمُوتُونَ، أَمَّا ٱلْمَوْتَى فَلَا يَعْلَمُونَ شَيْئًا، وَلَيْسَ لَهُمْ أَجْرٌ بَعْدُ لِأَنَّ ذِكْرَهُمْ نُسِيَ.» (الجامعة 9:5)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَيْسَ ٱلْأَمْوَاتُ يُسَبِّحُونَ ٱلرَّبَّ، وَلَا مَنْ يَنْحَدِرُ إِلَى أَرْضِ ٱلسُّكُوتِ.» (المزامير 115:17)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الإنجيلي: الكتاب يأمرنا أن نطلب صلاة بعضنا لبعض؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن طلب الدعاء من الأحياء في الدنيا مشروع باتفاق الوحيين، والتحريم لدعاء الأموات الغائبين الذين لا يسمعون، والقرآن يقرر أن الله قريب يجيب الداعي مباشرة، والكتاب يقول صلوا بعضكم لبعض أحياء لا أمواتًا."
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
+        },
+        {
+          "t": "q",
+          "x": "وَقَالَ رَبُّكُمُ ٱدْعُونِىٓ أَسْتَجِبْ لَكُمْ ۚ إِنَّ ٱلَّذِينَ يَسْتَكْبِرُونَ عَنْ عِبَادَتِى سَيَدْخُلُونَ جَهَنَّمَ دَاخِرِينَ",
+          "ref": "غافر: 60"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اِعْتَرِفُوا بَعْضُكُمْ لِبَعْضٍ بِٱلزَلَّاتِ، وَصَلُّوا بَعْضُكُمْ لِأَجْلِ بَعْضٍ، لِكَيْ تُشْفَوْا. طَلِبَةُ ٱلْبَارِّ تَقْتَدِرُ كَثِيرًا فِي فِعْلِهَا.» (يعقوب 5:16)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَيْسَ كَمَا بِوَاحِدٍ قَدْ أَخْطَأَ هَكَذَا ٱلْعَطِيَّةُ. لِأَنَّ ٱلْحُكْمَ مِنْ وَاحِدٍ لِلدَّيْنُونَةِ، وَأَمَّا ٱلْهِبَةُ فَمِنْ جَرَّى خَطَايَا كَثِيرَةٍ لِلتَّبْرِيرِ.» (رومية 5:16)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الإنجيلي: نحن لا نعبد القديسين بل نطلب دعاءهم فقط؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الدعاء نفسه عبادة في القرآن فمن دعا غير الله فقد عبده وإن سماه طلب دعاء، والله وحده يجيب المضطر ويكشف السوء، والكتاب يقول لا مخلص غير الله، فالتسمية لا تغير حكم الدعاء الموجه لميت."
+        },
+        {
+          "t": "q",
+          "x": "أَلَا لِلَّهِ ٱلدِّينُ ٱلْخَالِصُ ۚ وَٱلَّذِينَ ٱتَّخَذُوا۟ مِن دُونِهِۦٓ أَوْلِيَآءَ مَا نَعْبُدُهُمْ إِلَّا لِيُقَرِّبُونَآ إِلَى ٱللَّهِ زُلْفَىٰٓ إِنَّ ٱللَّهَ يَحْكُمُ بَيْنَهُمْ فِى مَا هُمْ فِيهِ يَخْتَلِفُونَ ۗ إِنَّ ٱللَّهَ لَا يَهْدِى مَنْ هُوَ كَٰذِبٌۭ كَفَّارٌۭ",
+          "ref": "الزمر: 3"
+        },
+        {
+          "t": "q",
+          "x": "وَأَنذِرْهُمْ يَوْمَ ٱلْءَازِفَةِ إِذِ ٱلْقُلُوبُ لَدَى ٱلْحَنَاجِرِ كَٰظِمِينَ ۚ مَا لِلظَّٰلِمِينَ مِنْ حَمِيمٍۢ وَلَا شَفِيعٍۢ يُطَاعُ",
+          "ref": "غافر: 18"
+        },
+        {
+          "t": "q",
+          "x": "أَمَّن يُجِيبُ ٱلْمُضْطَرَّ إِذَا دَعَاهُ وَيَكْشِفُ ٱلسُّوٓءَ وَيَجْعَلُكُمْ خُلَفَآءَ ٱلْأَرْضِ ۗ أَءِلَٰهٌۭ مَّعَ ٱللَّهِ ۚ قَلِيلًۭا مَّا تَذَكَّرُونَ",
+          "ref": "النمل: 62"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا أَنَا ٱلرَّبُّ، وَلَيْسَ غَيْرِي مُخَلِّصٌ.» (إشعياء 43:11)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَالَ لَهُ يَسُوعُ: «أَنَا هُوَ ٱلطَّرِيقُ وَٱلْحَقُّ وَٱلْحَيَاةُ. لَيْسَ أَحَدٌ يَأْتِي إِلَى ٱلْآبِ إِلَّا بِي.» (يوحنا 14:6)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الإنجيلي: المحبة تقتضي طلب دعاء الأصدقاء القديسين؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن محبة الصالحين تكون بالاقتداء بهم والدعاء لهم أحياء لا بدعائهم أمواتًا، والقرآن يأمر بمحبة الصالحين واتباع هديهم، والكتاب يمدح المحبة والاقتداء بالمؤمنين الأحياء، فالمحبة لا تحول الميت إلى سامع."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ إِن كُنتُمْ تُحِبُّونَ ٱللَّهَ فَٱتَّبِعُونِى يُحْبِبْكُمُ ٱللَّهُ وَيَغْفِرْ لَكُمْ ذُنُوبَكُمْ ۗ وَٱللَّهُ غَفُورٌۭ رَّحِيمٌۭ",
+          "ref": "ال عمران: 31"
+        },
+        {
+          "t": "q",
+          "x": "وَٱلْمُؤْمِنُونَ وَٱلْمُؤْمِنَٰتُ بَعْضُهُمْ أَوْلِيَآءُ بَعْضٍۢ ۚ يَأْمُرُونَ بِٱلْمَعْرُوفِ وَيَنْهَوْنَ عَنِ ٱلْمُنكَرِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤْتُونَ ٱلزَّكَوٰةَ وَيُطِيعُونَ ٱللَّهَ وَرَسُولَهُۥٓ ۚ أُو۟لَٰٓئِكَ سَيَرْحَمُهُمُ ٱللَّهُ ۗ إِنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌۭ",
+          "ref": "التوبة: 71"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَادِّينَ بَعْضُكُمْ بَعْضًا بِٱلْمَحَبَّةِ ٱلْأَخَوِيَّةِ، مُقَدِّمِينَ بَعْضُكُمْ بَعْضًا فِي ٱلْكَرَامَةِ.» (رومية 12:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «اُذْكُرُوا مُرْشِدِيكُمُ ٱلَّذِينَ كَلَّمُوكُمْ بِكَلِمَةِ ٱللهِ. ٱنْظُرُوا إِلَى نِهَايَةِ سِيرَتِهِمْ فَتَمَثَّلُوا بِإِيمَانِهِمْ.» (عبرانيين 13:7)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الإنجيلي: إذا لم ندع القديسين فقد أضعنا صداقتهم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن صداقة الصالحين في القرآن بالاقتداء بهم في الدنيا والترحم عليهم بعد موتهم لا بدعائهم، والشفاعة كلها لله بإذنه، والكتاب يقول إن الله وحده المخلص، فالصداقة الحقيقية اتباع لا دعاء أموات."
+        },
+        {
+          "t": "q",
+          "x": "أَلَآ إِنَّ أَوْلِيَآءَ ٱللَّهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+          "ref": "يونس: 62"
+        },
+        {
+          "t": "q",
+          "x": "قُل لِّلَّهِ ٱلشَّفَٰعَةُ جَمِيعًۭا ۖ لَّهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ ثُمَّ إِلَيْهِ تُرْجَعُونَ",
+          "ref": "الزمر: 44"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «أَنَا أَنَا ٱلرَّبُّ، وَلَيْسَ غَيْرِي مُخَلِّصٌ.» (إشعياء 43:11)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَادِّينَ بَعْضُكُمْ بَعْضًا بِٱلْمَحَبَّةِ ٱلْأَخَوِيَّةِ، مُقَدِّمِينَ بَعْضُكُمْ بَعْضًا فِي ٱلْكَرَامَةِ.» (رومية 12:10)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el evangélico: ¿por qué prohibís pedir oración de creyentes si es permitido?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que pedir oración a vivos es lícito y permitido en el Islam, y prohibido invocar a muertos fallecidos, y el Corán afirma que los muertos no oyen, y la Biblia dice que los muertos no saben nada, así que la diferencia entre vivo presente y muerto ausente es sustancial y no formal."
+        },
+        {
+          "t": "q",
+          "x": "como tampoco lo son los vivos y los muertos [de corazón].Ciertamente, [Oh Muhámmad,] Dios puede hacer oír a quien Él quiera, mientras que tú no puedes hacer que oigan quienes están [muertos de corazón como los muertos] en sus tumbas:",
+          "ref": "Corán 35:22"
+        },
+        {
+          "t": "q",
+          "x": "¿Y quién puede estar más extraviado que el que invoca, en lugar de Dios, a lo que no habrá de responderle, ni ahora ni en el Día de la Resurrección, y que ni siquiera es consciente de estar siendo invocado, –",
+          "ref": "Corán 46:5"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque los que viven saben que han de morir: mas los muertos nada saben, ni tienen más paga; porque su memoria es puesta en olvido.» (Eclesiastés 9:5)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No alabarán los muertos á JAH, ni cuantos descienden al silencio;» (Salmos 115:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el evangélico: ¿los santos están vivos ante Dios y oyen nuestra súplica si los invocamos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la vida del barzaj no significa oír la súplica de los vivos según el Corán: Dios dice que tú no oyes a los muertos, e invocar fuera de Dios es vano y no aprovecha; la Biblia dice que los muertos no saben nada, así que no hay oído de muertos para súplica de vivos en ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "como tampoco lo son los vivos y los muertos [de corazón].Ciertamente, [Oh Muhámmad,] Dios puede hacer oír a quien Él quiera, mientras que tú no puedes hacer que oigan quienes están [muertos de corazón como los muertos] en sus tumbas:",
+          "ref": "Corán 35:22"
+        },
+        {
+          "t": "q",
+          "x": "como [no lo harán] quienes adoran, junto con Dios, a objetos y seres que no pueden causarles daño ni beneficiarles, y que dicen [entre ellos]: “¡Estos son nuestros intercesores ante Dios!”Di: ¿Es que [creéis poder] informar a Dios de algo, en los cielos o en la tierra, que Él no conozca? ¡Infinita es Su gloria, y Él está sublimemente exaltado por encima de todo a lo que hacen partícipe en Su divinidad!",
+          "ref": "Corán 10:18"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque los que viven saben que han de morir: mas los muertos nada saben, ni tienen más paga; porque su memoria es puesta en olvido.» (Eclesiastés 9:5)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No alabarán los muertos á JAH, ni cuantos descienden al silencio;» (Salmos 115:17)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el evangélico: ¿la Biblia nos manda pedirnos oración unos por otros?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que pedir súplica a vivos en este mundo es lícito por acuerdo de ambas revelaciones, y la prohibición es invocar a muertos ausentes que no oyen; el Corán afirma que Dios está cerca y responde a quien invoca directamente, y la Biblia dice orad unos por otros vivos y no muertos."
+        },
+        {
+          "t": "q",
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
+        },
+        {
+          "t": "q",
+          "x": "Sin embargo, vuestro Sustentador dice: “¡Invocadme, [y] os responderé! ¡Ciertamente, los que sean demasiado orgullosos como para adorarme entrarán, humillados, en el infierno!”",
+          "ref": "Corán 40:60"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Confesaos vuestras faltas unos á otros, y rogad los unos por los otros, para que seáis sanos; la oración del justo, obrando eficazmente, puede mucho.» (Santiago 5:16)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Ni tampoco de la manera que por un pecado, así también el don: porque el juicio á la verdad vino de un pecado para condenación, mas la gracia vino de muchos delitos para justificación.» (Romanos 5:16)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el evangélico: no adoramos a los santos, ¿solo pedimos su súplica?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la invocación misma es adoración en el Corán: quien invoca a otro que Dios lo ha adorado aunque lo llame pedir súplica; solo Dios responde al necesitado y quita el mal, y la Biblia dice que no hay salvador fuera de Dios, así que el nombre no cambia la sentencia de la invocación dirigida a un muerto."
+        },
+        {
+          "t": "q",
+          "x": "¿No es a Dios, solo, a quien es debida la fe sincera?Y, no obstante, quienes toman a otros por protectores en vez de a Dios [suelen decir]: “No los adoramos sino para que nos acerquen a Dios.”Ciertamente, Dios juzgará entre ellos [el Día de la Resurrección] sobre todo aquello en lo que discrepan [de la verdad]: ¡pues, realmente, Dios no guía a quien se empeña en mentir[-se a sí mismo ] y es tercamente ingrato!",
+          "ref": "Corán 39:3"
+        },
+        {
+          "t": "q",
+          "x": "Así pues, adviérteles de ese Día que se aproxima, cuando, angustiados, los corazones subirán hasta las gargantas: no tendrán los malhechores amigo leal, ni intercesor que sea aceptado:",
+          "ref": "Corán 40:18"
+        },
+        {
+          "t": "q",
+          "x": "¿O quién, si no, es el que responde al afligido cuando Le invoca, y elimina el mal [que causó la aflicción], y os ha hecho heredar la tierra?¿Podría existir un poder divino además de Dios? ¡Qué poco recapacitáis!",
+          "ref": "Corán 27:62"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Yo, yo Jehová; y fuera de mí no hay quien salve.» (Isaías 43:11)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Jesús le dice: Yo soy el camino, y la verdad, y la vida: nadie viene al Padre, sino por mí.» (Juan 14:6)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el evangélico: ¿el amor exige pedir súplica de amigos santos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que amar a los virtuosos es seguir su ejemplo y orar por ellos en vida, no invocarlos muertos, y el Corán manda amar a los virtuosos y seguir su guía, y la Biblia alaba amor y seguir a creyentes vivos, así que el amor no convierte al muerto en oyente."
+        },
+        {
+          "t": "q",
+          "x": "Di [Oh Profeta]: \"Si amáis a Dios, seguidme, [y] Dios os amará y perdonará vuestras ofensas; pues Dios es indulgente, dispensador de gracia.",
+          "ref": "Corán 3:31"
+        },
+        {
+          "t": "q",
+          "x": "Y LOS creyentes y las creyentes están próximos unos de otros: [todos] ellos ordenan la conducta recta y prohiben la conducta inmoral, son constantes en la oración, pagan el impuesto de purificación y obedecen a Dios y a Su Enviado. Sobre esos derramará Dios Su misericordia: en verdad, Dios es todopoderoso, sabio.",
+          "ref": "Corán 9:71"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Amándoos los unos á los otros con caridad fraternal; previniéndoos con honra los unos á los otros;» (Romanos 12:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Acordaos de vuestros pastores, que os hablaron la palabra de Dios; la fe de los cuales imitad, considerando cuál haya sido el éxito de su conducta.» (Hebreos 13:7)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el evangélico: ¿si no invocamos a los santos, perdemos su amistad?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que la amistad de los virtuosos en el Corán es seguirlos en este mundo y apiadarse de ellos tras su muerte, no invocarlos, y toda intercesión es de Dios con su permiso; la Biblia dice que solo Dios es el Salvador, así que la amistad verdadera es seguir y no invocar muertos."
+        },
+        {
+          "t": "q",
+          "x": "¡Oh, en verdad, quienes están próximos a Dios --nada tienen que temer y no se lamentarán:",
+          "ref": "Corán 10:62"
+        },
+        {
+          "t": "q",
+          "x": "Di: “La [potestad de dar permiso de] intercesión pertenece por entero a Dios: Suyo [exclusivamente] es el dominio sobre los cielos y la tierra; y, al final, a Él seréis todos devueltos.”",
+          "ref": "Corán 39:44"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Yo, yo Jehová; y fuera de mí no hay quien salve.» (Isaías 43:11)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Amándoos los unos á los otros con caridad fraternal; previniéndoos con honra los unos á los otros;» (Romanos 12:10)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن طلب الدعاء من الأحياء جائز ودعاء الأموات باطل لا يسمعون، وأن الدعاء عبادة لله وحده مهما سمي، وأن محبة الصالحين بالاقتداء لا بالدعاء، وأن الصداقة اتباع لا توسل بأموات."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que pedir súplica a vivos es lícito e invocar a muertos es vano porque no oyen, que la invocación es adoración solo para Dios llámese como se llame, que amar a virtuosos es seguir su ejemplo y no invocarlos, y que amistad es seguir y no interceder por muertos."
+        }
+      ]
+    }
+  }
+}

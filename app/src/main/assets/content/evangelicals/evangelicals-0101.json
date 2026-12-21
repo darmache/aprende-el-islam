@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "evangelicals-0101",
+  "windowId": "evangelicals",
+  "number": 101,
+  "status": "published",
+  "titles": {
+    "ar": "الانشقاق العظيم بين الكنيستين",
+    "es": "El Gran Cisma entre las iglesias"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "هنا نواجه الانشقاق العظيم عند الإنجيلي: أن الشرق والغرب افترقا لأسباب سياسية لا عقدية، وأن الوحدة ممكنة بلا تصحيح، ونرد بأن الانشقاق فرق في سلطان البابا وروح القدس والعشاء والصور، والقرآن يقرر أن الفرقة في الدين مذمومة إلا بالعودة للتوحيد."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Aquí enfrentamos el Gran Cisma evangélico: que Oriente y Occidente se separaron por motivos políticos no doctrinales y que unión es posible sin corrección, y respondemos que cisma separó en autoridad papal, Espíritu Santo, cena e imágenes, y el Corán afirma que división en religión censurada salvo volviendo al monoteísmo."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الإنجيلي: الانشقاق 1054 سياسي لا عقدي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الانشقاق شمل إعلان البابا الحرم على بطريرك القسطنطينية، واختلاف إضافة فيليوكوي من الروح، وسيادة البابا، والقرآن نهى أهل الكتاب عن التفرق في الدين، والكتاب يأمر بالوحدة في الإيمان الواحد، فالباعث السياسي ركب خلافات عقدية حقيقية."
+        },
+        {
+          "t": "q",
+          "x": "وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًۭا وَلَا تَفَرَّقُوا۟ ۚ وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءًۭ فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِۦٓ إِخْوَٰنًۭا وَكُنتُمْ عَلَىٰ شَفَا حُفْرَةٍۢ مِّنَ ٱلنَّارِ فَأَنقَذَكُم مِّنْهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَهْتَدُونَ",
+          "ref": "ال عمران: 103"
+        },
+        {
+          "t": "q",
+          "x": "وَلَا تَكُونُوا۟ كَٱلَّذِينَ تَفَرَّقُوا۟ وَٱخْتَلَفُوا۟ مِنۢ بَعْدِ مَا جَآءَهُمُ ٱلْبَيِّنَٰتُ ۚ وَأُو۟لَٰٓئِكَ لَهُمْ عَذَابٌ عَظِيمٌۭ",
+          "ref": "ال عمران: 105"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِيَكُونَ ٱلْجَمِيعُ وَاحِدًا، كَمَا أَنَّكَ أَنْتَ أَيُّهَا ٱلْآبُ فِيَّ وَأَنَا فِيكَ، لِيَكُونُوا هُمْ أَيْضًا وَاحِدًا فِينَا، لِيُؤْمِنَ ٱلْعَالَمُ أَنَّكَ أَرْسَلْتَنِي.» (يوحنا 17:21)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «رَبٌّ وَاحِدٌ، إِيمَانٌ وَاحِدٌ، مَعْمُودِيَّةٌ وَاحِدَةٌ،» (أفسس 4:5)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الإنجيلي: إضافة فيليوكوي من الروح لا تمس التوحيد؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الخلاف في انبثاق الروح من الآب وحده أو من الآب والابن يمس طبيعة الأقانيم المدعاة، والقرآن ذكر الروح وحيًا من الله لا ثالث ثلاثة، والكتاب لم يذكر فيليوكوي في النصوص الأصلية للعقيدة، فالإضافة الغربية تغيير عقدي لا لفظي مجرد."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+          "ref": "النحل: 102"
+        },
+        {
+          "t": "q",
+          "x": "تَنَزَّلُ ٱلْمَلَٰٓئِكَةُ وَٱلرُّوحُ فِيهَا بِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍۢ",
+          "ref": "القدر: 4"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا ٱلْمُعَزِّي، ٱلرُّوحُ ٱلْقُدُسُ، ٱلَّذِي سَيُرْسِلُهُ ٱلْآبُ بِٱسْمِي، فَهُوَ يُعَلِّمُكُمْ كُلَّ شَيْءٍ، وَيُذَكِّرُكُمْ بِكُلِّ مَا قُلْتُهُ لَكُمْ.» (يوحنا 14:26)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَٱذْهَبُوا وَتَلْمِذُوا جَمِيعَ ٱلْأُمَمِ وَعَمِّدُوهُمْ بِٱسْمِ ٱلْآبِ وَٱلِٱبْنِ وَٱلرُّوحِ ٱلْقُدُسِ.» (متى 28:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الإنجيلي: سلطة البابا لا تمس جوهر المسيحية؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن نهى عن اتخاذ الأحبار والرهبان أربابًا بتحليل الحرام وتحريم الحلال، ودعوى البابا الحل والربط في المغفرة سلطة تشريعية كهنوتية، والكتاب ينهى عن تقديم تقاليد الناس على وصية الله، فالسلطة البابوية مخالفة أصلية للتوحيد."
+        },
+        {
+          "t": "q",
+          "x": "ٱتَّخَذُوٓا۟ أَحْبَارَهُمْ وَرُهْبَٰنَهُمْ أَرْبَابًۭا مِّن دُونِ ٱللَّهِ وَٱلْمَسِيحَ ٱبْنَ مَرْيَمَ وَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوٓا۟ إِلَٰهًۭا وَٰحِدًۭا ۖ لَّآ إِلَٰهَ إِلَّا هُوَ ۚ سُبْحَٰنَهُۥ عَمَّا يُشْرِكُونَ",
+          "ref": "التوبة: 31"
+        },
+        {
+          "t": "q",
+          "x": "أَمْ لَهُمْ شُرَكَٰٓؤُا۟ شَرَعُوا۟ لَهُم مِّنَ ٱلدِّينِ مَا لَمْ يَأْذَنۢ بِهِ ٱللَّهُ ۚ وَلَوْلَا كَلِمَةُ ٱلْفَصْلِ لَقُضِىَ بَيْنَهُمْ ۗ وَإِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌۭ",
+          "ref": "الشورى: 21"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّكُمْ تَرَكْتُمْ وَصِيَّةَ ٱللهِ وَتَتَمَسَّكُونَ بِتَقْلِيدِ ٱلنَّاسِ: غَسْلَ ٱلْأَبَارِيقِ وَٱلْكُؤُوسِ، وَأُمُورًا أُخَرَ كَثِيرَةً مِثْلَ هَذِهِ تَفْعَلُونَ».» (مرقس 7:8)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «فَأَجَابَ بُطْرُسُ وَٱلرُّسُلُ وَقَالُوا: «يَنْبَغِي أَنْ يُطَاعَ ٱللهُ أَكْثَرَ مِنَ ٱلنَّاسِ.» (أعمال الرسل 5:29)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الإنجيلي: الخلاف في العشاء والصور ثانوي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الخلاف في تحول الخبز جسدًا وفي السجود للصور مساس بالعبادة والتوحيد لا بتفصيل ثانوي، والقرآن حرم السجود لغير الله وجعل الدعاء عبادة، والكتاب نهى عن تمثال منحوت والسجود له، فالخلاف العبادي جوهري في الوحيين."
+        },
+        {
+          "t": "q",
+          "x": "وَأَنَّ ٱلْمَسَٰجِدَ لِلَّهِ فَلَا تَدْعُوا۟ مَعَ ٱللَّهِ أَحَدًۭا",
+          "ref": "الجن: 18"
+        },
+        {
+          "t": "q",
+          "x": "أَلَمْ تَرَ أَنَّ ٱللَّهَ يَسْجُدُ لَهُۥ مَن فِى ٱلسَّمَٰوَٰتِ وَمَن فِى ٱلْأَرْضِ وَٱلشَّمْسُ وَٱلْقَمَرُ وَٱلنُّجُومُ وَٱلْجِبَالُ وَٱلشَّجَرُ وَٱلدَّوَآبُّ وَكَثِيرٌۭ مِّنَ ٱلنَّاسِ ۖ وَكَثِيرٌ حَقَّ عَلَيْهِ ٱلْعَذَابُ ۗ وَمَن يُهِنِ ٱللَّهُ فَمَا لَهُۥ مِن مُّكْرِمٍ ۚ إِنَّ ٱللَّهَ يَفْعَلُ مَا يَشَآءُ ۩",
+          "ref": "الحج: 18"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَا تَسْجُدْ لَهُنَّ وَلَا تَعْبُدْهُنَّ، لِأَنِّي أَنَا ٱلرَّبَّ إِلَهَكَ إِلَهٌ غَيُورٌ، أَفْتَقِدُ ذُنُوبَ ٱلْآبَاءِ فِي ٱلْأَبْنَاءِ فِي ٱلْجِيلِ ٱلثَّالِثِ وَٱلرَّابِعِ مِنْ مُبْغِضِيَّ،» (خروج 20:5)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «حِينَئِذٍ قَالَ لَهُ يَسُوعُ: «ٱذْهَبْ ياشَيْطَانُ! لِأَنَّهُ مَكْتُوبٌ: لِلرَّبِّ إِلَهِكَ تَسْجُدُ وَإِيَّاهُ وَحْدَهُ تَعْبُدُ».» (متى 4:10)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الإنجيلي: وحدة الكنيستين ممكنة بلا تصحيح عقدي؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الوحدة الحقيقية في القرآن بالرجوع إلى كلمة سواء هي توحيد الله وحده، لا بمساومة بين ثالوث شرقي وغربي وبابوية لاتينية، والكتاب يدعو إلى وحدة الإيمان في الرب الواحد، فالاتحاد بلا تصحيح أصول تجميع سياسي لا وحدة وحي."
+        },
+        {
+          "t": "q",
+          "x": "قُلْ يَٰٓأَهْلَ ٱلْكِتَٰبِ تَعَالَوْا۟ إِلَىٰ كَلِمَةٍۢ سَوَآءٍۭ بَيْنَنَا وَبَيْنَكُمْ أَلَّا نَعْبُدَ إِلَّا ٱللَّهَ وَلَا نُشْرِكَ بِهِۦ شَيْـًۭٔا وَلَا يَتَّخِذَ بَعْضُنَا بَعْضًا أَرْبَابًۭا مِّن دُونِ ٱللَّهِ ۚ فَإِن تَوَلَّوْا۟ فَقُولُوا۟ ٱشْهَدُوا۟ بِأَنَّا مُسْلِمُونَ",
+          "ref": "ال عمران: 64"
+        },
+        {
+          "t": "q",
+          "x": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "ref": "الإخلاص: 1"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «رَبٌّ وَاحِدٌ، إِيمَانٌ وَاحِدٌ، مَعْمُودِيَّةٌ وَاحِدَةٌ،» (أفسس 4:5)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِيَكُونَ ٱلْجَمِيعُ وَاحِدًا، كَمَا أَنَّكَ أَنْتَ أَيُّهَا ٱلْآبُ فِيَّ وَأَنَا فِيكَ، لِيَكُونُوا هُمْ أَيْضًا وَاحِدًا فِينَا، لِيُؤْمِنَ ٱلْعَالَمُ أَنَّكَ أَرْسَلْتَنِي.» (يوحنا 17:21)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الإنجيلي: لماذا تذكرون انشقاقًا لا يعنينا اليوم؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الانشقاق يكشف أن عقائد مثل الثالوث والبابوية قرارات تاريخية متنازع عليها لا وحي ثابت، والقرآن يقرر أن أهل الكتاب تفرقوا بعد العلم بغيًا، والكتاب ينهى عن الخصومات المثيرة للجدل، فالتاريخ حجة على بشرية التطور العقائدي."
+        },
+        {
+          "t": "q",
+          "x": "إِنَّ ٱلدِّينَ عِندَ ٱللَّهِ ٱلْإِسْلَٰمُ ۗ وَمَا ٱخْتَلَفَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ إِلَّا مِنۢ بَعْدِ مَا جَآءَهُمُ ٱلْعِلْمُ بَغْيًۢا بَيْنَهُمْ ۗ وَمَن يَكْفُرْ بِـَٔايَٰتِ ٱللَّهِ فَإِنَّ ٱللَّهَ سَرِيعُ ٱلْحِسَابِ",
+          "ref": "ال عمران: 19"
+        },
+        {
+          "t": "q",
+          "x": "وَمَا تَفَرَّقُوٓا۟ إِلَّا مِنۢ بَعْدِ مَا جَآءَهُمُ ٱلْعِلْمُ بَغْيًۢا بَيْنَهُمْ ۚ وَلَوْلَا كَلِمَةٌۭ سَبَقَتْ مِن رَّبِّكَ إِلَىٰٓ أَجَلٍۢ مُّسَمًّۭى لَّقُضِىَ بَيْنَهُمْ ۚ وَإِنَّ ٱلَّذِينَ أُورِثُوا۟ ٱلْكِتَٰبَ مِنۢ بَعْدِهِمْ لَفِى شَكٍّۢ مِّنْهُ مُرِيبٍۢ",
+          "ref": "الشورى: 14"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَلَهُمْ سِرُّ ٱلْإِيمَانِ بِضَمِيرٍ طَاهِرٍ.» (1 تيموثاوس 3:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِأَنَّ ٱللهَ لَيْسَ إِلَهَ تَشْوِيشٍ بَلْ إِلَهُ سَلَامٍ. كَمَا فِي جَمِيعِ كَنَائِسِ ٱلْقِدِّيسِينَ،» (1 كورنثوس 14:33)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el evangélico: ¿cisma 1054 político y no doctrinal?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que cisma incluyó excomunión papa contra patriarca Constantinopla, diferencia añadidura filioque del Espíritu, soberanía papal, y el Corán prohibió a gente del Libro dividirse en religión; la Biblia manda unidad en una fe, así motivo político montó sobre diferencias doctrinales reales."
+        },
+        {
+          "t": "q",
+          "x": "Y aferráos, todos juntos, al pacto con Dios y no os separéis. Y recordad las bendiciones que Dios os ha concedido: y cómo, cuando erais enemigos, unió vuestros corazones, de forma que por Su bendición habéis llegado a ser hermanos; y [cómo, cuando] estabais al borde de un abismo de fuego, os libró de él.Así os explica Dios Sus mensajes, para que podáis hallar la guía,",
+          "ref": "Corán 3:103"
+        },
+        {
+          "t": "q",
+          "x": "Y no seáis como aquellos que se dividieron y discreparon entre sí, después de haberles llegado todas las pruebas de la verdad: a esos les aguarda un terrible castigo",
+          "ref": "Corán 3:105"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Para que todos sean una cosa; como tú, oh Padre, en mí, y yo en ti, que también ellos sean en nosotros una cosa: para que el mundo crea que tú me enviaste.» (Juan 17:21)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Un Señor, una fe, un bautismo,» (Efesios 4:5)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el evangélico: ¿añadidura filioque del Espíritu no toca monoteísmo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que diferencia sobre procesión Espíritu solo del Padre o del Padre y Hijo toca naturaleza de hipóstasis pretendidas, y el Corán mencionó Espíritu revelación de Dios y no tercero de tres; la Biblia no mencionó filioque en textos originales doctrina, así añadidura occidental es cambio doctrinal y no mera palabra."
+        },
+        {
+          "t": "q",
+          "x": "Di: “La sagrada inspiración lo ha hecho descender gradualmente, como exposición de la verdad, para que dé firmeza a los que han llegado a creer, y para que sirva de guía y buena nueva a todos los que se han sometido a Dios.”",
+          "ref": "Corán 16:102"
+        },
+        {
+          "t": "q",
+          "x": "los ángeles descienden en ella en huestes, portando la inspiración divina con la venia de su Sustentador; contra todo lo [malo] que pueda ocurrir",
+          "ref": "Corán 97:4"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas el Consolador, el Espíritu Santo, al cual el Padre enviará en mi nombre, él os enseñará todas las cosas, y os recordará todas las cosas que os he dicho.» (Juan 14:26)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:» (Mateo 28:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el evangélico: ¿autoridad del papa no toca fondo cristianismo?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán prohibió tomar rabinos y monjes por señores declarando lícito ilícito y prohibiendo lícito, y pretensión papal atar y desatar en perdón es autoridad legislativa sacerdotal, y la Biblia prohíbe anteponer tradiciones humanas mandato Dios, así autoridad papal es contraria originaria al monoteísmo."
+        },
+        {
+          "t": "q",
+          "x": "Han tomado a sus rabinos y a sus monjes --y también al Ungido, hijo de María-- por señores suyos junto con Dios,cuando se les ordenó que no adorasen sino al Dios Único --no hay deidad sino Él: ¡absolutamente distante está Él, en Su infinita gloria, de todo a lo que hacen partícipe en Su divinidad!",
+          "ref": "Corán 9:31"
+        },
+        {
+          "t": "q",
+          "x": "¿Es que [esos que desean sólo esta vida] creen en fuerzas que supuestamente tienen parte en la divinidad de Dios, las cuales les imponen como ley moral algo que Dios no ha sancionado?Pero de no ser por el decreto [divino] del juicio final, todo habría sido en verdad decidido entre ellos [en esta vida]: realmente, un castigo doloroso aguarda a los malhechores [en la Otra Vida].",
+          "ref": "Corán 42:21"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque dejando el mandamiento de Dios, tenéis la tradición de los hombres; las lavaduras de los jarros y de los vasos de beber: y hacéis otras muchas cosas semejantes.» (Marcos 7:8)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y respondiendo Pedro y los apóstoles, dijeron: Es menester obedecer á Dios antes que á los hombres.» (Hechos 5:29)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el evangélico: ¿diferencia en cena e imágenes es secundaria?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que diferencia sobre transformación pan en cuerpo y postrarse ante imágenes toca adoración y monoteísmo y no detalle secundario, y el Corán prohibió postrarse ante otro que Dios e hizo invocación adoración, y la Biblia prohibió estatua tallada y postrarse ante ella, así diferencia adoración sustancial ambas revelaciones."
+        },
+        {
+          "t": "q",
+          "x": "Y [sabed] que toda adoración es debida [sólo] a Dios: ¡no invoquéis, pues, a nadie junto con Dios!",
+          "ref": "Corán 72:18"
+        },
+        {
+          "t": "q",
+          "x": "¿NO VES que ante Dios se postran cuantos [seres y cosas] hay en los cielos y cuantos hay en la tierra --el sol, la luna, las estrellas, las montañas, los árboles y los animales?Y muchos seres humanos [se someten a Dios conscientemente], mientras que muchos [otros, que Le desobedecen,] habrán de sufrir inevitablemente [en la Otra Vida]; y aquel a quien Dios desdeñe [en el Día de la Resurrección] no hallará quien le conceda honor: pues, en verdad, Dios hace lo que quiere.",
+          "ref": "Corán 22:18"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «No te inclinarás á ellas, ni las honrarás; porque yo soy Jehová tu Dios, fuerte, celoso, que visito la maldad de los padres sobre los hijos, sobre los terceros y sobre los cuartos, á los que me aborrecen,» (Éxodo 20:5)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vete, Satanás, que escrito está: Al Señor tu Dios adorarás y á él solo servirás.» (Mateo 4:10)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el evangélico: ¿unidad dos Iglesias es posible sin corrección doctrinal?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que unidad verdadera en el Corán es volviendo a palabra común: unificar solo a Dios, no transigiendo entre Trinidad oriental y occidental y papado latino, y la Biblia llama unidad fe en Señor uno, así unión sin corregir fundamentos es agrupación política y no unidad revelación."
+        },
+        {
+          "t": "q",
+          "x": "Di: \"¡Oh seguidores de una revelación anterior! Convenid con nosotros un principio aceptable a ambas partes: que no adoraremos sino a Dios y no atribuiremos divinidad a nada junto con Dios y no tomaremos por señores a seres humanos en vez de Dios.\"Y si se apartan, entonces decid: \"Sed testigos de que, ciertamente, nosotros nos sometemos a Él.\"",
+          "ref": "Corán 3:64"
+        },
+        {
+          "t": "q",
+          "x": "DI: “Él es el Único Dios:",
+          "ref": "Corán 112:1"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Un Señor, una fe, un bautismo,» (Efesios 4:5)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Para que todos sean una cosa; como tú, oh Padre, en mí, y yo en ti, que también ellos sean en nosotros una cosa: para que el mundo crea que tú me enviaste.» (Juan 17:21)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el evangélico: ¿por qué recordáis cisma que no nos concierne hoy?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que cisma revela que creencias como Trinidad y papado son decisiones históricas disputadas y no revelación fija, y el Corán afirma que gente del Libro se dividió tras conocimiento por envidia, y la Biblia prohíbe contiendas que provocan disputa, así historia es prueba de evolución doctrinal humana."
+        },
+        {
+          "t": "q",
+          "x": "Ciertamente, la única religión [verdadera] ante Dios es la autosumisión [del hombre] a Él; y aquellos a quienes fue dada la revelación con anterioridad sólo discreparon [sobre este punto], después de haberles llegado el conocimiento [acerca de ello], por envidias mutuas. En cuanto a aquel que niega la verdad de los mensajes divinos --¡ciertamente, Dios es rápido en ajustar cuentas!",
+          "ref": "Corán 3:19"
+        },
+        {
+          "t": "q",
+          "x": "Y [los seguidores de revelaciones anteriores] sólo rompieron su unidad después de haber llegado a conocer [la verdad], por envidias entre ellos. Y de no haber sido por un decreto previo de tu Sustentador, [que posponía toda decisión] hasta un plazo fijado [por Él], en verdad habría sido decidido todo entre ellos [desde un principio]. Pues [ahora], ciertamente los que han heredado su escritura divina de los que les precedieron tienen serias dudas, y aun sospechas, acerca de lo que presagia.",
+          "ref": "Corán 42:14"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Que tengan el misterio de la fe con limpia conciencia.» (1 Timoteo 3:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Porque Dios no es Dios de disensión, sino de paz; como en todas las iglesias de los santos.» (1 Corintios 14:33)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن الانشقاق العظيم خلاف عقدي وعبادي وسلطاني لا سياسي فقط، وأن إضافة فيليوكوي وسيادة البابا والصور مسائل تمس التوحيد، وأن الوحدة الحقيقية بالعودة للتوحيد لا بتجميع سياسي، وأن التفرق بعد العلم مذموم في الوحيين."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que el Gran Cisma es diferencia doctrinal, adoración y autoridad y no solo política, que añadidura filioque, soberanía papal e imágenes tocan monoteísmo, que unidad verdadera es volviendo al monoteísmo y no agrupación política, y división tras conocimiento censurada en ambas revelaciones."
+        }
+      ]
+    }
+  }
+}

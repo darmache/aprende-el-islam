@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "evangelicals-0026",
+  "windowId": "evangelicals",
+  "number": 26,
+  "status": "published",
+  "titles": {
+    "ar": "الحج إلى الأماكن المقدسة",
+    "es": "La peregrinación a los lugares santos"
+  },
+  "parts": {
+    "lesson": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "في هذه المناظرة يقول الإنجيلي إن الحج إلى أورشليم والأماكن المقدسة يمنح غفرانًا وبركة، وإن زيارة الكنائس جزء من الخلاص، ونرد بأن الحج الشرعي إلى بيت الله الحرام بشروطه، وأن المغفرة بالتوبة للإله وحده لا بسفر إلى مكان."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "En este debate el evangélico dice que peregrinar a Jerusalén y lugares santos concede perdón y bendición y que visitar iglesias es parte de la salvación, y respondemos que la peregrinación legal es a la Casa sagrada de Dios con sus condiciones, y que el perdón es por arrepentimiento solo para Él y no por viajar a un lugar."
+        }
+      ]
+    },
+    "explanation": {
+      "ar": [
+        {
+          "t": "h2",
+          "x": "س 1: يقول الإنجيلي: الحج إلى أورشليم يغفر الذنوب ويمنح البركة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يجعل الحج إلى البيت الحرام فريضة لمن استطاع إليه سبيلًا، ولا حج إلى أورشليم بشرية ولا غفران بسفر، والكتاب يقول إن الله غفور رحيم يقبل التائب حيثما كان، فالمغفرة بالتوبة لله وحده لا بالحج الكنسي إلى مدينة بشرية."
+        },
+        {
+          "t": "q",
+          "x": "فِيهِ ءَايَٰتٌۢ بَيِّنَٰتٌۭ مَّقَامُ إِبْرَٰهِيمَ ۖ وَمَن دَخَلَهُۥ كَانَ ءَامِنًۭا ۗ وَلِلَّهِ عَلَى ٱلنَّاسِ حِجُّ ٱلْبَيْتِ مَنِ ٱسْتَطَاعَ إِلَيْهِ سَبِيلًۭا ۚ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ عَنِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 97"
+        },
+        {
+          "t": "q",
+          "x": "لِّيَشْهَدُوا۟ مَنَٰفِعَ لَهُمْ وَيَذْكُرُوا۟ ٱسْمَ ٱللَّهِ فِىٓ أَيَّامٍۢ مَّعْلُومَٰتٍ عَلَىٰ مَا رَزَقَهُم مِّنۢ بَهِيمَةِ ٱلْأَنْعَٰمِ ۖ فَكُلُوا۟ مِنْهَا وَأَطْعِمُوا۟ ٱلْبَآئِسَ ٱلْفَقِيرَ",
+          "ref": "الحج: 28"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «إِنِ ٱعْتَرَفْنَا بِخَطَايَانَا فَهُوَ أَمِينٌ وَعَادِلٌ، حَتَّى يَغْفِرَ لَنَا خَطَايَانَا وَيُطَهِّرَنَا مِنْ كُلِّ إِثْمٍ.» (1 يوحنا 1:9)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لِيَتْرُكِ ٱلشِّرِّيرُ طَرِيقَهُ، وَرَجُلُ ٱلْإِثْمِ أَفْكَارَهُ، وَلْيَتُبْ إِلَى ٱلرَّبِّ فَيَرْحَمَهُ، وَإِلَى إِلَهِنَا لِأَنَّهُ يُكْثِرُ ٱلْغُفْرَانَ.» (إشعياء 55:7)."
+        },
+        {
+          "t": "h2",
+          "x": "س 2: يقول الإنجيلي: زيارة القبر المقدس تمنح الخلاص؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن القرآن يقدس المسجد الأقصى ويشهد ببركته، لكن الخلاص بالتوبة والإيمان لا بلمس حجر أو زيارة قبر، والكتاب يقول إن الله لا يسكن في هياكل مصنوعة بالأيدي، فالمكان المقدس للعبادة لا لشراء الخلاص."
+        },
+        {
+          "t": "q",
+          "x": "سُبْحَٰنَ ٱلَّذِىٓ أَسْرَىٰ بِعَبْدِهِۦ لَيْلًۭا مِّنَ ٱلْمَسْجِدِ ٱلْحَرَامِ إِلَى ٱلْمَسْجِدِ ٱلْأَقْصَا ٱلَّذِى بَٰرَكْنَا حَوْلَهُۥ لِنُرِيَهُۥ مِنْ ءَايَٰتِنَآ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ",
+          "ref": "الإسراء: 1"
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ أُخْرِجُوا۟ مِن دِيَٰرِهِم بِغَيْرِ حَقٍّ إِلَّآ أَن يَقُولُوا۟ رَبُّنَا ٱللَّهُ ۗ وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍۢ لَّهُدِّمَتْ صَوَٰمِعُ وَبِيَعٌۭ وَصَلَوَٰتٌۭ وَمَسَٰجِدُ يُذْكَرُ فِيهَا ٱسْمُ ٱللَّهِ كَثِيرًۭا ۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓ ۗ إِنَّ ٱللَّهَ لَقَوِىٌّ عَزِيزٌ",
+          "ref": "الحج: 40"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «لَكِنَّ ٱلْعَلِيَّ لَا يَسْكُنُ فِي هَيَاكِلَ مَصْنُوعَاتِ ٱلْأَيَادِي، كَمَا يَقُولُ ٱلنَّبِيُّ:» (أعمال الرسل 7:48)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «حِينَئِذٍ قَالَ لَهُ يَسُوعُ: «ٱذْهَبْ ياشَيْطَانُ! لِأَنَّهُ مَكْتُوبٌ: لِلرَّبِّ إِلَهِكَ تَسْجُدُ وَإِيَّاهُ وَحْدَهُ تَعْبُدُ».» (متى 4:10)."
+        },
+        {
+          "t": "h2",
+          "x": "س 3: يقول الإنجيلي: الحج عندنا سنة للمسيح واتباع لتلاميذه؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن المسيح لم يحج إلى قبره ولا أمر بالحج إليه، والقرآن يبين أن الحج إلى الكعبة بيت إبراهيم بشعائر معلومة، والكتاب يقول إن أعياد اليهود كانت حجاجًا إلى أورشليم لا إلى قبور بشرية، فالحج الكنسي لا أصل له في سنة المسيح."
+        },
+        {
+          "t": "q",
+          "x": "وَأَذِّن فِى ٱلنَّاسِ بِٱلْحَجِّ يَأْتُوكَ رِجَالًۭا وَعَلَىٰ كُلِّ ضَامِرٍۢ يَأْتِينَ مِن كُلِّ فَجٍّ عَمِيقٍۢ",
+          "ref": "الحج: 27"
+        },
+        {
+          "t": "q",
+          "x": "فِيهِ ءَايَٰتٌۢ بَيِّنَٰتٌۭ مَّقَامُ إِبْرَٰهِيمَ ۖ وَمَن دَخَلَهُۥ كَانَ ءَامِنًۭا ۗ وَلِلَّهِ عَلَى ٱلنَّاسِ حِجُّ ٱلْبَيْتِ مَنِ ٱسْتَطَاعَ إِلَيْهِ سَبِيلًۭا ۚ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ عَنِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 97"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««ثَلَاثَ مَرَّاتٍ فِي ٱلسَّنَةِ يَحْضُرُ جَمِيعُ ذُكُورِكَ أَمَامَ ٱلرَّبِّ إِلَهِكَ فِي ٱلْمَكَانِ ٱلَّذِي يَخْتَارُهُ، فِي عِيدِ ٱلْفَطِيرِ وَعِيدِ ٱلْأَسَابِيعِ وَعِيدِ ٱلْمَظَالِّ. وَلَا يَحْضُرُوا أَمَامَ ٱلرَّبِّ فَارِغِينَ.» (تثنية 16:16)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَكَانَ فِصْحُ ٱلْيَهُودِ قَرِيبًا، فَصَعِدَ يَسُوعُ إِلَى أُورُشَلِيمَ،» (يوحنا 2:13)."
+        },
+        {
+          "t": "h2",
+          "x": "س 4: يقول الإنجيلي: سنة اليوبيل تمنح غفرانًا كاملًا لزوار الأماكن المقدسة؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن يوبيل اللاويين كان تحريرًا للعبيد وعودة الأرض في أرض إسرائيل لا صك غفران لزوار مدينة، والقرآن يقرر أن الله يغفر لمن تاب بلا سفر، والكتاب يقول إن سنة الرب المقبولة عتق لا بيع غفران، فاليوبيل الكنسي تحويل بشري للنص."
+        },
+        {
+          "t": "q",
+          "x": "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "ref": "الزمر: 53"
+        },
+        {
+          "t": "q",
+          "x": "۞ وَٱكْتُبْ لَنَا فِى هَٰذِهِ ٱلدُّنْيَا حَسَنَةًۭ وَفِى ٱلْءَاخِرَةِ إِنَّا هُدْنَآ إِلَيْكَ ۚ قَالَ عَذَابِىٓ أُصِيبُ بِهِۦ مَنْ أَشَآءُ ۖ وَرَحْمَتِى وَسِعَتْ كُلَّ شَىْءٍۢ ۚ فَسَأَكْتُبُهَا لِلَّذِينَ يَتَّقُونَ وَيُؤْتُونَ ٱلزَّكَوٰةَ وَٱلَّذِينَ هُم بِـَٔايَٰتِنَا يُؤْمِنُونَ",
+          "ref": "الأعراف: 156"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَتُقَدِّسُونَ ٱلسَّنَةَ ٱلْخَمْسِينَ، وَتُنَادُونَ بِٱلْعِتْقِ فِي ٱلْأَرْضِ لِجَمِيعِ سُكَّانِهَا. تَكُونُ لَكُمْ يُوبِيلًا، وَتَرْجِعُونَ كُلٌّ إِلَى مُلْكِهِ، وَتَعُودُونَ كُلٌّ إِلَى عَشِيرَتِهِ.» (لاويين 25:10)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَكْرِزَ بِسَنَةِ ٱلرَّبِّ ٱلْمَقْبُولَةِ».» (لوقا 4:19)."
+        },
+        {
+          "t": "h2",
+          "x": "س 5: يقول الإنجيلي: لماذا تحصرون الحج في مكة فالله في كل مكان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن الله في كل مكان بعلمه وقدرته، لكن شعيرة الحج إلى بيته الحرام تعبدية محددة بنص الوحي، والقرآن يأمر بقصد البيت لمن استطاع، والكتاب يقول إن أعياد الله في أورشليم بأمره، فتحديد المكان بالوحي لا ينفي عموم حضور الله."
+        },
+        {
+          "t": "q",
+          "x": "فِيهِ ءَايَٰتٌۢ بَيِّنَٰتٌۭ مَّقَامُ إِبْرَٰهِيمَ ۖ وَمَن دَخَلَهُۥ كَانَ ءَامِنًۭا ۗ وَلِلَّهِ عَلَى ٱلنَّاسِ حِجُّ ٱلْبَيْتِ مَنِ ٱسْتَطَاعَ إِلَيْهِ سَبِيلًۭا ۚ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ عَنِ ٱلْعَٰلَمِينَ",
+          "ref": "ال عمران: 97"
+        },
+        {
+          "t": "q",
+          "x": "وَأَذِّن فِى ٱلنَّاسِ بِٱلْحَجِّ يَأْتُوكَ رِجَالًۭا وَعَلَىٰ كُلِّ ضَامِرٍۢ يَأْتِينَ مِن كُلِّ فَجٍّ عَمِيقٍۢ",
+          "ref": "الحج: 27"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: ««ثَلَاثَ مَرَّاتٍ فِي ٱلسَّنَةِ يَحْضُرُ جَمِيعُ ذُكُورِكَ أَمَامَ ٱلرَّبِّ إِلَهِكَ فِي ٱلْمَكَانِ ٱلَّذِي يَخْتَارُهُ، فِي عِيدِ ٱلْفَطِيرِ وَعِيدِ ٱلْأَسَابِيعِ وَعِيدِ ٱلْمَظَالِّ. وَلَا يَحْضُرُوا أَمَامَ ٱلرَّبِّ فَارِغِينَ.» (تثنية 16:16)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَالَ لَهَا يَسُوعُ: «يَا ٱمْرَأَةُ، صَدِّقِينِي أَنَّهُ تَأْتِي سَاعَةٌ، لَا فِي هَذَا ٱلْجَبَلِ، وَلَا فِي أُورُشَلِيمَ تَسْجُدُونَ لِلْآبِ.» (يوحنا 4:21)."
+        },
+        {
+          "t": "h2",
+          "x": "س 6: يقول الإنجيلي: السفر للعبادة يرقق القلب ويقوي الإيمان؟"
+        },
+        {
+          "t": "p",
+          "x": "الجواب: نرد بأن رق القلب في القرآن بذكر الله والتدبر لا بقطع المسافات إلى أماكن، والمسلم يسافر للحج مرة في العمر ويعبد الله كل يوم في بيته ومسجده، والكتاب يقول إن الله قريب من منكسر القلب، فالقرب بالقلب لا بالكيلومترات."
+        },
+        {
+          "t": "q",
+          "x": "ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ ۗ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ",
+          "ref": "الرعد: 28"
+        },
+        {
+          "t": "q",
+          "x": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+          "ref": "البقرة: 186"
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «قَرِيبٌ هُوَ ٱلرَّبُّ مِنَ ٱلْمُنْكَسِرِي ٱلْقُلُوبِ، وَيُخَلِّصُ ٱلْمُنْسَحِقِي ٱلرُّوحِ.» (المزامير 34:18)."
+        },
+        {
+          "t": "p",
+          "x": "ومن الكتاب المقدس: «وَأَمَّا أَنْتَ فَمَتَى صَلَّيْتَ فَٱدْخُلْ إِلَى مِخْدَعِكَ وَأَغْلِقْ بَابَكَ، وَصَلِّ إِلَى أَبِيكَ ٱلَّذِي فِي ٱلْخَفَاءِ. فَأَبُوكَ ٱلَّذِي يَرَى فِي ٱلْخَفَاءِ يُجَازِيكَ عَلَانِيَةً.» (متى 6:6)."
+        }
+      ],
+      "es": [
+        {
+          "t": "h2",
+          "x": "Pregunta 1: Dice el evangélico: ¿peregrinar a Jerusalén perdona los pecados y concede bendición?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán hace la peregrinación a la Casa Sagrada deber para quien pueda llegar a ella, y no hay peregrinación a Jerusalén humana ni perdón por viajar; la Biblia dice que Dios es perdonador y misericordioso y acepta al arrepentido dondequiera que esté, así que el perdón es por arrepentimiento solo para Dios y no por peregrinación eclesiástica a una ciudad humana."
+        },
+        {
+          "t": "q",
+          "x": "en donde hay mensajes claros. [Es] el lugar en el que Abraham se situaba; quien entra en él encuentra paz interior. Así, la peregrinación al Templo es un deber impuesto por Dios a todos aquellos que puedan realizarla. Y en cuanto a aquellos que niegan la verdad --ciertamente, Dios puede prescindir de todos los mundos.",
+          "ref": "Corán 3:97"
+        },
+        {
+          "t": "q",
+          "x": "para que experimenten mucho que les servirá de provecho, y para que proclamen el nombre de Dios en los días señalados [para el sacrificio], sobre aquellas cabezas de ganado con las que Dios les provea [para tal fin]: comed, pues, de ello y alimentad al pobre desvalido.",
+          "ref": "Corán 22:28"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Juan 1:9)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Deje el impío su camino, y el hombre inicuo sus pensamientos; y vuélvase á Jehová, el cual tendrá de él misericordia, y al Dios nuestro, el cual será amplio en perdonar.» (Isaías 55:7)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 2: Dice el evangélico: ¿visitar el Santo Sepulcro concede la salvación?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el Corán santifica la mezquita de Al-Aqsa y atestigua su bendición, pero la salvación es por arrepentimiento y fe, no por tocar una piedra o visitar una tumba; la Biblia dice que Dios no habita en templos hechos por manos, así que el lugar sagrado es para adorar y no para comprar la salvación."
+        },
+        {
+          "t": "q",
+          "x": "INFINITO en Su gloria es Aquel que transportó a Su siervo en la noche de la Casa Inviolable de Adoración [en Mecca] a la Casa Lejana de Adoración [en Jerusalén] --cuyo entorno habíamos bendecido --para mostrarle algunos de Nuestros símbolos: pues, en verdad, sólo Él todo lo oye, todo lo ve.",
+          "ref": "Corán 17:1"
+        },
+        {
+          "t": "q",
+          "x": "aquellos que han sido expulsados de sus hogares, contra todo derecho, sólo por haber dicho: \"¡Nuestro Sustentador es Dios!\"Pues, si Dios no hubiera permitido que la gente se defendiera a sí misma unos contra otros, [todos] los monasterios, iglesias, sinagogas y mezquitas --en [todos] los cuales se menciona el nombre de Dios en abundancia-- habrían sido [ya] destruidos.Y Dios, sin duda, ha de auxiliar a quien auxilia a Su causa: pues, ciertamente, Dios es en verdad fuerte, todopoderoso,",
+          "ref": "Corán 22:40"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Si bien el Altísimo no habita en templos hechos de mano; como el profeta dice:» (Hechos 7:48)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Entonces Jesús le dice: Vete, Satanás, que escrito está: Al Señor tu Dios adorarás y á él solo servirás.» (Mateo 4:10)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 3: Dice el evangélico: ¿nuestra peregrinación es imitación de Cristo y de sus discípulos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que Cristo no peregrinó a su tumba ni mandó peregrinar a ella; el Corán dice que la peregrinación es a la Kaaba, casa de Abraham, con ritos conocidos, y la Biblia dice que las fiestas judías eran peregrinaciones a Jerusalén y no a tumbas humanas, así que la peregrinación eclesiástica no tiene origen en la práctica de Cristo."
+        },
+        {
+          "t": "q",
+          "x": "Así pues, [Oh Muhámmad,] anuncia a todas las gentes [el deber de] la peregrinación: vendrán a ti a pie y en toda [clase de] montura veloz, procedentes de todos los puntos remotos [de la tierra],",
+          "ref": "Corán 22:27"
+        },
+        {
+          "t": "q",
+          "x": "en donde hay mensajes claros. [Es] el lugar en el que Abraham se situaba; quien entra en él encuentra paz interior. Así, la peregrinación al Templo es un deber impuesto por Dios a todos aquellos que puedan realizarla. Y en cuanto a aquellos que niegan la verdad --ciertamente, Dios puede prescindir de todos los mundos.",
+          "ref": "Corán 3:97"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Tres veces cada un año parecerá todo varón tuyo delante de Jehová tu Dios en el lugar que él escogiere: en la solemnidad de los ázimos, y en la solemnidad de las semanas, y en la solemnidad de las cabañas. Y no parecerá vacío delante de Jehová:» (Deuteronomio 16:16)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y estaba cerca la Pascua de los Judíos; y subió Jesús á Jerusalem.» (Juan 2:13)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 4: Dice el evangélico: ¿el año del jubileo concede perdón completo a los visitantes de lugares santos?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que el jubileo del Levítico era liberación de esclavos y retorno de tierra en la tierra de Israel, no indulgencia para visitantes de una ciudad; el Corán afirma que Dios perdona a quien se arrepiente sin viajar, y la Biblia dice que el año aceptable del Señor es libertad y no venta de perdón, así que el jubileo eclesiástico es desviación humana del texto."
+        },
+        {
+          "t": "q",
+          "x": "DI: “[Así habla Dios:] ‘¡Oh siervos que habéis transgredido contra vosotros mismos! ¡No desesperéis de la misericordia de Dios: ciertamente, Dios perdona todos los pecados --pues, en verdad, sólo Él es indulgente, dispensador de gracia!’”",
+          "ref": "Corán 39:53"
+        },
+        {
+          "t": "q",
+          "x": "Y dispón para nosotros lo bueno en esta vida y también en la Otra Vida: ¡ciertamente, nos hemos vuelto a Ti arrepentidos!”[Dios] respondió: “Inflijo Mi castigo a quien quiero --pero Mi misericordia abarca todas las cosas: y la decretaré para aquellos que sean conscientes de Mí, que gasten en limosnas y que crean en Nuestros mensajes --",
+          "ref": "Corán 7:156"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Y santificaréis el año cincuenta, y pregonaréis libertad en la tierra á todos sus moradores: éste os será jubileo; y volveréis cada uno á su posesión, y cada cual volverá á su familia.» (Levítico 25:10)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Para predicar el año agradable del Señor.» (Lucas 4:19)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 5: Dice el evangélico: ¿por qué limitáis la peregrinación a La Meca si Dios está en todo lugar?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que Dios está en todo lugar con su conocimiento y poder, pero el rito de peregrinación a su Casa Sagrada es adorativo determinado por texto de revelación; el Corán manda dirigirse a la Casa quien pueda, y la Biblia dice que las fiestas de Dios en Jerusalén por su orden, así que fijar el lugar por revelación no niega la presencia general de Dios."
+        },
+        {
+          "t": "q",
+          "x": "en donde hay mensajes claros. [Es] el lugar en el que Abraham se situaba; quien entra en él encuentra paz interior. Así, la peregrinación al Templo es un deber impuesto por Dios a todos aquellos que puedan realizarla. Y en cuanto a aquellos que niegan la verdad --ciertamente, Dios puede prescindir de todos los mundos.",
+          "ref": "Corán 3:97"
+        },
+        {
+          "t": "q",
+          "x": "Así pues, [Oh Muhámmad,] anuncia a todas las gentes [el deber de] la peregrinación: vendrán a ti a pie y en toda [clase de] montura veloz, procedentes de todos los puntos remotos [de la tierra],",
+          "ref": "Corán 22:27"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Tres veces cada un año parecerá todo varón tuyo delante de Jehová tu Dios en el lugar que él escogiere: en la solemnidad de los ázimos, y en la solemnidad de las semanas, y en la solemnidad de las cabañas. Y no parecerá vacío delante de Jehová:» (Deuteronomio 16:16)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Dícele Jesús: Mujer, créeme, que la hora viene, cuando ni en este monte, ni en Jerusalem adoraréis al Padre.» (Juan 4:21)."
+        },
+        {
+          "t": "h2",
+          "x": "Pregunta 6: Dice el evangélico: ¿viajar por adoración ablanda el corazón y fortalece la fe?"
+        },
+        {
+          "t": "p",
+          "x": "Respuesta: Respondemos que ablandar el corazón en el Corán es con el recuerdo de Dios y la reflexión, no cortando distancias a lugares; el musulmán viaja para peregrinar una vez en la vida y adora a Dios cada día en su casa y mezquita, y la Biblia dice que Dios está cerca del quebrantado de corazón, así que la cercanía es por el corazón y no por kilómetros."
+        },
+        {
+          "t": "q",
+          "x": "aquellos que creen, y cuyos corazones encuentran sosiego en el recuerdo de Dios-- pues, en verdad, en el recuerdo de Dios encuentran los corazones [de los hombres] su sosiego --:",
+          "ref": "Corán 13:28"
+        },
+        {
+          "t": "q",
+          "x": "Y SI Mis siervos te preguntan acerca de Mí --ciertamente, Yo estoy cerca; respondo a la invocación de quien Me invoca, cuando Me invoca: que Me escuchen y crean en Mí, para que puedan seguir el camino recto.",
+          "ref": "Corán 2:186"
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Cercano está Jehová á los quebrantados de corazón; y salvará á los contritos de espíritu.» (Salmos 34:18)."
+        },
+        {
+          "t": "p",
+          "x": "De la Biblia: «Mas tú, cuando oras, éntrate en tu cámara, y cerrada tu puerta, ora á tu Padre que está en secreto; y tu Padre que ve en secreto, te recompensará en público.» (Mateo 6:6)."
+        }
+      ]
+    },
+    "summary": {
+      "ar": [
+        {
+          "t": "p",
+          "x": "الردود تثبت أن الحج الشرعي إلى البيت الحرام بشروطه، وأن المغفرة بالتوبة لله وحده لا بسفر إلى أورشليم أو قبر، وأن المكان المقدس للعبادة لا لشراء الخلاص، وأن القرب من الله بالقلب لا بالمسافة."
+        }
+      ],
+      "es": [
+        {
+          "t": "p",
+          "x": "Las respuestas prueban que la peregrinación legal es a la Casa Sagrada con sus condiciones, que el perdón es por arrepentimiento solo para Dios y no por viajar a Jerusalén o una tumba, que el lugar sagrado es para adorar y no comprar salvación, y que la cercanía a Dios es por el corazón y no por distancia."
+        }
+      ]
+    }
+  }
+}

@@ -1,6 +1,1087 @@
 {
   "schemaVersion": 1,
   "windowId": "evangelicals",
-  "count": 0,
-  "lessons": []
+  "count": 120,
+  "lessons": [
+    {
+      "id": "evangelicals-0001",
+      "number": 1,
+      "status": "published",
+      "titles": {
+        "ar": "من هم الإنجيليون؟",
+        "es": "¿Quiénes son los evangélicos?"
+      }
+    },
+    {
+      "id": "evangelicals-0002",
+      "number": 2,
+      "status": "published",
+      "titles": {
+        "ar": "نشأة الحركة الإنجيلية",
+        "es": "Los orígenes del movimiento evangélico"
+      }
+    },
+    {
+      "id": "evangelicals-0003",
+      "number": 3,
+      "status": "published",
+      "titles": {
+        "ar": "قيادة الكنائس الإنجيلية: من يقودها؟",
+        "es": "¿Quién dirige las Iglesias evangélicas?"
+      }
+    },
+    {
+      "id": "evangelicals-0004",
+      "number": 4,
+      "status": "published",
+      "titles": {
+        "ar": "السلطة الكنسية الإنجيلية والكنائس المحلية",
+        "es": "La autoridad eclesiástica evangélica y las Iglesias locales"
+      }
+    },
+    {
+      "id": "evangelicals-0005",
+      "number": 5,
+      "status": "published",
+      "titles": {
+        "ar": "الثالوث في العقيدة الإنجيلية",
+        "es": "La Trinidad en la fe evangélica"
+      }
+    },
+    {
+      "id": "evangelicals-0006",
+      "number": 6,
+      "status": "published",
+      "titles": {
+        "ar": "ألوهية المسيح عند الإنجيليين",
+        "es": "La divinidad de Cristo entre los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0007",
+      "number": 7,
+      "status": "published",
+      "titles": {
+        "ar": "مريم العذراء في العقيدة الإنجيلية",
+        "es": "La Virgen María en la fe evangélica"
+      }
+    },
+    {
+      "id": "evangelicals-0008",
+      "number": 8,
+      "status": "published",
+      "titles": {
+        "ar": "عذريّة مريم والحبل بلا معصية",
+        "es": "La virginidad y la inmaculada concepción"
+      }
+    },
+    {
+      "id": "evangelicals-0009",
+      "number": 9,
+      "status": "published",
+      "titles": {
+        "ar": "الصلاة إلى القديسين",
+        "es": "La oración a los santos"
+      }
+    },
+    {
+      "id": "evangelicals-0010",
+      "number": 10,
+      "status": "published",
+      "titles": {
+        "ar": "الشفاعة والوساطة في العقيدة الإنجيلية",
+        "es": "La intercesión en la fe evangélica"
+      }
+    },
+    {
+      "id": "evangelicals-0011",
+      "number": 11,
+      "status": "published",
+      "titles": {
+        "ar": "الأيقونات والتماثيل في الكنائس",
+        "es": "Las imágenes y estatuas en las iglesias"
+      }
+    },
+    {
+      "id": "evangelicals-0012",
+      "number": 12,
+      "status": "published",
+      "titles": {
+        "ar": "الصليب والصلب في العقيدة الإنجيلية",
+        "es": "La cruz y la crucifixión en la fe evangélica"
+      }
+    },
+    {
+      "id": "evangelicals-0013",
+      "number": 13,
+      "status": "published",
+      "titles": {
+        "ar": "الأسرار عند الإنجيليين: المعمودية والعشاء",
+        "es": "Los sacramentos entre los evangélicos: bautismo y Cena"
+      }
+    },
+    {
+      "id": "evangelicals-0014",
+      "number": 14,
+      "status": "published",
+      "titles": {
+        "ar": "المعمودية عند الإنجيليين",
+        "es": "El bautismo entre los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0015",
+      "number": 15,
+      "status": "published",
+      "titles": {
+        "ar": "العشاء الرباني عند الإنجيليين",
+        "es": "La Cena del Señor entre los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0016",
+      "number": 16,
+      "status": "published",
+      "titles": {
+        "ar": "التوبة والاعتراف للكاهن",
+        "es": "La penitencia y la confesión al sacerdote"
+      }
+    },
+    {
+      "id": "evangelicals-0017",
+      "number": 17,
+      "status": "published",
+      "titles": {
+        "ar": "مسح المرضى وصلاة الإيمان عند الإنجيليين",
+        "es": "La unción de enfermos y oración de fe entre los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0018",
+      "number": 18,
+      "status": "published",
+      "titles": {
+        "ar": "الزواج عند الإنجيليين",
+        "es": "El matrimonio entre los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0019",
+      "number": 19,
+      "status": "published",
+      "titles": {
+        "ar": "الكهنوت والرهبنة",
+        "es": "El sacerdocio y la vida consagrada"
+      }
+    },
+    {
+      "id": "evangelicals-0020",
+      "number": 20,
+      "status": "published",
+      "titles": {
+        "ar": "الهرم الكنسي الإنجيلي والتقليد الإصلاحي",
+        "es": "La jerarquía eclesial evangélica y la tradición reformada"
+      }
+    },
+    {
+      "id": "evangelicals-0021",
+      "number": 21,
+      "status": "published",
+      "titles": {
+        "ar": "المجامع الإنجيلية وعقائد الإيمان",
+        "es": "Los concilios evangélicos y las confesiones de fe"
+      }
+    },
+    {
+      "id": "evangelicals-0022",
+      "number": 22,
+      "status": "published",
+      "titles": {
+        "ar": "القانون الكنسي وأثره",
+        "es": "El derecho canónico y su influencia"
+      }
+    },
+    {
+      "id": "evangelicals-0023",
+      "number": 23,
+      "status": "published",
+      "titles": {
+        "ar": "الروزاري: ما هو وما فائدته؟",
+        "es": "El rosario: qué es y para qué sirve"
+      }
+    },
+    {
+      "id": "evangelicals-0024",
+      "number": 24,
+      "status": "published",
+      "titles": {
+        "ar": "الصلاة المقدسة والمزابح",
+        "es": "La liturgia y la misa"
+      }
+    },
+    {
+      "id": "evangelicals-0025",
+      "number": 25,
+      "status": "published",
+      "titles": {
+        "ar": "الصيام عند الإنجيليين",
+        "es": "El ayuno entre los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0026",
+      "number": 26,
+      "status": "published",
+      "titles": {
+        "ar": "الحج إلى الأماكن المقدسة",
+        "es": "La peregrinación a los lugares santos"
+      }
+    },
+    {
+      "id": "evangelicals-0027",
+      "number": 27,
+      "status": "published",
+      "titles": {
+        "ar": "روما والإصلاح الإنجيلي",
+        "es": "Roma y la Reforma evangélico"
+      }
+    },
+    {
+      "id": "evangelicals-0028",
+      "number": 28,
+      "status": "published",
+      "titles": {
+        "ar": "القداسة في العقيدة الإنجيلية",
+        "es": "La santidad en la fe evangélica"
+      }
+    },
+    {
+      "id": "evangelicals-0029",
+      "number": 29,
+      "status": "published",
+      "titles": {
+        "ar": "الإنجيلية والكاثوليكية",
+        "es": "El evangelicalismo y el catolicismo"
+      }
+    },
+    {
+      "id": "evangelicals-0030",
+      "number": 30,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة: أساسيات العقيدة الإنجيلية",
+        "es": "Repaso: fundamentos de la fe evangélica"
+      }
+    },
+    {
+      "id": "evangelicals-0031",
+      "number": 31,
+      "status": "published",
+      "titles": {
+        "ar": "مريم أم الله؟",
+        "es": "¿María madre de Dios?"
+      }
+    },
+    {
+      "id": "evangelicals-0032",
+      "number": 32,
+      "status": "published",
+      "titles": {
+        "ar": "موقف الإنجيليين من الصلاة إلى مريم",
+        "es": "La postura evangélica sobre la oración a María"
+      }
+    },
+    {
+      "id": "evangelicals-0033",
+      "number": 33,
+      "status": "published",
+      "titles": {
+        "ar": "عِيد الحبل العذري",
+        "es": "La fiesta de la inmaculada concepción"
+      }
+    },
+    {
+      "id": "evangelicals-0034",
+      "number": 34,
+      "status": "published",
+      "titles": {
+        "ar": "موقف الإنجيليين من صعود مريم",
+        "es": "La postura evangélica sobre la asunción de María"
+      }
+    },
+    {
+      "id": "evangelicals-0035",
+      "number": 35,
+      "status": "published",
+      "titles": {
+        "ar": "مارتن لوثر والإصلاح",
+        "es": "Martín Lutero y la Reforma"
+      }
+    },
+    {
+      "id": "evangelicals-0036",
+      "number": 36,
+      "status": "published",
+      "titles": {
+        "ar": "جون كالفن ولاهوته",
+        "es": "Juan Calvino y su teología"
+      }
+    },
+    {
+      "id": "evangelicals-0037",
+      "number": 37,
+      "status": "published",
+      "titles": {
+        "ar": "هولدريخ زوينغلي والإصلاح السويسري",
+        "es": "Huldrych Zwinglio y la Reforma suiza"
+      }
+    },
+    {
+      "id": "evangelicals-0038",
+      "number": 38,
+      "status": "published",
+      "titles": {
+        "ar": "من هم القديسون عند الإنجيليين؟",
+        "es": "¿Quiénes son los santos para los evangélicos?"
+      }
+    },
+    {
+      "id": "evangelicals-0039",
+      "number": 39,
+      "status": "published",
+      "titles": {
+        "ar": "كيف تُعلن القداسة؟",
+        "es": "¿Cómo se declara la santidad?"
+      }
+    },
+    {
+      "id": "evangelicals-0040",
+      "number": 40,
+      "status": "published",
+      "titles": {
+        "ar": "الفرق بين تعظيم القديسين وعبادة الله",
+        "es": "Diferencia entre devoción a los santos y adoración a Dios"
+      }
+    },
+    {
+      "id": "evangelicals-0041",
+      "number": 41,
+      "status": "published",
+      "titles": {
+        "ar": "الشموع والصلوات الخاصة",
+        "es": "Las velas y las oraciones particulares"
+      }
+    },
+    {
+      "id": "evangelicals-0042",
+      "number": 42,
+      "status": "published",
+      "titles": {
+        "ar": "أسبوع الآلام عند الإنجيليين",
+        "es": "La Semana Santa entre los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0043",
+      "number": 43,
+      "status": "published",
+      "titles": {
+        "ar": "عيد الفصح عند الإنجيليين",
+        "es": "La Pascua entre los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0044",
+      "number": 44,
+      "status": "published",
+      "titles": {
+        "ar": "عيد الميلاد عند الإنجيليين",
+        "es": "La Navidad entre los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0045",
+      "number": 45,
+      "status": "published",
+      "titles": {
+        "ar": "الصوم الكبير عند الإنجيليين",
+        "es": "La Cuaresma entre los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0046",
+      "number": 46,
+      "status": "published",
+      "titles": {
+        "ar": "الصيام الأسبوعي عند الإنجيليين",
+        "es": "El ayuno semanal entre los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0047",
+      "number": 47,
+      "status": "published",
+      "titles": {
+        "ar": "الكنيسة والفن",
+        "es": "La Iglesia y el arte"
+      }
+    },
+    {
+      "id": "evangelicals-0048",
+      "number": 48,
+      "status": "published",
+      "titles": {
+        "ar": "الموسيقى الكنسية",
+        "es": "La música sacra"
+      }
+    },
+    {
+      "id": "evangelicals-0049",
+      "number": 49,
+      "status": "published",
+      "titles": {
+        "ar": "الكنائس والكاتدرائيات",
+        "es": "Las iglesias y las catedrales"
+      }
+    },
+    {
+      "id": "evangelicals-0050",
+      "number": 50,
+      "status": "published",
+      "titles": {
+        "ar": "الكنائس الإنجيلية وسلطتها الروحية",
+        "es": "Las Iglesias evangélicas y su autoridad espiritual"
+      }
+    },
+    {
+      "id": "evangelicals-0051",
+      "number": 51,
+      "status": "published",
+      "titles": {
+        "ar": "الرجال الدين والزي الرسمي",
+        "es": "Los eclesiásticos y su hábito"
+      }
+    },
+    {
+      "id": "evangelicals-0052",
+      "number": 52,
+      "status": "published",
+      "titles": {
+        "ar": "سر الاعتراف للكاهن",
+        "es": "El sacramento de la confesión"
+      }
+    },
+    {
+      "id": "evangelicals-0053",
+      "number": 53,
+      "status": "published",
+      "titles": {
+        "ar": "الخلاص بحسب العقيدة الإنجيلية",
+        "es": "La salvación según la fe evangélica"
+      }
+    },
+    {
+      "id": "evangelicals-0054",
+      "number": 54,
+      "status": "published",
+      "titles": {
+        "ar": "الخطيئة الأصلية عند الإنجيليين",
+        "es": "El pecado original entre los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0055",
+      "number": 55,
+      "status": "published",
+      "titles": {
+        "ar": "النار والجنة والتطهير",
+        "es": "El infierno, el cielo y el purgatorio"
+      }
+    },
+    {
+      "id": "evangelicals-0056",
+      "number": 56,
+      "status": "published",
+      "titles": {
+        "ar": "نزول المسيح إلى الجحيم",
+        "es": "La bajada de Cristo a los infiernos"
+      }
+    },
+    {
+      "id": "evangelicals-0057",
+      "number": 57,
+      "status": "published",
+      "titles": {
+        "ar": "البعث والقيامة عند الإنجيليين",
+        "es": "La resurrección según los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0058",
+      "number": 58,
+      "status": "published",
+      "titles": {
+        "ar": "نهاية العالم والمجيء الثاني",
+        "es": "El fin de los tiempos y la segunda venida"
+      }
+    },
+    {
+      "id": "evangelicals-0059",
+      "number": 59,
+      "status": "published",
+      "titles": {
+        "ar": "العقيدة الإنجيلية والقرآن",
+        "es": "La fe evangélica y el Corán"
+      }
+    },
+    {
+      "id": "evangelicals-0060",
+      "number": 60,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة: مريم والقديسان والطقوس",
+        "es": "Repaso: María, los santos y la liturgia"
+      }
+    },
+    {
+      "id": "evangelicals-0061",
+      "number": 61,
+      "status": "published",
+      "titles": {
+        "ar": "الكتاب المقدس عند الإنجيليين",
+        "es": "La Biblia entre los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0062",
+      "number": 62,
+      "status": "published",
+      "titles": {
+        "ar": "الكتب المقبولة عند الإنجيليين",
+        "es": "Los libros aceptados entre los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0063",
+      "number": 63,
+      "status": "published",
+      "titles": {
+        "ar": "الترجمة اللاتينية والنسخ",
+        "es": "La traducción latina y los manuscritos"
+      }
+    },
+    {
+      "id": "evangelicals-0064",
+      "number": 64,
+      "status": "published",
+      "titles": {
+        "ar": "سلطة الكتاب المقدس والسلطة الكنسية",
+        "es": "La autoridad de la Biblia y de la Iglesia"
+      }
+    },
+    {
+      "id": "evangelicals-0065",
+      "number": 65,
+      "status": "published",
+      "titles": {
+        "ar": "الترجمة والتحريف في الكتب",
+        "es": "La traducción y la alteración de los libros"
+      }
+    },
+    {
+      "id": "evangelicals-0066",
+      "number": 66,
+      "status": "published",
+      "titles": {
+        "ar": "ويليام تينديل وترجمة الكتاب",
+        "es": "William Tyndale y la traducción bíblica"
+      }
+    },
+    {
+      "id": "evangelicals-0067",
+      "number": 67,
+      "status": "published",
+      "titles": {
+        "ar": "قراءة الكتاب المقدس في البيت",
+        "es": "La lectura de la Biblia en el hogar"
+      }
+    },
+    {
+      "id": "evangelicals-0068",
+      "number": 68,
+      "status": "published",
+      "titles": {
+        "ar": "المزامير في الصلاة الإنجيلية",
+        "es": "Los salmos en la oración evangélica"
+      }
+    },
+    {
+      "id": "evangelicals-0069",
+      "number": 69,
+      "status": "published",
+      "titles": {
+        "ar": "العهد القديم والعهد الجديد",
+        "es": "El Antiguo y el Nuevo Testamento"
+      }
+    },
+    {
+      "id": "evangelicals-0070",
+      "number": 70,
+      "status": "published",
+      "titles": {
+        "ar": "الإنجيل الأربعة",
+        "es": "Los cuatro Evangelios"
+      }
+    },
+    {
+      "id": "evangelicals-0071",
+      "number": 71,
+      "status": "published",
+      "titles": {
+        "ar": "القديس بولس وأسفاره",
+        "es": "San Pablo y sus cartas"
+      }
+    },
+    {
+      "id": "evangelicals-0072",
+      "number": 72,
+      "status": "published",
+      "titles": {
+        "ar": "الصلاة الربانية",
+        "es": "El Padre Nuestro"
+      }
+    },
+    {
+      "id": "evangelicals-0073",
+      "number": 73,
+      "status": "published",
+      "titles": {
+        "ar": "توحيد الله في الكتاب المقدس",
+        "es": "La unicidad de Dios en la Biblia"
+      }
+    },
+    {
+      "id": "evangelicals-0074",
+      "number": 74,
+      "status": "published",
+      "titles": {
+        "ar": "النهي عن اتخاذ أرباب من دون الله",
+        "es": "La prohibición de señores fuera de Dios"
+      }
+    },
+    {
+      "id": "evangelicals-0075",
+      "number": 75,
+      "status": "published",
+      "titles": {
+        "ar": "وحدة الرب في الكتاب والقرآن",
+        "es": "La unidad del Señor en Biblia y Corán"
+      }
+    },
+    {
+      "id": "evangelicals-0076",
+      "number": 76,
+      "status": "published",
+      "titles": {
+        "ar": "الرد على القول بالثالوث",
+        "es": "Respuesta a la idea de la Trinidad"
+      }
+    },
+    {
+      "id": "evangelicals-0077",
+      "number": 77,
+      "status": "published",
+      "titles": {
+        "ar": "الرد على القول إن الله ثالث ثلاثة",
+        "es": "Respuesta a la idea de que Dios es tres"
+      }
+    },
+    {
+      "id": "evangelicals-0078",
+      "number": 78,
+      "status": "published",
+      "titles": {
+        "ar": "الرد على ألوهية المسيح",
+        "es": "Respuesta a la divinidad de Cristo"
+      }
+    },
+    {
+      "id": "evangelicals-0079",
+      "number": 79,
+      "status": "published",
+      "titles": {
+        "ar": "الرد على الخلاص بالصلب",
+        "es": "Respuesta a la salvación por la cruz"
+      }
+    },
+    {
+      "id": "evangelicals-0080",
+      "number": 80,
+      "status": "published",
+      "titles": {
+        "ar": "الرد على القول بالخطيئة الأصلية",
+        "es": "Respuesta al pecado original"
+      }
+    },
+    {
+      "id": "evangelicals-0081",
+      "number": 81,
+      "status": "published",
+      "titles": {
+        "ar": "الرد على الشفاعة من دون الله",
+        "es": "Respuesta a la intercesión sin permiso de Dios"
+      }
+    },
+    {
+      "id": "evangelicals-0082",
+      "number": 82,
+      "status": "published",
+      "titles": {
+        "ar": "الرد على تعظيم القديسين",
+        "es": "Respuesta a la devoción a los santos"
+      }
+    },
+    {
+      "id": "evangelicals-0083",
+      "number": 83,
+      "status": "published",
+      "titles": {
+        "ar": "الرد على الخصوصية للكاهن",
+        "es": "Respuesta a la exclusividad sacerdotal"
+      }
+    },
+    {
+      "id": "evangelicals-0084",
+      "number": 84,
+      "status": "published",
+      "titles": {
+        "ar": "لا إكراه في الدين",
+        "es": "No hay coacción en la religión"
+      }
+    },
+    {
+      "id": "evangelicals-0085",
+      "number": 85,
+      "status": "published",
+      "titles": {
+        "ar": "الحوار مع الإنجيليين بالتي هي أحسن",
+        "es": "El diálogo con los evangélicos de la mejor manera"
+      }
+    },
+    {
+      "id": "evangelicals-0086",
+      "number": 86,
+      "status": "published",
+      "titles": {
+        "ar": "أوجه الاتفاق مع الإنجيليين",
+        "es": "Puntos de acuerdo con los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0087",
+      "number": 87,
+      "status": "published",
+      "titles": {
+        "ar": "ما يختلف فيه المسلم والإنجيلي",
+        "es": "Diferencias entre musulmán y evangélico"
+      }
+    },
+    {
+      "id": "evangelicals-0088",
+      "number": 88,
+      "status": "published",
+      "titles": {
+        "ar": "النبوة والرسل عند الإنجيليين",
+        "es": "La profecía y los mensajeros según los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0089",
+      "number": 89,
+      "status": "published",
+      "titles": {
+        "ar": "رسالة الإسلام إلى الإنجيليين",
+        "es": "El mensaje del Islam para los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0090",
+      "number": 90,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة: الكتاب والعقيدة والرد",
+        "es": "Repaso: Escritura, fe y respuesta"
+      }
+    },
+    {
+      "id": "evangelicals-0091",
+      "number": 91,
+      "status": "published",
+      "titles": {
+        "ar": "الأسرة في العقيدة الإنجيلية",
+        "es": "La familia en la fe evangélica"
+      }
+    },
+    {
+      "id": "evangelicals-0092",
+      "number": 92,
+      "status": "published",
+      "titles": {
+        "ar": "الزواج عند الإنجيليين",
+        "es": "El matrimonio según los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0093",
+      "number": 93,
+      "status": "published",
+      "titles": {
+        "ar": "الطلاق والمعاودة عند الإنجيليين",
+        "es": "El divorcio y la reconciliación entre los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0094",
+      "number": 94,
+      "status": "published",
+      "titles": {
+        "ar": "تحريم الإجهاض وحياة الإنسان",
+        "es": "La condena del aborto y la vida humana"
+      }
+    },
+    {
+      "id": "evangelicals-0095",
+      "number": 95,
+      "status": "published",
+      "titles": {
+        "ar": "وفاة الرحمة والأخلاق الطبية",
+        "es": "La eutanasia y la ética médica"
+      }
+    },
+    {
+      "id": "evangelicals-0096",
+      "number": 96,
+      "status": "published",
+      "titles": {
+        "ar": "الأخلاق الجنسية عند الإنجيليين",
+        "es": "La moral sexual evangélica"
+      }
+    },
+    {
+      "id": "evangelicals-0097",
+      "number": 97,
+      "status": "published",
+      "titles": {
+        "ar": "الفقر والعمل والعدل الاجتماعي",
+        "es": "La pobreza, el trabajo y la justicia social"
+      }
+    },
+    {
+      "id": "evangelicals-0098",
+      "number": 98,
+      "status": "published",
+      "titles": {
+        "ar": "الكنيسة والسلطة السياسية",
+        "es": "La Iglesia y el poder político"
+      }
+    },
+    {
+      "id": "evangelicals-0099",
+      "number": 99,
+      "status": "published",
+      "titles": {
+        "ar": "الحملات الصليبية في التاريخ",
+        "es": "Las cruzadas en la historia"
+      }
+    },
+    {
+      "id": "evangelicals-0100",
+      "number": 100,
+      "status": "published",
+      "titles": {
+        "ar": "القسطنطينية والمشرق في التاريخ",
+        "es": "Constantino y Oriente en la historia"
+      }
+    },
+    {
+      "id": "evangelicals-0101",
+      "number": 101,
+      "status": "published",
+      "titles": {
+        "ar": "الانشقاق العظيم بين الكنيستين",
+        "es": "El Gran Cisma entre las iglesias"
+      }
+    },
+    {
+      "id": "evangelicals-0102",
+      "number": 102,
+      "status": "published",
+      "titles": {
+        "ar": "الإصلاح الإنجيلي والحركة الإنجيلية",
+        "es": "La Reforma evangélica y el movimiento evangélico"
+      }
+    },
+    {
+      "id": "evangelicals-0103",
+      "number": 103,
+      "status": "published",
+      "titles": {
+        "ar": "الكنيسة الإنجيلية اليوم",
+        "es": "La Iglesia evangélica hoy"
+      }
+    },
+    {
+      "id": "evangelicals-0104",
+      "number": 104,
+      "status": "published",
+      "titles": {
+        "ar": "الحوار بين الأديان",
+        "es": "El diálogo interreligioso"
+      }
+    },
+    {
+      "id": "evangelicals-0105",
+      "number": 105,
+      "status": "published",
+      "titles": {
+        "ar": "التعايش بين المسلم والإنجيلي",
+        "es": "La convivencia entre musulmán y evangélico"
+      }
+    },
+    {
+      "id": "evangelicals-0106",
+      "number": 106,
+      "status": "published",
+      "titles": {
+        "ar": "حقوق الإنسان في الكتاب والقرآن",
+        "es": "Los derechos humanos en Biblia y Corán"
+      }
+    },
+    {
+      "id": "evangelicals-0107",
+      "number": 107,
+      "status": "published",
+      "titles": {
+        "ar": "السلام والتسامح",
+        "es": "La paz y la tolerancia"
+      }
+    },
+    {
+      "id": "evangelicals-0108",
+      "number": 108,
+      "status": "published",
+      "titles": {
+        "ar": "تربية الأبناء بين المدارس",
+        "es": "La crianza de los hijos en las distintas tradiciones"
+      }
+    },
+    {
+      "id": "evangelicals-0109",
+      "number": 109,
+      "status": "published",
+      "titles": {
+        "ar": "القيم المشتركة بيننا",
+        "es": "Los valores que nos unen"
+      }
+    },
+    {
+      "id": "evangelicals-0110",
+      "number": 110,
+      "status": "published",
+      "titles": {
+        "ar": "الدعوة إلى الإسلام بالحكمة",
+        "es": "La llamada al Islam con sabiduría"
+      }
+    },
+    {
+      "id": "evangelicals-0111",
+      "number": 111,
+      "status": "published",
+      "titles": {
+        "ar": "أدب الحوار مع الإنجيليين",
+        "es": "El respeto en el diálogo con los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0112",
+      "number": 112,
+      "status": "published",
+      "titles": {
+        "ar": "متى يدخل المرء الإسلام؟",
+        "es": "¿Cuándo entra una persona en el Islam?"
+      }
+    },
+    {
+      "id": "evangelicals-0113",
+      "number": 113,
+      "status": "published",
+      "titles": {
+        "ar": "تجارب دخول الإنجيليين في الإسلام",
+        "es": "Experiencias de evangélicos que entran en el Islam"
+      }
+    },
+    {
+      "id": "evangelicals-0114",
+      "number": 114,
+      "status": "published",
+      "titles": {
+        "ar": "المسلم في بلد إنجيلي",
+        "es": "El musulmán en un país evangélico"
+      }
+    },
+    {
+      "id": "evangelicals-0115",
+      "number": 115,
+      "status": "published",
+      "titles": {
+        "ar": "الأعياد عند الإنجيليين",
+        "es": "Las fiestas entre los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0116",
+      "number": 116,
+      "status": "published",
+      "titles": {
+        "ar": "الصدقة والعمل الخيري",
+        "es": "La caridad y la obra benéfica"
+      }
+    },
+    {
+      "id": "evangelicals-0117",
+      "number": 117,
+      "status": "published",
+      "titles": {
+        "ar": "الأربعون يومًا من الصوم الكبير عند الإنجيليين",
+        "es": "Los cuarenta días de la Cuaresma entre los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0118",
+      "number": 118,
+      "status": "published",
+      "titles": {
+        "ar": "أسئلة شائعة عن الإنجيلية",
+        "es": "Preguntas frecuentes sobre el evangelicalismo"
+      }
+    },
+    {
+      "id": "evangelicals-0119",
+      "number": 119,
+      "status": "published",
+      "titles": {
+        "ar": "خاتمة: رسالة الإسلام للإنجيليين",
+        "es": "Cierre: el mensaje del Islam para los evangélicos"
+      }
+    },
+    {
+      "id": "evangelicals-0120",
+      "number": 120,
+      "status": "published",
+      "titles": {
+        "ar": "مراجعة عامة: أسئلة وأجوبة عن الإنجيلية",
+        "es": "Repaso general: preguntas y respuestas sobre el evangelicalismo"
+      }
+    }
+  ]
 }
