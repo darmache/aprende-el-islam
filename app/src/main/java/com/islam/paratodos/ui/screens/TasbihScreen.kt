@@ -91,7 +91,7 @@ fun TasbihScreen(langAr: Boolean, onBack: () -> Unit) {
 
     Column(
         modifier = Modifier
-            .fillMaxSize()
+            .fillMaxWidth()
             .background(scheme.background)
             .padding(horizontal = 18.dp),
         horizontalAlignment = Alignment.CenterHorizontally,

@@ -155,11 +155,12 @@ fun AdhkarScreen(langAr: Boolean, onBack: () -> Unit) {
         editor.apply()
     }
 
+    // Sin scroll propio: esta pantalla vive dentro del Column verticalScroll
+    // de PrayerScreen; anidar otro scroll medía con altura infinita y crasheaba.
     Column(
         modifier = Modifier
-            .fillMaxSize()
+            .fillMaxWidth()
             .background(scheme.background)
-            .verticalScroll(rememberScrollState())
             .padding(horizontal = 18.dp),
     ) {
         Row(
