@@ -158,6 +158,7 @@ object PrayerAlarms {
                 am.setAlarmClock(AlarmManager.AlarmClockInfo(trigger, show), operation)
             }
         }
+        PrayerWidgetProvider.updateAll(context)
     }
 
     fun cancelAll(context: Context) {

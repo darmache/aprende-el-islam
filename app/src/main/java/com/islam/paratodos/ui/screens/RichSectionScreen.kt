@@ -96,6 +96,7 @@ fun RichSectionScreen(
     val isDark = scheme.background.luminance() < 0.5f
 
     var lang by remember { mutableStateOf(LessonStore.lessonLanguage(context)) }
+    var showZakat by remember { mutableStateOf(false) }
     val titles: List<LessonTitle> = remember(lang, sectionIndex) {
         LessonCatalog.titles(context, lang, sectionIndex)
     }
@@ -141,6 +142,11 @@ fun RichSectionScreen(
             LessonStore.clearSectionProgress(context, sectionIndex)
             completedIds = emptySet()
         }
+    }
+
+    if (showZakat) {
+        ZakatCalculatorScreen(langAr = lang == com.islam.paratodos.ui.lessons.LessonLang.AR, onBack = { showZakat = false })
+        return
     }
 
     Column(
@@ -248,6 +254,30 @@ fun RichSectionScreen(
                                     "المصحف الكامل · audio por verso y por sura, traducción y pronunciación",
                                     fontSize = 12.sp,
                                     color = Color.White.copy(alpha = 0.85f),
+                                )
+                            }
+                            Text("›", fontSize = 22.sp, color = Color.White)
+                        }
+                    }
+                }
+            }
+            if (sectionIndex == 19) {
+                item(key = "zakat-calc") {
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clip(RoundedCornerShape(20.dp))
+                            .background(currentIconPrimary())
+                            .clickable { showZakat = true }
+                            .padding(16.dp),
+                    ) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Column(Modifier.weight(1f)) {
+                                Text(
+                                    text = stringResource(R.string.zakat_open),
+                                    fontSize = 16.sp,
+                                    fontWeight = FontWeight.Bold,
+                                    color = Color.White,
                                 )
                             }
                             Text("›", fontSize = 22.sp, color = Color.White)

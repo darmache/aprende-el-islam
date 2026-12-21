@@ -141,6 +141,7 @@ fun PrayerTimesCard(langAr: Boolean) {
             PrayerSettings.save(context, cityIndex.coerceAtLeast(0), method, enabled)
         }
         if (enabled) PrayerAlarms.schedule(context) else PrayerAlarms.cancelAll(context)
+        com.islam.paratodos.prayer.PrayerWidgetProvider.updateAll(context)
     }
 
     fun useGpsPosition() {
