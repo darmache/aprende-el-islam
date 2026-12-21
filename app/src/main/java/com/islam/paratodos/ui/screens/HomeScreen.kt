@@ -1,5 +1,6 @@
 package com.islam.paratodos.ui.screens
 
+import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
@@ -37,12 +38,15 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.graphics.Shadow
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
@@ -51,6 +55,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -232,6 +237,29 @@ private fun KaabaHeader() {
     val nextTimeText = nextDateTime.toLocalTime()
         .format(DateTimeFormatter.ofPattern("h:mm a", locale))
 
+    // Reloj lujoso: los colores cambian automáticamente con transición suave.
+    val clockPalette = listOf(
+        Color(0xFFFFD700), Color(0xFF34D399), Color(0xFF22D3EE),
+        Color(0xFFF472B6), Color(0xFFFFFFFF), Color(0xFFFFB020),
+    )
+    var clockColorIdx by remember { mutableIntStateOf(0) }
+    LaunchedEffect(Unit) {
+        while (true) {
+            delay(4_000)
+            clockColorIdx = (clockColorIdx + 1) % clockPalette.size
+        }
+    }
+    val clockColor by animateColorAsState(
+        targetValue = clockPalette[clockColorIdx],
+        animationSpec = tween(durationMillis = 1_600),
+        label = "clockColor",
+    )
+    val clockBorderColor by animateColorAsState(
+        targetValue = clockPalette[(clockColorIdx + 1) % clockPalette.size],
+        animationSpec = tween(durationMillis = 1_600),
+        label = "clockBorderColor",
+    )
+
     Box(
         modifier = Modifier
             .fillMaxWidth()
@@ -256,30 +284,45 @@ private fun KaabaHeader() {
                     ),
                 ),
         )
-        Column(
-            horizontalAlignment = Alignment.CenterHorizontally,
+        Box(
             modifier = Modifier
                 .align(Alignment.BottomCenter)
                 .padding(bottom = 12.dp)
-                .clip(RoundedCornerShape(20.dp))
-                .background(Color.Black.copy(alpha = 0.52f))
-                .padding(horizontal = 28.dp, vertical = 12.dp),
+                .shadow(14.dp, RoundedCornerShape(26.dp), spotColor = clockColor.copy(alpha = 0.55f))
+                .clip(RoundedCornerShape(26.dp))
+                .background(
+                    Brush.linearGradient(
+                        listOf(clockBorderColor, Color(0xFF8A6D1F), clockColor, Color(0xFF8A6D1F)),
+                    ),
+                )
+                .padding(3.dp),
         ) {
-            Text(
-                text = stringResource(R.string.prayer_times_next) + " · " + prayerName + " · " + nextTimeText,
-                fontSize = 16.sp,
-                fontWeight = FontWeight.SemiBold,
-                color = Color(0xFFF3D27A),
-            )
-            Text(
-                text = countdown,
-                fontSize = 42.sp,
-                lineHeight = 46.sp,
-                letterSpacing = 2.sp,
-                fontFamily = FontFamily.Monospace,
-                fontWeight = FontWeight.Bold,
-                color = Color.White,
-            )
+            Column(
+                horizontalAlignment = Alignment.CenterHorizontally,
+                modifier = Modifier
+                    .clip(RoundedCornerShape(23.dp))
+                    .background(Color.Black.copy(alpha = 0.58f))
+                    .padding(horizontal = 30.dp, vertical = 12.dp),
+            ) {
+                Text(
+                    text = stringResource(R.string.prayer_times_next) + " · " + prayerName + " · " + nextTimeText,
+                    fontSize = 16.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    color = Color(0xFFF3D27A),
+                )
+                Text(
+                    text = countdown,
+                    fontSize = 46.sp,
+                    lineHeight = 50.sp,
+                    letterSpacing = 3.sp,
+                    fontFamily = FontFamily.Monospace,
+                    fontWeight = FontWeight.Bold,
+                    color = clockColor,
+                    style = TextStyle(
+                        shadow = Shadow(color = clockColor.copy(alpha = 0.85f), blurRadius = 18f),
+                    ),
+                )
+            }
         }
     }
 }
