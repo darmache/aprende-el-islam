@@ -270,6 +270,13 @@ class MainActivity : ComponentActivity() {
                         )
                         sessionEmail = null
                     },
+                    onDeleteAccount = {
+                        val email = AuthStore.currentEmail(this@MainActivity)
+                        if (email != null) AccountSync.deleteFor(this@MainActivity, email)
+                        AuthStore.deleteCurrentAccount(this@MainActivity)
+                        ContentProgressStore.clearAll(this@MainActivity)
+                        sessionEmail = null
+                    },
                 )
                 }
             }

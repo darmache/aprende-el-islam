@@ -59,6 +59,18 @@ object AuthStore {
         session(context).edit().clear().apply()
     }
 
+    /** Elimina la cuenta local activa (credenciales) y cierra la sesión. */
+    fun deleteCurrentAccount(context: Context): Boolean {
+        val email = currentEmail(context) ?: return false
+        val normalized = AuthCrypto.normalizeEmail(email)
+        accounts(context).edit()
+            .remove("salt:$normalized")
+            .remove("hash:$normalized")
+            .apply()
+        logout(context)
+        return true
+    }
+
     fun register(context: Context, email: String, password: String): AuthResult {
         val normalized = AuthCrypto.normalizeEmail(email)
         if (!AuthCrypto.isValidEmail(normalized)) return AuthResult.INVALID_EMAIL

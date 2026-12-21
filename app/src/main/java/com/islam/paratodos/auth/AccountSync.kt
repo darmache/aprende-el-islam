@@ -59,6 +59,14 @@ object AccountSync {
         )
     }
 
+    /** Elimina la instantánea local de progreso de una cuenta borrada. */
+    fun deleteFor(context: Context, email: String) {
+        val suffix = ":${AuthCrypto.normalizeEmail(email)}"
+        val editor = prefs(context).edit()
+        prefs(context).all.keys.filter { it.endsWith(suffix) }.forEach { editor.remove(it) }
+        editor.apply()
+    }
+
     /** Guarda lo de la cuenta anterior (si la hay) y carga la de la nueva. */
     fun switchTo(context: Context, previousEmail: String?, newEmail: String) {
         val normalizedNew = AuthCrypto.normalizeEmail(newEmail)

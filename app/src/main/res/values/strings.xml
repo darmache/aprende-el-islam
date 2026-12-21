@@ -250,4 +250,9 @@
     <string name="auth_supabase_confirm">Cuenta creada. Revisa tu correo y confirma antes de entrar.</string>
     <string name="auth_account">Cuenta</string>
     <string name="auth_logout">Cerrar sesión</string>
+    <string name="auth_delete_account">Eliminar cuenta</string>
+    <string name="auth_delete_confirm_title">¿Eliminar tu cuenta?</string>
+    <string name="auth_delete_confirm_body">Se eliminarán tu cuenta local, tu progreso y tus favoritos de este dispositivo. Esta acción no se puede deshacer.</string>
+    <string name="auth_delete_confirm_button">Eliminar cuenta</string>
+    <string name="auth_cancel">Cancelar</string>
 </resources>

@@ -17,29 +17,41 @@ if (localPropsFile.exists()) {
 }
 val supabaseUrl = localProps["supabaseUrl"] ?: ""
 val supabaseAnonKey = localProps["supabaseAnonKey"] ?: ""
+val uploadStoreFile = localProps["uploadStoreFile"]
+val uploadStorePassword = localProps["uploadStorePassword"] ?: ""
+val uploadKeyAlias = localProps["uploadKeyAlias"] ?: "islamparatodos"
+val uploadKeyPassword = localProps["uploadKeyPassword"] ?: ""
 
 android {
     namespace = "com.islam.paratodos"
-    compileSdk = 35
+    compileSdk = 36
     buildToolsVersion = "35.0.0"
 
     defaultConfig {
         applicationId = "com.islam.paratodos"
         minSdk = 26
-        targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
+        targetSdk = 36
+        versionCode = 2
+        versionName = "1.1"
         buildConfigField("String", "SUPABASE_URL", "\"$supabaseUrl\"")
         buildConfigField("String", "SUPABASE_ANON_KEY", "\"$supabaseAnonKey\"")
     }
 
     signingConfigs {
         create("release") {
-            // نفس مفتاح التوقيع الحالي حتى يُثبّت الإصدار الجديد كتحديث فوق السابق.
-            storeFile = file(System.getProperty("user.home") + "/.android/debug.keystore")
-            storePassword = "android"
-            keyAlias = "androiddebugkey"
-            keyPassword = "android"
+            if (uploadStoreFile != null) {
+                // Clave de subida de Google Play (fuera del repositorio, en local.properties).
+                storeFile = file(uploadStoreFile)
+                storePassword = uploadStorePassword
+                keyAlias = uploadKeyAlias
+                keyPassword = uploadKeyPassword
+            } else {
+                // Sin clave de subida configurada: firma de depuración solo para pruebas locales.
+                storeFile = file(System.getProperty("user.home") + "/.android/debug.keystore")
+                storePassword = "android"
+                keyAlias = "androiddebugkey"
+                keyPassword = "android"
+            }
         }
     }
     buildTypes {

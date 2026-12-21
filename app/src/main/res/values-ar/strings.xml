@@ -250,4 +250,9 @@
     <string name="auth_supabase_confirm">تم إنشاء الحساب. راجع بريدك وأكّد قبل الدخول.</string>
     <string name="auth_account">الحساب</string>
     <string name="auth_logout">تسجيل الخروج</string>
+    <string name="auth_delete_account">حذف الحساب</string>
+    <string name="auth_delete_confirm_title">حذف حسابك؟</string>
+    <string name="auth_delete_confirm_body">سيتم حذف حسابك المحلي وتقدمك ومفضلتك من هذا الجهاز. لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="auth_delete_confirm_button">حذف الحساب</string>
+    <string name="auth_cancel">إلغاء</string>
 </resources>
