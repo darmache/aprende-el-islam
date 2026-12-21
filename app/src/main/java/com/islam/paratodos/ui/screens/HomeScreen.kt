@@ -14,6 +14,8 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -47,6 +49,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Shadow
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
@@ -259,6 +262,21 @@ private fun KaabaHeader() {
         animationSpec = tween(durationMillis = 1_600),
         label = "clockBorderColor",
     )
+    val minuteClockColor by animateColorAsState(
+        targetValue = clockPalette[(clockColorIdx + 1) % clockPalette.size],
+        animationSpec = tween(durationMillis = 1_600),
+        label = "clockMinuteColor",
+    )
+    val secondClockColor by animateColorAsState(
+        targetValue = clockPalette[(clockColorIdx + 3) % clockPalette.size],
+        animationSpec = tween(durationMillis = 1_600),
+        label = "clockSecondColor",
+    )
+    val colonClockColor by animateColorAsState(
+        targetValue = clockPalette[(clockColorIdx + 2) % clockPalette.size],
+        animationSpec = tween(durationMillis = 1_600),
+        label = "clockColonColor",
+    )
 
     Box(
         modifier = Modifier
@@ -310,18 +328,90 @@ private fun KaabaHeader() {
                     fontWeight = FontWeight.SemiBold,
                     color = Color(0xFFF3D27A),
                 )
-                Text(
+                DotMatrixCountdown(
                     text = countdown,
-                    fontSize = 46.sp,
-                    lineHeight = 50.sp,
-                    letterSpacing = 3.sp,
-                    fontFamily = FontFamily.Monospace,
-                    fontWeight = FontWeight.Bold,
-                    color = clockColor,
-                    style = TextStyle(
-                        shadow = Shadow(color = clockColor.copy(alpha = 0.85f), blurRadius = 18f),
-                    ),
+                    hourColor = clockColor,
+                    minuteColor = minuteClockColor,
+                    secondColor = secondClockColor,
+                    colonColor = colonClockColor,
                 )
+            }
+        }
+    }
+}
+
+private val digitPatterns = mapOf(
+    '0' to listOf("01110", "10001", "10011", "10101", "11001", "10001", "01110"),
+    '1' to listOf("00100", "01100", "00100", "00100", "00100", "00100", "01110"),
+    '2' to listOf("01110", "10001", "00001", "00010", "00100", "01000", "11111"),
+    '3' to listOf("11111", "00010", "00100", "00010", "00001", "10001", "01110"),
+    '4' to listOf("00010", "00110", "01010", "10010", "11111", "00010", "00010"),
+    '5' to listOf("11111", "10000", "11110", "00001", "00001", "10001", "01110"),
+    '6' to listOf("00110", "01000", "10000", "11110", "10001", "10001", "01110"),
+    '7' to listOf("11111", "00001", "00010", "00100", "01000", "01000", "01000"),
+    '8' to listOf("01110", "10001", "10001", "01110", "10001", "10001", "01110"),
+    '9' to listOf("01110", "10001", "10001", "01111", "00001", "00010", "01100"),
+)
+
+/** Reloj digital de puntos LED (estilo panel luminoso) para la cuenta regresiva. */
+@Composable
+private fun DotMatrixCountdown(
+    text: String,
+    hourColor: Color,
+    minuteColor: Color,
+    secondColor: Color,
+    colonColor: Color,
+) {
+    val totalCols = 39f
+    BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
+        val unitDp = maxWidth / totalCols
+        Canvas(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(unitDp * 7f + 6.dp),
+        ) {
+            val unit = size.width / totalCols
+            val topPad = (size.height - unit * 7f) / 2f
+            // Fondo de rejilla de puntos tenue.
+            var gx = unit * 0.25f
+            while (gx < size.width) {
+                var gy = unit * 0.25f
+                while (gy < size.height) {
+                    drawCircle(Color.White.copy(alpha = 0.055f), unit * 0.16f, Offset(gx, gy))
+                    gy += unit * 0.5f
+                }
+                gx += unit * 0.5f
+            }
+            fun dot(col: Int, row: Int, color: Color) {
+                val cx = unit * (col + 0.5f)
+                val cy = topPad + unit * (row + 0.5f)
+                drawCircle(color.copy(alpha = 0.30f), unit * 0.52f, Offset(cx, cy))
+                drawCircle(color, unit * 0.34f, Offset(cx, cy))
+            }
+            var col = 0
+            var digitOrdinal = 0
+            text.forEach { ch ->
+                if (ch == ':') {
+                    dot(col, 1, colonColor)
+                    dot(col, 5, colonColor)
+                    col += 3
+                } else {
+                    val pattern = digitPatterns[ch]
+                    val color = when (digitOrdinal / 2) {
+                        0 -> hourColor
+                        1 -> minuteColor
+                        else -> secondColor
+                    }
+                    if (pattern != null) {
+                        pattern.forEachIndexed { row, line ->
+                            line.forEachIndexed { c, pixel ->
+                                if (pixel == '1') dot(col + c, row, color)
+                            }
+                        }
+                    }
+                    digitOrdinal++
+                    col += 6
+                }
             }
         }
     }
