@@ -255,4 +255,11 @@
     <string name="auth_delete_confirm_body">سيتم حذف حسابك المحلي وتقدمك ومفضلتك من هذا الجهاز. لا يمكن التراجع عن هذا الإجراء.</string>
     <string name="auth_delete_confirm_button">حذف الحساب</string>
     <string name="auth_cancel">إلغاء</string>
+    <string name="about_privacy_policy">سياسة الخصوصية</string>
+    <string name="about_support_email">راسلنا بالبريد الإلكتروني</string>
+    <string name="settings_export_progress">تصدير التقدم</string>
+    <string name="settings_import_progress">استيراد التقدم</string>
+    <string name="settings_export_done">تم تصدير التقدم</string>
+    <string name="settings_import_done">تم استيراد التقدم</string>
+    <string name="settings_import_invalid">الملف ليس نسخة صالحة من إسلام للجميع</string>
 </resources>

@@ -1,5 +1,8 @@
 package com.islam.paratodos.ui.screens
 
+import android.widget.Toast
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.annotation.StringRes
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -54,13 +57,22 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.islam.paratodos.R
+import com.islam.paratodos.auth.AccountSync
+import com.islam.paratodos.content.ContentProgressStore
 import com.islam.paratodos.ui.lessons.LessonLang
 import com.islam.paratodos.ui.theme.AppAccent
 import com.islam.paratodos.ui.theme.AppFont
+import org.json.JSONArray
+import org.json.JSONObject
 
 private const val WHATSAPP_NUMBER = "+213770339835"
 private const val WHATSAPP_LINK = "https://wa.me/213770339835"
 private val WhatsAppGreen = Color(0xFF25D366)
+
+private fun jsonStringSet(root: JSONObject, key: String): Set<String> {
+    val arr = root.optJSONArray(key) ?: return emptySet()
+    return (0 until arr.length()).map { arr.optString(it) }.filter { it.isNotBlank() }.toSet()
+}
 
 @StringRes
 private fun AppAccent.labelRes(): Int = when (this) {
@@ -101,6 +113,57 @@ fun SettingsScreen(
     val scheme = MaterialTheme.colorScheme
     val context = LocalContext.current
     var showDeleteConfirm by remember { mutableStateOf(false) }
+    val exportDoneMsg = stringResource(R.string.settings_export_done)
+    val importDoneMsg = stringResource(R.string.settings_import_done)
+    val importInvalidMsg = stringResource(R.string.settings_import_invalid)
+    val exportLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.CreateDocument("application/json"),
+    ) { uri ->
+        if (uri != null) {
+            try {
+                val snap = ContentProgressStore.snapshot(context)
+                val root = JSONObject()
+                root.put("app", "islamparatodos")
+                root.put("version", 1)
+                root.put("opened", JSONArray(snap.opened.toList()))
+                root.put("completed", JSONArray(snap.completed.toList()))
+                root.put("favorites", JSONArray(snap.favorites.toList()))
+                root.put("last", snap.last ?: JSONObject.NULL)
+                context.contentResolver.openOutputStream(uri)?.use {
+                    it.write(root.toString(2).toByteArray(Charsets.UTF_8))
+                }
+                Toast.makeText(context, exportDoneMsg, Toast.LENGTH_SHORT).show()
+            } catch (e: Exception) {
+                Toast.makeText(context, importInvalidMsg, Toast.LENGTH_LONG).show()
+            }
+        }
+    }
+    val importLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.OpenDocument(),
+    ) { uri ->
+        if (uri != null) {
+            try {
+                val text = context.contentResolver.openInputStream(uri)
+                    ?.bufferedReader(Charsets.UTF_8)?.use { it.readText() }
+                    ?: throw IllegalArgumentException("empty")
+                val root = JSONObject(text)
+                require(root.optString("app") == "islamparatodos")
+                ContentProgressStore.restore(
+                    context,
+                    ContentProgressStore.ProgressSnapshot(
+                        opened = jsonStringSet(root, "opened"),
+                        completed = jsonStringSet(root, "completed"),
+                        favorites = jsonStringSet(root, "favorites"),
+                        last = root.optString("last").takeIf { it.isNotBlank() },
+                    ),
+                )
+                accountEmail?.let { AccountSync.saveFor(context, it) }
+                Toast.makeText(context, importDoneMsg, Toast.LENGTH_SHORT).show()
+            } catch (e: Exception) {
+                Toast.makeText(context, importInvalidMsg, Toast.LENGTH_LONG).show()
+            }
+        }
+    }
 
     Column(
         modifier = Modifier
@@ -392,6 +455,12 @@ fun SettingsScreen(
                         }
                     },
                 )
+            }
+            TextButton(onClick = { exportLauncher.launch("islamparatodos-progress.json") }) {
+                Text(stringResource(R.string.settings_export_progress))
+            }
+            TextButton(onClick = { importLauncher.launch(arrayOf("application/json")) }) {
+                Text(stringResource(R.string.settings_import_progress))
             }
 
             Spacer(modifier = Modifier.height(10.dp))

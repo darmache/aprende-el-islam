@@ -255,4 +255,11 @@
     <string name="auth_delete_confirm_body">Se eliminarán tu cuenta local, tu progreso y tus favoritos de este dispositivo. Esta acción no se puede deshacer.</string>
     <string name="auth_delete_confirm_button">Eliminar cuenta</string>
     <string name="auth_cancel">Cancelar</string>
+    <string name="about_privacy_policy">Política de privacidad</string>
+    <string name="about_support_email">Escríbenos por correo</string>
+    <string name="settings_export_progress">Exportar progreso</string>
+    <string name="settings_import_progress">Importar progreso</string>
+    <string name="settings_export_done">Progreso exportado</string>
+    <string name="settings_import_done">Progreso importado</string>
+    <string name="settings_import_invalid">El archivo no es una copia válida de Islam Para Todos</string>
 </resources>
