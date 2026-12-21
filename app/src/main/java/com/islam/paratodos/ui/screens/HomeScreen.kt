@@ -35,8 +35,11 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -45,6 +48,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
@@ -58,6 +62,15 @@ import com.islam.paratodos.ui.components.IslamicLogo
 import com.islam.paratodos.ui.homeSections
 import com.islam.paratodos.ui.theme.Navy
 import com.islam.paratodos.ui.theme.Rose
+import com.islam.paratodos.prayer.PrayerSettings
+import com.islam.paratodos.prayer.PrayerTimesCalculator
+import kotlinx.coroutines.delay
+import java.time.Duration
+import java.time.Instant
+import java.time.LocalDateTime
+import java.time.ZoneId
+import java.time.format.DateTimeFormatter
+import java.util.Locale
 import com.islam.paratodos.ui.theme.currentIconPrimary
 import com.islam.paratodos.ui.theme.currentIconSecondary
 
@@ -177,9 +190,48 @@ private fun HomeTopBar(
     }
 }
 
-/** Imagen de la Kaaba con esquinas redondeadas. */
+/** Imagen de la Kaaba con reloj digital regresivo hacia la próxima oración. */
 @Composable
 private fun KaabaHeader() {
+    val context = LocalContext.current
+    var nowMillis by remember { mutableLongStateOf(System.currentTimeMillis()) }
+    LaunchedEffect(Unit) {
+        while (true) {
+            delay(1_000)
+            nowMillis = System.currentTimeMillis()
+        }
+    }
+    val loc = PrayerSettings.location(context)
+    val zone = remember(loc.zoneId) {
+        runCatching { ZoneId.of(loc.zoneId) }.getOrDefault(ZoneId.systemDefault())
+    }
+    val now = LocalDateTime.ofInstant(Instant.ofEpochMilli(nowMillis), zone)
+    val todayTimes = PrayerTimesCalculator.compute(
+        now.toLocalDate(), loc.latitude, loc.longitude, zone, PrayerSettings.method(context),
+    )
+    val nextIdx = (0..4).firstOrNull { todayTimes.at(it).isAfter(now.toLocalTime()) }
+    val nextDateTime = if (nextIdx != null) {
+        todayTimes.at(nextIdx).atDate(now.toLocalDate())
+    } else {
+        val tomorrow = now.toLocalDate().plusDays(1)
+        PrayerTimesCalculator.compute(
+            tomorrow, loc.latitude, loc.longitude, zone, PrayerSettings.method(context),
+        ).fajr.atDate(tomorrow)
+    }
+    val shownIdx = nextIdx ?: 0
+    val remaining = Duration.between(now, nextDateTime).seconds.coerceAtLeast(0)
+    val countdown = "%02d:%02d:%02d".format(remaining / 3600, (remaining % 3600) / 60, remaining % 60)
+    val prayerName = stringResource(
+        listOf(
+            R.string.prayer_name_fajr, R.string.prayer_name_dhuhr, R.string.prayer_name_asr,
+            R.string.prayer_name_maghrib, R.string.prayer_name_isha,
+        )[shownIdx],
+    )
+    val locale = runCatching { context.resources.configuration.locales.get(0) ?: Locale.getDefault() }
+        .getOrDefault(Locale.getDefault())
+    val nextTimeText = nextDateTime.toLocalTime()
+        .format(DateTimeFormatter.ofPattern("h:mm a", locale))
+
     Box(
         modifier = Modifier
             .fillMaxWidth()
@@ -199,11 +251,35 @@ private fun KaabaHeader() {
                     Brush.verticalGradient(
                         colors = listOf(
                             Color.Transparent,
-                            Color.Black.copy(alpha = 0.22f),
+                            Color.Black.copy(alpha = 0.35f),
                         ),
                     ),
                 ),
         )
+        Column(
+            horizontalAlignment = Alignment.CenterHorizontally,
+            modifier = Modifier
+                .align(Alignment.BottomCenter)
+                .padding(bottom = 10.dp)
+                .clip(RoundedCornerShape(16.dp))
+                .background(Color.Black.copy(alpha = 0.48f))
+                .padding(horizontal = 18.dp, vertical = 8.dp),
+        ) {
+            Text(
+                text = stringResource(R.string.prayer_times_next) + " · " + prayerName + " · " + nextTimeText,
+                fontSize = 12.5.sp,
+                fontWeight = FontWeight.SemiBold,
+                color = Color(0xFFF3D27A),
+            )
+            Text(
+                text = countdown,
+                fontSize = 27.sp,
+                lineHeight = 30.sp,
+                fontFamily = FontFamily.Monospace,
+                fontWeight = FontWeight.Bold,
+                color = Color.White,
+            )
+        }
     }
 }
 
