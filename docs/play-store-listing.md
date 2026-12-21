@@ -1,5 +1,9 @@
 # Islam Para Todos — Textos e instrucciones para Google Play
 
+## Contacto del desarrollador
+
+- Correo de soporte (campo Developer contact en Play Console): micaminoalislammx@gmail.com
+
 ## URLs
 
 - Política de privacidad: https://telegra.ph/Política-de-privacidad--Islam-Para-Todos-12-21
