@@ -10,6 +10,7 @@ import android.hardware.SensorEvent
 import android.hardware.SensorEventListener
 import android.hardware.SensorManager
 import android.location.LocationManager
+import android.media.MediaPlayer
 import android.os.Build
 import android.widget.Toast
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -29,7 +30,11 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.Stop
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
@@ -111,6 +116,14 @@ fun PrayerTimesCard(langAr: Boolean) {
     var enabled by remember { mutableStateOf(PrayerSettings.notificationsEnabled(context)) }
     var showCities by remember { mutableStateOf(false) }
     var nowMillis by remember { mutableLongStateOf(System.currentTimeMillis()) }
+    var adhanPlayer by remember { mutableStateOf<MediaPlayer?>(null) }
+    var adhanPlaying by remember { mutableStateOf(false) }
+    DisposableEffect(Unit) {
+        onDispose {
+            adhanPlayer?.release()
+            adhanPlayer = null
+        }
+    }
     val locationDeniedMsg = stringResource(R.string.prayer_location_denied)
 
     LaunchedEffect(Unit) {
@@ -347,6 +360,50 @@ fun PrayerTimesCard(langAr: Boolean) {
                         persist()
                     }
                 },
+            )
+        }
+
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.Center,
+            modifier = Modifier
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(percent = 50))
+                .background(scheme.primaryContainer)
+                .clickable {
+                    if (adhanPlaying) {
+                        adhanPlayer?.stop()
+                        adhanPlayer?.release()
+                        adhanPlayer = null
+                        adhanPlaying = false
+                    } else {
+                        val player = adhanPlayer ?: MediaPlayer.create(context, R.raw.adhan).also { p ->
+                            p.setOnCompletionListener {
+                                adhanPlaying = false
+                                p.release()
+                                adhanPlayer = null
+                            }
+                        }
+                        adhanPlayer = player
+                        player.start()
+                        adhanPlaying = true
+                    }
+                }
+                .padding(vertical = 10.dp),
+        ) {
+            Icon(
+                imageVector = if (adhanPlaying) Icons.Rounded.Stop else Icons.Rounded.PlayArrow,
+                contentDescription = null,
+                tint = scheme.onPrimaryContainer,
+            )
+            Text(
+                text = stringResource(
+                    if (adhanPlaying) R.string.prayer_adhan_stop else R.string.prayer_adhan_play,
+                ),
+                fontSize = 14.5.sp,
+                fontWeight = FontWeight.SemiBold,
+                color = scheme.onPrimaryContainer,
+                modifier = Modifier.padding(start = 8.dp),
             )
         }
 

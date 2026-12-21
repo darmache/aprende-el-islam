@@ -283,6 +283,8 @@
     <string name="prayer_qibla_angle">القبلة: %1$.0f°</string>
     <string name="prayer_qibla_kaaba">الكعبة</string>
     <string name="prayer_countdown">المتبقي: %1$s</string>
+    <string name="prayer_adhan_play">تشغيل الأذان</string>
+    <string name="prayer_adhan_stop">إيقاف الأذان</string>
     <string name="auth_err_invalid_code">كود الاسترداد غير صحيح.</string>
     <string name="auth_forgot_password">نسيت كلمة المرور؟</string>
     <string name="auth_recovery_title">استعادة الوصول</string>

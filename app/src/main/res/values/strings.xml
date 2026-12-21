@@ -283,6 +283,8 @@
     <string name="prayer_qibla_angle">Qibla: %1$.0f°</string>
     <string name="prayer_qibla_kaaba">Kaaba</string>
     <string name="prayer_countdown">Falta: %1$s</string>
+    <string name="prayer_adhan_play">Reproducir el adhan</string>
+    <string name="prayer_adhan_stop">Detener el adhan</string>
     <string name="auth_err_invalid_code">Código de recuperación incorrecto.</string>
     <string name="auth_forgot_password">¿Olvidaste tu contraseña?</string>
     <string name="auth_recovery_title">Recuperar acceso</string>
