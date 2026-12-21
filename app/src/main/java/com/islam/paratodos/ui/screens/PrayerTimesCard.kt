@@ -90,7 +90,9 @@ fun PrayerTimesCard(langAr: Boolean) {
     }
 
     val city = latinAmericaCities[cityIndex]
-    val zone = remember(city.timeZone) { ZoneId.of(city.timeZone) }
+    val zone = remember(city.timeZone) {
+        runCatching { ZoneId.of(city.timeZone) }.getOrDefault(ZoneId.systemDefault())
+    }
     val nowInCity = remember(nowMillis, zone) { LocalDateTime.ofInstant(
         java.time.Instant.ofEpochMilli(nowMillis), zone) }
     val times = remember(cityIndex, method, nowInCity.toLocalDate()) {

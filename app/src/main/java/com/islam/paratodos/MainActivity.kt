@@ -15,7 +15,19 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalClipboardManager
 import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.unit.sp
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.LayoutDirection
@@ -72,6 +84,7 @@ class MainActivity : ComponentActivity() {
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        CrashLogger.install(this)
         super.onCreate(savedInstanceState)
         pendingDeepLink = intent?.dataString
         enableEdgeToEdge()
@@ -103,10 +116,17 @@ class MainActivity : ComponentActivity() {
                 mutableStateOf(
                     LessonLang.from(
                         prefs.getString(KEY_UI_LANGUAGE, null)
-                            ?: resources.configuration.locales[0].language,
+                            ?: runCatching { resources.configuration.locales.get(0)?.language }
+                                .getOrNull()
+                            ?: "es",
                     ),
                 )
             }
+
+            var crashReport by remember {
+                mutableStateOf(CrashLogger.read(this@MainActivity))
+            }
+            val clipboard = LocalClipboardManager.current
 
             var sessionEmail by remember {
                 mutableStateOf(AuthStore.currentEmail(this@MainActivity))
@@ -165,7 +185,8 @@ class MainActivity : ComponentActivity() {
             // Aplicar barra de estado y navegación según el modo claro/oscuro, inmediatamente.
             LaunchedEffect(darkMode, onWelcome) {
                 val dark = darkMode || onWelcome
-                this@MainActivity.enableEdgeToEdge(
+                runCatching {
+                    this@MainActivity.enableEdgeToEdge(
                     statusBarStyle = if (dark) {
                         SystemBarStyle.dark(Color.TRANSPARENT)
                     } else {
@@ -176,7 +197,8 @@ class MainActivity : ComponentActivity() {
                     } else {
                         SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT)
                     },
-                )
+                    )
+                }
             }
 
             // تطبيق اللغة المختارة على كل التطبيق فوراً (نصوص + اتجاه الكتابة).
@@ -211,6 +233,48 @@ class MainActivity : ComponentActivity() {
                     },
                 ),
             ) {
+                crashReport?.let { report ->
+                    AlertDialog(
+                        onDismissRequest = {
+                            CrashLogger.clear(this@MainActivity)
+                            crashReport = null
+                        },
+                        title = { Text(stringResource(R.string.crash_report_title)) },
+                        text = {
+                            Column(
+                                modifier = Modifier.verticalScroll(rememberScrollState()),
+                            ) {
+                                Text(
+                                    text = report,
+                                    fontSize = 11.sp,
+                                    fontFamily = FontFamily.Monospace,
+                                )
+                            }
+                        },
+                        confirmButton = {
+                            TextButton(
+                                onClick = {
+                                    clipboard.setText(AnnotatedString(report))
+                                    CrashLogger.clear(this@MainActivity)
+                                    crashReport = null
+                                },
+                            ) {
+                                Text(stringResource(R.string.crash_report_copy))
+                            }
+                        },
+                        dismissButton = {
+                            TextButton(
+                                onClick = {
+                                    CrashLogger.clear(this@MainActivity)
+                                    crashReport = null
+                                },
+                            ) {
+                                Text(stringResource(R.string.crash_report_dismiss))
+                            }
+                        },
+                    )
+                }
+
                 if (sessionEmail == null) {
                     LoginScreen(onAuthenticated = { sessionEmail = it })
                 } else {
