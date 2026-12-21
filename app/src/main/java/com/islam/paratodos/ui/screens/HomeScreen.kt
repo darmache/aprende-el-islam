@@ -235,7 +235,7 @@ private fun KaabaHeader() {
     Box(
         modifier = Modifier
             .fillMaxWidth()
-            .height(150.dp)
+            .height(178.dp)
             .clip(RoundedCornerShape(20.dp)),
     ) {
         Image(
@@ -260,21 +260,22 @@ private fun KaabaHeader() {
             horizontalAlignment = Alignment.CenterHorizontally,
             modifier = Modifier
                 .align(Alignment.BottomCenter)
-                .padding(bottom = 10.dp)
-                .clip(RoundedCornerShape(16.dp))
-                .background(Color.Black.copy(alpha = 0.48f))
-                .padding(horizontal = 18.dp, vertical = 8.dp),
+                .padding(bottom = 12.dp)
+                .clip(RoundedCornerShape(20.dp))
+                .background(Color.Black.copy(alpha = 0.52f))
+                .padding(horizontal = 28.dp, vertical = 12.dp),
         ) {
             Text(
                 text = stringResource(R.string.prayer_times_next) + " · " + prayerName + " · " + nextTimeText,
-                fontSize = 12.5.sp,
+                fontSize = 16.sp,
                 fontWeight = FontWeight.SemiBold,
                 color = Color(0xFFF3D27A),
             )
             Text(
                 text = countdown,
-                fontSize = 27.sp,
-                lineHeight = 30.sp,
+                fontSize = 42.sp,
+                lineHeight = 46.sp,
+                letterSpacing = 2.sp,
                 fontFamily = FontFamily.Monospace,
                 fontWeight = FontWeight.Bold,
                 color = Color.White,
