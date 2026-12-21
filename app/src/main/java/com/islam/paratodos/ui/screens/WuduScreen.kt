@@ -575,11 +575,7 @@ fun WuduScreen(
         step.asset
     }
     val bitmap = remember(imagePath) {
-        try {
-            context.assets.open(imagePath).use { BitmapFactory.decodeStream(it) }
-        } catch (_: Exception) {
-            null
-        }
+        decodeAssetBitmap(context, imagePath)
     }
 
     Column(

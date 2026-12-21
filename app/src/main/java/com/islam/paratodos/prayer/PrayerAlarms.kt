@@ -74,6 +74,14 @@ object PrayerAlarms {
     /** Programa los próximos 7 días con alarmas exactas del sistema (setAlarmClock). */
     fun schedule(context: Context) {
         if (!PrayerSettings.notificationsEnabled(context)) return
+        try {
+            scheduleInternal(context)
+        } catch (_: Exception) {
+            // Un fallo al programar avisos jamás debe cerrar la app.
+        }
+    }
+
+    private fun scheduleInternal(context: Context) {
         ensureChannel(context)
         val am = context.getSystemService(AlarmManager::class.java) ?: return
         val city = PrayerSettings.city(context)

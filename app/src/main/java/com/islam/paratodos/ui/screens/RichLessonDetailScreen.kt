@@ -828,9 +828,7 @@ private fun RichBlock(
         BlockType.IMAGE -> {
             val context = LocalContext.current
             val bitmap = remember(block.text) {
-                runCatching {
-                    context.assets.open(block.text).use { BitmapFactory.decodeStream(it) }
-                }.getOrNull()
+                decodeAssetBitmap(context, block.text)
             }
             if (bitmap != null) {
                 Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {

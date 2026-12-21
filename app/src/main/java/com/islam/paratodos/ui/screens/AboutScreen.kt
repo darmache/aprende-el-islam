@@ -1,7 +1,9 @@
 package com.islam.paratodos.ui.screens
 
+import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import android.widget.Toast
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -55,6 +57,22 @@ private val WhatsAppGreen = Color(0xFF25D366)
 private const val SUPPORT_EMAIL = "micaminoalislammx@gmail.com"
 private const val PRIVACY_POLICY_URL =
     "https://telegra.ph/Política-de-privacidad--Islam-Para-Todos-12-21"
+
+/**
+ * Abre un enlace externo sin cerrar nunca la app: el contexto local es un
+ * ContextWrapper localizado (no una Activity), así que sin
+ * FLAG_ACTIVITY_NEW_TASK Android lanzaría AndroidRuntimeException y la app
+ * se cerraría al pulsar (mismo fallo que ya tenía el botón de WhatsApp).
+ * Si no hay app que lo abra, se avisa con un Toast en vez de cerrar.
+ */
+private fun openExternal(context: Context, intent: Intent) {
+    intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+    try {
+        context.startActivity(intent)
+    } catch (_: Exception) {
+        Toast.makeText(context, R.string.about_open_failed, Toast.LENGTH_LONG).show()
+    }
+}
 
 /**
  * Pantalla «Acerca de»: presentación de la aplicación, su misión,
@@ -247,14 +265,15 @@ fun AboutScreen(onBack: () -> Unit) {
             Spacer(modifier = Modifier.height(12.dp))
             TextButton(
                 onClick = {
-                    context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(PRIVACY_POLICY_URL)))
+                    openExternal(context, Intent(Intent.ACTION_VIEW, Uri.parse(PRIVACY_POLICY_URL)))
                 },
             ) {
                 Text(stringResource(R.string.about_privacy_policy))
             }
             TextButton(
                 onClick = {
-                    context.startActivity(
+                    openExternal(
+                        context,
                         Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:$SUPPORT_EMAIL")),
                     )
                 },

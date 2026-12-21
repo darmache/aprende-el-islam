@@ -1269,11 +1269,7 @@ private fun PrayerStepRow(
     val clipboard = LocalClipboardManager.current
     val imagePath = if (female && step.imageFemale.isNotBlank()) step.imageFemale else step.image
     val bitmap = remember(imagePath) {
-        try {
-            context.assets.open(imagePath).use { BitmapFactory.decodeStream(it) }
-        } catch (_: Exception) {
-            null
-        }
+        decodeAssetBitmap(context, imagePath)
     }
     val instruction = stepInstruction(step.kind, step.rakah, langAr)
     val lines = recitationLines(step.kind, step.rakah)
