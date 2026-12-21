@@ -15,6 +15,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.activity.compose.LocalActivityResultRegistryOwner
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -211,6 +212,11 @@ class MainActivity : ComponentActivity() {
                 this@MainActivity.createConfigurationContext(config)
             }
             CompositionLocalProvider(
+                // Explicitly provide the activity-result owner: without it,
+                // rememberLauncherForActivityResult (export/import and the
+                // notification-permission request) throws
+                // IllegalStateException inside navigation destinations.
+                LocalActivityResultRegistryOwner provides this@MainActivity,
                 LocalContext provides localizedContext,
                 LocalConfiguration provides localizedContext.resources.configuration,
                 LocalLayoutDirection provides if (uiLanguage.rtl) {
