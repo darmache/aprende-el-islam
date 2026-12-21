@@ -13,6 +13,7 @@ enum class AuthResult {
     NETWORK_ERROR,
     EMAIL_CONFIRM_REQUIRED,
     SUPABASE_ERROR,
+    INVALID_RECOVERY_CODE,
 }
 
 /**
@@ -66,9 +67,89 @@ object AuthStore {
         accounts(context).edit()
             .remove("salt:$normalized")
             .remove("hash:$normalized")
+            .remove("rec_salt:$normalized")
+            .remove("rec_hash:$normalized")
             .apply()
         logout(context)
         return true
+    }
+
+    // Código de recuperación mostrado una sola vez tras registrarse.
+    private var pendingRecoveryCode: String? = null
+
+    fun takePendingRecoveryCode(): String? {
+        val code = pendingRecoveryCode
+        pendingRecoveryCode = null
+        return code
+    }
+
+    private fun newRecoveryCode(): String {
+        val alphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
+        val random = java.security.SecureRandom()
+        return (1..8).map { alphabet[random.nextInt(alphabet.length)] }.joinToString("")
+    }
+
+    private fun storeRecoveryCode(context: Context, normalizedEmail: String, code: String) {
+        val salt = AuthCrypto.randomSalt()
+        val hash = AuthCrypto.hashPassword(code, salt)
+        accounts(context).edit()
+            .putString("rec_salt:$normalizedEmail", Base64.getEncoder().encodeToString(salt))
+            .putString("rec_hash:$normalizedEmail", Base64.getEncoder().encodeToString(hash))
+            .apply()
+    }
+
+    /** Crea (o rota) el código de recuperación de la cuenta activa. */
+    fun createRecoveryCode(context: Context): String? {
+        val normalized = AuthCrypto.normalizeEmail(currentEmail(context) ?: return null)
+        if (!accounts(context).contains("salt:$normalized")) return null
+        val code = newRecoveryCode()
+        storeRecoveryCode(context, normalized, code)
+        return code
+    }
+
+    fun changePassword(context: Context, current: String, newPassword: String): AuthResult {
+        val email = currentEmail(context) ?: return AuthResult.NO_ACCOUNT
+        if (newPassword.length < MIN_PASSWORD_LENGTH) return AuthResult.WEAK_PASSWORD
+        if (login(context, email, current) != AuthResult.SUCCESS) return AuthResult.WRONG_PASSWORD
+        val normalized = AuthCrypto.normalizeEmail(email)
+        val salt = AuthCrypto.randomSalt()
+        val hash = AuthCrypto.hashPassword(newPassword, salt)
+        accounts(context).edit()
+            .putString("salt:$normalized", Base64.getEncoder().encodeToString(salt))
+            .putString("hash:$normalized", Base64.getEncoder().encodeToString(hash))
+            .apply()
+        return AuthResult.SUCCESS
+    }
+
+    /** Restablece la contraseña con el código de recuperación (un solo uso). */
+    fun resetPasswordWithRecovery(
+        context: Context,
+        emailRaw: String,
+        codeRaw: String,
+        newPassword: String,
+    ): AuthResult {
+        val normalized = AuthCrypto.normalizeEmail(emailRaw)
+        if (!AuthCrypto.isValidEmail(normalized)) return AuthResult.INVALID_EMAIL
+        if (newPassword.length < MIN_PASSWORD_LENGTH) return AuthResult.WEAK_PASSWORD
+        val prefs = accounts(context)
+        if (!prefs.contains("salt:$normalized")) return AuthResult.NO_ACCOUNT
+        val recSaltEncoded = prefs.getString("rec_salt:$normalized", null)
+            ?: return AuthResult.INVALID_RECOVERY_CODE
+        val recHashEncoded = prefs.getString("rec_hash:$normalized", null)
+            ?: return AuthResult.INVALID_RECOVERY_CODE
+        val code = codeRaw.uppercase().replace("-", "").replace(" ", "").trim()
+        val recSalt = Base64.getDecoder().decode(recSaltEncoded)
+        val recHash = Base64.getDecoder().decode(recHashEncoded)
+        if (!AuthCrypto.verify(code, recSalt, recHash)) return AuthResult.INVALID_RECOVERY_CODE
+        val salt = AuthCrypto.randomSalt()
+        val hash = AuthCrypto.hashPassword(newPassword, salt)
+        prefs.edit()
+            .putString("salt:$normalized", Base64.getEncoder().encodeToString(salt))
+            .putString("hash:$normalized", Base64.getEncoder().encodeToString(hash))
+            .remove("rec_salt:$normalized")
+            .remove("rec_hash:$normalized")
+            .apply()
+        return AuthResult.SUCCESS
     }
 
     fun register(context: Context, email: String, password: String): AuthResult {
@@ -84,6 +165,9 @@ object AuthStore {
             .putString(saltKey, Base64.getEncoder().encodeToString(salt))
             .putString("hash:$normalized", Base64.getEncoder().encodeToString(hash))
             .apply()
+        val code = newRecoveryCode()
+        storeRecoveryCode(context, normalized, code)
+        pendingRecoveryCode = code
         session(context).edit().putString(KEY_SESSION_EMAIL, normalized).apply()
         return AuthResult.SUCCESS
     }

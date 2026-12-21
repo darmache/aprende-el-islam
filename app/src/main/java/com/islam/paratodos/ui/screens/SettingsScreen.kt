@@ -35,6 +35,7 @@ import androidx.compose.material.icons.rounded.TextFields
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -58,6 +59,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.islam.paratodos.R
 import com.islam.paratodos.auth.AccountSync
+import com.islam.paratodos.auth.AuthResult
+import com.islam.paratodos.auth.AuthStore
 import com.islam.paratodos.content.ContentProgressStore
 import com.islam.paratodos.ui.lessons.LessonLang
 import com.islam.paratodos.ui.theme.AppAccent
@@ -113,6 +116,14 @@ fun SettingsScreen(
     val scheme = MaterialTheme.colorScheme
     val context = LocalContext.current
     var showDeleteConfirm by remember { mutableStateOf(false) }
+    var showChangePw by remember { mutableStateOf(false) }
+    var showRecoveryDialog by remember { mutableStateOf(false) }
+    var curPw by remember { mutableStateOf("") }
+    var newPwCh by remember { mutableStateOf("") }
+    var createdCode by remember { mutableStateOf<String?>(null) }
+    val pwChangedMsg = stringResource(R.string.auth_password_changed)
+    val pwWrongMsg = stringResource(R.string.auth_err_wrong_password)
+    val pwWeakMsg = stringResource(R.string.auth_err_weak_password)
     val exportDoneMsg = stringResource(R.string.settings_export_done)
     val importDoneMsg = stringResource(R.string.settings_import_done)
     val importInvalidMsg = stringResource(R.string.settings_import_invalid)
@@ -461,6 +472,97 @@ fun SettingsScreen(
             }
             TextButton(onClick = { importLauncher.launch(arrayOf("application/json")) }) {
                 Text(stringResource(R.string.settings_import_progress))
+            }
+            TextButton(onClick = { showChangePw = true }) {
+                Text(stringResource(R.string.auth_change_password))
+            }
+            TextButton(
+                onClick = {
+                    createdCode = null
+                    showRecoveryDialog = true
+                },
+            ) {
+                Text(stringResource(R.string.auth_recovery_code_create))
+            }
+
+            if (showChangePw) {
+                AlertDialog(
+                    onDismissRequest = { showChangePw = false },
+                    title = { Text(stringResource(R.string.auth_change_password)) },
+                    text = {
+                        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                            OutlinedTextField(
+                                value = curPw,
+                                onValueChange = { curPw = it },
+                                label = { Text(stringResource(R.string.auth_current_password)) },
+                                singleLine = true,
+                                modifier = Modifier.fillMaxWidth(),
+                            )
+                            OutlinedTextField(
+                                value = newPwCh,
+                                onValueChange = { newPwCh = it },
+                                label = { Text(stringResource(R.string.auth_new_password_label)) },
+                                singleLine = true,
+                                modifier = Modifier.fillMaxWidth(),
+                            )
+                        }
+                    },
+                    confirmButton = {
+                        TextButton(
+                            onClick = {
+                                when (AuthStore.changePassword(context, curPw, newPwCh)) {
+                                    AuthResult.SUCCESS -> {
+                                        showChangePw = false
+                                        curPw = ""
+                                        newPwCh = ""
+                                        Toast.makeText(context, pwChangedMsg, Toast.LENGTH_SHORT).show()
+                                    }
+                                    AuthResult.WEAK_PASSWORD ->
+                                        Toast.makeText(context, pwWeakMsg, Toast.LENGTH_LONG).show()
+                                    else ->
+                                        Toast.makeText(context, pwWrongMsg, Toast.LENGTH_LONG).show()
+                                }
+                            },
+                        ) {
+                            Text(stringResource(R.string.auth_done))
+                        }
+                    },
+                    dismissButton = {
+                        TextButton(onClick = { showChangePw = false }) {
+                            Text(stringResource(R.string.auth_cancel))
+                        }
+                    },
+                )
+            }
+
+            if (showRecoveryDialog) {
+                AlertDialog(
+                    onDismissRequest = { showRecoveryDialog = false },
+                    title = { Text(stringResource(R.string.auth_recovery_save_title)) },
+                    text = {
+                        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                            Text(stringResource(R.string.auth_recovery_save_body))
+                            createdCode?.let { code ->
+                                Text(
+                                    text = code,
+                                    fontSize = 22.sp,
+                                    fontWeight = FontWeight.Bold,
+                                    color = MaterialTheme.colorScheme.primary,
+                                )
+                            }
+                            TextButton(
+                                onClick = { createdCode = AuthStore.createRecoveryCode(context) },
+                            ) {
+                                Text(stringResource(R.string.auth_recovery_code_create))
+                            }
+                        }
+                    },
+                    confirmButton = {
+                        TextButton(onClick = { showRecoveryDialog = false }) {
+                            Text(stringResource(R.string.auth_done))
+                        }
+                    },
+                )
             }
 
             Spacer(modifier = Modifier.height(10.dp))

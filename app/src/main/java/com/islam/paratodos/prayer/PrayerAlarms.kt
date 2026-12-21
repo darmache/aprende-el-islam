@@ -7,7 +7,8 @@ import android.app.PendingIntent
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
-import android.media.RingtoneManager
+import android.media.AudioAttributes
+import android.net.Uri
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import com.islam.paratodos.MainActivity
@@ -16,7 +17,7 @@ import java.time.LocalDate
 import java.time.ZoneId
 
 private const val PREFS = "prayer_times_v1"
-private const val CHANNEL_ID = "prayer_times"
+private const val CHANNEL_ID = "prayer_times_v2"
 private const val BASE_CODE = 7200
 private const val DAYS_AHEAD = 7
 
@@ -58,7 +59,15 @@ object PrayerAlarms {
             context.getString(R.string.prayer_notif_channel),
             NotificationManager.IMPORTANCE_HIGH,
         )
-        channel.setSound(RingtoneManager.getDefaultUri(RingtoneManager.TYPE_NOTIFICATION), null)
+        // Adhan incluido en la app (res/raw/adhan.mp3, grabación de llamada a la oración).
+        val adhanUri = Uri.parse("android.resource://${context.packageName}/${R.raw.adhan}")
+        channel.setSound(
+            adhanUri,
+            AudioAttributes.Builder()
+                .setUsage(AudioAttributes.USAGE_NOTIFICATION)
+                .setContentType(AudioAttributes.CONTENT_TYPE_MUSIC)
+                .build(),
+        )
         nm.createNotificationChannel(channel)
     }
 
