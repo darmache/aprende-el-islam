@@ -12,6 +12,8 @@ import android.hardware.SensorManager
 import android.location.LocationManager
 import android.media.MediaPlayer
 import android.os.Build
+import android.os.VibrationEffect
+import android.os.Vibrator
 import android.widget.Toast
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -579,6 +581,19 @@ private fun QiblaCompass(
     val scheme = MaterialTheme.colorScheme
     val qibla = remember(latitude, longitude) { PrayerMath.qiblaAngle(latitude, longitude) }
     var azimuth by remember { mutableFloatStateOf(0f) }
+    val angularDiff = kotlin.math.abs(((qibla - azimuth + 540f) % 360f) - 180f)
+    val aligned = angularDiff <= 3f
+    var wasAligned by remember { mutableStateOf(false) }
+    LaunchedEffect(aligned) {
+        if (aligned && !wasAligned) {
+            runCatching {
+                context.getSystemService(Vibrator::class.java)?.vibrate(
+                    VibrationEffect.createOneShot(160, VibrationEffect.DEFAULT_AMPLITUDE),
+                )
+            }
+        }
+        wasAligned = aligned
+    }
 
     DisposableEffect(latitude, longitude) {
         val sensorManager = context.getSystemService(SensorManager::class.java)
@@ -648,7 +663,11 @@ private fun QiblaCompass(
                     center.x + (radius - 20.dp.toPx()) * sin(qr).toFloat(),
                     center.y - (radius - 20.dp.toPx()) * cos(qr).toFloat(),
                 )
-                drawCircle(Color(0xFFB91C1C), radius = 9.dp.toPx(), center = qPos)
+                val markerColor = if (aligned) Color(0xFF22C55E) else Color(0xFFB91C1C)
+                if (aligned) {
+                    drawCircle(markerColor.copy(alpha = 0.35f), radius = 15.dp.toPx(), center = qPos)
+                }
+                drawCircle(markerColor, radius = 9.dp.toPx(), center = qPos)
                 drawCircle(Color.White, radius = 3.dp.toPx(), center = qPos)
             }
             // Etiqueta de la Kaaba en posición de pantalla (sin rotar).
@@ -674,7 +693,7 @@ private fun QiblaCompass(
             text = angleLabel,
             fontSize = 14.sp,
             fontWeight = FontWeight.SemiBold,
-            color = scheme.onSurface,
+            color = if (aligned) Color(0xFF22C55E) else scheme.onSurface,
         )
     }
 }
