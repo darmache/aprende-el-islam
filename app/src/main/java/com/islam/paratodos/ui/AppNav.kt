@@ -164,7 +164,7 @@ fun AppNav(
     LaunchedEffect(deepLink) {
         val link = deepLink ?: return@LaunchedEffect
         val target = run {
-            val raw = link.substringAfter("islamparatodos://", "").trim('/')
+            val raw = link.substringAfter("://", "").trim('/')
             val parts = raw.split('/').filter { it.isNotBlank() }
             when (parts.firstOrNull()?.lowercase()) {
                 "seccion", "section" -> {
