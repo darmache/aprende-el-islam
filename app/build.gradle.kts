@@ -31,8 +31,8 @@ android {
         applicationId = "com.aprendeelislam.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 3
-        versionName = "1.2"
+        versionCode = 4
+        versionName = "1.3"
         buildConfigField("String", "SUPABASE_URL", "\"$supabaseUrl\"")
         buildConfigField("String", "SUPABASE_ANON_KEY", "\"$supabaseAnonKey\"")
     }
@@ -52,6 +52,9 @@ android {
                 keyAlias = "androiddebugkey"
                 keyPassword = "android"
             }
+            // Firma V1+V2: máxima compatibilidad de instalación en Android 14/15/16.
+            enableV1Signing = true
+            enableV2Signing = true
         }
     }
     buildTypes {
