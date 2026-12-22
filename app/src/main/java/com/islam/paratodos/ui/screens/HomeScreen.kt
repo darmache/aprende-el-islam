@@ -29,6 +29,7 @@ import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.itemsIndexed
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.DarkMode
@@ -72,6 +73,7 @@ import com.islam.paratodos.ui.components.IslamicLogo
 import com.islam.paratodos.ui.homeSections
 import com.islam.paratodos.ui.theme.Navy
 import com.islam.paratodos.ui.theme.Rose
+import com.islam.paratodos.prayer.HomeClockSettings
 import com.islam.paratodos.prayer.PrayerSettings
 import com.islam.paratodos.prayer.PrayerTimesCalculator
 import kotlinx.coroutines.delay
@@ -242,7 +244,6 @@ private fun KaabaHeader() {
     val nextTimeText = nextDateTime.toLocalTime()
         .format(DateTimeFormatter.ofPattern("h:mm a", locale))
 
-    // Reloj lujoso: los colores cambian automáticamente con transición suave.
     val clockPalette = listOf(
         Color(0xFFFFD700), Color(0xFF34D399), Color(0xFF22D3EE),
         Color(0xFFF472B6), Color(0xFFFFFFFF), Color(0xFFFFB020),
@@ -280,48 +281,185 @@ private fun KaabaHeader() {
         label = "clockColonColor",
     )
 
+    val theme = HomeClockSettings.theme(context)
+    val position = HomeClockSettings.position(context)
+    val bgPalettes = listOf(
+        Color(0xFF06362E) to Color(0xFF0B5C4A),
+        Color(0xFF101E4B) to Color(0xFF1E3A8A),
+        Color(0xFF052E22) to Color(0xFF065F46),
+        Color(0xFF3B0F2A) to Color(0xFF7C2D52),
+        Color(0xFF2A1A08) to Color(0xFF6B4A12),
+        Color(0xFF043B4E) to Color(0xFF0E7490),
+    )
+    var bgIdx by remember { mutableIntStateOf(0) }
+    LaunchedEffect(Unit) {
+        while (true) {
+            delay(8_000)
+            bgIdx = (bgIdx + 1) % bgPalettes.size
+        }
+    }
+    val bgColor1 by animateColorAsState(
+        targetValue = bgPalettes[bgIdx].first,
+        animationSpec = tween(durationMillis = 2_000),
+        label = "clockBg1",
+    )
+    val bgColor2 by animateColorAsState(
+        targetValue = bgPalettes[bgIdx].second,
+        animationSpec = tween(durationMillis = 2_000),
+        label = "clockBg2",
+    )
+    val staticBg = when (theme) {
+        3 -> Color(0xFF052E22) to Color(0xFF065F46)
+        4 -> Color(0xFF101E4B) to Color(0xFF1E3A8A)
+        else -> Color(0xFF3B0F2A) to Color(0xFF7C2D52)
+    }
+
     Box(
         modifier = Modifier
             .fillMaxWidth()
             .height(190.dp)
             .clip(RoundedCornerShape(20.dp))
+            .background(Color(0xFF0B3D2E))
             .border(
                 2.dp,
                 Brush.linearGradient(listOf(clockBorderColor, Color(0xFFC9A227), clockColor)),
                 RoundedCornerShape(20.dp),
             ),
     ) {
-        Image(
-            painter = painterResource(R.drawable.clock_header_bg),
-            contentDescription = null,
-            modifier = Modifier.fillMaxSize(),
-            contentScale = ContentScale.Crop,
-        )
-        Column(
-            horizontalAlignment = Alignment.CenterHorizontally,
-            modifier = Modifier
-                .align(Alignment.CenterEnd)
-                .padding(end = 14.dp)
-                .width(252.dp)
-                .clip(RoundedCornerShape(18.dp))
-                .background(Color.Black.copy(alpha = 0.55f))
-                .padding(horizontal = 14.dp, vertical = 10.dp),
-        ) {
-            Text(
-                text = stringResource(R.string.prayer_times_next) + " · " + prayerName + " · " + nextTimeText,
-                fontSize = 15.sp,
-                fontWeight = FontWeight.SemiBold,
-                color = Color(0xFFF3D27A),
-                maxLines = 1,
+        when (theme) {
+            1 -> Image(
+                painter = painterResource(R.drawable.clock_header_bg),
+                contentDescription = null,
+                modifier = Modifier.fillMaxSize(),
+                contentScale = ContentScale.Crop,
             )
-            Spacer(modifier = Modifier.height(4.dp))
-            DotMatrixCountdown(
-                text = countdown,
-                hourColor = clockColor,
-                minuteColor = minuteClockColor,
-                secondColor = secondClockColor,
-                colonColor = colonClockColor,
+            2 -> Image(
+                painter = painterResource(R.drawable.kaaba_header),
+                contentDescription = null,
+                modifier = Modifier.fillMaxSize(),
+                contentScale = ContentScale.Crop,
             )
+            else -> {
+                Box(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .background(
+                            Brush.verticalGradient(
+                                if (theme == 0) listOf(bgColor1, bgColor2)
+                                else listOf(staticBg.first, staticBg.second),
+                            ),
+                        ),
+                )
+                Canvas(modifier = Modifier.fillMaxSize()) {
+                    val step = 44.dp.toPx()
+                    var gx = step / 2f
+                    while (gx < size.width) {
+                        var gy = step / 2f
+                        while (gy < size.height) {
+                            drawCircle(
+                                Color.White.copy(alpha = 0.07f), step * 0.36f, Offset(gx, gy),
+                                style = Stroke(1.2.dp.toPx()),
+                            )
+                            drawCircle(Color(0xFFFFD700).copy(alpha = 0.10f), step * 0.10f, Offset(gx, gy))
+                            gy += step
+                        }
+                        gx += step
+                    }
+                }
+            }
+        }
+
+        when (position) {
+            0 -> Box(
+                modifier = Modifier
+                    .align(Alignment.TopEnd)
+                    .padding(12.dp)
+                    .size(168.dp)
+                    .clip(CircleShape)
+                    .background(Color.Black.copy(alpha = 0.55f))
+                    .border(
+                        3.dp,
+                        Brush.linearGradient(listOf(clockBorderColor, Color(0xFFC9A227), clockColor)),
+                        CircleShape,
+                    ),
+                contentAlignment = Alignment.Center,
+            ) {
+                Column(
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    modifier = Modifier.padding(horizontal = 12.dp),
+                ) {
+                    Text(
+                        text = prayerName,
+                        fontSize = 16.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = Color(0xFFF3D27A),
+                        maxLines = 1,
+                    )
+                    Text(
+                        text = nextTimeText,
+                        fontSize = 12.sp,
+                        color = Color.White.copy(alpha = 0.85f),
+                    )
+                    Spacer(modifier = Modifier.height(4.dp))
+                    DotMatrixCountdown(
+                        text = countdown,
+                        hourColor = clockColor,
+                        minuteColor = minuteClockColor,
+                        secondColor = secondClockColor,
+                        colonColor = colonClockColor,
+                    )
+                }
+            }
+            1 -> Column(
+                horizontalAlignment = Alignment.CenterHorizontally,
+                modifier = Modifier
+                    .align(Alignment.Center)
+                    .clip(RoundedCornerShape(18.dp))
+                    .background(Color.Black.copy(alpha = 0.55f))
+                    .padding(horizontal = 22.dp, vertical = 12.dp),
+            ) {
+                Text(
+                    text = stringResource(R.string.prayer_times_next) + " · " + prayerName + " · " + nextTimeText,
+                    fontSize = 15.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    color = Color(0xFFF3D27A),
+                    maxLines = 1,
+                )
+                Spacer(modifier = Modifier.height(4.dp))
+                DotMatrixCountdown(
+                    text = countdown,
+                    hourColor = clockColor,
+                    minuteColor = minuteClockColor,
+                    secondColor = secondClockColor,
+                    colonColor = colonClockColor,
+                )
+            }
+            else -> Column(
+                horizontalAlignment = Alignment.CenterHorizontally,
+                modifier = Modifier
+                    .align(Alignment.BottomCenter)
+                    .fillMaxWidth()
+                    .padding(10.dp)
+                    .clip(RoundedCornerShape(18.dp))
+                    .background(Color.Black.copy(alpha = 0.55f))
+                    .padding(horizontal = 18.dp, vertical = 10.dp),
+            ) {
+                Text(
+                    text = stringResource(R.string.prayer_times_next) + " · " + prayerName + " · " + nextTimeText,
+                    fontSize = 15.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    color = Color(0xFFF3D27A),
+                    maxLines = 1,
+                )
+                Spacer(modifier = Modifier.height(4.dp))
+                DotMatrixCountdown(
+                    text = countdown,
+                    hourColor = clockColor,
+                    minuteColor = minuteClockColor,
+                    secondColor = secondClockColor,
+                    colonColor = colonClockColor,
+                )
+            }
         }
     }
 }

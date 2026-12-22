@@ -303,6 +303,16 @@
     <string name="zakat_due">الزكاة المستحقة (2.5%)</string>
     <string name="zakat_below">مجموعك لم يبلغ النصاب؛ لا زكاة مستحقة.</string>
     <string name="widget_desc">يعرض الصلاة القادمة ووقتها</string>
+    <string name="home_clock_title">ساعة الشاشة الرئيسية</string>
+    <string name="home_clock_theme_auto">تلقائي متغير</string>
+    <string name="home_clock_theme_badge">شارة الموقع</string>
+    <string name="home_clock_theme_kaaba">صورة الكعبة</string>
+    <string name="home_clock_theme_emerald">زمردي</string>
+    <string name="home_clock_theme_navy">كحلي</string>
+    <string name="home_clock_theme_burgundy">عنابي</string>
+    <string name="home_clock_pos_corner">زاوية دائرية</string>
+    <string name="home_clock_pos_center">الوسط</string>
+    <string name="home_clock_pos_bottom">الأسفل</string>
     <string name="zakat_note">الزكاة 2.5% من المجموع البالغ النصاب بعد مرور الحول.</string>
     <string name="adhkar_title">الأذكار</string>
     <string name="adhkar_morning">الصباح</string>
