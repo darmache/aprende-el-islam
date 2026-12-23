@@ -26,8 +26,6 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.horizontalScroll
-import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -71,7 +69,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat
 import com.islam.paratodos.R
-import com.islam.paratodos.prayer.HomeClockSettings
 import com.islam.paratodos.prayer.PrayerAlarms
 import com.islam.paratodos.prayer.PrayerMath
 import com.islam.paratodos.prayer.PrayerMethod
@@ -122,8 +119,6 @@ fun PrayerTimesCard(langAr: Boolean) {
     }
     var method by remember { mutableStateOf(PrayerSettings.method(context)) }
     var enabled by remember { mutableStateOf(PrayerSettings.notificationsEnabled(context)) }
-    var homeTheme by remember { mutableIntStateOf(HomeClockSettings.theme(context)) }
-    var homePos by remember { mutableIntStateOf(HomeClockSettings.position(context)) }
     var showCities by remember { mutableStateOf(false) }
     var nowMillis by remember { mutableLongStateOf(System.currentTimeMillis()) }
     val logPrefs = remember { context.getSharedPreferences("prayer_log_v1", Context.MODE_PRIVATE) }
@@ -515,77 +510,6 @@ fun PrayerTimesCard(langAr: Boolean) {
             )
         }
 
-        Text(
-            text = stringResource(R.string.home_clock_title),
-            fontSize = 15.sp,
-            fontWeight = FontWeight.Bold,
-            color = scheme.onSurface,
-        )
-        Row(
-            horizontalArrangement = Arrangement.spacedBy(8.dp),
-            modifier = Modifier.horizontalScroll(rememberScrollState()),
-        ) {
-            val themeLabels = listOf(
-                R.string.home_clock_theme_auto,
-                R.string.home_clock_theme_badge,
-                R.string.home_clock_theme_kaaba,
-                R.string.home_clock_theme_emerald,
-                R.string.home_clock_theme_navy,
-                R.string.home_clock_theme_burgundy,
-            )
-            themeLabels.forEachIndexed { idx, res ->
-                val selected = idx == homeTheme
-                Box(
-                    modifier = Modifier
-                        .clip(RoundedCornerShape(percent = 50))
-                        .background(if (selected) scheme.primary else scheme.surfaceVariant)
-                        .clickable {
-                            homeTheme = idx
-                            HomeClockSettings.save(context, homeTheme, homePos)
-                        }
-                        .padding(horizontal = 14.dp, vertical = 8.dp),
-                    contentAlignment = Alignment.Center,
-                ) {
-                    Text(
-                        text = stringResource(res),
-                        fontSize = 12.5.sp,
-                        fontWeight = FontWeight.SemiBold,
-                        color = if (selected) scheme.onPrimary else scheme.onSurface,
-                        maxLines = 1,
-                    )
-                }
-            }
-        }
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            val positionLabels = listOf(
-                R.string.home_clock_pos_corner,
-                R.string.home_clock_pos_center,
-                R.string.home_clock_pos_bottom,
-            )
-            positionLabels.forEachIndexed { idx, res ->
-                val selected = idx == homePos
-                Box(
-                    modifier = Modifier
-                        .weight(1f)
-                        .clip(RoundedCornerShape(percent = 50))
-                        .background(if (selected) scheme.primary else scheme.surfaceVariant)
-                        .clickable {
-                            homePos = idx
-                            HomeClockSettings.save(context, homeTheme, homePos)
-                        }
-                        .padding(vertical = 8.dp),
-                    contentAlignment = Alignment.Center,
-                ) {
-                    Text(
-                        text = stringResource(res),
-                        fontSize = 12.5.sp,
-                        fontWeight = FontWeight.SemiBold,
-                        color = if (selected) scheme.onPrimary else scheme.onSurface,
-                        maxLines = 1,
-                    )
-                }
-            }
-        }
     }
 
     if (showCities) {

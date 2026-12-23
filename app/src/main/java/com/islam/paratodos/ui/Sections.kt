@@ -30,7 +30,7 @@ import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.PersonAdd
 import androidx.compose.material.icons.rounded.QuestionAnswer
 import androidx.compose.material.icons.rounded.RecordVoiceOver
-import androidx.compose.material.icons.rounded.Savings
+import androidx.compose.material.icons.rounded.Payments
 import androidx.compose.material.icons.rounded.Translate
 import androidx.compose.material.icons.rounded.VolunteerActivism
 import androidx.compose.material.icons.rounded.WaterDrop
@@ -75,7 +75,7 @@ val homeSections: List<SectionDef> = listOf(
     SectionDef(R.string.section_morals, Icons.Rounded.VolunteerActivism, CardTone.Pink),
     SectionDef(R.string.section_family, Icons.Rounded.Groups, CardTone.Blue),
     SectionDef(R.string.section_history, Icons.Rounded.Explore, CardTone.Pink),
-    SectionDef(R.string.section_money, Icons.Rounded.Savings, CardTone.Blue),
+    SectionDef(R.string.section_money, Icons.Rounded.Payments, CardTone.Blue),
     SectionDef(R.string.section_afterlife, Icons.Rounded.Bedtime, CardTone.Pink),
     SectionDef(R.string.section_catholics, Icons.Rounded.Balance, CardTone.Blue, hidden = true),
     SectionDef(R.string.section_orthodox, Icons.Rounded.Architecture, CardTone.Pink, hidden = true),

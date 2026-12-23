@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">تعلّم الإسلام</string>
+    <string name="app_name">تعلم الاسلام</string>
     <string name="app_name_launcher">Aprende el Islam</string>
 
     <!-- شاشة الترحيب -->
-    <string name="welcome_title_part1">الإسلام</string>
-    <string name="welcome_title_part2">للجميع</string>
+    <string name="welcome_title_part1">تعلم</string>
+    <string name="welcome_title_part2">الاسلام</string>
     <string name="welcome_subtitle">تعرّف على الإسلام بوضوح وبساطة وباللغة العربية</string>
     <string name="action_start">ابدأ</string>
 

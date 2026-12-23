@@ -602,7 +602,7 @@ val pillarLessonIcons: List<ImageVector> = listOf(
     Icons.Rounded.Checklist,
     Icons.Rounded.Schedule,
     Icons.Rounded.FormatListNumbered,
-    Icons.Rounded.Savings,
+    Icons.Rounded.Payments,
     Icons.Rounded.Redeem,
     Icons.Rounded.NoMeals,
     Icons.Rounded.Rule,
