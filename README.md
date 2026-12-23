@@ -1,6 +1,6 @@
-# Islam Para Todos
+# Aprende el Islam
 
-**Islam Para Todos** is a native Android educational application (Kotlin + Jetpack Compose + Material 3) that aims to introduce Islam to people and teach Muslims — especially new Muslims — the essentials of their religion in a simple and clear way.
+**Aprende el Islam** is a native Android educational application (Kotlin + Jetpack Compose + Material 3) that aims to introduce Islam to people and teach Muslims — especially new Muslims — the essentials of their religion in a simple and clear way.
 
 The interface and content are available in **Spanish and Arabic**. The app works offline for lessons and Quran text; the Internet permission is used only for the optional surah-audio feature inside the Quran reader.
 
@@ -30,7 +30,7 @@ The interface and content are available in **Spanish and Arabic**. The app works
 - **Fully offline lessons** generated into `app/src/main/assets/lessons/` by the Python builders in `scripts/` (strict quality checks: verified Quran verses and hadith references, seven sections per lesson including a practical example, three languages with no mixing).
 - **Quran reader** with the complete Mushaf text bundled in `app/src/main/assets/quran/quran.json`, plus optional surah audio.
 - **Full settings screen**: light/dark appearance, five beautiful color themes with live preview, independent icon colors (primary, secondary, or one color for all icons), and app language (Spanish / Arabic) — all persisted locally.
-- **Modern Islamic launcher icon**: adaptive icon with a golden crescent, eight-pointed star, and dome on a deep-navy gradient; the launcher label is always “Islam Para Todos” in Spanish.
+- **Modern Islamic launcher icon**: adaptive icon with a golden crescent, eight-pointed star, and dome on a deep-navy gradient; the launcher label is “Aprende el Islam” (Arabic: «تعلم الاسلام»).
 - **About screen** with the app presentation, and developer contact via WhatsApp.
 - No ads, no accounts, no analytics.
 
@@ -49,7 +49,7 @@ The interface and content are available in **Spanish and Arabic**. The app works
 
 ```
 app/src/main/
-├── java/com/islam/paratodos/
+├── java/com/islam/paratodos/ (package id: com.aprendeelislam.app)
 │   ├── MainActivity.kt          # Theme, language and icon-color state (persisted)
 │   ├── ui/
 │   │   ├── AppNav.kt            # Navigation host, bottom bar, drawer
@@ -115,3 +115,17 @@ Attribution is also shown inside the app (Menu → About).
 ---
 
 *We ask Allah to make this work beneficial and sincere for His noble Face.*
+
+## Package and release
+
+- **App name:** Aprende el Islam (Arabic: تعلم الاسلام)
+- **Package:** `com.aprendeelislam.app`
+- **Category:** Education
+- **Version:** 1.4 (versionCode 5)
+- **APK:** see the latest release on this repository (signed with the official release key, V1+V2+V3).
+- **Languages:** Spanish and Arabic (RTL)
+- **Minimum Android:** 8.0 (API 26); target SDK 36
+- **No ads, no analytics, no data selling.**
+- **Privacy policy:** https://telegra.ph/Política-de-privacidad--Islam-Para-Todos-12-21-2
+- **Support contact:** micaminoalislammx@gmail.com — WhatsApp +213770339835
+- **Developer:** darmache — markdou118@gmail.com
