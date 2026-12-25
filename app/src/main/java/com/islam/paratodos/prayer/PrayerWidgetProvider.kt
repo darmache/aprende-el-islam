@@ -59,8 +59,9 @@ class PrayerWidgetProvider : AppWidgetProvider() {
             val cityText = if (PrayerSettings.cityIndex(context) < 0) {
                 context.getString(R.string.prayer_location_current)
             } else {
-                val c = latinAmericaCities[PrayerSettings.cityIndex(context).coerceAtLeast(0)]
-                if (isAr) "${c.nameAr} · ${c.countryAr}" else "${c.nameEs} · ${c.countryEs}"
+                val c = allPrayerCities[PrayerSettings.cityIndex(context).coerceAtLeast(0)]
+                val flag = prayerCountryOf(c)?.flag.orEmpty()
+                if (isAr) "$flag ${c.nameAr} · ${c.countryAr}" else "$flag ${c.nameEs} · ${c.countryEs}"
             }
             val views = RemoteViews(context.packageName, R.layout.widget_prayer)
             views.setTextViewText(R.id.widget_next_label, context.getString(R.string.prayer_times_next))

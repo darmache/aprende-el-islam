@@ -31,8 +31,11 @@ The interface and content are available in **Spanish and Arabic**. The app works
 - **Quran reader** with the complete Mushaf text bundled in `app/src/main/assets/quran/quran.json`, plus optional surah audio.
 - **Full settings screen**: light/dark appearance, five beautiful color themes with live preview, independent icon colors (primary, secondary, or one color for all icons), and app language (Spanish / Arabic) — all persisted locally.
 - **Modern Islamic launcher icon**: adaptive icon with a golden crescent, eight-pointed star, and dome on a deep-navy gradient; the launcher label is “Aprende el Islam” (Arabic: «تعلم الاسلام»).
+- **Prayer times worldwide**: 143 countries and 281 cities (the 67 Latin American cities stay first for compatibility), search by country/city, GPS option, 17 calculation methods (MWL, ISNA, Umm al-Qura, Egyptian, Karachi, Tehran, Gulf, Kuwait, Qatar, Singapore, UOIF France, Diyanet Turkey, Russia, Dubai, Morocco, Algeria, Tunisia) with automatic selection by country.
+- **Precise astronomical engine** (Meeus/NOAA solar ephemeris, iterative hour-angle solving, seconds precision, automatic DST via `ZoneId`, high-latitude night-portion fallback compatible with Aladhan).
+- **Five offline adhan sounds** with preview and selection; exact alarm scheduling (`setAlarmClock`), silent notification channel plus a foreground media service that plays the full adhan with the alarm audio stream, wake lock and vibration; rescheduling on boot, time/timezone change and app update.
 - **About screen** with the app presentation, and developer contact via WhatsApp.
-- No ads, no accounts, no analytics.
+- No ads, no analytics (an account is required, stored only on the device).
 
 ## Tech stack
 
@@ -108,6 +111,16 @@ The following Wikimedia Commons images are used under **Creative Commons Attribu
 
 Attribution is also shown inside the app (Menu → About).
 
+## Audio credits (adhan)
+
+All adhan recordings are bundled in `res/raw` and play offline:
+
+- `adhan.mp3` — default adhan included in previous releases.
+- `adhan_beautiful.ogg` — *Adhan* by **Adam-synagda** (CC0, Wikimedia Commons).
+- `adhan_sabah_fakhry.mp3` — adhan recited by **Sabah Fakhri** (public domain, Wikimedia Commons).
+- `adhan_aaqib_azeez.mp3` — *Adhan* by **Aaqib Azeez** (CC0, Wikimedia Commons).
+- `adhan_short.ogg` — short adhan by **Aishatu98** (CC0, Wikimedia Commons).
+
 ## Developer
 
 **Darmache fatah 🇩🇿** — WhatsApp: [+213770339835](https://wa.me/213770339835)
@@ -121,7 +134,7 @@ Attribution is also shown inside the app (Menu → About).
 - **App name:** Aprende el Islam (Arabic: تعلم الاسلام)
 - **Package:** `com.aprendeelislam.app`
 - **Category:** Education
-- **Version:** 1.4 (versionCode 5)
+- **Version:** 1.5 (versionCode 6)
 - **APK:** see the latest release on this repository (signed with the official release key, V1+V2+V3).
 - **Languages:** Spanish and Arabic (RTL)
 - **Minimum Android:** 8.0 (API 26); target SDK 36

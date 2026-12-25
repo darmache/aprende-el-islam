@@ -202,8 +202,9 @@ private fun KaabaHeader() {
     var nowMillis by remember { mutableLongStateOf(System.currentTimeMillis()) }
     LaunchedEffect(Unit) {
         while (true) {
-            delay(1_000)
-            nowMillis = System.currentTimeMillis()
+            val now = System.currentTimeMillis()
+            nowMillis = now
+            delay((1_000L - (now % 1_000L)).coerceAtLeast(16L))
         }
     }
     val loc = PrayerSettings.location(context)
@@ -224,7 +225,8 @@ private fun KaabaHeader() {
         ).fajr.atDate(tomorrow)
     }
     val shownIdx = nextIdx ?: 0
-    val remaining = Duration.between(now, nextDateTime).seconds.coerceAtLeast(0)
+    val targetMillis = nextDateTime.atZone(zone).toInstant().toEpochMilli()
+    val remaining = ((targetMillis - nowMillis + 999L) / 1000L).coerceAtLeast(0L)
     val countdown = "%02d:%02d:%02d".format(remaining / 3600, (remaining % 3600) / 60, remaining % 60)
     val prayerName = stringResource(
         listOf(

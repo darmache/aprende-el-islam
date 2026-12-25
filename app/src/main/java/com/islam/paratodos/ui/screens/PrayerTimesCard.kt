@@ -2,6 +2,7 @@ package com.islam.paratodos.ui.screens
 
 import android.Manifest
 import android.content.Context
+import android.content.Intent
 import android.content.pm.PackageManager
 import android.graphics.Paint
 import android.hardware.GeomagneticField
@@ -11,9 +12,13 @@ import android.hardware.SensorEventListener
 import android.hardware.SensorManager
 import android.location.LocationManager
 import android.media.MediaPlayer
+import android.net.Uri
 import android.os.Build
+import android.os.Handler
+import android.os.Looper
 import android.os.VibrationEffect
 import android.os.Vibrator
+import android.provider.Settings
 import android.widget.Toast
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -25,11 +30,14 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -38,6 +46,7 @@ import androidx.compose.material.icons.rounded.Stop
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -75,7 +84,11 @@ import com.islam.paratodos.prayer.PrayerMethod
 import com.islam.paratodos.prayer.PrayerSettings
 import com.islam.paratodos.prayer.PrayerTimesCalculator
 import com.islam.paratodos.prayer.ResolvedPrayerLocation
-import com.islam.paratodos.prayer.latinAmericaCities
+import com.islam.paratodos.prayer.adhanSounds
+import com.islam.paratodos.prayer.allPrayerCities
+import com.islam.paratodos.prayer.findAdhanSound
+import com.islam.paratodos.prayer.prayerCountries
+import com.islam.paratodos.prayer.prayerCountryOf
 import kotlinx.coroutines.delay
 import java.time.Duration
 import java.time.Instant
@@ -106,7 +119,95 @@ private fun lastKnownLocation(context: Context): Pair<Double, Double>? {
     }.maxByOrNull { it.time }?.let { it.latitude to it.longitude }
 }
 
-/** Tarjeta de horarios de oración para América Latina con avisos y Qibla. */
+/** Pide una posición reciente (con respaldo en la última conocida y tiempo límite). */
+private fun requestFreshLocation(context: Context, onResult: (Pair<Double, Double>?) -> Unit) {
+    val lm = context.getSystemService(LocationManager::class.java)
+    val last = lastKnownLocation(context)
+    if (lm == null) {
+        onResult(null)
+        return
+    }
+    if (Build.VERSION.SDK_INT >= 30) {
+        val provider = when {
+            lm.isProviderEnabled(LocationManager.GPS_PROVIDER) -> LocationManager.GPS_PROVIDER
+            lm.isProviderEnabled(LocationManager.NETWORK_PROVIDER) -> LocationManager.NETWORK_PROVIDER
+            else -> null
+        }
+        if (provider != null) {
+            var delivered = false
+            val handler = Handler(Looper.getMainLooper())
+            val timeout = Runnable {
+                if (!delivered) {
+                    delivered = true
+                    onResult(last)
+                }
+            }
+            handler.postDelayed(timeout, 6_000)
+            val ok = runCatching {
+                lm.getCurrentLocation(provider, null, context.mainExecutor) { loc ->
+                    if (!delivered) {
+                        delivered = true
+                        handler.removeCallbacks(timeout)
+                        onResult(loc?.let { it.latitude to it.longitude } ?: last)
+                    }
+                }
+            }.isSuccess
+            if (ok) return
+            handler.removeCallbacks(timeout)
+        }
+    }
+    onResult(last)
+}
+
+private fun normalizeSearch(text: String): String {
+    val decomposed = java.text.Normalizer.normalize(text, java.text.Normalizer.Form.NFD)
+    return decomposed.replace(Regex("\\p{Mn}+"), "").lowercase(Locale.getDefault())
+}
+
+private fun prayerMethodNameRes(method: PrayerMethod): Int = when (method) {
+    PrayerMethod.MWL -> R.string.prayer_method_mwl
+    PrayerMethod.ISNA -> R.string.prayer_method_isna
+    PrayerMethod.EGYPT -> R.string.prayer_method_egypt
+    PrayerMethod.MAKKAH -> R.string.prayer_method_makkah
+    PrayerMethod.KARACHI -> R.string.prayer_method_karachi
+    PrayerMethod.TEHRAN -> R.string.prayer_method_tehran
+    PrayerMethod.GULF -> R.string.prayer_method_gulf
+    PrayerMethod.KUWAIT -> R.string.prayer_method_kuwait
+    PrayerMethod.QATAR -> R.string.prayer_method_qatar
+    PrayerMethod.SINGAPORE -> R.string.prayer_method_singapore
+    PrayerMethod.FRANCE -> R.string.prayer_method_france
+    PrayerMethod.TURKEY -> R.string.prayer_method_turkey
+    PrayerMethod.RUSSIA -> R.string.prayer_method_russia
+    PrayerMethod.DUBAI -> R.string.prayer_method_dubai
+    PrayerMethod.MOROCCO -> R.string.prayer_method_morocco
+    PrayerMethod.ALGERIA -> R.string.prayer_method_algeria
+    PrayerMethod.TUNISIA -> R.string.prayer_method_tunisia
+}
+
+private fun openExactAlarmSettings(context: Context) {
+    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+        val intent = Intent(
+            Settings.ACTION_REQUEST_SCHEDULE_EXACT_ALARM,
+            Uri.parse("package:${context.packageName}"),
+        ).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        runCatching { context.startActivity(intent) }.onFailure { openAppSettings(context) }
+    } else {
+        openAppSettings(context)
+    }
+}
+
+private fun openAppSettings(context: Context) {
+    runCatching {
+        context.startActivity(
+            Intent(
+                Settings.ACTION_APPLICATION_DETAILS_SETTINGS,
+                Uri.parse("package:${context.packageName}"),
+            ).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
+        )
+    }
+}
+
+/** Tarjeta de horarios de oración para todo el mundo con avisos, adhan y Qibla. */
 @Composable
 fun PrayerTimesCard(langAr: Boolean) {
     val context = LocalContext.current
@@ -119,24 +220,54 @@ fun PrayerTimesCard(langAr: Boolean) {
     }
     var method by remember { mutableStateOf(PrayerSettings.method(context)) }
     var enabled by remember { mutableStateOf(PrayerSettings.notificationsEnabled(context)) }
-    var showCities by remember { mutableStateOf(false) }
+    var adhanSoundId by remember { mutableStateOf(PrayerSettings.adhanSoundId(context)) }
+    var showCountryPicker by remember { mutableStateOf(false) }
+    var showMethodPicker by remember { mutableStateOf(false) }
+    var showAdhanPicker by remember { mutableStateOf(false) }
+    var selectedCountryCode by remember { mutableStateOf<String?>(null) }
+    var searchQuery by remember { mutableStateOf("") }
+    var exactOk by remember { mutableStateOf(PrayerAlarms.canScheduleExact(context)) }
     var nowMillis by remember { mutableLongStateOf(System.currentTimeMillis()) }
     val logPrefs = remember { context.getSharedPreferences("prayer_log_v1", Context.MODE_PRIVATE) }
     var logTick by remember { mutableIntStateOf(0) }
-    var adhanPlayer by remember { mutableStateOf<MediaPlayer?>(null) }
-    var adhanPlaying by remember { mutableStateOf(false) }
-    DisposableEffect(Unit) {
-        onDispose {
-            adhanPlayer?.release()
-            adhanPlayer = null
+    var previewPlayer by remember { mutableStateOf<MediaPlayer?>(null) }
+    var previewRes by remember { mutableIntStateOf(0) }
+    fun stopPreview() {
+        previewPlayer?.let { p ->
+            runCatching { if (p.isPlaying) p.stop() }
+            runCatching { p.release() }
         }
+        previewPlayer = null
+        previewRes = 0
+    }
+    fun playPreview(resId: Int) {
+        stopPreview()
+        val p = runCatching { MediaPlayer.create(context, resId) }.getOrNull() ?: return
+        p.setOnCompletionListener { stopPreview() }
+        p.setOnErrorListener { _, _, _ ->
+            stopPreview()
+            true
+        }
+        p.start()
+        previewPlayer = p
+        previewRes = resId
+    }
+    DisposableEffect(Unit) {
+        onDispose { stopPreview() }
     }
     val locationDeniedMsg = stringResource(R.string.prayer_location_denied)
 
+    // Actualiza el reloj en el instante exacto de cada segundo y vigila el permiso de alarmas exactas.
     LaunchedEffect(Unit) {
         while (true) {
-            delay(1_000)
-            nowMillis = System.currentTimeMillis()
+            val now = System.currentTimeMillis()
+            nowMillis = now
+            val canExact = PrayerAlarms.canScheduleExact(context)
+            if (canExact != exactOk) {
+                exactOk = canExact
+                if (enabled) PrayerAlarms.schedule(context)
+            }
+            delay((1_000L - (now % 1_000L)).coerceAtLeast(16L))
         }
     }
 
@@ -151,14 +282,30 @@ fun PrayerTimesCard(langAr: Boolean) {
         com.islam.paratodos.prayer.PrayerWidgetProvider.updateAll(context)
     }
 
+    fun closePicker() {
+        showCountryPicker = false
+        selectedCountryCode = null
+        searchQuery = ""
+    }
+
     fun useGpsPosition() {
-        val found = lastKnownLocation(context)
-        if (found == null) {
-            Toast.makeText(context, locationDeniedMsg, Toast.LENGTH_LONG).show()
-            return
+        requestFreshLocation(context) { found ->
+            if (found == null) {
+                Toast.makeText(context, locationDeniedMsg, Toast.LENGTH_LONG).show()
+            } else {
+                gpsLoc = ResolvedPrayerLocation(found.first, found.second, ZoneId.systemDefault().id)
+                cityIndex = -1
+                persist()
+            }
         }
-        gpsLoc = ResolvedPrayerLocation(found.first, found.second, ZoneId.systemDefault().id)
-        cityIndex = -1
+    }
+
+    fun chooseCity(index: Int) {
+        cityIndex = index
+        gpsLoc = null
+        // Cada país aplica su método de cálculo habitual; el usuario puede cambiarlo después.
+        method = allPrayerCities[index].method
+        closePicker()
         persist()
     }
 
@@ -176,9 +323,12 @@ fun PrayerTimesCard(langAr: Boolean) {
     }
 
     val isGps = cityIndex < 0 && gpsLoc != null
-    val resolved = if (isGps) gpsLoc!! else PrayerSettings.location(context).let {
-        val c = latinAmericaCities[cityIndex.coerceAtLeast(0)]
-        ResolvedPrayerLocation(c.latitude, c.longitude, c.timeZone)
+    val selectedCityIndex = cityIndex.coerceAtLeast(0)
+    val selectedCity = allPrayerCities[selectedCityIndex]
+    val resolved = if (isGps) {
+        gpsLoc!!
+    } else {
+        ResolvedPrayerLocation(selectedCity.latitude, selectedCity.longitude, selectedCity.timeZone)
     }
     val zone = remember(resolved.zoneId) {
         runCatching { ZoneId.of(resolved.zoneId) }.getOrDefault(ZoneId.systemDefault())
@@ -204,11 +354,14 @@ fun PrayerTimesCard(langAr: Boolean) {
                 .fajr.atDate(tomorrow)
         }
     }
-    val countdownText = remember(nowInCity, nextDateTime) {
-        val d = Duration.between(nowInCity, nextDateTime)
-        val total = d.seconds.coerceAtLeast(0)
+    val countdownText = remember(nowMillis, nextDateTime, zone) {
+        val targetMillis = nextDateTime.atZone(zone).toInstant().toEpochMilli()
+        val total = ((targetMillis - nowMillis + 999L) / 1000L).coerceAtLeast(0L)
         "%02d:%02d:%02d".format(total / 3600, (total % 3600) / 60, total % 60)
     }
+    val selectedSound = remember(adhanSoundId) { findAdhanSound(adhanSoundId) }
+    val soundPlaying = previewRes == selectedSound.resId
+    val selectedCountryFlag = prayerCountryOf(selectedCity)?.flag.orEmpty()
     val todayDate: LocalDate = nowInCity.toLocalDate()
     val doneToday = remember(logTick, todayDate) {
         (0..4).map { logPrefs.getBoolean("d_${todayDate}_$it", false) }
@@ -291,7 +444,7 @@ fun PrayerTimesCard(langAr: Boolean) {
                 .fillMaxWidth()
                 .clip(RoundedCornerShape(12.dp))
                 .background(scheme.surfaceVariant)
-                .clickable { showCities = true }
+                .clickable { showCountryPicker = true }
                 .padding(horizontal = 12.dp, vertical = 10.dp),
         ) {
             Column {
@@ -304,9 +457,10 @@ fun PrayerTimesCard(langAr: Boolean) {
                     text = if (isGps) {
                         stringResource(R.string.prayer_location_current) +
                             " · " + "%.2f, %.2f".format(resolved.latitude, resolved.longitude)
+                    } else if (langAr) {
+                        "$selectedCountryFlag ${selectedCity.nameAr} · ${selectedCity.countryAr}"
                     } else {
-                        val c = latinAmericaCities[cityIndex.coerceAtLeast(0)]
-                        if (langAr) "${c.nameAr} · ${c.countryAr}" else "${c.nameEs} · ${c.countryEs}"
+                        "$selectedCountryFlag ${selectedCity.nameEs} · ${selectedCity.countryEs}"
                     },
                     fontSize = 15.sp,
                     fontWeight = FontWeight.SemiBold,
@@ -391,35 +545,36 @@ fun PrayerTimesCard(langAr: Boolean) {
             )
         }
 
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.SpaceBetween,
+            modifier = Modifier
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(12.dp))
+                .background(scheme.surfaceVariant)
+                .clickable { showMethodPicker = true }
+                .padding(horizontal = 12.dp, vertical = 10.dp),
+        ) {
+            Column {
+                Text(
+                    text = stringResource(R.string.prayer_times_method),
+                    fontSize = 12.sp,
+                    color = scheme.onSurfaceVariant,
+                )
+                Text(
+                    text = stringResource(prayerMethodNameRes(method)),
+                    fontSize = 15.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    color = scheme.onSurface,
+                )
+            }
+            Text(text = "▾", fontSize = 16.sp, color = scheme.onSurface)
+        }
         Text(
-            text = stringResource(R.string.prayer_times_method),
-            fontSize = 12.sp,
+            text = stringResource(R.string.prayer_times_precise_note),
+            fontSize = 11.5.sp,
             color = scheme.onSurfaceVariant,
         )
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            listOf(PrayerMethod.MWL, PrayerMethod.ISNA).forEach { option ->
-                val selected = option == method
-                Box(
-                    modifier = Modifier
-                        .weight(1f)
-                        .clip(RoundedCornerShape(percent = 50))
-                        .background(if (selected) scheme.primary else scheme.surfaceVariant)
-                        .clickable { method = option; persist() }
-                        .padding(vertical = 8.dp),
-                    contentAlignment = Alignment.Center,
-                ) {
-                    Text(
-                        text = stringResource(
-                            if (option == PrayerMethod.MWL) R.string.prayer_method_mwl
-                            else R.string.prayer_method_isna,
-                        ),
-                        fontSize = 13.sp,
-                        fontWeight = FontWeight.SemiBold,
-                        color = if (selected) scheme.onPrimary else scheme.onSurface,
-                    )
-                }
-            }
-        }
 
         Row(
             verticalAlignment = Alignment.CenterVertically,
@@ -449,6 +604,60 @@ fun PrayerTimesCard(langAr: Boolean) {
             )
         }
 
+        if (enabled) {
+            if (!exactOk) {
+                Text(
+                    text = stringResource(R.string.prayer_exact_alarm_needed),
+                    fontSize = 12.5.sp,
+                    color = scheme.error,
+                )
+                TextButton(onClick = { openExactAlarmSettings(context) }) {
+                    Text(stringResource(R.string.prayer_allow_exact_alarms))
+                }
+            }
+            Text(
+                text = stringResource(R.string.prayer_battery_hint),
+                fontSize = 11.5.sp,
+                color = scheme.onSurfaceVariant,
+            )
+            TextButton(
+                onClick = { openAppSettings(context) },
+                contentPadding = androidx.compose.foundation.layout.PaddingValues(0.dp),
+            ) {
+                Text(
+                    text = stringResource(R.string.prayer_open_app_settings),
+                    fontSize = 12.5.sp,
+                )
+            }
+        }
+
+        // Selector de sonido del adhan.
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.SpaceBetween,
+            modifier = Modifier
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(12.dp))
+                .background(scheme.surfaceVariant)
+                .clickable { showAdhanPicker = true }
+                .padding(horizontal = 12.dp, vertical = 10.dp),
+        ) {
+            Column {
+                Text(
+                    text = stringResource(R.string.prayer_adhan_sound),
+                    fontSize = 12.sp,
+                    color = scheme.onSurfaceVariant,
+                )
+                Text(
+                    text = if (langAr) selectedSound.nameAr else selectedSound.nameEs,
+                    fontSize = 15.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    color = scheme.onSurface,
+                )
+            }
+            Text(text = "▾", fontSize = 16.sp, color = scheme.onSurface)
+        }
+
         Row(
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.Center,
@@ -457,34 +666,18 @@ fun PrayerTimesCard(langAr: Boolean) {
                 .clip(RoundedCornerShape(percent = 50))
                 .background(scheme.primaryContainer)
                 .clickable {
-                    if (adhanPlaying) {
-                        adhanPlayer?.stop()
-                        adhanPlayer?.release()
-                        adhanPlayer = null
-                        adhanPlaying = false
-                    } else {
-                        val player = adhanPlayer ?: MediaPlayer.create(context, R.raw.adhan).also { p ->
-                            p.setOnCompletionListener {
-                                adhanPlaying = false
-                                p.release()
-                                adhanPlayer = null
-                            }
-                        }
-                        adhanPlayer = player
-                        player.start()
-                        adhanPlaying = true
-                    }
+                    if (soundPlaying) stopPreview() else playPreview(selectedSound.resId)
                 }
                 .padding(vertical = 10.dp),
         ) {
             Icon(
-                imageVector = if (adhanPlaying) Icons.Rounded.Stop else Icons.Rounded.PlayArrow,
+                imageVector = if (soundPlaying) Icons.Rounded.Stop else Icons.Rounded.PlayArrow,
                 contentDescription = null,
                 tint = scheme.onPrimaryContainer,
             )
             Text(
                 text = stringResource(
-                    if (adhanPlaying) R.string.prayer_adhan_stop else R.string.prayer_adhan_play,
+                    if (soundPlaying) R.string.prayer_adhan_stop else R.string.prayer_adhan_play,
                 ),
                 fontSize = 14.5.sp,
                 fontWeight = FontWeight.SemiBold,
@@ -512,62 +705,243 @@ fun PrayerTimesCard(langAr: Boolean) {
 
     }
 
-    if (showCities) {
+    if (showCountryPicker) {
+        val query = searchQuery.trim()
+        val searchResults = remember(query) {
+            if (query.isEmpty()) {
+                emptyList()
+            } else {
+                val q = normalizeSearch(query)
+                allPrayerCities.filter { c ->
+                    normalizeSearch(c.nameEs).contains(q) ||
+                        c.nameAr.contains(query) ||
+                        normalizeSearch(c.countryEs).contains(q) ||
+                        c.countryAr.contains(query)
+                }
+            }
+        }
+        val pickerCountry = prayerCountries.firstOrNull { it.code == selectedCountryCode }
         AlertDialog(
-            onDismissRequest = { showCities = false },
-            title = { Text(stringResource(R.string.prayer_times_city)) },
+            onDismissRequest = { closePicker() },
+            title = {
+                Text(
+                    if (query.isEmpty() && pickerCountry != null) {
+                        "${pickerCountry.flag} " + if (langAr) pickerCountry.nameAr else pickerCountry.nameEs
+                    } else {
+                        stringResource(R.string.prayer_times_city)
+                    },
+                )
+            },
             text = {
-                LazyColumn(modifier = Modifier.heightIn(max = 420.dp)) {
-                    item {
-                        val selectedGps = cityIndex < 0
-                        Text(
-                            text = stringResource(R.string.prayer_location_current),
-                            fontSize = 15.sp,
-                            color = if (selectedGps) scheme.primary else scheme.onSurface,
-                            fontWeight = if (selectedGps) FontWeight.Bold else FontWeight.Normal,
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .clickable {
-                                    showCities = false
-                                    if (ContextCompat.checkSelfPermission(
-                                            context, Manifest.permission.ACCESS_FINE_LOCATION,
-                                        ) == PackageManager.PERMISSION_GRANTED ||
-                                        ContextCompat.checkSelfPermission(
-                                            context, Manifest.permission.ACCESS_COARSE_LOCATION,
-                                        ) == PackageManager.PERMISSION_GRANTED
-                                    ) {
-                                        useGpsPosition()
-                                    } else {
-                                        locationLauncher.launch(Manifest.permission.ACCESS_FINE_LOCATION)
+                Column(modifier = Modifier.heightIn(max = 460.dp)) {
+                    OutlinedTextField(
+                        value = searchQuery,
+                        onValueChange = { searchQuery = it },
+                        singleLine = true,
+                        placeholder = {
+                            Text(stringResource(R.string.prayer_times_search), fontSize = 14.sp)
+                        },
+                        modifier = Modifier.fillMaxWidth(),
+                    )
+                    Spacer(modifier = Modifier.height(8.dp))
+                    when {
+                        query.isNotEmpty() -> {
+                            LazyColumn(modifier = Modifier.heightIn(max = 360.dp)) {
+                                if (searchResults.isEmpty()) {
+                                    item {
+                                        Text(
+                                            text = stringResource(R.string.prayer_times_no_results),
+                                            fontSize = 14.sp,
+                                            color = scheme.onSurfaceVariant,
+                                            modifier = Modifier.padding(vertical = 12.dp),
+                                        )
                                     }
                                 }
-                                .padding(vertical = 10.dp, horizontal = 4.dp),
-                        )
-                    }
-                    itemsIndexed(latinAmericaCities) { idx, c ->
-                        Text(
-                            text = if (langAr) "${c.nameAr} · ${c.countryAr}" else "${c.nameEs} · ${c.countryEs}",
-                            fontSize = 15.sp,
-                            color = if (idx == cityIndex) scheme.primary else scheme.onSurface,
-                            fontWeight = if (idx == cityIndex) FontWeight.Bold else FontWeight.Normal,
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .clickable {
-                                    cityIndex = idx
-                                    showCities = false
-                                    persist()
+                                itemsIndexed(
+                                    searchResults,
+                                    key = { idx, c -> "${c.timeZone}-${c.nameEs}-$idx" },
+                                ) { _, c ->
+                                    val idx = allPrayerCities.indexOf(c)
+                                    PickerRow(
+                                        text = "${prayerCountryOf(c)?.flag.orEmpty()} " +
+                                            if (langAr) "${c.nameAr} · ${c.countryAr}"
+                                            else "${c.nameEs} · ${c.countryEs}",
+                                        selected = idx == cityIndex,
+                                        accent = scheme.primary,
+                                        normal = scheme.onSurface,
+                                        onClick = { chooseCity(idx) },
+                                    )
                                 }
-                                .padding(vertical = 10.dp, horizontal = 4.dp),
+                            }
+                        }
+                        pickerCountry == null -> {
+                            LazyColumn(modifier = Modifier.heightIn(max = 360.dp)) {
+                                item {
+                                    val selectedGps = cityIndex < 0
+                                    PickerRow(
+                                        text = stringResource(R.string.prayer_location_current),
+                                        selected = selectedGps,
+                                        accent = scheme.primary,
+                                        normal = scheme.onSurface,
+                                        onClick = {
+                                            closePicker()
+                                            if (ContextCompat.checkSelfPermission(
+                                                    context, Manifest.permission.ACCESS_FINE_LOCATION,
+                                                ) == PackageManager.PERMISSION_GRANTED ||
+                                                ContextCompat.checkSelfPermission(
+                                                    context, Manifest.permission.ACCESS_COARSE_LOCATION,
+                                                ) == PackageManager.PERMISSION_GRANTED
+                                            ) {
+                                                useGpsPosition()
+                                            } else {
+                                                locationLauncher.launch(Manifest.permission.ACCESS_FINE_LOCATION)
+                                            }
+                                        },
+                                    )
+                                }
+                                itemsIndexed(prayerCountries, key = { _, co -> co.code }) { _, co ->
+                                    PickerRow(
+                                        text = "${co.flag} " + if (langAr) co.nameAr else co.nameEs,
+                                        secondary = stringResource(
+                                            R.string.prayer_times_cities_count, co.cities.size,
+                                        ),
+                                        selected = selectedCountryCode == co.code,
+                                        accent = scheme.primary,
+                                        normal = scheme.onSurface,
+                                        onClick = { selectedCountryCode = co.code },
+                                    )
+                                }
+                            }
+                        }
+                        else -> {
+                            LazyColumn(modifier = Modifier.heightIn(max = 360.dp)) {
+                                item {
+                                    Text(
+                                        text = stringResource(R.string.prayer_times_back_countries),
+                                        fontSize = 14.sp,
+                                        fontWeight = FontWeight.SemiBold,
+                                        color = scheme.primary,
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .clickable { selectedCountryCode = null }
+                                            .padding(vertical = 8.dp, horizontal = 4.dp),
+                                    )
+                                }
+                                itemsIndexed(
+                                    pickerCountry.cities,
+                                    key = { idx, c -> "${c.nameEs}-$idx" },
+                                ) { _, c ->
+                                    val idx = allPrayerCities.indexOf(c)
+                                    PickerRow(
+                                        text = if (langAr) c.nameAr else c.nameEs,
+                                        selected = idx == cityIndex,
+                                        accent = scheme.primary,
+                                        normal = scheme.onSurface,
+                                        onClick = { chooseCity(idx) },
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            confirmButton = {
+                TextButton(onClick = { closePicker() }) {
+                    Text(stringResource(R.string.action_back))
+                }
+            },
+        )
+    }
+
+    if (showMethodPicker) {
+        AlertDialog(
+            onDismissRequest = { showMethodPicker = false },
+            title = { Text(stringResource(R.string.prayer_times_method)) },
+            text = {
+                LazyColumn(modifier = Modifier.heightIn(max = 420.dp)) {
+                    items(PrayerMethod.values().toList()) { option ->
+                        PickerRow(
+                            text = stringResource(prayerMethodNameRes(option)),
+                            selected = option == method,
+                            accent = scheme.primary,
+                            normal = scheme.onSurface,
+                            onClick = {
+                                method = option
+                                showMethodPicker = false
+                                persist()
+                            },
                         )
                     }
                 }
             },
             confirmButton = {
-                TextButton(onClick = { showCities = false }) {
+                TextButton(onClick = { showMethodPicker = false }) {
                     Text(stringResource(R.string.action_back))
                 }
             },
         )
+    }
+
+    if (showAdhanPicker) {
+        AlertDialog(
+            onDismissRequest = { showAdhanPicker = false },
+            title = { Text(stringResource(R.string.prayer_adhan_sound)) },
+            text = {
+                LazyColumn(modifier = Modifier.heightIn(max = 420.dp)) {
+                    itemsIndexed(adhanSounds, key = { _, s -> s.id }) { _, s ->
+                        PickerRow(
+                            text = if (langAr) s.nameAr else s.nameEs,
+                            secondary = s.credit,
+                            selected = s.id == adhanSoundId,
+                            accent = scheme.primary,
+                            normal = scheme.onSurface,
+                            onClick = {
+                                adhanSoundId = s.id
+                                PrayerSettings.saveAdhanSound(context, s.id)
+                                showAdhanPicker = false
+                                playPreview(s.resId)
+                            },
+                        )
+                    }
+                }
+            },
+            confirmButton = {
+                TextButton(onClick = { showAdhanPicker = false }) {
+                    Text(stringResource(R.string.action_back))
+                }
+            },
+        )
+    }
+}
+
+@Composable
+private fun PickerRow(
+    text: String,
+    selected: Boolean,
+    accent: Color,
+    normal: Color,
+    onClick: () -> Unit,
+    secondary: String? = null,
+) {
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(onClick = onClick)
+            .padding(vertical = 9.dp, horizontal = 4.dp),
+    ) {
+        Text(
+            text = text,
+            fontSize = 15.sp,
+            color = if (selected) accent else normal,
+            fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal,
+        )
+        if (!secondary.isNullOrBlank()) {
+            Text(
+                text = secondary,
+                fontSize = 12.sp,
+                color = normal.copy(alpha = 0.65f),
+            )
+        }
     }
 }
 
