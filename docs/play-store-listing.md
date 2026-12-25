@@ -28,7 +28,7 @@ Aprende el Islam es una aplicación educativa islámica en árabe y español, co
 • Moral, ley islámica, mujer en el Islam, historia, Más Allá y mensajes del Corán.
 • Ventana de respuestas a no musulmanes: 13 subventanas de debate (católicos, ortodoxos, protestantes, evangélicos, adventistas, testigos de Jehová, mormones, judíos ortodoxos, conservadores, reformistas y caraítas, ateos y agnósticos) con preguntas y respuestas basadas en el Corán y la Biblia.
 • Dinero y transacciones, familia y crianza.
-• Horarios de oración para 143 países y 281 ciudades con 17 métodos de cálculo, Qibla, avisos y 5 sonidos de adhan (funciona sin conexión).
+• Horarios de oración para 143 países y 281 ciudades con 17 métodos de cálculo, Qibla, avisos y 15 sonidos de adhan (funciona sin conexión).
 
 Funciona sin conexión: todo el texto está en tu dispositivo. Tu cuenta (correo y contraseña) guarda tus favoritos y tu progreso por cuenta, con la contraseña protegida en tu dispositivo. El audio de las lecciones se descarga solo cuando lo solicitas.
 
@@ -45,7 +45,7 @@ Contacto: WhatsApp +213770339835
 • الأخلاق والفقه والمرأة في الإسلام والتاريخ واليوم الآخر ورسائل القرآن.
 • نافذة «الرد على غير المسلمين»: 13 نافذة فرعية للمناظرة (الكاثوليك، الأرثوذكس، البروتستانت، الإنجيليون، الأدفنتست، شهود يهوه، المورمون، اليهود الأرثوذكس والمحافظون والإصلاحيون والقراؤون، الملحدون واللاأدريون) بأسئلة وأجوبة من القرآن والكتاب المقدس.
 • المال والمعاملات والأسرة والتربية.
-• مواقيت الصلاة لـ143 دولة و281 مدينة مع 17 طريقة حساب والقبلة والتنبيهات و5 أصوات للأذان (تعمل دون اتصال).
+• مواقيت الصلاة لـ143 دولة و281 مدينة مع 17 طريقة حساب والقبلة والتنبيهات و15 صوتًا للأذان (تعمل دون اتصال).
 
 يعمل دون اتصال: كل النصوص موجودة على جهازك. حسابك بالبريد يحفظ مفضلتك وتقدمك لكل حساب، وكلمة المرور محفوظة ومشفّرة على جهازك. صوتيات الدروس تُنزَّل فقط عند طلبك.
 
@@ -103,7 +103,7 @@ Capturas en español y árabe en `store-assets/screenshots/` (verticales).
 
 1. Crear cuenta de desarrollador (pago único 25 USD, verificación de identidad).
 2. Crear aplicación: nombre «Aprende el Islam», idioma predeterminado Español, tipo App, gratuita; aceptar políticas.
-3. Subir el archivo AAB de producción (`AprendeElIslam.aab`, versión 1.5, versionCode 6).
+3. Subir el archivo AAB de producción (`AprendeElIslam.aab`, versión 1.6, versionCode 7).
 4. Completar la ficha de la tienda con los textos anteriores, icono, gráfico destacado y capturas.
 5. Completar Data safety, clasificación de contenido, público objetivo y declaraciones con las respuestas anteriores.
 6. Enviar a revisión (Producción → Lanzamiento → Revisar lanzamiento).

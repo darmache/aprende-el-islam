@@ -33,7 +33,7 @@ The interface and content are available in **Spanish and Arabic**. The app works
 - **Modern Islamic launcher icon**: adaptive icon with a golden crescent, eight-pointed star, and dome on a deep-navy gradient; the launcher label is “Aprende el Islam” (Arabic: «تعلم الاسلام»).
 - **Prayer times worldwide**: 143 countries and 281 cities (the 67 Latin American cities stay first for compatibility), search by country/city, GPS option, 17 calculation methods (MWL, ISNA, Umm al-Qura, Egyptian, Karachi, Tehran, Gulf, Kuwait, Qatar, Singapore, UOIF France, Diyanet Turkey, Russia, Dubai, Morocco, Algeria, Tunisia) with automatic selection by country.
 - **Precise astronomical engine** (Meeus/NOAA solar ephemeris, iterative hour-angle solving, seconds precision, automatic DST via `ZoneId`, high-latitude night-portion fallback compatible with Aladhan).
-- **Five offline adhan sounds** with preview and selection; exact alarm scheduling (`setAlarmClock`), silent notification channel plus a foreground media service that plays the full adhan with the alarm audio stream, wake lock and vibration; rescheduling on boot, time/timezone change and app update.
+- **Fifteen offline adhan sounds** with preview and selection; exact alarm scheduling (`setAlarmClock`), silent notification channel plus a foreground media service that plays the full adhan with the alarm audio stream, wake lock and vibration; rescheduling on boot, time/timezone change and app update.
 - **About screen** with the app presentation, and developer contact via WhatsApp.
 - No ads, no analytics (an account is required, stored only on the device).
 
@@ -120,6 +120,15 @@ All adhan recordings are bundled in `res/raw` and play offline:
 - `adhan_sabah_fakhry.mp3` — adhan recited by **Sabah Fakhri** (public domain, Wikimedia Commons).
 - `adhan_aaqib_azeez.mp3` — *Adhan* by **Aaqib Azeez** (CC0, Wikimedia Commons).
 - `adhan_short.ogg` — short adhan by **Aishatu98** (CC0, Wikimedia Commons).
+- `adhan_makkah_fajr.ogg` — Fajr adhan of Makkah (CC0, Archive.org).
+- `adhan_doha_fajr.ogg`, `adhan_doha_maghrib.ogg` — Doha, Qatar adhans (public domain, Archive.org).
+- `adhan_adlan.mp3` — **Adlan Al-Farqani** (public domain, Archive.org).
+- `adhan_egypt_harak.mp3` — **Abdulnasser Harak**, Egypt (public domain, Archive.org).
+- `adhan_fouad.ogg` — Fajr adhan by **Fouad Adan** (public domain, Archive.org).
+- `adhan_moazzam_isha.ogg` — Isha adhan by **Moazzam Mirza** (public domain, Archive.org).
+- `adhan_klcc.ogg` — Dhuhr adhan at KLCC Mosque, Kuala Lumpur (CC0, Archive.org).
+- `adhan_suraihi.ogg` — emotive adhan by **Abdulmajid Al-Suraihi** (public domain, Archive.org).
+- `adhan_sari.ogg` — Algerian adhan by **Sayyid Ahmad Sari** (public domain, Archive.org).
 
 ## Developer
 
@@ -134,7 +143,7 @@ All adhan recordings are bundled in `res/raw` and play offline:
 - **App name:** Aprende el Islam (Arabic: تعلم الاسلام)
 - **Package:** `com.aprendeelislam.app`
 - **Category:** Education
-- **Version:** 1.5 (versionCode 6)
+- **Version:** 1.6 (versionCode 7)
 - **APK:** see the latest release on this repository (signed with the official release key, V1+V2+V3).
 - **Languages:** Spanish and Arabic (RTL)
 - **Minimum Android:** 8.0 (API 26); target SDK 36
